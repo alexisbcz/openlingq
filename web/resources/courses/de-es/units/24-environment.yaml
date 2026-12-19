@@ -1,0 +1,705 @@
+id: environment
+title: Nuestro medio ambiente
+description: Decir de quién es algo con el genitivo, dar razones con wegen y trotz, conocer los sustantivos que añaden -n, y hablar del medio ambiente y de lo que haces por él.
+cefr: B1
+
+words:
+    # Lesson of-the
+    - { text: des, gloss: 'del; de la (palabras der y das en genitivo: das Ende des Monats)', lemma: der }
+    - { text: eines, gloss: de un; de una (palabras der y das en genitivo), lemma: ein }
+    - { text: meines, gloss: de mi (palabras der y das en genitivo), lemma: mein }
+    - { text: Ende, gloss: 'das Ende: el final; el fin (am Ende: al final)' }
+    - { text: Monats, gloss: del mes (der Monat en genitivo), lemma: Monat }
+    - { text: Jahres, gloss: del año (das Jahr en genitivo), lemma: Jahr }
+    - { text: Vaters, gloss: del padre (der Vater en genitivo), lemma: Vater }
+    - { text: Hauses, gloss: de la casa (das Haus en genitivo), lemma: Haus }
+    - { text: Freundes, gloss: del amigo; de un amigo (der Freund en genitivo), lemma: Freund }
+    - { text: Mitte, gloss: 'die Mitte: el medio; el centro (in der Mitte: en medio)' }
+    - { text: Hälfte, gloss: 'die Hälfte: la mitad' }
+
+    # Lesson whose
+    - { text: wessen, gloss: de quién }
+    - { text: Annas, gloss: de Anna }
+    - { text: Toms, gloss: de Tom }
+    - { text: Deutschlands, gloss: de Alemania }
+    - { text: Hauptstadt, gloss: 'die Hauptstadt: la capital' }
+    - { text: gehören, gloss: pertenecer; ser de }
+
+    # Lesson because-of
+    - { text: wegen, gloss: 'por; a causa de (con genitivo; al hablar, a menudo con dativo)' }
+    - { text: trotz, gloss: a pesar de (con genitivo) }
+    - { text: Wetters, gloss: del tiempo (das Wetter en genitivo), lemma: Wetter }
+    - { text: Regens, gloss: de la lluvia (der Regen en genitivo), lemma: Regen }
+    - { text: Urlaubs, gloss: de las vacaciones (der Urlaub en genitivo), lemma: Urlaub }
+    - { text: Unfalls, gloss: de un accidente (der Unfall en genitivo), lemma: Unfall }
+    - { text: Streiks, gloss: de la huelga; huelgas (der Streik), lemma: Streik }
+    - { text: Kälte, gloss: 'die Kälte: el frío' }
+    - { text: Hitze, gloss: 'die Hitze: el calor' }
+
+    # Lesson n-nouns
+    - { text: Herrn, gloss: 'señor (der Herr, en todos los casos menos el nominativo)', lemma: Herr }
+    - { text: Namen, gloss: 'nombre (der Name, en todos los casos menos el nominativo); nombres', lemma: Name }
+    - { text: Name, gloss: 'der Name: el nombre' }
+    - {
+          text: Jungen,
+          gloss: 'chico (der Junge, en todos los casos menos el nominativo); chicos',
+          lemma: Junge,
+          case_sensitive: true,
+      }
+    - { text: Löwe, gloss: 'der Löwe: el león' }
+    - { text: Löwen, gloss: 'león (der Löwe, en todos los casos menos el nominativo); leones', lemma: Löwe }
+    - { text: Zoo, gloss: 'der Zoo: el zoo' }
+
+    # Lesson green
+    - { text: Umwelt, gloss: 'die Umwelt: el medio ambiente' }
+    - { text: Klima, gloss: 'das Klima: el clima' }
+    - { text: Energie, gloss: 'die Energie: la energía' }
+    - { text: Strom, gloss: 'der Strom: la electricidad; la luz' }
+    - { text: Plastik, gloss: 'das Plastik: el plástico' }
+    - { text: Müll trennen, gloss: separar la basura (para reciclar) }
+    - { text: schützen, gloss: proteger }
+    - { text: Licht, gloss: 'das Licht: la luz' }
+    - { text: ausmachen, gloss: apagar }
+    - { text: mach, gloss: '¡haz! (a un amigo; mach … aus: apaga)', lemma: machen }
+    - { text: Heizung, gloss: 'die Heizung: la calefacción; el radiador' }
+    - { text: Glascontainer, gloss: 'der Glascontainer: el contenedor de vidrio' }
+    - { text: Flaschen, gloss: botellas, lemma: Flasche }
+    - { text: Wald, gloss: 'der Wald: el bosque' }
+    - { text: Tiere, gloss: animales, lemma: Tier }
+    - { text: Tier, gloss: 'das Tier: el animal' }
+    - { text: benutzen, gloss: usar; utilizar }
+    - { text: wegwerfen, gloss: tirar (a la basura) }
+    - { text: wirf, gloss: '¡tira! (a un amigo; wirf … weg: tira)', lemma: werfen }
+    - { text: werfen, gloss: tirar; lanzar }
+    - { text: Parkplatz, gloss: 'der Parkplatz: el aparcamiento; la plaza de aparcamiento' }
+    - { text: Beete, gloss: bancales; arriates, lemma: Beet }
+    - { text: Beet, gloss: 'das Beet: el bancal; el arriate (de flores o de hortalizas)' }
+    - { text: Blumen, gloss: flores, lemma: Blume }
+    - { text: Blume, gloss: 'die Blume: la flor' }
+    - { text: Kräuter, gloss: hierbas aromáticas, lemma: Kraut }
+    - { text: Kraut, gloss: 'das Kraut: la hierba aromática' }
+    - { text: gepflanzt, gloss: plantado (pflanzen), lemma: pflanzen }
+    - { text: pflanzen, gloss: plantar }
+    - { text: Verein, gloss: 'der Verein: la asociación; el club' }
+    - { text: Mitglieder, gloss: socios; miembros, lemma: Mitglied }
+    - { text: Mitglied, gloss: 'das Mitglied: el socio; el miembro' }
+    - { text: gemeinsam, gloss: juntos; en común }
+    - { text: Nachbarschaft, gloss: 'die Nachbarschaft: el barrio; los vecinos' }
+    - { text: Ernte, gloss: 'die Ernte: la cosecha' }
+    - { text: Zukunft, gloss: 'die Zukunft: el futuro' }
+    - { text: Bienen, gloss: abejas, lemma: Biene }
+    - { text: Biene, gloss: 'die Biene: la abeja' }
+    - { text: Bruders, gloss: del hermano (der Bruder en genitivo), lemma: Bruder }
+    - { text: langen, gloss: largo (con terminación), lemma: lang }
+    - { text: Züge, gloss: trenes, lemma: Zug }
+    - { text: ausgefallen, gloss: suspendido; cancelado (ausfallen) }
+    - { text: bezahle, gloss: (ich) pago, lemma: bezahlen }
+    - { text: benutze, gloss: (ich) uso, lemma: benutzen }
+    - { text: benutzt, gloss: '(er, sie, es) usa; usado', lemma: benutzen }
+    - { text: Rad, gloss: 'das Rad: la bici (de Fahrrad); la rueda' }
+    - { text: lag, gloss: '(ich, er, sie, es) estaba (tumbado); se encontraba' }
+    - { text: daraus, gloss: de ahí; de eso }
+    - { text: dabei, gloss: 'ahí; con ello (dabei sein: participar)' }
+    - { text: schlechten, gloss: malo (con terminación), lemma: schlecht }
+    - { text: weggeräumt, gloss: recogido; quitado (wegräumen) }
+    - { text: Sommers, gloss: del verano (der Sommer en genitivo), lemma: Sommer }
+    - { text: feiern, gloss: celebrar; hacer una fiesta }
+    - { text: geteilt, gloss: compartido; dividido (teilen) }
+    - { text: wächst, gloss: '(er, sie, es) crece (wachsen)' }
+    - { text: vielen, gloss: muchos (con terminación) }
+    - { text: Dach, gloss: 'das Dach: el tejado' }
+    - { text: entstehen, gloss: surgir; nacer }
+
+lessons:
+    - id: of-the
+      title: A final de mes
+      tip: >-
+          Donde el español dice del o de la, el alemán escrito usa el genitivo, sin preposición:
+          cambia el artículo. Das Ende des Monats, el final del mes. Las palabras der y das llevan
+          des, eines o meines, y el sustantivo añade -s, o -es si es corto: des Hauses, des Jahres.
+          Las palabras die y los plurales llevan der, y el sustantivo no cambia: die Mitte der
+          Woche, die Hälfte der Kinder. Ojo: die Mitte es el medio, y die Hälfte, la mitad.
+      words: [des, eines, meines, Ende, Monats, Jahres, Vaters, Hauses, Freundes, Mitte, Hälfte, Name, bezahle]
+      exercises:
+          - id: of-the-01
+            type: choose
+            prompt: Die Miete muss am Ende des Monats bezahlt werden.
+            choices:
+                [
+                    El alquiler se tiene que pagar a final de mes.,
+                    El alquiler se tiene que pagar a principios de mes.,
+                    El alquiler se tiene que pagar a mitad de semana.,
+                ]
+            answer: El alquiler se tiene que pagar a final de mes.
+
+          - id: of-the-02
+            type: gap
+            text: Das ist das Auto ___ Vaters.
+            translation: Es el coche de mi padre.
+            choices: [meines, meinem, meiner]
+            answers: [meines]
+
+          - id: of-the-03
+            type: gap
+            text: Die Farbe ___ Hauses gefällt mir.
+            translation: Me gusta el color de la casa.
+            choices: [des, der, dem]
+            answers: [des]
+
+          - id: of-the-04
+            type: gap
+            text: In der Mitte ___ Woche habe ich frei.
+            translation: A mitad de semana tengo el día libre.
+            choices: [der, des, die]
+            answers: [der]
+
+          - id: of-the-05
+            type: match
+            pairs:
+                - [Ende, el final]
+                - [Anfang, el principio]
+                - [Mitte, el medio]
+                - [Hälfte, la mitad]
+                - [des Jahres, del año]
+
+          - id: of-the-06
+            type: translate
+            from: de
+            prompt: Die Hälfte der Kinder ist krank.
+            answers: ['La mitad de los niños [está enferma|están enfermos].']
+
+          - id: of-the-07
+            type: translate
+            from: es
+            prompt: a principios de año
+            answers: [am Anfang des Jahres, Anfang des Jahres]
+
+          - id: of-the-08
+            type: build
+            from: es
+            prompt: Es la casa de un amigo.
+            answer: Das ist das Haus eines Freundes.
+            distractors: [einem, Freund]
+
+          - id: of-the-09
+            type: listen
+            mode: type
+            text: Am Ende des Jahres ziehen wir um.
+            translation: A final de año nos mudamos.
+
+          - id: of-the-10
+            type: choose
+            from: es
+            prompt: el nombre de la calle
+            choices: [der Name der Straße, der Name des Straße, der Name die Straße]
+            answer: der Name der Straße
+
+          - id: of-the-11
+            type: translate
+            from: es
+            prompt: La ventana de la casa está rota.
+            answers: [Das Fenster des Hauses ist kaputt.]
+
+          - id: of-the-12
+            type: speak
+            text: Ich bezahle die Miete am Anfang des Monats.
+            translation: Pago el alquiler a principios de mes.
+
+    - id: whose
+      title: La bici de Anna
+      tip: >-
+          Con los nombres de persona, el poseedor va delante, al revés que en español, y lleva -s
+          sin apóstrofo: Annas Fahrrad, la bici de Anna; Toms Schwester. Wessen es de quién: Wessen
+          Tasche ist das? Al hablar, von con dativo sustituye a menudo al genitivo, como el de
+          español: das Auto von meinem Vater, die Schwester von Tom. Y ¿de quién es esto? se dice
+          también Wem gehört das? Das gehört mir, es mío.
+      words: [wessen, Annas, Toms, Deutschlands, Hauptstadt, gehören, Bruders]
+      exercises:
+          - id: whose-01
+            type: choose
+            prompt: Wessen Tasche ist das?
+            choices: ['¿De quién es este bolso?', '¿Dónde está el bolso?', '¿Es tuyo este bolso?']
+            answer: ¿De quién es este bolso?
+
+          - id: whose-02
+            type: gap
+            text: Das ist ___ Fahrrad.
+            translation: Es la bici de Anna.
+            choices: [Annas, Anna]
+            answers: [Annas]
+
+          - id: whose-03
+            type: gap
+            text: Das ist das Auto ___ meinem Vater.
+            translation: Es el coche de mi padre.
+            choices: [von, des, mit]
+            answers: [von]
+
+          - id: whose-04
+            type: translate
+            from: de
+            prompt: Berlin ist die Hauptstadt Deutschlands.
+            answers: [Berlín es la capital de Alemania.]
+
+          - id: whose-05
+            type: translate
+            from: es
+            prompt: La hermana de Tom vive en Viena.
+            answers: [Toms Schwester wohnt in Wien., Die Schwester von Tom wohnt in Wien.]
+
+          - id: whose-06
+            type: build
+            from: es
+            prompt: ¿De quién es la chaqueta?
+            answer: Wem gehört die Jacke?
+            distractors: [wessen, wen]
+
+          - id: whose-07
+            type: listen
+            mode: type
+            text: Das Buch gehört mir nicht.
+            translation: El libro no es mío.
+
+          - id: whose-08
+            type: gap
+            text: ___ Schlüssel ist das?
+            translation: ¿De quién es esta llave?
+            answers: [Wessen]
+
+          - id: whose-09
+            type: choose
+            from: es
+            prompt: el piso de mi hermano
+            choices: [die Wohnung meines Bruders, die Wohnung meinem Bruder, die Wohnung mein Bruders]
+            answer: die Wohnung meines Bruders
+
+          - id: whose-10
+            type: translate
+            from: es
+            prompt: Eso es mío.
+            answers: [Das gehört mir.]
+
+          - id: whose-11
+            type: translate
+            from: de
+            prompt: Die Schwester von Tom ist Lehrerin.
+            answers: ['La hermana de Tom es [profesora|maestra].']
+
+          - id: whose-12
+            type: speak
+            text: Annas Bruder wohnt in Zürich.
+            translation: El hermano de Anna vive en Zúrich.
+
+    - id: because-of
+      title: Por el tiempo
+      tip: >-
+          Wegen es por o a causa de, y trotz, a pesar de; en la lengua escrita llevan genitivo:
+          wegen des Wetters, trotz des Regens. Während, durante, también: während des Urlaubs.
+          Cuidado con el por del español: solo es wegen cuando da una causa. Ich rufe wegen der
+          Wohnung an, llamo por lo del piso. Al hablar, mucha gente dice wegen dem Wetter, con
+          dativo, pero el genitivo es la opción segura.
+      words: [wegen, trotz, Wetters, Regens, Urlaubs, Unfalls, Streiks, Kälte, Hitze, langen, Züge, ausgefallen]
+      exercises:
+          - id: because-of-01
+            type: choose
+            prompt: Wegen des Wetters bleiben wir zu Hause.
+            choices:
+                [
+                    Por el mal tiempo nos quedamos en casa.,
+                    A pesar del mal tiempo salimos.,
+                    'Mientras duró el mal tiempo, nos quedamos en casa.',
+                ]
+            answer: Por el mal tiempo nos quedamos en casa.
+
+          - id: because-of-02
+            type: gap
+            text: ___ des Regens sind wir spazieren gegangen.
+            translation: Fuimos a dar un paseo a pesar de la lluvia.
+            choices: [Trotz, Wegen, Weil]
+            answers: [Trotz]
+
+          - id: because-of-03
+            type: gap
+            text: Während ___ Urlaubs habe ich viel gelesen.
+            translation: Durante las vacaciones leí mucho.
+            choices: [des, der, dem]
+            answers: [des]
+
+          - id: because-of-04
+            type: match
+            pairs:
+                - [wegen, a causa de]
+                - [trotz, a pesar de]
+                - [während, durante]
+                - [Kälte, el frío]
+                - [Hitze, el calor]
+
+          - id: because-of-05
+            type: translate
+            from: de
+            prompt: Wegen eines Unfalls gibt es einen langen Stau.
+            answers:
+                - '[Por|A causa de|Debido a] un accidente hay un [atasco largo|gran atasco|largo atasco].'
+                - Hay un [atasco largo|gran atasco|largo atasco] [por|a causa de|debido a] un accidente.
+
+          - id: because-of-06
+            type: translate
+            from: es
+            prompt: El colegio está cerrado por el calor.
+            answers: [Die Schule ist wegen der Hitze geschlossen., Wegen der Hitze ist die Schule geschlossen.]
+
+          - id: because-of-07
+            type: build
+            from: es
+            prompt: A pesar del frío, nadamos en el lago.
+            answer: Trotz der Kälte sind wir im See geschwommen.
+            distractors: [des, obwohl]
+
+          - id: because-of-08
+            type: listen
+            mode: type
+            text: Wegen des Streiks fahren heute keine Züge.
+            translation: Por la huelga hoy no hay trenes.
+
+          - id: because-of-09
+            type: gap
+            text: Wegen ___ Arbeit habe ich wenig Zeit.
+            translation: Por el trabajo tengo poco tiempo.
+            answers: [der]
+
+          - id: because-of-10
+            type: choose
+            from: es
+            prompt: por la lluvia
+            choices: [wegen des Regens, wegen der Regen, weil des Regens]
+            answer: wegen des Regens
+
+          - id: because-of-11
+            type: translate
+            from: es
+            prompt: A pesar del tiempo, fuimos al mar.
+            answers: [Trotz des Wetters sind wir ans Meer gefahren., Wir sind trotz des Wetters ans Meer gefahren.]
+
+          - id: because-of-12
+            type: speak
+            text: Ich rufe wegen der Wohnung an.
+            translation: Llamo por lo del piso.
+
+    - id: n-nouns
+      title: Conozco al señor Weber
+      tip: >-
+          Un pequeño grupo de sustantivos der, casi todos personas y animales, añaden -n o -en en
+          todos los casos menos el nominativo: der Herr, den Herrn; der Kunde, dem Kunden; der
+          Mensch, des Menschen. Otros son der Junge, der Kollege, der Nachbar, der Student y der
+          Name. Te puede ayudar pensar en la a personal del español, que también marca a las
+          personas: Ich kenne Herrn Weber, conozco al señor Weber.
+      words: [Herrn, Namen, Jungen, Löwe, Löwen, Zoo]
+      exercises:
+          - id: n-nouns-01
+            type: choose
+            prompt: Kennen Sie Herrn Weber?
+            choices: ['¿Conoce usted al señor Weber?', '¿Es ese el señor Weber?', '¿Es usted el señor Weber?']
+            answer: ¿Conoce usted al señor Weber?
+
+          - id: n-nouns-02
+            type: gap
+            text: Ich habe den ___ gefragt.
+            translation: Le pregunté al cliente.
+            choices: [Kunden, Kunde]
+            answers: [Kunden]
+
+          - id: n-nouns-03
+            type: gap
+            text: Wie ist Ihr ___?
+            translation: ¿Cómo se llama usted?
+            choices: [Name, Namen]
+            answers: [Name]
+
+          - id: n-nouns-04
+            type: gap
+            text: Ich weiß seinen ___ nicht mehr.
+            translation: Ya no me acuerdo de su nombre.
+            choices: [Namen, Name]
+            answers: [Namen]
+
+          - id: n-nouns-05
+            type: translate
+            from: es
+            prompt: Le he escrito al señor Becker.
+            answers: [Ich habe Herrn Becker geschrieben., Ich habe an Herrn Becker geschrieben.]
+
+          - id: n-nouns-06
+            type: translate
+            from: de
+            prompt: Die Kinder haben im Zoo einen Löwen gesehen.
+            answers:
+                [
+                    'Los niños [vieron|han visto] un león en el [zoo|zoológico].',
+                    'En el [zoo|zoológico] los niños [vieron|han visto] un león.',
+                ]
+
+          - id: n-nouns-07
+            type: build
+            from: es
+            prompt: Ayudo a un estudiante.
+            answer: Ich helfe einem Studenten.
+            distractors: [Student, einen]
+
+          - id: n-nouns-08
+            type: listen
+            mode: type
+            text: Der Junge hat keine Angst vor dem Löwen.
+            translation: El chico no le tiene miedo al león.
+
+          - id: n-nouns-09
+            type: gap
+            text: Ich habe mit Herrn Fischer ___.
+            translation: Hablé con el señor Fischer.
+            answers: [gesprochen]
+
+          - id: n-nouns-10
+            type: choose
+            from: es
+            prompt: Le pregunté al chico.
+            choices: [Ich habe den Jungen gefragt., Ich habe den Junge gefragt., Ich habe dem Jungen gefragt.]
+            answer: Ich habe den Jungen gefragt.
+
+          - id: n-nouns-11
+            type: translate
+            from: es
+            prompt: El cliente siempre tiene razón.
+            answers: [Der Kunde hat immer recht.]
+
+          - id: n-nouns-12
+            type: speak
+            text: Kennen Sie den Namen des Kollegen?
+            translation: ¿Sabe usted cómo se llama el compañero?
+
+    - id: green
+      title: Poner nuestro granito de arena
+      tip: >-
+          Como en España, en Alemania la basura se separa en varios contenedores: papel, envases,
+          vidrio y orgánico. Den Müll trennen es separar la basura, y las botellas van al
+          Glascontainer. Con los verbos separables se dan indicaciones útiles: Mach das Licht aus!,
+          ¡apaga la luz! Wirf das nicht weg!, ¡no lo tires! Y la luz que pagas es der Strom, la
+          electricidad; das Licht es la luz de la lámpara.
+      words:
+          [
+              Umwelt,
+              Klima,
+              Energie,
+              Strom,
+              Plastik,
+              Müll trennen,
+              schützen,
+              Licht,
+              ausmachen,
+              mach,
+              Heizung,
+              Glascontainer,
+              Flaschen,
+              Wald,
+              Tiere,
+              Tier,
+              benutzen,
+              benutze,
+              benutzt,
+              Rad,
+              wegwerfen,
+              wirf,
+              werfen,
+              Parkplatz,
+              Beete,
+              Beet,
+              Blumen,
+              Blume,
+              Kräuter,
+              Kraut,
+              gepflanzt,
+              pflanzen,
+              Verein,
+              Mitglieder,
+              Mitglied,
+              gemeinsam,
+              Nachbarschaft,
+              Ernte,
+              Zukunft,
+              Bienen,
+              Biene,
+              lag,
+              daraus,
+              dabei,
+              schlechten,
+              weggeräumt,
+              Sommers,
+              feiern,
+              geteilt,
+              wächst,
+              vielen,
+              Dach,
+              entstehen,
+          ]
+      exercises:
+          - id: green-01
+            type: choose
+            prompt: Wir müssen die Umwelt schützen.
+            choices:
+                [
+                    Tenemos que proteger el medio ambiente.,
+                    Tenemos que limpiar el medio ambiente.,
+                    No debemos destruir el bosque.,
+                ]
+            answer: Tenemos que proteger el medio ambiente.
+
+          - id: green-02
+            type: match
+            pairs:
+                - [Umwelt, el medio ambiente]
+                - [Strom, la electricidad]
+                - [Müll, la basura]
+                - [Wald, el bosque]
+                - [Heizung, la calefacción]
+
+          - id: green-03
+            type: gap
+            text: Mach bitte das Licht ___!
+            translation: ¡Apaga la luz, por favor!
+            choices: [aus, an, ab]
+            answers: [aus]
+
+          - id: green-04
+            type: translate
+            from: de
+            prompt: Bei uns wird der Müll getrennt.
+            answers:
+                - '[En casa |En nuestra casa |Nosotros |Aquí |]separamos la basura.'
+                - '[En casa|En nuestra casa|Aquí] se separa la basura.'
+
+          - id: green-05
+            type: translate
+            from: es
+            prompt: Uso menos plástico.
+            answers: [Ich benutze weniger Plastik.]
+
+          - id: green-06
+            type: build
+            from: es
+            prompt: Ahorramos energía porque queremos proteger el clima.
+            answer: Wir sparen Energie, weil wir das Klima schützen wollen.
+            distractors: [will, deshalb]
+
+          - id: green-07
+            type: listen
+            mode: type
+            text: Die Flaschen kommen in den Glascontainer.
+            translation: Las botellas van al contenedor de vidrio.
+
+          - id: green-08
+            type: gap
+            text: Wirf das bitte nicht ___!
+            translation: ¡No tires eso, por favor!
+            answers: [weg]
+
+          - id: green-09
+            type: choose
+            from: es
+            prompt: Baja la calefacción, por favor.
+            choices: [Mach bitte die Heizung kleiner., Mach bitte die Heizung größer., Mach bitte die Heizung aus.]
+            answer: Mach bitte die Heizung kleiner.
+
+          - id: green-10
+            type: translate
+            from: es
+            prompt: Voy al trabajo en bici.
+            answers: ['Ich fahre mit dem [Fahrrad|Rad] zur Arbeit.', 'Ich fahre mit dem [Fahrrad|Rad] in die Arbeit.']
+
+          - id: green-11
+            type: translate
+            from: de
+            prompt: Im Wald leben viele Tiere.
+            answers: ['En el bosque [viven|hay] muchos animales.', Muchos animales viven en el bosque.]
+
+          - id: green-12
+            type: speak
+            text: Ich mache immer das Licht aus, wenn ich aus dem Zimmer gehe.
+            translation: Siempre apago la luz cuando salgo de la habitación.
+
+reading:
+    title: Ein Garten für alle
+    text: |
+        In der Mitte unserer Straße in Leipzig gab es früher einen alten Parkplatz. Niemand hat ihn benutzt, und überall lag Müll. Vor drei Jahren hatte eine Nachbarin, Frau Fischer, eine Idee: "Warum machen wir daraus keinen Garten für alle?"
+        Am Anfang waren nur fünf Leute dabei. Trotz des schlechten Wetters haben sie im ersten Frühling den Müll weggeräumt und die ersten Beete gebaut. Heute hat der Verein mehr als vierzig Mitglieder: Familien, Studenten, alte Menschen und viele Kinder.
+        Im Garten werden Gemüse, Kräuter und Blumen gepflanzt. Jedes Mitglied hat ein kleines Beet, aber vieles wird gemeinsam gemacht. Am Ende des Sommers feiern alle zusammen ein Fest, und die Ernte wird geteilt.
+        "Der Garten ist gut für die Umwelt und für die Nachbarschaft", sagt Frau Fischer. "Früher kannte ich nicht einmal die Namen meiner Nachbarn. Heute kochen wir zusammen." Wer mithelfen möchte, kann jeden Samstag um zehn Uhr in den Garten kommen. Neue Mitglieder sind immer herzlich willkommen.
+        Auch die Kinder der Schule in der Nähe kommen jede Woche. Sie lernen, wie Gemüse wächst und warum Bienen so wichtig sind. Wegen der vielen Blumen gibt es im Sommer jetzt wieder mehr Bienen in der Straße.
+        Für die Zukunft hat der Verein schon neue Pläne: Auf dem Dach des Hauses gegenüber soll ein zweiter Garten entstehen.
+
+test:
+    - id: environment-test-01
+      type: gap
+      text: Am Ende ___ Monats habe ich kein Geld mehr.
+      translation: A final de mes ya no me queda dinero.
+      choices: [des, der, dem]
+      answers: [des]
+
+    - id: environment-test-02
+      type: choose
+      prompt: Wegen des Regens ist das Fest ausgefallen.
+      choices:
+          [
+              La fiesta se suspendió por la lluvia.,
+              La fiesta se celebró a pesar de la lluvia.,
+              La fiesta fue un éxito a pesar de la lluvia.,
+          ]
+      answer: La fiesta se suspendió por la lluvia.
+
+    - id: environment-test-03
+      type: translate
+      from: es
+      prompt: Es el coche de mi padre.
+      answers: [Das ist das Auto meines Vaters., Das ist das Auto von meinem Vater.]
+
+    - id: environment-test-04
+      type: gap
+      text: ___ der Kälte sind wir draußen geblieben.
+      translation: A pesar del frío, nos quedamos fuera.
+      choices: [Trotz, Wegen, Obwohl]
+      answers: [Trotz]
+
+    - id: environment-test-05
+      type: translate
+      from: de
+      prompt: Wessen Schlüssel ist das?
+      answers: ['¿De quién es [esta|esa|la] llave?']
+
+    - id: environment-test-06
+      type: build
+      from: es
+      prompt: ¿Conoce usted al señor Wagner?
+      answer: Kennen Sie Herrn Wagner?
+      distractors: [Herr, kennst]
+
+    - id: environment-test-07
+      type: listen
+      mode: type
+      text: Wir trennen den Müll und sparen Strom.
+      translation: Separamos la basura y ahorramos electricidad.
+
+    - id: environment-test-08
+      type: choose
+      from: es
+      prompt: ¡Apaga la luz, por favor!
+      choices: [Mach bitte das Licht aus!, Mach bitte das Licht an!, Mach bitte das Licht weg!]
+      answer: Mach bitte das Licht aus!
+
+    - id: environment-test-09
+      type: translate
+      from: es
+      prompt: El hermano de Anna es estudiante.
+      answers: [Annas Bruder ist Student., Der Bruder von Anna ist Student.]
+
+    - id: environment-test-10
+      type: gap
+      text: Wir müssen die Umwelt ___.
+      translation: Tenemos que proteger el medio ambiente.
+      answers: [schützen]
