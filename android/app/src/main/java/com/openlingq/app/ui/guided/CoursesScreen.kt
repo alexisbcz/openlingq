@@ -137,7 +137,7 @@ private fun CourseCard(course: CourseSummary, otherLanguage: Boolean, onOpen: ()
             listOf(
                 pluralStringResource(R.plurals.guided_units, course.unitsCount, course.unitsCount),
                 pluralStringResource(R.plurals.guided_lessons, course.lessonsCount, course.lessonsCount),
-                stringResource(R.string.guided_taught_from),
+                stringResource(taughtFrom(course.sourceLanguage)),
             ).joinToString(" · "),
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
@@ -166,4 +166,11 @@ private fun CourseCard(course: CourseSummary, otherLanguage: Boolean, onOpen: ()
             Icon(Icons.AutoMirrored.Outlined.ArrowForward, null, Modifier.padding(start = 8.dp))
         }
     }
+}
+
+/** The string that names the language a course is taught from. */
+fun taughtFrom(language: String) = when (language) {
+    "fr" -> R.string.guided_taught_from_fr
+    "es" -> R.string.guided_taught_from_es
+    else -> R.string.guided_taught_from
 }

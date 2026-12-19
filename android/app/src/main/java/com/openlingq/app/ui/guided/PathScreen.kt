@@ -2,6 +2,7 @@ package com.openlingq.app.ui.guided
 
 import android.app.Application
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -19,6 +20,8 @@ import androidx.compose.material.icons.automirrored.outlined.ArrowBack
 import androidx.compose.material.icons.automirrored.outlined.MenuBook
 import androidx.compose.material.icons.outlined.CheckCircle
 import androidx.compose.material.icons.outlined.EmojiEvents
+import androidx.compose.material.icons.outlined.ExpandLess
+import androidx.compose.material.icons.outlined.ExpandMore
 import androidx.compose.material.icons.outlined.Lock
 import androidx.compose.material.icons.outlined.PlayArrow
 import androidx.compose.material.icons.outlined.Replay
@@ -38,6 +41,9 @@ import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.pulltorefresh.PullToRefreshBox
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -46,6 +52,7 @@ import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
@@ -57,6 +64,7 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import com.openlingq.app.R
 import com.openlingq.app.data.CoursePath
 import com.openlingq.app.data.PathLesson
+import com.openlingq.app.data.PathSection
 import com.openlingq.app.data.PathState
 import com.openlingq.app.data.PathUnit
 import com.openlingq.app.data.StartAttempt
@@ -81,6 +89,9 @@ fun PathScreen(
     val application = LocalContext.current.applicationContext as Application
     val model: PathViewModel = viewModel(key = "path:$slug") { PathViewModel(application, slug) }
     val state by model.state.collectAsStateWithLifecycle()
+    // The level sections folded or unfolded by hand, against their default:
+    // finished levels start folded, so the path opens on what's next.
+    var toggled by remember { mutableStateOf(setOf<String>()) }
     LifecycleResumeEffect(Unit) {
         if (state.path != null) model.refresh()
         onPauseOrDispose { }
@@ -113,17 +124,29 @@ fun PathScreen(
                         if (state.openError != null) {
                             item { Text(state.openError!!, color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodyMedium) }
                         }
-                        items(path.units, key = { it.id }) { unit ->
-                            UnitCard(
-                                unit,
-                                opening = state.opening == unit.id,
-                                onPlay = onPlay,
-                                onReading = {
-                                    val opened = unit.readingLessonId
-                                    if (opened != null) onOpenReading(opened)
-                                    else model.openReading(unit.id) { onOpenReading(it.id) }
-                                },
-                            )
+                        path.sections.forEach { section ->
+                            val open = section.level.isEmpty() || section.finished == (section.level in toggled)
+                            if (section.level.isNotEmpty()) {
+                                item(key = "level-${section.level}-${section.units.first().id}") {
+                                    LevelHeader(section, open) {
+                                        toggled = if (section.level in toggled) toggled - section.level else toggled + section.level
+                                    }
+                                }
+                            }
+                            if (open) {
+                                items(section.units, key = { it.id }) { unit ->
+                                    UnitCard(
+                                        unit,
+                                        opening = state.opening == unit.id,
+                                        onPlay = onPlay,
+                                        onReading = {
+                                            val opened = unit.readingLessonId
+                                            if (opened != null) onOpenReading(opened)
+                                            else model.openReading(unit.id) { onOpenReading(it.id) }
+                                        },
+                                    )
+                                }
+                            }
                         }
                         item(key = "stats") { StudyStatsCard(path.stats) }
                     }
@@ -158,6 +181,35 @@ private fun CourseHeader(path: CoursePath) {
 }
 
 @Composable
+private fun LevelHeader(section: PathSection, open: Boolean, onToggle: () -> Unit) {
+    val progress = stringResource(R.string.guided_progress, section.done, section.lessons.size)
+    val action = stringResource(if (open) R.string.guided_level_hide else R.string.guided_level_show)
+    Column(
+        Modifier
+            .fillMaxWidth()
+            .clickable(onClickLabel = action, role = Role.Button, onClick = onToggle)
+            .semantics(mergeDescendants = true) { heading() }
+            .padding(top = 8.dp),
+        verticalArrangement = Arrangement.spacedBy(6.dp),
+    ) {
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Badge(section.level, null)
+            Text(section.title, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
+            Icon(if (open) Icons.Outlined.ExpandLess else Icons.Outlined.ExpandMore, null)
+        }
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+            LinearProgressIndicator(
+                progress = { if (section.lessons.isEmpty()) 0f else section.done.toFloat() / section.lessons.size },
+                modifier = Modifier.weight(1f).clearAndSetSemantics { },
+                trackColor = trackColor(),
+            )
+            if (section.finished) Badge(stringResource(R.string.guided_level_done), Icons.Outlined.CheckCircle)
+            Text(progress, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+    }
+}
+
+@Composable
 private fun UnitCard(unit: PathUnit, opening: Boolean, onPlay: (StartAttempt) -> Unit, onReading: () -> Unit) {
     val percent = NumberFormat.getPercentInstance(appLocale()).format(0.8)
     SectionCard(null) {
@@ -173,7 +225,7 @@ private fun UnitCard(unit: PathUnit, opening: Boolean, onPlay: (StartAttempt) ->
             if (unit.completed) {
                 Badge(stringResource(R.string.guided_state_completed), Icons.Outlined.CheckCircle)
             }
-            if (unit.cefr.isNotBlank()) Badge(unit.cefr, null)
+            if (unit.cefr.isNotBlank() && unit.cefr != unit.level) Badge(unit.cefr, null)
         }
         if (unit.description.isNotBlank()) {
             Text(unit.description, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)

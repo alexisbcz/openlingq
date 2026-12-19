@@ -97,6 +97,10 @@ data class PathUnit(
     val title: String,
     val description: String = "",
     val cefr: String = "",
+    /** The section of the path the unit is in: its level, or the first of a range (A1 for A1–A2). */
+    val level: String = "",
+    /** The section's name in the interface language (Beginner, or the course's own). */
+    val levelTitle: String = "",
     val state: PathState = PathState.Locked,
     val wordsCount: Int = 0,
     val lessons: List<PathLesson> = emptyList(),
@@ -117,6 +121,29 @@ data class CoursePath(
 ) {
     val lessons get() = units.flatMap { it.lessons }
     val done get() = lessons.count { it.state == PathState.Completed }
+    /** The units grouped into the path's level sections, in order. */
+    val sections get() = pathSections(units)
+}
+
+/** Consecutive units of a path at the same level, shown under one header. */
+data class PathSection(val level: String, val title: String, val units: List<PathUnit>) {
+    val lessons get() = units.flatMap { it.lessons }
+    val done get() = lessons.count { it.state == PathState.Completed }
+    /** Every lesson done: the section starts folded. */
+    val finished get() = lessons.isNotEmpty() && done == lessons.size
+}
+
+fun pathSections(units: List<PathUnit>): List<PathSection> {
+    val sections = mutableListOf<PathSection>()
+    for (unit in units) {
+        val last = sections.lastOrNull()
+        if (last != null && last.level == unit.level) {
+            sections[sections.lastIndex] = last.copy(units = last.units + unit)
+        } else {
+            sections += PathSection(unit.level, unit.levelTitle, listOf(unit))
+        }
+    }
+    return sections
 }
 
 /** A word of an exercise with its meaning; [new] marks the words this lesson teaches. */

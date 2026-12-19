@@ -56,6 +56,10 @@ class GuidedJsonTest {
         assertTrue(first.lessons.any { it.state == PathState.Locked })
         assertEquals(path.next?.id, first.lessons.first { it.state == PathState.Available }.id)
         assertTrue(first.readingTitle.isNotBlank())
+        assertEquals("A1", first.level)
+        assertEquals("Beginner", first.levelTitle)
+        assertEquals(listOf("A1"), path.sections.map { it.level })
+        assertEquals(path.units.size, path.sections.single().units.size)
     }
 
     @Test
