@@ -82,9 +82,9 @@ words:
     - { text: 'леті́ти', gloss: 'to fly (one trip)' }
     - { text: 'леті́ла', gloss: 'flew; was flying (a woman)', lemma: 'леті́ти' }
     # Lesson memories
-    - { text: 'па́мʼятати', gloss: 'to remember' }
-    - { text: 'па́мʼятаю', gloss: 'I remember', lemma: 'па́мʼятати' }
-    - { text: 'па́мʼятаєш', gloss: 'you remember (to a friend)', lemma: 'па́мʼятати' }
+    - { text: 'памʼята́ти', gloss: 'to remember' }
+    - { text: 'памʼята́ю', gloss: 'I remember', lemma: 'памʼята́ти' }
+    - { text: 'памʼята́єш', gloss: 'you remember (to a friend)', lemma: 'памʼята́ти' }
     - { text: 'дити́нство', gloss: 'childhood' }
     - { text: 'дити́нстві', gloss: 'childhood (after в: в дити́нстві, as a child)', lemma: 'дити́нство' }
     - { text: 'жила́', gloss: 'lived (a woman)', lemma: 'жи́ти' }
@@ -605,14 +605,14 @@ lessons:
     - id: memories
       title: 'When I was little'
       tip: >-
-          Па́мʼятати is "to remember" and takes the accusative: Я па́мʼятаю цей день. "As a child" is в дити́нстві, or
+          Памʼята́ти is "to remember" and takes the accusative: Я памʼята́ю цей день. "As a child" is в дити́нстві, or
           коли́ я був мале́нький (була́ мале́нька). Коли́сь with the past is "once", "there used to be": Коли́сь тут
           була́ рі́чка. Свій is "my", "your" or "his own" when it belongs to the subject: Розкажи́ про своє́ дити́нство.
       words:
           [
-              'па́мʼятати',
-              'па́мʼятаю',
-              'па́мʼятаєш',
+              'памʼята́ти',
+              'памʼята́ю',
+              'памʼята́єш',
               'дити́нство',
               'дити́нстві',
               'жила́',
@@ -657,7 +657,7 @@ lessons:
       exercises:
           - id: memories-01
             type: choose
-            prompt: 'Я па́мʼятаю цей день.'
+            prompt: 'Я памʼята́ю цей день.'
             choices: ["I'll see you this day.", "I'm telling you about this day.", 'I remember this day.']
             answer: 'I remember this day.'
 
@@ -672,13 +672,13 @@ lessons:
             type: gap
             text: 'Ти ___, як ми ходи́ли в парк?'
             translation: 'Do you remember how we used to go to the park?'
-            choices: ['па́мʼятаєш', 'па́мʼятаю']
-            answers: ['па́мʼятаєш']
+            choices: ['памʼята́єш', 'памʼята́ю']
+            answers: ['памʼята́єш']
 
           - id: memories-04
             type: match
             pairs:
-                - ['па́мʼятати', 'to remember']
+                - ['памʼята́ти', 'to remember']
                 - ['дити́нство', 'childhood']
                 - ['рі́чка', 'river']
                 - ['щоро́ку', 'every year']
@@ -718,7 +718,7 @@ lessons:
             type: translate
             from: en
             prompt: "I don't remember."
-            answers: ['[Я |]не па́мʼятаю.']
+            answers: ['[Я |]не памʼята́ю.']
 
           - id: memories-10
             type: translate
@@ -757,7 +757,7 @@ reading:
         За цей мі́сяць я ба́чила ду́же бага́то. Я ходи́ла в музе́ї, гуля́ла в па́рках і ба́чила Дніпро́ вдень і вночі́. Я впе́рше спро́бувала са́ло і борщ з пампу́шками. Борщ я ї́ла і ра́ніше, в Ло́ндоні, а са́ло — ні. Тепе́р я ду́же люблю́ са́ло!
         Мину́лого ти́жня ми з Оле́ною і Тара́сом ї́здили до Льво́ва. Там живе́ моя́ по́друга Окса́на. Ра́ніше я ма́йже нічо́го не зна́ла про Львів, а тепе́р це моє́ улю́блене мі́сто! Ми ці́лий день гуля́ли в це́нтрі, а вве́чері ї́ли варе́ники в мале́нькому кафе́. Була́ о́сінь, і мі́сто було́ ду́же га́рне.
         Тут я щодня́ розмовля́ю украї́нською: у кафе́, у магази́ні, на ри́нку. Лю́ди мене́ вже розумі́ють!
-        Я па́мʼятаю, як у дити́нстві ма́ма розповіда́ла мені́ про Украї́ну. Її́ бабу́ся була́ з Полта́ви. Тоді́ я ще не зна́ла, що коли́сь бу́ду жи́ти в Ки́єві.
+        Я памʼята́ю, як у дити́нстві ма́ма розповіда́ла мені́ про Украї́ну. Її́ бабу́ся була́ з Полта́ви. Тоді́ я ще не зна́ла, що коли́сь бу́ду жи́ти в Ки́єві.
         А ви коли́сь були́ в Украї́ні?
 
 test:
@@ -809,9 +809,9 @@ test:
       type: build
       from: en
       prompt: 'I remember this day.'
-      answer: 'Я па́мʼятаю цей день.'
-      answers: ['Цей день я па́мʼятаю.']
-      distractors: ['па́мʼятаєш', 'цю']
+      answer: 'Я памʼята́ю цей день.'
+      answers: ['Цей день я памʼята́ю.']
+      distractors: ['памʼята́єш', 'цю']
 
     - id: experiences-test-08
       type: choose

@@ -76,8 +76,8 @@ words:
     # Lesson advice
     - { text: 'ра́дити', gloss: 'to advise' }
     - { text: 'ра́джу', gloss: 'I advise; I recommend', lemma: 'ра́дити' }
-    - { text: 'по́рада', gloss: 'advice; a piece of advice' }
-    - { text: 'по́раду', gloss: 'advice (as the object)', lemma: 'по́рада' }
+    - { text: 'пора́да', gloss: 'advice; a piece of advice' }
+    - { text: 'пора́ду', gloss: 'advice (as the object)', lemma: 'пора́да' }
     - { text: 'ва́рто', gloss: "it's worth; you should" }
     - { text: 'купу́й', gloss: "buy (to a friend; не купу́й, don't buy)", lemma: 'купува́ти' }
     - { text: 'забу́дь', gloss: "forget (to a friend; не забу́дь, don't forget)", lemma: 'забу́ти' }
@@ -101,9 +101,9 @@ words:
     - { text: 'дода́й', gloss: 'add (to a friend)', lemma: 'дода́ти' }
     - { text: 'зварі́ть', gloss: 'boil; cook (formal; to the end)', lemma: 'звари́ти' }
     - { text: 'звари́ти', gloss: 'to boil; to cook (to the end)' }
-    - { text: 'ва́рити', gloss: 'to boil; to cook (in water)' }
-    - { text: 'варі́ть', gloss: 'boil; cook (formal)', lemma: 'ва́рити' }
-    - { text: 'ва́рить', gloss: 'boils; cooks', lemma: 'ва́рити' }
+    - { text: 'вари́ти', gloss: 'to boil; to cook (in water)' }
+    - { text: 'варі́ть', gloss: 'boil; cook (formal)', lemma: 'вари́ти' }
+    - { text: 'ва́рить', gloss: 'boils; cooks', lemma: 'вари́ти' }
     - { text: 'посолі́ть', gloss: 'add salt (formal)', lemma: 'посоли́ти' }
     - { text: 'посоли́ти', gloss: 'to salt; to add salt' }
     - { text: 'поми́йте', gloss: 'wash (formal)', lemma: 'поми́ти' }
@@ -155,7 +155,7 @@ words:
     - { text: 'сковорі́дка', gloss: 'frying pan' }
     - { text: 'сковорі́дці', gloss: 'frying pan (after на)', lemma: 'сковорі́дка' }
     - { text: 'сковорі́дки', gloss: 'frying pan (genitive)', lemma: 'сковорі́дка' }
-    - { text: 'напри́кінці', gloss: 'at the end' }
+    - { text: 'наприкінці́', gloss: 'at the end' }
     - { text: 'прихо́дь', gloss: 'come (to a friend)', lemma: 'прихо́дити' }
     - { text: 'залиши́ти', gloss: 'to leave (behind); to let stand' }
     - { text: 'зро́зуміло', gloss: 'clear; understood' }
@@ -541,8 +541,8 @@ lessons:
           [
               'ра́дити',
               'ра́джу',
-              'по́рада',
-              'по́раду',
+              'пора́да',
+              'пора́ду',
               'ва́рто',
               'купу́й',
               'забу́дь',
@@ -582,7 +582,7 @@ lessons:
           - id: advice-04
             type: match
             pairs:
-                - ['по́рада', 'advice']
+                - ['пора́да', 'advice']
                 - ['ва́рто', "it's worth"]
                 - ['парасо́лька', 'umbrella']
                 - ['светр', 'sweater']
@@ -609,9 +609,9 @@ lessons:
           - id: advice-07
             type: listen
             mode: pick
-            text: 'Яка́ твоя́ по́рада?'
+            text: 'Яка́ твоя́ пора́да?'
             translation: "What's your advice?"
-            choices: ['Яка́ твоя́ по́рада?', 'Яка́ ва́ша по́рада?', 'Яка́ твоя́ іде́я?']
+            choices: ['Яка́ твоя́ пора́да?', 'Яка́ ва́ша пора́да?', 'Яка́ твоя́ іде́я?']
 
           - id: advice-08
             type: build
@@ -629,7 +629,7 @@ lessons:
           - id: advice-10
             type: translate
             from: uk
-            prompt: 'Дай мені́ по́раду, будь ла́ска.'
+            prompt: 'Дай мені́ пора́ду, будь ла́ска.'
             answers:
                 [
                     'Give me [some|a piece of] advice, please.',
@@ -666,7 +666,7 @@ lessons:
               'дода́й',
               'зварі́ть',
               'звари́ти',
-              'ва́рити',
+              'вари́ти',
               'варі́ть',
               'ва́рить',
               'посолі́ть',
@@ -720,7 +720,7 @@ lessons:
               'сковорі́дка',
               'сковорі́дці',
               'сковорі́дки',
-              'напри́кінці',
+              'наприкінці́',
               'прихо́дь',
               'залиши́ти',
               'зро́зуміло',
@@ -743,7 +743,7 @@ lessons:
             type: gap
             text: '___ карто́плю два́дцять хвили́н.'
             translation: 'Boil the potatoes for twenty minutes.'
-            choices: ['Ва́рити', 'Варі́ть', 'Ва́рить']
+            choices: ['Вари́ти', 'Варі́ть', 'Ва́рить']
             answers: ['Варі́ть']
 
           - id: recipe-04
@@ -777,7 +777,7 @@ lessons:
             mode: pick
             text: 'Борщ подава́йте зі смета́ною.'
             translation: 'Serve the borscht with sour cream.'
-            choices: ['Борщ подава́йте з хлі́бом.', 'Борщ ва́ріть зі смета́ною.', 'Борщ подава́йте зі смета́ною.']
+            choices: ['Борщ подава́йте з хлі́бом.', 'Борщ варі́ть зі смета́ною.', 'Борщ подава́йте зі смета́ною.']
 
           - id: recipe-08
             type: build
@@ -830,7 +830,7 @@ reading:
         Що потрі́бно: пів кілогра́ма мʼя́са, два буряки́, одна́ вели́ка мо́рква, одна́ цибу́лина, три карто́плини, тро́хи капу́сти, часни́к, сіль і смета́на.
         Спо́чатку поми́йте і почи́стьте о́вочі. Покладі́ть мʼя́со в кастру́лю, нали́йте во́ду і варі́ть годи́ну.
         Тим ча́сом нарі́жте буря́к, мо́ркву і цибу́лю і посма́жте їх на сковорі́дці. По́тім дода́йте в кастру́лю карто́плю і капу́сту.
-        Че́рез пʼятна́дцять хвили́н дода́йте о́вочі зі сковорі́дки, посолі́ть і варі́ть ще де́сять хвили́н. Напри́кінці дода́йте часни́к.
+        Че́рез пʼятна́дцять хвили́н дода́йте о́вочі зі сковорі́дки, посолі́ть і варі́ть ще де́сять хвили́н. Наприкінці́ дода́йте часни́к.
         Не поспіша́йте! Пі́сля цьо́го борщ тре́ба залиши́ти на пів годи́ни. Подава́йте зі смета́ною і пампу́шками. Смачно́го!
         Е́ммо, не хвилю́йся: це не так ва́жко, як здає́ться. Якщо́ щось не зро́зуміло, зателефону́й мені́! А ще кра́ще — прихо́дь у субо́ту, і зробі́мо борщ ра́зом.
         Оле́на
