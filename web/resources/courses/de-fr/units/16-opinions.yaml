@@ -1,0 +1,696 @@
+id: opinions
+title: Mieux, le meilleur et mon avis
+description: Comparer des personnes, des lieux et des choses, dire ce qui est le meilleur, donner son avis, être d’accord ou non, et peser le pour et le contre.
+cefr: B1
+words:
+    - { text: größer, gloss: plus grand, lemma: groß }
+    - { text: älter, gloss: plus vieux; plus âgé, lemma: alt }
+    - { text: jünger, gloss: plus jeune, lemma: jung }
+    - { text: schneller, gloss: plus rapide; plus vite, lemma: schnell }
+    - { text: billiger, gloss: moins cher, lemma: billig }
+    - { text: teurer, gloss: plus cher, lemma: teuer }
+    - { text: schöner, gloss: plus beau, lemma: schön }
+    - { text: wärmer, gloss: plus chaud, lemma: warm }
+    - { text: kälter, gloss: plus froid, lemma: kalt }
+    - { text: länger, gloss: plus long; plus longtemps, lemma: lang }
+    - { text: kürzer, gloss: plus court, lemma: kurz }
+    - { text: mehr, gloss: plus }
+    - { text: weniger, gloss: moins }
+    - { text: hoch, gloss: haut; élevé }
+    - { text: höher, gloss: plus haut, lemma: hoch }
+    - { text: diese, gloss: 'cette; ces (avec un mot en die, et au pluriel)', lemma: dieser }
+    - { text: dieser, gloss: 'ce, cet (avec un mot en der)' }
+    - { text: dieses, gloss: 'ce, cet (avec un mot en das)', lemma: dieser }
+    - { text: diesen, gloss: 'ce, cet (mot en der à l’accusatif)', lemma: dieser }
+    - { text: besten, gloss: 'meilleur (am besten : le mieux; avec une terminaison)', lemma: gut }
+    - { text: beste, gloss: 'meilleur, meilleure (avec une terminaison)', lemma: gut }
+    - { text: bester, gloss: meilleur (avec une terminaison), lemma: gut }
+    - { text: größte, gloss: 'le plus grand, la plus grande (avec une terminaison)', lemma: groß }
+    - { text: schönste, gloss: 'le plus beau, la plus belle (avec une terminaison)', lemma: schön }
+    - { text: schönsten, gloss: le plus beau (am schönsten; avec une terminaison), lemma: schön }
+    - { text: meisten, gloss: 'le plus (am meisten : le plus; die meisten : la plupart)', lemma: viel }
+    - { text: höchste, gloss: 'le plus haut, la plus haute (avec une terminaison)', lemma: hoch }
+    - { text: billigste, gloss: le moins cher (avec une terminaison), lemma: billig }
+    - { text: billigsten, gloss: le moins cher (am billigsten; avec une terminaison), lemma: billig }
+    - { text: Welt, gloss: 'die Welt : le monde' }
+    - { text: genauso, gloss: tout aussi; exactement pareil }
+    - { text: gleich, gloss: même; pareil; tout de suite }
+    - { text: gleiche, gloss: même (avec une terminaison), lemma: gleich }
+    - { text: anders, gloss: autrement; différent }
+    - { text: Unterschied, gloss: 'der Unterschied : la différence' }
+    - { text: Meinung, gloss: 'die Meinung : l’avis; l’opinion' }
+    - { text: meiner Meinung nach, gloss: à mon avis }
+    - { text: recht, gloss: 'raison (recht haben : avoir raison)' }
+    - { text: stimmen, gloss: être juste; être vrai }
+    - { text: stimmt, gloss: c’est vrai; c’est juste, lemma: stimmen }
+    - { text: einverstanden, gloss: 'd’accord (einverstanden sein : être d’accord)' }
+    - { text: Idee, gloss: 'die Idee : l’idée' }
+    - { text: Frage, gloss: 'die Frage : la question', case_sensitive: true }
+    - { text: Antwort, gloss: 'die Antwort : la réponse' }
+    - { text: wichtig, gloss: important }
+    - { text: wichtige, gloss: 'important, importante (avec une terminaison)', lemma: wichtig }
+    - { text: wichtigsten, gloss: le plus important (am wichtigsten; avec une terminaison), lemma: wichtig }
+    - { text: richtig, gloss: juste; correct; bien }
+    - { text: richtige, gloss: 'bon, bonne; correct (avec une terminaison)', lemma: richtig }
+    - { text: falsch, gloss: faux }
+    - { text: meinst, gloss: (du) veux dire; penses }
+    - { text: denkst, gloss: (du) penses, lemma: denken }
+    - { text: denkt, gloss: '(er, sie, es) pense; (ihr) pensez', lemma: denken }
+    - { text: glaubst, gloss: (du) crois, lemma: glauben }
+    - { text: Vorteil, gloss: 'der Vorteil : l’avantage' }
+    - { text: Nachteil, gloss: 'der Nachteil : l’inconvénient' }
+    - { text: einerseits, gloss: d’un côté; d’une part }
+    - { text: andererseits, gloss: de l’autre côté; d’autre part }
+    - { text: Natur, gloss: 'die Natur : la nature' }
+    - { text: Luft, gloss: 'die Luft : l’air' }
+    - { text: Verkehr, gloss: 'der Verkehr : la circulation' }
+    - { text: Lärm, gloss: 'der Lärm : le bruit' }
+    - { text: sauber, gloss: propre }
+    - { text: sauberer, gloss: plus propre; plus pur, lemma: sauber }
+    - { text: schmutzig, gloss: sale }
+    - { text: praktisch, gloss: pratique }
+    - { text: gefährlich, gloss: dangereux }
+    - { text: schwierig, gloss: difficile }
+    - { text: ruhiger, gloss: plus calme, lemma: ruhig }
+    - { text: gesünder, gloss: plus sain, lemma: gesund }
+    - { text: interessanter, gloss: plus intéressant, lemma: interessant }
+    - { text: lauter, gloss: plus bruyant; plus fort, lemma: laut }
+    - { text: weiter, gloss: 'plus loin; encore (weiter weg : plus loin)' }
+    - { text: weg, gloss: loin; parti }
+    - { text: Kilometer, gloss: 'der Kilometer : le kilomètre' }
+    - { text: entfernt, gloss: 'éloigné (zehn Kilometer entfernt : à dix kilomètres)' }
+    - { text: Kinos, gloss: cinémas, lemma: Kino }
+    - { text: Museen, gloss: musées, lemma: Museum }
+    - { text: Restaurants, gloss: restaurants, lemma: Restaurant }
+    - { text: Wohnungen, gloss: appartements, lemma: Wohnung }
+    - { text: jedem, gloss: chaque (au datif), lemma: jeden }
+    - { text: ausgehen, gloss: sortir }
+    - { text: glücklich, gloss: heureux }
+    - { text: hilft, gloss: '(er, sie, es) aide', lemma: helfen }
+lessons:
+    - id: bigger
+      title: Plus grand, meilleur
+      tip: 'Là où le français met « plus » devant l’adjectif, l’allemand ajoute -er à la fin, et « que » se dit als : Berlin ist größer als Köln, « Berlin est plus grand que Cologne ». Beaucoup d’adjectifs courts prennent un Umlaut : alt, älter ; groß, größer ; jung, jünger ; warm, wärmer. Quelques-uns sont irréguliers, comme « bon, meilleur » : gut, besser ; viel, mehr ; gern, lieber ; hoch, höher ; teuer perd un e : teurer. « Moins cher » se dit simplement billiger, « plus bon marché ».'
+      words:
+          [
+              größer,
+              älter,
+              jünger,
+              schneller,
+              billiger,
+              teurer,
+              schöner,
+              wärmer,
+              kälter,
+              länger,
+              kürzer,
+              mehr,
+              weniger,
+              hoch,
+              höher,
+              diese,
+              dieser,
+              dieses,
+              diesen,
+          ]
+      exercises:
+          - id: bigger-01
+            type: choose
+            prompt: Berlin ist größer als München.
+            choices:
+                [
+                    Berlin est plus grand que Munich.,
+                    Berlin est aussi grand que Munich.,
+                    Berlin est plus petit que Munich.,
+                ]
+            answer: Berlin est plus grand que Munich.
+          - id: bigger-02
+            type: gap
+            text: Mein Bruder ist zwei Jahre ___ als ich.
+            translation: Mon frère a deux ans de plus que moi.
+            choices: [älter, jünger, alt]
+            answers: [älter]
+          - id: bigger-03
+            type: match
+            pairs:
+                - [größer, plus grand]
+                - [schneller, plus rapide]
+                - [billiger, moins cher]
+                - [mehr, plus]
+                - [weniger, moins]
+          - id: bigger-04
+            type: translate
+            from: fr
+            prompt: Le train est plus rapide que le bus.
+            answers: [Der Zug ist schneller als der Bus.]
+          - id: bigger-05
+            type: translate
+            from: de
+            prompt: Im Sommer sind die Tage länger.
+            answers:
+                [
+                    'En été, les jours sont plus longs.',
+                    Les jours sont plus longs en été.,
+                    'L’été, les jours sont plus longs.',
+                ]
+          - id: bigger-06
+            type: build
+            from: fr
+            prompt: Cette veste est moins chère.
+            answer: Diese Jacke ist billiger.
+            distractors: [billig, dieser]
+          - {
+                id: bigger-07,
+                type: listen,
+                mode: type,
+                text: Heute ist es kälter als gestern.,
+                translation: 'Aujourd’hui, il fait plus froid qu’hier.',
+            }
+          - id: bigger-08
+            type: gap
+            text: Ich trinke ___ Kaffee als Tee.
+            translation: Je bois plus de café que de thé.
+            answers: [mehr]
+          - id: bigger-09
+            type: choose
+            from: fr
+            prompt: Mon appartement est plus petit que le tien.
+            choices:
+                [
+                    Meine Wohnung ist kleiner als deine.,
+                    Meine Wohnung ist kleiner wie deine.,
+                    Meine Wohnung ist kleiner dann deine.,
+                ]
+            answer: Meine Wohnung ist kleiner als deine.
+          - id: bigger-10
+            type: translate
+            from: fr
+            prompt: Je préfère le thé au café.
+            answers: [Ich trinke lieber Tee als Kaffee., Ich mag Tee lieber als Kaffee., Ich mag lieber Tee als Kaffee.]
+          - id: bigger-11
+            type: translate
+            from: de
+            prompt: Das Leben in der Stadt ist teurer.
+            answers:
+                [La vie en ville est plus chère., La vie est plus chère en ville., 'En ville, la vie est plus chère.']
+          - id: bigger-12
+            type: gap
+            text: Der Film war ___ als das Buch.
+            translation: Le film était meilleur que le livre.
+            choices: [besser, gut, mehr]
+            answers: [besser]
+          - {
+                id: bigger-13,
+                type: speak,
+                text: 'Ich bin älter als meine Schwester, aber sie ist größer.',
+                translation: 'Je suis plus âgé que ma sœur, mais elle est plus grande.',
+            }
+    - id: best
+      title: Le meilleur
+      tip: 'Le superlatif ajoute -st : am schnellsten, « le plus vite ». Après le verbe, il s’emploie avec am : Der Zug ist am schnellsten, « c’est le train qui est le plus rapide ». Devant un nom, il prend l’article et une terminaison, comme un adjectif : der schnellste Zug, die schönste Stadt. Gut donne am besten, der beste ; viel donne am meisten ; gern donne am liebsten : Was machst du am liebsten?, « qu’est-ce que tu préfères faire ? ».'
+      words: [besten, beste, bester, größte, schönste, schönsten, meisten, höchste, billigste, billigsten, Welt]
+      exercises:
+          - id: best-01
+            type: choose
+            prompt: Das ist der höchste Berg in Deutschland.
+            choices:
+                [
+                    C’est la plus haute montagne d’Allemagne.,
+                    C’est une haute montagne en Allemagne.,
+                    C’est la plus haute montagne d’Autriche.,
+                ]
+            answer: C’est la plus haute montagne d’Allemagne.
+          - id: best-02
+            type: gap
+            text: Im Sommer ist das Wetter am ___.
+            translation: C’est en été qu’il fait le plus beau.
+            choices: [besten, beste, besser]
+            answers: [besten]
+          - id: best-03
+            type: match
+            pairs:
+                - [am besten, le mieux]
+                - [am meisten, le plus]
+                - [der größte, le plus grand]
+                - [die schönste, la plus belle]
+                - [der höchste, le plus haut]
+          - id: best-04
+            type: translate
+            from: fr
+            prompt: Qui est ton meilleur ami ?
+            answers: ['Wer ist dein bester Freund?', 'Wer ist deine beste Freundin?']
+          - id: best-05
+            type: translate
+            from: de
+            prompt: Das ist das beste Restaurant in der Stadt.
+            answers: [C’est le meilleur restaurant de la ville., C’est le meilleur restaurant en ville.]
+          - id: best-06
+            type: build
+            from: fr
+            prompt: Qui travaille le plus ?
+            answer: Wer arbeitet am meisten?
+            distractors: [mehr, viel]
+          - id: best-07
+            type: listen
+            mode: pick
+            text: Welche Stadt findest du am schönsten?
+            translation: Quelle ville trouves-tu la plus belle ?
+            choices:
+                [
+                    'Welche Stadt findest du am schönsten?',
+                    'Welche Stadt findest du schöner?',
+                    'Welche Stadt findest du am besten?',
+                ]
+          - id: best-08
+            type: gap
+            text: Wien ist die ___ Stadt in Österreich.
+            translation: Vienne est la plus grande ville d’Autriche.
+            answers: [größte]
+          - id: best-09
+            type: choose
+            from: fr
+            prompt: l’hôtel le moins cher
+            choices: [das billigste Hotel, das billigsten Hotel, das billiger Hotel]
+            answer: das billigste Hotel
+          - id: best-10
+            type: translate
+            from: fr
+            prompt: Qu’est-ce que tu préfères faire ?
+            answers: ['Was machst du am liebsten?']
+          - id: best-11
+            type: translate
+            from: de
+            prompt: Die meisten Leute fahren mit dem Auto zur Arbeit.
+            answers:
+                [
+                    La plupart des gens vont au travail en voiture.,
+                    La plupart des gens se rendent au travail en voiture.,
+                    La plupart des gens prennent la voiture pour aller au travail.,
+                ]
+          - id: best-12
+            type: gap
+            text: Das ist der ___ Tag in meinem Leben!
+            translation: C’est le plus beau jour de ma vie !
+            choices: [schönste, schönsten, schöner]
+            answers: [schönste]
+          - {
+                id: best-13,
+                type: speak,
+                text: Mein Bruder kocht am besten.,
+                translation: C’est mon frère qui cuisine le mieux.,
+            }
+    - id: as-as
+      title: Tout aussi bien
+      tip: 'Attention, piège pour les francophones : le français dit « que » dans les deux cas, l’allemand non. Pour l’égalité, c’est wie : Anna ist so groß wie Mia, « aussi grande que ». Après un comparatif, c’est als : größer als, « plus grand que ». Genauso … wie, c’est « tout aussi … que », nicht so … wie, « pas aussi … que ». Viel devant un comparatif veut dire « beaucoup », et immer « de plus en plus » : viel besser, immer kälter.'
+      words: [genauso, gleich, gleiche, anders, Unterschied]
+      exercises:
+          - id: as-as-01
+            type: choose
+            prompt: Anna ist so groß wie Mia.
+            choices:
+                [Anna est aussi grande que Mia., Anna est plus grande que Mia., Anna n’est pas aussi grande que Mia.]
+            answer: Anna est aussi grande que Mia.
+          - id: as-as-02
+            type: gap
+            text: Der Bus ist nicht so schnell ___ der Zug.
+            translation: Le bus n’est pas aussi rapide que le train.
+            choices: [wie, als]
+            answers: [wie]
+          - id: as-as-03
+            type: gap
+            text: Der Zug ist schneller ___ der Bus.
+            translation: Le train est plus rapide que le bus.
+            choices: [als, wie]
+            answers: [als]
+          - id: as-as-04
+            type: translate
+            from: fr
+            prompt: Ma sœur est tout aussi grande que moi.
+            answers: [Meine Schwester ist genauso groß wie ich.]
+          - id: as-as-05
+            type: translate
+            from: de
+            prompt: Das ist nicht so teuer, wie ich dachte.
+            answers:
+                [
+                    'Ce n’est pas aussi cher que je [le pensais|pensais|le croyais|croyais].',
+                    'C’est moins cher que je [le pensais|pensais|le croyais|croyais].',
+                    'Ce n’est pas si cher que je [le pensais|pensais|le croyais|croyais].',
+                ]
+          - id: as-as-06
+            type: build
+            from: fr
+            prompt: Nous avons la même voiture.
+            answer: Wir haben das gleiche Auto.
+            distractors: [gleich, den]
+          - {
+                id: as-as-07,
+                type: listen,
+                mode: type,
+                text: Heute ist es viel wärmer als gestern.,
+                translation: 'Aujourd’hui, il fait beaucoup plus chaud qu’hier.',
+            }
+          - id: as-as-08
+            type: match
+            pairs:
+                - [gleich, le même]
+                - [anders, autrement]
+                - [genauso, tout aussi]
+                - [Unterschied, la différence]
+          - id: as-as-09
+            type: gap
+            text: Ich finde das Buch ___ besser als den Film.
+            translation: Je trouve le livre bien meilleur que le film.
+            answers: [viel]
+          - id: as-as-10
+            type: choose
+            from: fr
+            prompt: Il fait de plus en plus froid.
+            choices: [Es wird immer kälter., Es wird immer kalt., Es ist immer kälter.]
+            answer: Es wird immer kälter.
+          - id: as-as-11
+            type: translate
+            from: de
+            prompt: In Wien ist das Leben ganz anders.
+            answers:
+                [
+                    'À Vienne, la vie est [complètement|tout à fait|très] différente.',
+                    'La vie à Vienne est [complètement|tout à fait|très] différente.',
+                    'La vie est [complètement|tout à fait|très] différente à Vienne.',
+                ]
+          - id: as-as-12
+            type: translate
+            from: fr
+            prompt: Quelle est la différence ?
+            answers: ['Was ist der Unterschied?']
+          - {
+                id: as-as-13,
+                type: speak,
+                text: Meine Wohnung ist genauso groß wie deine.,
+                translation: Mon appartement est tout aussi grand que le tien.,
+            }
+    - id: opinion
+      title: À mon avis
+      tip: 'Meiner Meinung nach, « à mon avis », compte comme le premier élément de la phrase, donc le verbe suit tout de suite : Meiner Meinung nach ist das falsch. Ich finde, ich glaube et ich denke peuvent être suivis de dass, ou d’une phrase simple après une virgule : Ich finde, das ist eine gute Idee. Ici, l’allemand ressemble au français : Du hast recht, « tu as raison », avec haben, et Ich bin einverstanden, « je suis d’accord », avec sein.'
+      words:
+          [
+              Meinung,
+              meiner Meinung nach,
+              recht,
+              stimmen,
+              stimmt,
+              einverstanden,
+              Idee,
+              Frage,
+              Antwort,
+              wichtig,
+              wichtige,
+              wichtigsten,
+              richtig,
+              richtige,
+              falsch,
+              meinst,
+              denkst,
+              denkt,
+              glaubst,
+          ]
+      exercises:
+          - id: opinion-01
+            type: choose
+            prompt: Meiner Meinung nach ist das falsch.
+            choices: ['À mon avis, c’est faux.', 'À mon avis, c’est juste.', Je n’ai pas d’avis.]
+            answer: À mon avis, c’est faux.
+          - id: opinion-02
+            type: match
+            pairs:
+                - [richtig, juste]
+                - [falsch, faux]
+                - [wichtig, important]
+                - [einverstanden, d’accord]
+                - [Idee, l’idée]
+          - id: opinion-03
+            type: gap
+            text: Du hast ___.
+            translation: Tu as raison.
+            choices: [recht, richtig]
+            answers: [recht]
+          - id: opinion-04
+            type: translate
+            from: fr
+            prompt: Qu’est-ce que tu en penses ?
+            answers: ['Was [denkst|meinst|glaubst] du?']
+          - id: opinion-05
+            type: translate
+            from: de
+            prompt: Das stimmt nicht.
+            answers:
+                [Ce n’est pas vrai., Ce n’est pas juste., Ce n’est pas exact., C’est faux., 'Ça, ce n’est pas vrai.']
+          - id: opinion-06
+            type: build
+            from: fr
+            prompt: Je trouve que c’est une bonne idée.
+            answer: Ich finde, das ist eine gute Idee.
+            distractors: [guten, ein]
+          - id: opinion-07
+            type: listen
+            mode: pick
+            text: Ich bin nicht einverstanden.
+            translation: Je ne suis pas d’accord.
+            choices: [Ich bin nicht einverstanden., Ich bin einverstanden., Ich bin nicht so sicher.]
+          - id: opinion-08
+            type: gap
+            text: Ich ___, dass du recht hast.
+            translation: Je pense que tu as raison.
+            answers: [glaube, denke, finde]
+          - id: opinion-09
+            type: choose
+            from: fr
+            prompt: À mon avis, c’est trop cher.
+            choices:
+                [
+                    Meiner Meinung nach ist das zu teuer.,
+                    Meiner Meinung nach das ist zu teuer.,
+                    Meine Meinung nach ist das zu teuer.,
+                ]
+            answer: Meiner Meinung nach ist das zu teuer.
+          - id: opinion-10
+            type: translate
+            from: fr
+            prompt: Je ne pense pas que ce soit juste.
+            answers:
+                [
+                    Ich finde das nicht richtig.,
+                    'Ich glaube, das ist nicht richtig.',
+                    'Ich [glaube|denke] nicht, dass das richtig ist.',
+                ]
+          - id: opinion-11
+            type: translate
+            from: de
+            prompt: Für mich ist die Familie am wichtigsten.
+            answers:
+                [
+                    'Pour moi, la famille est ce qu’il y a de plus important.',
+                    'Pour moi, la famille passe avant tout.',
+                    'Pour moi, c’est la famille qui est la plus importante.',
+                    'Pour moi, le plus important, c’est la famille.',
+                    'Pour moi, ce qui compte le plus, c’est la famille.',
+                ]
+          - id: opinion-12
+            type: gap
+            text: Das ist eine ___ Frage.
+            translation: C’est une question importante.
+            choices: [wichtige, wichtig]
+            answers: [wichtige]
+          - {
+                id: opinion-13,
+                type: speak,
+                text: 'Da hast du recht, das ist wirklich wichtig.',
+                translation: 'Là, tu as raison, c’est vraiment important.',
+            }
+    - id: pros-cons
+      title: Le pour et le contre
+      tip: 'Einerseits … andererseits, « d’un côté … de l’autre », pèse deux aspects. Les deux comptent comme le premier élément de la phrase, donc le verbe vient juste après : Einerseits ist die Stadt laut, andererseits ist sie interessant. Ein Vorteil est un avantage, ein Nachteil un inconvénient. Pour une distance, on dit zehn Kilometer entfernt, « à dix kilomètres ».'
+      words:
+          [
+              Vorteil,
+              Nachteil,
+              einerseits,
+              andererseits,
+              Natur,
+              Luft,
+              Verkehr,
+              Lärm,
+              sauber,
+              sauberer,
+              schmutzig,
+              praktisch,
+              gefährlich,
+              schwierig,
+              ruhiger,
+              gesünder,
+              interessanter,
+              lauter,
+              weiter,
+              weg,
+              Kilometer,
+              entfernt,
+              Kinos,
+              Museen,
+              Restaurants,
+              Wohnungen,
+              jedem,
+              ausgehen,
+              glücklich,
+              hilft,
+          ]
+      exercises:
+          - id: pros-cons-01
+            type: choose
+            prompt: Ein Vorteil ist die gute Luft.
+            choices: ['Un avantage, c’est le bon air.', 'Un inconvénient, c’est le bon air.', L’air est meilleur ici.]
+            answer: Un avantage, c’est le bon air.
+          - id: pros-cons-02
+            type: match
+            pairs:
+                - [Vorteil, l’avantage]
+                - [Nachteil, l’inconvénient]
+                - [Verkehr, la circulation]
+                - [Lärm, le bruit]
+                - [Natur, la nature]
+          - id: pros-cons-03
+            type: gap
+            text: ___ ist die Stadt laut, andererseits ist sie sehr interessant.
+            translation: D’un côté, la ville est bruyante, de l’autre, elle est très intéressante.
+            choices: [Einerseits, Andererseits]
+            answers: [Einerseits]
+          - id: pros-cons-04
+            type: translate
+            from: de
+            prompt: Auf dem Land ist die Luft sauberer.
+            answers:
+                [
+                    'À la campagne, l’air est plus pur.',
+                    L’air est plus pur à la campagne.,
+                    'À la campagne, l’air est plus propre.',
+                    L’air est plus propre à la campagne.,
+                ]
+          - id: pros-cons-05
+            type: translate
+            from: fr
+            prompt: Sans voiture, c’est difficile.
+            answers: ['Ohne Auto ist [es|das] [schwer|schwierig].', 'Ohne ein Auto ist [es|das] [schwer|schwierig].']
+          - id: pros-cons-06
+            type: build
+            from: fr
+            prompt: En ville, il y a plus de circulation.
+            answer: In der Stadt gibt es mehr Verkehr.
+            answers: [Es gibt in der Stadt mehr Verkehr.]
+            distractors: [ist, viel]
+          - {
+                id: pros-cons-07,
+                type: listen,
+                mode: type,
+                text: Der Supermarkt ist zehn Kilometer entfernt.,
+                translation: Le supermarché est à dix kilomètres.,
+            }
+          - id: pros-cons-08
+            type: gap
+            text: Die Straße ist sehr ___. Es gibt viel Verkehr.
+            translation: La rue est très dangereuse. Il y a beaucoup de circulation.
+            answers: [gefährlich]
+          - id: pros-cons-09
+            type: choose
+            from: fr
+            prompt: En ville, les appartements sont plus chers.
+            choices:
+                [
+                    In der Stadt sind die Wohnungen teurer.,
+                    In der Stadt sind die Wohnungen billiger.,
+                    Auf dem Land sind die Wohnungen teurer.,
+                ]
+            answer: In der Stadt sind die Wohnungen teurer.
+          - id: pros-cons-10
+            type: translate
+            from: fr
+            prompt: Le plus gros inconvénient, c’est le bruit.
+            answers: [Der größte Nachteil ist der Lärm.]
+          - id: pros-cons-11
+            type: translate
+            from: de
+            prompt: Ein Auto ist praktisch, aber teuer.
+            answers:
+                [
+                    'Une voiture, c’est pratique, mais cher.',
+                    'Une voiture est pratique, mais chère.',
+                    'Une voiture, c’est pratique, mais ça coûte cher.',
+                ]
+          - {
+                id: pros-cons-12,
+                type: speak,
+                text: Auf dem Land ist das Leben ruhiger.,
+                translation: 'À la campagne, la vie est plus calme.',
+            }
+reading:
+    title: Stadt oder Land?
+    text: |
+        Jonas: Ich wohne in Köln, aber meine Freundin möchte aufs Land ziehen. Was ist besser, das Leben in der Stadt oder auf dem Land? Was denkt ihr?
+        Lena: Ich bin in einem Dorf aufgewachsen und wohne jetzt in Salzburg. Meiner Meinung nach ist das Leben auf dem Land ruhiger und gesünder. Die Luft ist sauberer, und es gibt mehr Natur. Andererseits ist alles weiter weg. Bei meinen Eltern ist der nächste Supermarkt zehn Kilometer entfernt, und der Bus fährt nur zweimal am Tag. Ohne Auto ist das schwierig.
+        Felix: Ich finde die Stadt viel interessanter. In Berlin gibt es mehr Kinos, Museen und Restaurants als in jedem Dorf. Man kann abends ausgehen und braucht kein Auto. Natürlich ist es hier lauter, und die Wohnungen sind teurer. Aber für mich ist das am wichtigsten: Ich lerne jeden Tag neue Leute kennen.
+        Sophie: Ich wohne seit zwei Jahren in einem Dorf bei Wien. Einerseits ist das Leben hier billiger als in der Stadt, und meine Kinder können draußen spielen. Andererseits fahre ich jeden Tag eine Stunde zur Arbeit. Das ist der größte Nachteil. Aber wir haben einen großen Garten, und ich bin hier sehr glücklich.
+        Jonas: Danke! Das hilft mir sehr. Ich glaube, es gibt keine richtige Antwort. Vielleicht wohnen wir zuerst ein Jahr auf dem Land und sehen dann weiter.
+test:
+    - id: opinions-test-01
+      type: gap
+      text: Mein Auto ist ___ als dein Auto.
+      translation: Ma voiture est plus vieille que ta voiture.
+      choices: [älter, alt, jünger]
+      answers: [älter]
+    - id: opinions-test-02
+      type: choose
+      prompt: Wer kocht am besten?
+      choices: ['Qui cuisine le mieux ?', 'Qui cuisine mieux ?', 'Qui aime cuisiner ?']
+      answer: Qui cuisine le mieux ?
+    - id: opinions-test-03
+      type: translate
+      from: fr
+      prompt: Le bus n’est pas aussi rapide que le train.
+      answers: [Der Bus ist nicht so schnell wie der Zug.]
+    - id: opinions-test-04
+      type: gap
+      text: Meiner Meinung nach ___ das eine gute Idee.
+      translation: À mon avis, c’est une bonne idée.
+      answers: [ist]
+    - id: opinions-test-05
+      type: translate
+      from: de
+      prompt: Du hast recht.
+      answers: [Tu as raison.]
+    - id: opinions-test-06
+      type: build
+      from: fr
+      prompt: Vienne est plus belle que Berlin.
+      answer: Wien ist schöner als Berlin.
+      distractors: [wie, schön]
+    - {
+          id: opinions-test-07,
+          type: listen,
+          mode: type,
+          text: Das ist der beste Kuchen der Welt.,
+          translation: C’est le meilleur gâteau du monde.,
+      }
+    - id: opinions-test-08
+      type: choose
+      from: fr
+      prompt: Un inconvénient, c’est la circulation.
+      choices: [Ein Nachteil ist der Verkehr., Ein Vorteil ist der Verkehr., Ein Nachteil ist der Lärm.]
+      answer: Ein Nachteil ist der Verkehr.
+    - id: opinions-test-09
+      type: translate
+      from: fr
+      prompt: La vie à la campagne est plus calme.
+      answers: [Das Leben auf dem Land ist ruhiger., Auf dem Land ist das Leben ruhiger.]
+    - id: opinions-test-10
+      type: gap
+      text: Ich bin nicht ___. Das ist falsch.
+      translation: Je ne suis pas d’accord. C’est faux.
+      answers: [einverstanden]
