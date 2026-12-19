@@ -451,8 +451,8 @@ lessons:
           Laut, besides loud, means according to: it gives a source and takes the dative, often
           without an article: laut Polizei, laut Wetterbericht, laut einer Umfrage. Es heißt, it is
           said, passes on what people say: Es heißt, die Mieten steigen weiter. Wie … berichtet, as …
-          reports, opens many news items: Wie die Zeitung berichtet, … Prozent is per cent, with a
-          singular verb: Zehn Prozent ist nicht viel.
+          reports, opens many news items: Wie die Zeitung berichtet, … Prozent is per cent: sechzig
+          Prozent der Menschen.
       words:
           [
               nennen,
@@ -794,8 +794,9 @@ test:
       prompt: According to the police, nobody was hurt.
       answers:
           [
-              'Laut Polizei [wurde|ist] [niemand|keiner] verletzt[ worden|].',
-              '[Niemand|Keiner] [wurde|ist] laut Polizei verletzt[ worden|].',
+              'Laut Polizei wurde [niemand|keiner] verletzt.',
+              'Laut Polizei ist [niemand|keiner] verletzt worden.',
+              '[Niemand|Keiner] [wurde laut Polizei verletzt|ist laut Polizei verletzt worden].',
           ]
 
     - id: reports-test-04
