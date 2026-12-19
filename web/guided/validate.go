@@ -43,8 +43,9 @@ const (
 	MinTest      = 8
 )
 
-// SourceLanguages are the languages courses can be taught from.
-var SourceLanguages = []string{"en"}
+// SourceLanguages are the languages courses can be taught from: the
+// interface languages, so a learner reads the course in their own.
+var SourceLanguages = []string{"en", "fr", "es"}
 
 // Validate checks every course in fsys and returns what is wrong with them.
 // languages lists the codes a course may teach.
@@ -130,13 +131,18 @@ func (v *validator) checkCourse(dir string, languages []string) {
 		v.fail("language", "%q is not a language OpenLingQ supports (support/languages)", c.Language)
 	}
 	if !slices.Contains(SourceLanguages, c.From) {
-		v.fail("from", "courses are taught from %s for now, not %q", strings.Join(SourceLanguages, ", "), c.From)
+		v.fail("from", "courses are taught from %s, not %q", strings.Join(SourceLanguages, ", "), c.From)
 	}
 	if c.Language == c.From {
 		v.fail("from", "a course can't teach %s from %s", c.Language, c.From)
+	} else if want := c.Language + "-" + c.From; c.ID != want && c.Language != "" && c.From != "" {
+		v.warn("id", "a course of %s taught from %s is called %s: name the course and its folder so", c.Language, c.From, want)
 	}
 	v.required("title", c.Title)
 	v.required("description", c.Description)
+	v.sourceTitle("title", c.Title)
+	v.sourceText("description", c.Description)
+	v.checkCourseLevels()
 	if len(c.UnitFiles) == 0 {
 		v.fail("units", "the course has no units")
 	}
@@ -212,7 +218,7 @@ func (v *validator) collectWords(unit Unit) {
 			continue
 		}
 		if strings.TrimSpace(word.Gloss) == "" {
-			v.fail(where, "%q has no gloss: give its meaning in %s", word.Text, v.course.From)
+			v.fail(where, "%q has no gloss: give its meaning in %s", word.Text, localeName(v.course.From))
 		}
 		if word.Number != nil && *word.Number < 0 {
 			v.fail(where+".number", "a number word stands for a number of 0 or more")
@@ -306,6 +312,8 @@ func (v *validator) checkUnit(unit Unit) {
 	v.id("id", unit.ID)
 	v.required("title", unit.Title)
 	v.required("description", unit.Description)
+	v.sourceTitle("title", unit.Title)
+	v.sourceText("description", unit.Description)
 	if len(unit.Lessons) == 0 {
 		v.fail("lessons", "the unit has no lessons")
 	}
@@ -348,6 +356,8 @@ func (v *validator) checkUnit(unit Unit) {
 func (v *validator) checkLesson(unit Unit, lesson Lesson, where string) {
 	v.id(where+".id", lesson.ID)
 	v.required(where+".title", lesson.Title)
+	v.sourceTitle(where+".title", lesson.Title)
+	v.sourceText(where+".tip", lesson.Tip)
 
 	for _, text := range lesson.Words {
 		id := v.entryID(text)
@@ -510,6 +520,7 @@ func (v *validator) checkExercise(e Exercise, where string) {
 
 	v.unused(e, where)
 	v.rightAnswerPasses(e, where)
+	v.checkSourceTexts(e, where)
 }
 
 func (v *validator) inTarget(e Exercise) bool {

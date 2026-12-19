@@ -11,7 +11,7 @@ import (
 
 // checkTranslations checks the course's i18n folder: one file per interface
 // language, naming only units and lessons the course has. A missing
-// translation is a warning, since the English text shows instead.
+// translation is a warning, since the text as written shows instead.
 func (v *validator) checkTranslations(fsys fs.FS, dir string) {
 	c := v.course
 	locales := c.TranslatedLocales()
@@ -48,7 +48,17 @@ func (v *validator) checkTranslation(locale string, t Translation) {
 	} else {
 		v.typography("title", locale, t.Title)
 	}
+	v.invertedMarks("title", locale, t.Title)
 	v.translated("description", locale, t.Description)
+	for _, level := range sortedKeys(t.Levels) {
+		if _, ok := c.Levels[level]; !ok {
+			v.fail("levels."+level, "course.yaml gives %s no name of its own to translate", level)
+		}
+	}
+	for _, level := range sortedKeys(c.Levels) {
+		v.translated("levels."+level, locale, t.Levels[level])
+		v.invertedMarks("levels."+level, locale, t.Levels[level])
+	}
 
 	units := map[string]Unit{}
 	lessonUnits := map[string]string{}
@@ -72,6 +82,7 @@ func (v *validator) checkTranslation(locale string, t Translation) {
 			continue
 		}
 		v.translated(where+".title", locale, ut.Title)
+		v.invertedMarks(where+".title", locale, ut.Title)
 		v.translated(where+".description", locale, ut.Description)
 
 		lessons := map[string]Lesson{}
@@ -97,6 +108,7 @@ func (v *validator) checkTranslation(locale string, t Translation) {
 				continue
 			}
 			v.translated(where+".title", locale, lt.Title)
+			v.invertedMarks(where+".title", locale, lt.Title)
 			switch {
 			case lesson.Tip == "" && lt.Tip != "":
 				v.fail(where+".tip", "the lesson has no tip to translate")

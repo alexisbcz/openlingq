@@ -20,6 +20,7 @@ type Translation struct {
 	File        string                     `yaml:"-"`
 	Title       string                     `yaml:"title"`
 	Description string                     `yaml:"description"`
+	Levels      map[string]string          `yaml:"levels"`
 	Units       map[string]UnitTranslation `yaml:"units"`
 }
 
@@ -40,6 +41,8 @@ type Text struct {
 	Title       string `json:"title,omitempty"`
 	Description string `json:"description,omitempty"`
 	Tip         string `json:"tip,omitempty"`
+	// Levels name a course's levels (see Course.Levels).
+	Levels map[string]string `json:"levels,omitempty"`
 }
 
 // Texts holds a course's, unit's or lesson's texts by locale.
@@ -50,22 +53,29 @@ type Texts map[string]Text
 // takes that language's name in locale when its translation gives no title.
 func (c Course) TextIn(locale string) Text {
 	text := Text{Title: c.Title, Description: c.Description}
-	if locale == c.From {
-		return text
+	if locale != c.From {
+		if title, ok := c.LanguageTitle(locale); ok {
+			text.Title = title
+		}
+		t := c.Translations[locale]
+		text = Text{Title: pick(t.Title, text.Title), Description: pick(t.Description, text.Description)}
 	}
-	if title, ok := c.LanguageTitle(locale); ok {
-		text.Title = title
+	for level := range c.Levels {
+		if text.Levels == nil {
+			text.Levels = map[string]string{}
+		}
+		text.Levels[level] = c.LevelIn(level, locale)
 	}
-	t := c.Translations[locale]
 
-	return Text{Title: pick(t.Title, text.Title), Description: pick(t.Description, text.Description)}
+	return text
 }
 
 // LanguageTitle is the name in locale of the language the course teaches,
-// when the course is named after it.
+// when the course is named after it in the language it is taught from
+// (Spanish, or Espagnol for a course taught from French).
 func (c Course) LanguageTitle(locale string) (string, bool) {
 	language, ok := languages.Find(c.Language)
-	if !ok || language.Name != c.Title {
+	if !ok || language.Name != c.Title && language.TitleIn(c.From) != c.Title {
 		return "", false
 	}
 

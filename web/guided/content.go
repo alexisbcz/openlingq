@@ -35,13 +35,17 @@ const GapMarker = "___"
 
 // Course is one course, read from <id>/course.yaml and its units/ folder.
 type Course struct {
-	ID          string   `yaml:"id" json:"id"`
-	Language    string   `yaml:"language" json:"language"`
-	From        string   `yaml:"from" json:"from"`
-	Title       string   `yaml:"title" json:"title"`
-	Description string   `yaml:"description" json:"description"`
-	CEFR        string   `yaml:"cefr" json:"cefr"`
-	Names       []string `yaml:"names" json:"names"`
+	ID          string `yaml:"id" json:"id"`
+	Language    string `yaml:"language" json:"language"`
+	From        string `yaml:"from" json:"from"`
+	Title       string `yaml:"title" json:"title"`
+	Description string `yaml:"description" json:"description"`
+	CEFR        string `yaml:"cefr" json:"cefr"`
+	// Levels name the levels of the course's units in the path's section
+	// headers, where the usual names don't fit: Latin's bands of reading
+	// (B2: Adapted classical texts).
+	Levels map[string]string `yaml:"levels" json:"levels,omitempty"`
+	Names  []string          `yaml:"names" json:"names"`
 	// Letters are single letters the course shows on their own (the
 	// alphabet's), which need no gloss.
 	Letters   []string `yaml:"letters" json:"-"`
@@ -358,10 +362,16 @@ func Expand(pattern string) ([]string, error) {
 	}
 
 	for i, result := range results {
-		results[i] = strings.Join(strings.Fields(result), " ")
+		results[i] = strings.Join(strings.FieldsFunc(result, isPlainSpace), " ")
 	}
 
 	return results, nil
+}
+
+// isPlainSpace is a space an answer may have too many of. A no-break space
+// stays, since French writes one before ? and !.
+func isPlainSpace(r rune) bool {
+	return r == ' ' || r == '\t' || r == '\n' || r == '\r'
 }
 
 func appendAll(prefixes, parts []string) []string {
