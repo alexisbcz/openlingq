@@ -1,0 +1,679 @@
+id: shopping
+title: De compras
+description: Nombrar la ropa y los colores, preguntar cuánto cuestan las cosas, señalar esta y aquella, y comprar algo en una tienda.
+cefr: A1–A2
+
+words:
+    # Lesson clothes
+    - { text: maglietta, gloss: camiseta; remera; playera }
+    - { text: magliette, gloss: camisetas, lemma: maglietta }
+    - { text: camicia, gloss: camisa }
+    - { text: pantaloni, gloss: pantalones }
+    - { text: gonna, gloss: falda; pollera }
+    - { text: vestito, gloss: vestido; traje }
+    - { text: scarpe, gloss: zapatos }
+    - { text: giacca, gloss: chaqueta; chamarra; campera }
+    - { text: cappotto, gloss: abrigo }
+    - { text: maglione, gloss: jersey; suéter; pulóver }
+    - { text: portare, gloss: llevar; llevar puesto; traer }
+    - { text: porto, gloss: llevo; traigo; puerto, lemma: portare }
+    - { text: porti, gloss: llevas; traes (de tú), lemma: portare }
+    - { text: porta, gloss: lleva; usted lleva; puerta, lemma: portare }
+
+    # Lesson colours
+    - { text: colore, gloss: color }
+    - { text: di che colore, gloss: '¿de qué color?' }
+    - { text: rossa, gloss: roja, lemma: rosso }
+    - { text: rossi, gloss: rojos, lemma: rosso }
+    - { text: rosse, gloss: rojas, lemma: rosso }
+    - { text: nero, gloss: negro }
+    - { text: nera, gloss: negra, lemma: nero }
+    - { text: neri, gloss: negros, lemma: nero }
+    - { text: nere, gloss: negras, lemma: nero }
+    - { text: bianca, gloss: blanca, lemma: bianco }
+    - { text: bianche, gloss: blancas, lemma: bianco }
+    - { text: verde, gloss: verde }
+    - { text: verdi, gloss: verdes, lemma: verde }
+    - { text: giallo, gloss: amarillo }
+    - { text: gialla, gloss: amarilla, lemma: giallo }
+    - { text: blu, gloss: azul; azul oscuro (no cambia nunca) }
+    - { text: azzurro, gloss: azul claro; celeste }
+    - { text: grigio, gloss: gris }
+    - { text: grigia, gloss: gris (femenino), lemma: grigio }
+    - { text: rosa, gloss: rosa (no cambia nunca); rosa (la flor) }
+    - { text: cielo, gloss: cielo }
+
+    # Lesson prices
+    - { text: quanto, gloss: cuánto }
+    - { text: quanto costa, gloss: '¿cuánto cuesta?; ¿cuánto vale?' }
+    - { text: costare, gloss: costar; valer }
+    - { text: costa, gloss: cuesta; vale; costa (del mar), lemma: costare }
+    - { text: costano, gloss: cuestan; valen, lemma: costare }
+    - { text: euro, gloss: euro; euros (igual en plural) }
+    - { text: centesimi, gloss: céntimos; centavos }
+    - { text: caro, gloss: caro; querido }
+    - { text: cara, gloss: cara; querida, lemma: caro }
+    - { text: cari, gloss: caros; queridos, lemma: caro }
+    - { text: care, gloss: caras; queridas, lemma: caro }
+    - { text: troppo, gloss: demasiado }
+    - { text: economico, gloss: barato; económico }
+    - { text: economica, gloss: barata; económica, lemma: economico }
+    - { text: economiche, gloss: baratas; económicas, lemma: economico }
+    - { text: belle, gloss: bonitas; preciosas; guapas, lemma: bello }
+
+    # Lesson this-and-that
+    - { text: questi, gloss: estos, lemma: questo }
+    - { text: queste, gloss: estas, lemma: questo }
+    - { text: quello, gloss: 'ese; aquel; eso (y delante de s + consonante o z)' }
+    - { text: quel, gloss: ese; aquel (delante de un masculino), lemma: quello }
+    - { text: quella, gloss: esa; aquella, lemma: quello }
+    - { text: quell', gloss: 'ese; esa; aquel; aquella (delante de vocal)', lemma: quello }
+    - { text: quei, gloss: esos; aquellos (delante de un masculino), lemma: quello }
+    - { text: quegli, gloss: "esos; aquellos (donde el singular lleva lo o l')", lemma: quello }
+    - { text: quelle, gloss: esas; aquellas, lemma: quello }
+    - { text: quale, gloss: cuál; qué }
+    - { text: quali, gloss: cuáles; qué, lemma: quale }
+    - { text: più, gloss: más }
+
+    # Lesson shop
+    - { text: potere, gloss: poder }
+    - { text: posso, gloss: 'puedo; ¿puedo…?', lemma: potere }
+    - { text: puoi, gloss: puedes (de tú), lemma: potere }
+    - { text: può, gloss: puede; usted puede, lemma: potere }
+    - { text: voglio, gloss: quiero, lemma: volere }
+    - { text: vuoi, gloss: quieres (de tú), lemma: volere }
+    - { text: vuole, gloss: quiere; usted quiere, lemma: volere }
+    - { text: provare, gloss: probar; probarse }
+    - { text: taglia, gloss: talla; talle }
+    - { text: media, gloss: mediana (la talla M); media }
+    - { text: va bene, gloss: 'vale; de acuerdo; está bien; queda bien' }
+    - { text: li, gloss: los (pronombre) }
+    - { text: desiderare, gloss: desear }
+    - { text: desidera, gloss: '¿qué desea?; desea', lemma: desiderare }
+    - { text: cercare, gloss: buscar }
+    - { text: cerco, gloss: busco, lemma: cercare }
+    - { text: cerca, gloss: busca; usted busca (no «cerca»), lemma: cercare }
+    - { text: pagare, gloss: pagar }
+    - { text: carta, gloss: tarjeta; papel }
+    - { text: contanti, gloss: efectivo; dinero en efectivo }
+    - { text: commessa, gloss: dependienta; vendedora }
+    - { text: camerino, gloss: probador }
+
+lessons:
+    - id: clothes
+      title: ¿Qué llevas puesto?
+      tip: >-
+          Pantaloni y scarpe van en plural, como «pantalones» y «zapatos»: i
+          pantaloni sono nuovi. Portare es «llevar», puesto o en la mano, y
+          también «traer»: porto una giacca, «llevo una chaqueta». Vestito es un
+          vestido, o el traje de un hombre. Ojo: camicia es una camisa, y la
+          camiseta es maglietta.
+      words:
+          [
+              maglietta,
+              magliette,
+              camicia,
+              pantaloni,
+              gonna,
+              vestito,
+              scarpe,
+              giacca,
+              cappotto,
+              maglione,
+              portare,
+              porto,
+              porti,
+              porta,
+          ]
+      exercises:
+          - {
+                id: clothes-01,
+                type: choose,
+                prompt: una giacca,
+                choices: [una chaqueta, una falda, una camisa],
+                answer: una chaqueta,
+            }
+          - {
+                id: clothes-02,
+                type: match,
+                pairs: [[maglietta, camiseta], [gonna, falda], [scarpe, zapatos], [cappotto, abrigo]],
+            }
+          - {
+                id: clothes-03,
+                type: gap,
+                text: I ___ sono nuovi.,
+                translation: Los pantalones son nuevos.,
+                choices: [pantaloni, camicia, gonna],
+                answers: [pantaloni],
+            }
+          - id: clothes-04
+            type: translate
+            from: it
+            prompt: Oggi porto un maglione e una giacca.
+            answers: ['Hoy llevo [puesto |]un [jersey|suéter|pulóver] y una [chaqueta|chamarra|campera].']
+          - {
+                id: clothes-05,
+                type: build,
+                from: es,
+                prompt: Mi hermana lleva un vestido nuevo.,
+                answer: Mia sorella porta un vestito nuovo.,
+                distractors: [porto, nuova],
+            }
+          - id: clothes-06
+            type: listen
+            mode: pick
+            text: Le scarpe sono sotto il letto.
+            translation: Los zapatos están debajo de la cama.
+            choices: [Le scarpe sono sotto il letto., Le scarpe sono sul letto., La gonna è sotto il letto.]
+          - id: clothes-07
+            type: translate
+            from: es
+            prompt: ¿Llevas abrigo en marzo?
+            answers: ['Porti il cappotto a marzo?', 'Porti un cappotto a marzo?', 'A marzo porti il cappotto?']
+          - {
+                id: clothes-08,
+                type: gap,
+                text: Il signor Esposito ___ sempre una camicia.,
+                translation: El señor Esposito siempre lleva camisa.,
+                answers: [porta],
+            }
+          - {
+                id: clothes-09,
+                type: choose,
+                from: es,
+                prompt: los zapatos,
+                choices: [le scarpe, la scarpe, i scarpe],
+                answer: le scarpe,
+            }
+          - {
+                id: clothes-10,
+                type: translate,
+                from: es,
+                prompt: La camiseta está en el armario.,
+                answers: ["La maglietta è nell'armadio."],
+            }
+          - {
+                id: clothes-11,
+                type: speak,
+                text: Porto i pantaloni e una maglietta.,
+                translation: Llevo pantalones y una camiseta.,
+            }
+
+    - id: colours
+      title: Rojo, negro, blanco
+      tip: >-
+          Casi todos los colores concuerdan como los adjetivos en -o o en -e: una
+          gonna rossa, delle scarpe nere, i pantaloni verdi. Blu y rosa no
+          cambian nunca: una giacca blu, delle magliette rosa. Bianco conserva el
+          sonido k en plural: bianchi, bianche. Di che colore è? es «¿de qué
+          color es?». Y un matiz que el español no hace: azzurro es el azul claro
+          del cielo, y blu el azul oscuro.
+      words:
+          [
+              colore,
+              di che colore,
+              rossa,
+              rossi,
+              rosse,
+              nero,
+              nera,
+              neri,
+              nere,
+              bianca,
+              bianche,
+              verde,
+              verdi,
+              giallo,
+              gialla,
+              blu,
+              azzurro,
+              grigio,
+              grigia,
+              rosa,
+              cielo,
+          ]
+      exercises:
+          - {
+                id: colours-01,
+                type: choose,
+                prompt: una gonna rossa,
+                choices: [una falda roja, una falda rosa, una falda negra],
+                answer: una falda roja,
+            }
+          - { id: colours-02, type: match, pairs: [[nero, negro], [verde, verde], [giallo, amarillo], [grigio, gris]] }
+          - {
+                id: colours-03,
+                type: gap,
+                text: Porto delle scarpe ___.,
+                translation: Llevo zapatos negros.,
+                choices: [nere, neri, nera],
+                answers: [nere],
+            }
+          - {
+                id: colours-04,
+                type: gap,
+                text: Porto due magliette ___.,
+                translation: Llevo dos camisetas rosas.,
+                answers: [rosa],
+            }
+          - id: colours-05
+            type: translate
+            from: it
+            prompt: 'Di che colore è la tua macchina?'
+            answers: ['¿De qué color es tu [coche|carro|auto]?']
+          - {
+                id: colours-06,
+                type: build,
+                from: es,
+                prompt: La camisa es blanca.,
+                answer: La camicia è bianca.,
+                distractors: [bianco, bianche],
+            }
+          - id: colours-07
+            type: listen
+            mode: type
+            text: Il cielo è azzurro.
+            translation: El cielo es azul.
+          - id: colours-08
+            type: translate
+            from: es
+            prompt: Tengo un gato gris y un perro negro.
+            answers: [Ho un gatto grigio e un cane nero.]
+          - id: colours-09
+            type: choose
+            from: es
+            prompt: camisetas rosas
+            choices: [magliette rosa, magliette rosse, maglietta rosa]
+            answer: magliette rosa
+          - {
+                id: colours-10,
+                type: translate,
+                from: es,
+                prompt: Los pantalones son verdes.,
+                answers: [I pantaloni sono verdi.],
+            }
+          - {
+                id: colours-11,
+                type: speak,
+                text: 'Una gonna rossa e una maglietta bianca.',
+                translation: Una falda roja y una camiseta blanca.,
+            }
+
+    - id: prices
+      title: ¿Cuánto cuesta?
+      tip: >-
+          Quanto costa? para una cosa y quanto costano? para varias, como
+          «¿cuánto cuesta?» y «¿cuánto cuestan?». Euro no cambia en plural: un
+          euro, venti euro. Los precios se dicen con e: tre euro e cinquanta.
+          Troppo es «demasiado»: è troppo caro. Y caro es, como en español, «caro»
+          y también «querido».
+      words:
+          [
+              quanto,
+              quanto costa,
+              costare,
+              costa,
+              costano,
+              euro,
+              centesimi,
+              caro,
+              cara,
+              cari,
+              care,
+              troppo,
+              economico,
+              economica,
+              economiche,
+              belle,
+          ]
+      exercises:
+          - {
+                id: prices-01,
+                type: choose,
+                prompt: 'Quanto costa la giacca?',
+                choices: ['¿Cuánto cuesta la chaqueta?', '¿De qué color es la chaqueta?', '¿Dónde está la chaqueta?'],
+                answer: '¿Cuánto cuesta la chaqueta?',
+            }
+          - {
+                id: prices-02,
+                type: match,
+                pairs: [[caro, caro], [economico, barato], [troppo, demasiado], [quanto, cuánto]],
+            }
+          - {
+                id: prices-03,
+                type: gap,
+                text: 'Quanto ___ le scarpe?',
+                translation: '¿Cuánto cuestan los zapatos?',
+                choices: [costano, costa],
+                answers: [costano],
+            }
+          - id: prices-04
+            type: translate
+            from: it
+            prompt: Il cappotto costa cento euro.
+            answers: ['El abrigo [cuesta|vale] cien euros.']
+          - {
+                id: prices-05,
+                type: build,
+                from: es,
+                prompt: Es demasiado caro.,
+                answer: È troppo caro.,
+                distractors: [cara, molto],
+            }
+          - id: prices-06
+            type: listen
+            mode: pick
+            text: Costa tre euro e cinquanta.
+            translation: Cuesta tres euros con cincuenta.
+            choices: [Costa tre euro e cinquanta., Costa tredici euro e cinquanta., Costano tre euro e cinquanta.]
+          - id: prices-07
+            type: translate
+            from: es
+            prompt: ¿Cuánto cuestan las camisetas?
+            answers: ['Quanto costano le magliette?', 'Le magliette quanto costano?']
+          - {
+                id: prices-08,
+                type: gap,
+                text: Le scarpe sono belle ma molto ___.,
+                translation: Los zapatos son bonitos pero muy caros.,
+                answers: [care],
+            }
+          - id: prices-09
+            type: choose
+            from: es
+            prompt: La falda es barata.
+            choices: [La gonna è economica., La gonna è economico., La gonna è cara.]
+            answer: La gonna è economica.
+          - {
+                id: prices-10,
+                type: translate,
+                from: it,
+                prompt: Un caffè costa novanta centesimi.,
+                answers: ['Un café [cuesta|vale] noventa [céntimos|centavos].'],
+            }
+          - {
+                id: prices-11,
+                type: speak,
+                text: 'Scusi, quanto costa questo maglione?',
+                translation: 'Disculpe, ¿cuánto cuesta este jersey?',
+            }
+
+    - id: this-and-that
+      title: ¿Este o aquel?
+      tip: >-
+          Questo concuerda como un adjetivo: questo, questa, questi, queste. Quello
+          vale por «ese» y por «aquel», que el italiano no distingue, y cambia
+          como el artículo: quel cappotto (il), quello zaino (lo), quella gonna
+          (la), quell'armadio (l'), y en plural quei, quegli, quelle. Più sirve
+          para comparar, como nuestro «más»: più grande, «más grande».
+      words: [questi, queste, quello, quel, quella, quell', quei, quegli, quelle, quale, quali, più]
+      exercises:
+          - {
+                id: this-and-that-01,
+                type: choose,
+                prompt: 'Quanto costa quel cappotto?',
+                choices: ['¿Cuánto cuesta ese abrigo?', '¿Cuánto cuesta este abrigo?', '¿Cuánto cuestan esos abrigos?'],
+                answer: '¿Cuánto cuesta ese abrigo?',
+            }
+          - { id: this-and-that-02, type: match, pairs: [[questi, estos], [quelle, esas], [quale, cuál], [più, más]] }
+          - {
+                id: this-and-that-03,
+                type: gap,
+                text: Vorrei ___ giacca.,
+                translation: Quisiera esa chaqueta.,
+                choices: [quella, quello, quel],
+                answers: [quella],
+            }
+          - {
+                id: this-and-that-04,
+                type: gap,
+                text: 'Quanto costano ___ pantaloni?',
+                translation: '¿Cuánto cuestan esos pantalones?',
+                choices: [quei, quegli, quelle],
+                answers: [quei],
+            }
+          - id: this-and-that-05
+            type: translate
+            from: it
+            prompt: Queste scarpe sono più care.
+            answers: [Estos zapatos son más caros., Estos zapatos cuestan más.]
+          - {
+                id: this-and-that-06,
+                type: build,
+                from: es,
+                prompt: '¿Qué chaqueta te llevas?',
+                answer: 'Quale giacca prendi?',
+                distractors: [quali, prende],
+            }
+          - id: this-and-that-07
+            type: listen
+            mode: type
+            text: Quello zaino è più grande.
+            translation: Esa mochila es más grande.
+          - id: this-and-that-08
+            type: translate
+            from: es
+            prompt: Estas camisetas son baratas.
+            answers: [Queste magliette sono economiche.]
+          - id: this-and-that-09
+            type: choose
+            from: es
+            prompt: ese armario
+            choices: ["quell'armadio", quel armadio, quello armadio]
+            answer: "quell'armadio"
+          - {
+                id: this-and-that-10,
+                type: translate,
+                from: es,
+                prompt: '¿Qué zapatos? ¿Estos o esos?',
+                answers: ['Quali scarpe? Queste o quelle?'],
+            }
+          - {
+                id: this-and-that-11,
+                type: speak,
+                text: 'Questo è più bello, ma quello è più economico.',
+                translation: 'Este es más bonito, pero ese es más barato.',
+            }
+
+    - id: shop
+      title: ¿Puedo probármelo?
+      tip: >-
+          Potere y volere son irregulares: posso, puoi, può; voglio, vuoi, vuole.
+          Los dos van con infinitivo, como en español: posso provare?, «¿puedo
+          probármelo?». «Lo», «la», «los» y «las» van delante del verbo y
+          concuerdan con la cosa: la giacca? La prendo. I pantaloni? Li prendo.
+          Le scarpe? Le prendo. Ojo: el plural masculino es li, y el femenino le.
+          Y dos falsos amigos de tienda: cerca es «busca», y carta es la tarjeta.
+      words:
+          [
+              potere,
+              posso,
+              puoi,
+              può,
+              voglio,
+              vuoi,
+              vuole,
+              provare,
+              taglia,
+              media,
+              va bene,
+              li,
+              desiderare,
+              desidera,
+              cercare,
+              cerco,
+              cerca,
+              pagare,
+              carta,
+              contanti,
+              commessa,
+              camerino,
+          ]
+      exercises:
+          - {
+                id: shop-01,
+                type: choose,
+                prompt: 'Posso provare?',
+                choices: ['¿Puedo probármelo?', '¿Puedo pagar?', '¿Lo puedo ayudar?'],
+                answer: '¿Puedo probármelo?',
+            }
+          - {
+                id: shop-02,
+                type: match,
+                pairs: [[taglia, talla], [contanti, efectivo], [carta, tarjeta], [camerino, probador]],
+            }
+          - {
+                id: shop-03,
+                type: gap,
+                text: 'I pantaloni? ___ prendo.',
+                translation: '¿Los pantalones? Me los llevo.',
+                choices: [Li, Le, La],
+                answers: [Li],
+            }
+          - id: shop-04
+            type: translate
+            from: it
+            prompt: 'Buongiorno, desidera?'
+            answers:
+                [
+                    '[Buenos días|Hola], ¿qué desea?',
+                    '[Buenos días|Hola], ¿en qué [puedo ayudarle|le puedo ayudar|puedo servirle|le puedo servir]?',
+                ]
+          - {
+                id: shop-05,
+                type: build,
+                from: es,
+                prompt: Busco una camisa blanca.,
+                answer: Cerco una camicia bianca.,
+                distractors: [bianco, cerca],
+            }
+          - id: shop-06
+            type: listen
+            mode: pick
+            text: Posso pagare con la carta?
+            translation: ¿Puedo pagar con tarjeta?
+            choices: ['Posso pagare con la carta?', 'Posso pagare in contanti?', 'Può pagare con la carta?']
+          - id: shop-07
+            type: translate
+            from: es
+            prompt: ¿La chaqueta? Me la llevo.
+            answers: ['La giacca? La prendo.']
+          - {
+                id: shop-08,
+                type: gap,
+                text: 'Che taglia ___? — La media.',
+                translation: '¿Qué talla quieres? — La mediana.',
+                answers: [vuoi],
+            }
+          - id: shop-09
+            type: choose
+            from: es
+            prompt: ¿Puede pagar en efectivo?
+            choices: ['Può pagare in contanti?', 'Puoi pagare in contanti?', 'Posso pagare in contanti?']
+            answer: Può pagare in contanti?
+          - id: shop-10
+            type: translate
+            from: es
+            prompt: Quiero esos zapatos, pero son demasiado caros.
+            answers: ['Voglio quelle scarpe, ma sono troppo care.']
+          - {
+                id: shop-11,
+                type: speak,
+                text: 'Va bene, lo prendo. Posso pagare in contanti?',
+                translation: 'Vale, me lo llevo. ¿Puedo pagar en efectivo?',
+            }
+
+reading:
+    title: Una giacca nuova
+    text: |
+        Commessa: Buongiorno! Desidera?
+        Giulia: Buongiorno. Cerco una giacca nera.
+        Commessa: Che taglia porta?
+        Giulia: La media.
+        Commessa: Ecco: questa giacca nera è molto bella. E c'è anche quella grigia.
+        Giulia: Posso provare la giacca nera?
+        Commessa: Certo. Il camerino è lì, a destra.
+        Giulia: È un po' piccola. Ha una taglia più grande?
+        Commessa: Sì, ecco.
+        Giulia: Questa va bene! Quanto costa?
+        Commessa: Costa novanta euro.
+        Giulia: È un po' cara… E quelle scarpe rosse? Quanto costano?
+        Commessa: Quelle costano cinquanta euro. Sono molto economiche!
+        Giulia: Allora prendo la giacca e le scarpe. Posso pagare con la carta?
+        Commessa: Certo. Ecco, grazie e arrivederci!
+
+test:
+    - {
+          id: shopping-test-01,
+          type: choose,
+          prompt: 'Quanto costano queste scarpe?',
+          choices: ['¿Cuánto cuestan estos zapatos?', '¿Cuánto cuestan esos zapatos?', '¿Cuánto cuesta este zapato?'],
+          answer: '¿Cuánto cuestan estos zapatos?',
+      }
+    - {
+          id: shopping-test-02,
+          type: gap,
+          text: Ho due magliette ___.,
+          translation: Tengo dos camisetas rojas.,
+          choices: [rosse, rossi, rossa],
+          answers: [rosse],
+      }
+    - {
+          id: shopping-test-03,
+          type: translate,
+          from: es,
+          prompt: '¿Puedo probarme esta chaqueta?',
+          answers: ['Posso provare questa giacca?'],
+      }
+    - {
+          id: shopping-test-04,
+          type: build,
+          from: es,
+          prompt: Ese abrigo es demasiado caro.,
+          answer: Quel cappotto è troppo caro.,
+          distractors: [quello, cara],
+      }
+    - {
+          id: shopping-test-05,
+          type: translate,
+          from: it,
+          prompt: 'Le scarpe? Le prendo.',
+          answers: ['¿Los zapatos? [Me los llevo|Me los quedo|Los compro|Los quiero].'],
+      }
+    - {
+          id: shopping-test-06,
+          type: listen,
+          mode: pick,
+          text: Cerco dei pantaloni blu.,
+          translation: Busco unos pantalones azules.,
+          choices: [Cerco dei pantaloni blu., Cerco dei pantaloni neri., Cerco una giacca blu.],
+      }
+    - {
+          id: shopping-test-07,
+          type: gap,
+          text: Mio fratello ___ comprare una macchina.,
+          translation: Mi hermano quiere comprar un coche.,
+          answers: [vuole],
+      }
+    - {
+          id: shopping-test-08,
+          type: choose,
+          from: es,
+          prompt: esas mochilas,
+          choices: [quegli zaini, quei zaini, quelle zaini],
+          answer: quegli zaini,
+      }
+    - {
+          id: shopping-test-09,
+          type: translate,
+          from: es,
+          prompt: 'La camiseta cuesta quince euros.',
+          answers: [La maglietta costa quindici euro.],
+      }
+    - {
+          id: shopping-test-10,
+          type: listen,
+          mode: type,
+          text: 'Di che colore è il vestito?',
+          translation: '¿De qué color es el vestido?',
+      }
