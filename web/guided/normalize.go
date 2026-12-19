@@ -16,7 +16,11 @@ import (
 // editions write them either way (Iūlia is Julia, uīnum is vinum). A
 // capital Σ at the end of a word lowers to ς, as Greek writes it (ΟΔΟΣ is
 // οδος). Italian keeps the apostrophe that ends an elided word (un', l',
-// po'), so un' and un are two words.
+// po'), so un' and un are two words. French writes œ and æ as oe and ae,
+// and splits an elision at its apostrophe (l'eau is l eau, j’ai is j ai), so
+// a learner may type the apostrophe either way, or a space for it.
+// Spanish ¿ and ¡, French « » and no-break spaces are punctuation and
+// spaces like any other.
 func Key(text, language string) string {
 	return fold(text, language, true, true)
 }
@@ -80,6 +84,9 @@ func fold(text, language string, lower, letters bool) string {
 		if lower {
 			key = expandContractions(key)
 		}
+	case "fr":
+		key = frenchLetters.Replace(key)
+		key = strings.Join(strings.Fields(strings.ReplaceAll(key, "'", " ")), " ")
 	case "la":
 		key = strings.NewReplacer("j", "i", "v", "u", "J", "I", "V", "U").Replace(key)
 	}
@@ -239,6 +246,8 @@ func letterFollows(rest []rune) bool {
 func isLatin(r rune) bool {
 	return unicode.Is(unicode.Latin, r)
 }
+
+var frenchLetters = strings.NewReplacer("œ", "oe", "æ", "ae", "Œ", "Oe", "Æ", "Ae")
 
 var contractions = strings.NewReplacer(
 	"i'm ", "i am ",

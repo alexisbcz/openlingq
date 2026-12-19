@@ -94,18 +94,17 @@ func NewChecker(course Course) Checker {
 }
 
 // form is the key an answer is compared in: Key, with other spellings
-// written the main way and number words as digits.
+// written the main way and number words as digits: the glossary's number
+// words in the course's language, every number in the one it is taught
+// from.
 func (c Checker) form(text, language string) string {
 	key := Key(text, language)
-	switch language {
-	case c.Course.Language:
+	if language == c.Course.Language {
 		key = replacePhrases(key, c.spellings)
-		key = joinNumbers(replacePhrases(key, c.numbers), language)
-	case "en":
-		key = englishNumbers(key)
+		return joinNumbers(replacePhrases(key, c.numbers), language)
 	}
 
-	return key
+	return spelledNumbers(key, language)
 }
 
 // replacePhrases replaces the words of key that make one of the phrases in
@@ -138,7 +137,7 @@ func replacePhrases(key string, table map[string]string) string {
 // loose is the form typos are looked for in: without accents, so a typo and a
 // missing accent together are still a near miss. English has none to drop.
 func (c Checker) loose(key, language string) string {
-	if language == "en" {
+	if !hasAccents(language) {
 		return key
 	}
 
@@ -247,7 +246,7 @@ func (c Checker) text(e Exercise, given, language string, typos bool) Result {
 		return Result{Verdict: Wrong, Expected: closest(givenKey, accepted, language)}
 	}
 
-	if language != "en" {
+	if hasAccents(language) {
 		for _, answer := range accepted {
 			key := c.form(answer, language)
 			if Bare(givenKey, language) != Bare(key, language) || !c.slipAllowed(e, givenKey, key, language, rejectedWords) {
@@ -311,12 +310,24 @@ func (c Checker) slipAllowed(e Exercise, given, expected, language string, rejec
 			return false
 		}
 		accents := bare(spelling(got, language), language) == bare(spelling(word, language), language) && spelling(got, language) != spelling(word, language)
-		if accents && (e.StrictAccents || c.strict[word]) {
+		if accents && c.strictAccents(e, word, language) {
 			return false
 		}
 	}
 
 	return true
+}
+
+// strictAccents reports whether a word of an answer must keep its accents:
+// only words of the course's language can, never the learner's own.
+func (c Checker) strictAccents(e Exercise, word, language string) bool {
+	return language == c.Course.Language && (e.StrictAccents || c.strict[word])
+}
+
+// hasAccents reports whether a language writes accents a learner may drop.
+// English writes none, so a slip there is a typo or a mistake.
+func hasAccents(language string) bool {
+	return language != "en"
 }
 
 // typo reports whether given is expected with a slip of the keyboard: one
@@ -345,7 +356,7 @@ func (c Checker) typo(e Exercise, given, expected, language string, rejected map
 		if got == word {
 			continue
 		}
-		strict := language != "en" && (e.StrictAccents || c.strict[word])
+		strict := c.strictAccents(e, word, language)
 		if strict && c.loose(got, language) == c.loose(word, language) {
 			return false
 		}
