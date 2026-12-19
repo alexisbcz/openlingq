@@ -1,0 +1,761 @@
+id: crime
+title: Une enquête policière
+description: Déduire ce qui a dû, n’a pas pu ou a pu se passer avec les modaux et l’infinitif passé, rapporter des affirmations avec soll et will … haben, concéder avec mögen, apprendre les mots de la police et de la justice, et résoudre l’affaire d’un tableau disparu d’un musée de Leipzig.
+cefr: C1
+words:
+    - { text: Täter, gloss: 'der Täter : l’auteur (d’un délit); le coupable' }
+    - { text: ausgekannt, gloss: s’y être retrouvé; avoir bien connu (sich auskennen), lemma: auskennen }
+    - { text: auskennen, gloss: 'sich auskennen : bien connaître les lieux; s’y connaître' }
+    - { text: auskennt, gloss: '(er, sie, es) connaît bien les lieux; s’y connaît (sich auskennen)', lemma: auskennen }
+    - { text: müsst, gloss: (ihr) devez, lemma: müssen }
+    - { text: abgefahren, gloss: 'parti (en voiture, en train; abfahren)', lemma: abfahren }
+    - { text: aufgebrochen, gloss: parti; mis en route (aufbrechen), lemma: aufbrechen }
+    - { text: weggegangen, gloss: parti; sorti (weggehen), lemma: weggehen }
+    - { text: weggehen, gloss: partir; s’en aller; sortir }
+    - { text: Techniker, gloss: 'der Techniker : le technicien' }
+    - { text: Mallorca, gloss: 'Mallorca : Majorque (une île espagnole)' }
+    - { text: Zufall, gloss: 'der Zufall : le hasard; la coïncidence' }
+    - { text: wert, gloss: 'qui vaut (wert sein : valoir)' }
+    - { text: Wachmann, gloss: 'der Wachmann : le vigile; le gardien' }
+    - {
+          text: Ungewöhnliches,
+          gloss: 'quelque chose d’inhabituel (nichts Ungewöhnliches : rien d’inhabituel)',
+          lemma: ungewöhnlich,
+      }
+    - { text: ungewöhnlich, gloss: inhabituel }
+    - { text: Mitternacht, gloss: 'die Mitternacht : minuit' }
+    - { text: verfahren, gloss: 'sich verfahren : se tromper de route (en voiture); s’être perdu' }
+    - { text: Tat, gloss: 'die Tat : l’acte; le crime; le délit', case_sensitive: true }
+    - { text: Verdacht, gloss: 'der Verdacht : le soupçon' }
+    - {
+          text: Aussage,
+          gloss: 'die Aussage : la déposition; le témoignage (eine Aussage machen : faire une déposition)',
+      }
+    - { text: Verdächtigen, gloss: 'suspect (der, die Verdächtige; avec une terminaison)', lemma: Verdächtige }
+    - { text: Verdächtige, gloss: 'der, die Verdächtige : le suspect, la suspecte' }
+    - { text: festgenommen, gloss: arrêté; interpellé (festnehmen), lemma: festnehmen }
+    - { text: festnehmen, gloss: arrêter; interpeller }
+    - { text: Tatort, gloss: 'der Tatort : le lieu du crime' }
+    - { text: Spuren, gloss: traces; indices, lemma: Spur }
+    - { text: Spur, gloss: 'die Spur : la trace; l’indice; la voie (sur une route)' }
+    - { text: Alibis, gloss: alibis, lemma: Alibi }
+    - { text: Alibi, gloss: 'das Alibi : l’alibi' }
+    - { text: Urteile, gloss: jugements; verdicts, lemma: Urteil }
+    - { text: Urteil, gloss: 'das Urteil : le jugement; le verdict' }
+    - { text: ausgesagt, gloss: témoigné; déposé (aussagen), lemma: aussagen }
+    - { text: aussagen, gloss: témoigner; déposer; dire }
+    - { text: verurteilt, gloss: condamné (verurteilen), lemma: verurteilen }
+    - { text: verurteilen, gloss: condamner }
+    - { text: Beweise, gloss: preuves, lemma: Beweis }
+    - { text: Angeklagte, gloss: 'der, die Angeklagte : l’accusé, l’accusée; le prévenu' }
+    - { text: freigesprochen, gloss: acquitté (freisprechen), lemma: freisprechen }
+    - { text: freisprechen, gloss: acquitter }
+    - { text: gestehen, gloss: avouer }
+    - { text: Tatzeit, gloss: 'die Tatzeit : l’heure des faits' }
+    - { text: Gefängnis, gloss: 'das Gefängnis : la prison' }
+    - { text: Zeugen, gloss: témoins, lemma: Zeuge }
+    - { text: Zeuginnen, gloss: témoins (des femmes), lemma: Zeugin }
+    - { text: verhaftet, gloss: arrêté (verhaften), lemma: verhaften }
+    - { text: verhaften, gloss: arrêter }
+    - { text: verhaftete, gloss: '(ich, er, sie, es) arrêta', lemma: verhaften }
+    - { text: verschwundenen, gloss: disparu (avec une terminaison), lemma: verschwinden }
+    - { text: Gemäldes, gloss: du tableau, lemma: Gemälde }
+    - { text: klingelte, gloss: '(ich, er, sie, es) sonna', lemma: klingeln }
+    - { text: Kommissarin, gloss: 'die Kommissarin : la commissaire' }
+    - { text: Apparat, gloss: 'der Apparat : l’appareil; le téléphone (am Apparat : au bout du fil)' }
+    - { text: Direktor, gloss: 'der Direktor : le directeur' }
+    - { text: Museums, gloss: du musée, lemma: Museum }
+    - { text: klang, gloss: '(ich, er, sie, es) sonnait; semblait', lemma: klingen }
+    - { text: aufgeregt, gloss: agité; énervé; excité }
+    - { text: verschwunden, gloss: disparu (verschwinden), lemma: verschwinden }
+    - { text: mindestens, gloss: au moins }
+    - { text: heller, gloss: clair (avec une terminaison); plus clair, lemma: hell }
+    - { text: Fleck, gloss: 'der Fleck : la tache; la marque' }
+    - { text: Haken, gloss: 'der Haken : le crochet; les crochets; l’inconvénient' }
+    - { text: zeigten, gloss: '(wir, sie, Sie) montrèrent', lemma: zeigen }
+    - { text: gehangen, gloss: été accroché (hängen), lemma: hängen }
+    - { text: Alarmanlage, gloss: 'die Alarmanlage : le système d’alarme' }
+    - { text: ausgelöst, gloss: déclenché (auslösen), lemma: auslösen }
+    - { text: auslösen, gloss: déclencher; provoquer }
+    - { text: Fenstern, gloss: fenêtres (au datif), lemma: Fenster }
+    - { text: Einbruchs, gloss: d’un cambriolage; d’une effraction, lemma: Einbruch }
+    - { text: Einbruch, gloss: 'der Einbruch : le cambriolage; l’effraction' }
+    - { text: ausgerechnet, gloss: 'justement; précisément (ausgerechnet heute : justement aujourd’hui)' }
+    - { text: Erklärungen, gloss: explications, lemma: Erklärung }
+    - { text: misstrauen, gloss: se méfier de (avec le datif) }
+    - { text: passten, gloss: '(wir, sie, Sie) collaient; convenaient', lemma: passen }
+    - { text: führte, gloss: '(ich, er, sie, es) mena; conduisit', lemma: führen }
+    - { text: Rundgang, gloss: 'der Rundgang : la ronde; la visite' }
+    - { text: privaten, gloss: privé (avec une terminaison), lemma: privat }
+    - { text: privat, gloss: privé; en privé }
+    - { text: Mitarbeiterin, gloss: 'die Mitarbeiterin : l’employée; la collaboratrice' }
+    - { text: leere, gloss: vide (avec une terminaison), lemma: leer }
+    - { text: vorbeigegangen, gloss: passé devant (vorbeigehen), lemma: vorbeigehen }
+    - { text: vorbeigehen, gloss: passer devant; passer (voir quelqu’un) }
+    - { text: Restauratorin, gloss: 'die Restauratorin : la restauratrice (d’œuvres d’art)' }
+    - { text: Krause, gloss: Krause (un nom de famille) }
+    - { text: jemandem, gloss: quelqu’un (au datif), lemma: jemand }
+    - { text: wirkte, gloss: '(ich, er, sie, es) semblait; paraissait', lemma: wirken }
+    - { text: erschüttert, gloss: bouleversé; ébranlé }
+    - { text: restauriert, gloss: restauré (restaurieren), lemma: restaurieren }
+    - { text: restaurieren, gloss: 'restaurer (un tableau, un bâtiment)' }
+    - { text: Lieblingsbild, gloss: 'das Lieblingsbild : le tableau préféré' }
+    - { text: angestellt, gloss: employé (anstellen), lemma: anstellen }
+    - { text: anstellen, gloss: embaucher; employer; allumer }
+    - { text: mehrmals, gloss: plusieurs fois }
+    - { text: gebrauchen, gloss: 'utiliser (gut gebrauchen können : avoir bien besoin de)' }
+    - { text: Schicht, gloss: 'die Schicht : le service; le poste (de travail); la couche' }
+    - { text: ausfällt, gloss: '(er, sie, es) tombe en panne; est annulé (ausfallen)', lemma: ausfallen }
+    - { text: mochte, gloss: '(ich, er, sie, es) aimait; pouvait bien (mögen)', lemma: mögen }
+    - { text: stiehlt, gloss: '(er, sie, es) vole', lemma: stehlen }
+    - { text: bestätigten, gloss: '(wir, sie, Sie) confirmèrent', lemma: bestätigen }
+    - { text: vergangenen, gloss: dernier; passé (avec une terminaison), lemma: vergangen }
+    - { text: vergrößerte, gloss: '(ich, er, sie, es) agrandit', lemma: vergrößern }
+    - { text: vergrößern, gloss: agrandir }
+    - { text: verglich, gloss: '(ich, er, sie, es) compara', lemma: vergleichen }
+    - { text: Aufnahme, gloss: 'die Aufnahme : la photo; l’enregistrement; l’admission' }
+    - { text: Katalog, gloss: 'der Katalog : le catalogue' }
+    - { text: erstarrte, gloss: '(ich, er, sie, es) se figea', lemma: erstarren }
+    - { text: erstarren, gloss: se figer; se raidir }
+    - { text: Farben, gloss: couleurs, lemma: Farbe }
+    - { text: unteren, gloss: inférieur; du bas (avec une terminaison) }
+    - { text: Unterschrift, gloss: 'die Unterschrift : la signature' }
+    - { text: Restaurierung, gloss: 'die Restaurierung : la restauration' }
+    - { text: hing, gloss: '(ich, er, sie, es) était accroché; pendait', lemma: hängen }
+    - { text: Kopie, gloss: 'die Kopie : la copie' }
+    - { text: schwieg, gloss: '(ich, er, sie, es) se tut (schweigen)', lemma: schweigen }
+    - { text: schweigen, gloss: se taire }
+    - { text: begann, gloss: '(ich, er, sie, es) commença', lemma: beginnen }
+    - { text: hergeben, gloss: donner; se séparer de; céder }
+    - { text: gepflegt, gloss: entretenu; soigné (pflegen), lemma: pflegen }
+    - { text: pflegen, gloss: entretenir; soigner; prendre soin de }
+    - { text: erkannt, gloss: reconnu; repéré (erkennen), lemma: erkennen }
+    - { text: zurückkommt, gloss: '(er, sie, es) revient', lemma: zurückkommen }
+    - { text: selben, gloss: 'même (am selben Tag : le jour même)' }
+    - { text: sorgfältig, gloss: soigneusement; soigneux }
+    - { text: verpackt, gloss: emballé (verpacken), lemma: verpacken }
+    - { text: verpacken, gloss: emballer }
+    - { text: irgendwo, gloss: quelque part }
+    - { text: Elster, gloss: 'die Elster : l’Elster (une rivière de Leipzig); la pie' }
+lessons:
+    - id: must-have
+      title: Il a dû le savoir
+      tip: 'Pour dire ce dont on est sûr qu’il s’est passé, l’allemand emploie müssen avec un infinitif passé, le participe suivi de haben ou sein : Er muss es gewusst haben, « il a dû le savoir » ; Sie muss schon gegangen sein, « elle a dû déjà partir ». Le français « il a dû » a deux sens, que l’allemand sépare : Er muss es gewusst haben, « il l’a sûrement su », mais Er hat es wissen müssen, « il a été obligé de le savoir ». Dans ce cours, « il a dû faire » veut dire la première chose. En subordonnée, le modal va à la fin : Ich glaube, dass er es gewusst haben muss.'
+      words: [Täter, ausgekannt, auskennen, auskennt, müsst, abgefahren, aufgebrochen, weggegangen, weggehen]
+      exercises:
+          - id: must-have-01
+            type: choose
+            prompt: Er muss den Schlüssel verloren haben.
+            choices: [Il a dû perdre la clé., Il était obligé de perdre la clé., Il ne doit pas perdre la clé.]
+            answer: Il a dû perdre la clé.
+          - id: must-have-02
+            type: gap
+            text: Das Fenster ist offen. Jemand muss hier ___ sein.
+            translation: La fenêtre est ouverte. Quelqu’un a dû venir ici.
+            choices: [gewesen, haben, war]
+            answers: [gewesen]
+          - id: must-have-03
+            type: gap
+            text: Sie ist nicht da. Sie muss den Zug verpasst ___.
+            translation: Elle n’est pas là. Elle a dû rater le train.
+            choices: [haben, sein, hat]
+            answers: [haben]
+          - id: must-have-04
+            type: translate
+            from: de
+            prompt: Der Täter muss sich im Museum gut ausgekannt haben.
+            answers:
+                [
+                    'Le [coupable|voleur|malfaiteur] a dû bien connaître le musée.',
+                    'Le [coupable|voleur|malfaiteur] devait bien connaître le musée.',
+                    'Le [coupable|voleur|malfaiteur] connaissait sûrement bien le musée.',
+                    'Le [coupable|voleur|malfaiteur] a dû bien s’y retrouver dans le musée.',
+                    L’auteur du vol a dû bien connaître le musée.,
+                ]
+          - id: must-have-05
+            type: translate
+            from: fr
+            prompt: Tu as dû être très fatigué.
+            answers: ['[Du musst|Sie müssen|Ihr müsst] sehr müde gewesen sein.']
+          - id: must-have-06
+            type: choose
+            from: fr
+            prompt: Elle a dû l’oublier.
+            choices: [Sie muss es vergessen haben., Sie hat es vergessen müssen., Sie muss es vergessen sein.]
+            answer: Sie muss es vergessen haben.
+          - id: must-have-07
+            type: build
+            from: fr
+            prompt: Le voleur a dû avoir une clé.
+            answer: Der Dieb muss einen Schlüssel gehabt haben.
+            distractors: [hat, sein]
+          - {
+                id: must-have-08,
+                type: listen,
+                mode: type,
+                text: 'Das muss jemand gewesen sein, der sich hier auskennt.',
+                translation: Ça a dû être quelqu’un qui connaît bien les lieux.,
+            }
+          - id: must-have-09
+            type: gap
+            text: Die Straße ist nass. Es muss geregnet ___.
+            translation: La rue est mouillée. Il a dû pleuvoir.
+            answers: [haben]
+          - id: must-have-10
+            type: translate
+            from: fr
+            prompt: Ils ont dû partir tôt.
+            answers: ['Sie müssen früh [gegangen|losgefahren|abgefahren|aufgebrochen|weggegangen] sein.']
+          - {
+                id: must-have-11,
+                type: speak,
+                text: Er muss das Bild schon vorher ausgetauscht haben.,
+                translation: Il a dû échanger le tableau avant.,
+            }
+    - id: cant-have
+      title: Ça ne peut pas être lui
+      tip: 'Nicht können avec un infinitif passé écarte une hypothèse : Er kann es nicht gewesen sein, « ça ne peut pas être lui ». Könnte dit qu’une chose est possible : Sie könnte den Schlüssel verloren haben, « elle a pu perdre la clé », « elle a peut-être perdu la clé ». Dürfte dit qu’elle est probable : Das dürfte schwierig gewesen sein, « ça a sans doute été difficile ». Du plus sûr au moins sûr : muss, dürfte, könnte ; et kann nicht pour ce qui est exclu. Attention à dürfte, qui n’a rien à voir ici avec la permission : c’est notre « sans doute ».'
+      words: [Techniker, Mallorca, Zufall]
+      exercises:
+          - id: cant-have-01
+            type: choose
+            prompt: Er kann es nicht gewesen sein, er war im Urlaub.
+            choices:
+                [
+                    'Ça ne peut pas être lui, il était en vacances.',
+                    Il ne pouvait pas être là parce qu’il voulait des vacances.,
+                    Il n’avait pas le droit de partir en vacances.,
+                ]
+            answer: Ça ne peut pas être lui, il était en vacances.
+          - id: cant-have-02
+            type: gap
+            text: Der Techniker war auf Mallorca. Er ___ den Schlüssel nicht benutzt haben.
+            translation: Le technicien était à Majorque. Il ne peut pas avoir utilisé la clé.
+            choices: [kann, muss, will]
+            answers: [kann]
+          - id: cant-have-03
+            type: gap
+            text: Das ___ nicht einfach gewesen sein.
+            translation: Ça n’a sans doute pas été facile.
+            choices: [dürfte, darf, durfte]
+            answers: [dürfte]
+          - id: cant-have-04
+            type: translate
+            from: de
+            prompt: Sie könnte den Bus verpasst haben.
+            answers:
+                [
+                    Elle a peut-être raté le bus.,
+                    Elle pourrait avoir raté le bus.,
+                    Il se peut qu’elle ait raté le bus.,
+                    Peut-être qu’elle a raté le bus.,
+                    Elle aurait pu rater le bus.,
+                ]
+          - id: cant-have-05
+            type: translate
+            from: fr
+            prompt: Il ne peut pas l’avoir su.
+            answers: ['Er kann [das|es] nicht gewusst haben.', Das kann er nicht gewusst haben.]
+          - id: cant-have-06
+            type: choose
+            from: fr
+            prompt: Ça a sans doute coûté cher.
+            choices: [Das dürfte teuer gewesen sein., Das durfte teuer gewesen sein., Das dürfte teuer sein gewesen.]
+            answer: Das dürfte teuer gewesen sein.
+          - id: cant-have-07
+            type: build
+            from: fr
+            prompt: La lettre a pu se perdre.
+            answer: Der Brief könnte verloren gegangen sein.
+            distractors: [haben, kann]
+          - {
+                id: cant-have-08,
+                type: listen,
+                mode: type,
+                text: Er kann unmöglich allein gewesen sein.,
+                translation: Il ne peut absolument pas avoir été seul.,
+            }
+          - id: cant-have-09
+            type: gap
+            text: Wo ist mein Handy? Ich ___ es im Café vergessen haben.
+            translation: Où est mon portable ? Je l’ai peut-être oublié au café.
+            answers: [könnte]
+          - id: cant-have-10
+            type: translate
+            from: fr
+            prompt: Elle avait peut-être raison.
+            answers: ['Sie [könnte|mag] recht gehabt haben.', 'Vielleicht [hat sie recht gehabt|hatte sie recht].']
+          - {
+                id: cant-have-11,
+                type: speak,
+                text: Das dürfte kein Zufall gewesen sein.,
+                translation: Ce n’était sans doute pas un hasard.,
+            }
+    - id: claims-to-have
+      title: Il prétend n’avoir rien vu
+      tip: 'Sollen avec un infinitif passé rapporte ce que disent les autres : Er soll bis Mitternacht Karten gespielt haben, « il aurait joué aux cartes jusqu’à minuit ». C’est exactement notre conditionnel journalistique, celui des faits divers. Wollen rapporte ce que le sujet affirme sur lui-même, et celui qui parle en doute : Er will nichts gesehen haben, « il prétend n’avoir rien vu ». Ne traduisez donc pas par « vouloir ». Au passif, l’infinitif passé est le participe suivi de worden sein : Das Bild soll gestohlen worden sein, « le tableau aurait été volé ».'
+      words: [wert, Wachmann, Ungewöhnliches, ungewöhnlich, Mitternacht]
+      exercises:
+          - id: claims-to-have-01
+            type: choose
+            prompt: Er will das Bild um sieben noch gesehen haben.
+            choices:
+                [
+                    Il prétend avoir encore vu le tableau à sept heures.,
+                    Il voulait revoir le tableau à sept heures.,
+                    Il aurait peint le tableau à sept heures.,
+                ]
+            answer: Il prétend avoir encore vu le tableau à sept heures.
+          - id: claims-to-have-02
+            type: gap
+            text: Der Dieb ___ über das Dach geflohen sein.
+            translation: Le voleur se serait enfui par le toit.
+            choices: [soll, will, muss]
+            answers: [soll]
+          - id: claims-to-have-03
+            type: gap
+            text: Die Zeugin will nichts gehört ___.
+            translation: La témoin prétend n’avoir rien entendu.
+            choices: [haben, sein, hat]
+            answers: [haben]
+          - id: claims-to-have-04
+            type: translate
+            from: de
+            prompt: Das Gemälde soll zwei Millionen Euro wert gewesen sein.
+            answers:
+                [
+                    Le tableau aurait valu deux millions d’euros.,
+                    'Le tableau valait, dit-on, deux millions d’euros.',
+                    'Le tableau valait [apparemment|semble-t-il|paraît-il] deux millions d’euros.',
+                    On dit que le tableau valait deux millions d’euros.,
+                    Le tableau aurait une valeur de deux millions d’euros.,
+                    Le tableau aurait eu une valeur de deux millions d’euros.,
+                    Il paraît que le tableau valait deux millions d’euros.,
+                ]
+          - id: claims-to-have-05
+            type: translate
+            from: fr
+            prompt: Il prétend avoir été à la maison.
+            answers:
+                [
+                    Er will zu Hause gewesen sein.,
+                    'Er behauptet, zu Hause gewesen zu sein.',
+                    'Er behauptet, [dass er zu Hause war|dass er zu Hause gewesen ist|er sei zu Hause gewesen|er war zu Hause].',
+                ]
+          - id: claims-to-have-06
+            type: choose
+            from: fr
+            prompt: La maison aurait été vendue.
+            choices:
+                [
+                    Das Haus soll verkauft worden sein.,
+                    Das Haus will verkauft worden sein.,
+                    Das Haus soll verkauft geworden sein.,
+                ]
+            answer: Das Haus soll verkauft worden sein.
+          - id: claims-to-have-07
+            type: build
+            from: fr
+            prompt: Elle aurait vécu à Vienne.
+            answer: Sie soll in Wien gelebt haben.
+            distractors: [will, sein]
+          - {
+                id: claims-to-have-08,
+                type: listen,
+                mode: type,
+                text: Der Wachmann will nichts Ungewöhnliches bemerkt haben.,
+                translation: Le vigile prétend n’avoir rien remarqué d’inhabituel.,
+            }
+          - id: claims-to-have-09
+            type: gap
+            text: Die Bilder ___ im Krieg versteckt worden sein.
+            translation: Les tableaux auraient été cachés pendant la guerre.
+            answers: [sollen]
+          - id: claims-to-have-10
+            type: translate
+            from: fr
+            prompt: Le voleur aurait eu une clé.
+            answers: [Der Dieb soll einen Schlüssel gehabt haben.]
+          - {
+                id: claims-to-have-11,
+                type: speak,
+                text: Am Samstag soll er bis Mitternacht Karten gespielt haben.,
+                translation: 'Samedi, il aurait joué aux cartes jusqu’à minuit.',
+            }
+    - id: may-well
+      title: C’est possible
+      tip: 'Mögen concède un point avant une objection : Das mag sein, aber …, « c’est possible, mais … » ; Er mag Schulden haben, aber ein Dieb ist er nicht, « il a peut-être des dettes, mais ce n’est pas un voleur ». Avec un infinitif passé, il donne une estimation approximative : Es mag zehn Uhr gewesen sein, « il devait être environ dix heures ». Werden avec un infinitif passé fait une supposition plus assurée, comme notre futur antérieur : Sie wird den Zug verpasst haben, « elle aura raté le train ». Ce mögen n’a rien à voir avec « aimer ».'
+      words: [verfahren]
+      exercises:
+          - id: may-well-01
+            type: choose
+            prompt: Das mag sein, aber es erklärt nicht alles.
+            choices:
+                [
+                    'C’est possible, mais ça n’explique pas tout.',
+                    'J’aime ça, mais ça n’explique pas tout.',
+                    'Ça doit être vrai, donc ça explique tout.',
+                ]
+            answer: C’est possible, mais ça n’explique pas tout.
+          - id: may-well-02
+            type: gap
+            text: Er ___ reich sein, aber glücklich ist er nicht.
+            translation: Il est peut-être riche, mais il n’est pas heureux.
+            choices: [mag, möchte, muss]
+            answers: [mag]
+          - id: may-well-03
+            type: gap
+            text: Wo ist Jonas? Er wird den Bus verpasst ___.
+            translation: Où est Jonas ? Il aura raté le bus.
+            choices: [haben, sein, werden]
+            answers: [haben]
+          - id: may-well-04
+            type: translate
+            from: de
+            prompt: Es mag gegen Mitternacht gewesen sein.
+            answers:
+                [
+                    'Il devait être [environ|vers|aux alentours de|près de|autour de] minuit.',
+                    'Il était peut-être [environ|vers|aux alentours de|près de|autour de] minuit.',
+                    'Il pouvait être [environ|près de|aux alentours de] minuit.',
+                    'Il était sans doute [environ|vers|aux alentours de|près de] minuit.',
+                    'Il était [à peu près|presque] minuit.',
+                ]
+          - id: may-well-05
+            type: translate
+            from: fr
+            prompt: C’est peut-être vrai, mais je ne le crois pas.
+            answers: ['Das mag [stimmen|wahr sein|richtig sein], aber ich glaube [es|das] nicht.']
+          - id: may-well-06
+            type: choose
+            from: fr
+            prompt: Elle l’aura oublié, j’imagine.
+            choices: [Sie wird es vergessen haben., Sie wird es vergessen., Sie hat es vergessen werden.]
+            answer: Sie wird es vergessen haben.
+          - id: may-well-07
+            type: build
+            from: fr
+            prompt: Il devait avoir environ quarante ans.
+            answer: Er mag etwa vierzig gewesen sein.
+            distractors: [möchte, ist]
+          - {
+                id: may-well-08,
+                type: listen,
+                mode: type,
+                text: 'Er mag Schulden haben, aber ein Dieb ist er nicht.',
+                translation: 'Il a peut-être des dettes, mais ce n’est pas un voleur.',
+            }
+          - id: may-well-09
+            type: gap
+            text: Sie geht nicht ans Telefon. Sie wird schon ___ sein.
+            translation: Elle ne répond pas au téléphone. Elle se sera endormie.
+            answers: [eingeschlafen]
+          - id: may-well-10
+            type: translate
+            from: fr
+            prompt: Ils se seront perdus.
+            answers: ['Sie werden sich [verlaufen|verfahren] haben.']
+          - {
+                id: may-well-11,
+                type: speak,
+                text: 'Das mag stimmen, aber es ist nicht die ganze Wahrheit.',
+                translation: 'C’est peut-être vrai, mais ce n’est pas toute la vérité.',
+            }
+    - id: the-case
+      title: L’affaire
+      tip: Les romans policiers ont leurs propres mots. Der Täter commet die Tat ; la police a einen Verdacht et cherche des Spuren et des Beweise ; ein Zeuge ou eine Zeugin macht eine Aussage, « fait une déposition ». Quelqu’un peut avoir un Alibi, gestehen, « avouer », ou être festgenommen, « arrêté ». Au tribunal, das Gericht soit verurteilt, « condamne », soit spricht frei, « acquitte ». Le Kommissar allemand est un enquêteur de police judiciaire, plus proche de notre inspecteur ou capitaine que du commissaire.
+      words:
+          [
+              Tat,
+              Verdacht,
+              Aussage,
+              Verdächtigen,
+              Verdächtige,
+              festgenommen,
+              festnehmen,
+              Tatort,
+              Spuren,
+              Spur,
+              Alibis,
+              Alibi,
+              Urteile,
+              Urteil,
+              ausgesagt,
+              aussagen,
+              verurteilt,
+              verurteilen,
+              Beweise,
+              Angeklagte,
+              freigesprochen,
+              freisprechen,
+              gestehen,
+              Tatzeit,
+              Gefängnis,
+              Zeugen,
+              Zeuginnen,
+              verhaftet,
+              verhaften,
+              verhaftete,
+              verschwundenen,
+              Gemäldes,
+              klingelte,
+              Kommissarin,
+              Apparat,
+              Direktor,
+              Museums,
+              klang,
+              aufgeregt,
+              verschwunden,
+              mindestens,
+              heller,
+              Fleck,
+              Haken,
+              zeigten,
+              gehangen,
+              Alarmanlage,
+              ausgelöst,
+              auslösen,
+              Fenstern,
+              Einbruchs,
+              Einbruch,
+              ausgerechnet,
+              Erklärungen,
+              misstrauen,
+              passten,
+              führte,
+              Rundgang,
+              privaten,
+              privat,
+              Mitarbeiterin,
+              leere,
+              vorbeigegangen,
+              vorbeigehen,
+              Restauratorin,
+              Krause,
+              jemandem,
+              wirkte,
+              erschüttert,
+              restauriert,
+              restaurieren,
+              Lieblingsbild,
+              angestellt,
+              anstellen,
+              mehrmals,
+              gebrauchen,
+              Schicht,
+              ausfällt,
+              mochte,
+              stiehlt,
+              bestätigten,
+              vergangenen,
+              vergrößerte,
+              vergrößern,
+              verglich,
+              Aufnahme,
+              Katalog,
+              erstarrte,
+              erstarren,
+              Farben,
+              unteren,
+              Unterschrift,
+              Restaurierung,
+              hing,
+              Kopie,
+              schwieg,
+              schweigen,
+              begann,
+              hergeben,
+              gepflegt,
+              pflegen,
+              erkannt,
+              zurückkommt,
+              selben,
+              sorgfältig,
+              verpackt,
+              verpacken,
+              irgendwo,
+              Elster,
+          ]
+      exercises:
+          - id: the-case-01
+            type: choose
+            prompt: Die Polizei hat einen Verdächtigen festgenommen.
+            choices:
+                [La police a arrêté un suspect., La police soupçonne une arrestation., La police a relâché un suspect.]
+            answer: La police a arrêté un suspect.
+          - id: the-case-02
+            type: gap
+            text: Am Tatort fand die Polizei keine ___.
+            translation: Sur le lieu du crime, la police n’a trouvé aucune trace.
+            choices: [Spuren, Alibis, Urteile]
+            answers: [Spuren]
+          - id: the-case-03
+            type: gap
+            text: Die Zeugin hat vor Gericht ___.
+            translation: La témoin a fait sa déposition au tribunal.
+            choices: [ausgesagt, verurteilt, festgenommen]
+            answers: [ausgesagt]
+          - id: the-case-04
+            type: match
+            pairs:
+                - [Täter, le coupable]
+                - [Zeugin, la témoin]
+                - [Beweis, la preuve]
+                - [Gericht, le tribunal]
+                - [Spur, la trace]
+          - id: the-case-05
+            type: translate
+            from: de
+            prompt: Der Angeklagte wurde freigesprochen.
+            answers:
+                [
+                    '[L’accusé|Le prévenu] a été acquitté.',
+                    '[L’accusé|Le prévenu] fut acquitté.',
+                    '[L’accusé|Le prévenu] a été déclaré non coupable.',
+                    'On a acquitté [l’accusé|le prévenu].',
+                ]
+          - id: the-case-06
+            type: translate
+            from: fr
+            prompt: Personne n’a vu le voleur.
+            answers:
+                [
+                    '[Niemand|Keiner] hat den Dieb gesehen.',
+                    '[Niemand|Keiner] sah den Dieb.',
+                    'Den Dieb hat [niemand|keiner] gesehen.',
+                ]
+          - id: the-case-07
+            type: build
+            from: fr
+            prompt: Elle a tout avoué.
+            answer: Sie hat alles gestanden.
+            distractors: [ist, gestehen]
+          - {
+                id: the-case-08,
+                type: listen,
+                mode: type,
+                text: Für die Tatzeit hat er ein Alibi.,
+                translation: Il a un alibi pour l’heure des faits.,
+            }
+          - id: the-case-09
+            type: gap
+            text: Er wurde zu drei Jahren Gefängnis ___.
+            translation: Il a été condamné à trois ans de prison.
+            answers: [verurteilt]
+          - id: the-case-10
+            type: translate
+            from: fr
+            prompt: La police recherche des témoins.
+            answers: ['Die Polizei sucht [nach |]Zeugen.', 'Die Polizei sucht [nach |]Zeuginnen und Zeugen.']
+          - {
+                id: the-case-11,
+                type: speak,
+                text: Die Polizei hat noch keine Spur von dem Bild.,
+                translation: La police n’a toujours aucune trace du tableau.,
+            }
+reading:
+    title: Der Fall des verschwundenen Gemäldes
+    text: |
+        Am Montagmorgen um halb neun klingelte im Büro von Kommissarin Sophie Wagner das Telefon. Am Apparat war der Direktor des Museums der bildenden Künste, und er klang so aufgeregt, dass sie ihn zweimal bitten musste, langsamer zu sprechen. Aus dem dritten Saal sei über das Wochenende ein Gemälde verschwunden, ein kleines Bild einer Leipziger Malerin aus dem Jahr 1912. Wert: mindestens zwei Millionen Euro.
+        Eine Stunde später stand Wagner zusammen mit ihrem Kollegen Jonas vor einer leeren Wand. Nur ein heller Fleck und zwei Haken zeigten, wo das Bild gehangen hatte. "Das muss jemand gewesen sein, der sich hier sehr gut auskennt", sagte Jonas. Die Alarmanlage war nicht ausgelöst worden, an den Fenstern und Türen gab es keine Spuren eines Einbruchs, und die Kamera im dritten Saal hatte ausgerechnet am Wochenende nicht funktioniert.
+        "Oder jemand, der Glück gehabt hat", antwortete Wagner. Sie war seit zwanzig Jahren bei der Polizei und hatte gelernt, Erklärungen zu misstrauen, die zu gut passten.
+        Der Direktor, ein großer, nervöser Mann, führte sie in sein Büro. Am Samstag habe das Museum wie immer um achtzehn Uhr geschlossen. Der Wachmann, Herr Fischer, habe um neunzehn Uhr seinen Rundgang gemacht und nichts Ungewöhnliches bemerkt. Am Sonntag sei das Museum wegen einer privaten Veranstaltung geschlossen gewesen. Erst am Montagmorgen habe eine Mitarbeiterin die leere Wand entdeckt.
+        "Herr Fischer will um neunzehn Uhr das Bild noch gesehen haben?", fragte Wagner. Der Direktor nickte. "Er sagt, er sei an dem Bild vorbeigegangen, und es habe dort gehangen wie immer."
+        "Dann muss es zwischen Samstagabend und Montagmorgen gestohlen worden sein", sagte Jonas. "Wer hatte in dieser Zeit einen Schlüssel?"
+        Es stellte sich heraus, dass es vier Personen waren: der Direktor selbst, Herr Fischer, die Restauratorin Frau Krause und ein Techniker, der für die Alarmanlage zuständig war. Der Techniker war seit einer Woche im Urlaub auf Mallorca. Er konnte es also nicht gewesen sein, es sei denn, er hätte jemandem seinen Schlüssel gegeben.
+        Frau Krause, eine kleine Frau mit grauen Haaren, die seit über dreißig Jahren im Museum arbeitete, wirkte ehrlich erschüttert. "Ich habe das Bild vor drei Wochen noch restauriert", erzählte sie. "Es war mein Lieblingsbild." Am Samstagabend sei sie mit ihrer Schwester im Theater gewesen. Die Schwester bestätigte das später am Telefon.
+        Blieb Herr Fischer. Er war erst seit vier Monaten im Museum angestellt, hatte Schulden und war am Sonntag mehrmals in der Nähe des Museums gesehen worden. Für Jonas war die Sache klar. "Er dürfte das Geld gut gebrauchen können", sagte er. "Und dass die Kamera ausgerechnet in seiner Schicht ausfällt, kann kein Zufall gewesen sein."
+        Wagner war nicht überzeugt. Fischer mochte Schulden haben, aber ein Dieb, der ein Bild für zwei Millionen stiehlt und am nächsten Tag vor dem Tatort spazieren geht, wäre ziemlich dumm. Außerdem hatte er ein Alibi: Am Samstagabend soll er bis Mitternacht mit Freunden Karten gespielt haben, und zwei von ihnen bestätigten das.
+        Am Abend saß Wagner allein in ihrem Büro und ging die Fotos aus dem dritten Saal noch einmal durch. Auf einem Foto vom vergangenen Freitag, das ein Besucher in den sozialen Medien geteilt hatte, war das Bild deutlich zu sehen. Wagner vergrößerte das Foto, verglich es mit einer Aufnahme aus dem Katalog und erstarrte. Die Farben waren etwas heller, und in der unteren Ecke fehlte die Unterschrift der Malerin. Dann fiel ihr noch etwas auf: Für den Samstagabend hatte Frau Krause ein Alibi. Wo sie am Sonntag gewesen war, hatte niemand gefragt.
+        Am nächsten Morgen fuhr sie mit Jonas zu Frau Krause. "Sie müssen das Bild schon vor drei Wochen ausgetauscht haben", sagte Wagner ruhig. "Bei der Restaurierung. Seitdem hing eine Kopie im Saal. Am Sonntag haben Sie die Kopie verschwinden lassen, damit niemand merkt, dass das Original schon lange weg ist."
+        Frau Krause schwieg lange. Dann begann sie zu weinen. Sie habe das Bild nicht verkaufen wollen, sagte sie, sie habe es nur nicht hergeben können. Dreißig Jahre lang habe sie es gepflegt, und jetzt hätte es für eine große Ausstellung nach Amerika reisen sollen. Dort hätten Fachleute die Kopie sofort erkannt. "Ich hatte Angst, dass es nie zurückkommt."
+        Das Original fand die Polizei noch am selben Tag, sorgfältig verpackt, im Schlafzimmer von Frau Krause. Die Kopie dagegen blieb verschwunden. Sie dürfte irgendwo in der Elster gelandet sein, aber das wollte Frau Krause nicht bestätigen.
+test:
+    - id: crime-test-01
+      type: gap
+      text: Er muss den Schlüssel verloren ___.
+      translation: Il a dû perdre la clé.
+      choices: [haben, sein, werden]
+      answers: [haben]
+    - id: crime-test-02
+      type: choose
+      prompt: Sie soll das Geld gestohlen haben.
+      choices: [Elle aurait volé l’argent., Elle aurait dû voler l’argent., Elle veut voler l’argent.]
+      answer: Elle aurait volé l’argent.
+    - id: crime-test-03
+      type: translate
+      from: fr
+      prompt: Ça ne peut pas être lui.
+      answers: [Er kann es nicht gewesen sein., Er kann das nicht gewesen sein., Das kann nicht er gewesen sein.]
+    - id: crime-test-04
+      type: gap
+      text: Der Zeuge ___ nichts gesehen haben, aber das glaubt ihm niemand.
+      translation: Le témoin prétend n’avoir rien vu, mais personne ne le croit.
+      choices: [will, soll, muss]
+      answers: [will]
+    - id: crime-test-05
+      type: translate
+      from: de
+      prompt: Das dürfte nicht leicht gewesen sein.
+      answers:
+          [
+              '[Ça|Cela] n’a sans doute pas été facile.',
+              '[Ça|Cela] n’a [probablement|certainement|sûrement] pas été facile.',
+              '[Ça|Cela|Ce] n’était sans doute pas facile.',
+              '[Ça|Cela|Ce] n’était [probablement|certainement|sûrement] pas facile.',
+              Ça n’a pas dû être facile.,
+              Ce n’a pas dû être facile.,
+              Cela n’a pas dû être facile.,
+          ]
+    - id: crime-test-06
+      type: build
+      from: fr
+      prompt: Elle a dû oublier le rendez-vous.
+      answer: Sie muss den Termin vergessen haben.
+      distractors: [hat, sein]
+    - {
+          id: crime-test-07,
+          type: listen,
+          mode: type,
+          text: Das Bild soll schon vor Wochen ausgetauscht worden sein.,
+          translation: Le tableau aurait été échangé il y a déjà des semaines.,
+      }
+    - id: crime-test-08
+      type: choose
+      from: fr
+      prompt: Il a peut-être raté le train.
+      choices: [Er könnte den Zug verpasst haben., Er konnte den Zug verpasst haben., Er könnte den Zug verpasst sein.]
+      answer: Er könnte den Zug verpasst haben.
+    - id: crime-test-09
+      type: gap
+      text: Das mag ___, aber es ist nicht die ganze Wahrheit.
+      translation: C’est possible, mais ce n’est pas toute la vérité.
+      answers: [sein, stimmen]
+    - id: crime-test-10
+      type: translate
+      from: fr
+      prompt: La police a arrêté le voleur.
+      answers:
+          [
+              'Die Polizei hat den Dieb [festgenommen|verhaftet].',
+              'Die Polizei [nahm den Dieb fest|verhaftete den Dieb].',
+          ]
+    - id: crime-test-11
+      type: translate
+      from: de
+      prompt: Sie wird den Zug verpasst haben.
+      answers:
+          [
+              Elle aura raté le train.,
+              'Elle a [sans doute|probablement|sûrement] raté le train.',
+              Elle a dû rater le train.,
+              Elle aura manqué le train.,
+              'Elle a [sans doute|probablement|sûrement] manqué le train.',
+              Elle a dû manquer le train.,
+          ]
+    - id: crime-test-12
+      type: gap
+      text: Die Zeugin hat vor Gericht ___.
+      translation: La témoin a fait sa déposition au tribunal.
+      choices: [ausgesagt, festgenommen, freigesprochen]
+      answers: [ausgesagt]
