@@ -1,0 +1,577 @@
+id: numbers
+title: Los números y la edad
+description: Contar hasta cien, decir qué tienes y cuántos años tienes, y dar un número de teléfono.
+cefr: A1
+
+words:
+    # Lesson count
+    - { text: zero, gloss: cero, number: 0 }
+    - { text: due, gloss: dos, number: 2 }
+    - { text: tre, gloss: tres, number: 3 }
+    - { text: quattro, gloss: cuatro, number: 4 }
+    - { text: cinque, gloss: cinco, number: 5 }
+    - { text: sette, gloss: siete, number: 7 }
+    - { text: otto, gloss: ocho, number: 8 }
+    - { text: nove, gloss: nueve, number: 9 }
+    - { text: dieci, gloss: diez, number: 10 }
+    - { text: numero, gloss: número }
+    - { text: quanti, gloss: cuántos }
+    - { text: quante, gloss: cuántas, lemma: quanti }
+    - { text: c'è, gloss: 'hay (con una cosa); ¿hay?' }
+    - { text: ci sono, gloss: 'hay (con varias cosas); ¿hay?' }
+    - { text: ci, gloss: "ahí (en c'è y ci sono); nos; a nosotros" }
+
+    # Lesson have
+    - { text: avere, gloss: tener; haber }
+    - { text: ho, gloss: tengo, lemma: avere }
+    - { text: hai, gloss: tienes (de tú), lemma: avere }
+    - { text: ha, gloss: tiene; usted tiene, lemma: avere }
+    - { text: abbiamo, gloss: tenemos, lemma: avere }
+    - { text: avete, gloss: tenéis; ustedes tienen, lemma: avere }
+    - { text: hanno, gloss: tienen, lemma: avere }
+    - { text: macchina, gloss: coche; carro; auto (no «máquina») }
+    - { text: bicicletta, gloss: bicicleta; bici }
+    - { text: computer, gloss: ordenador; computadora (igual en plural) }
+    - { text: fame, gloss: 'hambre (ho fame: tengo hambre)' }
+    - { text: sete, gloss: 'sed (ho sete: tengo sed)' }
+    - { text: freddo, gloss: 'frío (ho freddo: tengo frío)' }
+    - { text: caldo, gloss: 'calor; caliente (ho caldo: tengo calor); no es «caldo»' }
+
+    # Lesson age
+    - { text: undici, gloss: once, number: 11 }
+    - { text: dodici, gloss: doce, number: 12 }
+    - { text: tredici, gloss: trece, number: 13 }
+    - { text: quattordici, gloss: catorce, number: 14 }
+    - { text: quindici, gloss: quince, number: 15 }
+    - { text: sedici, gloss: dieciséis, number: 16 }
+    - { text: diciassette, gloss: diecisiete, number: 17 }
+    - { text: diciotto, gloss: dieciocho, number: 18 }
+    - { text: diciannove, gloss: diecinueve, number: 19 }
+    - { text: venti, gloss: veinte, number: 20 }
+    - { text: anno, gloss: año }
+    - { text: anni, gloss: años, lemma: anno }
+    - { text: quanti anni hai, gloss: '¿cuántos años tienes? (de tú)' }
+    - { text: bambino, gloss: niño }
+    - { text: bambina, gloss: niña }
+    - { text: bambini, gloss: niños, lemma: bambino }
+
+    # Lesson tens
+    - { text: ventuno, gloss: veintiuno, number: 21 }
+    - { text: ventidue, gloss: veintidós, number: 22 }
+    - { text: ventitré, gloss: veintitrés, number: 23 }
+    - { text: ventotto, gloss: veintiocho, number: 28 }
+    - { text: trenta, gloss: treinta, number: 30 }
+    - { text: trentacinque, gloss: treinta y cinco, number: 35 }
+    - { text: quarantotto, gloss: cuarenta y ocho, number: 48 }
+    - { text: quaranta, gloss: cuarenta, number: 40 }
+    - { text: cinquanta, gloss: cincuenta, number: 50 }
+    - { text: sessanta, gloss: sesenta, number: 60 }
+    - { text: settanta, gloss: setenta, number: 70 }
+    - { text: ottanta, gloss: ochenta, number: 80 }
+    - { text: novanta, gloss: noventa, number: 90 }
+    - { text: cento, gloss: cien; ciento, number: 100 }
+    - { text: qual è, gloss: '¿cuál es?; ¿qué es?' }
+    - { text: qual, gloss: 'cuál (qual è se escribe sin apóstrofo)' }
+
+    # Lesson phone
+    - { text: per favore, gloss: por favor }
+    - { text: per, gloss: por; para }
+    - { text: favore, gloss: favor }
+    - { text: scusi, gloss: disculpe; perdone (de usted) }
+    - { text: scusa, gloss: perdona; disculpa (de tú) }
+    - { text: giusto, gloss: correcto; justo }
+    - { text: certo, gloss: claro; por supuesto; seguro }
+    - { text: allora, gloss: entonces; pues; bueno }
+    - { text: ancora, gloss: todavía; aún; otra vez; más }
+
+lessons:
+    - id: count
+      title: Del uno al diez
+      tip: >-
+          Los números son primos de los nuestros: due, tre, quattro… Como en
+          español, no cambian (due gatti, tre case), y uno hace de artículo
+          delante de un sustantivo: un gatto, una casa. Quanti? es «¿cuántos?» y
+          quante? «¿cuántas?». Donde el español dice siempre hay, el italiano
+          distingue: c'è con una cosa, ci sono con varias.
+      words: [zero, due, tre, quattro, cinque, sette, otto, nove, dieci, numero, quanti, quante, c'è, ci sono, ci]
+      exercises:
+          - { id: count-01, type: choose, prompt: tre, choices: [tres, dos, trece], answer: tres }
+          - { id: count-02, type: match, pairs: [[due, dos], [cinque, cinco], [otto, ocho], [dieci, diez]] }
+          - {
+                id: count-03,
+                type: gap,
+                text: 'uno, due, ___, quattro',
+                translation: 'uno, dos, tres, cuatro',
+                choices: [tre, sei, sette],
+                answers: [tre],
+            }
+          - { id: count-04, type: listen, mode: type, text: Quattro gatti., translation: Cuatro gatos. }
+          - {
+                id: count-05,
+                type: translate,
+                from: es,
+                prompt: Tres perros y dos gatos.,
+                answers: [Tre cani e due gatti.],
+            }
+          - id: count-06
+            type: build
+            from: es
+            prompt: ¿Cuántos estudiantes hay?
+            answer: Quanti studenti ci sono?
+            distractors: [quante, c'è]
+          - id: count-07
+            type: translate
+            from: it
+            prompt: Ci sono nove ragazze e otto ragazzi.
+            answers: ['Hay nueve [chicas|muchachas] y ocho [chicos|muchachos].']
+          - {
+                id: count-08,
+                type: choose,
+                from: es,
+                prompt: '¿Cuántas casas?',
+                choices: ['Quante case?', 'Quanti case?', 'Quante casa?'],
+                answer: 'Quante case?',
+            }
+          - { id: count-09, type: translate, from: it, prompt: "C'è un gatto.", answers: [Hay un gato.] }
+          - {
+                id: count-10,
+                type: gap,
+                text: '___ un libro e sette penne.',
+                translation: 'Hay un libro y siete bolígrafos.',
+                choices: ["C'è", Ci sono],
+                answers: ["C'è"],
+            }
+          - {
+                id: count-11,
+                type: speak,
+                text: 'Uno, due, tre, quattro, cinque!',
+                translation: '¡Uno, dos, tres, cuatro, cinco!',
+            }
+
+    - id: have
+      title: Tengo hambre
+      tip: >-
+          Avere es «tener»: ho, hai, ha, abbiamo, avete, hanno. La h nunca
+          suena, como en español. Igual que nosotros, el italiano «tiene» hambre,
+          sed, frío y calor: ho fame, ho sete, ho freddo, ho caldo. Dos falsos
+          amigos: caldo es «calor» o «caliente», no el caldo de la sopa, y
+          macchina es el coche, no una máquina cualquiera.
+      words: [avere, ho, hai, ha, abbiamo, avete, hanno, macchina, bicicletta, computer, fame, sete, freddo, caldo]
+      exercises:
+          - {
+                id: have-01,
+                type: choose,
+                prompt: Ho fame.,
+                choices: [Tengo hambre., Tengo sed., Tengo frío.],
+                answer: Tengo hambre.,
+            }
+          - { id: have-02, type: match, pairs: [[ho, tengo], [hai, tienes], [abbiamo, tenemos], [hanno, tienen]] }
+          - {
+                id: have-03,
+                type: gap,
+                text: Marco ___ una macchina nuova.,
+                translation: Marco tiene un coche nuevo.,
+                choices: [ha, hai, ho],
+                answers: [ha],
+            }
+          - {
+                id: have-04,
+                type: translate,
+                from: it,
+                prompt: 'Hai sete?',
+                answers: ['¿[Tienes|Tenés|Tú tienes|Vos tenés] sed?'],
+            }
+          - {
+                id: have-05,
+                type: build,
+                from: es,
+                prompt: Tenemos un gato y un perro.,
+                answer: Abbiamo un gatto e un cane.,
+                distractors: [avete, una],
+            }
+          - id: have-06
+            type: listen
+            mode: pick
+            text: Avete una bicicletta?
+            translation: ¿Tenéis una bici?
+            choices: ['Avete una bicicletta?', Abbiamo una bicicletta., 'Hanno una bicicletta?']
+          - { id: have-07, type: translate, from: es, prompt: Tengo mucho frío., answers: ['[Io |]ho molto freddo.'] }
+          - {
+                id: have-08,
+                type: gap,
+                text: Loro ___ due computer.,
+                translation: Ellos tienen dos ordenadores.,
+                answers: [hanno],
+            }
+          - {
+                id: have-09,
+                type: choose,
+                from: es,
+                prompt: '¿Tienes hambre?',
+                choices: ['Hai fame?', 'Ha fame?', 'Sei fame?'],
+                answer: 'Hai fame?',
+            }
+          - id: have-10
+            type: translate
+            from: it
+            prompt: Non ho la macchina.
+            answers: ['[Yo |]no tengo [coche|carro|auto|el coche|el carro|el auto].']
+          - { id: have-11, type: speak, text: "Ho sete. C'è acqua?", translation: 'Tengo sed. ¿Hay agua?' }
+
+    - id: age
+      title: ¿Cuántos años tienes?
+      tip: >-
+          La edad se dice con avere, igual que en español: Ho diciotto anni,
+          «tengo dieciocho años». A un amigo se le pregunta Quanti anni hai?, y a
+          quien tratas de Lei, Quanti anni ha? Fíjate en la doble n de anni: en
+          italiano las consonantes dobles se pronuncian más largas, y anni no
+          suena como ani.
+      words:
+          [
+              undici,
+              dodici,
+              tredici,
+              quattordici,
+              quindici,
+              sedici,
+              diciassette,
+              diciotto,
+              diciannove,
+              venti,
+              anno,
+              anni,
+              quanti anni hai,
+              bambino,
+              bambina,
+              bambini,
+          ]
+      exercises:
+          - {
+                id: age-01,
+                type: choose,
+                prompt: Ho quindici anni.,
+                choices: [Tengo quince años., Tengo cincuenta años., Tengo cinco años.],
+                answer: Tengo quince años.,
+            }
+          - { id: age-02, type: match, pairs: [[undici, once], [dodici, doce], [sedici, dieciséis], [venti, veinte]] }
+          - id: age-03
+            type: gap
+            text: Quanti anni ___? — Ho dodici anni.
+            translation: ¿Cuántos años tienes? — Tengo doce años.
+            choices: [hai, sei]
+            answers: [hai]
+          - id: age-04
+            type: translate
+            from: es
+            prompt: ¿Cuántos años tienes?
+            answers: ['Quanti anni hai?', 'Tu quanti anni hai?', 'Quanti anni hai tu?']
+          - {
+                id: age-05,
+                type: build,
+                from: es,
+                prompt: Luca tiene dieciocho años.,
+                answer: Luca ha diciotto anni.,
+                distractors: [è, anno],
+            }
+          - {
+                id: age-06,
+                type: listen,
+                mode: type,
+                text: Il bambino ha sette anni.,
+                translation: El niño tiene siete años.,
+            }
+          - id: age-07
+            type: translate
+            from: it
+            prompt: Quanti anni ha, signora?
+            answers: ['¿[Cuántos años|Qué edad] tiene[ usted|], señora?']
+          - {
+                id: age-08,
+                type: translate,
+                from: es,
+                prompt: Tengo diecinueve años.,
+                answers: ['[Io |]ho diciannove anni.'],
+            }
+          - id: age-09
+            type: choose
+            from: es
+            prompt: Tiene catorce años.
+            choices: [Ha quattordici anni., È quattordici anni., Ha quattro anni.]
+            answer: Ha quattordici anni.
+          - {
+                id: age-10,
+                type: gap,
+                text: La bambina ha tre ___.,
+                translation: La niña tiene tres años.,
+                choices: [anni, anno],
+                answers: [anni],
+            }
+          - {
+                id: age-11,
+                type: speak,
+                text: 'Ho diciassette anni. E tu?',
+                translation: 'Tengo diecisiete años. ¿Y tú?',
+            }
+
+    - id: tens
+      title: Hasta cien
+      tip: >-
+          Desde cuarenta las decenas terminan en -anta, como nuestro -enta:
+          quaranta, cinquanta. Las unidades se pegan sin «y»: trentacinque, donde
+          el español dice treinta y cinco. Venti, trenta… pierden la última vocal
+          delante de uno y otto (ventuno, ventotto), y el tre final lleva tilde:
+          ventitré. Qual è, «¿cuál es?», se escribe sin apóstrofo.
+      words:
+          [
+              ventuno,
+              ventidue,
+              ventitré,
+              ventotto,
+              trenta,
+              trentacinque,
+              quarantotto,
+              quaranta,
+              cinquanta,
+              sessanta,
+              settanta,
+              ottanta,
+              novanta,
+              cento,
+              qual è,
+              qual,
+          ]
+      exercises:
+          - {
+                id: tens-01,
+                type: choose,
+                prompt: cinquanta,
+                choices: [cincuenta, quince, quinientos],
+                answer: cincuenta,
+            }
+          - {
+                id: tens-02,
+                type: match,
+                pairs: [[trenta, treinta], [quaranta, cuarenta], [settanta, setenta], [cento, cien]],
+            }
+          - {
+                id: tens-03,
+                type: gap,
+                text: 'venti, ventuno, ___, ventitré',
+                translation: 'veinte, veintiuno, veintidós, veintitrés',
+                choices: [ventidue, dodici],
+                answers: [ventidue],
+            }
+          - {
+                id: tens-04,
+                type: listen,
+                mode: type,
+                text: Ho trentacinque anni.,
+                translation: Tengo treinta y cinco años.,
+            }
+          - {
+                id: tens-05,
+                type: translate,
+                from: it,
+                prompt: Ci sono cento studenti.,
+                answers: [Hay cien estudiantes.],
+            }
+          - {
+                id: tens-06,
+                type: build,
+                from: es,
+                prompt: '¿Cuál es el número de Marco?',
+                answer: 'Qual è il numero di Marco?',
+                distractors: [quanti, la],
+            }
+          - {
+                id: tens-07,
+                type: translate,
+                from: es,
+                prompt: Tengo veintiocho años.,
+                answers: ['[Io |]ho ventotto anni.'],
+            }
+          - {
+                id: tens-08,
+                type: choose,
+                from: es,
+                prompt: veintiuno,
+                choices: [ventuno, undici, ventidue],
+                answer: ventuno,
+            }
+          - {
+                id: tens-09,
+                type: gap,
+                text: Giulia ha ___ anni.,
+                translation: Giulia tiene veintidós años.,
+                answers: [ventidue],
+            }
+          - id: tens-10
+            type: translate
+            from: it
+            prompt: 'Sessanta, settanta, ottanta, novanta, cento.'
+            answers: ['Sesenta, setenta, ochenta, noventa, cien.']
+          - {
+                id: tens-11,
+                type: speak,
+                text: 'Trenta, quaranta, cinquanta.',
+                translation: 'Treinta, cuarenta, cincuenta.',
+            }
+
+    - id: phone
+      title: El número de teléfono
+      tip: >-
+          Los números de teléfono se dicen cifra a cifra o de dos en dos: tre tre
+          otto, cinque due… Scusi es «disculpe», a quien tratas de Lei, y scusa
+          «perdona», a un amigo. Per favore es «por favor». Come, scusi? es el
+          «¿cómo dice?» de cuando no has entendido algo.
+      words: [per favore, per, favore, scusi, scusa, giusto, certo, allora, ancora]
+      exercises:
+          - id: phone-01
+            type: choose
+            prompt: Scusi, qual è il numero di telefono?
+            choices:
+                [
+                    'Disculpe, ¿cuál es el número de teléfono?',
+                    'Perdona, ¿cuántos años tienes?',
+                    'Disculpe, ¿dónde está el teléfono?',
+                ]
+            answer: 'Disculpe, ¿cuál es el número de teléfono?'
+          - {
+                id: phone-02,
+                type: match,
+                pairs: [[per favore, por favor], [scusa, perdona], [certo, claro], [giusto, correcto]],
+            }
+          - id: phone-03
+            type: gap
+            text: '___, signora, come si chiama?'
+            translation: 'Disculpe, señora, ¿cómo se llama?'
+            choices: [Scusi, Scusa]
+            answers: [Scusi]
+          - {
+                id: phone-04,
+                type: translate,
+                from: it,
+                prompt: 'Come, scusi?',
+                answers: ['¿[Cómo|Perdón|Perdone|Disculpe|Cómo dice]?', '¿Cómo, [disculpe|perdone|perdón]?'],
+            }
+          - id: phone-05
+            type: build
+            from: es
+            prompt: El número es tres tres ocho.
+            answer: Il numero è tre tre otto.
+            distractors: [trenta, ottanta]
+          - id: phone-06
+            type: listen
+            mode: type
+            text: 'Zero sei, quattro cinque, nove nove.'
+            translation: 'Cero seis, cuatro cinco, nueve nueve.'
+          - id: phone-07
+            type: translate
+            from: es
+            prompt: 'Disculpe, ¿es usted el señor Moretti?'
+            answers: ['Scusi, [Lei |]è il signor Moretti?']
+          - id: phone-08
+            type: choose
+            from: es
+            prompt: 'Perdona, ¿cómo te llamas?'
+            choices: ['Scusa, come ti chiami?', 'Scusi, come ti chiami?', 'Scusa, come si chiama?']
+            answer: 'Scusa, come ti chiami?'
+          - id: phone-09
+            type: translate
+            from: it
+            prompt: 'Certo, ecco il numero.'
+            answers: ['[Claro|Por supuesto|Cómo no|Seguro], [aquí está|aquí tiene|aquí tienes|este es] el número.']
+          - id: phone-10
+            type: gap
+            text: 'Allora, il numero è sei sei otto. È ___?'
+            translation: 'Entonces, el número es seis seis ocho. ¿Es correcto?'
+            answers: [giusto]
+          - id: phone-12
+            type: translate
+            from: it
+            prompt: Marco è ancora qui?
+            answers:
+                [
+                    '¿Marco [todavía|aún] está [aquí|acá]?',
+                    '¿[Todavía|Aún] está Marco [aquí|acá]?',
+                    '¿Está Marco [aquí|acá] todavía?',
+                    '¿[Marco sigue|Sigue Marco] [aquí|acá]?',
+                ]
+          - {
+                id: phone-11,
+                type: speak,
+                text: 'Scusi, il numero di telefono, per favore.',
+                translation: 'Disculpe, el número de teléfono, por favor.',
+            }
+
+reading:
+    title: Il numero di telefono
+    text: |
+        Signora Colombo: Buongiorno. Come si chiama, per favore?
+        Matteo: Buongiorno, mi chiamo Matteo Esposito.
+        Signora Colombo: Quanti anni ha?
+        Matteo: Ho ventotto anni.
+        Signora Colombo: E qual è il numero di telefono?
+        Matteo: Tre tre otto, cinque due, sette nove.
+        Signora Colombo: Come, scusi?
+        Matteo: Certo: tre tre otto, cinque due, sette nove.
+        Signora Colombo: Giusto. Ha una macchina?
+        Matteo: No, non ho la macchina. Ho una bicicletta.
+        Signora Colombo: Allora, ci sono ventidue studenti: dodici ragazze e dieci ragazzi.
+        Matteo: Ci sono studenti inglesi?
+        Signora Colombo: Sì, ci sono tre studenti inglesi e due americani. Sono tutti molto simpatici.
+        Matteo: Grazie, signora. Arrivederci!
+        Signora Colombo: Prego. Arrivederci!
+
+test:
+    - { id: numbers-test-01, type: choose, prompt: diciotto, choices: [dieciocho, ochenta, ocho], answer: dieciocho }
+    - {
+          id: numbers-test-02,
+          type: gap,
+          text: Noi ___ un cane.,
+          translation: Tenemos un perro.,
+          choices: [abbiamo, avete, hanno],
+          answers: [abbiamo],
+      }
+    - { id: numbers-test-03, type: translate, from: es, prompt: Tengo hambre., answers: ['[Io |]ho fame.'] }
+    - {
+          id: numbers-test-04,
+          type: build,
+          from: es,
+          prompt: '¿Cuántos años tiene Anna?',
+          answer: 'Quanti anni ha Anna?',
+          distractors: [hai, è],
+      }
+    - {
+          id: numbers-test-05,
+          type: listen,
+          mode: pick,
+          text: Ho quarantotto anni.,
+          translation: Tengo cuarenta y ocho años.,
+          choices: [Ho quarantotto anni., Ho ventotto anni., Ho quattordici anni.],
+      }
+    - { id: numbers-test-06, type: translate, from: it, prompt: Ci sono quattro bambini., answers: [Hay cuatro niños.] }
+    - {
+          id: numbers-test-07,
+          type: gap,
+          text: 'Quante ___ ci sono?',
+          translation: '¿Cuántas chicas hay?',
+          choices: [ragazze, ragazzi],
+          answers: [ragazze],
+      }
+    - {
+          id: numbers-test-08,
+          type: translate,
+          from: es,
+          prompt: '¿Tienes un ordenador?',
+          answers: ['[Tu |]hai un computer?'],
+      }
+    - { id: numbers-test-09, type: listen, mode: type, text: Novanta., translation: Noventa. }
+    - {
+          id: numbers-test-10,
+          type: choose,
+          from: es,
+          prompt: 'Disculpe, ¿hay una escuela por aquí?',
+          choices: ["Scusi, c'è una scuola qui?", 'Scusi, ci sono una scuola qui?', 'Scusi, è una scuola qui?'],
+          answer: "Scusi, c'è una scuola qui?",
+      }
