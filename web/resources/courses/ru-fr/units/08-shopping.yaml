@@ -1,0 +1,568 @@
+id: shopping
+title: Les achats et l’argent
+description: 'Demander les prix, compter en roubles, dire ce qu’il n’y a pas, acheter à la bouteille et au kilo, et choisir des vêtements : le génitif.'
+cefr: A2
+words:
+    - { text: сто́ит, gloss: coûte, lemma: сто́ить }
+    - { text: сто́ят, gloss: coûtent, lemma: сто́ить }
+    - { text: сто́ить, gloss: coûter }
+    - { text: рубль, gloss: rouble }
+    - { text: рубля́, gloss: 'roubles (après 2, 3, 4)', lemma: рубль }
+    - { text: рубле́й, gloss: roubles (après 5 et plus), lemma: рубль }
+    - { text: сто, gloss: cent, number: 100 }
+    - { text: две́сти, gloss: deux cents, number: 200 }
+    - { text: три́ста, gloss: trois cents, number: 300 }
+    - { text: четы́реста, gloss: quatre cents, number: 400 }
+    - { text: пятьсо́т, gloss: cinq cents, number: 500 }
+    - { text: ты́сяча, gloss: mille, number: 1000 }
+    - { text: ты́сячи, gloss: 'mille (après 2, 3, 4)', lemma: ты́сяча, number: 1000 }
+    - { text: ты́сячу, gloss: 'mille (en complément : сто́ит ты́сячу)', lemma: ты́сяча, number: 1000 }
+    - { text: продаве́ц, gloss: vendeur }
+    - { text: я́блоки, gloss: pommes, lemma: я́блоко }
+    - { text: хле́ба, gloss: pain (après нет ; et « de pain »), lemma: хлеб }
+    - { text: молока́, gloss: lait (après нет ; et « de lait »), lemma: молоко́ }
+    - { text: воды́, gloss: eau (après нет ; et « d’eau »), lemma: вода́ }
+    - { text: сы́ра, gloss: fromage (après нет ; et « de fromage »), lemma: сыр }
+    - { text: ры́бы, gloss: poisson (après нет ; et « de poisson »), lemma: ры́ба }
+    - { text: мя́са, gloss: viande (après нет ; et « de viande »), lemma: мя́со }
+    - { text: ча́я, gloss: thé (après нет ; et « de thé »), lemma: чай }
+    - { text: сего́дня, gloss: aujourd’hui }
+    - { text: к сожале́нию, gloss: malheureusement }
+    - { text: маши́ны, gloss: voiture (après нет ; et « de voiture »), lemma: маши́на }
+    - { text: соба́ки, gloss: chien (après нет ; et « du chien »), lemma: соба́ка }
+    - { text: маши́ну, gloss: voiture (en complément), lemma: маши́на }
+    - { text: де́ньги, gloss: argent (la monnaie) }
+    - { text: де́нег, gloss: argent (après нет), lemma: де́ньги }
+    - { text: вре́мя, gloss: temps }
+    - { text: вре́мени, gloss: temps (après нет), lemma: вре́мя }
+    - { text: телефо́на, gloss: téléphone (après нет ; et « de téléphone »), lemma: телефо́н }
+    - { text: буты́лка, gloss: bouteille }
+    - { text: буты́лку, gloss: bouteille (en complément), lemma: буты́лка }
+    - { text: паке́т, gloss: 'brique (de lait, de jus) ; sac' }
+    - { text: килогра́мм, gloss: kilogramme ; kilo }
+    - { text: ма́ло, gloss: peu ; pas beaucoup }
+    - { text: со́ка, gloss: jus (après нет ; et « de jus »), lemma: сок }
+    - { text: карто́шки, gloss: pommes de terre (après нет ; et « de pommes de terre »), lemma: карто́шка }
+    - { text: ма́мы, gloss: de maman, lemma: ма́ма }
+    - { text: па́пы, gloss: de papa, lemma: па́па }
+    - { text: э́тот, gloss: ce ; cet (avec un mot masculin) }
+    - { text: э́ти, gloss: ces }
+    - { text: руба́шка, gloss: chemise }
+    - { text: руба́шку, gloss: chemise (en complément), lemma: руба́шка }
+    - { text: ку́ртка, gloss: veste ; blouson }
+    - { text: ку́ртку, gloss: veste (en complément), lemma: ку́ртка }
+    - { text: пла́тье, gloss: robe }
+    - { text: брю́ки, gloss: pantalon }
+    - { text: сви́тер, gloss: pull }
+    - { text: кра́сный, gloss: rouge }
+    - { text: кра́сная, gloss: rouge (avec un mot féminin), lemma: кра́сный }
+    - { text: кра́сную, gloss: 'rouge (féminin, en complément)', lemma: кра́сный }
+    - { text: си́ний, gloss: bleu ; bleu foncé }
+    - { text: си́няя, gloss: bleue (avec un mot féminin), lemma: си́ний }
+    - { text: чёрный, gloss: noir }
+    - { text: чёрные, gloss: noirs (avec un mot pluriel), lemma: чёрный }
+    - { text: чёрную, gloss: 'noire (féminin, en complément)', lemma: чёрный }
+    - { text: бе́лый, gloss: blanc }
+    - { text: бе́лое, gloss: blanc (avec un mot neutre), lemma: бе́лый }
+    - { text: зелёный, gloss: vert }
+    - { text: купи́ть, gloss: acheter }
+    - { text: до́рого, gloss: c’est cher ; cher }
+    - { text: дёшево, gloss: ce n’est pas cher ; bon marché }
+    - { text: дорого́й, gloss: cher ; coûteux }
+    - { text: дешёвый, gloss: bon marché ; pas cher }
+    - { text: дешёвая, gloss: bon marché (avec un mot féminin), lemma: дешёвый }
+lessons:
+    - id: how-much
+      title: Combien ça coûte ?
+      tip: 'Ско́лько сто́ит? veut dire « combien ça coûte ? », et Ско́лько сто́ят? pour plusieurs choses. Le mot рубль change après les nombres, comme год : оди́н рубль, два рубля́, пять рубле́й. Les centaines s’écrivent en un mot : сто, две́сти, три́ста, четы́реста, пятьсо́т. Le russe dit сто два, « cent deux », sans « et » ni trait d’union, comme le français.'
+      words:
+          [
+              сто́ит,
+              сто́ят,
+              сто́ить,
+              рубль,
+              рубля́,
+              рубле́й,
+              сто,
+              две́сти,
+              три́ста,
+              четы́реста,
+              пятьсо́т,
+              ты́сяча,
+              ты́сячи,
+              ты́сячу,
+              продаве́ц,
+              я́блоки,
+          ]
+      exercises:
+          - id: how-much-01
+            type: match
+            pairs:
+                - [сто, cent]
+                - [две́сти, deux cents]
+                - [три́ста, trois cents]
+                - [пятьсо́т, cinq cents]
+                - [ты́сяча, mille]
+          - id: how-much-02
+            type: choose
+            prompt: Ско́лько сто́ит сыр?
+            choices: ['Combien coûte le fromage ?', 'Le fromage est bon ?', 'Où est le fromage ?']
+            answer: Combien coûte le fromage ?
+          - id: how-much-03
+            type: gap
+            text: Хлеб сто́ит пятьдеся́т ___.
+            translation: Le pain coûte cinquante roubles.
+            choices: [рубле́й, рубля́, рубль]
+            answers: [рубле́й]
+          - id: how-much-04
+            type: gap
+            text: Сок сто́ит сто два ___.
+            translation: Le jus coûte cent deux roubles.
+            choices: [рубля́, рубле́й, рубль]
+            answers: [рубля́]
+          - id: how-much-05
+            type: gap
+            text: Ско́лько ___ я́блоки?
+            translation: Combien coûtent les pommes ?
+            choices: [сто́ят, сто́ит]
+            answers: [сто́ят]
+          - id: how-much-06
+            type: translate
+            prompt: Ко́фе сто́ит две́сти рубле́й.
+            answers:
+                [
+                    Le café coûte deux cents roubles.,
+                    'Le café, c’est deux cents roubles.',
+                    Le café fait deux cents roubles.,
+                ]
+          - id: how-much-07
+            type: translate
+            from: fr
+            prompt: Combien coûte la salade ?
+            answers: ['Ско́лько сто́ит сала́т?']
+          - id: how-much-08
+            type: build
+            from: fr
+            prompt: Le poisson coûte cinq cents roubles.
+            answer: Ры́ба сто́ит пятьсо́т рубле́й.
+            distractors: [сто́ят, рубля́]
+          - id: how-much-09
+            type: listen
+            mode: pick
+            text: Ты́сяча рубле́й.
+            translation: Mille roubles.
+            choices: [Ты́сяча рубле́й., Сто рубле́й., Три́ста рубле́й.]
+          - {
+                id: how-much-10,
+                type: listen,
+                mode: type,
+                text: 'Ско́лько сто́ят блины́?',
+                translation: 'Combien coûtent les crêpes ?',
+            }
+          - id: how-much-11
+            type: choose
+            from: fr
+            prompt: Quatre cents
+            choices: [четы́реста, четы́рнадцать, со́рок]
+            answer: четы́реста
+          - { id: how-much-12, type: speak, text: 'Ско́лько сто́ит молоко́?', translation: 'Combien coûte le lait ?' }
+    - id: no-bread
+      title: Il n’y a pas de pain
+      tip: 'Нет suivi d’un nom veut dire « il n’y a pas de », et le nom se met au génitif : нет хле́ба, « il n’y a pas de pain ». Pensez à ce « de » : le génitif russe répond très souvent au « de » français. Les noms masculins et neutres se terminent en -а (ou -я), les féminins en -ы (ou -и) : нет молока́, нет воды́, нет ры́бы. Ко́фе et метро́ ne changent jamais.'
+      words: [хле́ба, молока́, воды́, сы́ра, ры́бы, мя́са, ча́я, сего́дня, к сожале́нию]
+      exercises:
+          - id: no-bread-01
+            type: match
+            pairs:
+                - [сего́дня, aujourd’hui]
+                - [к сожале́нию, malheureusement]
+                - [хле́ба, pain (après нет)]
+                - [воды́, eau (après нет)]
+          - id: no-bread-02
+            type: choose
+            prompt: Нет молока́.
+            choices: [Il n’y a pas de lait., 'Non, c’est du lait.', Voici le lait.]
+            answer: Il n’y a pas de lait.
+          - id: no-bread-03
+            type: gap
+            text: У нас нет ___.
+            translation: Nous n’avons pas de pain.
+            choices: [хле́ба, хлеб]
+            answers: [хле́ба]
+          - id: no-bread-04
+            type: gap
+            text: Сего́дня нет ___.
+            translation: Il n’y a pas de poisson aujourd’hui.
+            choices: [ры́бы, ры́ба, ры́бу]
+            answers: [ры́бы]
+          - id: no-bread-05
+            type: gap
+            text: До́ма нет ___.
+            translation: Il n’y a pas d’eau à la maison.
+            choices: [воды́, вода́, во́ду]
+            answers: [воды́]
+          - id: no-bread-06
+            type: translate
+            prompt: К сожале́нию, сего́дня нет мя́са.
+            answers:
+                [
+                    'Malheureusement, il n’y a pas de viande aujourd’hui.',
+                    '[Malheureusement|Désolé], aujourd’hui il n’y a pas de viande.',
+                    Il n’y a malheureusement pas de viande aujourd’hui.,
+                    'Malheureusement, nous n’avons pas de viande aujourd’hui.',
+                ]
+          - id: no-bread-07
+            type: translate
+            from: fr
+            prompt: Il n’y a pas de thé.
+            answers: [Нет ча́я., Ча́я нет.]
+          - id: no-bread-08
+            type: build
+            from: fr
+            prompt: Il n’y a pas de fromage au magasin.
+            answer: В магази́не нет сы́ра.
+            answers: [Нет сы́ра в магази́не.]
+            distractors: [сыр, есть]
+          - id: no-bread-09
+            type: listen
+            mode: pick
+            text: Здесь нет метро́.
+            translation: Il n’y a pas de métro ici.
+            choices: [Здесь нет метро́., Здесь есть метро́., Там нет метро́.]
+          - {
+                id: no-bread-10,
+                type: listen,
+                mode: type,
+                text: Сего́дня нет молока́.,
+                translation: Il n’y a pas de lait aujourd’hui.,
+            }
+          - id: no-bread-11
+            type: translate
+            prompt: Ры́ба есть, а мя́са нет.
+            answers:
+                [
+                    'Il y a du poisson, mais [il n’y a pas de viande|pas de viande].',
+                    '[Du poisson, il y en a|Le poisson, il y en a], mais pas de viande.',
+                ]
+          - {
+                id: no-bread-12,
+                type: speak,
+                text: 'К сожале́нию, хле́ба нет.',
+                translation: 'Malheureusement, il n’y a pas de pain.',
+            }
+    - id: dont-have
+      title: Je n’ai pas de voiture
+      tip: '« Je n’ai pas » se dit у меня́ нет, et ce qu’on n’a pas se met au génitif, comme après « pas de » : у меня́ нет маши́ны, « je n’ai pas de voiture ». Де́ньги, « l’argent », est toujours au pluriel : у меня́ нет де́нег. Вре́мя, « le temps », est neutre, avec des formes irrégulières : вре́мени.'
+      words: [маши́ны, соба́ки, маши́ну, де́ньги, де́нег, вре́мя, вре́мени, телефо́на]
+      exercises:
+          - id: dont-have-01
+            type: match
+            pairs:
+                - [де́ньги, argent]
+                - [вре́мя, temps]
+                - [маши́ны, voiture (après нет)]
+                - [де́нег, argent (après нет)]
+          - id: dont-have-02
+            type: choose
+            prompt: У меня́ нет вре́мени.
+            choices: [Je n’ai pas le temps., J’ai le temps., Tu n’as pas le temps.]
+            answer: Je n’ai pas le temps.
+          - id: dont-have-03
+            type: gap
+            text: У него́ нет ___.
+            translation: Il n’a pas de voiture.
+            choices: [маши́ны, маши́на, маши́ну]
+            answers: [маши́ны]
+          - id: dont-have-04
+            type: gap
+            text: У нас нет ___.
+            translation: Nous n’avons pas d’argent.
+            choices: [де́нег, де́ньги]
+            answers: [де́нег]
+          - id: dont-have-05
+            type: gap
+            text: У тебя́ есть ___?
+            translation: Tu as le temps ?
+            choices: [вре́мя, вре́мени]
+            answers: [вре́мя]
+          - id: dont-have-06
+            type: translate
+            prompt: У неё нет бра́та, но у неё есть сестра́.
+            answers: ['Elle n’a pas de frère, mais elle a une sœur.']
+          - id: dont-have-07
+            type: translate
+            from: fr
+            prompt: Je n’ai pas de chien.
+            answers: [У меня́ нет соба́ки.]
+          - id: dont-have-08
+            type: build
+            from: fr
+            prompt: Vous avez de l’argent ?
+            answer: У вас есть де́ньги?
+            distractors: [де́нег, нет]
+          - id: dont-have-09
+            type: listen
+            mode: pick
+            text: У него́ нет телефо́на.
+            translation: Il n’a pas de téléphone.
+            choices: [У него́ нет телефо́на., У него́ есть телефо́н., У неё нет телефо́на.]
+          - {
+                id: dont-have-10,
+                type: listen,
+                mode: type,
+                text: 'У тебя́ нет вре́мени?',
+                translation: 'Tu n’as pas le temps ?',
+            }
+          - id: dont-have-11
+            type: choose
+            from: fr
+            prompt: Ils n’ont pas de voiture.
+            choices: [У них нет маши́ны., У них нет маши́на., Они́ нет маши́ны.]
+            answer: У них нет маши́ны.
+          - { id: dont-have-12, type: speak, text: У меня́ нет де́нег., translation: Je n’ai pas d’argent. }
+    - id: bottle
+      title: Une bouteille d’eau
+      tip: 'Le génitif sert aussi à dire « de » : буты́лка воды́, « une bouteille d’eau », кварти́ра ма́мы, « l’appartement de maman ». Après мно́го, « beaucoup de », et ма́ло, « peu de », on emploie aussi le génitif : мно́го воды́. Буты́лка devient буты́лку quand c’est le complément d’objet : Да́йте буты́лку молока́.'
+      words: [буты́лка, буты́лку, паке́т, килогра́мм, ма́ло, со́ка, карто́шки, ма́мы, па́пы]
+      exercises:
+          - id: bottle-01
+            type: match
+            pairs:
+                - [буты́лка, bouteille]
+                - [паке́т, brique]
+                - [килогра́мм, kilo]
+                - [ма́ло, peu]
+          - id: bottle-02
+            type: choose
+            prompt: Буты́лка воды́
+            choices: [une bouteille d’eau, un verre d’eau, une bouteille de jus]
+            answer: une bouteille d’eau
+          - id: bottle-03
+            type: gap
+            text: Да́йте, пожа́луйста, паке́т ___.
+            translation: Une brique de lait, s’il vous plaît.
+            choices: [молока́, молоко́]
+            answers: [молока́]
+          - id: bottle-04
+            type: gap
+            text: Мне килогра́мм ___, пожа́луйста.
+            translation: Un kilo de pommes de terre, s’il vous plaît.
+            choices: [карто́шки, карто́шка, карто́шку]
+            answers: [карто́шки]
+          - id: bottle-05
+            type: gap
+            text: Э́то маши́на ___.
+            translation: C’est la voiture de papa.
+            choices: [па́пы, па́па, па́пу]
+            answers: [па́пы]
+          - id: bottle-06
+            type: translate
+            prompt: У нас ма́ло вре́мени.
+            answers:
+                ['Nous [n’avons pas beaucoup de|avons peu de|avons très peu de] temps.', On n’a pas beaucoup de temps.]
+          - id: bottle-07
+            type: translate
+            from: fr
+            prompt: Donnez-moi une bouteille de jus, s’il vous plaît.
+            answers: ['Да́йте, пожа́луйста, буты́лку со́ка.', 'Да́йте буты́лку со́ка, пожа́луйста.']
+          - id: bottle-08
+            type: build
+            from: fr
+            prompt: C’est l’appartement de maman.
+            answer: Э́то кварти́ра ма́мы.
+            distractors: [ма́ма, ма́му]
+          - id: bottle-09
+            type: listen
+            mode: pick
+            text: Ско́лько сто́ит паке́т со́ка?
+            translation: Combien coûte une brique de jus ?
+            choices: ['Ско́лько сто́ит паке́т со́ка?', 'Ско́лько сто́ит паке́т молока́?', 'Ско́лько сто́ит буты́лка со́ка?']
+          - {
+                id: bottle-10,
+                type: listen,
+                mode: type,
+                text: Здесь мно́го воды́.,
+                translation: Il y a beaucoup d’eau ici.,
+            }
+          - id: bottle-11
+            type: translate
+            prompt: Э́то кни́га бра́та.
+            answers: ['C’est le livre [de mon frère|du frère].', '[Ce livre est|C’est] à mon frère.']
+          - {
+                id: bottle-12,
+                type: speak,
+                text: 'Мне буты́лку воды́, пожа́луйста.',
+                translation: 'Une bouteille d’eau pour moi, s’il vous plaît.',
+            }
+    - id: clothes
+      title: Les vêtements et les couleurs
+      tip: 'Э́тот, « ce », s’accorde lui aussi : э́тот сви́тер, э́та ку́ртка, э́то пла́тье, э́ти брю́ки. Comme « pantalon » se dit au pluriel en russe, брю́ки prend э́ти. Си́ний, « bleu foncé », a des terminaisons molles : си́няя, си́нее. Un adjectif féminin complément d’objet se termine en -ую : Я хочу́ купи́ть кра́сную руба́шку.'
+      words:
+          [
+              э́тот,
+              э́ти,
+              руба́шка,
+              руба́шку,
+              ку́ртка,
+              ку́ртку,
+              пла́тье,
+              брю́ки,
+              сви́тер,
+              кра́сный,
+              кра́сная,
+              кра́сную,
+              си́ний,
+              си́няя,
+              чёрный,
+              чёрные,
+              чёрную,
+              бе́лый,
+              бе́лое,
+              зелёный,
+              купи́ть,
+              до́рого,
+              дёшево,
+              дорого́й,
+              дешёвый,
+              дешёвая,
+          ]
+      exercises:
+          - id: clothes-01
+            type: match
+            pairs:
+                - [руба́шка, chemise]
+                - [ку́ртка, veste]
+                - [пла́тье, robe]
+                - [брю́ки, pantalon]
+                - [сви́тер, pull]
+          - id: clothes-02
+            type: match
+            pairs:
+                - [кра́сный, rouge]
+                - [си́ний, bleu]
+                - [чёрный, noir]
+                - [бе́лый, blanc]
+                - [зелёный, vert]
+          - id: clothes-03
+            type: gap
+            text: Ско́лько сто́ит ___ ку́ртка?
+            translation: Combien coûte cette veste ?
+            choices: [э́та, э́тот, э́ти]
+            answers: [э́та]
+          - id: clothes-04
+            type: gap
+            text: Я хочу́ купи́ть ___ руба́шку.
+            translation: Je veux acheter une chemise rouge.
+            choices: [кра́сную, кра́сная, кра́сный]
+            answers: [кра́сную]
+          - id: clothes-05
+            type: choose
+            prompt: Бе́лое пла́тье
+            choices: [une robe blanche, une robe rouge, une chemise blanche]
+            answer: une robe blanche
+          - id: clothes-06
+            type: translate
+            prompt: Э́ти чёрные брю́ки сто́ят ты́сячу рубле́й.
+            answers: [Ce pantalon noir coûte mille roubles.]
+          - id: clothes-07
+            type: translate
+            prompt: Э́тот сви́тер краси́вый, но дорого́й.
+            answers: ['Ce pull est [beau|joli], mais [cher|il est cher|il coûte cher].']
+          - id: clothes-08
+            type: translate
+            from: fr
+            prompt: Cette veste bleue n’est pas chère.
+            answers: [Э́та си́няя ку́ртка дешёвая.]
+          - id: clothes-09
+            type: build
+            from: fr
+            prompt: Je veux acheter une veste noire.
+            answer: Я хочу́ купи́ть чёрную ку́ртку.
+            distractors: [чёрный, ку́ртка]
+          - id: clothes-10
+            type: listen
+            mode: pick
+            text: Э́то о́чень до́рого!
+            translation: C’est très cher !
+            choices: [Э́то о́чень до́рого!, Э́то о́чень дёшево!, Э́то о́чень вку́сно!]
+          - {
+                id: clothes-11,
+                type: listen,
+                mode: type,
+                text: Э́тот сви́тер о́чень дорого́й.,
+                translation: Ce pull est très cher.,
+            }
+          - {
+                id: clothes-12,
+                type: speak,
+                text: 'Ско́лько сто́ит э́тот зелёный сви́тер?',
+                translation: 'Combien coûte ce pull vert ?',
+            }
+reading:
+    title: На ры́нке
+    text: |
+        О́льга и Ми́ша на ры́нке.
+        Ми́ша: Здра́вствуйте! Ско́лько сто́ят я́блоки?
+        Продаве́ц: Сто рубле́й килогра́мм.
+        Ми́ша: Да́йте, пожа́луйста, килогра́мм. А карто́шка есть?
+        Продаве́ц: К сожале́нию, карто́шки сего́дня нет. Есть ры́ба и мя́со.
+        О́льга: Ско́лько сто́ит ры́ба?
+        Продаве́ц: Пятьсо́т рубле́й.
+        О́льга: Э́то до́рого! У нас ма́ло де́нег.
+        Ми́ша: Хорошо́, ры́бу не хоти́м. Да́йте, пожа́луйста, хлеб и паке́т молока́.
+        Продаве́ц: Хле́ба нет, а молоко́ есть. Вот, пожа́луйста. Сто два́дцать рубле́й.
+        О́льга: Спаси́бо! До свида́ния!
+        В магази́не О́льга ви́дит кра́сную ку́ртку. Она́ сто́ит три ты́сячи рубле́й. Э́то дёшево!
+        О́льга хо́чет купи́ть ку́ртку, но у неё нет де́нег.
+        О́льга: Ми́ша, у тебя́ есть де́ньги?
+        Ми́ша: Нет, у меня́ то́же нет де́нег!
+test:
+    - id: shopping-test-01
+      type: choose
+      prompt: Ско́лько сто́ят брю́ки?
+      choices: ['Combien coûte le pantalon ?', 'Où est le pantalon ?', 'Combien coûte la chemise ?']
+      answer: Combien coûte le pantalon ?
+    - id: shopping-test-02
+      type: choose
+      from: fr
+      prompt: Je n’ai pas d’argent.
+      choices: [У меня́ нет де́нег., У меня́ есть де́ньги., У меня́ нет де́ньги.]
+      answer: У меня́ нет де́нег.
+    - id: shopping-test-03
+      type: gap
+      text: Сего́дня нет ___.
+      translation: Il n’y a pas de fromage aujourd’hui.
+      choices: [сы́ра, сыр]
+      answers: [сы́ра]
+    - id: shopping-test-04
+      type: listen
+      mode: pick
+      text: Три́ста рубле́й.
+      translation: Trois cents roubles.
+      choices: [Три́ста рубле́й., Три рубля́., Четы́реста рубле́й.]
+    - id: shopping-test-05
+      type: translate
+      prompt: У нас нет вре́мени.
+      answers: [Nous n’avons pas le temps., On n’a pas le temps., Nous n’avons pas de temps.]
+    - id: shopping-test-06
+      type: build
+      from: fr
+      prompt: Je veux acheter une veste rouge.
+      answer: Я хочу́ купи́ть кра́сную ку́ртку.
+      distractors: [кра́сная, ку́ртка]
+    - id: shopping-test-07
+      type: translate
+      from: fr
+      prompt: Il n’y a pas de café ?
+      answers: ['Нет ко́фе?', 'Ко́фе нет?']
+    - {
+          id: shopping-test-08,
+          type: listen,
+          mode: type,
+          text: 'Да́йте, пожа́луйста, килогра́мм карто́шки.',
+          translation: 'Un kilo de pommes de terre, s’il vous plaît.',
+      }
+    - id: shopping-test-09
+      type: translate
+      prompt: Э́то телефо́н па́пы.
+      answers: [C’est le téléphone de papa., '[Ce téléphone est|C’est] à papa.', C’est le téléphone de mon père.]
