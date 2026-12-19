@@ -1,0 +1,625 @@
+id: shopping
+title: Les courses et l’argent
+description: Dire ce qui manque, demander des quantités et des prix, faire ses courses au marché et choisir des vêtements.
+cefr: A1
+
+words:
+    # Lesson there-is-no
+    - { text: хлі́ба, gloss: pain (génitif), lemma: хліб }
+    - { text: молока́, gloss: lait (génitif), lemma: молоко́ }
+    - { text: води́, gloss: eau (génitif), lemma: вода́ }
+    - { text: ка́ви, gloss: café (génitif), lemma: ка́ва }
+    - { text: ча́ю, gloss: thé (génitif), lemma: чай }
+    - { text: со́ку, gloss: jus (génitif), lemma: сік }
+    - { text: си́ру, gloss: fromage (génitif), lemma: сир }
+    - { text: карто́плі, gloss: pommes de terre (génitif), lemma: карто́пля }
+    - { text: цу́кор, gloss: sucre }
+    - { text: цу́кру, gloss: sucre (génitif), lemma: цу́кор }
+    - { text: ма́сло, gloss: beurre ; huile }
+    - { text: ма́сла, gloss: beurre (génitif), lemma: ма́сло }
+    - { text: сіль, gloss: sel }
+    - { text: со́лі, gloss: sel (génitif), lemma: сіль }
+
+    # Lesson how-much
+    - { text: кілогра́м, gloss: kilogramme ; kilo }
+    - { text: кілогра́ми, gloss: 'kilos (après 2, 3, 4)', lemma: кілогра́м }
+    - { text: пля́шка, gloss: bouteille }
+    - { text: пля́шку, gloss: bouteille (complément), lemma: пля́шка }
+    - { text: паке́т, gloss: brique ; paquet ; sachet }
+    - { text: шмато́к, gloss: morceau ; tranche }
+    - { text: тро́хи, gloss: un peu ; un peu de }
+    - { text: я́блуко, gloss: pomme }
+    - { text: я́блука, gloss: pommes, lemma: я́блуко }
+    - { text: я́блук, gloss: 'pommes (après 5 et plus, скі́льки, кілогра́м)', lemma: я́блуко }
+    - { text: я́йця, gloss: œufs, lemma: яйце́ }
+    - { text: яйце́, gloss: œuf }
+    - { text: яє́ць, gloss: 'œufs (après 5 et plus, скі́льки)', lemma: яйце́ }
+
+    # Lesson prices
+    - { text: ко́штує, gloss: coûte, lemma: ко́штувати }
+    - { text: ко́штують, gloss: coûtent, lemma: ко́штувати }
+    - { text: ко́штувати, gloss: coûter }
+    - { text: гри́вня, gloss: hryvnia (la monnaie ukrainienne) }
+    - { text: гри́вні, gloss: 'hryvnias (après 2, 3, 4)', lemma: гри́вня }
+    - { text: гри́вень, gloss: hryvnias (après 5 et plus), lemma: гри́вня }
+    - { text: ти́сяча, gloss: mille, number: 1000 }
+    - { text: ти́сячу, gloss: mille (complément), lemma: ти́сяча, number: 1000 }
+    - { text: до́рого, gloss: c’est cher ; cher }
+    - { text: деше́во, gloss: ce n’est pas cher ; bon marché }
+
+    # Lesson at-the-market
+    - { text: да́йте, gloss: donnez ; donnez-moi, lemma: да́ти }
+    - { text: да́ти, gloss: donner }
+    - { text: візьму́, gloss: je vais prendre ; je prends, lemma: взя́ти }
+    - { text: взя́ти, gloss: prendre }
+    - { text: все, gloss: tout ; c’est tout }
+    - { text: щось, gloss: quelque chose }
+    - { text: тре́ба, gloss: il faut ; avoir besoin de }
+    - { text: купи́ти, gloss: acheter }
+    - { text: слу́хаю, gloss: 'j’écoute ; je vous écoute (que désirez-vous ?)', lemma: слу́хати }
+    - { text: слу́хати, gloss: écouter }
+    - { text: продаве́ць, gloss: vendeur }
+    - { text: тоді́, gloss: alors ; dans ce cas }
+
+    # Lesson clothes
+    - { text: соро́чка, gloss: chemise }
+    - { text: су́кня, gloss: robe }
+    - { text: ку́ртка, gloss: veste ; blouson }
+    - { text: штани́, gloss: pantalon (toujours au pluriel) }
+    - { text: череви́ки, gloss: chaussures ; bottines }
+    - { text: цей, gloss: ce ; cet (avec un mot masculin) }
+    - { text: ця, gloss: cette (avec un mot féminin), lemma: цей }
+    - { text: цю, gloss: 'cette (avec un mot féminin, complément)', lemma: цей }
+    - { text: су́кню, gloss: robe (complément), lemma: су́кня }
+    - { text: черво́ну, gloss: 'rouge (avec un mot féminin, complément)', lemma: черво́ний }
+    - { text: ці, gloss: ces, lemma: цей }
+    - { text: черво́ний, gloss: rouge }
+    - { text: черво́на, gloss: rouge (avec un mot féminin), lemma: черво́ний }
+    - { text: черво́ні, gloss: rouges, lemma: черво́ний }
+    - { text: си́ній, gloss: bleu (bleu foncé) }
+    - { text: си́ня, gloss: bleue (avec un mot féminin), lemma: си́ній }
+    - { text: си́ні, gloss: bleus ; bleues, lemma: си́ній }
+    - { text: чо́рний, gloss: noir }
+    - { text: чо́рна, gloss: noire (avec un mot féminin), lemma: чо́рний }
+    - { text: чо́рні, gloss: noirs ; noires, lemma: чо́рний }
+    - { text: бі́ла, gloss: blanche (avec un mot féminin), lemma: бі́лий }
+    - { text: бі́лий, gloss: blanc }
+    - { text: дороги́й, gloss: cher ; coûteux ; cher (aimé) }
+    - { text: дорога́, gloss: chère (avec un mot féminin), lemma: дороги́й }
+    - { text: дорогі́, gloss: chers ; chères, lemma: дороги́й }
+
+lessons:
+    - id: there-is-no
+      title: Il n’y a pas de lait
+      tip: >-
+          Après нема́є, « il n’y a pas », le nom se met au génitif, un peu comme le « de » de « pas de lait ».
+          Le -а féminin devient -и et le -я devient -і : ка́ва, нема́є ка́ви ; карто́пля, нема́є карто́плі.
+          Les noms masculins et neutres prennent -а (хліб, хлі́ба ; молоко́, молока́), mais beaucoup de
+          masculins qui nomment une matière prennent -у : цу́кор, цу́кру ; сік, со́ку.
+      words: [хлі́ба, молока́, води́, ка́ви, ча́ю, со́ку, си́ру, карто́плі, цу́кор, цу́кру, ма́сло, ма́сла, сіль, со́лі]
+      exercises:
+          - id: there-is-no-01
+            type: choose
+            prompt: Нема́є хлі́ба.
+            choices: [Il n’y a pas de pain., Il n’y a pas de lait., Il y a du pain.]
+            answer: Il n’y a pas de pain.
+
+          - id: there-is-no-02
+            type: gap
+            text: У ме́не нема́є ___.
+            translation: Je n’ai pas de café.
+            choices: [ка́ви, ка́ва, ка́ву]
+            answers: [ка́ви]
+
+          - id: there-is-no-03
+            type: gap
+            text: Тут нема́є ___.
+            translation: Il n’y a pas de sucre ici.
+            choices: [цу́кру, цу́кор]
+            answers: [цу́кру]
+
+          - id: there-is-no-04
+            type: match
+            pairs:
+                - [цу́кор, sucre]
+                - [ма́сло, beurre]
+                - [сіль, sel]
+                - [сир, fromage]
+                - [сік, jus]
+
+          - id: there-is-no-05
+            type: translate
+            from: uk
+            prompt: Ча́ю нема́є, але́ є ка́ва.
+            answers: ['Il n’y a pas de thé, mais il y a du café.']
+
+          - id: there-is-no-06
+            type: listen
+            mode: pick
+            text: У нас нема́є молока́.
+            translation: Nous n’avons pas de lait.
+            choices: [У нас нема́є молока́., У нас нема́є ма́сла., У нас є молоко́.]
+
+          - id: there-is-no-07
+            type: build
+            from: fr
+            prompt: Il n’y a pas d’eau dans la cuisine.
+            answer: На ку́хні нема́є води́.
+            answers: [Нема́є води́ на ку́хні.]
+            distractors: [вода́, во́ду]
+
+          - id: there-is-no-08
+            type: translate
+            from: fr
+            prompt: Il n’y a pas de fromage.
+            answers: [Нема́є си́ру., Си́ру нема́є.]
+
+          - id: there-is-no-09
+            type: gap
+            text: У магази́ні є молоко́, але́ нема́є ___.
+            translation: 'Au magasin, il y a du lait, mais pas de jus.'
+            choices: [со́ку, сік]
+            answers: [со́ку]
+
+          - id: there-is-no-10
+            type: choose
+            from: fr
+            prompt: Il n’y a pas de sel.
+            choices: [Нема́є со́лі., Нема́є сіль., Є сіль.]
+            answer: Нема́є со́лі.
+
+          - id: there-is-no-11
+            type: speak
+            text: У нас нема́є хлі́ба.
+            translation: Nous n’avons pas de pain.
+
+    - id: how-much
+      title: Un kilo de pommes
+      tip: >-
+          Là où le français dit « un kilo de », « une bouteille de », l’ukrainien met le génitif : пля́шка
+          води́, кілогра́м карто́плі. À partir de cinq, et après скі́льки, « combien de », les nombres
+          prennent le génitif pluriel : пʼять я́блук, де́сять яє́ць. Deux, trois et quatre prennent le
+          pluriel : три я́блука.
+      words: [кілогра́м, кілогра́ми, пля́шка, пля́шку, паке́т, шмато́к, тро́хи, я́блуко, я́блука, я́блук, я́йця, яйце́, яє́ць]
+      exercises:
+          - id: how-much-01
+            type: choose
+            prompt: пля́шка води́
+            choices: [une bouteille d’eau, un verre d’eau, une bouteille de lait]
+            answer: une bouteille d’eau
+
+          - id: how-much-02
+            type: match
+            pairs:
+                - [кілогра́м, kilo]
+                - [пля́шка, bouteille]
+                - [шмато́к, morceau]
+                - [я́блуко, pomme]
+                - [яйце́, œuf]
+
+          - id: how-much-03
+            type: gap
+            text: Кілогра́м ___, будь ла́ска.
+            translation: 'Un kilo de pommes, s’il vous plaît.'
+            choices: [я́блук, я́блука, я́блуко]
+            answers: [я́блук]
+
+          - id: how-much-04
+            type: gap
+            text: У нас є три ___.
+            translation: Nous avons trois œufs.
+            choices: [я́йця, яє́ць, яйце́]
+            answers: [я́йця]
+
+          - id: how-much-05
+            type: translate
+            from: uk
+            prompt: Паке́т молока́ і шмато́к си́ру.
+            answers:
+                - '[Une brique|Un paquet|Un carton|Un pack] de lait et un [morceau|bout] de fromage.'
+                - '[Une brique|Un paquet|Un carton|Un pack] de lait et une tranche de fromage.'
+
+          - id: how-much-06
+            type: listen
+            mode: pick
+            text: Де́сять яє́ць, будь ла́ска.
+            translation: 'Dix œufs, s’il vous plaît.'
+            choices: ['Де́сять яє́ць, будь ла́ска.', 'Два я́йця, будь ла́ска.', 'Де́сять я́блук, будь ла́ска.']
+
+          - id: how-much-07
+            type: build
+            from: fr
+            prompt: 'Deux kilos de pommes de terre, s’il vous plaît.'
+            answer: Два кілогра́ми карто́плі, будь ла́ска.
+            distractors: [кілогра́м, карто́пля]
+
+          - id: how-much-08
+            type: translate
+            from: fr
+            prompt: 'Une bouteille d’eau, s’il vous plaît.'
+            answers: ['Пля́шку води́, будь ла́ска.', 'Пля́шка води́, будь ла́ска.', 'Одну́ пля́шку води́, будь ла́ска.']
+
+          - id: how-much-09
+            type: translate
+            from: uk
+            prompt: Мо́жна тро́хи цу́кру?
+            answers:
+                - '[Je peux avoir|Est-ce que je peux avoir|Je pourrais avoir|Pourrais-je avoir|Puis-je avoir] un peu de sucre ?'
+                - 'Un peu de sucre, [s’il vous plaît|s’il te plaît] ?'
+
+          - id: how-much-10
+            type: listen
+            mode: type
+            text: Скі́льки я́блук?
+            translation: Combien de pommes ?
+
+          - id: how-much-11
+            type: speak
+            text: Кілогра́м я́блук і де́сять яє́ць, будь ла́ска.
+            translation: 'Un kilo de pommes et dix œufs, s’il vous plaît.'
+
+    - id: prices
+      title: Combien ça coûte ?
+      tip: >-
+          Скі́льки ко́штує…? demande le prix d’une chose, Скі́льки ко́штують…? celui de plusieurs. Les prix
+          sont en гри́вні, avec la règle de ро́ки et ро́ків : одна́ гри́вня, дві гри́вні, пʼять гри́вень,
+          два́дцять одна́ гри́вня.
+      words: [ко́штує, ко́штують, ко́штувати, гри́вня, гри́вні, гри́вень, ти́сяча, ти́сячу, до́рого, деше́во]
+      exercises:
+          - id: prices-01
+            type: choose
+            prompt: Скі́льки ко́штує хліб?
+            choices: ['Combien coûte le pain ?', 'Combien coûtent les pommes ?', 'Il y a du pain ?']
+            answer: Combien coûte le pain ?
+
+          - id: prices-02
+            type: gap
+            text: Хліб ко́штує два́дцять пʼять ___.
+            translation: Le pain coûte vingt-cinq hryvnias.
+            choices: [гри́вень, гри́вні, гри́вня]
+            answers: [гри́вень]
+
+          - id: prices-03
+            type: gap
+            text: Скі́льки ___ я́блука?
+            translation: Combien coûtent les pommes ?
+            choices: [ко́штують, ко́штує]
+            answers: [ко́штують]
+
+          - id: prices-04
+            type: match
+            pairs:
+                - [гри́вня, hryvnia]
+                - [ти́сяча, mille]
+                - [до́рого, c’est cher]
+                - [деше́во, pas cher]
+                - [ко́штує, coûte]
+
+          - id: prices-05
+            type: translate
+            from: uk
+            prompt: Це ду́же до́рого!
+            answers: ['C’est très cher !', 'C’est vraiment cher !', 'Ça coûte très cher !']
+
+          - id: prices-06
+            type: listen
+            mode: pick
+            text: Три гри́вні.
+            translation: Trois hryvnias.
+            choices: [Три гри́вні., Три́дцять гри́вень., Трина́дцять гри́вень.]
+
+          - id: prices-07
+            type: build
+            from: fr
+            prompt: Le lait coûte quarante hryvnias.
+            answer: Молоко́ ко́штує со́рок гри́вень.
+            distractors: [ко́штують, гри́вні]
+
+          - id: prices-08
+            type: translate
+            from: fr
+            prompt: Combien coûte le café ?
+            answers: ['Скі́льки ко́штує ка́ва?', 'Ка́ва скі́льки ко́штує?']
+
+          - id: prices-09
+            type: choose
+            from: fr
+            prompt: mille hryvnias
+            choices: [ти́сяча гри́вень, ти́сяча гри́вні, сто гри́вень]
+            answer: ти́сяча гри́вень
+
+          - id: prices-10
+            type: translate
+            from: uk
+            prompt: На ри́нку деше́во.
+            answers:
+                [
+                    'Au marché, ce n’est pas cher.',
+                    'Ce n’est pas cher au marché.',
+                    'Le marché n’est pas cher.',
+                    'Au marché, c’est bon marché.',
+                ]
+
+          - id: prices-11
+            type: speak
+            text: Скі́льки ко́штують я́йця?
+            translation: Combien coûtent les œufs ?
+
+    - id: at-the-market
+      title: Au marché
+      tip: >-
+          Да́йте, будь ла́ска… (« donnez-moi, s’il vous plaît… ») est la façon polie de demander dans un
+          magasin, avec l’accusatif : Да́йте пля́шку води́. Візьму́ veut dire « je vais prendre ». Тре́ба
+          veut dire « il faut », avec le datif de la personne : Мені́ тре́ба купи́ти хліб, « il me faut
+          acheter du pain ».
+      words: [да́йте, да́ти, візьму́, взя́ти, все, щось, тре́ба, купи́ти, слу́хаю, слу́хати, продаве́ць, тоді́]
+      exercises:
+          - id: at-the-market-01
+            type: choose
+            prompt: Щось ще?
+            choices: ['Autre chose ?', 'C’est tout ?', 'Combien ça coûte ?']
+            answer: Autre chose ?
+
+          - id: at-the-market-02
+            type: choose
+            prompt: Ні, дя́кую, це все.
+            choices: ['Non, merci, c’est tout.', 'Non, merci, j’en veux encore.', 'Oui, je veux ça.']
+            answer: 'Non, merci, c’est tout.'
+
+          - id: at-the-market-03
+            type: match
+            pairs:
+                - [да́йте, donnez-moi]
+                - [візьму́, je vais prendre]
+                - [тре́ба, il faut]
+                - [купи́ти, acheter]
+                - [продаве́ць, vendeur]
+
+          - id: at-the-market-04
+            type: gap
+            text: Мені́ ___ купи́ти хліб.
+            translation: Je dois acheter du pain.
+            choices: [тре́ба, мо́жна]
+            answers: [тре́ба]
+
+          - id: at-the-market-05
+            type: translate
+            from: uk
+            prompt: Да́йте, будь ла́ска, кілогра́м карто́плі.
+            answers:
+                - '[Donnez-moi|Je voudrais|Je vais prendre|Je prendrai] un kilo de pommes de terre, s’il vous plaît.'
+                - 'Un kilo de pommes de terre, s’il vous plaît.'
+
+          - id: at-the-market-06
+            type: listen
+            mode: pick
+            text: До́брий день! Слу́хаю вас.
+            translation: 'Bonjour ! Je vous écoute.'
+            choices: ['До́брий день! Слу́хаю вас.', 'До́брий день! Дя́кую вам.', 'До́брий ве́чір! Слу́хаю вас.']
+
+          - id: at-the-market-07
+            type: build
+            from: fr
+            prompt: Je vais prendre une bouteille de lait.
+            answer: Я візьму́ пля́шку молока́.
+            distractors: [пля́шка, молоко́]
+
+          - id: at-the-market-08
+            type: translate
+            from: fr
+            prompt: 'Autre chose ? — Non, c’est tout.'
+            answers: ['Щось ще? — Ні, це все.', 'Щось ще? — Ні, все.', 'Ще щось? — Ні, це все.']
+
+          - id: at-the-market-09
+            type: translate
+            from: uk
+            prompt: Тоді́ я візьму́ сир.
+            answers: ['[Alors|Dans ce cas], je [vais prendre|prends|prendrai] [du|le] fromage.']
+
+          - id: at-the-market-10
+            type: listen
+            mode: type
+            text: Мені́ тре́ба купи́ти я́йця.
+            translation: Je dois acheter des œufs.
+
+          - id: at-the-market-11
+            type: speak
+            text: Да́йте, будь ла́ска, пля́шку води́.
+            translation: 'Une bouteille d’eau, s’il vous plaît.'
+
+    - id: clothes
+      title: Les vêtements et les couleurs
+      tip: >-
+          Цей, ця, ці (« ce », « cette », « ces ») s’accordent avec le nom : цей телефо́н, ця су́кня, ці штани́.
+          Штани́ est toujours au pluriel, comme « des lunettes » : ці штани́, « ce pantalon ». Certains
+          adjectifs sont mous et se terminent par -ій, -я, -і : си́ній, си́ня, си́ні. Comme complément, les
+          mots féminins prennent tous -у : Я візьму́ цю черво́ну су́кню.
+      words:
+          [
+              соро́чка,
+              су́кня,
+              ку́ртка,
+              штани́,
+              череви́ки,
+              цей,
+              ця,
+              цю,
+              су́кню,
+              ці,
+              черво́ну,
+              черво́ний,
+              черво́на,
+              черво́ні,
+              си́ній,
+              си́ня,
+              си́ні,
+              чо́рний,
+              чо́рна,
+              чо́рні,
+              бі́ла,
+              бі́лий,
+              дороги́й,
+              дорога́,
+              дорогі́,
+          ]
+      exercises:
+          - id: clothes-01
+            type: choose
+            prompt: Скі́льки ко́штує ця су́кня?
+            choices: ['Combien coûte cette robe ?', 'Combien coûte cette veste ?', 'Combien coûtent ces chaussures ?']
+            answer: Combien coûte cette robe ?
+
+          - id: clothes-02
+            type: match
+            pairs:
+                - [соро́чка, chemise]
+                - [су́кня, robe]
+                - [ку́ртка, veste]
+                - [штани́, pantalon]
+                - [череви́ки, chaussures]
+
+          - id: clothes-03
+            type: gap
+            text: ___ ку́ртка ду́же дорога́.
+            translation: Cette veste est très chère.
+            choices: [Ця, Цей, Ці]
+            answers: [Ця]
+
+          - id: clothes-04
+            type: gap
+            text: У ме́не є ___ соро́чка.
+            translation: J’ai une chemise bleue.
+            choices: [си́ня, си́ній, си́ні]
+            answers: [си́ня]
+
+          - id: clothes-05
+            type: translate
+            from: uk
+            prompt: Ці череви́ки чо́рні, а ці черво́ні.
+            answers:
+                - 'Ces chaussures sont noires, et [celles-ci|celles-là] sont rouges.'
+                - 'Ces chaussures-ci sont noires, et [celles-ci|celles-là] sont rouges.'
+
+          - id: clothes-06
+            type: listen
+            mode: pick
+            text: Цей телефо́н дороги́й.
+            translation: Ce téléphone est cher.
+            choices: [Цей телефо́н дороги́й., Цей телефо́н нови́й., Ця су́мка дорога́.]
+
+          - id: clothes-07
+            type: build
+            from: fr
+            prompt: Je vais prendre cette robe rouge.
+            answer: Я візьму́ цю черво́ну су́кню.
+            distractors: [ця, черво́на]
+
+          - id: clothes-08
+            type: translate
+            from: fr
+            prompt: Le pantalon est noir.
+            answers: [Штани́ чо́рні.]
+
+          - id: clothes-09
+            type: choose
+            from: fr
+            prompt: une chemise blanche
+            choices: [бі́ла соро́чка, бі́лий соро́чка, черво́на соро́чка]
+            answer: бі́ла соро́чка
+
+          - id: clothes-10
+            type: translate
+            from: fr
+            prompt: Combien coûte ce pantalon ?
+            answers: ['Скі́льки ко́штують ці штани́?', 'Ці штани́ скі́льки ко́штують?']
+
+          - id: clothes-11
+            type: speak
+            text: Ця чо́рна ку́ртка ду́же га́рна.
+            translation: Cette veste noire est très belle.
+
+reading:
+    title: На ри́нку
+    text: |
+        Окса́на на ри́нку. Їй тре́ба купи́ти карто́плю, я́блука і сир.
+        Продаве́ць: До́брий день! Слу́хаю вас.
+        Окса́на: До́брий день! Скі́льки ко́штує карто́пля?
+        Продаве́ць: Два́дцять гри́вень кілогра́м.
+        Окса́на: Да́йте, будь ла́ска, два кілогра́ми карто́плі.
+        Продаве́ць: Ось, будь ла́ска. Щось ще?
+        Окса́на: Так. А я́блука у вас є?
+        Продаве́ць: Є, ось вони́. Ду́же смачні́! Пʼятдеся́т гри́вень кілогра́м.
+        Окса́на: Це до́рого! Але́ до́бре, я візьму́ кілогра́м я́блук. А сир є?
+        Продаве́ць: Ні, си́ру сього́дні нема́є. Є молоко́ і ма́сло.
+        Окса́на: Тоді́ пля́шку молока́, будь ла́ска.
+        Продаве́ць: Щось ще?
+        Окса́на: Ні, дя́кую, це все. Скі́льки все ко́штує?
+        Продаве́ць: Сто со́рок гри́вень.
+        Окса́на: Ось, будь ла́ска. Дя́кую! До поба́чення!
+
+test:
+    - id: shopping-test-01
+      type: choose
+      prompt: Скі́льки ко́штують ці я́блука?
+      choices: ['Combien coûtent ces pommes ?', 'Combien y a-t-il de pommes ?', 'Combien coûte cette pomme ?']
+      answer: Combien coûtent ces pommes ?
+
+    - id: shopping-test-02
+      type: gap
+      text: Тут нема́є ___.
+      translation: Il n’y a pas de beurre ici.
+      choices: [ма́сла, ма́сло]
+      answers: [ма́сла]
+
+    - id: shopping-test-03
+      type: translate
+      from: uk
+      prompt: Ця соро́чка ко́штує ти́сячу гри́вень.
+      answers: ['Cette chemise coûte mille hryvnias.', 'Cette chemise fait mille hryvnias.']
+
+    - id: shopping-test-04
+      type: build
+      from: fr
+      prompt: 'Donnez-moi un kilo de pommes de terre, s’il vous plaît.'
+      answer: Да́йте, будь ла́ска, кілогра́м карто́плі.
+      answers: ['Да́йте кілогра́м карто́плі, будь ла́ска.']
+      distractors: [карто́пля, кілогра́ми]
+
+    - id: shopping-test-05
+      type: listen
+      mode: pick
+      text: Пʼять гри́вень.
+      translation: Cinq hryvnias.
+      choices: [Пʼять гри́вень., Пʼятдеся́т гри́вень., Пʼятна́дцять гри́вень.]
+
+    - id: shopping-test-06
+      type: gap
+      text: Два ___ і шмато́к си́ру, будь ла́ска.
+      translation: 'Deux œufs et un morceau de fromage, s’il vous plaît.'
+      choices: [я́йця, яє́ць, яйце́]
+      answers: [я́йця]
+
+    - id: shopping-test-07
+      type: translate
+      from: fr
+      prompt: Nous n’avons pas de thé.
+      answers: ['У нас нема́є ча́ю.', 'Ча́ю у нас нема́є.', 'У нас ча́ю нема́є.']
+
+    - id: shopping-test-08
+      type: choose
+      from: fr
+      prompt: Ces chaussures sont chères.
+      choices: [Ці череви́ки дорогі́., Цей череви́ки дороги́й., Ці череви́ки деше́во.]
+      answer: Ці череви́ки дорогі́.
+
+    - id: shopping-test-09
+      type: listen
+      mode: type
+      text: Мені́ тре́ба купи́ти цу́кор.
+      translation: Je dois acheter du sucre.
+
+    - id: shopping-test-10
+      type: translate
+      from: uk
+      prompt: Ні, дя́кую. Це все.
+      answers: ['Non, merci. C’est tout.', 'Non, merci. Ce sera tout.']
