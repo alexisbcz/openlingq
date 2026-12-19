@@ -1,0 +1,687 @@
+id: travel-and-plans
+title: Viajes y planes
+description: Distinguir las acciones terminadas de las que están en curso, hablar del futuro, preparar un viaje y decir qué harás.
+cefr: A2
+
+words:
+    # Lesson done
+    - { text: прочита́ти, gloss: leer (hasta el final; perfectivo) }
+    - { text: прочита́в, gloss: leyó; terminó de leer (un hombre), lemma: прочита́ти }
+    - { text: прочита́ла, gloss: leyó; terminó de leer (una mujer), lemma: прочита́ти }
+    - { text: писа́ти, gloss: escribir }
+    - { text: писа́в, gloss: escribía; estuvo escribiendo (un hombre), lemma: писа́ти }
+    - { text: писа́ла, gloss: escribía; estuvo escribiendo (una mujer), lemma: писа́ти }
+    - { text: написа́ти, gloss: escribir (hasta el final; perfectivo) }
+    - { text: написа́в, gloss: escribió; terminó de escribir (un hombre), lemma: написа́ти }
+    - { text: написа́ла, gloss: escribió; terminó de escribir (una mujer), lemma: написа́ти }
+    - { text: зроби́ти, gloss: hacer (perfectivo) }
+    - { text: зроби́в, gloss: hizo; ha hecho (un hombre), lemma: зроби́ти }
+    - { text: зроби́ла, gloss: hizo; ha hecho (una mujer), lemma: зроби́ти }
+    - { text: купи́в, gloss: compró (un hombre), lemma: купи́ти }
+    - { text: купи́ла, gloss: compró (una mujer), lemma: купи́ти }
+    - { text: до́вго, gloss: mucho tiempo; mucho rato }
+    - { text: наре́шті, gloss: por fin; finalmente }
+    - { text: нову́, gloss: 'nueva (con una palabra femenina, como complemento)', lemma: нови́й }
+
+    # Lesson will-be
+    - { text: бу́ду, gloss: (yo) seré; estaré, lemma: бу́ти }
+    - { text: бу́деш, gloss: (tú) serás; estarás, lemma: бу́ти }
+    - { text: бу́де, gloss: '(él, ella) será; estará; habrá', lemma: бу́ти }
+    - { text: бу́демо, gloss: (nosotros) seremos; estaremos, lemma: бу́ти }
+    - { text: бу́дете, gloss: '(vosotros) seréis; (usted, ustedes) será, serán', lemma: бу́ти }
+    - { text: бу́дуть, gloss: (ellos) serán; estarán, lemma: бу́ти }
+    - { text: чита́тиму, gloss: (yo) leeré; estaré leyendo, lemma: чита́ти }
+    - { text: роби́тиму, gloss: (yo) haré; estaré haciendo, lemma: роби́ти }
+    - { text: роби́тимеш, gloss: (tú) harás; estarás haciendo, lemma: роби́ти }
+    - { text: роби́тиме, gloss: '(él, ella) hará; estará haciendo', lemma: роби́ти }
+    - { text: роби́тимете, gloss: '(vosotros) haréis; (usted, ustedes) hará, harán', lemma: роби́ти }
+    - { text: працюва́тиму, gloss: (yo) trabajaré; estaré trabajando, lemma: працюва́ти }
+    - { text: працюва́тиме, gloss: '(él, ella) trabajará; estará trabajando', lemma: працюва́ти }
+    - { text: відпочива́тимемо, gloss: (nosotros) descansaremos; estaremos de descanso, lemma: відпочива́ти }
+    - { text: насту́пного, gloss: 'próximo (en насту́пного ти́жня, la semana que viene)' }
+    - { text: ти́ждень, gloss: semana }
+    - { text: ти́жня, gloss: 'semana (genitivo; en насту́пного ти́жня, la semana que viene)', lemma: ти́ждень }
+
+    # Lesson will-do
+    - { text: зроблю́, gloss: '(yo) haré (una vez, hasta el final)', lemma: зроби́ти }
+    - { text: зро́бимо, gloss: (nosotros) haremos, lemma: зроби́ти }
+    - { text: куплю́, gloss: (yo) compraré, lemma: купи́ти }
+    - { text: ку́пиш, gloss: (tú) comprarás, lemma: купи́ти }
+    - { text: прочита́ю, gloss: (yo) leeré (hasta el final), lemma: прочита́ти }
+    - { text: напишу́, gloss: (yo) escribiré, lemma: написа́ти }
+    - { text: пої́хати, gloss: 'ir; irse (en vehículo; perfectivo)' }
+    - { text: пої́ду, gloss: (yo) iré (en vehículo), lemma: пої́хати }
+    - { text: пої́деш, gloss: (tú) irás (en vehículo), lemma: пої́хати }
+    - { text: пої́демо, gloss: (nosotros) iremos (en vehículo); vamos, lemma: пої́хати }
+    - { text: поба́чити, gloss: ver (perfectivo) }
+    - { text: поба́чимо, gloss: veremos, lemma: поба́чити }
+    - { text: зателефону́ю, gloss: (yo) llamaré (por teléfono), lemma: зателефонува́ти }
+    - { text: зателефонува́ти, gloss: llamar (por teléfono) }
+
+    # Lesson trip
+    - { text: літа́к, gloss: avión }
+    - { text: літако́м, gloss: en avión, lemma: літа́к }
+    - { text: аеропо́рт, gloss: aeropuerto }
+    - { text: аеропорту́, gloss: 'aeropuerto (después de в, у)', lemma: аеропо́рт }
+    - { text: готе́ль, gloss: hotel }
+    - { text: готе́лі, gloss: 'hotel (después de в, у)', lemma: готе́ль }
+    - { text: валі́за, gloss: maleta; valija }
+    - { text: валі́зу, gloss: maleta (como complemento), lemma: валі́за }
+    - { text: па́спорт, gloss: pasaporte }
+    - { text: відпу́стка, gloss: vacaciones (del trabajo) }
+    - { text: відпу́стку, gloss: 'vacaciones (hacia dónde, después de у, в)', lemma: відпу́стка }
+    - { text: го́ри, gloss: montañas, lemma: гора́ }
+    - { text: гора́, gloss: montaña }
+    - { text: гора́х, gloss: 'montañas (después de в, у, на)', lemma: гора́ }
+    - { text: забронюва́ти, gloss: reservar }
+    - { text: забронюва́ла, gloss: reservó (una mujer), lemma: забронюва́ти }
+    - { text: полеті́ти, gloss: volar; ir en avión (perfectivo) }
+    - { text: полети́мо, gloss: (nosotros) volaremos; iremos en avión, lemma: полеті́ти }
+    - { text: валі́зі, gloss: 'maleta (después de в, у)', lemma: валі́за }
+    - { text: ї́здимо, gloss: '(nosotros) vamos (en vehículo, con regularidad)', lemma: ї́здити }
+
+    # Lesson plans
+    - { text: бабу́сі, gloss: abuela (después de до; también dativo), lemma: бабу́ся }
+    - { text: зна́ти, gloss: saber; conocer }
+    - { text: зна́ю, gloss: (yo) sé, lemma: зна́ти }
+    - { text: зна́єш, gloss: (tú) sabes, lemma: зна́ти }
+    - { text: пла́ни, gloss: planes }
+    - { text: обовʼязко́во, gloss: sin falta; seguro }
+    - { text: якщо́, gloss: si (condición) }
+    - { text: пі́демо, gloss: (nosotros) iremos (a pie); vamos, lemma: піти́ }
+    - { text: піти́, gloss: 'ir; irse (a pie; perfectivo)' }
+    - { text: пляж, gloss: playa }
+    - { text: чека́ти, gloss: esperar }
+    - { text: чека́тимуть, gloss: (ellos) esperarán; estarán esperando, lemma: чека́ти }
+    - { text: ра́да, gloss: contenta; encantada (una mujer) }
+    - { text: які́, gloss: qué; cuáles (con una palabra en plural), lemma: яки́й }
+    - { text: поба́чу, gloss: (yo) veré, lemma: поба́чити }
+
+lessons:
+    - id: done
+      title: Hacer y terminar
+      tip: >-
+          Casi todos los verbos van en pareja, y la diferencia se parece a la de «leía» y «leí». El
+          imperfectivo habla de un proceso o de una costumbre: Я чита́ла кни́жку, «leía un libro», «estuve
+          leyendo». El perfectivo es una acción terminada, con su resultado: Я прочита́ла кни́жку, «leí el
+          libro» (entero). Muchos perfectivos añaden un prefijo: чита́ти, прочита́ти; писа́ти, написа́ти;
+          роби́ти, зроби́ти.
+      words:
+          [
+              прочита́ти,
+              прочита́в,
+              прочита́ла,
+              писа́ти,
+              писа́в,
+              писа́ла,
+              написа́ти,
+              написа́в,
+              написа́ла,
+              зроби́ти,
+              зроби́в,
+              зроби́ла,
+              купи́в,
+              купи́ла,
+              до́вго,
+              наре́шті,
+              нову́,
+          ]
+      exercises:
+          - id: done-01
+            type: choose
+            prompt: Я прочита́ла цю кни́жку.
+            choices: [He leído este libro., Estaba leyendo este libro., Estoy leyendo este libro.]
+            answer: He leído este libro.
+
+          - id: done-02
+            type: gap
+            text: Він до́вго ___ лист.
+            translation: Estuvo mucho tiempo escribiendo la carta.
+            choices: [писа́в, написа́в]
+            answers: [писа́в]
+
+          - id: done-03
+            type: gap
+            text: Наре́шті я ___ лист!
+            translation: ¡Por fin he escrito la carta! (habla una mujer)
+            choices: [написа́ла, писа́ла]
+            answers: [написа́ла]
+
+          - id: done-04
+            type: match
+            pairs:
+                - [чита́ти, leer]
+                - [прочита́ти, leer hasta el final]
+                - [зроби́ти, terminar de hacer]
+                - [до́вго, mucho tiempo]
+                - [наре́шті, por fin]
+
+          - id: done-05
+            type: translate
+            from: uk
+            prompt: Ти вже купи́в квитки́?
+            answers:
+                - '¿Ya [has comprado|compraste] [los billetes|los boletos|los pasajes|las entradas]?'
+                - '¿[Has comprado|Compraste] ya [los billetes|los boletos|los pasajes|las entradas]?'
+
+          - id: done-06
+            type: listen
+            mode: pick
+            text: Що ти зроби́ла?
+            translation: ¿Qué has hecho?
+            choices: ['Що ти зроби́ла?', 'Що ти роби́ла?', 'Що ти зроби́в?']
+
+          - id: done-07
+            type: build
+            from: es
+            prompt: Ella compró un libro nuevo.
+            answer: Вона́ купи́ла нову́ кни́жку.
+            distractors: [купи́в, нова́]
+
+          - id: done-08
+            type: translate
+            from: es
+            prompt: He leído el libro. (habla un hombre; entero)
+            answers: ['[Я |]прочита́в кни́жку.', 'Кни́жку я прочита́в.']
+
+          - id: done-09
+            type: choose
+            from: es
+            prompt: Estuve mucho tiempo escribiendo la carta. (habla una mujer)
+            choices: [Я до́вго писа́ла лист., Я до́вго написа́ла лист., Я до́вго писа́в лист.]
+            answer: Я до́вго писа́ла лист.
+
+          - id: done-10
+            type: listen
+            mode: type
+            text: Він вже все зроби́в.
+            translation: Ya lo ha hecho todo.
+
+          - id: done-11
+            type: speak
+            text: Наре́шті я купи́ла квитки́!
+            answers: [Наре́шті я купи́в квитки́!]
+            translation: ¡Por fin he comprado los billetes!
+
+    - id: will-be
+      title: Estaré trabajando
+      tip: >-
+          El futuro de un verbo imperfectivo tiene dos formas que significan lo mismo: бу́ду працюва́ти y, en una
+          sola palabra, працюва́тиму (-тимеш, -тиме, -тимемо, -тимете, -тимуть). La segunda se parece a nuestro
+          futuro: es el infinitivo con terminaciones, como trabajar-é. Dice lo que estará en curso: За́втра я
+          працюва́тиму, «mañana trabajaré». Бу́ду solo es «seré» o «estaré»: За́втра я бу́ду вдо́ма.
+      words:
+          [
+              бу́ду,
+              бу́деш,
+              бу́де,
+              бу́демо,
+              бу́дете,
+              бу́дуть,
+              чита́тиму,
+              роби́тиму,
+              роби́тимеш,
+              роби́тиме,
+              роби́тимете,
+              працюва́тиму,
+              працюва́тиме,
+              відпочива́тимемо,
+              насту́пного,
+              ти́ждень,
+              ти́жня,
+          ]
+      exercises:
+          - id: will-be-01
+            type: choose
+            prompt: За́втра я бу́ду вдо́ма.
+            choices: [Mañana estaré en casa., Ayer estuve en casa., Hoy estoy en casa.]
+            answer: Mañana estaré en casa.
+
+          - id: will-be-02
+            type: gap
+            text: Що ти ___ у субо́ту?
+            translation: ¿Qué harás el sábado?
+            choices: [роби́тимеш, роби́тиму, роби́тиме]
+            answers: [роби́тимеш]
+
+          - id: will-be-03
+            type: gap
+            text: За́втра ми ___ вдо́ма.
+            translation: Mañana estaremos en casa.
+            choices: [бу́демо, бу́дете, бу́дуть]
+            answers: [бу́демо]
+
+          - id: will-be-04
+            type: match
+            pairs:
+                - [бу́ду, estaré]
+                - [бу́деш, estarás]
+                - [бу́дуть, estarán]
+                - [насту́пного ти́жня, la semana que viene]
+                - [працюва́тиму, trabajaré]
+
+          - id: will-be-05
+            type: translate
+            from: uk
+            prompt: Насту́пного ти́жня вона́ працюва́тиме в Ки́єві.
+            answers:
+                - 'La [semana que viene|próxima semana] [trabajará|estará trabajando|ella trabajará|va a trabajar] en [Kiev|Kyiv|Kíiv].'
+                - '[Trabajará|Estará trabajando|Ella trabajará|Va a trabajar] en [Kiev|Kyiv|Kíiv] la [semana que viene|próxima semana].'
+
+          - id: will-be-06
+            type: listen
+            mode: pick
+            text: Влі́тку ми відпочива́тимемо на мо́рі.
+            translation: En verano descansaremos en la playa.
+            choices: [Влі́тку ми відпочива́тимемо на мо́рі., Взи́мку ми відпочива́тимемо вдо́ма., Влі́тку ми бу́демо на мо́рі.]
+
+          - id: will-be-07
+            type: build
+            from: es
+            prompt: Mañana trabajaré. (con бу́ду)
+            answer: За́втра я бу́ду працюва́ти.
+            answers: [Я за́втра бу́ду працюва́ти.]
+            distractors: [бу́де, працю́ю]
+
+          - id: will-be-08
+            type: translate
+            from: es
+            prompt: Mañana estaré trabajando.
+            answers: ['За́втра я [працюва́тиму|бу́ду працюва́ти].', 'Я за́втра [працюва́тиму|бу́ду працюва́ти].']
+
+          - id: will-be-09
+            type: translate
+            from: es
+            prompt: Por la tarde leeré.
+            answers: ['Вве́чері я [чита́тиму|бу́ду чита́ти].', 'Я [чита́тиму|бу́ду чита́ти] вве́чері.']
+
+          - id: will-be-10
+            type: choose
+            from: es
+            prompt: ¿Dónde estará usted?
+            choices: ['Де ви бу́дете?', 'Де ти бу́деш?', 'Де ви були́?']
+            answer: Де ви бу́дете?
+
+          - id: will-be-11
+            type: speak
+            text: Насту́пного ти́жня я бу́ду у Льво́ві.
+            translation: La semana que viene estaré en Leópolis.
+
+    - id: will-do
+      title: Compraré los billetes
+      tip: >-
+          Un verbo perfectivo no tiene presente: sus formas de presente son el futuro de una acción que se
+          termina. Я куплю́ квитки́, «compraré los billetes»; Ми пої́демо до Льво́ва, «iremos a Leópolis». Así,
+          «escribiré» es напишу́ (una vez, hasta el final) o писа́тиму (estaré escribiendo).
+      words:
+          [
+              зроблю́,
+              зро́бимо,
+              куплю́,
+              ку́пиш,
+              прочита́ю,
+              напишу́,
+              пої́хати,
+              пої́ду,
+              пої́деш,
+              пої́демо,
+              поба́чити,
+              поба́чимо,
+              зателефону́ю,
+              зателефонува́ти,
+              бабу́сі,
+              зна́ти,
+              зна́ю,
+              зна́єш,
+          ]
+      exercises:
+          - id: will-do-01
+            type: choose
+            prompt: Я куплю́ квитки́ за́втра.
+            choices: [Mañana compraré los billetes., Ayer compré los billetes., Ahora estoy comprando los billetes.]
+            answer: Mañana compraré los billetes.
+
+          - id: will-do-02
+            type: gap
+            text: У субо́ту ми ___ до бабу́сі.
+            translation: El sábado iremos a ver a la abuela.
+            choices: [пої́демо, пої́ду, ї́демо]
+            answers: [пої́демо]
+
+          - id: will-do-03
+            type: gap
+            text: Я ___ тобі́ вве́чері.
+            translation: Te llamaré por la tarde.
+            choices: [зателефону́ю, зателефонува́ти]
+            answers: [зателефону́ю]
+
+          - id: will-do-04
+            type: match
+            pairs:
+                - [куплю́, compraré]
+                - [напишу́, escribiré]
+                - [зроблю́, haré]
+                - [пої́ду, iré]
+                - [поба́чимо, veremos]
+
+          - id: will-do-05
+            type: translate
+            from: uk
+            prompt: Ти ку́пиш хліб?
+            answers:
+                - '¿[Comprarás|Compras|Vas a comprar|Puedes comprar] pan?'
+                - '¿[Comprarás|Compras|Vas a comprar|Puedes comprar] el pan?'
+
+          - id: will-do-06
+            type: listen
+            mode: pick
+            text: Я напишу́ лист за́втра.
+            translation: Escribiré la carta mañana.
+            choices: [Я напишу́ лист за́втра., Я написа́в лист вчо́ра., Я напишу́ лист сього́дні.]
+
+          - id: will-do-07
+            type: build
+            from: es
+            prompt: El domingo leeré este libro.
+            answer: Я прочита́ю цю кни́жку в неді́лю.
+            answers: [В неді́лю я прочита́ю цю кни́жку.]
+            distractors: [прочита́ла, чита́ю]
+
+          - id: will-do-08
+            type: translate
+            from: es
+            prompt: Lo haremos juntos.
+            answers: ['[Ми |]зро́бимо це ра́зом.', '[Ми |]зро́бимо ра́зом.', 'Ра́зом зро́бимо.']
+
+          - id: will-do-09
+            type: translate
+            from: uk
+            prompt: Не зна́ю. Поба́чимо!
+            answers: ['No sé. ¡Ya veremos!', 'No lo sé. ¡Ya veremos!', 'No sé. ¡Veremos!', 'No lo sé. ¡Veremos!']
+
+          - id: will-do-10
+            type: choose
+            from: es
+            prompt: ¿Irás a Odesa?
+            choices: ['Ти пої́деш до Оде́си?', 'Ти ї́здиш до Оде́си?', 'Ти пої́хати до Оде́си?']
+            answer: Ти пої́деш до Оде́си?
+
+          - id: will-do-11
+            type: speak
+            text: За́втра я пої́ду до Ки́єва.
+            translation: Mañana iré a Kiev.
+
+    - id: trip
+      title: Un viaje
+      tip: >-
+          «En la playa» o «en la costa» es на мо́рі, literalmente «en el mar», y «en la montaña» es в гора́х,
+          siempre en plural. «Estar de vacaciones» es бу́ти у відпу́стці, e «irse de vacaciones», ї́хати у
+          відпу́стку. Fíjate: відпу́стка va en singular, y «vacaciones», en plural.
+      words:
+          [
+              літа́к,
+              літако́м,
+              аеропо́рт,
+              аеропорту́,
+              готе́ль,
+              готе́лі,
+              валі́за,
+              валі́зу,
+              па́спорт,
+              відпу́стка,
+              відпу́стку,
+              го́ри,
+              гора́,
+              гора́х,
+              забронюва́ти,
+              забронюва́ла,
+              полеті́ти,
+              полети́мо,
+              валі́зі,
+              ї́здимо,
+          ]
+      exercises:
+          - id: trip-01
+            type: choose
+            prompt: Ми полети́мо літако́м.
+            choices: [Iremos en avión., Iremos en tren., Estamos en el aeropuerto.]
+            answer: Iremos en avión.
+
+          - id: trip-02
+            type: match
+            pairs:
+                - [літа́к, avión]
+                - [аеропо́рт, aeropuerto]
+                - [готе́ль, hotel]
+                - [валі́за, maleta]
+                - [па́спорт, pasaporte]
+                - [го́ри, montañas]
+
+          - id: trip-03
+            type: gap
+            text: Ми бу́демо жи́ти в ___ в це́нтрі.
+            translation: Nos alojaremos en un hotel del centro.
+            choices: [готе́лі, готе́ль]
+            answers: [готе́лі]
+
+          - id: trip-04
+            type: gap
+            text: Влі́тку я ї́ду у ___.
+            translation: En verano me voy de vacaciones.
+            choices: [відпу́стку, відпу́стка]
+            answers: [відпу́стку]
+
+          - id: trip-05
+            type: translate
+            from: uk
+            prompt: Де мій па́спорт? Він у валі́зі?
+            answers: ['¿Dónde está mi pasaporte? ¿Está en [la|mi] [maleta|valija]?']
+
+          - id: trip-06
+            type: listen
+            mode: pick
+            text: Я вже в аеропорту́.
+            translation: Ya estoy en el aeropuerto.
+            choices: [Я вже в аеропорту́., Я вже в готе́лі., Я вже на вокза́лі.]
+
+          - id: trip-07
+            type: build
+            from: es
+            prompt: En invierno vamos a la montaña.
+            answer: Взи́мку ми ї́здимо в го́ри.
+            distractors: [гора́х, зима́]
+
+          - id: trip-08
+            type: translate
+            from: es
+            prompt: Ella reservó un hotel.
+            answers: ['Вона́ забронюва́ла готе́ль.', 'Вона́ забронюва́ла но́мер у готе́лі.']
+
+          - id: trip-09
+            type: choose
+            from: es
+            prompt: en la montaña
+            choices: [в гора́х, в го́ри, на гора́]
+            answer: в гора́х
+
+          - id: trip-10
+            type: listen
+            mode: type
+            text: Мені́ тре́ба купи́ти валі́зу.
+            translation: Tengo que comprar una maleta.
+
+          - id: trip-11
+            type: speak
+            text: Ми ї́демо у відпу́стку в Карпа́ти!
+            translation: ¡Nos vamos de vacaciones a los Cárpatos!
+
+    - id: plans
+      title: Planes para el fin de semana
+      tip: >-
+          Якщо́ es «si». Donde el español pone presente después de «si», el ucraniano pone futuro: Якщо́ бу́де
+          те́пло, ми пі́демо на пляж, literalmente «si hará calor, iremos a la playa». Пі́демо y пої́демо también
+          sirven para «¡vamos!».
+      words: [пла́ни, обовʼязко́во, якщо́, пі́демо, піти́, пляж, чека́ти, чека́тимуть, ра́да, які́, поба́чу]
+      exercises:
+          - id: plans-01
+            type: choose
+            prompt: Які́ в те́бе пла́ни на субо́ту?
+            choices: ['¿Qué planes tienes para el sábado?', '¿Qué hiciste el sábado?', '¿Estás libre el sábado?']
+            answer: ¿Qué planes tienes para el sábado?
+
+          - id: plans-02
+            type: gap
+            text: ___ бу́де те́пло, ми пі́демо на пляж.
+            translation: Si hace buen tiempo, iremos a la playa.
+            choices: [Якщо́, Коли́]
+            answers: [Якщо́]
+
+          - id: plans-03
+            type: gap
+            text: Я ще не ___.
+            translation: Todavía no lo sé.
+            choices: [зна́ю, зна́єш]
+            answers: [зна́ю]
+
+          - id: plans-04
+            type: match
+            pairs:
+                - [зна́ти, saber]
+                - [пла́ни, planes]
+                - [обовʼязко́во, sin falta]
+                - [якщо́, si]
+                - [пляж, playa]
+
+          - id: plans-05
+            type: translate
+            from: uk
+            prompt: Я обовʼязко́во зателефону́ю бабу́сі.
+            answers:
+                - '[Llamaré|Voy a llamar] a [la abuela|mi abuela] sin falta.'
+                - 'Sin falta [llamaré|voy a llamar] a [la abuela|mi abuela].'
+                - 'Seguro que [llamo|llamaré] a [la abuela|mi abuela].'
+
+          - id: plans-06
+            type: listen
+            mode: pick
+            text: Ти зна́єш, коли́ прибува́є по́їзд?
+            translation: ¿Sabes cuándo llega el tren?
+            choices: ['Ти зна́єш, коли́ прибува́є по́їзд?', 'Ти зна́єш, де вокза́л?', 'Ти зна́єш, коли́ відправля́ється по́їзд?']
+
+          - id: plans-07
+            type: build
+            from: es
+            prompt: ¡Vamos juntos a la playa!
+            answer: Пі́демо на пляж ра́зом!
+            answers: [Пі́демо ра́зом на пляж!]
+            distractors: [пої́ду, піти́]
+
+          - id: plans-08
+            type: translate
+            from: es
+            prompt: El sábado iré a ver a la abuela.
+            answers: ['[У|В] субо́ту я пої́ду до бабу́сі.', 'Я пої́ду до бабу́сі [у|в] субо́ту.']
+
+          - id: plans-09
+            type: translate
+            from: uk
+            prompt: Мене́ бу́дуть чека́ти в аеропорту́.
+            answers:
+                - '[Me esperarán|Me estarán esperando|Me van a esperar|Van a esperarme] en el aeropuerto.'
+                - 'En el aeropuerto [me esperarán|me estarán esperando|me van a esperar].'
+
+          - id: plans-10
+            type: choose
+            from: es
+            prompt: ¡Qué contenta estoy! (habla una mujer)
+            choices: [Я ду́же ра́да!, Я ду́же хво́ра!, Я ду́же здоро́ва!]
+            answer: Я ду́же ра́да!
+
+          - id: plans-11
+            type: speak
+            text: Якщо́ бу́де со́нячно, ми пі́демо в парк.
+            translation: Si hace sol, iremos al parque.
+
+reading:
+    title: Відпу́стка в Украї́ні
+    text: |
+        Насту́пного ти́жня в ме́не відпу́стка, і я пої́ду в Украї́ну!
+        Я вже купи́ла квитки́ на літа́к і забронюва́ла готе́ль у Ки́єві, в це́нтрі. В аеропорту́ мене́ чека́тимуть Оле́на і Тара́с.
+        У Ки́єві ми бу́демо гуля́ти, ї́сти варе́ники і пи́ти ка́ву. Я обовʼязко́во поба́чу Дніпро́.
+        По́тім ми ра́зом пої́демо по́їздом до Льво́ва, а зі Льво́ва — в Карпа́ти. У гора́х восени́, ма́буть, вже хо́лодно, але́ ду́же га́рно.
+        Що ще ми зро́бимо, я ще не зна́ю. Поба́чимо!
+        А зара́з мені́ тре́ба купи́ти нову́ валі́зу. Я ду́же ра́да!
+
+test:
+    - id: travel-and-plans-test-01
+      type: choose
+      prompt: Ми пої́демо в Карпа́ти влі́тку.
+      choices:
+          - En verano iremos a los Cárpatos.
+          - En verano fuimos a los Cárpatos.
+          - Todos los veranos vamos a los Cárpatos.
+      answer: En verano iremos a los Cárpatos.
+
+    - id: travel-and-plans-test-02
+      type: gap
+      text: Вчо́ра я ___ цю кни́жку.
+      translation: Ayer terminé de leer este libro. (habla una mujer)
+      choices: [прочита́ла, чита́ла]
+      answers: [прочита́ла]
+
+    - id: travel-and-plans-test-03
+      type: translate
+      from: uk
+      prompt: Що ви роби́тимете за́втра?
+      answers:
+          - '¿Qué [hará usted|harán|haréis|va a hacer|van a hacer|vais a hacer|hace usted|hacéis|hacen] mañana?'
+          - '¿Qué [estará haciendo|estarán haciendo|estaréis haciendo] mañana?'
+
+    - id: travel-and-plans-test-04
+      type: build
+      from: es
+      prompt: Te llamaré mañana.
+      answer: Я зателефону́ю тобі́ за́втра.
+      answers: [За́втра я зателефону́ю тобі́., Я за́втра зателефону́ю тобі́.]
+      distractors: [зателефонува́ти, вам]
+
+    - id: travel-and-plans-test-05
+      type: listen
+      mode: pick
+      text: Де мій па́спорт?
+      translation: ¿Dónde está mi pasaporte?
+      choices: ['Де мій па́спорт?', 'Де моя́ валі́за?', 'Де мій квито́к?']
+
+    - id: travel-and-plans-test-06
+      type: gap
+      text: За́втра я ___ працюва́ти.
+      translation: Mañana estaré trabajando.
+      choices: [бу́ду, бу́де, був]
+      answers: [бу́ду]
+
+    - id: travel-and-plans-test-07
+      type: translate
+      from: es
+      prompt: La semana que viene estaremos en Odesa.
+      answers: ['Насту́пного ти́жня ми бу́демо в Оде́сі.', 'Ми бу́демо в Оде́сі насту́пного ти́жня.']
+
+    - id: travel-and-plans-test-08
+      type: choose
+      from: es
+      prompt: Por fin lo ha hecho. (él)
+      choices: [Він наре́шті це зроби́в., Він до́вго це роби́в., Він наре́шті це зроби́ла.]
+      answer: Він наре́шті це зроби́в.
+
+    - id: travel-and-plans-test-09
+      type: listen
+      mode: type
+      text: Ми полети́мо до Ки́єва літако́м.
+      translation: Volaremos a Kiev.
+
+    - id: travel-and-plans-test-10
+      type: translate
+      from: uk
+      prompt: Якщо́ бу́де дощ, ми бу́демо вдо́ма.
+      answers:
+          - 'Si llueve, [estaremos|nos quedaremos|nos quedamos] en casa.'
+          - '[Estaremos|Nos quedaremos|Nos quedamos] en casa si llueve.'
