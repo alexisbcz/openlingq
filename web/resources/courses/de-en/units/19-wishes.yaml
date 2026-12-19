@@ -1,0 +1,617 @@
+id: wishes
+title: If only…
+description: Talk about wishes and dreams, ask politely, say what you would do if things were different, and give advice, with the Konjunktiv II.
+cefr: B1
+
+words:
+    # Lesson would
+    - { text: würde, gloss: '(ich, er, sie, es) would', lemma: werden, strict_accents: true }
+    - { text: würdest, gloss: (du) would, lemma: werden, strict_accents: true }
+    - { text: würden, gloss: '(wir, sie, Sie) would', lemma: werden, strict_accents: true }
+    - { text: reisen, gloss: to travel }
+    - { text: Weltreise, gloss: 'die Weltreise: trip round the world' }
+
+    # Lesson if-only
+    - { text: wäre, gloss: '(ich, er, sie, es) would be', lemma: sein, strict_accents: true }
+    - { text: wärst, gloss: (du) would be, lemma: sein, strict_accents: true }
+    - { text: wären, gloss: '(wir, sie, Sie) would be', lemma: sein, strict_accents: true }
+    - { text: hättest, gloss: (du) would have, lemma: haben, strict_accents: true }
+    - { text: hätten, gloss: '(wir, sie, Sie) would have', lemma: haben, strict_accents: true }
+    - { text: größere, gloss: bigger (with an ending), lemma: groß }
+    - { text: glücklicher, gloss: happier, lemma: glücklich }
+    - { text: öfter, gloss: more often }
+
+    # Lesson could-you
+    - { text: könnte, gloss: '(ich, er, sie, es) could; might', lemma: können, strict_accents: true }
+    - { text: könntest, gloss: (du) could, lemma: können, strict_accents: true }
+    - { text: könnten, gloss: '(wir, sie, Sie) could', lemma: können, strict_accents: true }
+    - { text: dürfte, gloss: '(ich, er, sie, es) might; may (polite)', lemma: dürfen, strict_accents: true }
+    - { text: müssten, gloss: '(wir, sie, Sie) would have to', lemma: müssen, strict_accents: true }
+    - { text: aufmachen, gloss: to open }
+    - { text: zumachen, gloss: to close; to shut }
+    - { text: leiser, gloss: quieter; more quietly, lemma: leise }
+    - { text: leise, gloss: quiet; quietly }
+    - { text: langsamer, gloss: slower; more slowly, lemma: langsam }
+    - { text: langsam, gloss: slow; slowly }
+    - { text: Gefallen, gloss: 'der Gefallen: favour; favor', case_sensitive: true }
+
+    # Lesson if-i
+    - { text: reich, gloss: rich }
+    - { text: Million, gloss: 'die Million: million' }
+    - { text: Lotto, gloss: 'das Lotto: lottery (im Lotto gewinnen: to win the lottery)' }
+    - { text: Insel, gloss: 'die Insel: island' }
+    - { text: gründen, gloss: to found; to start (a company) }
+    - { text: spenden, gloss: to donate; to give (to charity) }
+
+    # Lesson advice
+    - { text: an deiner Stelle, gloss: if I were you; in your place }
+    - { text: sollten, gloss: '(wir, sie, Sie) should; were supposed to', lemma: sollen }
+    - { text: Rat, gloss: 'der Rat: advice; piece of advice' }
+    - { text: Vorschlag, gloss: 'der Vorschlag: suggestion' }
+    - { text: Problem, gloss: 'das Problem: problem' }
+    - { text: unbedingt, gloss: definitely; absolutely; at all costs }
+    - { text: ehrlich gesagt, gloss: to be honest; honestly }
+    - { text: Rentner, gloss: 'der Rentner: pensioner; retired man' }
+    - { text: Enkel, gloss: 'der Enkel: grandson; grandchild (die Enkel: grandchildren)' }
+    - { text: Enkeln, gloss: grandchildren (in the dative), lemma: Enkel }
+    - { text: Teil, gloss: 'der Teil: part' }
+
+lessons:
+    - id: would
+      title: I would like to…
+      tip: >-
+          For wishes and things that are not real, German uses the Konjunktiv II. With most verbs
+          it is würde, would, plus the infinitive at the end: Ich würde gern reisen. Würde has an
+          umlaut; without it, wurde means became. Ich würde gern … is a softer ich möchte ….
+      words: [würde, würdest, würden, reisen, Weltreise]
+      exercises:
+          - id: would-01
+            type: choose
+            prompt: Ich würde gern in Italien wohnen.
+            choices: [I would like to live in Italy., I live in Italy., I used to live in Italy.]
+            answer: I would like to live in Italy.
+
+          - id: would-02
+            type: gap
+            text: ___ du gern mitkommen?
+            translation: Would you like to come along?
+            choices: [Würdest, Würde, Würden]
+            answers: [Würdest]
+
+          - id: would-03
+            type: gap
+            text: Wir ___ gern ein Haus kaufen.
+            translation: We would like to buy a house.
+            choices: [würden, würde, würdest]
+            answers: [würden]
+
+          - id: would-04
+            type: translate
+            from: en
+            prompt: I would like to travel more.
+            answers: ['Ich würde gern mehr reisen.', 'Ich möchte mehr reisen.']
+
+          - id: would-05
+            type: translate
+            from: de
+            prompt: Was würdest du an meiner Stelle machen?
+            answers: ['What would you do [in my place|in my position|in my shoes|if you were me]?']
+
+          - id: would-06
+            type: build
+            from: en
+            prompt: She would never do that.
+            answer: Das würde sie nie machen.
+            answers: [Sie würde das nie machen.]
+            distractors: [würden, hat]
+
+          - id: would-07
+            type: listen
+            mode: type
+            text: Ich würde gern eine Weltreise machen.
+            translation: I'd like to travel round the world.
+
+          - id: would-08
+            type: gap
+            text: Er ___ gern Arzt werden.
+            translation: He would like to become a doctor.
+            answers: [würde]
+
+          - id: would-09
+            type: choose
+            from: en
+            prompt: Would you help me? (polite)
+            choices: ['Würden Sie mir helfen?', 'Würden Sie mich helfen?', 'Würdest Sie mir helfen?']
+            answer: Würden Sie mir helfen?
+
+          - id: would-10
+            type: translate
+            from: en
+            prompt: We would like to have more time.
+            answers: ['Wir würden gern mehr Zeit haben.']
+
+          - id: would-11
+            type: translate
+            from: de
+            prompt: Würdest du lieber in der Stadt oder auf dem Land wohnen?
+            answers: ['Would you rather live in [the city|town|the town] or in the [country|countryside]?']
+
+          - id: would-12
+            type: speak
+            text: Ich würde gern besser Deutsch sprechen.
+            translation: I'd like to speak better German.
+
+    - id: if-only
+      title: That would be nice
+      tip: >-
+          Sein and haben have forms of their own, more usual than würde sein and würde haben: ich
+          wäre, I would be; ich hätte, I would have. They come from war and hatte with an umlaut
+          and, for wäre, an e: Das wäre schön! Ich hätte gern mehr Zeit. Wir wären gern am Meer.
+      words: [wäre, wärst, wären, hättest, hätten, größere, glücklicher, öfter]
+      exercises:
+          - id: if-only-01
+            type: choose
+            prompt: Das wäre schön!
+            choices: ['That would be nice!', 'That was nice!', 'That is nice!']
+            answer: That would be nice!
+
+          - id: if-only-02
+            type: gap
+            text: Wenn ich Zeit ___, würde ich mitkommen.
+            translation: If I had time, I would come along.
+            choices: [hätte, hatte, habe]
+            answers: [hätte]
+            strict_accents: true
+
+          - id: if-only-03
+            type: gap
+            text: Ich ___ gern Lehrerin.
+            translation: I'd like to be a teacher.
+            choices: [wäre, war, bin]
+            answers: [wäre]
+
+          - id: if-only-04
+            type: translate
+            from: en
+            prompt: That would be great!
+            answers: ['Das wäre [toll|super|schön|wunderbar]!']
+
+          - id: if-only-05
+            type: translate
+            from: de
+            prompt: Hättest du morgen Zeit?
+            answers: ['Would you have time tomorrow?', 'Would you be free tomorrow?', 'Do you have time tomorrow?']
+
+          - id: if-only-06
+            type: build
+            from: en
+            prompt: We would like to be at the seaside now.
+            answer: Wir wären jetzt gern am Meer.
+            answers: [Wir wären gern jetzt am Meer.]
+            distractors: [waren, sind]
+
+          - id: if-only-07
+            type: listen
+            mode: pick
+            text: Wärst du gern wieder ein Kind?
+            translation: Would you like to be a child again?
+            choices: ['Wärst du gern wieder ein Kind?', 'Warst du gern ein Kind?', 'Bist du gern wieder ein Kind?']
+
+          - id: if-only-08
+            type: gap
+            text: Wir ___ gern einen Hund.
+            translation: We'd like to have a dog.
+            answers: [hätten]
+
+          - id: if-only-09
+            type: choose
+            from: en
+            prompt: It would be better.
+            choices: [Es wäre besser., Es war besser., Es würde besser.]
+            answer: Es wäre besser.
+
+          - id: if-only-10
+            type: translate
+            from: en
+            prompt: I would like a bigger flat.
+            strict_accents: true
+            answers:
+                [
+                    'Ich hätte gern eine größere Wohnung.',
+                    'Ich möchte eine größere Wohnung.',
+                    'Ich würde gern eine größere Wohnung haben.',
+                ]
+
+          - id: if-only-11
+            type: translate
+            from: de
+            prompt: Ich wäre gern öfter zu Hause.
+            answers:
+                [
+                    'I would like to be at home more often.',
+                    'I would like to be home more often.',
+                    'I wish I was at home more often.',
+                    'I wish I were at home more often.',
+                ]
+
+          - id: if-only-12
+            type: speak
+            text: Das wäre wirklich schön.
+            translation: That would be really nice.
+
+    - id: could-you
+      title: Could you…?
+      tip: >-
+          The Konjunktiv II makes a request polite: Könnten Sie mir helfen? Würden Sie bitte die
+          Tür zumachen? Dürfte ich Sie etwas fragen? Like wäre and hätte, the modal verbs take
+          the simple past with an umlaut: konnte becomes könnte, musste müsste, durfte dürfte.
+      words:
+          [könnte, könntest, könnten, dürfte, müssten, aufmachen, zumachen, leiser, leise, langsamer, langsam, Gefallen]
+      exercises:
+          - id: could-you-01
+            type: choose
+            prompt: Könnten Sie mir bitte helfen?
+            choices: ['Could you help me, please?', 'Can I help you?', 'Did you help me?']
+            answer: Could you help me, please?
+
+          - id: could-you-02
+            type: gap
+            text: ___ du bitte das Fenster aufmachen?
+            translation: Could you open the window, please?
+            choices: [Könntest, Konntest]
+            answers: [Könntest]
+            strict_accents: true
+
+          - id: could-you-03
+            type: match
+            pairs:
+                - [könnte, could]
+                - [dürfte, might]
+                - [aufmachen, to open]
+                - [zumachen, to close]
+                - [leiser, quieter]
+
+          - id: could-you-04
+            type: translate
+            from: en
+            prompt: Could you speak more slowly, please? (polite)
+            answers:
+                [
+                    'Könnten Sie bitte langsamer sprechen?',
+                    'Könnten Sie langsamer sprechen, bitte?',
+                    'Würden Sie bitte langsamer sprechen?',
+                ]
+
+          - id: could-you-05
+            type: translate
+            from: de
+            prompt: Dürfte ich Sie etwas fragen?
+            answers: ['[Could|May|Might] I ask you something?']
+
+          - id: could-you-06
+            type: build
+            from: en
+            prompt: Could you do me a favour? (to a friend)
+            answer: Könntest du mir einen Gefallen tun?
+            distractors: [konntest, mich]
+
+          - id: could-you-07
+            type: listen
+            mode: type
+            text: Könnten Sie die Musik bitte leiser machen?
+            translation: Could you turn the music down, please?
+
+          - id: could-you-08
+            type: gap
+            text: Wir ___ uns morgen treffen, wenn du Zeit hast.
+            translation: We could meet tomorrow if you have time.
+            answers: [könnten]
+
+          - id: could-you-09
+            type: choose
+            from: en
+            prompt: Would you close the door, please? (polite)
+            choices:
+                [
+                    'Würden Sie bitte die Tür zumachen?',
+                    'Würden Sie bitte die Tür aufmachen?',
+                    'Würdest Sie bitte die Tür zumachen?',
+                ]
+            answer: Würden Sie bitte die Tür zumachen?
+
+          - id: could-you-10
+            type: translate
+            from: en
+            prompt: I'd like a coffee, please.
+            strict_accents: true
+            answers: ['Ich [hätte gern|möchte] einen Kaffee, bitte.', 'Ich [hätte gern|möchte] bitte einen Kaffee.']
+
+          - id: could-you-11
+            type: translate
+            from: de
+            prompt: Es wäre nett, wenn du mich anrufen könntest.
+            answers: ['It would be [nice|kind|great] if you could [call|phone|ring] me.']
+
+          - id: could-you-12
+            type: speak
+            text: Könnten Sie mir bitte sagen, wie spät es ist?
+            translation: Could you tell me what time it is, please?
+
+    - id: if-i
+      title: If I were rich
+      tip: >-
+          For something that isn't real, both halves of the sentence take the Konjunktiv II:
+          Wenn ich reich wäre, würde ich nicht arbeiten. Wenn ich Zeit hätte, würde ich kommen.
+          Compare the real condition: Wenn ich Zeit habe, komme ich. Wenn … nur, if only, makes a
+          wish: Wenn ich nur mehr Zeit hätte!
+      words: [reich, Million, Lotto, Insel, gründen, spenden]
+      exercises:
+          - id: if-i-01
+            type: choose
+            prompt: Wenn ich reich wäre, würde ich nicht mehr arbeiten.
+            choices:
+                [
+                    "If I were rich, I wouldn't work any more.",
+                    "When I'm rich, I won't work any more.",
+                    'If I were rich, I would work more.',
+                ]
+            answer: If I were rich, I wouldn't work any more.
+
+          - id: if-i-02
+            type: gap
+            text: Wenn ich Zeit hätte, ___ ich dich besuchen.
+            translation: If I had time, I would visit you.
+            choices: [würde, werde, habe]
+            answers: [würde]
+
+          - id: if-i-03
+            type: gap
+            text: Wenn es nicht so kalt ___, würden wir schwimmen gehen.
+            translation: If it weren't so cold, we would go swimming.
+            choices: [wäre, war, ist]
+            answers: [wäre]
+
+          - id: if-i-04
+            type: translate
+            from: en
+            prompt: If I won the lottery, I would buy a house.
+            answers: ['Wenn ich im Lotto gewinnen würde, würde ich [mir |]ein Haus kaufen.']
+
+          - id: if-i-05
+            type: translate
+            from: de
+            prompt: Was würdest du machen, wenn du eine Million Euro hättest?
+            answers: ['What would you do if you had [a|one] million [euros|euro]?']
+
+          - id: if-i-06
+            type: build
+            from: en
+            prompt: If it rained, we would stay at home.
+            answer: Wenn es regnen würde, würden wir zu Hause bleiben.
+            distractors: [werden, wäre]
+
+          - id: if-i-07
+            type: listen
+            mode: type
+            text: Wenn ich mehr Geld hätte, würde ich eine Weltreise machen.
+            translation: If I had more money, I would travel round the world.
+
+          - id: if-i-08
+            type: match
+            pairs:
+                - [reich, rich]
+                - [Million, million]
+                - [Lotto, lottery]
+                - [Insel, island]
+                - [gründen, to found]
+
+          - id: if-i-09
+            type: gap
+            text: Wenn ich ein Auto ___, würde ich ans Meer fahren.
+            translation: If I had a car, I would drive to the sea.
+            answers: [hätte]
+            strict_accents: true
+
+          - id: if-i-10
+            type: choose
+            from: en
+            prompt: If I had time, I would come.
+            choices:
+                [
+                    'Wenn ich Zeit hätte, würde ich kommen.',
+                    'Wenn ich Zeit habe, würde ich kommen.',
+                    'Wenn ich Zeit hätte, ich würde kommen.',
+                ]
+            answer: Wenn ich Zeit hätte, würde ich kommen.
+
+          - id: if-i-11
+            type: translate
+            from: en
+            prompt: If I were rich, I would live on an island.
+            answers: ['Wenn ich reich wäre, würde ich auf einer Insel [wohnen|leben].']
+
+          - id: if-i-12
+            type: speak
+            text: Wenn ich nur mehr Zeit hätte!
+            translation: If only I had more time!
+
+    - id: in-your-place
+      title: If I were you…
+      tip: >-
+          To give advice, use du solltest, you should, or an deiner Stelle würde ich …, if I were
+          you, I'd …. Es wäre besser, wenn … is it would be better if …. Wie wäre es mit …?
+          suggests something: Wie wäre es mit einem Kaffee? how about a coffee?
+      words:
+          [an deiner Stelle, sollten, Rat, Vorschlag, Problem, unbedingt, ehrlich gesagt, Rentner, Enkel, Enkeln, Teil]
+      exercises:
+          - id: in-your-place-01
+            type: choose
+            prompt: An deiner Stelle würde ich zum Arzt gehen.
+            choices:
+                [
+                    "If I were you, I'd go to the doctor.",
+                    "I'd like to go to the doctor.",
+                    'I went to the doctor for you.',
+                ]
+            answer: If I were you, I'd go to the doctor.
+
+          - id: in-your-place-02
+            type: gap
+            text: Du ___ mehr schlafen.
+            translation: You should sleep more.
+            choices: [solltest, sollte, sollten]
+            answers: [solltest]
+
+          - id: in-your-place-03
+            type: gap
+            text: Wie wäre es ___ einem Kaffee?
+            translation: How about a coffee?
+            choices: [mit, für, von]
+            answers: [mit]
+
+          - id: in-your-place-04
+            type: match
+            pairs:
+                - [Rat, advice]
+                - [Vorschlag, suggestion]
+                - [Problem, problem]
+                - [unbedingt, definitely]
+                - [an deiner Stelle, if I were you]
+
+          - id: in-your-place-05
+            type: translate
+            from: en
+            prompt: You should drink more water. (to a friend)
+            answers: [Du solltest mehr Wasser trinken.]
+
+          - id: in-your-place-06
+            type: translate
+            from: de
+            prompt: Sie sollten unbedingt das Museum besuchen.
+            answers: ['You [should definitely|definitely should|really should|really must|must] visit the museum.']
+
+          - id: in-your-place-07
+            type: build
+            from: en
+            prompt: It would be better if you stayed at home.
+            answer: Es wäre besser, wenn du zu Hause bleiben würdest.
+            distractors: [war, wirst]
+
+          - id: in-your-place-08
+            type: listen
+            mode: pick
+            text: Was soll ich nur machen?
+            translation: What on earth should I do?
+            choices: ['Was soll ich nur machen?', 'Was soll ich nicht machen?', 'Was soll ich morgen machen?']
+
+          - id: in-your-place-09
+            type: gap
+            text: Ich habe ein Problem. Kannst du mir einen ___ geben?
+            translation: I have a problem. Can you give me some advice?
+            answers: [Rat]
+
+          - id: in-your-place-10
+            type: choose
+            from: en
+            prompt: We should go now.
+            choices: [Wir sollten jetzt gehen., Wir sollte jetzt gehen., Wir sollten jetzt gegangen.]
+            answer: Wir sollten jetzt gehen.
+
+          - id: in-your-place-11
+            type: translate
+            from: en
+            prompt: How about Saturday?
+            answers: ['Wie wäre es mit Samstag?', 'Wie wäre es am Samstag?']
+
+          - id: in-your-place-12
+            type: translate
+            from: de
+            prompt: An deiner Stelle würde ich das nicht machen.
+            answers:
+                [
+                    "If I were you, I wouldn't do that.",
+                    "I wouldn't do that if I were you.",
+                    "In your place I wouldn't do that.",
+                ]
+
+          - id: in-your-place-13
+            type: speak
+            text: Du solltest mal Urlaub machen.
+            translation: You should take a holiday.
+
+reading:
+    title: Was wäre, wenn …?
+    text: |
+        Was würden Sie mit einer Million Euro machen? Wir haben vier Leute in Hamburg gefragt.
+        Max, Student: Wenn ich eine Million hätte, würde ich zuerst eine Weltreise machen. Ich würde gern nach Amerika, nach Kanada und nach Spanien fliegen. Danach würde ich mein Studium abschließen und eine Firma gründen.
+        Frau Weber, Lehrerin: Ich würde weiter als Lehrerin arbeiten, denn meine Arbeit macht mir Spaß. Aber ich würde ein Haus am Meer kaufen, und meine Kinder müssten keine Miete mehr zahlen.
+        Herr Fischer, Rentner: Ehrlich gesagt wäre ich nicht glücklicher. Geld ist nicht alles. Ich hätte gern mehr Zeit mit meinen Enkeln, aber die wohnen leider in Zürich. Vielleicht würde ich einen großen Teil spenden.
+        Sophie, Ärztin: Wenn ich so viel Geld hätte, würde ich weniger arbeiten. Ich wäre gern öfter mit meiner Familie zusammen. Und ich würde endlich Klavier lernen!
+        Und Sie? Was würden Sie machen? Schreiben Sie uns!
+
+test:
+    - id: wishes-test-01
+      type: gap
+      text: Ich ___ gern nach Kanada fliegen.
+      translation: I would like to fly to Canada.
+      choices: [würde, würden, werde]
+      answers: [würde]
+
+    - id: wishes-test-02
+      type: choose
+      prompt: Könnten Sie das Fenster zumachen?
+      choices: ['Could you close the window?', 'Could you open the window?', 'Can I close the window?']
+      answer: Could you close the window?
+
+    - id: wishes-test-03
+      type: translate
+      from: en
+      prompt: If I had time, I would visit you. (to a friend)
+      answers: ['Wenn ich Zeit hätte, würde ich dich besuchen.']
+
+    - id: wishes-test-04
+      type: gap
+      text: Das ___ toll!
+      translation: That would be great!
+      choices: [wäre, war, würde]
+      answers: [wäre]
+
+    - id: wishes-test-05
+      type: translate
+      from: de
+      prompt: Du solltest weniger arbeiten.
+      answers: ['You should work less.']
+
+    - id: wishes-test-06
+      type: build
+      from: en
+      prompt: If I were you, I would take the train.
+      answer: An deiner Stelle würde ich den Zug nehmen.
+      distractors: [werde, nimm]
+
+    - id: wishes-test-07
+      type: listen
+      mode: type
+      text: Wenn ich reich wäre, würde ich ein Haus am Meer kaufen.
+      translation: If I were rich, I would buy a house by the sea.
+
+    - id: wishes-test-08
+      type: choose
+      from: en
+      prompt: Could you help me? (to a friend)
+      choices: ['Könntest du mir helfen?', 'Konntest du mir helfen?', 'Könntest du mich helfen?']
+      answer: Könntest du mir helfen?
+
+    - id: wishes-test-09
+      type: translate
+      from: en
+      prompt: We would have more time.
+      strict_accents: true
+      answers: ['Wir hätten mehr Zeit.', 'Wir würden mehr Zeit haben.']
+
+    - id: wishes-test-10
+      type: gap
+      text: Wie wäre es ___ Sonntag?
+      translation: How about Sunday?
+      choices: [mit, für, an]
+      answers: [mit]
