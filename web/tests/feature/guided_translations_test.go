@@ -21,12 +21,12 @@ func TestTheCatalogueSpeaksTheInterfaceLanguage(t *testing.T) {
 	client.ActingAs(&user).Get("/guided").
 		AssertOK().
 		AssertProp("courses.0.title", "Spanish").
-		AssertProp("courses.0.description", "From your first hola to everyday conversations. For complete beginners, up to A2.")
+		AssertProp("courses.0.description", "From your first hola to reading literature, debating ideas and handling formal, specialised and ironic Spanish. For complete beginners, up to C1.")
 	client.WithCookie("locale", "fr").ActingAs(&user).Get("/guided").
 		AssertOK().
 		AssertProp("courses.0.slug", "es-en").
 		AssertProp("courses.0.title", "Espagnol").
-		AssertProp("courses.0.description", "De votre premier hola aux conversations de tous les jours. Pour les grands débutants, jusqu’au niveau A2.").
+		AssertProp("courses.0.description", "De votre premier hola à la lecture de textes littéraires, au débat d’idées et à l’espagnol soutenu, spécialisé ou ironique. Pour les grands débutants, jusqu’au niveau C1.").
 		AssertProp("courses.1.title", "Allemand")
 	client.WithHeader("Accept-Language", "es-ES,es;q=0.9").ActingAs(&user).Get("/guided").
 		AssertOK().
