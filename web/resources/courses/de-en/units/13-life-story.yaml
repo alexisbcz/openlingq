@@ -1,0 +1,808 @@
+id: life-story
+title: My life so far
+description: Tell the story of your life, where you were born, grew up, went to school and moved, and say what you have done or never done.
+cefr: B1
+
+words:
+    # Lesson born
+    - { text: geboren, gloss: 'born (ich bin … geboren: I was born)' }
+    - { text: aufwachsen, gloss: to grow up }
+    - { text: aufgewachsen, gloss: grown up (aufwachsen), lemma: aufwachsen }
+    - { text: Kindheit, gloss: 'die Kindheit: childhood' }
+    - { text: Oma, gloss: 'die Oma: grandma; granny' }
+    - { text: Opa, gloss: 'der Opa: grandpa; grandad' }
+    - { text: Großeltern, gloss: 'die Großeltern (plural): grandparents' }
+    - { text: leben, gloss: 'to live; to be alive; (wir, sie, Sie) live', case_sensitive: true }
+    - { text: Leben, gloss: 'das Leben: life', case_sensitive: true }
+    - { text: lebe, gloss: (ich) live, lemma: leben }
+    - { text: lebt, gloss: '(er, sie, es) lives; (ihr) live', lemma: leben }
+    - { text: gelebt, gloss: lived (leben), lemma: leben }
+    - { text: dort, gloss: there }
+    - { text: damals, gloss: back then; at that time }
+    - { text: Bauer, gloss: 'der Bauer: farmer' }
+    - { text: Feld, gloss: 'das Feld: field' }
+    - { text: See, gloss: 'der See: lake' }
+    - { text: nur, gloss: only; just }
+
+    # Lesson moved
+    - { text: umziehen, gloss: to move (house) }
+    - { text: umgezogen, gloss: moved (house) (umziehen), lemma: umziehen }
+    - { text: ziehen, gloss: to pull; to move (to a place) }
+    - { text: gezogen, gloss: pulled; moved (ziehen), lemma: ziehen }
+    - { text: Umzug, gloss: 'der Umzug: move (to a new home)' }
+    - { text: Jahren, gloss: 'years (in the dative: vor zwei Jahren, seit drei Jahren)', lemma: Jahr }
+    - { text: Monaten, gloss: months (in the dative), lemma: Monat }
+    - { text: Wochen, gloss: weeks, lemma: Woche }
+    - { text: seitdem, gloss: since then }
+    - { text: allein, gloss: 'alone; on my (your, his…) own' }
+    - { text: vermissen, gloss: to miss (someone or something) }
+    - { text: vermisse, gloss: (ich) miss, lemma: vermissen }
+    - { text: vermisst, gloss: '(du, er, sie, es) miss; misses; missed', lemma: vermissen }
+    - { text: kennenlernen, gloss: to get to know; to meet (for the first time) }
+    - { text: kennengelernt, gloss: got to know; met (kennenlernen), lemma: kennenlernen }
+    - { text: heiraten, gloss: to marry; to get married }
+    - { text: geheiratet, gloss: married (heiraten), lemma: heiraten }
+
+    # Lesson school
+    - { text: Grundschule, gloss: 'die Grundschule: primary school; elementary school' }
+    - { text: Gymnasium, gloss: 'das Gymnasium: secondary school that leads to university' }
+    - { text: aufs, gloss: onto the; to the (auf das) }
+    - { text: Abitur, gloss: 'das Abitur: final school exams (for university entrance)' }
+    - { text: Ausbildung, gloss: 'die Ausbildung: vocational training; apprenticeship' }
+    - { text: Studium, gloss: 'das Studium: (university) studies; degree course' }
+    - { text: Fach, gloss: 'das Fach: subject' }
+    - { text: Lieblingsfach, gloss: 'das Lieblingsfach: favourite subject' }
+    - { text: Mathe, gloss: 'die Mathe: maths; math' }
+    - { text: Geschichte, gloss: 'die Geschichte: history; story' }
+    - { text: Geschichten, gloss: stories, lemma: Geschichte }
+    - { text: angefangen, gloss: started; begun (anfangen), lemma: anfangen }
+    - { text: bestehen, gloss: to pass (an exam); to exist }
+    - { text: bestanden, gloss: passed (bestehen), lemma: bestehen }
+    - { text: abschließen, gloss: to finish; to complete; to lock }
+    - { text: abgeschlossen, gloss: finished; completed; locked (abschließen), lemma: abschließen }
+    - { text: geworden, gloss: become (werden), lemma: werden }
+
+    # Lesson ever
+    - { text: einmal, gloss: once; one time }
+    - { text: schon einmal, gloss: ever; before (in questions) }
+    - { text: zweimal, gloss: twice }
+    - { text: noch nie, gloss: never (yet); never before }
+    - { text: gewesen, gloss: been (sein), lemma: sein }
+    - { text: erleben, gloss: to experience }
+    - { text: erlebt, gloss: experienced (erleben), lemma: erleben }
+    - { text: probieren, gloss: to try; to taste }
+    - { text: probiert, gloss: tried; tasted (probieren), lemma: probieren }
+    - { text: Ausland, gloss: 'das Ausland: foreign countries (im Ausland: abroad)' }
+    - { text: gewinnen, gloss: to win }
+    - { text: gewonnen, gloss: won (gewinnen), lemma: gewinnen }
+    - { text: verlieren, gloss: to lose }
+    - { text: verloren, gloss: lost (verlieren), lemma: verlieren }
+    - { text: Preis, gloss: 'der Preis: price; prize' }
+    - { text: laufen, gloss: to run; to walk }
+    - { text: gelaufen, gloss: run; walked (laufen), lemma: laufen }
+    - { text: Marathon, gloss: 'der Marathon: marathon' }
+
+    # Lesson as-a-child
+    - { text: früher, gloss: in the past; used to; earlier }
+    - { text: jung, gloss: young }
+    - { text: Hund, gloss: 'der Hund: dog' }
+    - { text: Katze, gloss: 'die Katze: cat' }
+    - { text: Baum, gloss: 'der Baum: tree' }
+    - { text: Bäume, gloss: trees, lemma: Baum }
+    - { text: klettern, gloss: to climb }
+    - { text: geklettert, gloss: climbed (klettern), lemma: klettern }
+    - { text: helfen, gloss: 'to help (someone, in the dative)' }
+    - { text: geholfen, gloss: helped (helfen), lemma: helfen }
+    - { text: erzählen, gloss: to tell (a story); to talk about }
+    - { text: erzählt, gloss: tells; told (erzählen), lemma: erzählen }
+    - { text: fragen, gloss: to ask }
+    - { text: gefragt, gloss: asked (fragen), lemma: fragen }
+    - { text: gefallen, gloss: 'to please (es gefällt mir: I like it); pleased; liked' }
+    - { text: ihrer, gloss: 'her; their (in the dative, with die words)', lemma: ihr }
+    - { text: unser, gloss: our }
+    - { text: unsere, gloss: our (with die words and plurals), lemma: unser }
+
+lessons:
+    - id: born
+      title: Born and raised
+      tip: >-
+          To say where you were born, German uses sein and the participle geboren: Ich bin in
+          Wien geboren. Aufwachsen, to grow up, takes sein in the Perfekt too: Ich bin auf dem
+          Land aufgewachsen. Leben is to live, to be alive; for your address, wohnen is more usual.
+      words:
+          [
+              geboren,
+              aufwachsen,
+              aufgewachsen,
+              Kindheit,
+              Oma,
+              Opa,
+              Großeltern,
+              leben,
+              Leben,
+              lebe,
+              lebt,
+              gelebt,
+              dort,
+              damals,
+              Bauer,
+              Feld,
+              See,
+              nur,
+          ]
+      exercises:
+          - id: born-01
+            type: choose
+            prompt: Ich bin in Salzburg geboren.
+            choices: [I was born in Salzburg., I live in Salzburg., I grew up in Salzburg.]
+            answer: I was born in Salzburg.
+
+          - id: born-02
+            type: match
+            pairs:
+                - [geboren, born]
+                - [aufgewachsen, grown up]
+                - [Kindheit, childhood]
+                - [Großeltern, grandparents]
+                - [damals, back then]
+
+          - id: born-03
+            type: gap
+            text: Wo bist du ___?
+            translation: Where were you born?
+            choices: [geboren, gelebt, gewohnt]
+            answers: [geboren]
+
+          - id: born-04
+            type: translate
+            from: de
+            prompt: Ich bin in Köln geboren, aber in Hamburg aufgewachsen.
+            answers:
+                - 'I was born in [Cologne|Köln] but [I grew up|grew up|I was raised|was raised] in Hamburg.'
+
+          - id: born-05
+            type: build
+            from: en
+            prompt: My grandparents lived in a village.
+            answer: Meine Großeltern haben in einem Dorf gelebt.
+            distractors: [hat, leben]
+
+          - id: born-06
+            type: listen
+            mode: pick
+            text: Damals hat Opa auf dem Land gelebt.
+            translation: Back then Grandpa lived in the country.
+            choices:
+                [Damals hat Opa auf dem Land gelebt., Damals hat Oma auf dem Land gelebt., Heute lebt Opa auf dem Land.]
+
+          - id: born-07
+            type: translate
+            from: en
+            prompt: Where did you grow up? (to a friend)
+            answers: ['Wo bist du aufgewachsen?']
+
+          - id: born-08
+            type: gap
+            text: Mein Opa war ___ und hat auf dem Feld gearbeitet.
+            translation: My grandpa was a farmer and worked in the fields.
+            answers: [Bauer]
+
+          - id: born-09
+            type: choose
+            from: en
+            prompt: She was born in Vienna.
+            choices: [Sie ist in Wien geboren., Sie hat in Wien geboren., Sie wohnt in Wien.]
+            answer: Sie ist in Wien geboren.
+
+          - id: born-10
+            type: translate
+            from: de
+            prompt: Das Leben auf dem Land war damals schwer.
+            answers:
+                - '[Back then|At that time|In those days] life in the [country|countryside] was hard.'
+                - 'Life in the [country|countryside] was hard [back then|at that time|in those days].'
+                - 'Life in the [country|countryside] was difficult [back then|at that time|in those days].'
+
+          - id: born-11
+            type: translate
+            from: en
+            prompt: My grandma lives by a lake.
+            answers: ['Meine Oma [wohnt|lebt] an einem See.']
+
+          - id: born-12
+            type: gap
+            text: Wir hatten damals ___ ein Zimmer.
+            translation: Back then we only had one room.
+            choices: [nur, noch, nie]
+            answers: [nur]
+
+          - id: born-13
+            type: speak
+            text: Ich bin auf dem Land aufgewachsen.
+            translation: I grew up in the country.
+
+    - id: moved
+      title: New places, new people
+      tip: >-
+          Vor with a time means ago and comes before it: vor zwei Jahren, two years ago. For
+          something that started in the past and still goes on, German uses seit with the
+          present tense, where English says have been: Ich wohne seit drei Jahren hier. Both
+          take the dative, so Jahr becomes Jahren and Monat Monaten.
+      words:
+          [
+              umziehen,
+              umgezogen,
+              ziehen,
+              gezogen,
+              Umzug,
+              Jahren,
+              Monaten,
+              Wochen,
+              seitdem,
+              allein,
+              vermissen,
+              vermisse,
+              vermisst,
+              kennenlernen,
+              kennengelernt,
+              heiraten,
+              geheiratet,
+          ]
+      exercises:
+          - id: moved-01
+            type: choose
+            prompt: Wir sind vor zwei Jahren nach Berlin umgezogen.
+            choices:
+                [
+                    We moved to Berlin two years ago.,
+                    We have lived in Berlin for two years.,
+                    We are moving to Berlin in two years.,
+                ]
+            answer: We moved to Berlin two years ago.
+
+          - id: moved-02
+            type: gap
+            text: Ich wohne ___ drei Jahren in Leipzig.
+            translation: I have been living in Leipzig for three years.
+            choices: [seit, vor]
+            answers: [seit]
+
+          - id: moved-03
+            type: gap
+            text: ___ einem Monat bin ich nach Hamburg gezogen.
+            translation: A month ago I moved to Hamburg.
+            choices: [Vor, Seit]
+            answers: [Vor]
+
+          - id: moved-04
+            type: match
+            pairs:
+                - [umziehen, to move house]
+                - [allein, alone]
+                - [seitdem, since then]
+                - [vermissen, to miss]
+                - [heiraten, to get married]
+
+          - id: moved-05
+            type: translate
+            from: en
+            prompt: I have been living in Vienna for two years.
+            answers:
+                - 'Ich [wohne|lebe] [schon |]seit zwei Jahren in Wien.'
+                - 'Seit zwei Jahren [wohne|lebe] ich in Wien.'
+
+          - id: moved-06
+            type: build
+            from: en
+            prompt: When did you move? (to a friend)
+            answer: Wann bist du umgezogen?
+            distractors: [hast, umziehen]
+
+          - id: moved-07
+            type: translate
+            from: de
+            prompt: Seitdem wohne ich allein.
+            answers:
+                - 'Since then I [have lived|have been living|live] [alone|on my own].'
+                - 'I [have lived|have been living] [alone|on my own] since then.'
+
+          - id: moved-08
+            type: listen
+            mode: type
+            text: Ich vermisse meine Familie.
+            translation: I miss my family.
+
+          - id: moved-09
+            type: gap
+            text: Sie ist letztes Jahr nach Zürich ___.
+            translation: She moved to Zurich last year.
+            answers: [gezogen, umgezogen]
+
+          - id: moved-10
+            type: choose
+            from: en
+            prompt: We have been living here for a month.
+            choices:
+                [
+                    Wir wohnen seit einem Monat hier.,
+                    Wir wohnen vor einem Monat hier.,
+                    Wir sind seit einem Monat umgezogen.,
+                ]
+            answer: Wir wohnen seit einem Monat hier.
+
+          - id: moved-11
+            type: translate
+            from: de
+            prompt: Meine Eltern haben sich in Köln kennengelernt.
+            answers:
+                - 'My parents met in [Cologne|Köln].'
+                - 'My parents got to know each other in [Cologne|Köln].'
+                - 'My parents first met in [Cologne|Köln].'
+
+          - id: moved-12
+            type: gap
+            text: Wir haben vor zehn Jahren ___.
+            translation: We got married ten years ago.
+            answers: [geheiratet]
+
+          - id: moved-13
+            type: translate
+            from: en
+            prompt: Do you miss your parents? (to a friend)
+            answers: ['Vermisst du deine Eltern?']
+
+          - id: moved-14
+            type: speak
+            text: Vor drei Wochen sind wir umgezogen.
+            translation: We moved three weeks ago.
+
+    - id: school
+      title: School and training
+      tip: >-
+          Most German pupils go to the Grundschule for four years, then to a Gymnasium, which
+          ends with the Abitur, or to another school. Many young people then do an Ausbildung,
+          training at a company and a school, rather than a Studium at a university. Werden and
+          anfangen take haben and sein differently: Ich bin Ärztin geworden, but Ich habe eine
+          Ausbildung angefangen.
+      words:
+          [
+              Grundschule,
+              Gymnasium,
+              aufs,
+              Abitur,
+              Ausbildung,
+              Studium,
+              Fach,
+              Lieblingsfach,
+              Mathe,
+              Geschichte,
+              Geschichten,
+              angefangen,
+              bestehen,
+              bestanden,
+              abschließen,
+              abgeschlossen,
+              geworden,
+          ]
+      exercises:
+          - id: school-01
+            type: choose
+            prompt: Ich habe eine Ausbildung als Koch gemacht.
+            choices: [I trained as a cook., I studied cooking at university., I worked as a cook for a year.]
+            answer: I trained as a cook.
+
+          - id: school-02
+            type: match
+            pairs:
+                - [Grundschule, primary school]
+                - [Fach, subject]
+                - [Geschichte, history]
+                - [Ausbildung, vocational training]
+                - [Studium, university studies]
+
+          - id: school-03
+            type: gap
+            text: Ich habe die Prüfung ___.
+            translation: I passed the exam.
+            choices: [bestanden, bestehen]
+            answers: [bestanden]
+
+          - id: school-04
+            type: translate
+            from: de
+            prompt: Mein Lieblingsfach war Geschichte.
+            answers: ['My [favourite|favorite] subject was history.']
+
+          - id: school-05
+            type: translate
+            from: en
+            prompt: After school I started an apprenticeship.
+            answers:
+                - 'Nach der Schule habe ich eine Ausbildung angefangen.'
+                - 'Ich habe nach der Schule eine Ausbildung angefangen.'
+
+          - id: school-06
+            type: build
+            from: en
+            prompt: She became a doctor.
+            answer: Sie ist Ärztin geworden.
+            distractors: [hat, wird]
+
+          - id: school-07
+            type: listen
+            mode: type
+            text: Wann hast du dein Studium abgeschlossen?
+            translation: When did you finish your degree?
+
+          - id: school-08
+            type: gap
+            text: Er ___ nach dem Abitur Lehrer geworden.
+            translation: He became a teacher after his final school exams.
+            choices: [ist, hat]
+            answers: [ist]
+
+          - id: school-09
+            type: translate
+            from: en
+            prompt: I went to a Gymnasium in Munich.
+            answers:
+                - 'Ich bin in München [aufs|auf das|auf ein] Gymnasium gegangen.'
+                - 'In München bin ich [aufs|auf das|auf ein] Gymnasium gegangen.'
+
+          - id: school-10
+            type: choose
+            from: en
+            prompt: Maths was hard for me.
+            choices: [Mathe war für mich schwer., Mathe ist für mich schwer., Mathe war für mich leicht.]
+            answer: Mathe war für mich schwer.
+
+          - id: school-11
+            type: translate
+            from: de
+            prompt: Hast du das Abitur bestanden?
+            answers:
+                - '[Did you pass|Have you passed] [the|your] [Abitur|final exams|final school exams|school-leaving exams|A levels]?'
+
+          - id: school-12
+            type: gap
+            text: Wann hast du mit dem Studium ___?
+            translation: When did you start your degree?
+            answers: [angefangen]
+
+          - id: school-13
+            type: speak
+            text: Nach dem Studium bin ich Ingenieurin geworden.
+            translation: After my degree I became an engineer.
+
+    - id: ever
+      title: Have you ever…?
+      tip: >-
+          Schon einmal, often said schon mal, asks about experiences: Warst du schon einmal in
+          Wien? have you ever been to Vienna? The answer is ja, schon zweimal or nein, noch nie.
+          With sein and haben, the simple past (ich war, ich hatte) is more usual than the
+          Perfekt, but ich bin … gewesen is right too.
+      words:
+          [
+              einmal,
+              schon einmal,
+              zweimal,
+              noch nie,
+              gewesen,
+              erleben,
+              erlebt,
+              probieren,
+              probiert,
+              Ausland,
+              gewinnen,
+              gewonnen,
+              verlieren,
+              verloren,
+              Preis,
+              laufen,
+              gelaufen,
+              Marathon,
+          ]
+      exercises:
+          - id: ever-01
+            type: choose
+            prompt: Warst du schon einmal in Wien?
+            choices: ['Have you ever been to Vienna?', 'Are you in Vienna at the moment?', 'When were you in Vienna?']
+            answer: Have you ever been to Vienna?
+
+          - id: ever-02
+            type: gap
+            text: Ich bin noch nie in Amerika ___.
+            translation: I've never been to America.
+            choices: [gewesen, gegessen, gewohnt]
+            answers: [gewesen]
+
+          - id: ever-03
+            type: match
+            pairs:
+                - [einmal, once]
+                - [zweimal, twice]
+                - [noch nie, never]
+                - [Ausland, foreign countries]
+                - [Preis, prize]
+
+          - id: ever-04
+            type: translate
+            from: en
+            prompt: Have you ever been abroad? (to a friend)
+            answers:
+                - 'Warst du schon [einmal|mal] im Ausland?'
+                - 'Bist du schon [einmal|mal] im Ausland gewesen?'
+
+          - id: ever-05
+            type: translate
+            from: de
+            prompt: Ich habe noch nie einen Preis gewonnen.
+            answers: ['I have never won a prize.', 'I never won a prize.']
+
+          - id: ever-06
+            type: build
+            from: en
+            prompt: I ran a marathon once.
+            answer: Ich bin einmal einen Marathon gelaufen.
+            distractors: [habe, laufen]
+
+          - id: ever-07
+            type: listen
+            mode: pick
+            text: Hast du das schon einmal probiert?
+            translation: Have you ever tried that?
+            choices:
+                [
+                    'Hast du das schon einmal probiert?',
+                    'Hast du das noch nie probiert?',
+                    'Hast du das schon einmal gesehen?',
+                ]
+
+          - id: ever-08
+            type: gap
+            text: Wir haben im Urlaub viel ___.
+            translation: We experienced a lot on holiday.
+            answers: [erlebt]
+
+          - id: ever-09
+            type: choose
+            from: en
+            prompt: I lost my key.
+            choices:
+                [
+                    Ich habe meinen Schlüssel verloren.,
+                    Ich bin meinen Schlüssel verloren.,
+                    Ich habe meinen Schlüssel gefunden.,
+                ]
+            answer: Ich habe meinen Schlüssel verloren.
+
+          - id: ever-10
+            type: translate
+            from: en
+            prompt: I've never tried that.
+            answers: [Ich habe das noch nie probiert., Das habe ich noch nie probiert.]
+
+          - id: ever-11
+            type: translate
+            from: de
+            prompt: Bist du schon einmal Ski gefahren?
+            answers: ['Have you ever [been skiing|gone skiing|skied]?']
+
+          - id: ever-12
+            type: gap
+            text: Mein Bruder ist schon zweimal einen Marathon ___.
+            translation: My brother has run a marathon twice.
+            answers: [gelaufen]
+
+          - id: ever-13
+            type: speak
+            text: Ich war noch nie im Ausland.
+            translation: I've never been abroad.
+
+    - id: as-a-child
+      title: When I was a child
+      tip: >-
+          Als means when for one time or one period in the past, and sends the verb to the end
+          like weil: Als ich ein Kind war, hatte ich einen Hund. For things that happen again and
+          again, use wenn. Früher, in the past, often stands for English used to: Früher habe ich
+          viel gelesen. Helfen takes the dative: Ich helfe meinem Vater.
+      words:
+          [
+              früher,
+              jung,
+              Hund,
+              Katze,
+              Baum,
+              Bäume,
+              klettern,
+              geklettert,
+              helfen,
+              geholfen,
+              erzählen,
+              erzählt,
+              fragen,
+              gefragt,
+              gefallen,
+              ihrer,
+              unser,
+              unsere,
+          ]
+      exercises:
+          - id: as-a-child-01
+            type: choose
+            prompt: Als ich ein Kind war, hatte ich einen Hund.
+            choices:
+                [When I was a child I had a dog., When I have a child I'll get a dog., When I was a child I had a cat.]
+            answer: When I was a child I had a dog.
+
+          - id: as-a-child-02
+            type: gap
+            text: ___ ich jung war, habe ich in Wien gewohnt.
+            translation: When I was young, I lived in Vienna.
+            choices: [Als, Wenn, Wann]
+            answers: [Als]
+
+          - id: as-a-child-03
+            type: gap
+            text: Früher ___ ich oft auf Bäume geklettert.
+            translation: I used to climb trees a lot.
+            choices: [bin, habe]
+            answers: [bin]
+
+          - id: as-a-child-04
+            type: match
+            pairs:
+                - [Hund, dog]
+                - [Katze, cat]
+                - [Baum, tree]
+                - [jung, young]
+                - [früher, in the past]
+
+          - id: as-a-child-05
+            type: translate
+            from: de
+            prompt: Früher habe ich viel Fußball gespielt.
+            answers:
+                - 'I used to play [football|soccer] a lot.'
+                - 'I used to play a lot of [football|soccer].'
+                - 'In the past I played a lot of [football|soccer].'
+                - 'I played a lot of [football|soccer] in the past.'
+
+          - id: as-a-child-06
+            type: build
+            from: en
+            prompt: When I was a child, I lived in a village.
+            answer: Als ich ein Kind war, habe ich in einem Dorf gewohnt.
+            distractors: [wenn, bin]
+
+          - id: as-a-child-07
+            type: listen
+            mode: type
+            text: Meine Oma hat mir oft Geschichten erzählt.
+            translation: My grandma often told me stories.
+
+          - id: as-a-child-08
+            type: translate
+            from: en
+            prompt: When she was young, she lived in Italy.
+            answers: ['Als sie jung war, hat sie in Italien [gewohnt|gelebt].']
+
+          - id: as-a-child-09
+            type: choose
+            from: en
+            prompt: I helped my father.
+            choices: [Ich habe meinem Vater geholfen., Ich habe meinen Vater geholfen., Ich bin meinem Vater geholfen.]
+            answer: Ich habe meinem Vater geholfen.
+
+          - id: as-a-child-10
+            type: gap
+            text: Hast du deine Lehrerin ___?
+            translation: Did you ask your teacher?
+            answers: [gefragt]
+
+          - id: as-a-child-11
+            type: translate
+            from: de
+            prompt: Wie hat dir die Schule gefallen?
+            answers: ['How did you like [the |]school?', 'What did you think of [the |]school?']
+
+          - id: as-a-child-12
+            type: translate
+            from: en
+            prompt: When I was little, we had a cat.
+            answers: ['Als ich klein war, hatten wir eine Katze.']
+
+          - id: as-a-child-13
+            type: speak
+            text: Als ich klein war, hatten wir eine Katze.
+            translation: When I was little, we had a cat.
+
+reading:
+    title: Oma erzählt
+    text: |
+        Lena: Oma, wo bist du geboren?
+        Oma: Ich bin in einem Dorf bei Salzburg geboren und dort aufgewachsen. Wir waren fünf Kinder und hatten nicht viel Geld. Mein Vater war Bauer, und wir Kinder haben ihm oft auf dem Feld geholfen. Das Leben auf dem Land war damals schwer, aber wir haben auch viel gespielt. Im Sommer sind wir im See geschwommen und auf Bäume geklettert. Im Winter sind wir jeden Tag Ski gefahren.
+        Lena: Und die Schule?
+        Oma: Unsere Schule war klein, sie hatte nur zwei Zimmer. Als ich vierzehn war, bin ich nach Salzburg gezogen. Dort habe ich eine Ausbildung als Krankenpflegerin gemacht. Die Arbeit im Krankenhaus hat mir sehr gefallen.
+        Lena: Wann hast du Opa kennengelernt?
+        Oma: Vor fünfzig Jahren. Er war Lehrer an einem Gymnasium. Wir haben bald geheiratet und sind nach Wien umgezogen. Dort haben wir dreißig Jahre gelebt, und deine Mutter ist in Wien geboren.
+        Lena: Warst du schon einmal im Ausland?
+        Oma: Ja, zweimal. Mit siebzig bin ich nach Kanada geflogen. Mein Bruder wohnt seit vierzig Jahren dort. Das war toll! Aber das Meer habe ich noch nie gesehen.
+        Lena: Vermisst du Wien?
+        Oma: Manchmal. Aber seit zehn Jahren lebe ich wieder in meinem Dorf. Hier bin ich zu Hause.
+
+test:
+    - id: life-story-test-01
+      type: gap
+      text: Ich bin in einem Dorf ___.
+      translation: I was born in a village.
+      choices: [geboren, gelebt, gewohnt]
+      answers: [geboren]
+
+    - id: life-story-test-02
+      type: translate
+      from: en
+      prompt: Two years ago we moved to Hamburg.
+      answers:
+          - 'Vor zwei Jahren sind wir nach Hamburg [umgezogen|gezogen].'
+          - 'Wir sind vor zwei Jahren nach Hamburg [umgezogen|gezogen].'
+
+    - id: life-story-test-03
+      type: choose
+      prompt: Ich lerne seit einem Jahr Deutsch.
+      choices: [I have been learning German for a year., I learnt German a year ago., I'll learn German for a year.]
+      answer: I have been learning German for a year.
+
+    - id: life-story-test-04
+      type: gap
+      text: ___ ich klein war, hatte ich einen Hund.
+      translation: When I was little, I had a dog.
+      choices: [Als, Wenn, Wann]
+      answers: [Als]
+
+    - id: life-story-test-05
+      type: translate
+      from: de
+      prompt: Warst du schon einmal im Ausland?
+      answers: ['Have you ever been abroad?', 'Have you been abroad before?']
+
+    - id: life-story-test-06
+      type: build
+      from: en
+      prompt: He became a teacher.
+      answer: Er ist Lehrer geworden.
+      distractors: [hat, wird]
+
+    - id: life-story-test-07
+      type: listen
+      mode: type
+      text: Ich bin noch nie einen Marathon gelaufen.
+      translation: I have never run a marathon.
+
+    - id: life-story-test-08
+      type: translate
+      from: en
+      prompt: Where did you grow up? (polite)
+      answers: ['Wo sind Sie aufgewachsen?']
+
+    - id: life-story-test-09
+      type: choose
+      from: en
+      prompt: I helped my grandma.
+      choices: [Ich habe meiner Oma geholfen., Ich habe meine Oma geholfen., Ich bin meiner Oma geholfen.]
+      answer: Ich habe meiner Oma geholfen.
+
+    - id: life-story-test-10
+      type: translate
+      from: de
+      prompt: Früher habe ich auf dem Land gelebt.
+      answers:
+          - 'I used to live in the [country|countryside].'
+          - 'In the past I lived in the [country|countryside].'
+          - 'I lived in the [country|countryside] in the past.'
+
+    - id: life-story-test-11
+      type: gap
+      text: Ich habe meine Frau vor zehn Jahren ___.
+      translation: I met my wife ten years ago.
+      answers: [kennengelernt]
