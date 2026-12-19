@@ -1,0 +1,865 @@
+id: experiences
+title: Ce que j’ai fait
+description: 'Parler de vos expériences et de ce que vous avez fait aujourd’hui ou cette année, avec le pretérito perfecto, et dire ce que vous venez de faire.'
+cefr: B1
+
+words:
+    # Lesson have-done
+    - { text: haber, gloss: 'avoir (auxiliaire : he comido, j’ai mangé)' }
+    - { text: he, gloss: j’ai (he comido), lemma: haber }
+    - { text: has, gloss: tu as (has comido), lemma: haber }
+    - { text: ha, gloss: il a ; elle a ; vous avez (usted), lemma: haber }
+    - { text: hemos, gloss: nous avons (hemos comido), lemma: haber }
+    - { text: han, gloss: ils ont ; elles ont ; vous avez (ustedes), lemma: haber }
+    - { text: estado, gloss: 'été (he estado en México : je suis allé au Mexique)', lemma: estar }
+    - { text: viajado, gloss: voyagé, lemma: viajar }
+    - { text: visitado, gloss: visité, lemma: visitar }
+    - { text: comido, gloss: mangé, lemma: comer }
+    - { text: vivido, gloss: vécu ; habité, lemma: vivir }
+    - { text: trabajado, gloss: travaillé, lemma: trabajar }
+    - { text: conocido, gloss: rencontré ; connu, lemma: conocer }
+    - { text: aprendido, gloss: appris, lemma: aprender }
+    - { text: ido, gloss: allé (ha ido a la playa), lemma: ir }
+    - { text: probar, gloss: essayer ; goûter }
+    - { text: probado, gloss: essayé ; goûté, lemma: probar }
+    - { text: persona, gloss: personne (une personne) }
+    - { text: personas, gloss: personnes ; gens, lemma: persona }
+    - { text: probaste, gloss: tu as essayé ; tu as goûté, lemma: probar }
+    - { text: peruana, gloss: péruvienne }
+    - { text: países, gloss: pays (au pluriel), lemma: país }
+
+    # Lesson ever
+    - { text: alguna vez, gloss: déjà (dans une question) ; un jour }
+    - { text: alguna, gloss: une ; quelque (devant un nom féminin) }
+    - { text: una vez, gloss: une fois }
+    - { text: muchas veces, gloss: souvent ; beaucoup de fois }
+    - { text: todavía no, gloss: pas encore }
+    - { text: montar, gloss: 'monter (montar a caballo : monter à cheval) ; installer' }
+    - { text: montado, gloss: monté, lemma: montar }
+    - { text: caballo, gloss: cheval }
+    - { text: subir, gloss: 'monter ; gravir ; monter dans (un bus, un avion)' }
+    - { text: subido, gloss: monté ; gravi, lemma: subir }
+    - { text: nadado, gloss: nagé, lemma: nadar }
+    - { text: mar, gloss: mer }
+    - { text: terminado, gloss: fini ; terminé, lemma: terminar }
+    - { text: estuviste, gloss: tu as été (quelque part), lemma: estar }
+
+    # Lesson irregular
+    - { text: hecho, gloss: fait, lemma: hacer }
+    - { text: visto, gloss: vu, lemma: ver }
+    - { text: dicho, gloss: dit, lemma: decir }
+    - { text: escrito, gloss: écrit, lemma: escribir }
+    - { text: poner, gloss: mettre ; allumer }
+    - { text: puesto, gloss: mis, lemma: poner }
+    - { text: vuelto, gloss: revenu ; rentré, lemma: volver }
+    - { text: romper, gloss: casser }
+    - { text: roto, gloss: cassé, lemma: romper }
+    - { text: rompió, gloss: il a cassé ; elle a cassé ; ça s’est cassé, lemma: romper }
+    - { text: carta, gloss: lettre ; carte (au restaurant) }
+    - { text: deberes, gloss: devoirs (de l’école) }
+
+    # Lesson today
+    - { text: esta mañana, gloss: ce matin }
+    - { text: últimamente, gloss: ces derniers temps ; dernièrement }
+    - { text: acabar, gloss: 'finir (acabar de : venir de)' }
+    - { text: acabo, gloss: 'je finis (acabo de llegar : je viens d’arriver)', lemma: acabar }
+    - { text: acabas, gloss: 'tu finis (acabas de : tu viens de)', lemma: acabar }
+    - { text: acaba, gloss: il finit ; elle vient de (acaba de), lemma: acabar }
+    - { text: acabamos, gloss: nous finissons ; nous venons de (acabamos de), lemma: acabar }
+    - { text: acaban, gloss: ils finissent ; ils viennent de (acaban de), lemma: acabar }
+    - { text: levantado, gloss: 'levé (me he levantado : je me suis levé)', lemma: levantarse }
+    - { text: desayunado, gloss: pris le petit-déjeuner, lemma: desayunar }
+    - { text: llamado, gloss: appelé ; téléphoné, lemma: llamar }
+    - { text: llegado, gloss: arrivé, lemma: llegar }
+    - { text: salido, gloss: sorti ; parti, lemma: salir }
+    - { text: dormido, gloss: dormi, lemma: dormir }
+
+    # Lesson life
+    - { text: vida, gloss: vie }
+    - { text: experiencia, gloss: expérience }
+    - { text: cambiar, gloss: changer }
+    - { text: cambiado, gloss: changé, lemma: cambiar }
+    - { text: mudarse, gloss: déménager }
+    - { text: mudado, gloss: 'déménagé (me he mudado : j’ai déménagé)', lemma: mudarse }
+    - { text: mudé, gloss: j’ai déménagé (me mudé), lemma: mudarse }
+    - { text: casarse, gloss: se marier }
+    - { text: casado, gloss: 'marié (se ha casado : il s’est marié)', lemma: casarse }
+    - { text: casada, gloss: mariée, lemma: casarse }
+    - { text: ganar, gloss: gagner }
+    - { text: ganado, gloss: gagné, lemma: ganar }
+    - { text: premio, gloss: prix (une récompense) }
+    - { text: terminaste, gloss: tu as fini ; tu as terminé, lemma: terminar }
+    - { text: carrera, gloss: études (à l’université) ; carrière ; course }
+    - { text: tenido, gloss: eu, lemma: tener }
+    - { text: sido, gloss: 'été (ha sido genial : ça a été génial)', lemma: ser }
+    - { text: en el extranjero, gloss: à l’étranger }
+    - { text: extranjero, gloss: étranger }
+    - { text: fácil, gloss: facile }
+    - { text: difícil, gloss: difficile }
+    - { text: buena, gloss: bonne, lemma: bueno }
+    - { text: trabajos, gloss: emplois ; boulots, lemma: trabajo }
+    - { text: cosa, gloss: chose }
+    - { text: cosas, gloss: choses, lemma: cosa }
+    - { text: desde, gloss: depuis ; de }
+    - { text: desde entonces, gloss: depuis }
+    - { text: enseñar, gloss: apprendre (à quelqu’un) ; enseigner ; montrer }
+    - { text: enseñado, gloss: appris (à quelqu’un) ; enseigné ; montré, lemma: enseñar }
+    - { text: catalán, gloss: catalan }
+    - { text: empezado, gloss: commencé, lemma: empezar }
+    - { text: entender, gloss: comprendre }
+    - { text: entiendo, gloss: je comprends, lemma: entender }
+    - { text: casi, gloss: presque }
+    - { text: fines de semana, gloss: week-ends }
+    - { text: fines, gloss: fins, lemma: fin }
+    - { text: vinieron, gloss: ils sont venus ; vous êtes venus (ustedes), lemma: venir }
+    - { text: verme, gloss: me voir, lemma: ver }
+    - { text: al principio, gloss: au début }
+    - { text: principio, gloss: début ; principe }
+    - { text: conocía, gloss: je connaissais ; il connaissait ; elle connaissait, lemma: conocer }
+    - { text: triste, gloss: triste }
+    - { text: museos, gloss: musées, lemma: museo }
+    - { text: subimos, gloss: nous montons ; nous sommes montés, lemma: subir }
+    - { text: toda, gloss: toute, lemma: todo }
+    - { text: cocino, gloss: je cuisine, lemma: cocinar }
+
+lessons:
+    - id: have-done
+      title: Je suis allé au Mexique
+      tip: >-
+          Le pretérito perfecto ressemble à notre passé composé, avec deux différences de taille. Il se forme
+          toujours avec haber, même quand le français prend « être » : he ido, « je suis allé » ; ha nacido,
+          « il est né ». Et le participe ne s’accorde jamais : ellas han salido, « elles sont sorties ». Il se
+          termine en -ado pour les verbes en -ar et en -ido pour les verbes en -er et en -ir : he comido, han
+          viajado.
+      words:
+          [
+              haber,
+              he,
+              has,
+              ha,
+              hemos,
+              han,
+              estado,
+              viajado,
+              visitado,
+              comido,
+              vivido,
+              trabajado,
+              conocido,
+              aprendido,
+              ido,
+              probar,
+              probado,
+              persona,
+              personas,
+              probaste,
+              peruana,
+              países,
+          ]
+      exercises:
+          - id: have-done-01
+            type: choose
+            prompt: He estado en México dos veces.
+            choices:
+                - Je suis allé deux fois au Mexique.
+                - J’ai passé deux semaines au Mexique.
+                - Je vais deux fois au Mexique.
+            answer: Je suis allé deux fois au Mexique.
+
+          - id: have-done-02
+            type: match
+            pairs:
+                - [he, j’ai]
+                - [has, tu as]
+                - [ha, elle a]
+                - [hemos, nous avons]
+                - [han, ils ont]
+
+          - id: have-done-03
+            type: gap
+            text: Mis padres ___ viajado mucho.
+            translation: Mes parents ont beaucoup voyagé.
+            choices: [han, ha, hemos]
+            answers: [han]
+
+          - id: have-done-04
+            type: translate
+            from: es
+            prompt: '¿Has probado la comida peruana?'
+            answers:
+                - 'Tu as [déjà |]goûté la cuisine péruvienne ?'
+                - '[Est-ce que tu as|As-tu] [déjà |]goûté la cuisine péruvienne ?'
+
+          - id: have-done-05
+            type: build
+            from: fr
+            prompt: Nous avons vécu à Madrid.
+            answer: Hemos vivido en Madrid.
+            distractors: [han, vivimos]
+
+          - id: have-done-06
+            type: listen
+            mode: type
+            text: Laura ha trabajado en muchos países.
+            translation: Laura a travaillé dans beaucoup de pays.
+
+          - id: have-done-07
+            type: translate
+            from: fr
+            prompt: J’ai rencontré beaucoup de gens.
+            answers:
+                - '[Yo |]he conocido a mucha gente.'
+                - '[Yo |]he conocido a muchas personas.'
+
+          - id: have-done-08
+            type: choose
+            from: fr
+            prompt: 'Tu as mangé ?'
+            choices: ['¿Has comido?', '¿Ha comido?', '¿He comido?']
+            answer: '¿Has comido?'
+
+          - id: have-done-09
+            type: translate
+            from: es
+            prompt: Mi hermana nunca ha estado en España.
+            answers:
+                - Ma sœur n’est jamais allée en Espagne.
+                - Ma sœur n’a jamais été en Espagne.
+
+          - id: have-done-10
+            type: gap
+            text: Nosotros ___ aprendido mucho este año.
+            translation: Nous avons beaucoup appris cette année.
+            answers: [hemos]
+
+          - id: have-done-11
+            type: translate
+            from: fr
+            prompt: 'Vous avez visité le musée ? (à une personne que vous vouvoyez)'
+            answers:
+                - '¿[Usted |]ha visitado el museo?'
+                - '¿Ha visitado usted el museo?'
+                - '¿Ha visitado el museo usted?'
+
+          - id: have-done-12
+            type: translate
+            from: es
+            prompt: Mis amigos han ido a la playa.
+            answers: [Mes amis sont allés à la plage.]
+
+          - id: have-done-13
+            type: speak
+            text: 'He viajado mucho, pero nunca he estado en Perú.'
+            translation: 'J’ai beaucoup voyagé, mais je ne suis jamais allé au Pérou.'
+
+    - id: ever
+      title: 'As-tu déjà… ?'
+      tip: >-
+          Le français dit « déjà » pour deux idées que l’espagnol sépare. Dans une question sur l’expérience,
+          c’est alguna vez : ¿Alguna vez has montado a caballo?, « tu es déjà monté à cheval ? ». Pour une
+          chose faite plus tôt que prévu, c’est ya : ya he comido, « j’ai déjà mangé ». Ya se place devant
+          haber, jamais entre les deux. « Pas encore », c’est todavía no. Dans une grande partie de l’Amérique
+          latine, on emploie ici le pretérito : ¿Alguna vez estuviste en Colombia?
+      words:
+          [
+              alguna vez,
+              alguna,
+              una vez,
+              muchas veces,
+              todavía no,
+              montar,
+              montado,
+              caballo,
+              subir,
+              subido,
+              nadado,
+              mar,
+              terminado,
+              estuviste,
+          ]
+      exercises:
+          - id: ever-01
+            type: choose
+            prompt: '¿Alguna vez has montado a caballo?'
+            choices:
+                - 'Tu es déjà monté à cheval ?'
+                - 'Tu es monté à cheval hier ?'
+                - 'Tu fais du cheval ?'
+            answer: 'Tu es déjà monté à cheval ?'
+
+          - id: ever-02
+            type: match
+            pairs:
+                - [alguna vez, déjà]
+                - [una vez, une fois]
+                - [muchas veces, souvent]
+                - [todavía no, pas encore]
+                - [caballo, cheval]
+
+          - id: ever-03
+            type: gap
+            text: ___ no he terminado mi trabajo.
+            translation: Je n’ai pas encore fini mon travail.
+            choices: [Todavía, Ya, Nunca]
+            answers: [Todavía]
+
+          - id: ever-04
+            type: translate
+            from: es
+            prompt: Nunca he subido a una montaña.
+            answers:
+                - 'Je n’ai jamais [gravi|escaladé] [de|une] montagne.'
+                - 'Je ne suis jamais [monté|montée] [sur une montagne|en haut d’une montagne].'
+
+          - id: ever-05
+            type: build
+            from: fr
+            prompt: J’ai déjà mangé.
+            answer: Ya he comido.
+            distractors: [todavía, has]
+
+          - id: ever-06
+            type: listen
+            mode: pick
+            text: '¿Has nadado alguna vez en el mar?'
+            translation: 'Tu as déjà nagé dans la mer ?'
+            choices:
+                - '¿Has nadado alguna vez en el mar?'
+                - '¿Han nadado alguna vez en el mar?'
+                - '¿Has nadado hoy en el mar?'
+
+          - id: ever-07
+            type: translate
+            from: fr
+            prompt: 'Tu es déjà allé en Colombie ?'
+            answers:
+                - '¿[Tú |]has estado alguna vez en Colombia?'
+                - '¿Alguna vez has estado en Colombia?'
+                - '¿Alguna vez estuviste en Colombia?'
+                - '¿Estuviste alguna vez en Colombia?'
+
+          - id: ever-08
+            type: choose
+            from: fr
+            prompt: Je n’ai pas encore fini.
+            choices: [Todavía no he terminado., Ya he terminado., Nunca he terminado.]
+            answer: Todavía no he terminado.
+
+          - id: ever-09
+            type: translate
+            from: es
+            prompt: He estado en Sevilla muchas veces.
+            answers:
+                - '[Je suis allé|Je suis allée|J’ai été] à [Sevilla|Séville] [souvent|plein de fois|beaucoup de fois|de nombreuses fois].'
+                - '[Je suis allé|Je suis allée|J’ai été] [souvent|plein de fois|beaucoup de fois|de nombreuses fois] à [Sevilla|Séville].'
+
+          - id: ever-10
+            type: gap
+            text: '¿Has subido alguna ___ a un avión?'
+            translation: 'Tu as déjà pris l’avion ?'
+            answers: [vez]
+
+          - id: ever-11
+            type: translate
+            from: fr
+            prompt: Nous ne sommes jamais montés à cheval.
+            answers:
+                - '[Nosotros |Nosotras |]nunca hemos montado a caballo.'
+                - '[Nosotros |Nosotras |]no hemos montado nunca a caballo.'
+
+          - id: ever-12
+            type: translate
+            from: es
+            prompt: Mi abuela ha nadado en el mar una vez.
+            answers:
+                - Ma grand-mère a nagé une fois dans la mer.
+                - Ma grand-mère a nagé dans la mer une fois.
+
+          - id: ever-13
+            type: speak
+            text: 'Todavía no he subido a la montaña, pero voy a ir en verano.'
+            translation: 'Je ne suis pas encore monté en haut de la montagne, mais je vais y aller en été.'
+
+    - id: irregular
+      title: 'Qu’as-tu fait ?'
+      tip: >-
+          Certains participes sont irréguliers, souvent comme en français : hacer donne hecho, « fait », decir
+          dicho, « dit », escribir escrito, « écrit », ver visto, « vu ». D’autres trompent davantage : poner
+          donne puesto, « mis », volver vuelto, « revenu », abrir abierto, « ouvert », et romper roto,
+          « cassé ». Ils s’emploient comme les autres : ¿Qué has hecho?
+      words: [hecho, visto, dicho, escrito, poner, puesto, vuelto, romper, roto, rompió, carta, deberes]
+      exercises:
+          - id: irregular-01
+            type: choose
+            prompt: '¿Qué has hecho hoy?'
+            choices:
+                - 'Qu’est-ce que tu as fait aujourd’hui ?'
+                - 'Qu’est-ce que tu as fait hier ?'
+                - 'Qu’est-ce que tu fais aujourd’hui ?'
+            answer: 'Qu’est-ce que tu as fait aujourd’hui ?'
+
+          - id: irregular-02
+            type: match
+            pairs:
+                - [hecho, fait]
+                - [visto, vu]
+                - [dicho, dit]
+                - [escrito, écrit]
+                - [roto, cassé]
+
+          - id: irregular-03
+            type: gap
+            text: '¿Has ___ la película nueva?'
+            translation: 'Tu as vu le nouveau film ?'
+            choices: [visto, vio, ver]
+            answers: [visto]
+
+          - id: irregular-04
+            type: translate
+            from: es
+            prompt: Mi hermano ha roto un vaso.
+            answers: [Mon frère a cassé un verre.]
+
+          - id: irregular-05
+            type: build
+            from: fr
+            prompt: J’ai écrit une lettre à ma grand-mère.
+            answer: He escrito una carta a mi abuela.
+            distractors: [ha, escribo]
+
+          - id: irregular-06
+            type: listen
+            mode: type
+            text: '¿Dónde has puesto las llaves?'
+            translation: 'Où est-ce que tu as mis les clés ?'
+
+          - id: irregular-07
+            type: translate
+            from: fr
+            prompt: Mon père est rentré de Lima.
+            answers: ['Mi padre [ha vuelto|volvió] de Lima.']
+
+          - id: irregular-08
+            type: choose
+            from: fr
+            prompt: Ils ont ouvert un nouveau magasin.
+            choices:
+                - Han abierto una tienda nueva.
+                - Ha abierto una tienda nueva.
+                - Hemos abierto una tienda nueva.
+            answer: Han abierto una tienda nueva.
+
+          - id: irregular-09
+            type: translate
+            from: es
+            prompt: '¿Has hecho los deberes?'
+            answers:
+                - 'Tu as fait tes devoirs ?'
+                - '[Est-ce que tu as|As-tu] fait tes devoirs ?'
+
+          - id: irregular-10
+            type: gap
+            text: Todavía no he ___ la carta.
+            translation: Je n’ai pas encore écrit la lettre.
+            answers: [escrito]
+
+          - id: irregular-11
+            type: translate
+            from: fr
+            prompt: Nous avons déjà vu ce film.
+            answers:
+                - '[Nosotros |Nosotras |]ya hemos visto esa película.'
+                - Ya vimos esa película.
+
+          - id: irregular-12
+            type: translate
+            from: es
+            prompt: '¿Quién ha abierto la ventana?'
+            answers: ['Qui a ouvert la fenêtre ?']
+
+          - id: irregular-13
+            type: speak
+            text: '¿Qué has hecho este fin de semana?'
+            translation: 'Qu’est-ce que tu as fait ce week-end ?'
+
+    - id: today
+      title: Je viens d’arriver
+      tip: >-
+          Attention, piège : le français dit « j’ai travaillé » pour hier comme pour aujourd’hui, l’espagnol
+          d’Espagne non. Le pretérito perfecto y est réservé à une période pas encore terminée, aujourd’hui,
+          cette semaine, cette année : hoy he trabajado mucho. Avec ayer ou el año pasado, c’est le
+          pretérito : ayer trabajé mucho. La plupart des pays d’Amérique latine disent les deux au pretérito :
+          hoy trabajé mucho. « Venir de » se dit acabar de : acabo de llegar, « je viens d’arriver ». Ne le
+          traduisez jamais avec venir.
+      words:
+          [
+              esta mañana,
+              últimamente,
+              acabar,
+              acabo,
+              acabas,
+              acaba,
+              acabamos,
+              acaban,
+              levantado,
+              desayunado,
+              llamado,
+              llegado,
+              salido,
+              dormido,
+          ]
+      exercises:
+          - id: today-01
+            type: choose
+            prompt: Acabo de llegar a casa.
+            choices:
+                - Je viens de rentrer à la maison.
+                - Je suis sur le point de rentrer à la maison.
+                - Je suis rentré à la maison il y a une heure.
+            answer: Je viens de rentrer à la maison.
+
+          - id: today-02
+            type: match
+            pairs:
+                - [esta mañana, ce matin]
+                - [últimamente, ces derniers temps]
+                - [desayunado, pris le petit-déjeuner]
+                - [levantado, levé]
+                - [dormido, dormi]
+
+          - id: today-03
+            type: gap
+            text: Hoy ___ trabajado mucho.
+            translation: 'Aujourd’hui, j’ai beaucoup travaillé.'
+            choices: [he, ha, has]
+            answers: [he]
+
+          - id: today-04
+            type: translate
+            from: es
+            prompt: Esta mañana me he levantado muy temprano.
+            answers:
+                - 'Ce matin, je me suis levé très tôt.'
+                - 'Ce matin, je me suis levée très tôt.'
+                - 'Je me suis [levé|levée] très tôt ce matin.'
+
+          - id: today-05
+            type: build
+            from: fr
+            prompt: Mon frère vient d’arriver.
+            answer: Mi hermano acaba de llegar.
+            distractors: [acabo, llegó]
+
+          - id: today-06
+            type: listen
+            mode: type
+            text: Últimamente he dormido muy poco.
+            translation: 'Ces derniers temps, j’ai très peu dormi.'
+
+          - id: today-07
+            type: translate
+            from: fr
+            prompt: Je viens de prendre mon petit-déjeuner.
+            answers: ['[Yo |]acabo de desayunar.']
+
+          - id: today-08
+            type: choose
+            from: fr
+            prompt: 'Hier, j’ai appelé ma mère.'
+            choices:
+                - Ayer llamé a mi madre.
+                - Ayer he llamado a mi madre.
+                - Ayer llamo a mi madre.
+            answer: Ayer llamé a mi madre.
+
+          - id: today-09
+            type: translate
+            from: es
+            prompt: '¿Has desayunado esta mañana?'
+            answers:
+                - 'Tu as pris ton petit-déjeuner ce matin ?'
+                - '[Est-ce que tu as|As-tu] pris ton petit-déjeuner ce matin ?'
+                - 'Tu as [petit-déjeuné|déjeuné] ce matin ?'
+
+          - id: today-10
+            type: gap
+            text: Acabamos ___ cenar.
+            translation: Nous venons de dîner.
+            answers: [de]
+
+          - id: today-11
+            type: translate
+            from: fr
+            prompt: Nous avons beaucoup travaillé cette semaine.
+            answers:
+                - 'Esta semana [nosotros |nosotras |]hemos trabajado mucho.'
+                - '[Nosotros |Nosotras |]hemos trabajado mucho esta semana.'
+                - Esta semana trabajamos mucho.
+                - Trabajamos mucho esta semana.
+
+          - id: today-12
+            type: translate
+            from: es
+            prompt: Mis padres acaban de salir.
+            answers: [Mes parents viennent de sortir., Mes parents viennent de partir.]
+
+          - id: today-13
+            type: speak
+            text: Hoy me he levantado tarde y no he desayunado.
+            translation: 'Aujourd’hui, je me suis levé tard et je n’ai pas pris de petit-déjeuner.'
+
+    - id: life
+      title: Une vie bien remplie
+      tip: >-
+          Le pretérito perfecto fait aussi le bilan d’une vie : he vivido en tres países, nunca he ganado un
+          premio. Avec un verbe pronominal, le pronom se place devant haber : se ha casado, « il s’est
+          marié ». Et certains verbes sont pronominaux en espagnol sans l’être en français : mudarse,
+          « déménager », me he mudado, « j’ai déménagé ». Ser donne sido : ha sido una buena experiencia, « ça
+          a été une bonne expérience ». Faux ami : la carrera, ce sont surtout les études à l’université.
+      words:
+          [
+              vida,
+              experiencia,
+              cambiar,
+              cambiado,
+              mudarse,
+              mudado,
+              mudé,
+              casarse,
+              casado,
+              casada,
+              ganar,
+              ganado,
+              premio,
+              terminaste,
+              carrera,
+              tenido,
+              sido,
+              en el extranjero,
+              extranjero,
+              fácil,
+              difícil,
+              buena,
+              trabajos,
+              cosa,
+              cosas,
+              desde,
+              desde entonces,
+              enseñar,
+              enseñado,
+              catalán,
+              empezado,
+              entender,
+              entiendo,
+              casi,
+              fines de semana,
+              fines,
+              vinieron,
+              verme,
+              al principio,
+              principio,
+              conocía,
+              triste,
+              subimos,
+              museos,
+              toda,
+              cocino,
+          ]
+      exercises:
+          - id: life-01
+            type: choose
+            prompt: Mi vida ha cambiado mucho.
+            choices:
+                - Ma vie a beaucoup changé.
+                - Ma vie a très peu changé.
+                - Je veux changer de vie.
+            answer: Ma vie a beaucoup changé.
+
+          - id: life-02
+            type: match
+            pairs:
+                - [vida, vie]
+                - [premio, prix]
+                - [carrera, études]
+                - [cambiar, changer]
+                - [mudarse, déménager]
+
+          - id: life-03
+            type: gap
+            text: Mi hermana se ___ casado.
+            translation: Ma sœur s’est mariée.
+            choices: [ha, he, han]
+            answers: [ha]
+
+          - id: life-04
+            type: translate
+            from: es
+            prompt: Nos hemos mudado tres veces.
+            answers: ['[Nous avons|On a] déménagé trois fois.']
+
+          - id: life-05
+            type: build
+            from: fr
+            prompt: J’ai vécu à l’étranger.
+            answer: He vivido en el extranjero.
+            distractors: [ha, viví]
+
+          - id: life-06
+            type: listen
+            mode: pick
+            text: Nunca he ganado un premio.
+            translation: Je n’ai jamais gagné de prix.
+            choices:
+                - Nunca he ganado un premio.
+                - Nunca ha ganado un premio.
+                - Todavía no he ganado un premio.
+
+          - id: life-07
+            type: translate
+            from: fr
+            prompt: 'Tu as fini tes études ?'
+            answers:
+                - '¿[Ya |]has terminado [la|tu] carrera?'
+                - '¿[Ya |]terminaste [la|tu] carrera?'
+
+          - id: life-08
+            type: choose
+            from: fr
+            prompt: Ça a été une expérience géniale.
+            choices:
+                - Ha sido una experiencia genial.
+                - Ha estado una experiencia genial.
+                - Has sido una experiencia genial.
+            answer: Ha sido una experiencia genial.
+
+          - id: life-09
+            type: translate
+            from: es
+            prompt: He tenido muchos trabajos en mi vida.
+            answers:
+                - 'J’ai eu beaucoup [d’emplois|de boulots|de postes] dans ma vie.'
+                - 'J’ai fait beaucoup de [métiers|boulots] dans ma vie.'
+
+          - id: life-10
+            type: gap
+            text: Mi barrio ha ___ mucho.
+            translation: Mon quartier a beaucoup changé.
+            answers: [cambiado]
+
+          - id: life-11
+            type: translate
+            from: fr
+            prompt: Mon ami a gagné un prix.
+            answers: [Mi amigo ha ganado un premio.]
+
+          - id: life-12
+            type: translate
+            from: es
+            prompt: 'No ha sido fácil, pero ha sido una buena experiencia.'
+            answers:
+                - 'Ça n’a pas été facile, mais ça a été une bonne expérience.'
+                - 'Ce n’était pas facile, mais c’était une bonne expérience.'
+
+          - id: life-13
+            type: speak
+            text: He vivido en tres países y he conocido a mucha gente.
+            translation: J’ai vécu dans trois pays et j’ai rencontré beaucoup de gens.
+
+reading:
+    title: Mi año en Barcelona
+    text: |
+        Este año ha sido muy especial para mí. En enero me mudé a Barcelona por mi trabajo y, desde entonces, mi vida ha cambiado mucho.
+        Al principio no conocía a nadie y estaba un poco triste. Pero he conocido a mucha gente nueva. Mis vecinos son de Perú y ya somos muy amigos: me han enseñado a cocinar comida peruana. ¡Nunca he comido tan bien!
+        En Barcelona mucha gente habla catalán y español, así que he empezado a estudiar catalán en una escuela de idiomas. Todavía no lo hablo muy bien, pero ya entiendo muchas cosas.
+        He visitado muchos museos y he ido a la playa casi todos los fines de semana. En verano mis padres vinieron a verme y subimos juntos a la montaña. Desde allí vimos toda la ciudad y el mar. ¡Fue genial!
+        No todo ha sido fácil: he trabajado mucho y he dormido poco. Pero ha sido una experiencia muy buena.
+        También he conocido a gente de muchos países y he hecho amigos nuevos. He aprendido a cocinar, pero todavía no cocino muy bien.
+        Todavía no he visitado Valencia, pero voy a ir en enero para ver a mi amiga Sofía.
+        ¿Y tú? ¿Qué has hecho este año? ¿Has cambiado de casa o de trabajo alguna vez?
+        Isabel
+
+test:
+    - id: experiences-test-01
+      type: choose
+      prompt: '¿Has estado alguna vez en Argentina?'
+      choices:
+          - 'Tu es déjà allé en Argentine ?'
+          - 'Tu étais en Argentine l’année dernière ?'
+          - 'Tu vas en Argentine ?'
+      answer: 'Tu es déjà allé en Argentine ?'
+
+    - id: experiences-test-02
+      type: gap
+      text: Todavía no ___ hecho los deberes.
+      translation: Je n’ai pas encore fait mes devoirs.
+      choices: [he, ha, has]
+      answers: [he]
+
+    - id: experiences-test-03
+      type: translate
+      from: fr
+      prompt: Mes parents ont beaucoup voyagé.
+      answers: [Mis padres han viajado mucho.]
+
+    - id: experiences-test-04
+      type: translate
+      from: es
+      prompt: Acabamos de ver una película muy divertida.
+      answers:
+          - '[Nous venons|On vient] de voir un film très [drôle|amusant|marrant].'
+
+    - id: experiences-test-05
+      type: build
+      from: fr
+      prompt: 'Qui a cassé la fenêtre ?'
+      answer: '¿Quién ha roto la ventana?'
+      distractors: [han, rompió]
+
+    - id: experiences-test-06
+      type: listen
+      mode: type
+      text: Nunca he montado a caballo.
+      translation: Je ne suis jamais monté à cheval.
+
+    - id: experiences-test-07
+      type: choose
+      from: fr
+      prompt: 'Qu’est-ce que tu as dit ?'
+      choices: ['¿Qué has dicho?', '¿Qué has hecho?', '¿Qué ha dicho?']
+      answer: '¿Qué has dicho?'
+
+    - id: experiences-test-08
+      type: gap
+      text: Este año me he ___ dos veces.
+      translation: 'Cette année, j’ai déménagé deux fois.'
+      answers: [mudado]
+
+    - id: experiences-test-09
+      type: translate
+      from: fr
+      prompt: 'Tu as déjà goûté la cuisine mexicaine ?'
+      answers:
+          - '¿[Tú |]has probado alguna vez la comida mexicana?'
+          - '¿Alguna vez has probado la comida mexicana?'
+          - '¿Has probado la comida mexicana alguna vez?'
+          - '¿Alguna vez probaste la comida mexicana?'
+
+    - id: experiences-test-10
+      type: translate
+      from: es
+      prompt: 'Ha sido un año difícil, pero he aprendido mucho.'
+      answers:
+          - '[Ça a été|C’était] une année [difficile|dure], mais j’ai beaucoup appris.'
+
+    - id: experiences-test-11
+      type: match
+      pairs:
+          - [visto, vu]
+          - [vuelto, revenu]
+          - [puesto, mis]
+          - [abierto, ouvert]
+
+    - id: experiences-test-12
+      type: speak
+      text: Hoy he trabajado mucho y acabo de llegar a casa.
+      translation: 'Aujourd’hui, j’ai beaucoup travaillé et je viens de rentrer à la maison.'
