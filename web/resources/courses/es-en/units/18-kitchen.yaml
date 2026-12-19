@@ -1,0 +1,895 @@
+id: kitchen
+title: In the kitchen
+description: Follow a recipe and give instructions with the imperative, for tú and for usted, and tell someone what not to do.
+cefr: B1
+
+words:
+    # Lesson ingredients
+    - { text: receta, gloss: recipe; prescription }
+    - { text: ingrediente, gloss: ingredient }
+    - { text: ingredientes, gloss: ingredients, lemma: ingrediente }
+    - { text: patata, gloss: potato (in Spain) }
+    - { text: patatas, gloss: potatoes (in Spain), lemma: patata }
+    - { text: papa, gloss: potato (in Latin America) }
+    - { text: papas, gloss: potatoes (in Latin America), lemma: papa }
+    - { text: cebolla, gloss: onion }
+    - { text: cebollas, gloss: onions, lemma: cebolla }
+    - { text: ajo, gloss: garlic }
+    - { text: aceite, gloss: oil }
+    - { text: aceite de oliva, gloss: olive oil }
+    - { text: oliva, gloss: olive }
+    - { text: sal, gloss: 'salt; go out!; leave! (to a friend)' }
+    - { text: tomate, gloss: tomato }
+    - { text: tomates, gloss: tomatoes, lemma: tomate }
+    - { text: sartén, gloss: frying pan (la sartén) }
+    - { text: olla, gloss: pot; saucepan }
+    - { text: plato, gloss: plate; dish; course (of a meal) }
+    - { text: platos, gloss: plates; dishes, lemma: plato }
+    - { text: cuchillo, gloss: knife }
+    - { text: cuchara, gloss: spoon }
+    - { text: kilo, gloss: kilo }
+    - { text: gramos, gloss: grams }
+    - { text: necesitamos, gloss: we need, lemma: necesitar }
+    - { text: fuego, gloss: fire; heat (on the cooker) }
+    - { text: caliente, gloss: hot; warm }
+    - { text: fría, gloss: cold (with feminine words), lemma: frío }
+    - { text: sopa, gloss: soup }
+    - { text: trescientos, gloss: three hundred }
+    - { text: kilos, gloss: kilos, lemma: kilo }
+    - { text: cuchillos, gloss: knives, lemma: cuchillo }
+    - { text: dicen, gloss: they say; you say (plural), lemma: decir }
+
+    # Lesson tu-commands
+    - { text: cortar, gloss: to cut }
+    - { text: corta, gloss: 'cut! (to a friend); he cuts', lemma: cortar }
+    - { text: mezclar, gloss: to mix }
+    - { text: mezcla, gloss: 'mix! (to a friend); mixture', lemma: mezclar }
+    - { text: añadir, gloss: to add }
+    - { text: añade, gloss: 'add! (to a friend); he adds', lemma: añadir }
+    - { text: echa, gloss: 'put in!; pour! (to a friend); he throws', lemma: echar }
+    - { text: prueba, gloss: 'try!; taste! (to a friend); test; proof', lemma: probar }
+    - { text: lavar, gloss: to wash }
+    - { text: lava, gloss: 'wash! (to a friend); he washes', lemma: lavar }
+    - { text: batir, gloss: to beat (eggs); to whisk }
+    - { text: bate, gloss: 'beat!; whisk! (to a friend)', lemma: batir }
+    - { text: calentar, gloss: to heat; to warm up }
+    - { text: calienta, gloss: 'heat! (to a friend); it heats', lemma: calentar }
+    - { text: freír, gloss: to fry }
+    - { text: fríe, gloss: 'fry! (to a friend); he fries', lemma: freír }
+    - { text: sacar, gloss: to take out; to get (a ticket or a grade) }
+    - { text: saca, gloss: 'take out! (to a friend)', lemma: sacar }
+    - { text: pon, gloss: 'put!; put on!; turn on! (to a friend)', lemma: poner }
+    - { text: haz, gloss: 'do!; make! (to a friend)', lemma: hacer }
+    - { text: ven, gloss: 'come! (to a friend)', lemma: venir }
+    - { text: ten, gloss: 'have!; take! (to a friend)', lemma: tener }
+    - { text: lento, gloss: slow; low (of heat) }
+    - { text: trozo, gloss: piece; bit }
+    - { text: trozos, gloss: pieces; bits, lemma: trozo }
+    - { text: pones, gloss: you put (to a friend), lemma: poner }
+    - { text: bátelos, gloss: beat them; whisk them (to a friend), lemma: batir }
+    - { text: ayúdame, gloss: help me (to a friend), lemma: ayudar }
+    - { text: ayuda, gloss: he helps; help, lemma: ayudar }
+    - { text: paciencia, gloss: patience }
+    - { text: calientas, gloss: you heat (to a friend), lemma: calentar }
+
+    # Lesson usted-commands
+    - { text: pase, gloss: 'come in!; go ahead! (formal)', lemma: pasar }
+    - { text: pasen, gloss: 'come in! (to several people)', lemma: pasar }
+    - { text: sentarse, gloss: to sit down }
+    - { text: siéntese, gloss: 'sit down! (formal)', lemma: sentarse }
+    - { text: siéntense, gloss: 'sit down! (to several people)', lemma: sentarse }
+    - { text: espere, gloss: 'wait! (formal)', lemma: esperar }
+    - { text: corte, gloss: 'cut! (formal)', lemma: cortar }
+    - { text: añada, gloss: 'add! (formal)', lemma: añadir }
+    - { text: ponga, gloss: 'put!; give me (in a shop) (formal)', lemma: poner }
+    - { text: haga, gloss: 'do!; make! (formal)', lemma: hacer }
+    - { text: venga, gloss: 'come! (formal); come on!; OK', lemma: venir }
+    - { text: tenga, gloss: 'here you are; have! (formal)', lemma: tener }
+    - { text: diga, gloss: 'say!; tell! (formal)', lemma: decir }
+    - { text: vaya, gloss: 'go! (formal)', lemma: ir }
+    - { text: adelante, gloss: 'come in!; go ahead; forward' }
+    - { text: firmar, gloss: to sign }
+    - { text: firme, gloss: 'sign! (formal)', lemma: firmar }
+    - { text: aquí mismo, gloss: right here }
+    - { text: póngala, gloss: put it (formal), lemma: poner }
+    - { text: espera, gloss: 'he waits; wait! (to a friend)', lemma: esperar }
+    - { text: esperen, gloss: 'wait! (to several people)', lemma: esperar }
+    - { text: firma, gloss: 'he signs; sign! (to a friend); signature', lemma: firmar }
+    - { text: firmen, gloss: 'sign! (to several people)', lemma: firmar }
+    - { text: dígame, gloss: 'tell me (formal); hello? (answering the phone in Spain)', lemma: decir }
+    - { text: nombre, gloss: name }
+
+    # Lesson pronouns-commands
+    - { text: dime, gloss: tell me (to a friend), lemma: decir }
+    - { text: ayudar, gloss: to help }
+    - { text: ayúdeme, gloss: help me (formal), lemma: ayudar }
+    - { text: pruébalo, gloss: 'try it!; taste it! (to a friend)', lemma: probar }
+    - { text: llámame, gloss: call me (to a friend), lemma: llamar }
+    - { text: espérame, gloss: wait for me (to a friend), lemma: esperar }
+    - { text: siéntate, gloss: sit down (to a friend), lemma: sentarse }
+    - { text: levántate, gloss: get up (to a friend), lemma: levantarse }
+    - { text: pásame, gloss: pass me (to a friend), lemma: pasar }
+    - { text: traer, gloss: to bring }
+    - { text: tráeme, gloss: bring me (to a friend), lemma: traer }
+    - { text: cómpralo, gloss: buy it (to a friend), lemma: comprar }
+    - { text: córtalas, gloss: cut them (to a friend), lemma: cortar }
+    - { text: fríelas, gloss: fry them (to a friend), lemma: freír }
+    - { text: muévelas, gloss: move them; stir them (to a friend), lemma: mover }
+    - { text: mover, gloss: to move }
+    - { text: mézclalas, gloss: mix them (to a friend), lemma: mezclar }
+    - { text: cocínala, gloss: cook it (to a friend), lemma: cocinar }
+    - { text: sírvela, gloss: serve it (to a friend), lemma: servir }
+    - { text: servir, gloss: to serve; to be useful }
+    - { text: dale la vuelta, gloss: turn it over (to a friend) }
+    - { text: dale, gloss: give him; give it (to a friend), lemma: dar }
+    - { text: vuelta, gloss: turn; walk; change (money) }
+    - { text: pruébala, gloss: try it; taste it (to a friend), lemma: probar }
+    - { text: dímelo, gloss: tell me (it) (to a friend), lemma: decir }
+    - { text: cuéntamelo, gloss: tell me (it) (to a friend), lemma: contar }
+    - { text: dices, gloss: you say; you tell (to a friend), lemma: decir }
+
+    # Lesson dont
+    - { text: toques, gloss: "touch (no toques is don't touch; to a friend)", lemma: tocar }
+    - { text: comas, gloss: "eat (no comas is don't eat; to a friend)", lemma: comer }
+    - { text: bebas, gloss: "drink (no bebas is don't drink; to a friend)", lemma: beber }
+    - { text: hables, gloss: "speak (no hables is don't speak; to a friend)", lemma: hablar }
+    - { text: abras, gloss: "open (no abras is don't open; to a friend)", lemma: abrir }
+    - { text: pongas, gloss: "put (no pongas is don't put; to a friend)", lemma: poner }
+    - { text: hagas, gloss: "do; make (no hagas is don't do; to a friend)", lemma: hacer }
+    - { text: digas, gloss: "say; tell (no digas is don't say; to a friend)", lemma: decir }
+    - { text: salgas, gloss: "go out (no salgas is don't go out; to a friend)", lemma: salir }
+    - { text: vayas, gloss: "go (no vayas is don't go; to a friend)", lemma: ir }
+    - { text: tengas, gloss: "have (no tengas miedo is don't be afraid; to a friend)", lemma: tener }
+    - { text: llegues, gloss: "arrive (no llegues tarde is don't be late; to a friend)", lemma: llegar }
+    - { text: dejes, gloss: "leave; let (no las dejes is don't leave them; to a friend)", lemma: dejar }
+    - { text: preocuparse, gloss: to worry }
+    - { text: preocupes, gloss: "worry (no te preocupes is don't worry; to a friend)", lemma: preocuparse }
+    - { text: preocupe, gloss: "worry (no se preocupe is don't worry; formal)", lemma: preocuparse }
+    - { text: olvidarse, gloss: to forget }
+    - { text: olvides, gloss: "forget (no te olvides is don't forget; to a friend)", lemma: olvidarse }
+    - { text: solo, gloss: alone; on its own; only }
+    - { text: solas, gloss: alone; on their own (with feminine plural words), lemma: solo }
+    - { text: de vez en cuando, gloss: from time to time; now and then }
+    - { text: buen provecho, gloss: enjoy your meal }
+    - { text: verdad, gloss: "truth; true (¿verdad? is isn't it?)" }
+    - { text: peligroso, gloss: dangerous }
+    - { text: llegas, gloss: you arrive (to a friend), lemma: llegar }
+    - { text: sola, gloss: alone; on her own, lemma: solo }
+    - { text: abra, gloss: 'open! (formal)', lemma: abrir }
+    - { text: enseñó, gloss: he taught; she showed, lemma: enseñar }
+
+lessons:
+    - id: ingredients
+      title: A recipe
+      tip: >-
+          Spain says patatas and Latin America papas. Most nouns in -o are masculine and most in -a feminine,
+          but those in -e can be either, so learn the article with them: el aceite, el tomate, but la carne, la
+          leche. La sal and la sartén are feminine too.
+      words:
+          [
+              receta,
+              ingrediente,
+              ingredientes,
+              patata,
+              patatas,
+              papa,
+              papas,
+              cebolla,
+              cebollas,
+              ajo,
+              aceite,
+              aceite de oliva,
+              oliva,
+              sal,
+              tomate,
+              tomates,
+              sartén,
+              olla,
+              plato,
+              platos,
+              cuchillo,
+              cuchara,
+              kilo,
+              gramos,
+              necesitamos,
+              fuego,
+              caliente,
+              fría,
+              sopa,
+              trescientos,
+              kilos,
+              cuchillos,
+              dicen,
+          ]
+      exercises:
+          - id: ingredients-01
+            type: choose
+            prompt: La receta tiene cinco ingredientes.
+            choices: [The recipe has five ingredients., The recipe has fifteen ingredients., The dish has five onions.]
+            answer: The recipe has five ingredients.
+
+          - id: ingredients-02
+            type: match
+            pairs:
+                - [cebolla, onion]
+                - [ajo, garlic]
+                - [aceite, oil]
+                - [sartén, frying pan]
+                - [cuchillo, knife]
+
+          - id: ingredients-03
+            type: gap
+            text: ¿Dónde está ___ sartén?
+            translation: Where is the frying pan?
+            choices: [la, el, los]
+            answers: [la]
+
+          - id: ingredients-04
+            type: translate
+            from: es
+            prompt: Necesito un kilo de patatas y dos cebollas.
+            answers: ['I need a kilo of potatoes and two onions.', 'I need one kilo of potatoes and two onions.']
+
+          - id: ingredients-05
+            type: build
+            from: en
+            prompt: The salt is next to the oil.
+            answer: La sal está al lado del aceite.
+            distractors: [el, es]
+
+          - id: ingredients-06
+            type: listen
+            mode: type
+            text: Necesitamos aceite de oliva y ajo.
+            translation: We need olive oil and garlic.
+
+          - id: ingredients-07
+            type: translate
+            from: en
+            prompt: The soup is very hot.
+            answers: ['La sopa está muy caliente.']
+
+          - id: ingredients-08
+            type: choose
+            from: en
+            prompt: three hundred grams of cheese
+            choices: [trescientos gramos de queso, treinta gramos de queso, trescientos kilos de queso]
+            answer: trescientos gramos de queso
+
+          - id: ingredients-09
+            type: translate
+            from: es
+            prompt: Los platos están en la mesa y los cuchillos, en la cocina.
+            answers: ['The plates are on the table and the knives [are |]in the kitchen.']
+
+          - id: ingredients-10
+            type: gap
+            text: En Argentina y en México dicen ___, no patatas.
+            translation: In Argentina and in Mexico they say papas, not patatas.
+            answers: [papas]
+
+          - id: ingredients-11
+            type: translate
+            from: en
+            prompt: The pot is on the fire.
+            answers: ['La olla está en el fuego.']
+
+          - id: ingredients-12
+            type: translate
+            from: es
+            prompt: La tortilla está fría. ¿Te gusta así?
+            answers:
+                [
+                    'The [omelette|omelet|tortilla] is cold. Do you like it like that?',
+                    'The [omelette|omelet|tortilla] is cold. Do you like it that way?',
+                ]
+
+          - id: ingredients-13
+            type: speak
+            text: Para la tortilla necesitas huevos, patatas, cebolla, aceite y sal.
+            translation: For the omelette you need eggs, potatoes, onion, oil and salt.
+
+    - id: tu-commands
+      title: Cut the onion
+      tip: >-
+          For tú, a command is usually the él or ella form of the present: corta, añade, mezcla. Eight common
+          verbs have short forms instead: pon (poner), haz (hacer), ven (venir), ten (tener), sal (salir), di
+          (decir), sé (ser) and ve (ir). Calentar and probar change their stem as in the present: calienta,
+          prueba.
+      words:
+          [
+              cortar,
+              corta,
+              mezclar,
+              mezcla,
+              añadir,
+              añade,
+              echa,
+              prueba,
+              lavar,
+              lava,
+              batir,
+              bate,
+              calentar,
+              calienta,
+              freír,
+              fríe,
+              sacar,
+              saca,
+              pon,
+              haz,
+              ven,
+              ten,
+              lento,
+              trozo,
+              trozos,
+              pones,
+              bátelos,
+              ayúdame,
+              ayuda,
+              paciencia,
+              calientas,
+          ]
+      exercises:
+          - id: tu-commands-01
+            type: choose
+            prompt: Corta la cebolla en trozos pequeños.
+            choices:
+                [Cut the onion into small pieces., I cut the onion into small pieces., Cut the potato into big pieces.]
+            answer: Cut the onion into small pieces.
+
+          - id: tu-commands-02
+            type: match
+            pairs:
+                - [corta, cut]
+                - [añade, add]
+                - [mezcla, mix]
+                - [lava, wash]
+                - [bate, beat]
+
+          - id: tu-commands-03
+            type: gap
+            text: ___ la sartén en el fuego.
+            translation: Put the frying pan on the heat.
+            choices: [Pon, Pones, Poner]
+            answers: [Pon]
+
+          - id: tu-commands-04
+            type: translate
+            from: es
+            prompt: Añade un poco de sal y prueba la sopa.
+            answers: ['Add a [little|bit of|little bit of] salt and [taste|try] the soup.']
+
+          - id: tu-commands-05
+            type: build
+            from: en
+            prompt: Come here and help me. (to a friend)
+            answer: Ven aquí y ayúdame.
+            distractors: [vienes, ayuda]
+
+          - id: tu-commands-06
+            type: listen
+            mode: pick
+            text: Haz la cena, por favor.
+            translation: Make dinner, please.
+            choices: ['Haz la cena, por favor.', 'Hace la cena, por favor.', 'Has la cena, por favor.']
+
+          - id: tu-commands-07
+            type: translate
+            from: en
+            prompt: Wash the tomatoes. (to a friend)
+            answers: ['Lava los tomates.']
+
+          - id: tu-commands-08
+            type: choose
+            from: en
+            prompt: Heat the oil. (to a friend)
+            choices: [Calienta el aceite., Caliente el aceite., Calientas el aceite.]
+            answer: Calienta el aceite.
+
+          - id: tu-commands-09
+            type: translate
+            from: es
+            prompt: Saca los huevos y bátelos con un poco de sal.
+            answers:
+                [
+                    'Take out the eggs and [beat|whisk] them with a [little|bit of|little bit of|pinch of] salt.',
+                    'Take the eggs out and [beat|whisk] them with a [little|bit of|little bit of|pinch of] salt.',
+                ]
+
+          - id: tu-commands-10
+            type: gap
+            text: '___ paciencia: la tortilla necesita tiempo.'
+            translation: Be patient, the omelette needs time.
+            answers: [Ten]
+
+          - id: tu-commands-11
+            type: translate
+            from: en
+            prompt: Fry the potatoes on a low heat. (to a friend)
+            answers: ['Fríe las [patatas|papas] a fuego lento.']
+
+          - id: tu-commands-12
+            type: translate
+            from: es
+            prompt: Echa el ajo en la sartén y mezcla bien.
+            answers:
+                [
+                    '[Put|Add|Throw] the garlic [in|into] the [frying pan|pan] and mix well.',
+                    '[Put|Add|Throw] the garlic [in|into] the [frying pan|pan] and stir well.',
+                ]
+
+          - id: tu-commands-13
+            type: speak
+            text: Pon la olla en el fuego y añade el arroz.
+            translation: Put the pot on the heat and add the rice.
+
+    - id: usted-commands
+      title: Come in, please
+      tip: >-
+          For usted, -ar verbs swap their a for e and -er and -ir verbs their e for a: espere, corte, añada.
+          Verbs with an irregular yo form start from it: pongo gives ponga, hago haga, vengo venga, tengo tenga,
+          digo diga. Ir gives vaya. Add -n for ustedes: pasen, siéntense.
+      words:
+          [
+              pase,
+              pasen,
+              sentarse,
+              siéntese,
+              siéntense,
+              espere,
+              corte,
+              añada,
+              ponga,
+              haga,
+              venga,
+              tenga,
+              diga,
+              vaya,
+              adelante,
+              firmar,
+              firme,
+              aquí mismo,
+              póngala,
+              espera,
+              esperen,
+              firma,
+              firmen,
+              dígame,
+              nombre,
+          ]
+      exercises:
+          - id: usted-commands-01
+            type: choose
+            prompt: Pase, por favor. Siéntese.
+            choices: ['Come in, please. Sit down.', 'Wait, please. Get up.', 'Go out, please. Sit down.']
+            answer: Come in, please. Sit down.
+
+          - id: usted-commands-02
+            type: match
+            pairs:
+                - [pase, come in]
+                - [espere, wait]
+                - [siéntese, sit down]
+                - [firme, sign]
+                - [vaya, go]
+
+          - id: usted-commands-03
+            type: gap
+            text: Señora, ___ un momento, por favor.
+            translation: Madam, wait a moment, please.
+            choices: [espere, espera, esperen]
+            answers: [espere]
+
+          - id: usted-commands-04
+            type: translate
+            from: es
+            prompt: Haga la tortilla y póngala en un plato.
+            answers: ['Make the [omelette|omelet|tortilla] and put it on a plate.']
+
+          - id: usted-commands-05
+            type: build
+            from: en
+            prompt: Sign here, please. (formal)
+            answer: Firme aquí, por favor.
+            distractors: [firma, firmen]
+
+          - id: usted-commands-06
+            type: listen
+            mode: type
+            text: Pasen y siéntense, por favor.
+            translation: Come in and sit down, please. (to several people)
+
+          - id: usted-commands-07
+            type: translate
+            from: en
+            prompt: Come tomorrow at ten. (formal)
+            answers: ['Venga mañana a las diez.', 'Mañana venga a las diez.']
+
+          - id: usted-commands-08
+            type: choose
+            from: en
+            prompt: Here you are. (formal)
+            choices: [Tenga., Ten., Tengo.]
+            answer: Tenga.
+
+          - id: usted-commands-09
+            type: translate
+            from: es
+            prompt: Vaya todo recto y gire a la derecha.
+            answers: ['Go straight [on|ahead] and turn right.', 'Go straight [on|ahead] and turn to the right.']
+
+          - id: usted-commands-10
+            type: gap
+            text: Corte el pan y ___ un poco de aceite.
+            translation: Cut the bread and add a little oil. (formal)
+            answers: [añada]
+
+          - id: usted-commands-11
+            type: translate
+            from: en
+            prompt: Tell me your name, please. (formal)
+            answers: ['Dígame su nombre, por favor.', 'Por favor, dígame su nombre.']
+
+          - id: usted-commands-12
+            type: translate
+            from: es
+            prompt: ¿Puedo pasar? Sí, claro, adelante.
+            answers:
+                [
+                    'May I come in? Yes, of course, come in.',
+                    'Can I come in? Yes, of course, come in.',
+                    '[May|Can] I come in? Yes, [sure|of course], go ahead.',
+                ]
+
+          - id: usted-commands-13
+            type: speak
+            text: Buenos días. Pase y siéntese aquí mismo.
+            translation: Good morning. Come in and sit down right here.
+
+    - id: pronouns-commands
+      title: Help me
+      tip: >-
+          Pronouns are joined to the end of an affirmative command: dime, ayúdame, pruébalo. The stress stays
+          where it was, so the longer word often needs a written accent: llama, llámame; prueba, pruébalo.
+          Reflexive verbs work the same way: siéntate, levántate.
+      words:
+          [
+              dime,
+              ayudar,
+              ayúdeme,
+              pruébalo,
+              llámame,
+              espérame,
+              siéntate,
+              levántate,
+              pásame,
+              traer,
+              tráeme,
+              cómpralo,
+              córtalas,
+              fríelas,
+              muévelas,
+              mover,
+              mézclalas,
+              cocínala,
+              sírvela,
+              servir,
+              dale la vuelta,
+              dale,
+              vuelta,
+              pruébala,
+              dímelo,
+              cuéntamelo,
+              dices,
+          ]
+      exercises:
+          - id: pronouns-commands-01
+            type: choose
+            prompt: Pásame la sal, por favor.
+            choices: ['Pass me the salt, please.', 'Bring me the oil, please.', 'I passed you the salt.']
+            answer: Pass me the salt, please.
+
+          - id: pronouns-commands-02
+            type: match
+            pairs:
+                - [dime, tell me]
+                - [ayúdame, help me]
+                - [llámame, call me]
+                - [tráeme, bring me]
+                - [siéntate, sit down]
+
+          - id: pronouns-commands-03
+            type: gap
+            text: Es muy tarde. ¡___, por favor!
+            translation: It's very late. Get up, please!
+            choices: [Levántate, Levanta, Te levantas]
+            answers: [Levántate]
+
+          - id: pronouns-commands-04
+            type: translate
+            from: es
+            prompt: Si te gusta el reloj, cómpralo.
+            answers: ['If you like the watch, buy it.']
+
+          - id: pronouns-commands-05
+            type: build
+            from: en
+            prompt: Call me tomorrow. (to a friend)
+            answer: Llámame mañana.
+            answers: ['Mañana llámame.']
+            distractors: [me, llama]
+
+          - id: pronouns-commands-06
+            type: listen
+            mode: type
+            text: Espérame en la puerta del cine.
+            translation: Wait for me at the door of the cinema.
+
+          - id: pronouns-commands-07
+            type: translate
+            from: en
+            prompt: Tell me what happened. (to a friend)
+            answers: ['Dime qué pasó.', 'Dime qué ha pasado.', 'Cuéntame qué pasó.', 'Cuéntame qué ha pasado.']
+
+          - id: pronouns-commands-08
+            type: choose
+            from: en
+            prompt: Help me, please. (formal)
+            choices: ['Ayúdeme, por favor.', 'Ayúdame, por favor.', 'Me ayuda, por favor.']
+            answer: Ayúdeme, por favor.
+
+          - id: pronouns-commands-09
+            type: translate
+            from: es
+            prompt: La sopa está muy buena. ¡Pruébala!
+            answers: ['The soup is [very good|really good|delicious]. [Try|Taste] it!']
+
+          - id: pronouns-commands-10
+            type: gap
+            text: ___ un vaso de agua, por favor.
+            translation: Bring me a glass of water, please. (to a friend)
+            answers: [Tráeme]
+
+          - id: pronouns-commands-11
+            type: translate
+            from: en
+            prompt: Sit down and tell me everything. (to a friend)
+            answers: ['Siéntate y [dímelo|cuéntamelo] todo.', 'Siéntate y [cuéntame|dime] todo.']
+
+          - id: pronouns-commands-12
+            type: translate
+            from: es
+            prompt: Pon la tortilla en un plato y dale la vuelta.
+            answers: ['Put the [omelette|omelet|tortilla] on a plate and turn it over.']
+
+          - id: pronouns-commands-13
+            type: speak
+            text: Siéntate, por favor, y dime qué quieres comer.
+            translation: Sit down, please, and tell me what you want to eat.
+
+    - id: dont
+      title: Don't touch it!
+      tip: >-
+          A negative command for tú has a form of its own: -ar verbs end in -es, and -er and -ir verbs in -as:
+          no hables, no comas, no abras. Verbs with an irregular yo form keep it: no pongas, no hagas, no digas,
+          no salgas, and ir gives no vayas. Pronouns go before it: no lo toques, no te preocupes. These forms
+          are the present subjunctive, which comes back in the next unit.
+      words:
+          [
+              toques,
+              comas,
+              bebas,
+              hables,
+              abras,
+              pongas,
+              hagas,
+              digas,
+              salgas,
+              vayas,
+              tengas,
+              llegues,
+              dejes,
+              preocuparse,
+              preocupes,
+              preocupe,
+              olvidarse,
+              olvides,
+              solo,
+              solas,
+              de vez en cuando,
+              buen provecho,
+              verdad,
+              peligroso,
+              llegas,
+              sola,
+              abra,
+              enseñó,
+          ]
+      exercises:
+          - id: dont-01
+            type: choose
+            prompt: ¡No toques la sartén! Está muy caliente.
+            choices:
+                [
+                    "Don't touch the frying pan! It's very hot.",
+                    "Touch the frying pan! It's very hot.",
+                    "Don't wash the frying pan! It's very hot.",
+                ]
+            answer: Don't touch the frying pan! It's very hot.
+
+          - id: dont-02
+            type: match
+            pairs:
+                - [no comas, "don't eat"]
+                - [no hables, "don't talk"]
+                - [no vayas, "don't go"]
+                - [no digas, "don't say"]
+                - [no salgas, "don't go out"]
+
+          - id: dont-03
+            type: gap
+            text: No ___ tarde, por favor.
+            translation: Don't be late, please.
+            choices: [llegues, llegas, llega]
+            answers: [llegues]
+
+          - id: dont-04
+            type: translate
+            from: es
+            prompt: No te preocupes, yo lo hago.
+            answers: ["Don't worry, I'll do it.", "Don't worry, I'll do that.", "Don't worry, I'm doing it."]
+
+          - id: dont-05
+            type: build
+            from: en
+            prompt: Don't put the oil in the pot. (to a friend)
+            answer: No pongas el aceite en la olla.
+            distractors: [pon, pones]
+
+          - id: dont-06
+            type: listen
+            mode: pick
+            text: No abras la ventana, hace frío.
+            translation: Don't open the window, it's cold.
+            choices:
+                ['No abras la ventana, hace frío.', 'Abre la ventana, hace calor.', 'No abras la puerta, hace frío.']
+
+          - id: dont-07
+            type: translate
+            from: en
+            prompt: Don't be afraid. (to a friend)
+            answers: ['No tengas miedo.']
+
+          - id: dont-08
+            type: choose
+            from: en
+            prompt: Don't drink that water. (to a friend)
+            choices: [No bebas esa agua., No bebes esa agua., No bebe esa agua.]
+            answer: No bebas esa agua.
+
+          - id: dont-09
+            type: translate
+            from: es
+            prompt: No se lo digas a nadie.
+            answers:
+                [
+                    "Don't tell [anyone|anybody].",
+                    "Don't tell [anyone|anybody] about it.",
+                    "Don't tell it to [anyone|anybody].",
+                ]
+
+          - id: dont-10
+            type: gap
+            text: No te ___ de las llaves.
+            translation: Don't forget the keys. (to a friend)
+            answers: [olvides]
+
+          - id: dont-11
+            type: translate
+            from: en
+            prompt: Don't go out alone at night. (to a friend)
+            answers: ['No salgas [solo|sola] por la noche.', 'Por la noche no salgas [solo|sola].']
+
+          - id: dont-12
+            type: translate
+            from: es
+            prompt: No se preocupe, señor. Tenemos mucha paciencia.
+            answers: ["Don't worry, sir. We have a lot of patience.", "Don't worry, sir. We're very patient."]
+
+          - id: dont-13
+            type: speak
+            text: No hagas eso. No comas antes de la cena.
+            translation: Don't do that. Don't eat before dinner.
+
+reading:
+    title: La tortilla de mi abuela
+    text: |
+        Mi abuela me enseñó a hacer tortilla de patatas cuando yo tenía diez años. Hoy soy cocinero en Valencia y todavía la hago como ella. Es fácil, pero hay que tener paciencia.
+        Ingredientes para cuatro personas: seis huevos, cuatro patatas grandes, una cebolla, aceite de oliva y sal.
+        Primero, lava las patatas y córtalas en trozos pequeños. Corta también la cebolla.
+        Calienta mucho aceite en una sartén y echa las patatas y la cebolla. Fríelas a fuego lento unos veinte minutos. No las dejes solas: muévelas de vez en cuando.
+        Mientras, bate los huevos en un plato grande con un poco de sal.
+        Saca las patatas de la sartén, mézclalas con los huevos y espera cinco minutos.
+        Después, pon otra vez un poco de aceite en la sartén y echa la mezcla. Cocina la tortilla tres o cuatro minutos.
+        Ahora viene lo difícil: pon un plato encima de la sartén y dale la vuelta a la tortilla. ¡No tengas miedo! Cocínala por el otro lado dos o tres minutos más.
+        Y ya está. Sírvela caliente o fría, con pan. ¡Buen provecho!
+        ¿Y tú? ¿La prefieres con cebolla o sin cebolla?
+        Mateo
+
+test:
+    - id: kitchen-test-01
+      type: choose
+      prompt: Mezcla los huevos con las patatas.
+      choices: [Mix the eggs with the potatoes., Fry the eggs with the potatoes., I mix the eggs with the potatoes.]
+      answer: Mix the eggs with the potatoes.
+
+    - id: kitchen-test-02
+      type: gap
+      text: Por favor, ___ la ventana. Hace calor.
+      translation: Please open the window. It's hot. (to a friend)
+      choices: [abre, abras, abra]
+      answers: [abre]
+
+    - id: kitchen-test-03
+      type: translate
+      from: en
+      prompt: Come in and sit down. (formal)
+      answers: ['Pase y siéntese.']
+
+    - id: kitchen-test-04
+      type: translate
+      from: es
+      prompt: No le digas nada a tu hermano.
+      answers: ["Don't [say anything to|tell] your brother [anything|]."]
+
+    - id: kitchen-test-05
+      type: build
+      from: en
+      prompt: Put the onion in the frying pan. (to a friend)
+      answer: Pon la cebolla en la sartén.
+      distractors: [pones, el]
+
+    - id: kitchen-test-06
+      type: listen
+      mode: type
+      text: No te preocupes, todo va a salir bien.
+      translation: Don't worry, everything is going to be fine.
+
+    - id: kitchen-test-07
+      type: choose
+      from: en
+      prompt: Tell me the truth. (to a friend)
+      choices: [Dime la verdad., Dígame la verdad., Me dices la verdad.]
+      answer: Dime la verdad.
+
+    - id: kitchen-test-08
+      type: gap
+      text: No ___ eso, es peligroso.
+      translation: Don't do that, it's dangerous. (to a friend)
+      answers: [hagas]
+
+    - id: kitchen-test-09
+      type: translate
+      from: en
+      prompt: Don't go to the party without me. (to a friend)
+      answers: ['No vayas a la fiesta sin mí.']
+
+    - id: kitchen-test-10
+      type: translate
+      from: es
+      prompt: Corte el tomate y añada un poco de aceite.
+      answers: ['Cut the tomato and add a [little|bit of|little bit of] oil.']
+
+    - id: kitchen-test-11
+      type: match
+      pairs:
+          - [ven, come]
+          - [ten, have]
+          - [haz, do]
+          - [pon, put]
+
+    - id: kitchen-test-12
+      type: speak
+      text: Prueba la tortilla y dime si te gusta.
+      translation: Try the omelette and tell me if you like it.
