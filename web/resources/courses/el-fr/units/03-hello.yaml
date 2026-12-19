@@ -1,0 +1,634 @@
+id: introductions
+title: 'Bonjour et présentations'
+description: 'Saluer, donner son nom, demander comment ça va, dire d’où l’on vient, et choisir entre εσύ et εσείς.'
+cefr: A1
+
+words:
+    # Lesson hello
+    - { text: γεια σας, gloss: 'bonjour ; au revoir (en vouvoyant, ou à plusieurs)' }
+    - { text: σας, gloss: 'vous ; votre, vos (en vouvoyant, ou à plusieurs)' }
+    - { text: αντίο, gloss: 'au revoir' }
+    - { text: τα λέμε, gloss: 'à plus ; à bientôt (mot à mot « on se les dit »)' }
+    - { text: τα, gloss: 'les (avec les mots neutres au pluriel) ; les (pronom)' }
+    - { text: λέμε, gloss: 'nous disons ; on parle', lemma: λέω }
+    - { text: λέω, gloss: 'je dis ; dire' }
+    - { text: καλό βράδυ, gloss: 'bonne soirée' }
+    - { text: καλό, gloss: 'bon (avec les mots neutres)' }
+    - { text: βράδυ, gloss: 'soir ; soirée' }
+
+    # Lesson names
+    - { text: με λένε, gloss: 'je m’appelle (mot à mot « on m’appelle »)' }
+    - { text: με, gloss: 'me ; moi ; avec' }
+    - { text: λένε, gloss: 'ils disent ; ils appellent', lemma: λέω }
+    - { text: πώς σε λένε, gloss: 'comment tu t’appelles ?' }
+    - { text: σε, gloss: 'te ; toi (en tutoyant) ; à ; en ; dans' }
+    - { text: χαίρω πολύ, gloss: 'enchanté ; enchantée' }
+    - { text: χαίρω, gloss: 'je me réjouis' }
+    - { text: πολύ, gloss: 'très ; beaucoup' }
+    - { text: εγώ, gloss: 'je ; moi' }
+    - { text: εσύ, gloss: 'tu ; toi (à un ami, un enfant, un parent)' }
+    - { text: κι, gloss: 'et (devant une voyelle)' }
+    - { text: είμαι, gloss: 'je suis ; être' }
+    - { text: είσαι, gloss: 'tu es', lemma: είμαι }
+
+    # Lesson how
+    - { text: τι κάνεις, gloss: 'comment ça va ? ; comment vas-tu ?' }
+    - { text: τι κάνετε, gloss: 'comment allez-vous ? (en vouvoyant, ou à plusieurs)' }
+    - { text: κάνεις, gloss: 'tu fais', lemma: κάνω }
+    - { text: κάνετε, gloss: 'vous faites', lemma: κάνω }
+    - { text: κάνω, gloss: 'je fais ; faire' }
+    - { text: καλά, gloss: 'bien' }
+    - { text: μια χαρά, gloss: 'très bien ; super' }
+    - { text: χαρά, gloss: 'joie' }
+    - { text: έτσι κι έτσι, gloss: 'comme ci, comme ça' }
+    - { text: έτσι, gloss: 'ainsi ; comme ça' }
+    - { text: άσχημα, gloss: 'mal' }
+    - { text: κι εσύ, gloss: 'et toi ? ; toi aussi' }
+
+    # Lesson from
+    - { text: από, gloss: 'de (le lieu d’où l’on vient) ; depuis' }
+    - { text: την, gloss: 'la (au féminin, après un verbe ou après από, σε) ; la (pronom)' }
+    - { text: τη, gloss: 'la (την devant la plupart des consonnes)' }
+    - { text: δεν, gloss: 'ne… pas (devant le verbe)' }
+    - { text: δε, gloss: 'ne… pas (δεν sans son ν devant la plupart des consonnes)', lemma: δεν }
+    - { text: Έλληνας, gloss: 'Grec ; grec (un homme)' }
+    - { text: Ελληνίδα, gloss: 'Grecque ; grecque (une femme)' }
+    - { text: Άγγλος, gloss: 'Anglais ; anglais (un homme)' }
+    - { text: Αγγλίδα, gloss: 'Anglaise ; anglaise (une femme)' }
+    - { text: Αμερικανός, gloss: 'Américain ; américain (un homme)' }
+    - { text: Αμερικανίδα, gloss: 'Américaine ; américaine (une femme)' }
+    - { text: Αμερική, gloss: 'Amérique ; les États-Unis' }
+    - { text: λίγα, gloss: 'un peu ; quelques' }
+
+    # Lesson polite
+    - { text: εσείς, gloss: 'vous (en vouvoyant, ou à plusieurs)' }
+    - { text: είστε, gloss: 'vous êtes', lemma: είμαι }
+    - { text: εμείς, gloss: 'nous' }
+    - { text: είμαστε, gloss: 'nous sommes', lemma: είμαι }
+    - { text: αυτός, gloss: 'il ; lui ; ce, celui-ci (masculin)' }
+    - { text: αυτή, gloss: 'elle ; cette, celle-ci (féminin)' }
+    - { text: κύριε, gloss: 'monsieur (pour s’adresser à un homme)' }
+    - { text: κύριος, gloss: 'monsieur ; M.' }
+    - { text: κυρία, gloss: 'madame ; Mme ; dame' }
+
+lessons:
+    - id: hello
+      title: 'Bonjour et au revoir'
+      tip: >-
+          Γεια σου, c’est « salut » en arrivant comme en partant, à quelqu’un qu’on tutoie ;
+          γεια σας est la même chose pour quelqu’un qu’on vouvoie, ou pour plusieurs
+          personnes, exactement comme « vous ». Καλημέρα se dit jusqu’à midi environ, et
+          καλησπέρα dès le début de l’après-midi : là où nous disons encore « bonjour », un
+          Grec dit déjà καλησπέρα. Καληνύχτα ne se dit qu’en partant le soir. Τα λέμε, « à
+          plus », veut dire mot à mot « on se les dira » : c’est un au revoir amical.
+      words: [γεια σας, σας, αντίο, τα λέμε, τα, λέμε, λέω, καλό βράδυ, καλό, βράδυ]
+      exercises:
+          - id: hello-01
+            type: match
+            pairs:
+                - [γεια σας, 'bonjour (en vouvoyant)']
+                - [αντίο, 'au revoir']
+                - [τα λέμε, 'à plus']
+                - [βράδυ, 'soir']
+                - [καλό, 'bon']
+
+          - id: hello-02
+            type: choose
+            prompt: 'Γεια σας!'
+            choices: ['Bonjour !', 'Bonne nuit !', 'À plus !']
+            answer: 'Bonjour !'
+
+          - id: hello-03
+            type: choose
+            from: fr
+            prompt: 'À plus !'
+            choices: ['Τα λέμε!', 'Γεια σας!', 'Καλό βράδυ!']
+            answer: 'Τα λέμε!'
+
+          - id: hello-04
+            type: listen
+            mode: pick
+            text: 'Καλό βράδυ!'
+            translation: 'Bonne soirée !'
+            choices: ['Καλό βράδυ!', 'Καλημέρα!', 'Καληνύχτα!']
+
+          - id: hello-05
+            type: listen
+            mode: type
+            text: 'Γεια σας!'
+            translation: 'Bonjour !'
+
+          - id: hello-06
+            type: gap
+            text: 'Καλό ___!'
+            translation: 'Bonne soirée !'
+            choices: [βράδυ, μέρα]
+            answers: [βράδυ]
+
+          - id: hello-07
+            type: translate
+            prompt: 'Τα λέμε αύριο!'
+            answers: ['À demain !', 'On se [voit|parle] demain !']
+
+          - id: hello-08
+            type: translate
+            from: fr
+            prompt: 'Bonjour ! (le matin)'
+            answers: ['Καλημέρα!']
+
+          - id: hello-09
+            type: build
+            from: fr
+            prompt: 'Au revoir, à demain !'
+            answer: 'Αντίο, τα λέμε αύριο!'
+            distractors: [σας, καλό]
+
+          - id: hello-10
+            type: translate
+            prompt: 'Ευχαριστώ, καλό βράδυ!'
+            answers: ['Merci, [bonne soirée|bonsoir] !']
+
+          - id: hello-11
+            type: choose
+            from: fr
+            prompt: 'Bonne nuit, maman !'
+            choices: ['Καληνύχτα, μαμά!', 'Καλημέρα, μαμά!', 'Καλησπέρα, μαμά!']
+            answer: 'Καληνύχτα, μαμά!'
+
+          - id: hello-12
+            type: translate
+            from: fr
+            prompt: 'Bonjour ! (en vouvoyant)'
+            answers: ['Γεια σας!', 'Καλημέρα!', 'Καλησπέρα!']
+
+          - id: hello-13
+            type: speak
+            text: 'Γεια σας! Καλό βράδυ!'
+            translation: 'Au revoir ! Bonne soirée !'
+
+    - id: names
+      title: 'Comment tu t’appelles ?'
+      tip: >-
+          Με λένε Νίκο, « je m’appelle Nikos », veut dire mot à mot « on m’appelle Nikos »,
+          avec με avant le verbe comme notre « m’ ». Le prénom prend sa forme de complément,
+          Νίκο et non Νίκος : le grec change la fin des noms selon leur rôle dans la phrase,
+          ce que le français ne fait qu’avec les pronoms (il, le, lui). On peut aussi dire
+          είμαι ο Νίκος, « je suis Nikos » : le grec met ο ou η devant les prénoms, comme le
+          français familier de certaines régions (« la Marie »), mais ici c’est la norme. κι
+          remplace και devant une voyelle : κι εσύ;, « et toi ? ».
+      words: [με λένε, με, λένε, πώς σε λένε, σε, χαίρω πολύ, χαίρω, πολύ, εγώ, εσύ, κι, είμαι, είσαι]
+      exercises:
+          - id: names-01
+            type: choose
+            prompt: Πώς σε λένε;
+            choices: ['Comment tu t’appelles ?', 'Comment ça va ?', 'D’où viens-tu ?']
+            answer: 'Comment tu t’appelles ?'
+
+          - id: names-02
+            type: translate
+            prompt: Με λένε Ελένη.
+            answers: ['[Je m’appelle|Je suis|Moi, c’est|On m’appelle|Mon nom est|Mon prénom est] Eleni.']
+
+          - id: names-03
+            type: gap
+            text: Με ___ Νίκο.
+            translation: 'Je m’appelle Nikos.'
+            choices: [λένε, λέμε]
+            answers: [λένε]
+
+          - id: names-04
+            type: match
+            pairs:
+                - [εγώ, 'je']
+                - [εσύ, 'tu']
+                - [με, 'me']
+                - [πολύ, 'très']
+                - [χαίρω πολύ, 'enchanté']
+
+          - id: names-05
+            type: build
+            from: fr
+            prompt: 'Je m’appelle Kostas.'
+            answer: Με λένε Κώστα.
+            distractors: [σε, Κώστας]
+
+          - id: names-06
+            type: listen
+            mode: pick
+            text: 'Χαίρω πολύ!'
+            translation: 'Enchanté !'
+            choices: ['Χαίρω πολύ!', 'Καλό βράδυ!', 'Τα λέμε!']
+
+          - id: names-07
+            type: translate
+            from: fr
+            prompt: 'Je suis Maria.'
+            answers: [Είμαι η Μαρία., Με λένε Μαρία.]
+
+          - id: names-08
+            type: choose
+            prompt: Είμαι ο Γιώργος.
+            choices: ['Je suis Giorgos.', 'Tu es Giorgos.', 'C’est Giorgos.']
+            answer: 'Je suis Giorgos.'
+
+          - id: names-09
+            type: listen
+            mode: type
+            text: Πώς σε λένε;
+            translation: 'Comment tu t’appelles ?'
+
+          - id: names-10
+            type: translate
+            prompt: Εγώ είμαι η Σοφία. Κι εσύ;
+            answers: ['[Moi, je suis|Moi, c’est|Je suis|Je m’appelle|Moi, je m’appelle] Sofia. [Et toi|Toi] ?']
+
+          - id: names-11
+            type: gap
+            text: Εσύ ___ η Άννα;
+            translation: 'Tu es Anna ?'
+            choices: [είσαι, είμαι]
+            answers: [είσαι]
+
+          - id: names-12
+            type: translate
+            from: fr
+            prompt: 'Comment tu t’appelles ?'
+            answers: [Πώς σε λένε;, Εσύ πώς σε λένε;]
+
+          - id: names-13
+            type: speak
+            text: 'Γεια σου! Με λένε Τομ. Χαίρω πολύ!'
+            translation: 'Salut ! Je m’appelle Tom. Enchanté !'
+
+    - id: how
+      title: 'Comment ça va ?'
+      tip: >-
+          Τι κάνεις; veut dire « comment ça va ? », mot à mot « que fais-tu ? ». On répond
+          καλά, « bien », ou μια χαρά, « super », et on retourne la question : εσύ;. À
+          quelqu’un qu’on vouvoie, on demande τι κάνετε;, « comment allez-vous ? ». Comme en
+          français, le pronom εγώ ou εσύ est souvent omis, et ne sert qu’à insister, comme
+          « moi, je ».
+      words: [τι κάνεις, τι κάνετε, κάνεις, κάνετε, κάνω, καλά, μια χαρά, χαρά, έτσι κι έτσι, έτσι, άσχημα, κι εσύ]
+      exercises:
+          - id: how-01
+            type: choose
+            prompt: Τι κάνεις;
+            choices: ['Comment ça va ?', 'Comment tu t’appelles ?', 'Où es-tu ?']
+            answer: 'Comment ça va ?'
+
+          - id: how-02
+            type: match
+            pairs:
+                - [καλά, 'bien']
+                - [άσχημα, 'mal']
+                - [έτσι κι έτσι, 'comme ci, comme ça']
+                - [μια χαρά, 'super']
+                - [χαρά, 'joie']
+
+          - id: how-03
+            type: listen
+            mode: pick
+            text: 'Πολύ καλά, ευχαριστώ.'
+            translation: 'Très bien, merci.'
+            choices: ['Πολύ καλά, ευχαριστώ.', 'Έτσι κι έτσι, ευχαριστώ.', 'Άσχημα, ευχαριστώ.']
+
+          - id: how-04
+            type: gap
+            text: Τι ___;
+            translation: 'Comment allez-vous ?'
+            choices: [κάνετε, κάνεις]
+            answers: [κάνετε]
+
+          - id: how-05
+            type: translate
+            prompt: 'Καλά, ευχαριστώ. Εσύ;'
+            answers: ['[Bien|Ça va|Ça va bien|Je vais bien|Très bien], merci. [Et toi|Toi] ?']
+
+          - id: how-06
+            type: build
+            from: fr
+            prompt: 'Super, et toi ?'
+            answer: 'Μια χαρά, κι εσύ;'
+            distractors: [καλό, σας]
+
+          - id: how-07
+            type: translate
+            from: fr
+            prompt: 'Comment vas-tu ?'
+            answers: [Τι κάνεις;, Εσύ τι κάνεις;, Πώς είσαι;]
+
+          - id: how-08
+            type: listen
+            mode: type
+            text: Έτσι κι έτσι.
+            translation: 'Comme ci, comme ça.'
+
+          - id: how-09
+            type: translate
+            prompt: Είμαι πολύ καλά.
+            answers: ['Je vais très bien.', 'Ça va très bien.', 'Je suis très bien.']
+
+          - id: how-10
+            type: choose
+            from: fr
+            prompt: 'Pas bien.'
+            choices: [Άσχημα., Καλά., Μια χαρά.]
+            answer: Άσχημα.
+
+          - id: how-11
+            type: translate
+            from: fr
+            prompt: 'Moi aussi, je vais bien.'
+            answers: [Κι εγώ είμαι καλά., Είμαι κι εγώ καλά., Κι εγώ καλά., Καλά κι εγώ.]
+
+          - id: how-12
+            type: speak
+            text: 'Γεια σου, Ελένη! Τι κάνεις;'
+            translation: 'Salut, Eleni ! Comment ça va ?'
+
+    - id: from
+      title: 'D’où viens-tu ?'
+      tip: >-
+          Από πού είσαι; demande d’où vient quelqu’un, mot à mot « de où es-tu ? ». On répond
+          avec από, « de », et le lieu avec son article, même pour une ville, ce que le
+          français ne fait pas : από την Αγγλία, « d’Angleterre », από το Λονδίνο, « de
+          Londres ». Après un verbe ou après από, η devient την, écrit τη devant la plupart
+          des consonnes : τη Θεσσαλονίκη. Δεν suffit à rendre un verbe négatif, sans second
+          mot comme « pas » : δεν είμαι Άγγλος, « je ne suis pas anglais ». Comme en français,
+          les nationalités ont une forme pour une femme : Έλληνας, Ελληνίδα, « Grec,
+          Grecque ».
+      words: [από, την, τη, δεν, δε, Έλληνας, Ελληνίδα, Άγγλος, Αγγλίδα, Αμερικανός, Αμερικανίδα, Αμερική, λίγα]
+      exercises:
+          - id: from-01
+            type: choose
+            prompt: Από πού είσαι;
+            choices: ['D’où viens-tu ?', 'Où es-tu ?', 'Qui es-tu ?']
+            answer: 'D’où viens-tu ?'
+
+          - id: from-02
+            type: gap
+            text: Είμαι ___ την Αγγλία.
+            translation: 'Je viens d’Angleterre.'
+            choices: [από, πού]
+            answers: [από]
+
+          - id: from-03
+            type: match
+            pairs:
+                - [Έλληνας, 'Grec']
+                - [Ελληνίδα, 'Grecque']
+                - [Άγγλος, 'Anglais']
+                - [Αγγλίδα, 'Anglaise']
+                - [Αμερική, 'Amérique']
+
+          - id: from-04
+            type: translate
+            prompt: Είμαι από τη Θεσσαλονίκη.
+            answers: ['[Je suis|Je viens] de [Thessalonique|Thessaloniki].']
+
+          - id: from-05
+            type: translate
+            from: fr
+            prompt: 'Je viens d’Athènes.'
+            answers: [Είμαι από την Αθήνα.]
+
+          - id: from-06
+            type: listen
+            mode: pick
+            text: Δεν είμαι Αμερικανίδα.
+            translation: 'Je ne suis pas américaine.'
+            choices: [Δεν είμαι Αμερικανίδα., Δεν είμαι Ελληνίδα., Είμαι Αμερικανίδα.]
+
+          - id: from-07
+            type: build
+            from: fr
+            prompt: 'Je ne suis pas anglais, je suis grec.'
+            answer: 'Δεν είμαι Άγγλος, είμαι Έλληνας.'
+            distractors: [Ελληνίδα, από]
+
+          - id: from-08
+            type: choose
+            from: fr
+            prompt: 'Tu es grecque ?'
+            choices: [Είσαι Ελληνίδα;, Είσαι Έλληνας;, Είμαι Ελληνίδα;]
+            answer: Είσαι Ελληνίδα;
+
+          - id: from-09
+            type: translate
+            prompt: Ξέρω λίγα ελληνικά.
+            answers:
+                [
+                    'Je parle un peu [le |]grec.',
+                    'Je sais un peu [le grec|de grec|parler grec].',
+                    'Je connais un peu [le |]grec.',
+                ]
+
+          - id: from-10
+            type: listen
+            mode: type
+            text: Από πού είσαι;
+            translation: 'D’où viens-tu ?'
+
+          - id: from-11
+            type: gap
+            text: Είμαι από ___ Ελλάδα.
+            translation: 'Je viens de Grèce.'
+            choices: [την, το]
+            answers: [την]
+
+          - id: from-12
+            type: translate
+            from: fr
+            prompt: 'Sarah vient de Londres.'
+            answers: [Η Σάρα είναι από το Λονδίνο.]
+
+          - id: from-13
+            type: speak
+            text: 'Είμαι από την Αγγλία, αλλά ξέρω λίγα ελληνικά.'
+            translation: 'Je viens d’Angleterre, mais je parle un peu grec.'
+
+    - id: polite
+      title: 'Εσύ et εσείς'
+      tip: >-
+          Bonne nouvelle : le grec tutoie et vouvoie presque comme le français. Εσύ, c’est
+          « tu », pour un ami, un parent ou un enfant ; εσείς, c’est « vous », pour quelqu’un
+          qu’on connaît peu, une personne âgée, dans les magasins et les bureaux, et pour
+          plusieurs personnes. Le verbe change avec lui : εσύ είσαι, εσείς είστε. On appelle
+          les gens κύριε et κυρία avec leur nom de famille, et le nom change de forme quand on
+          s’adresse à la personne : κύριε Παπαδόπουλε, « monsieur Papadopoulos ». Quand on
+          parle d’elle, on dit ο κύριος Παπαδόπουλος, avec l’article.
+      words: [εσείς, είστε, εμείς, είμαστε, αυτός, αυτή, κύριε, κύριος, κυρία]
+      exercises:
+          - id: polite-01
+            type: choose
+            prompt: 'Τι κάνετε, κυρία Παπαδοπούλου;'
+            choices:
+                [
+                    'Comment allez-vous, madame Papadopoulou ?',
+                    'Comment vous appelez-vous, madame Papadopoulou ?',
+                    'D’où venez-vous, madame Papadopoulou ?',
+                ]
+            answer: 'Comment allez-vous, madame Papadopoulou ?'
+
+          - id: polite-02
+            type: match
+            pairs:
+                - [εσείς, 'vous']
+                - [εμείς, 'nous']
+                - [αυτός, 'il']
+                - [αυτή, 'elle']
+                - [κυρία, 'madame']
+
+          - id: polite-03
+            type: gap
+            text: Εσείς ___ από την Αθήνα;
+            translation: 'Vous êtes d’Athènes ?'
+            choices: [είστε, είσαι]
+            answers: [είστε]
+
+          - id: polite-04
+            type: translate
+            from: fr
+            prompt: 'Bonsoir, monsieur !'
+            answers: ['Καλησπέρα, κύριε!', 'Καλησπέρα σας, κύριε!']
+
+          - id: polite-05
+            type: listen
+            mode: pick
+            text: Εμείς είμαστε από την Κρήτη.
+            translation: 'Nous venons de Crète.'
+            choices: [Εμείς είμαστε από την Κρήτη., Εσείς είστε από την Κρήτη., Εγώ είμαι από την Κρήτη.]
+
+          - id: polite-06
+            type: build
+            from: fr
+            prompt: 'Elle est grecque et il est anglais.'
+            answer: Αυτή είναι Ελληνίδα και αυτός είναι Άγγλος.
+            answers: [Αυτός είναι Άγγλος και αυτή είναι Ελληνίδα.]
+            distractors: [είστε, Αγγλίδα]
+
+          - id: polite-07
+            type: translate
+            prompt: Από πού είστε;
+            answers: ['D’où [venez-vous|êtes-vous] ?', 'Vous [venez|êtes] d’où ?']
+
+          - id: polite-08
+            type: translate
+            from: fr
+            prompt: 'Comment allez-vous, monsieur Papadopoulos ?'
+            answers: ['Τι κάνετε, κύριε Παπαδόπουλε;']
+
+          - id: polite-09
+            type: choose
+            from: fr
+            prompt: 'Bonjour, madame Papadopoulou !'
+            choices: ['Γεια σας, κυρία Παπαδοπούλου!', 'Γεια σου, κυρία Παπαδοπούλου!', 'Γεια σας, κύριε Παπαδοπούλου!']
+            answer: 'Γεια σας, κυρία Παπαδοπούλου!'
+
+          - id: polite-10
+            type: listen
+            mode: type
+            text: Ο κύριος Παπαδόπουλος είναι από την Αθήνα.
+            translation: 'M. Papadopoulos vient d’Athènes.'
+
+          - id: polite-11
+            type: translate
+            prompt: Είμαστε από την Αμερική.
+            answers: ['[Nous venons|Nous sommes|On vient|On est] [d’Amérique|des États-Unis].']
+
+          - id: polite-12
+            type: translate
+            from: fr
+            prompt: 'Enchanté, madame.'
+            answers: ['Χαίρω πολύ, κυρία.']
+
+          - id: polite-13
+            type: speak
+            text: 'Καλημέρα σας, κύριε! Τι κάνετε;'
+            translation: 'Bonjour, monsieur ! Comment allez-vous ?'
+
+# The unit's graded reading: only words the course has taught so far.
+reading:
+    title: 'Χαίρω πολύ!'
+    text: |
+        Ελένη: Καλησπέρα σας!
+        Τομ: Καλησπέρα! Με λένε Τομ. Πώς σας λένε;
+        Ελένη: Με λένε Ελένη Παπαδοπούλου. Χαίρω πολύ.
+        Τομ: Χαίρω πολύ, κυρία Παπαδοπούλου.
+        Ελένη: Από πού είστε;
+        Τομ: Είμαι από την Αγγλία, από το Λονδίνο. Εσείς;
+        Ελένη: Εγώ είμαι από την Κρήτη. Πολύ καλά ελληνικά!
+        Τομ: Ευχαριστώ! Ξέρω λίγα ελληνικά.
+        Νίκος: Γεια σου, Ελένη! Τι κάνεις;
+        Ελένη: Γεια σου, Νίκο! Μια χαρά. Εσύ;
+        Νίκος: Καλά, ευχαριστώ.
+        Ελένη: Νίκο, αυτός είναι ο Τομ. Είναι Άγγλος.
+        Νίκος: Γεια σου, Τομ! Με λένε Νίκο. Χαίρω πολύ.
+        Τομ: Χαίρω πολύ, Νίκο! Είσαι από την Κρήτη;
+        Νίκος: Όχι, δεν είμαι από την Κρήτη. Είμαι από τη Θεσσαλονίκη.
+        Ελένη: Εντάξει, τα λέμε αύριο! Καλό βράδυ!
+        Τομ: Καλό βράδυ! Γεια σας!
+
+# The unit test: new sentences from the whole unit.
+test:
+    - id: introductions-test-01
+      type: choose
+      prompt: Κι εσύ;
+      choices: ['Et toi ?', 'Comment ça va ?', 'Qui es-tu ?']
+      answer: 'Et toi ?'
+
+    - id: introductions-test-02
+      type: choose
+      from: fr
+      prompt: 'D’où venez-vous ?'
+      choices: [Από πού είστε;, Από πού είσαι;, Πού είστε;]
+      answer: Από πού είστε;
+
+    - id: introductions-test-03
+      type: listen
+      mode: pick
+      text: Με λένε Γιώργο.
+      translation: 'Je m’appelle Giorgos.'
+      choices: [Με λένε Γιώργο., Με λένε Νίκο., Σε λένε Γιώργο;]
+
+    - id: introductions-test-04
+      type: listen
+      mode: type
+      text: Τι κάνετε;
+      translation: 'Comment allez-vous ?'
+
+    - id: introductions-test-05
+      type: gap
+      text: ___ είμαστε από την Ελλάδα.
+      translation: 'Nous venons de Grèce.'
+      choices: [Εμείς, Εσείς]
+      answers: [Εμείς]
+
+    - id: introductions-test-06
+      type: translate
+      prompt: Δεν είμαι Αμερικανός.
+      answers: ['Je ne suis pas américain.']
+
+    - id: introductions-test-07
+      type: translate
+      from: fr
+      prompt: 'Je viens d’Angleterre, et toi ?'
+      answers: ['Είμαι από την Αγγλία, κι εσύ;', Εγώ είμαι από την Αγγλία. Εσύ;]
+
+    - id: introductions-test-08
+      type: build
+      from: fr
+      prompt: 'Lui, c’est M. Papadopoulos.'
+      answer: Αυτός είναι ο κύριος Παπαδόπουλος.
+      distractors: [κύριε, αυτή]
+
+    - id: introductions-test-09
+      type: translate
+      from: fr
+      prompt: 'À demain !'
+      answers: ['Τα λέμε αύριο!']
+
+    - id: introductions-test-10
+      type: translate
+      prompt: Η Ελένη είναι Ελληνίδα.
+      answers: ['Eleni est [grecque|une Grecque].']
