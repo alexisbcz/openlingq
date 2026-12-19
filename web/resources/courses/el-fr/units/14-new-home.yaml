@@ -1,0 +1,885 @@
+id: new-home
+title: 'Un nouveau chez-soi'
+description: 'Louer un appartement, le meubler et partager les tâches ménagères, avec les pronoms le, la, les et deux pronoms ensemble.'
+cefr: B1
+
+words:
+    # Lesson pronouns
+    - { text: ξέρεις, gloss: 'tu sais ; tu connais', lemma: ξέρω }
+    - { text: ξέρει, gloss: 'il sait ; elle connaît', lemma: ξέρω }
+    - { text: βρίσκω, gloss: 'je trouve ; trouver' }
+    - { text: βρήκα, gloss: 'j’ai trouvé', lemma: βρίσκω }
+    - { text: βρήκε, gloss: 'il a trouvé ; elle a trouvé', lemma: βρίσκω }
+    - { text: βρω, gloss: 'trouver (une fois, après να ou θα)', lemma: βρίσκω }
+    - { text: βοηθάω, gloss: 'j’aide ; aider' }
+    - { text: βοηθάς, gloss: 'tu aides', lemma: βοηθάω }
+    - { text: βοηθάει, gloss: 'il aide ; elle aide', lemma: βοηθάω }
+    - { text: βοηθήσω, gloss: 'aider (une fois, après να ou θα)', lemma: βοηθάω }
+    - { text: βοηθήσεις, gloss: 'tu aides (une fois, après να ou θα)', lemma: βοηθάω }
+    - { text: θυμάμαι, gloss: 'je me souviens ; se souvenir' }
+    - { text: θυμάσαι, gloss: 'tu te souviens', lemma: θυμάμαι }
+    - { text: κλειδιά, gloss: 'clés', lemma: κλειδί }
+    - { text: έψαχνα, gloss: 'je cherchais', lemma: ψάχνω }
+
+    # Lesson two-pronouns
+    - { text: δίνω, gloss: 'je donne ; donner' }
+    - { text: έδωσα, gloss: 'j’ai donné', lemma: δίνω }
+    - { text: έδωσε, gloss: 'il a donné ; elle a donné', lemma: δίνω }
+    - { text: δώσω, gloss: 'donner (une fois, après να ou θα)', lemma: δίνω }
+    - { text: δώσετε, gloss: 'vous donnez (une fois, après να ou θα)', lemma: δίνω }
+    - { text: φέρνω, gloss: 'j’apporte ; apporter' }
+    - { text: έφερε, gloss: 'il a apporté ; elle a apporté', lemma: φέρνω }
+    - { text: έφερα, gloss: 'j’ai apporté', lemma: φέρνω }
+    - { text: φέρεις, gloss: 'tu apportes (une fois, après να ou θα)', lemma: φέρνω }
+    - { text: φέρω, gloss: 'apporter (une fois, après να ou θα)', lemma: φέρνω }
+    - { text: είπα, gloss: 'j’ai dit', lemma: λέω }
+    - { text: είπε, gloss: 'il a dit ; elle a dit', lemma: λέω }
+    - { text: πω, gloss: 'dire (une fois, après να ou θα)', lemma: λέω }
+    - { text: στέλνω, gloss: 'j’envoie ; envoyer' }
+    - { text: έστειλε, gloss: 'il a envoyé ; elle a envoyé', lemma: στέλνω }
+    - { text: δείχνω, gloss: 'je montre ; montrer' }
+    - { text: δείξω, gloss: 'montrer (une fois, après να ou θα)', lemma: δείχνω }
+    - { text: στείλω, gloss: 'envoyer (une fois, après να ou θα)', lemma: στέλνω }
+    - { text: δώρο, gloss: 'cadeau' }
+    - { text: μήνυμα, gloss: 'message ; texto' }
+
+    # Lesson flat-hunting
+    - { text: νοικιάζω, gloss: 'je loue ; louer' }
+    - { text: νοικιάσω, gloss: 'louer (une fois, après να ou θα)', lemma: νοικιάζω }
+    - { text: ενοίκιο, gloss: 'loyer' }
+    - { text: μήνες, gloss: 'mois (pluriel)', lemma: μήνας }
+    - { text: μήνα, gloss: 'mois (après un verbe ou une préposition) ; dans τον μήνα : par mois', lemma: μήνας }
+    - { text: όροφος, gloss: 'étage' }
+    - { text: όροφο, gloss: 'étage (après un verbe ou une préposition)', lemma: όροφος }
+    - { text: ισόγειο, gloss: 'rez-de-chaussée' }
+    - { text: πρώτος, gloss: 'premier' }
+    - { text: πρώτο, gloss: 'premier (avec les mots neutres, ou au masculin après un verbe)', lemma: πρώτος }
+    - {
+          text: δεύτερο,
+          gloss: 'deuxième ; second (avec les mots neutres, ou au masculin après un verbe)',
+          lemma: δεύτερος,
+      }
+    - { text: δεύτερος, gloss: 'deuxième ; second' }
+    - { text: τρίτο, gloss: 'troisième (avec les mots neutres, ou au masculin après un verbe)', lemma: τρίτος }
+    - { text: τρίτος, gloss: 'troisième' }
+    - { text: ασανσέρ, gloss: 'ascenseur' }
+    - { text: τετραγωνικά, gloss: 'mètres carrés' }
+    - { text: επιπλωμένο, gloss: 'meublé (avec les mots neutres)', lemma: επιπλωμένος }
+    - { text: επιπλωμένος, gloss: 'meublé' }
+    - { text: ήσυχος, gloss: 'calme ; tranquille' }
+    - { text: ήσυχο, gloss: 'calme (avec les mots neutres)', lemma: ήσυχος }
+    - { text: ήσυχη, gloss: 'calme (avec les mots féminins)', lemma: ήσυχος }
+    - { text: φωτεινό, gloss: 'lumineux (avec les mots neutres)', lemma: φωτεινός }
+    - { text: φωτεινός, gloss: 'lumineux' }
+    - { text: ιδιοκτήτρια, gloss: 'propriétaire (une femme)' }
+    - { text: ιδιοκτήτης, gloss: 'propriétaire (un homme)' }
+    - { text: θέρμανση, gloss: 'chauffage' }
+    - { text: τετρακόσια, gloss: 'quatre cents (avec les mots neutres)', number: 400 }
+    - { text: αγγελία, gloss: 'annonce' }
+    - { text: κτίριο, gloss: 'bâtiment ; immeuble' }
+    - { text: τελικά, gloss: 'finalement ; au final' }
+    - { text: νέα, gloss: 'nouvelles' }
+
+    # Lesson furniture
+    - { text: βάζω, gloss: 'je mets ; mettre' }
+    - { text: έβαλα, gloss: 'j’ai mis', lemma: βάζω }
+    - { text: έβαλε, gloss: 'il a mis ; elle a mis', lemma: βάζω }
+    - { text: βάλουμε, gloss: 'nous mettons (une fois, après να ou θα)', lemma: βάζω }
+    - { text: βάλω, gloss: 'mettre (une fois, après να ou θα)', lemma: βάζω }
+    - { text: πάνω, gloss: 'en haut ; dans πάνω σε : sur' }
+    - { text: κάτω, gloss: 'en bas ; dans κάτω από : sous' }
+    - { text: μέσα, gloss: 'dedans ; dans μέσα σε : dans, à l’intérieur de' }
+    - { text: πίσω, gloss: 'derrière ; en arrière ; dans πίσω από : derrière' }
+    - { text: μπροστά, gloss: 'devant ; en avant ; dans μπροστά σε : devant' }
+    - { text: κρεβάτι, gloss: 'lit' }
+    - { text: ντουλάπα, gloss: 'armoire ; placard' }
+    - { text: καναπές, gloss: 'canapé' }
+    - { text: καναπέ, gloss: 'canapé (après un verbe ou une préposition)', lemma: καναπές }
+    - { text: ψυγείο, gloss: 'frigo ; réfrigérateur' }
+    - { text: πλυντήριο, gloss: 'machine à laver ; lave-linge' }
+    - { text: ράφι, gloss: 'étagère' }
+    - { text: έπιπλα, gloss: 'meubles', lemma: έπιπλο }
+    - { text: έπιπλο, gloss: 'meuble' }
+    - { text: παράθυρο, gloss: 'fenêtre' }
+
+    # Lesson housework
+    - { text: δουλειές, gloss: 'travaux ; tâches ; dans οι δουλειές του σπιτιού : le ménage', lemma: δουλειά }
+    - { text: σπιτιού, gloss: 'de la maison', lemma: σπίτι }
+    - { text: καθαρίζω, gloss: 'je nettoie ; nettoyer' }
+    - { text: καθάρισα, gloss: 'j’ai nettoyé', lemma: καθαρίζω }
+    - { text: καθαρίσεις, gloss: 'tu nettoies (une fois, après να ou θα)', lemma: καθαρίζω }
+    - { text: πλένω, gloss: 'je lave ; laver' }
+    - { text: έπλυνα, gloss: 'j’ai lavé', lemma: πλένω }
+    - { text: πλύνει, gloss: 'il lave ; elle lave (une fois, après να ou θα)', lemma: πλένω }
+    - { text: πλύνω, gloss: 'laver (une fois, après να ou θα)', lemma: πλένω }
+    - { text: πιάτα, gloss: 'assiettes ; vaisselle', lemma: πιάτο }
+    - { text: πιάτο, gloss: 'assiette ; plat' }
+    - { text: σκουπίζω, gloss: 'je balaie ; je passe l’aspirateur ; j’essuie' }
+    - { text: σκούπισε, gloss: 'il a balayé ; elle a passé l’aspirateur', lemma: σκουπίζω }
+    - { text: βγάζω, gloss: 'je sors ; j’enlève' }
+    - { text: έβγαλα, gloss: 'j’ai sorti', lemma: βγάζω }
+    - { text: βγάλεις, gloss: 'tu sors (une fois, après να ou θα)', lemma: βγάζω }
+    - { text: σκουπίδια, gloss: 'poubelles ; ordures' }
+    - { text: ψώνια, gloss: 'courses ; dans κάνω τα ψώνια : je fais les courses' }
+    - { text: σειρά, gloss: 'tour ; rang ; ordre' }
+    - { text: ποιος, gloss: 'qui ; quel' }
+    - { text: καθάρισε, gloss: 'il a nettoyé ; elle a nettoyé', lemma: καθαρίζω }
+    - { text: πλένεις, gloss: 'tu laves', lemma: πλένω }
+    - { text: πλένει, gloss: 'il lave ; elle lave', lemma: πλένω }
+    - { text: καθαρίζουμε, gloss: 'nous nettoyons', lemma: καθαρίζω }
+    - { text: κάνουμε, gloss: 'nous faisons', lemma: κάνω }
+    - { text: βγάλει, gloss: 'il sort ; elle sort (une fois, après να ou θα)', lemma: βγάζω }
+    - { text: πρόβλημα, gloss: 'problème' }
+    - { text: κανένας, gloss: 'personne ; aucun (avec δεν)' }
+    - { text: εκείνη, gloss: 'elle ; celle-là' }
+    - { text: εκείνος, gloss: 'lui ; celui-là' }
+    - { text: μοιραζόμαστε, gloss: 'nous partageons', lemma: μοιράζομαι }
+    - { text: μοιράζομαι, gloss: 'je partage' }
+    - { text: "γι' αυτό", gloss: 'c’est pour ça que ; donc' }
+
+lessons:
+    - id: pronouns
+      title: 'Je le connais'
+      tip: >-
+          Comme en français, les pronoms courts se placent avant le verbe : με, σε, τον, την
+          (τη), το, μας, σας, τους, τις et τα. Ils passent aussi avant θα et να : τον ξέρω,
+          « je le connais » ; θα τη δω αύριο, « je la verrai demain » ; θέλω να το αγοράσω,
+          « je veux l’acheter ». Ils prennent le genre du nom grec, qui n’est pas toujours
+          celui du français : la clé est το κλειδί, neutre, donc το βρήκα, « je l’ai
+          trouvée ». Δεν passe devant : δεν τους ξέρω, « je ne les connais pas ».
+      words:
+          [
+              ξέρεις,
+              ξέρει,
+              βρίσκω,
+              βρήκα,
+              βρήκε,
+              βρω,
+              βοηθάω,
+              βοηθάς,
+              βοηθάει,
+              βοηθήσω,
+              βοηθήσεις,
+              θυμάμαι,
+              θυμάσαι,
+              κλειδιά,
+              έψαχνα,
+          ]
+      exercises:
+          - id: pronouns-01
+            type: match
+            pairs:
+                - [τον ξέρω, 'je le connais']
+                - [τη βλέπω, 'je la vois']
+                - [το βρήκα, 'je l’ai trouvé']
+                - [τους ξέρω, 'je les connais']
+                - [θυμάμαι, 'je me souviens']
+
+          - id: pronouns-02
+            type: choose
+            prompt: Τον ξέρεις;
+            choices: ['Tu le connais ?', 'Tu la connais ?', 'Tu les connais ?']
+            answer: 'Tu le connais ?'
+
+          - id: pronouns-03
+            type: gap
+            text: Πού είναι το κλειδί; Δεν ___ βρίσκω.
+            translation: 'Où est la clé ? Je ne la trouve pas.'
+            choices: [το, τον, τη]
+            answers: [το]
+
+          - id: pronouns-04
+            type: gap
+            text: Η Μαρία; Θα ___ δω αύριο.
+            translation: 'Maria ? Je la verrai demain.'
+            choices: [τη, τον, το]
+            answers: [τη]
+
+          - id: pronouns-05
+            type: translate
+            prompt: Δεν τους ξέρω.
+            answers: ['Je ne les connais pas.', 'Je les connais pas.']
+
+          - id: pronouns-06
+            type: translate
+            from: fr
+            prompt: 'Je l’ai trouvée ! (la clé)'
+            answers: ['Το βρήκα!']
+
+          - id: pronouns-07
+            type: listen
+            mode: pick
+            text: Θα σε βοηθήσω.
+            translation: 'Je vais t’aider.'
+            choices: [Θα σε βοηθήσω., Θα σας βοηθήσω., Θα σε βρω.]
+
+          - id: pronouns-08
+            type: build
+            from: fr
+            prompt: 'Tu te souviens d’elle ?'
+            answer: Τη θυμάσαι;
+            distractors: [τον, θυμάμαι]
+
+          - id: pronouns-09
+            type: listen
+            mode: type
+            text: Δεν τον θυμάμαι.
+            translation: 'Je ne me souviens pas de lui.'
+
+          - id: pronouns-10
+            type: translate
+            from: fr
+            prompt: 'Tu peux m’aider ?'
+            answers: [Μπορείς να με βοηθήσεις;]
+
+          - id: pronouns-11
+            type: choose
+            from: fr
+            prompt: 'Je vais les acheter. (les chaussures)'
+            choices: [Θα τα αγοράσω., Θα τις αγοράσω., Θα τους αγοράσω.]
+            answer: Θα τα αγοράσω.
+
+          - id: pronouns-12
+            type: translate
+            prompt: Ο Νίκος με βοηθάει πάντα.
+            answers: ['Nikos m’aide toujours.', 'Nikos m’aide tout le temps.']
+
+          - id: pronouns-13
+            type: translate
+            from: fr
+            prompt: 'Sofia les connaît.'
+            answers: [Η Σοφία τους ξέρει., Τους ξέρει η Σοφία.]
+
+          - id: pronouns-14
+            type: speak
+            text: 'Ψάχνω τα κλειδιά μου, αλλά δεν τα βρίσκω.'
+            translation: 'Je cherche mes clés, mais je ne les trouve pas.'
+
+    - id: two-pronouns
+      title: 'Donne-le-moi'
+      tip: >-
+          « Me », « te », « lui », « leur » au sens de « à moi », « à lui » se disent μου,
+          σου, του, της, μας, σας, τους, devant le verbe : μου έφερε ένα δώρο, « il m’a
+          apporté un cadeau ». Avec deux pronoms, la personne passe toujours en premier : μου
+          το έδωσε, « elle me l’a donné », comme en français. Mais avec lui et leur, l’ordre
+          est l’inverse du nôtre : του το έδωσα, mot à mot « lui le donnai », pour « je le lui
+          ai donné ». Λέω a un passé et une forme courte irréguliers : είπα, « j’ai dit », et
+          να σου πω, « que je te dise ».
+      words:
+          [
+              δίνω,
+              έδωσα,
+              έδωσε,
+              δώσω,
+              δώσετε,
+              φέρνω,
+              έφερε,
+              έφερα,
+              φέρεις,
+              φέρω,
+              είπα,
+              είπε,
+              πω,
+              στέλνω,
+              έστειλε,
+              δείχνω,
+              δείξω,
+              στείλω,
+              δώρο,
+              μήνυμα,
+          ]
+      exercises:
+          - id: two-pronouns-01
+            type: match
+            pairs:
+                - [δίνω, 'je donne']
+                - [φέρνω, 'j’apporte']
+                - [στέλνω, 'j’envoie']
+                - [δώρο, 'cadeau']
+                - [μήνυμα, 'message']
+
+          - id: two-pronouns-02
+            type: choose
+            prompt: Μου το έδωσε η Σοφία.
+            choices: ['Sofia me l’a donné.', 'Je l’ai donné à Sofia.', 'Sofia le lui a donné.']
+            answer: 'Sofia me l’a donné.'
+
+          - id: two-pronouns-03
+            type: gap
+            text: Θα ___ το φέρω αύριο.
+            translation: 'Je te l’apporterai demain.'
+            choices: [σου, σε]
+            answers: [σου]
+
+          - id: two-pronouns-04
+            type: gap
+            text: Μου ___ ένα μήνυμα η Άννα.
+            translation: 'Anna m’a envoyé un message.'
+            choices: [έστειλε, στέλνω, στείλω]
+            answers: [έστειλε]
+
+          - id: two-pronouns-05
+            type: translate
+            prompt: Τι σου είπε;
+            answers:
+                [
+                    'Qu’est-ce qu’[il|elle] t’a dit ?',
+                    'Qu’[il|elle] t’a dit ?',
+                    '[Il|Elle] t’a dit quoi ?',
+                    'Que t’a-t-[il|elle] dit ?',
+                    'Qu’est-ce qu’[il|elle] a dit ?',
+                ]
+
+          - id: two-pronouns-06
+            type: translate
+            from: fr
+            prompt: 'Je t’enverrai un message.'
+            answers: [Θα σου στείλω μήνυμα., Θα σου στείλω ένα μήνυμα.]
+
+          - id: two-pronouns-07
+            type: listen
+            mode: pick
+            text: Μου έφερε ένα δώρο.
+            translation: 'Il m’a apporté un cadeau.'
+            choices: [Μου έφερε ένα δώρο., Του έφερα ένα δώρο., Μου έφερε ένα βιβλίο.]
+
+          - id: two-pronouns-08
+            type: build
+            from: fr
+            prompt: 'Je le lui ai donné. (à un homme)'
+            answer: Του το έδωσα.
+            distractors: [τον, έδωσε]
+
+          - id: two-pronouns-09
+            type: listen
+            mode: type
+            text: Θα σου πω αύριο.
+            translation: 'Je te dirai demain.'
+
+          - id: two-pronouns-10
+            type: translate
+            from: fr
+            prompt: 'Pouvez-vous me donner la clé ?'
+            answers: [Μπορείτε να μου δώσετε το κλειδί;]
+
+          - id: two-pronouns-11
+            type: choose
+            from: fr
+            prompt: 'Elle me l’a dit.'
+            choices: [Μου το είπε., Της το είπα., Του το είπε.]
+            answer: Μου το είπε.
+
+          - id: two-pronouns-12
+            type: translate
+            prompt: Θέλω να σου πω κάτι.
+            answers:
+                [
+                    'Je veux te dire quelque chose.',
+                    'Je voudrais te dire quelque chose.',
+                    'J’ai envie de te dire quelque chose.',
+                ]
+
+          - id: two-pronouns-13
+            type: translate
+            from: fr
+            prompt: 'Je te les apporterai. (les livres)'
+            answers: [Θα σου τα φέρω.]
+
+          - id: two-pronouns-14
+            type: speak
+            text: Μου έστειλε ένα δώρο από την Κρήτη.
+            translation: 'Elle m’a envoyé un cadeau de Crète.'
+
+    - id: flat-hunting
+      title: 'On cherche un appartement'
+      tip: >-
+          Νοικιάζω veut dire « je loue », que l’on soit locataire ou propriétaire : νοικιάζω
+          ένα διαμέρισμα. Le loyer se paie au mois : το ενοίκιο είναι πεντακόσια ευρώ τον
+          μήνα, « le loyer est de cinq cents euros par mois ». Les étages se comptent avec
+          πρώτος, δεύτερος, τρίτος, qui s’accordent comme des adjectifs : στον τρίτο όροφο,
+          « au troisième étage » ; le rez-de-chaussée est το ισόγειο, et l’on compte comme en
+          France. La surface se donne en τετραγωνικά, en mètres carrés.
+      words:
+          [
+              νοικιάζω,
+              νοικιάσω,
+              ενοίκιο,
+              μήνες,
+              μήνα,
+              όροφος,
+              όροφο,
+              ισόγειο,
+              πρώτος,
+              πρώτο,
+              δεύτερο,
+              δεύτερος,
+              τρίτο,
+              τρίτος,
+              ασανσέρ,
+              τετραγωνικά,
+              επιπλωμένο,
+              επιπλωμένος,
+              ήσυχος,
+              ήσυχο,
+              ήσυχη,
+              φωτεινό,
+              φωτεινός,
+              ιδιοκτήτρια,
+              ιδιοκτήτης,
+              θέρμανση,
+              τετρακόσια,
+              αγγελία,
+              κτίριο,
+              τελικά,
+              νέα,
+          ]
+      exercises:
+          - id: flat-hunting-01
+            type: match
+            pairs:
+                - [ενοίκιο, 'loyer']
+                - [όροφος, 'étage']
+                - [ασανσέρ, 'ascenseur']
+                - [ισόγειο, 'rez-de-chaussée']
+                - [ιδιοκτήτης, 'propriétaire']
+
+          - id: flat-hunting-02
+            type: choose
+            prompt: Το διαμέρισμα είναι στον δεύτερο όροφο.
+            choices:
+                [
+                    'L’appartement est au deuxième étage.',
+                    'L’appartement est au troisième étage.',
+                    'L’appartement est au rez-de-chaussée.',
+                ]
+            answer: 'L’appartement est au deuxième étage.'
+
+          - id: flat-hunting-03
+            type: gap
+            text: Το ενοίκιο είναι τετρακόσια ευρώ τον ___.
+            translation: 'Le loyer est de quatre cents euros par mois.'
+            choices: [μήνα, μήνας]
+            answers: [μήνα]
+
+          - id: flat-hunting-04
+            type: gap
+            text: Θέλω να ___ ένα διαμέρισμα στο κέντρο.
+            translation: 'Je veux louer un appartement dans le centre.'
+            choices: [νοικιάσω, νοικιάζω, ενοίκιο]
+            answers: [νοικιάσω]
+
+          - id: flat-hunting-05
+            type: translate
+            prompt: Είναι ένα ήσυχο και φωτεινό διαμέρισμα.
+            answers:
+                [
+                    'C’est un appartement calme et lumineux.',
+                    'C’est un appartement lumineux et calme.',
+                    'C’est un appartement tranquille et lumineux.',
+                    'C’est un appartement lumineux et tranquille.',
+                ]
+
+          - id: flat-hunting-06
+            type: translate
+            from: fr
+            prompt: 'Il est meublé ? (l’appartement)'
+            answers: [Είναι επιπλωμένο;]
+
+          - id: flat-hunting-07
+            type: listen
+            mode: pick
+            text: Έχει ασανσέρ;
+            translation: 'Il y a un ascenseur ?'
+            choices: [Έχει ασανσέρ;, Έχει μπαλκόνι;, Έχει θέρμανση;]
+
+          - id: flat-hunting-08
+            type: build
+            from: fr
+            prompt: 'Nous habitons au premier étage.'
+            answer: Μένουμε στον πρώτο όροφο.
+            distractors: [πρώτος, στο]
+
+          - id: flat-hunting-09
+            type: listen
+            mode: type
+            text: Το διαμέρισμα έχει ογδόντα τετραγωνικά.
+            translation: 'L’appartement fait quatre-vingts mètres carrés.'
+
+          - id: flat-hunting-10
+            type: translate
+            from: fr
+            prompt: 'Le loyer est de combien ?'
+            answers: [Πόσο είναι το ενοίκιο;, Πόσο κάνει το ενοίκιο;]
+
+          - id: flat-hunting-11
+            type: choose
+            from: fr
+            prompt: 'la propriétaire'
+            choices: [η ιδιοκτήτρια, ο ιδιοκτήτης, το ενοίκιο]
+            answer: η ιδιοκτήτρια
+
+          - id: flat-hunting-12
+            type: translate
+            prompt: Η γειτονιά είναι πολύ ήσυχη.
+            answers: ['Le quartier est très [calme|tranquille].']
+
+          - id: flat-hunting-13
+            type: speak
+            text: Ψάχνω ένα μικρό διαμέρισμα με μπαλκόνι.
+            translation: 'Je cherche un petit appartement avec balcon.'
+
+    - id: furniture
+      title: 'Je le mets où ?'
+      tip: >-
+          Βάζω, « je mets », a un passé irrégulier, έβαλα, et θα βάλω. Pour situer, le grec
+          emploie un adverbe avec σε ou από : πάνω στο τραπέζι, « sur la table » ; κάτω από το
+          κρεβάτι, « sous le lit » ; μέσα στην ντουλάπα, « dans l’armoire » ; πίσω από την
+          πόρτα, « derrière la porte » ; μπροστά στο σπίτι, « devant la maison ». Vous
+          connaissez déjà δίπλα στο et κοντά στο. Πού να το βάλω; veut dire « je le mets
+          où ? », « où est-ce que je le mets ? ».
+      words:
+          [
+              βάζω,
+              έβαλα,
+              έβαλε,
+              βάλουμε,
+              βάλω,
+              πάνω,
+              κάτω,
+              μέσα,
+              πίσω,
+              μπροστά,
+              κρεβάτι,
+              ντουλάπα,
+              καναπές,
+              καναπέ,
+              ψυγείο,
+              πλυντήριο,
+              ράφι,
+              έπιπλα,
+              έπιπλο,
+              παράθυρο,
+          ]
+      exercises:
+          - id: furniture-01
+            type: match
+            pairs:
+                - [κρεβάτι, 'lit']
+                - [ντουλάπα, 'armoire']
+                - [καναπές, 'canapé']
+                - [ψυγείο, 'frigo']
+                - [ράφι, 'étagère']
+
+          - id: furniture-02
+            type: choose
+            prompt: Τα κλειδιά είναι πάνω στο τραπέζι.
+            choices:
+                ['Les clés sont sur la table.', 'Les clés sont sous la table.', 'Les clés sont à côté de la table.']
+            answer: 'Les clés sont sur la table.'
+
+          - id: furniture-03
+            type: gap
+            text: Η γάτα κοιμάται κάτω ___ το κρεβάτι.
+            translation: 'Le chat dort sous le lit.'
+            choices: [από, στο]
+            answers: [από]
+
+          - id: furniture-04
+            type: gap
+            text: Πού να ___ τον καναπέ;
+            translation: 'Je mets le canapé où ?'
+            choices: [βάλω, βάζω, έβαλα]
+            answers: [βάλω]
+
+          - id: furniture-05
+            type: translate
+            prompt: Έβαλα το γάλα στο ψυγείο.
+            answers: ['J’ai mis le lait [au|dans le] [frigo|réfrigérateur|frigidaire].']
+
+          - id: furniture-06
+            type: translate
+            from: fr
+            prompt: 'La machine à laver est dans la cuisine.'
+            answers: [Το πλυντήριο είναι στην κουζίνα.]
+
+          - id: furniture-07
+            type: listen
+            mode: pick
+            text: Ο σκύλος είναι πίσω από την πόρτα.
+            translation: 'Le chien est derrière la porte.'
+            choices:
+                [
+                    Ο σκύλος είναι πίσω από την πόρτα.,
+                    Ο σκύλος είναι μπροστά στην πόρτα.,
+                    Η γάτα είναι πίσω από την πόρτα.,
+                ]
+
+          - id: furniture-08
+            type: build
+            from: fr
+            prompt: 'Je vais le mettre sur l’étagère.'
+            answer: Θα το βάλω στο ράφι.
+            answers: [Στο ράφι θα το βάλω.]
+            distractors: [βάζω, έβαλα]
+
+          - id: furniture-09
+            type: listen
+            mode: type
+            text: Τα ρούχα μου είναι μέσα στην ντουλάπα.
+            translation: 'Mes vêtements sont dans l’armoire.'
+
+          - id: furniture-10
+            type: translate
+            from: fr
+            prompt: 'La voiture est devant la maison.'
+            answers: [Το αυτοκίνητο είναι μπροστά στο σπίτι.]
+
+          - id: furniture-11
+            type: choose
+            from: fr
+            prompt: 'sous le lit'
+            choices: [κάτω από το κρεβάτι, πάνω στο κρεβάτι, μέσα στο κρεβάτι]
+            answer: κάτω από το κρεβάτι
+
+          - id: furniture-12
+            type: translate
+            prompt: Το διαμέρισμα δεν έχει έπιπλα.
+            answers:
+                [
+                    'L’appartement n’a pas de meubles.',
+                    'Il n’y a pas de meubles dans l’appartement.',
+                    'Il y a pas de meubles dans l’appartement.',
+                    'L’appartement n’est pas meublé.',
+                    'L’appartement est vide.',
+                ]
+
+          - id: furniture-13
+            type: speak
+            text: Θα βάλουμε τον καναπέ δίπλα στο παράθυρο.
+            translation: 'Nous mettrons le canapé à côté de la fenêtre.'
+
+    - id: housework
+      title: 'C’est à qui le tour ?'
+      tip: >-
+          Le ménage, ce sont οι δουλειές του σπιτιού, « les travaux de la maison » : του
+          σπιτιού est le génitif de το σπίτι, comme dans το σπίτι του Νίκου. Certains verbes
+          changent de radical au passé : πλένω, έπλυνα, θα πλύνω ; βγάζω, έβγαλα, θα βγάλω.
+          Σειρά veut dire « tour » : είναι η σειρά σου, « c’est ton tour », « c’est à toi ».
+          Ποιος, « qui », demande qui s’en charge : ποιος θα πλύνει τα πιάτα;
+      words:
+          [
+              δουλειές,
+              σπιτιού,
+              καθαρίζω,
+              καθάρισα,
+              καθαρίσεις,
+              πλένω,
+              έπλυνα,
+              πλύνει,
+              πλύνω,
+              πιάτα,
+              πιάτο,
+              σκουπίζω,
+              σκούπισε,
+              βγάζω,
+              έβγαλα,
+              βγάλεις,
+              σκουπίδια,
+              ψώνια,
+              σειρά,
+              ποιος,
+              καθάρισε,
+              πλένεις,
+              πλένει,
+              καθαρίζουμε,
+              κάνουμε,
+              βγάλει,
+              πρόβλημα,
+              κανένας,
+              εκείνη,
+              εκείνος,
+              μοιραζόμαστε,
+              μοιράζομαι,
+              "γι' αυτό",
+          ]
+      exercises:
+          - id: housework-01
+            type: match
+            pairs:
+                - [καθαρίζω, 'je nettoie']
+                - [πλένω, 'je lave']
+                - [σκουπίζω, 'je balaie']
+                - [σκουπίδια, 'poubelles']
+                - [σειρά, 'tour']
+
+          - id: housework-02
+            type: choose
+            prompt: Είναι η σειρά σου.
+            choices: ['C’est ton tour.', 'C’est mon tour.', 'C’est son tour.']
+            answer: 'C’est ton tour.'
+
+          - id: housework-03
+            type: gap
+            text: Ποιος θα ___ τα πιάτα;
+            translation: 'Qui va faire la vaisselle ?'
+            choices: [πλύνει, πλένω, έπλυνα]
+            answers: [πλύνει]
+
+          - id: housework-04
+            type: gap
+            text: Χτες ___ τα σκουπίδια.
+            translation: 'Hier, j’ai sorti les poubelles.'
+            choices: [έβγαλα, βγάζω, βγάλεις]
+            answers: [έβγαλα]
+
+          - id: housework-05
+            type: translate
+            prompt: Ποιος κάνει τα ψώνια;
+            answers: ['Qui fait les courses ?', 'C’est qui qui fait les courses ?', 'Qui est-ce qui fait les courses ?']
+
+          - id: housework-06
+            type: translate
+            from: fr
+            prompt: 'J’ai nettoyé la cuisine.'
+            answers: [Καθάρισα την κουζίνα.]
+
+          - id: housework-07
+            type: listen
+            mode: pick
+            text: Η Ειρήνη σκούπισε το σαλόνι.
+            translation: 'Eirini a passé l’aspirateur dans le salon.'
+            choices: [Η Ειρήνη σκούπισε το σαλόνι., Η Ειρήνη καθάρισε το σαλόνι., Η Ειρήνη σκούπισε το μπαλκόνι.]
+
+          - id: housework-08
+            type: build
+            from: fr
+            prompt: 'Tu peux sortir les poubelles ?'
+            answer: Μπορείς να βγάλεις τα σκουπίδια;
+            distractors: [έβγαλα, βγάζω]
+
+          - id: housework-09
+            type: listen
+            mode: type
+            text: Σήμερα είναι η σειρά μου.
+            translation: 'Aujourd’hui, c’est mon tour.'
+
+          - id: housework-10
+            type: translate
+            from: fr
+            prompt: 'Je n’aime pas faire le ménage.'
+            answers: ['[Δεν|Δε] μου αρέσουν οι δουλειές του σπιτιού.']
+
+          - id: housework-11
+            type: choose
+            from: fr
+            prompt: 'J’ai fait la vaisselle.'
+            choices: [Έπλυνα τα πιάτα., Πλένω τα πιάτα., Θα πλύνω τα πιάτα.]
+            answer: Έπλυνα τα πιάτα.
+
+          - id: housework-12
+            type: translate
+            prompt: Θα καθαρίσεις το μπάνιο;
+            answers:
+                [
+                    'Tu vas nettoyer la salle de [bain|bains] ?',
+                    'Tu nettoieras la salle de [bain|bains] ?',
+                    'Est-ce que tu vas nettoyer la salle de [bain|bains] ?',
+                    'Tu vas faire la salle de [bain|bains] ?',
+                ]
+
+          - id: housework-13
+            type: speak
+            text: Εγώ μαγειρεύω και εσύ πλένεις τα πιάτα.
+            translation: 'Moi, je fais la cuisine et toi, tu fais la vaisselle.'
+
+# The unit's graded reading: only words the course has taught so far.
+reading:
+    title: Το καινούργιο μου διαμέρισμα
+    text: |
+        Γεια σου, Τομ!
+        Έχω καλά νέα: βρήκα διαμέρισμα! Το έψαχνα δύο μήνες, και τελικά το βρήκα σε μια αγγελία. Είναι στην Πλάκα, πολύ κοντά στην Ακρόπολη.
+        Είναι στον τρίτο όροφο. Το κτίριο είναι παλιό και δεν έχει ασανσέρ, αλλά το διαμέρισμα είναι ήσυχο και φωτεινό, και έχει ένα μικρό μπαλκόνι. Έχει εξήντα τετραγωνικά: ένα σαλόνι, δύο δωμάτια, μια κουζίνα και ένα μπάνιο.
+        Η ιδιοκτήτρια, η κυρία Παπαδοπούλου, είναι πολύ καλή. Μένει στο ισόγειο. Το ενοίκιο είναι πεντακόσια ευρώ τον μήνα, με τη θέρμανση.
+        Δεν είναι επιπλωμένο, γι' αυτό αγόρασα λίγα έπιπλα: ένα κρεβάτι, έναν καναπέ και μια ντουλάπα. Τον καναπέ τον έβαλα δίπλα στο παράθυρο, και από εκεί βλέπω την Ακρόπολη! Το ψυγείο και το πλυντήριο μου τα έδωσε η κυρία Παπαδοπούλου.
+        Μένω με την Ειρήνη, μια φίλη από τη δουλειά. Μοιραζόμαστε τις δουλειές του σπιτιού: εγώ μαγειρεύω και εκείνη πλένει τα πιάτα. Τα ψώνια τα κάνουμε μαζί, και κάθε Σάββατο καθαρίζουμε το σπίτι. Μόνο τα σκουπίδια είναι πρόβλημα: κανένας δεν θέλει να τα βγάλει!
+        Πότε θα έρθεις στην Αθήνα; Θα σου δείξω τη γειτονιά, και θα σε πάω στην ταβέρνα απέναντι. Τη θυμάσαι;
+        Θα σου στείλω φωτογραφίες αύριο. Και θα μου φέρεις λίγο τσάι από το Λονδίνο; Εδώ δεν το βρίσκω!
+        Τα λέμε,
+        Σάρα
+
+# The unit test: new sentences from the whole unit.
+test:
+    - id: new-home-test-01
+      type: choose
+      prompt: Δεν τη θυμάμαι.
+      choices: ['Je ne me souviens pas d’elle.', 'Je ne me souviens pas de lui.', 'Elle ne se souvient pas de moi.']
+      answer: 'Je ne me souviens pas d’elle.'
+
+    - id: new-home-test-02
+      type: choose
+      from: fr
+      prompt: 'Je te le donnerai.'
+      choices: [Θα σου το δώσω., Θα σε το δώσω., Θα το σου δώσω.]
+      answer: Θα σου το δώσω.
+
+    - id: new-home-test-03
+      type: gap
+      text: Πού είναι τα κλειδιά; Δεν ___ βρίσκω.
+      translation: 'Où sont les clés ? Je ne les trouve pas.'
+      choices: [τα, το, τις]
+      answers: [τα]
+
+    - id: new-home-test-04
+      type: gap
+      text: Ο καναπές είναι μπροστά ___ παράθυρο.
+      translation: 'Le canapé est devant la fenêtre.'
+      choices: [στο, από]
+      answers: [στο]
+
+    - id: new-home-test-05
+      type: listen
+      mode: pick
+      text: Το ενοίκιο είναι πεντακόσια ευρώ τον μήνα.
+      translation: 'Le loyer est de cinq cents euros par mois.'
+      choices:
+          [
+              Το ενοίκιο είναι πεντακόσια ευρώ τον μήνα.,
+              Το ενοίκιο είναι τετρακόσια ευρώ τον μήνα.,
+              Το ενοίκιο είναι πεντακόσια ευρώ την εβδομάδα.,
+          ]
+
+    - id: new-home-test-06
+      type: listen
+      mode: type
+      text: Ποιος θα βγάλει τα σκουπίδια;
+      translation: 'Qui va sortir les poubelles ?'
+
+    - id: new-home-test-07
+      type: translate
+      prompt: Μου το έφερε η ιδιοκτήτρια.
+      answers:
+          [
+              'La propriétaire me l’a apporté.',
+              'C’est la propriétaire qui me l’a apporté.',
+              'La propriétaire me l’a apportée.',
+              'C’est la propriétaire qui me l’a apportée.',
+          ]
+
+    - id: new-home-test-08
+      type: translate
+      from: fr
+      prompt: 'Nous habitons au troisième étage.'
+      answers: [Μένουμε στον τρίτο όροφο.]
+
+    - id: new-home-test-09
+      type: build
+      from: fr
+      prompt: 'J’ai mis les clés sur la table.'
+      answer: Έβαλα τα κλειδιά πάνω στο τραπέζι.
+      distractors: [βάζω, κάτω]
+
+    - id: new-home-test-10
+      type: translate
+      from: fr
+      prompt: 'Tu peux m’aider à faire le ménage ?'
+      answers: [Μπορείς να με βοηθήσεις με τις δουλειές του σπιτιού;, Με βοηθάς με τις δουλειές του σπιτιού;]
