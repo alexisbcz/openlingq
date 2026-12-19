@@ -1,0 +1,646 @@
+id: food
+title: Comida y bebida
+description: Decir qué te gusta comer y beber, pedir en una cafetería y aprender el acusativo.
+cefr: A1
+
+words:
+    # Lesson drinks
+    - { text: trinken, gloss: 'beber; tomar (una bebida); (wir, sie, Sie) beben' }
+    - { text: trinke, gloss: (ich) bebo, lemma: trinken }
+    - { text: trinkst, gloss: (du) bebes, lemma: trinken }
+    - { text: trinkt, gloss: '(er, sie, es) bebe; (ihr) bebéis', lemma: trinken }
+    - { text: Kaffee, gloss: 'der Kaffee: el café (la bebida)' }
+    - { text: Tee, gloss: 'der Tee: el té' }
+    - { text: Wasser, gloss: 'das Wasser: el agua' }
+    - { text: Milch, gloss: 'die Milch: la leche' }
+    - { text: Saft, gloss: 'der Saft: el zumo; el jugo' }
+    - { text: Bier, gloss: 'das Bier: la cerveza' }
+    - { text: Wein, gloss: 'der Wein: el vino' }
+    - { text: Zucker, gloss: 'der Zucker: el azúcar' }
+    - { text: gern, gloss: con gusto; (detrás de un verbo) gustar hacer algo, also: [gerne] }
+    - { text: mit, gloss: con }
+    - { text: ohne, gloss: sin }
+
+    # Lesson eat
+    - { text: essen, gloss: 'comer; (wir, sie, Sie) comen', case_sensitive: true }
+    - { text: Essen, gloss: 'das Essen: la comida', case_sensitive: true }
+    - { text: esse, gloss: (ich) como, lemma: essen }
+    - { text: isst, gloss: '(du) comes; (er, sie, es) come', lemma: essen }
+    - { text: Brot, gloss: 'das Brot: el pan' }
+    - { text: Käse, gloss: 'der Käse: el queso' }
+    - { text: Apfel, gloss: 'der Apfel: la manzana' }
+    - { text: Äpfel, gloss: manzanas, lemma: Apfel }
+    - { text: Fleisch, gloss: 'das Fleisch: la carne' }
+    - { text: Fisch, gloss: 'der Fisch: el pescado; el pez' }
+    - { text: Salat, gloss: 'der Salat: la ensalada; la lechuga' }
+    - { text: Kuchen, gloss: 'der Kuchen: el pastel; la tarta' }
+    - { text: Obst, gloss: 'das Obst: la fruta' }
+    - { text: Gemüse, gloss: 'das Gemüse: la verdura' }
+    - { text: was, gloss: qué }
+    - { text: oder, gloss: o }
+
+    # Lesson order
+    - { text: möchten, gloss: 'querer (cortés); (wir, sie, Sie) quisieran' }
+    - { text: möchte, gloss: '(ich, er, sie, es) quisiera; querría', lemma: möchten }
+    - { text: möchtest, gloss: (du) quisieras; querrías, lemma: möchten }
+    - { text: einen, gloss: un (palabras der en acusativo), lemma: ein }
+    - { text: den, gloss: el (palabras der en acusativo), lemma: der }
+    - { text: nehmen, gloss: 'tomar; coger; (wir, sie, Sie) toman' }
+    - { text: nehme, gloss: (ich) tomo; tomaré, lemma: nehmen }
+    - { text: nimmst, gloss: (du) tomas, lemma: nehmen }
+    - { text: nimmt, gloss: '(er, sie, es) toma', lemma: nehmen }
+    - { text: Glas, gloss: 'das Glas: el vaso; la copa; el vidrio' }
+    - { text: Tasse, gloss: 'die Tasse: la taza' }
+    - { text: Suppe, gloss: 'die Suppe: la sopa' }
+    - { text: Cola, gloss: 'die Cola: la cola (el refresco)' }
+
+    # Lesson none
+    - { text: kein, gloss: ningún; no (con palabras der y das) }
+    - { text: keine, gloss: ninguna; no (con palabras die y plurales), lemma: kein }
+    - { text: keinen, gloss: ningún; no (palabras der en acusativo), lemma: kein }
+    - { text: Hunger, gloss: 'der Hunger: el hambre (Hunger haben: tener hambre)' }
+    - { text: Durst, gloss: 'der Durst: la sed (Durst haben: tener sed)' }
+    - { text: mögen, gloss: 'gustar (ich mag Käse: me gusta el queso); (wir, sie, Sie) les gusta' }
+    - { text: mag, gloss: '(ich) me gusta; (er, sie, es) le gusta', lemma: mögen }
+    - { text: magst, gloss: (du) te gusta, lemma: mögen }
+    - { text: lecker, gloss: rico; sabroso }
+    - { text: Vegetarier, gloss: 'der Vegetarier: el vegetariano' }
+    - { text: Vegetarierin, gloss: 'die Vegetarierin: la vegetariana' }
+
+    # Lesson cafe
+    - { text: Café, gloss: 'das Café: la cafetería; el café (el local)' }
+    - { text: Kellner, gloss: 'der Kellner: el camarero' }
+    - { text: Kellnerin, gloss: 'die Kellnerin: la camarera' }
+    - { text: Speisekarte, gloss: 'die Speisekarte: la carta (del restaurante)' }
+    - { text: Rechnung, gloss: 'die Rechnung: la cuenta; la factura' }
+    - { text: zahlen, gloss: pagar }
+    - { text: ich hätte gern, gloss: quisiera (cortés) }
+    - { text: hätte, gloss: tendría, lemma: haben }
+    - { text: Entschuldigung, gloss: 'die Entschuldigung: perdón; disculpe' }
+    - { text: noch, gloss: todavía; otro más (en noch ein) }
+    - { text: etwas, gloss: algo; un poco }
+    - { text: zusammen, gloss: juntos }
+    - { text: getrennt, gloss: por separado }
+    - { text: Moment, gloss: 'der Moment: el momento' }
+    - { text: guten Appetit, gloss: buen provecho; que aproveche }
+    - { text: Appetit, gloss: 'der Appetit: el apetito' }
+    - { text: natürlich, gloss: claro; por supuesto; natural }
+    - { text: sofort, gloss: enseguida; ahora mismo }
+    - { text: wirklich, gloss: de verdad; realmente }
+
+lessons:
+    - id: drinks
+      title: ¿Café o té?
+      tip: >-
+          El alemán no tiene un «gustar» como el nuestro para decir que te gusta hacer algo: pone
+          gern detrás del verbo. Ich trinke gern Kaffee es «me gusta tomar café», palabra por
+          palabra «bebo con gusto café». Gerne es la misma palabra, y nicht gern dice que no te
+          gusta. Trinken es regular: ich trinke, du trinkst, er trinkt.
+      words: [trinken, trinke, trinkst, trinkt, Kaffee, Tee, Wasser, Milch, Saft, Bier, Wein, Zucker, gern, mit, ohne]
+      exercises:
+          - id: drinks-01
+            type: choose
+            prompt: Ich trinke Kaffee.
+            choices: [Bebo café., Bebo té., Me gusta el café.]
+            answer: Bebo café.
+
+          - id: drinks-02
+            type: match
+            pairs:
+                - [Kaffee, café]
+                - [Tee, té]
+                - [Wasser, agua]
+                - [Milch, leche]
+                - [Saft, zumo]
+
+          - id: drinks-03
+            type: gap
+            text: Ich trinke ___ Tee.
+            translation: Me gusta tomar té.
+            choices: [gern, gut]
+            answers: [gern]
+
+          - id: drinks-04
+            type: translate
+            from: de
+            prompt: Trinkst du gern Wein?
+            answers: ['¿[Te|A ti te] gusta [beber |tomar |el ]vino?']
+
+          - id: drinks-05
+            type: build
+            from: es
+            prompt: Tomo café con leche.
+            answer: Ich trinke Kaffee mit Milch.
+            distractors: [ohne, trinkst]
+
+          - id: drinks-06
+            type: listen
+            mode: pick
+            text: Sie trinkt Tee ohne Zucker.
+            translation: Ella toma té sin azúcar.
+            choices: [Sie trinkt Tee ohne Zucker., Sie trinkt Tee mit Zucker., Sie trinkt Kaffee ohne Zucker.]
+
+          - id: drinks-07
+            type: gap
+            text: Du ___ gern Saft.
+            translation: Te gusta tomar zumo.
+            answers: [trinkst]
+
+          - id: drinks-08
+            type: translate
+            from: es
+            prompt: Nos gusta beber cerveza.
+            answers: ['Wir trinken gern Bier.']
+
+          - id: drinks-09
+            type: choose
+            from: es
+            prompt: café sin azúcar
+            choices: [Kaffee ohne Zucker, Kaffee mit Zucker, Tee ohne Zucker]
+            answer: Kaffee ohne Zucker
+
+          - id: drinks-10
+            type: translate
+            from: de
+            prompt: Mein Vater trinkt gern Wein.
+            answers: ['A mi padre le gusta [beber |tomar |el ]vino.']
+
+          - id: drinks-11
+            type: speak
+            text: Ich trinke gern Tee mit Milch.
+            translation: Me gusta tomar té con leche.
+
+    - id: eat
+      title: ¿Qué te gusta comer?
+      tip: >-
+          Algunos verbos cambian de vocal con du y er: essen, du isst, er isst. Se pregunta con was,
+          «qué»: Was isst du gern? Oder ofrece una elección: Fisch oder Fleisch? Der Fisch es a la
+          vez el pez y el pescado. Y das Essen, «la comida», y essen, «comer», solo se distinguen
+          por la mayúscula.
+      words:
+          [essen, Essen, esse, isst, Brot, Käse, Apfel, Äpfel, Fleisch, Fisch, Salat, Kuchen, Obst, Gemüse, was, oder]
+      exercises:
+          - id: eat-01
+            type: choose
+            prompt: Was isst du gern?
+            choices: ['¿Qué te gusta comer?', '¿Qué te gusta beber?', '¿Te gusta comer?']
+            answer: ¿Qué te gusta comer?
+
+          - id: eat-02
+            type: match
+            pairs:
+                - [Brot, pan]
+                - [Käse, queso]
+                - [Apfel, manzana]
+                - [Fisch, pescado]
+                - [Kuchen, pastel]
+
+          - id: eat-03
+            type: gap
+            text: Er ___ gern Fisch.
+            translation: A él le gusta comer pescado.
+            choices: [isst, esse, essen]
+            answers: [isst]
+
+          - id: eat-04
+            type: translate
+            from: de
+            prompt: Ich esse Brot mit Käse.
+            answers: ['[Como|Yo como|Estoy comiendo] pan con queso.']
+
+          - id: eat-05
+            type: build
+            from: es
+            prompt: ¿Comes carne o pescado?
+            answer: Isst du Fleisch oder Fisch?
+            distractors: [esse, und]
+
+          - id: eat-06
+            type: listen
+            mode: type
+            text: Wir essen gern Obst und Gemüse.
+            translation: Nos gusta comer fruta y verdura.
+
+          - id: eat-07
+            type: translate
+            from: es
+            prompt: ¿Qué estás comiendo?
+            answers: ['Was isst du?']
+
+          - id: eat-08
+            type: choose
+            from: es
+            prompt: manzanas
+            choices: [Äpfel, Apfel, Kuchen]
+            answer: Äpfel
+
+          - id: eat-09
+            type: gap
+            text: Ich ___ gern Salat.
+            translation: Me gusta comer ensalada.
+            answers: [esse]
+
+          - id: eat-10
+            type: translate
+            from: es
+            prompt: El pastel está muy bueno.
+            answers: [Der Kuchen ist sehr gut.]
+
+          - id: eat-11
+            type: translate
+            from: de
+            prompt: Isst Anna Fleisch?
+            answers: ['¿[Come|Está comiendo] Anna carne?', '¿Anna [come|está comiendo] carne?']
+
+          - id: eat-12
+            type: speak
+            text: Ich esse gern Äpfel, aber ich esse nicht gern Fisch.
+            translation: Me gusta comer manzanas, pero no me gusta comer pescado.
+
+    - id: order
+      title: Un café, por favor
+      tip: >-
+          Lo que tienes, tomas o quieres, el complemento directo, va en acusativo. El español no
+          cambia el artículo, pero el alemán sí, y solo con las palabras der: der Kaffee pasa a den
+          Kaffee, y ein Kaffee a einen Kaffee. Die, das y los plurales no cambian: Ich möchte eine
+          Suppe und ein Wasser. Ojo, sin «de»: ein Glas Wasser, eine Tasse Tee. Nehmen cambia de
+          vocal: du nimmst, er nimmt.
+      words: [möchten, möchte, möchtest, einen, den, nehmen, nehme, nimmst, nimmt, Glas, Tasse, Suppe, Cola]
+      exercises:
+          - id: order-01
+            type: gap
+            text: Ich möchte ___ Kaffee.
+            translation: Quisiera un café.
+            choices: [einen, ein, eine]
+            answers: [einen]
+
+          - id: order-02
+            type: choose
+            prompt: Ich nehme den Fisch.
+            choices: [Tomaré el pescado., Tomaré la carne., Me gusta el pescado.]
+            answer: Tomaré el pescado.
+
+          - id: order-03
+            type: match
+            pairs:
+                - [das Glas, el vaso]
+                - [die Tasse, la taza]
+                - [die Suppe, la sopa]
+                - [möchten, querer (cortés)]
+                - [nehmen, tomar]
+
+          - id: order-04
+            type: translate
+            from: es
+            prompt: Quisiera un vaso de agua.
+            answers: [Ich möchte ein Glas Wasser.]
+
+          - id: order-05
+            type: build
+            from: es
+            prompt: ¿Quieres una taza de té?
+            answer: Möchtest du eine Tasse Tee?
+            distractors: [einen, möchte]
+
+          - id: order-06
+            type: gap
+            text: Er ___ den Salat.
+            translation: Él toma la ensalada.
+            choices: [nimmt, nehme, nimmst]
+            answers: [nimmt]
+
+          - id: order-07
+            type: listen
+            mode: pick
+            text: Ich nehme einen Tee und einen Kuchen.
+            translation: Tomaré un té y un pastel.
+            choices:
+                - Ich nehme einen Tee und einen Kuchen.
+                - Ich nehme einen Kaffee und einen Kuchen.
+                - Ich nehme einen Tee und eine Suppe.
+
+          - id: order-08
+            type: translate
+            from: de
+            prompt: Was möchten Sie?
+            answers:
+                [
+                    '¿Qué [desea|quiere|quisiera|va a tomar|desean|quieren|van a tomar][ usted| ustedes|]?',
+                    '¿Qué le pongo?',
+                ]
+
+          - id: order-09
+            type: gap
+            text: Ich möchte ___ Salat, bitte.
+            translation: Quisiera la ensalada, por favor.
+            answers: [den]
+
+          - id: order-10
+            type: translate
+            from: es
+            prompt: Ella quisiera una sopa.
+            answers: [Sie möchte eine Suppe.]
+
+          - id: order-11
+            type: choose
+            from: es
+            prompt: Tomaré el pastel.
+            choices: [Ich nehme den Kuchen., Ich nehme der Kuchen., Ich nehme das Kuchen.]
+            answer: Ich nehme den Kuchen.
+
+          - id: order-12
+            type: translate
+            from: es
+            prompt: ¿Qué vas a tomar?
+            answers: ['Was nimmst du?', 'Was möchtest du?']
+
+          - id: order-13
+            type: speak
+            text: Ich möchte einen Kaffee mit Milch, bitte.
+            translation: Quisiera un café con leche, por favor.
+
+    - id: none
+      title: Sin carne, gracias
+      tip: >-
+          Kein es la negación de ein, con las mismas terminaciones: kein Fleisch, keine Milch,
+          keinen Kaffee. Donde decimos «no como carne», el alemán dice «como ninguna carne»: Ich
+          esse kein Fleisch. Con lo demás va nicht: Der Kuchen ist nicht lecker. Como en español,
+          se «tiene» hambre y sed: Ich habe Hunger, Ich habe Durst; pero der Hunger es masculino,
+          así que keinen Hunger. Mögen es «gustar», pero con el sujeto al revés: Ich mag Käse, «me
+          gusta el queso».
+      words: [kein, keine, keinen, Hunger, Durst, mögen, mag, magst, lecker, Vegetarier, Vegetarierin]
+      exercises:
+          - id: none-01
+            type: choose
+            prompt: Ich habe Hunger.
+            choices: [Tengo hambre., Tengo sed., No tengo hambre.]
+            answer: Tengo hambre.
+
+          - id: none-02
+            type: gap
+            text: Ich habe ___ Hunger.
+            translation: No tengo hambre.
+            choices: [keinen, keine, kein]
+            answers: [keinen]
+
+          - id: none-03
+            type: gap
+            text: Wir haben ___ Milch.
+            translation: No tenemos leche.
+            choices: [keine, keinen, kein]
+            answers: [keine]
+
+          - id: none-04
+            type: translate
+            from: de
+            prompt: Ich esse kein Fleisch. Ich bin Vegetarierin.
+            answers: ['[No como|Yo no como] carne. [Soy|Yo soy] vegetariana.']
+
+          - id: none-05
+            type: match
+            pairs:
+                - [Hunger, hambre]
+                - [Durst, sed]
+                - [lecker, rico]
+                - [mögen, gustar]
+
+          - id: none-06
+            type: build
+            from: es
+            prompt: ¿Te gusta el pescado?
+            answer: Magst du Fisch?
+            distractors: [mag, keinen]
+
+          - id: none-07
+            type: listen
+            mode: type
+            text: Der Kuchen ist sehr lecker.
+            translation: El pastel está muy rico.
+
+          - id: none-08
+            type: translate
+            from: es
+            prompt: No me gusta el café.
+            answers: [Ich mag keinen Kaffee., Ich mag Kaffee nicht., 'Ich trinke nicht gern Kaffee.']
+
+          - id: none-09
+            type: gap
+            text: Hast du Durst? Nein, ich habe ___ Durst.
+            translation: ¿Tienes sed? No, no tengo sed.
+            answers: [keinen]
+
+          - id: none-10
+            type: choose
+            from: es
+            prompt: Él no es vegetariano.
+            choices: [Er ist kein Vegetarier., Er ist keine Vegetarier., Er ist keinen Vegetarier.]
+            answer: Er ist kein Vegetarier.
+
+          - id: none-11
+            type: translate
+            from: de
+            prompt: Magst du Käse?
+            answers: ['¿[Te|A ti te] gusta el queso?']
+
+          - id: none-12
+            type: speak
+            text: Ich habe Durst. Ich möchte ein Glas Wasser.
+            translation: Tengo sed. Quisiera un vaso de agua.
+
+    - id: cafe
+      title: En una cafetería
+      tip: >-
+          Ojo: das Café es la cafetería, y der Kaffee, la bebida. Se pide con Ich hätte gern… o Ich
+          möchte…, y bitte. El camarero te trata de Sie, y tú a él. Para pagar, di Die Rechnung,
+          bitte o Wir möchten zahlen; te preguntarán Zusammen oder getrennt?, si pagáis todo junto
+          o cada uno lo suyo, algo muy normal en Alemania.
+      words:
+          [
+              Café,
+              Kellner,
+              Kellnerin,
+              Speisekarte,
+              Rechnung,
+              zahlen,
+              ich hätte gern,
+              hätte,
+              Entschuldigung,
+              noch,
+              etwas,
+              zusammen,
+              getrennt,
+              Moment,
+              guten Appetit,
+              Appetit,
+              natürlich,
+              sofort,
+              wirklich,
+          ]
+      exercises:
+          - id: cafe-01
+            type: choose
+            prompt: Die Rechnung, bitte.
+            choices: ['La cuenta, por favor.', 'La carta, por favor.', 'Un café, por favor.']
+            answer: La cuenta, por favor.
+
+          - id: cafe-02
+            type: match
+            pairs:
+                - [Speisekarte, carta]
+                - [Rechnung, cuenta]
+                - [zusammen, juntos]
+                - [getrennt, por separado]
+                - [sofort, enseguida]
+
+          - id: cafe-03
+            type: translate
+            from: de
+            prompt: Entschuldigung, wir möchten zahlen.
+            answers: ['[Perdón|Perdone|Disculpe], [quisiéramos|queremos|querríamos] pagar.']
+
+          - id: cafe-04
+            type: gap
+            text: Ich hätte ___ einen Tee.
+            translation: Quisiera un té.
+            choices: [gern, gut]
+            answers: [gern]
+
+          - id: cafe-05
+            type: build
+            from: es
+            prompt: Otro café, por favor.
+            answer: Noch einen Kaffee, bitte.
+            distractors: [ein, kein]
+
+          - id: cafe-06
+            type: listen
+            mode: pick
+            text: Zusammen oder getrennt?
+            translation: ¿Juntos o por separado?
+            choices: ['Zusammen oder getrennt?', 'Die Speisekarte, bitte.', 'Einen Moment, bitte.']
+
+          - id: cafe-07
+            type: translate
+            from: es
+            prompt: La carta, por favor.
+            answers: ['Die Speisekarte, bitte.']
+
+          - id: cafe-08
+            type: gap
+            text: Guten ___!
+            translation: ¡Buen provecho!
+            answers: [Appetit]
+
+          - id: cafe-09
+            type: translate
+            from: es
+            prompt: Quisiera una sopa, por favor.
+            answers: ['[Ich hätte gern|Ich hätte gerne|Ich möchte|Ich nehme] eine Suppe, bitte.', 'Eine Suppe, bitte.']
+
+          - id: cafe-10
+            type: choose
+            from: es
+            prompt: Un momento, por favor.
+            choices: ['Einen Moment, bitte.', 'Ein Moment, bitte.', 'Einen Moment, danke.']
+            answer: Einen Moment, bitte.
+
+          - id: cafe-11
+            type: translate
+            from: de
+            prompt: Natürlich, sofort.
+            answers: ['[Claro|Por supuesto|Desde luego|Naturalmente], [enseguida|en seguida|ahora mismo].']
+
+          - id: cafe-12
+            type: translate
+            from: es
+            prompt: ¿Desea usted también algo de comer?
+            answers: ['Möchten Sie auch etwas essen?', 'Möchten Sie etwas essen?']
+
+          - id: cafe-13
+            type: speak
+            text: Entschuldigung, die Rechnung, bitte.
+            translation: Perdone, la cuenta, por favor.
+
+reading:
+    title: Kaffee und Kuchen
+    text: |
+        Kellner: Guten Tag! Was möchten Sie trinken?
+        Sophie: Ich hätte gern einen Kaffee mit Milch, bitte.
+        Jonas: Und ich nehme einen Tee ohne Zucker.
+        Kellner: Möchten Sie auch etwas essen?
+        Sophie: Ja. Haben Sie Kuchen?
+        Kellner: Natürlich. Der Kuchen hier ist sehr lecker.
+        Sophie: Gut, ich nehme den Kuchen.
+        Jonas: Ich habe keinen Hunger, aber ich habe Durst. Ein Glas Wasser, bitte.
+        Kellner: Sofort. … Bitte, ein Kaffee, ein Tee, ein Wasser und ein Kuchen. Guten Appetit!
+        Sophie: Danke! Der Kuchen ist wirklich lecker.
+        Jonas: Entschuldigung, wir möchten zahlen.
+        Kellner: Zusammen oder getrennt?
+        Sophie: Zusammen, bitte.
+        Kellner: Einen Moment, bitte. … Danke und auf Wiedersehen!
+
+test:
+    - id: food-test-01
+      type: gap
+      text: Ich nehme ___ Salat.
+      translation: Tomaré una ensalada.
+      choices: [einen, ein, eine]
+      answers: [einen]
+
+    - id: food-test-02
+      type: translate
+      from: es
+      prompt: No como pescado.
+      answers: [Ich esse keinen Fisch., Ich esse Fisch nicht.]
+
+    - id: food-test-03
+      type: choose
+      prompt: Was trinkst du gern?
+      choices: ['¿Qué te gusta beber?', '¿Qué te gusta comer?', '¿Qué vas a tomar?']
+      answer: ¿Qué te gusta beber?
+
+    - id: food-test-04
+      type: gap
+      text: Mein Bruder ___ gern Kuchen.
+      translation: A mi hermano le gusta comer pastel.
+      choices: [isst, esse, essen]
+      answers: [isst]
+
+    - id: food-test-05
+      type: build
+      from: es
+      prompt: Quisiéramos la cuenta, por favor.
+      answer: Wir möchten die Rechnung, bitte.
+      distractors: [möchte, den]
+
+    - id: food-test-06
+      type: translate
+      from: de
+      prompt: Ich habe keinen Durst.
+      answers: ['[No tengo|Yo no tengo] sed.']
+
+    - id: food-test-07
+      type: listen
+      mode: type
+      text: Ich hätte gern ein Glas Wein.
+      translation: Quisiera una copa de vino.
+
+    - id: food-test-08
+      type: gap
+      text: Wir haben ___ Brot.
+      translation: No tenemos pan.
+      choices: [kein, keine, keinen]
+      answers: [kein]
+
+    - id: food-test-09
+      type: translate
+      from: es
+      prompt: ¿A usted le gusta el té?
+      answers: ['Mögen Sie Tee?', 'Trinken Sie gern Tee?']
+
+    - id: food-test-10
+      type: choose
+      from: es
+      prompt: Tomaré la sopa.
+      choices: [Ich nehme die Suppe., Ich nehme den Suppe., Ich nehme der Suppe.]
+      answer: Ich nehme die Suppe.
