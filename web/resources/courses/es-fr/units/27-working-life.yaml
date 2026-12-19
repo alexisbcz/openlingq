@@ -1,0 +1,945 @@
+id: working-life
+title: La vie professionnelle
+description: 'Parler de salaire, de contrats et de télétravail, concilier travail et famille, et dire ce que les gens voulaient, demandaient et ressentaient au passé avec le subjonctif imparfait.'
+cefr: B2
+
+words:
+    # Lesson conditions
+    - { text: ofrecido, gloss: proposé ; offert, lemma: ofrecer }
+    - { text: indefinido, gloss: à durée indéterminée ; indéfini }
+    - { text: contrato indefinido, gloss: CDI ; contrat à durée indéterminée }
+    - { text: extra, gloss: supplémentaire ; en plus }
+    - { text: horas extra, gloss: heures supplémentaires }
+    - { text: temporal, gloss: temporaire ; à durée déterminée }
+    - { text: contrato temporal, gloss: CDD ; contrat à durée déterminée }
+    - { text: cobrar, gloss: être payé ; toucher (un salaire) ; faire payer }
+    - { text: cobro, gloss: je touche ; je suis payé, lemma: cobrar }
+    - { text: cobras, gloss: tu touches ; tu es payé, lemma: cobrar }
+    - { text: cobra, gloss: il touche ; vous touchez (usted) ; il fait payer, lemma: cobrar }
+    - { text: huelga, gloss: 'grève (hacer huelga : faire grève)' }
+    - { text: trabajadores, gloss: travailleurs ; salariés, lemma: trabajador }
+    - { text: hicieron, gloss: ils ont fait, lemma: hacer }
+    - { text: salario, gloss: salaire }
+    - { text: sindicatos, gloss: syndicats, lemma: sindicato }
+    - { text: convocado, gloss: 'appelé à ; convoqué (une grève, une réunion)', lemma: convocar }
+    - { text: gana, gloss: il gagne ; vous gagnez (usted), lemma: ganar }
+
+    # Lesson wanted-that
+    - { text: estudiara, gloss: que j’étudie ; qu’il étudie (que estudiara), lemma: estudiar }
+    - { text: termináramos, gloss: que nous finissions (que termináramos), lemma: terminar }
+    - { text: informe, gloss: rapport }
+    - { text: necesitaba, gloss: j’avais besoin ; il avait besoin, lemma: necesitar }
+    - { text: ayudaras, gloss: que tu m’aides (que me ayudaras), lemma: ayudar }
+    - { text: trabajáramos, gloss: que nous travaillions (que trabajáramos), lemma: trabajar }
+    - { text: preocuparas, gloss: que tu t’inquiètes (que te preocuparas), lemma: preocuparse }
+    - { text: preocuparme, gloss: m’inquiéter, lemma: preocuparse }
+    - { text: negué, gloss: j’ai refusé (me negué), lemma: negarse }
+    - { text: fuéramos, gloss: que nous soyons ; que nous allions (que fuéramos), lemma: ser }
+    - { text: enviara, gloss: que j’envoie ; qu’il envoie (que enviara), lemma: enviar }
+    - { text: mandara, gloss: que j’envoie ; qu’il envoie (que mandara), lemma: mandar }
+    - { text: supieran, gloss: qu’ils sachent (que supieran), lemma: saber }
+
+    # Lesson felt-that
+    - { text: me alegré, gloss: j’ai été content ; je me suis réjoui (me alegré de que) }
+    - { text: alegré, gloss: je me suis réjoui (me alegré), lemma: alegrarse }
+    - { text: alegró, gloss: 'ça a fait plaisir (me alegró que : j’ai été content que)', lemma: alegrar }
+    - { text: me molestó, gloss: ça m’a dérangé ; ça m’a agacé }
+    - { text: molestó, gloss: ça a dérangé ; ça a agacé, lemma: molestar }
+    - { text: me sorprendió, gloss: ça m’a surpris ; j’ai été surpris }
+    - { text: sorprendió, gloss: ça a surpris, lemma: sorprender }
+    - { text: me extrañó, gloss: ça m’a semblé bizarre ; ça m’a étonné }
+    - { text: extrañó, gloss: ça a semblé bizarre (me extrañó) ; il a regretté (en Amérique latine), lemma: extrañar }
+    - { text: culpable, gloss: coupable ; responsable }
+    - { text: dijeras, gloss: que tu dises (que dijeras), lemma: decir }
+    - { text: dijera, gloss: que je dise ; qu’il dise (que dijera), lemma: decir }
+    - { text: cerrara, gloss: qu’il ferme (que cerrara), lemma: cerrar }
+    - { text: pudieras, gloss: que tu puisses (que pudieras), lemma: poder }
+    - { text: contestara, gloss: que je réponde ; qu’il réponde (que contestara), lemma: contestar }
+    - { text: encontraras, gloss: que tu trouves (que encontraras), lemma: encontrar }
+    - { text: llegaran, gloss: qu’ils arrivent (que llegaran), lemma: llegar }
+    - { text: vinieras, gloss: que tu viennes (que vinieras), lemma: venir }
+    - { text: ofrecieran, gloss: qu’ils proposent (que ofrecieran), lemma: ofrecer }
+
+    # Lesson from-home
+    - { text: teletrabajo, gloss: télétravail ; je télétravaille, lemma: teletrabajar }
+    - { text: videollamada, gloss: visioconférence ; appel vidéo ; visio }
+    - { text: pantalla, gloss: écran }
+    - { text: desconectar, gloss: décrocher ; déconnecter }
+    - { text: conexión, gloss: connexion }
+    - { text: creía, gloss: je croyais ; je pensais ; il croyait, lemma: creer }
+    - { text: creí, gloss: j’ai cru ; j’ai pensé, lemma: creer }
+    - { text: pensaba, gloss: je pensais, lemma: pensar }
+    - { text: pensé, gloss: j’ai pensé, lemma: pensar }
+    - { text: vendrías, gloss: tu viendrais, lemma: venir }
+    - { text: estuviéramos, gloss: que nous soyons (que estuviéramos), lemma: estar }
+    - { text: estuvieran, gloss: qu’ils soient (que estuvieran), lemma: estar }
+    - {
+          text: echo de menos,
+          gloss: '…me manque (echo de menos a mis amigos : mes amis me manquent)',
+          lemma: echar de menos,
+      }
+    - { text: charlar, gloss: bavarder ; discuter }
+    - { text: pierdo, gloss: je perds ; je rate (un train), lemma: perder }
+    - { text: enciende, gloss: 'allume ! ; il allume', lemma: encender }
+    - { text: encienda, gloss: 'allumez ! (usted)', lemma: encender }
+    - { text: activa, gloss: 'active ! ; actif', lemma: activar }
+    - { text: active, gloss: 'activez ! (usted)', lemma: activar }
+    - { text: cámara, gloss: caméra ; appareil photo }
+    - { text: cafés, gloss: cafés, lemma: café }
+
+    # Lesson balance
+    - { text: trabajador, gloss: travailleur ; salarié ; travailleur (bosseur) }
+    - { text: sindicato, gloss: syndicat }
+    - { text: convocar, gloss: convoquer ; appeler à (une grève) }
+    - { text: trabajara, gloss: que je travaille ; qu’il travaille (que trabajara), lemma: trabajar }
+    - { text: negarse, gloss: refuser }
+    - { text: alegrar, gloss: faire plaisir ; réjouir }
+    - { text: extrañar, gloss: regretter l’absence de (en Amérique latine) ; étonner }
+    - { text: extraño, gloss: 'tu me manques : te extraño (en Amérique latine) ; étrange', lemma: extrañar }
+    - { text: culpa, gloss: 'faute (tener la culpa : être responsable)' }
+    - { text: dijeran, gloss: qu’ils disent (que dijeran), lemma: decir }
+    - { text: digan, gloss: qu’ils disent (que digan), lemma: decir }
+    - { text: encontrara, gloss: que je trouve ; qu’elle trouve (que encontrara), lemma: encontrar }
+    - { text: teletrabajar, gloss: télétravailler }
+    - { text: encender, gloss: allumer }
+    - { text: activar, gloss: activer }
+    - { text: conciliar, gloss: concilier (vie professionnelle et vie familiale) }
+    - { text: guardería, gloss: crèche }
+    - { text: reducida, gloss: 'réduite (jornada reducida : temps partiel)', lemma: reducido }
+    - { text: reducido, gloss: réduit }
+    - { text: jornada reducida, gloss: temps partiel ; horaires réduits }
+    - { text: permiso, gloss: congé ; permission }
+    - { text: permiso de paternidad, gloss: congé de paternité }
+    - { text: paternidad, gloss: paternité }
+    - { text: flexible, gloss: flexible }
+    - { text: horario flexible, gloss: horaires flexibles ; horaires à la carte }
+    - { text: siente, gloss: il se sent ; elle se sent ; il ressent, lemma: sentir }
+    - { text: envían, gloss: 'ils envoient (no se envían : on n’envoie pas)', lemma: enviar }
+    - { text: correos, gloss: mails ; e-mails ; courrier, lemma: correo }
+    - { text: traemos, gloss: nous apportons ; nous ramenons, lemma: traer }
+    - { text: siendo, gloss: 'étant (sigue siendo : il reste ; c’est toujours)', lemma: ser }
+    - { text: tuviéramos, gloss: que nous ayons (que tuviéramos), lemma: tener }
+    - { text: marido, gloss: mari }
+    - { text: respetara, gloss: que je respecte ; qu’elle respecte (que respetara), lemma: respetar }
+    - { text: respetar, gloss: respecter }
+    - { text: entendiera, gloss: que je comprenne ; qu’elle comprenne (que entendiera), lemma: entender }
+    - { text: queríamos, gloss: nous voulions, lemma: querer }
+    - { text: fijo, gloss: 'fixe (contrato fijo : CDI)' }
+    - { text: llamarte, gloss: t’appeler, lemma: llamar }
+    - { text: colegas, gloss: collègues, lemma: colega }
+    - { text: colega, gloss: collègue }
+    - { text: subiera, gloss: qu’il augmente (que subiera), lemma: subir }
+    - { text: mandaron, gloss: ils ont envoyé, lemma: mandar }
+    - { text: de un día para otro, gloss: du jour au lendemain }
+    - { text: otras, gloss: autres, lemma: otro }
+    - { text: decidido, gloss: décidé, lemma: decidir }
+    - { text: hablado, gloss: parlé, lemma: hablar }
+    - { text: laboral, gloss: 'professionnel ; du travail (vida laboral : vie professionnelle)' }
+    - { text: programador, gloss: programmeur ; développeur }
+    - { text: distraía, gloss: il se laissait distraire (se distraía), lemma: distraerse }
+    - { text: distraerse, gloss: se laisser distraire ; se distraire }
+    - { text: salía, gloss: il sortait ; ça sortait, lemma: salir }
+    - { text: igual, gloss: pareil ; égal }
+    - { text: caos, gloss: chaos }
+    - { text: intenté, gloss: j’ai essayé, lemma: intentar }
+    - { text: molestaba, gloss: ça dérangeait ; ça agaçait, lemma: molestar }
+    - { text: escribieran, gloss: qu’ils écrivent (que escribieran), lemma: escribir }
+    - { text: bañando, gloss: en train de donner le bain à, lemma: bañar }
+    - { text: bañar, gloss: baigner ; donner le bain }
+    - { text: llena, gloss: pleine, lemma: lleno }
+    - { text: lleno, gloss: plein }
+    - { text: diseñadora, gloss: designer ; graphiste (une femme), lemma: diseñador }
+    - { text: diseñador, gloss: designer ; graphiste }
+    - { text: tantas, gloss: tant de ; autant de, lemma: tanto }
+    - { text: encuesta, gloss: enquête ; sondage }
+    - { text: reciente, gloss: récent }
+    - { text: la mayoría, gloss: la plupart ; la majorité }
+    - { text: mayoría, gloss: majorité }
+    - { text: modelo, gloss: modèle }
+    - { text: mixto, gloss: mixte ; hybride }
+    - { text: permiten, gloss: ils permettent, lemma: permitir }
+    - { text: espacio, gloss: espace ; place }
+    - { text: expertos, gloss: experts, lemma: experto }
+    - { text: experto, gloss: expert }
+    - { text: recuerdan, gloss: ils rappellent ; ils se souviennent, lemma: recordar }
+    - { text: claras, gloss: claires, lemma: claro }
+    - { text: advierten, gloss: ils avertissent ; ils préviennent, lemma: advertir }
+    - { text: advertir, gloss: avertir ; prévenir }
+    - { text: riesgos, gloss: risques, lemma: riesgo }
+    - { text: riesgo, gloss: risque }
+    - { text: separar, gloss: séparer }
+    - { text: personal, gloss: personnel }
+
+lessons:
+    - id: conditions
+      title: Salaire et contrats
+      tip: >-
+          Sueldo et salario veulent dire « salaire », et cobrar « être payé » ou « toucher » : cobro a final
+          de mes. Un contrato indefinido (ou fijo) est un CDI et un contrato temporal un CDD. Hacer horas
+          extra, c’est faire des heures supplémentaires, et hacer huelga, faire grève. Attention : la jornada
+          est la journée de travail, et trabajar a media jornada, travailler à mi-temps.
+      words:
+          [
+              ofrecido,
+              indefinido,
+              contrato indefinido,
+              extra,
+              horas extra,
+              temporal,
+              contrato temporal,
+              cobrar,
+              cobro,
+              cobras,
+              cobra,
+              huelga,
+              trabajadores,
+              hicieron,
+              salario,
+              sindicatos,
+              convocado,
+              gana,
+          ]
+      exercises:
+          - id: conditions-01
+            type: choose
+            prompt: Me han ofrecido un contrato indefinido.
+            choices:
+                - On m’a proposé un CDI.
+                - On m’a proposé un CDD.
+                - Je leur ai proposé un contrat illimité.
+            answer: On m’a proposé un CDI.
+
+          - id: conditions-02
+            type: match
+            pairs:
+                - [sueldo, salaire]
+                - [horas extra, heures supplémentaires]
+                - [contrato temporal, CDD]
+                - [cobrar, être payé]
+                - [huelga, grève]
+
+          - id: conditions-03
+            type: gap
+            text: Cobro el ___ a final de mes.
+            translation: Je touche mon salaire à la fin du mois.
+            choices: [sueldo, horario, contrato]
+            answers: [sueldo]
+
+          - id: conditions-04
+            type: translate
+            from: es
+            prompt: 'Trabajo cuarenta horas a la semana, pero cobro poco.'
+            answers:
+                - 'Je travaille quarante heures par semaine, mais [je gagne peu|je touche peu|je ne gagne pas grand-chose|je ne gagne pas beaucoup|je suis mal payé|je suis mal payée|je suis peu payé|je suis peu payée].'
+
+          - id: conditions-05
+            type: build
+            from: fr
+            prompt: Les travailleurs ont fait grève.
+            answer: Los trabajadores hicieron huelga.
+            distractors: [hizo, trabajos]
+
+          - id: conditions-06
+            type: listen
+            mode: type
+            text: Tengo un contrato temporal de seis meses.
+            translation: J’ai un CDD de six mois.
+
+          - id: conditions-07
+            type: translate
+            from: fr
+            prompt: Mon salaire n’est pas très élevé.
+            answers: ['Mi [sueldo|salario] no es muy alto.']
+
+          - id: conditions-08
+            type: choose
+            from: fr
+            prompt: Je travaille à temps plein.
+            choices:
+                - Trabajo a tiempo completo.
+                - Trabajo a media jornada.
+                - Trabajo todo el tiempo.
+            answer: Trabajo a tiempo completo.
+
+          - id: conditions-09
+            type: translate
+            from: es
+            prompt: La empresa no paga las horas extra.
+            answers: ['L’entreprise ne [paie|paye] pas les heures [supplémentaires|sup].']
+
+          - id: conditions-10
+            type: gap
+            text: Los sindicatos han convocado una ___ para el lunes.
+            translation: Les syndicats ont appelé à la grève pour lundi.
+            answers: [huelga]
+
+          - id: conditions-11
+            type: translate
+            from: fr
+            prompt: 'Combien gagnes-tu par mois ?'
+            answers:
+                - '¿Cuánto [ganas|cobras|gana|cobra] al mes?'
+                - '¿Cuánto [ganas|cobras|gana|cobra] por mes?'
+
+          - id: conditions-12
+            type: translate
+            from: es
+            prompt: Tengo veintidós días de vacaciones al año.
+            answers:
+                - '[J’ai|J’ai droit à] vingt-deux jours de [congé|congés|vacances|congés payés] par an.'
+
+          - id: conditions-13
+            type: speak
+            text: En mi empresa hay un buen ambiente de trabajo.
+            translation: 'Dans mon entreprise, il y a une bonne ambiance de travail.'
+
+    - id: wanted-that
+      title: Mon chef voulait que je reste
+      tip: >-
+          Quand le verbe qui demande le subjonctif est au passé, le subjonctif passe lui aussi au passé :
+          quiere que me quede devient quería que me quedara. Le français écrit d’autrefois faisait de même
+          (« il voulait que je restasse ») ; le français d’aujourd’hui garde le présent, l’espagnol jamais. Le
+          subjonctif imparfait se forme sur la forme ellos du passé simple : quedaron donne quedara, pudieron
+          pudiera, supieron supiera, fueron fuera. La forme nosotros porte un accent : quedáramos, fuéramos.
+      words:
+          [
+              estudiara,
+              termináramos,
+              informe,
+              necesitaba,
+              ayudaras,
+              trabajáramos,
+              preocuparas,
+              preocuparme,
+              negué,
+              fuéramos,
+              enviara,
+              mandara,
+              supieran,
+          ]
+      exercises:
+          - id: wanted-that-01
+            type: choose
+            prompt: Mi jefe quería que me quedara hasta las ocho.
+            choices:
+                - Mon chef voulait que je reste jusqu’à huit heures.
+                - Mon chef voulait rester jusqu’à huit heures.
+                - Mon chef veut que je reste jusqu’à huit heures.
+            answer: Mon chef voulait que je reste jusqu’à huit heures.
+
+          - id: wanted-that-02
+            type: match
+            pairs:
+                - [quedara, que je reste]
+                - [pudiera, que je puisse]
+                - [tuviera, que j’aie]
+                - [fuera, que je sois]
+                - [supiera, que je sache]
+
+          - id: wanted-that-03
+            type: gap
+            text: Mis padres querían que ___ medicina.
+            translation: Mes parents voulaient que j’étudie la médecine.
+            choices: [estudiara, estudio, estudiaré]
+            answers: [estudiara]
+
+          - id: wanted-that-04
+            type: translate
+            from: es
+            prompt: Nos pidió que termináramos el informe antes del lunes.
+            answers:
+                - '[Il|Elle] nous a demandé de [finir|terminer] le rapport [avant|pour|d’ici] lundi.'
+
+          - id: wanted-that-05
+            type: build
+            from: fr
+            prompt: J’avais besoin que tu m’aides.
+            answer: Necesitaba que me ayudaras.
+            distractors: [ayudas, necesito]
+
+          - id: wanted-that-06
+            type: listen
+            mode: type
+            text: Preferiría que trabajáramos desde casa los viernes.
+            translation: Je préférerais que nous travaillions de chez nous le vendredi.
+
+          - id: wanted-that-07
+            type: translate
+            from: fr
+            prompt: L’entreprise voulait que nous travaillions le samedi.
+            answers: [La empresa quería que trabajáramos los sábados.]
+
+          - id: wanted-that-08
+            type: choose
+            from: fr
+            prompt: Je ne voulais pas que tu t’inquiètes.
+            choices:
+                - No quería que te preocuparas.
+                - No quiero que te preocupes.
+                - No quería preocuparme.
+            answer: No quería que te preocuparas.
+
+          - id: wanted-that-09
+            type: translate
+            from: es
+            prompt: 'Me dijeron que hiciera horas extra, pero me negué.'
+            answers:
+                - '[On m’a|Ils m’ont] [dit|demandé] de faire des heures [supplémentaires|sup], mais [j’ai refusé|je n’ai pas voulu|j’ai dit non].'
+
+          - id: wanted-that-10
+            type: gap
+            text: El director nos pidió que ___ puntuales.
+            translation: Le directeur nous a demandé d’être ponctuels.
+            answers: [fuéramos]
+
+          - id: wanted-that-11
+            type: translate
+            from: fr
+            prompt: Je lui ai demandé de m’envoyer le contrat.
+            answers: ['Le pedí que me [enviara|mandara] el contrato.']
+
+          - id: wanted-that-12
+            type: translate
+            from: es
+            prompt: Era importante que todos supieran la verdad.
+            answers:
+                - '[Il était|C’était] important que [tout le monde sache|tout le monde connaisse|tous sachent|tous connaissent] la vérité.'
+
+          - id: wanted-that-13
+            type: speak
+            text: Mi jefa quería que fuera a la reunión de Barcelona.
+            translation: Ma cheffe voulait que j’aille à la réunion de Barcelone.
+
+    - id: felt-that
+      title: J’étais content que tu appelles
+      tip: >-
+          Les sentiments sur ce qu’a fait quelqu’un d’autre prennent aussi le subjonctif imparfait au passé :
+          me alegra que vengas devient me alegré de que vinieras, « j’ai été content que tu viennes », et me
+          molesta que llegues tarde devient me molestó que llegaras tarde. Faux ami : molestar, c’est
+          « déranger » ou « agacer », rien de plus. Me dio pena que veut dire « ça m’a fait de la peine que »,
+          et me extrañó que « ça m’a semblé bizarre que ».
+      words:
+          [
+              me alegré,
+              alegré,
+              alegró,
+              me molestó,
+              molestó,
+              me sorprendió,
+              sorprendió,
+              me extrañó,
+              extrañó,
+              culpable,
+              dijeras,
+              dijera,
+              cerrara,
+              pudieras,
+              contestara,
+              encontraras,
+              llegaran,
+              vinieras,
+              ofrecieran,
+          ]
+      exercises:
+          - id: felt-that-01
+            type: choose
+            prompt: Me alegré de que me llamaras.
+            choices:
+                - J’ai été content que tu m’appelles.
+                - Je serai content que tu m’appelles.
+                - J’ai été content de t’appeler.
+            answer: J’ai été content que tu m’appelles.
+
+          - id: felt-that-02
+            type: match
+            pairs:
+                - [me alegré, j’ai été content]
+                - [me molestó, ça m’a dérangé]
+                - [me sorprendió, ça m’a surpris]
+                - [me extrañó, ça m’a semblé bizarre]
+                - [culpable, coupable]
+
+          - id: felt-that-03
+            type: gap
+            text: Me molestó que no me ___ nada.
+            translation: Ça m’a agacé que tu ne m’aies rien dit.
+            choices: [dijeras, dices, digas]
+            answers: [dijeras]
+
+          - id: felt-that-04
+            type: translate
+            from: es
+            prompt: Nos sorprendió que la empresa cerrara tan de repente.
+            answers:
+                - '[Nous avons été surpris|Nous avons été étonnés|Ça nous a surpris|Ça nous a étonnés|Cela nous a surpris|Cela nous a étonnés|On a été surpris|On a été étonnés] que l’entreprise [ferme|ait fermé] si [soudainement|brusquement|subitement].'
+
+          - id: felt-that-05
+            type: build
+            from: fr
+            prompt: C’est dommage que tu n’aies pas pu venir.
+            answer: Fue una pena que no pudieras venir.
+            distractors: [puedes, pudiera]
+
+          - id: felt-that-06
+            type: listen
+            mode: type
+            text: Me extrañó que nadie contestara al teléfono.
+            translation: Ça m’a semblé bizarre que personne ne réponde au téléphone.
+
+          - id: felt-that-07
+            type: translate
+            from: fr
+            prompt: J’ai été content que tu trouves du travail.
+            answers: ['[Me alegré de que|Me alegró que] encontraras [un |]trabajo.']
+
+          - id: felt-that-08
+            type: choose
+            from: fr
+            prompt: Ça l’a agacée qu’ils arrivent en retard.
+            choices:
+                - Le molestó que llegaran tarde.
+                - Le molestó que llegan tarde.
+                - Le molestó llegar tarde.
+            answer: Le molestó que llegaran tarde.
+
+          - id: felt-that-09
+            type: translate
+            from: es
+            prompt: Me dio pena que se fuera de la empresa.
+            answers:
+                - '[Ça m’a fait de la peine|Cela m’a fait de la peine|J’ai été triste|J’étais triste] qu’[il|elle] [quitte|ait quitté] l’entreprise.'
+
+          - id: felt-that-10
+            type: gap
+            text: Me encantó que ___ a mi fiesta.
+            translation: J’ai adoré que tu viennes à ma fête.
+            answers: [vinieras]
+
+          - id: felt-that-11
+            type: translate
+            from: fr
+            prompt: Ça m’a surpris qu’il ne dise rien.
+            answers: [Me sorprendió que no dijera nada.]
+
+          - id: felt-that-12
+            type: translate
+            from: es
+            prompt: No me gustó que me hablara así.
+            answers:
+                - '[Je n’ai pas aimé|Ça ne m’a pas plu|Cela ne m’a pas plu|Je n’ai pas apprécié] qu’[il|elle] me parle [comme ça|ainsi|de cette façon|de cette manière|sur ce ton].'
+
+          - id: felt-that-13
+            type: speak
+            text: Me alegré mucho de que me ofrecieran el trabajo.
+            translation: J’ai été très content qu’on me propose le poste.
+
+    - id: from-home
+      title: Le télétravail
+      tip: >-
+          Teletrabajar, c’est télétravailler, et el teletrabajo, le télétravail. No creer que et no pensar
+          que, au passé, prennent eux aussi le subjonctif imparfait, là où le français met le conditionnel :
+          no creía que fuera tan difícil, « je ne pensais pas que ce serait si difficile ». Echar de menos, en
+          Espagne, ou extrañar, dans une grande partie de l’Amérique latine, rendent « manquer », mais à
+          l’envers : celui qui regrette est le sujet. Echo de menos a mis compañeros, « mes collègues me
+          manquent ».
+      words:
+          [
+              teletrabajo,
+              videollamada,
+              pantalla,
+              desconectar,
+              conexión,
+              creía,
+              creí,
+              pensaba,
+              pensé,
+              vendrías,
+              estuviéramos,
+              estuvieran,
+              echo de menos,
+              charlar,
+              pierdo,
+              enciende,
+              encienda,
+              activa,
+              active,
+              cámara,
+              cafés,
+          ]
+      exercises:
+          - id: from-home-01
+            type: choose
+            prompt: Teletrabajo tres días a la semana.
+            choices:
+                - Je télétravaille trois jours par semaine.
+                - Je téléphone au travail trois jours par semaine.
+                - Je travaille au bureau trois jours par semaine.
+            answer: Je télétravaille trois jours par semaine.
+
+          - id: from-home-02
+            type: match
+            pairs:
+                - [teletrabajo, télétravail]
+                - [videollamada, visioconférence]
+                - [pantalla, écran]
+                - [desconectar, décrocher]
+                - [conexión, connexion]
+
+          - id: from-home-03
+            type: gap
+            text: No creía que el teletrabajo ___ tan cansado.
+            translation: Je ne pensais pas que le télétravail serait si fatigant.
+            choices: [fuera, es, será]
+            answers: [fuera]
+
+          - id: from-home-04
+            type: translate
+            from: es
+            prompt: Tenemos una reunión por videollamada a las diez.
+            answers:
+                - '[Nous avons|On a] [une réunion en visio|une réunion en visioconférence|une visio|une visioconférence|un appel vidéo] à dix heures.'
+
+          - id: from-home-05
+            type: build
+            from: fr
+            prompt: Il fallait que nous soyons tous au bureau.
+            answer: Era necesario que estuviéramos todos en la oficina.
+            distractors: [estamos, estuvieran]
+
+          - id: from-home-06
+            type: listen
+            mode: type
+            text: 'Cuando trabajo desde casa, me cuesta desconectar.'
+            translation: 'Quand je travaille de chez moi, j’ai du mal à décrocher.'
+
+          - id: from-home-07
+            type: translate
+            from: fr
+            prompt: Je ne pensais pas que tu viendrais.
+            answers:
+                - '[No creía|No pensaba|No creí|No pensé] que [vinieras|vendrías|fueras a venir].'
+
+          - id: from-home-08
+            type: choose
+            from: fr
+            prompt: Ça me manque de discuter avec mes collègues.
+            choices:
+                - Echo de menos charlar con mis compañeros.
+                - Pierdo charlar con mis compañeros.
+                - Echo de más charlar con mis compañeros.
+            answer: Echo de menos charlar con mis compañeros.
+
+          - id: from-home-09
+            type: translate
+            from: es
+            prompt: Ahorro dos horas de transporte al día.
+            answers:
+                - '[J’économise|Je gagne] deux heures de [transport|transports|trajet|trajets] par jour.'
+
+          - id: from-home-10
+            type: gap
+            text: Mi jefe no quería que ___ desde casa.
+            translation: Mon chef ne voulait pas que nous travaillions de chez nous.
+            answers: [trabajáramos]
+
+          - id: from-home-11
+            type: translate
+            from: fr
+            prompt: 'Allume ta caméra, s’il te plaît.'
+            answers:
+                - '[Enciende|Pon|Activa] la cámara, por favor.'
+                - '[Encienda|Ponga|Active] la cámara, por favor.'
+
+          - id: from-home-12
+            type: translate
+            from: es
+            prompt: La conexión es muy mala y no te oigo bien.
+            answers:
+                - 'La connexion est [très|vraiment] mauvaise et [je ne t’entends pas bien|je t’entends mal|je ne vous entends pas bien|je vous entends mal].'
+
+          - id: from-home-13
+            type: speak
+            text: Lo único que echo de menos son los cafés con mis compañeros.
+            translation: 'La seule chose qui me manque, ce sont les cafés avec mes collègues.'
+
+    - id: balance
+      title: Travail et famille
+      tip: >-
+          Ojalá suivi du subjonctif imparfait souhaite une chose qui n’est pas, ou peu probable, comme « si
+          seulement » suivi de l’imparfait : ojalá tuviera más tiempo, « si seulement j’avais plus de temps ».
+          Avec le subjonctif présent, c’est un vrai espoir, comme « pourvu que » : ojalá llegue pronto,
+          « pourvu qu’il arrive bientôt ». Conciliar est le mot qu’on emploie en Espagne pour concilier vie
+          professionnelle et vie familiale, et la guardería est la crèche.
+      words:
+          [
+              trabajador,
+              sindicato,
+              convocar,
+              trabajara,
+              negarse,
+              alegrar,
+              extrañar,
+              extraño,
+              culpa,
+              dijeran,
+              digan,
+              encontrara,
+              teletrabajar,
+              encender,
+              activar,
+              conciliar,
+              guardería,
+              reducida,
+              reducido,
+              jornada reducida,
+              permiso,
+              permiso de paternidad,
+              paternidad,
+              flexible,
+              horario flexible,
+              siente,
+              envían,
+              correos,
+              traemos,
+              siendo,
+              tuviéramos,
+              marido,
+              respetara,
+              respetar,
+              entendiera,
+              queríamos,
+              fijo,
+              llamarte,
+              colegas,
+              colega,
+              subiera,
+              mandaron,
+              de un día para otro,
+              otras,
+              decidido,
+              hablado,
+              laboral,
+              programador,
+              distraía,
+              distraerse,
+              salía,
+              igual,
+              caos,
+              intenté,
+              molestaba,
+              escribieran,
+              bañando,
+              bañar,
+              llena,
+              lleno,
+              diseñadora,
+              diseñador,
+              tantas,
+              encuesta,
+              reciente,
+              la mayoría,
+              mayoría,
+              modelo,
+              mixto,
+              permiten,
+              espacio,
+              expertos,
+              experto,
+              recuerdan,
+              claras,
+              advierten,
+              advertir,
+              riesgos,
+              riesgo,
+              separar,
+              personal,
+          ]
+      exercises:
+          - id: balance-01
+            type: choose
+            prompt: Ojalá tuviera más tiempo para mis hijos.
+            choices:
+                - Si seulement j’avais plus de temps pour mes enfants.
+                - J’espère que j’aurai plus de temps pour mes enfants.
+                - J’avais plus de temps pour mes enfants.
+            answer: Si seulement j’avais plus de temps pour mes enfants.
+
+          - id: balance-02
+            type: match
+            pairs:
+                - [conciliar, concilier travail et famille]
+                - [guardería, crèche]
+                - [jornada reducida, temps partiel]
+                - [permiso de paternidad, congé de paternité]
+                - [horario flexible, horaires flexibles]
+
+          - id: balance-03
+            type: gap
+            text: Ojalá ___ vivir más cerca del trabajo.
+            translation: Si seulement je pouvais habiter plus près du travail.
+            choices: [pudiera, puedo, podré]
+            answers: [pudiera]
+
+          - id: balance-04
+            type: translate
+            from: es
+            prompt: 'Desde que nació mi hija, tengo jornada reducida.'
+            answers:
+                - '[Depuis que ma fille est née|Depuis la naissance de ma fille], [je travaille à temps partiel|je suis à temps partiel|j’ai des horaires réduits|je travaille à temps réduit].'
+
+          - id: balance-05
+            type: build
+            from: fr
+            prompt: Je me sens coupable quand je travaille tard.
+            answer: Me siento culpable cuando trabajo hasta tarde.
+            distractors: [siente, culpa]
+
+          - id: balance-06
+            type: listen
+            mode: type
+            text: En mi empresa no se envían correos después de las siete.
+            translation: 'Dans mon entreprise, on n’envoie pas de mails après dix-neuf heures.'
+
+          - id: balance-07
+            type: translate
+            from: fr
+            prompt: Si seulement je n’avais pas à travailler le dimanche.
+            answers: [Ojalá no tuviera que trabajar los domingos.]
+
+          - id: balance-08
+            type: choose
+            from: fr
+            prompt: Nous emmenons le bébé à la crèche à huit heures.
+            choices:
+                - Llevamos al bebé a la guardería a las ocho.
+                - Llevamos al bebé al colegio a las ocho.
+                - Traemos al bebé de la guardería a las ocho.
+            answer: Llevamos al bebé a la guardería a las ocho.
+
+          - id: balance-09
+            type: translate
+            from: es
+            prompt: Conciliar el trabajo y la familia sigue siendo difícil.
+            answers:
+                - 'Concilier [le travail et la famille|travail et famille|vie professionnelle et vie familiale] [reste|est toujours|demeure] [difficile|compliqué].'
+                - '[Il est|C’est] toujours [difficile|compliqué] de concilier [le travail et la famille|travail et famille|vie professionnelle et vie familiale].'
+
+          - id: balance-10
+            type: gap
+            text: Ojalá ___ más días de vacaciones.
+            translation: Si seulement nous avions plus de jours de vacances.
+            answers: [tuviéramos]
+
+          - id: balance-11
+            type: translate
+            from: fr
+            prompt: Mon mari emmène notre fils à l’école.
+            answers: ['Mi [marido|esposo] lleva a nuestro hijo [al colegio|a la escuela].']
+
+          - id: balance-12
+            type: translate
+            from: es
+            prompt: Le pedí a mi jefa que respetara mi horario.
+            answers:
+                - 'J’ai demandé à ma [cheffe|patronne|supérieure|responsable] de respecter [mes horaires|mon emploi du temps].'
+
+          - id: balance-13
+            type: speak
+            text: Ojalá pudiera trabajar desde casa algunos días.
+            translation: Si seulement je pouvais travailler de chez moi certains jours.
+
+reading:
+    title: '¿Volver a la oficina?'
+    text: |
+        Hace unos años, muchas empresas mandaron a sus trabajadores a casa de un día para otro. Hoy, algunas quieren que vuelvan a la oficina todos los días, mientras que otras han decidido que el teletrabajo ha llegado para quedarse. Hemos hablado con tres personas sobre cómo ha cambiado su vida laboral.
+        Javier, 41 años, programador: «Al principio, mi jefe no quería que trabajáramos desde casa. Decía que la gente se distraía y que era necesario que estuviéramos todos en la oficina para trabajar en equipo. Pero cuando vio que el trabajo salía igual o mejor, cambió de opinión. Ahora voy a la oficina dos días por semana y los otros tres teletrabajo. Ahorro casi dos horas de transporte al día, y eso se nota. Lo único que echo de menos son los cafés con mis compañeros».
+        Laura, 36 años, abogada: «Para mí, el teletrabajo fue al principio un caos. Tengo dos hijos pequeños y, durante meses, intenté trabajar con ellos en casa. Me molestaba muchísimo que mis compañeros me escribieran a las nueve de la noche, cuando estaba bañando a los niños. Al final hablé con mi jefa y le pedí que respetara mi horario. Me sorprendió que lo entendiera tan bien: ahora tengo jornada reducida, y en la empresa no se envían correos después de las siete. Conciliar sigue siendo difícil, pero ya no me siento culpable».
+        Mateo, 34 años, taxista: «Yo no puedo trabajar desde casa, claro. ¡Ojalá pudiera llevar a los clientes por videollamada! Pero el teletrabajo también ha cambiado mi trabajo. Antes, por las mañanas, la ciudad estaba llena de gente que iba a la oficina. Ahora hay menos tráfico los lunes y los viernes, y también menos clientes. Mi mujer es diseñadora y trabaja desde casa todos los días. Me alegré mucho de que encontrara un trabajo así, porque puede recoger a nuestra hija del colegio, pero a veces me preocupa que pase tantas horas sola delante de la pantalla».
+        Los expertos recuerdan que el teletrabajo tiene ventajas claras: menos tráfico, menos contaminación y más tiempo libre. Pero también advierten de sus riesgos: muchas personas trabajan más horas que antes y les cuesta separar la vida laboral de la personal. Según una encuesta reciente, la mayoría de los trabajadores preferiría un modelo mixto: unos días en casa y otros en la oficina. Sin embargo, no todos los trabajos lo permiten, y no todas las casas tienen espacio para trabajar con tranquilidad. Por lo tanto, el debate sigue abierto. ¿Y tú? ¿Dónde trabajas mejor?
+
+test:
+    - id: working-life-test-01
+      type: choose
+      prompt: Me sorprendió que lo entendiera tan bien.
+      choices:
+          - J’ai été surprise qu’elle le comprenne si bien.
+          - Je suis surprise qu’elle le comprenne si bien.
+          - Elle a été surprise que je le comprenne si bien.
+      answer: J’ai été surprise qu’elle le comprenne si bien.
+
+    - id: working-life-test-02
+      type: gap
+      text: Queríamos que nos ___ la verdad.
+      translation: Nous voulions qu’ils nous disent la vérité.
+      choices: [dijeran, dicen, digan]
+      answers: [dijeran]
+
+    - id: working-life-test-03
+      type: translate
+      from: fr
+      prompt: J’ai un CDI.
+      answers: ['Tengo un contrato [indefinido|fijo].']
+
+    - id: working-life-test-04
+      type: translate
+      from: es
+      prompt: Ojalá supiera hablar alemán.
+      answers:
+          - '[Si seulement je savais parler|Si seulement je parlais|Si seulement je pouvais parler|J’aimerais savoir parler|Je voudrais savoir parler] allemand.'
+
+    - id: working-life-test-05
+      type: build
+      from: fr
+      prompt: Mon chef voulait que je travaille samedi.
+      answer: Mi jefe quería que trabajara el sábado.
+      distractors: [trabajo, quiere]
+
+    - id: working-life-test-06
+      type: listen
+      mode: type
+      text: 'Hoy teletrabajo, así que tengo una videollamada a las once.'
+      translation: 'Aujourd’hui, je télétravaille, donc j’ai une visio à onze heures.'
+
+    - id: working-life-test-07
+      type: choose
+      from: fr
+      prompt: Ça m’a agacé que tu n’appelles pas.
+      choices:
+          - Me molestó que no llamaras.
+          - Me molesta que no llamas.
+          - Me molestó no llamarte.
+      answer: Me molestó que no llamaras.
+
+    - id: working-life-test-08
+      type: gap
+      text: Era necesario que todos ___ en la oficina.
+      translation: Il fallait que tout le monde soit au bureau.
+      answers: [estuvieran]
+
+    - id: working-life-test-09
+      type: translate
+      from: fr
+      prompt: Mes collègues me manquent.
+      answers:
+          - 'Echo de menos a mis [compañeros|colegas].'
+          - 'Extraño a mis [compañeros|colegas].'
+
+    - id: working-life-test-10
+      type: translate
+      from: es
+      prompt: Le pedí que me subiera el sueldo.
+      answers:
+          - 'Je lui ai demandé [de m’augmenter|une augmentation|d’augmenter mon salaire].'
+
+    - id: working-life-test-11
+      type: match
+      pairs:
+          - [huelga, grève]
+          - [sueldo, salaire]
+          - [guardería, crèche]
+          - [pantalla, écran]
+
+    - id: working-life-test-12
+      type: speak
+      text: Me alegré de que encontraras un trabajo cerca de casa.
+      translation: J’ai été content que tu trouves un travail près de chez toi.
