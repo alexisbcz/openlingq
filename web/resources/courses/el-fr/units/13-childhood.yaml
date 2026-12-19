@@ -1,0 +1,879 @@
+id: childhood
+title: 'Quand j’étais petit'
+description: 'Raconter son enfance et ses habitudes d’autrefois : l’imparfait grec, qui fonctionne presque comme l’imparfait français.'
+cefr: B1
+
+words:
+    # Lesson used-to
+    - { text: όταν, gloss: 'quand (pas dans une question) ; lorsque' }
+    - { text: έπαιζα, gloss: 'je jouais', lemma: παίζω }
+    - { text: έπαιζες, gloss: 'tu jouais', lemma: παίζω }
+    - { text: έπαιζε, gloss: 'il jouait ; elle jouait', lemma: παίζω }
+    - { text: παίζαμε, gloss: 'nous jouions ; on jouait', lemma: παίζω }
+    - { text: έπαιζαν, gloss: 'ils jouaient ; elles jouaient', lemma: παίζω }
+    - { text: έμενα, gloss: 'j’habitais ; je restais', lemma: μένω }
+    - { text: έμενες, gloss: 'tu habitais ; tu restais', lemma: μένω }
+    - { text: έμενε, gloss: 'il habitait ; elle restait', lemma: μένω }
+    - { text: μέναμε, gloss: 'nous habitions ; on habitait', lemma: μένω }
+    - { text: διάβαζα, gloss: 'je lisais', lemma: διαβάζω }
+    - { text: δούλευε, gloss: 'il travaillait ; elle travaillait', lemma: δουλεύω }
+    - { text: δούλευαν, gloss: 'ils travaillaient ; elles travaillaient', lemma: δουλεύω }
+    - { text: γυρίζαμε, gloss: 'nous rentrions ; on revenait', lemma: γυρίζω }
+    - { text: γειτονιά, gloss: 'quartier ; voisinage' }
+    - { text: γειτονιάς, gloss: 'du quartier', lemma: γειτονιά }
+    - { text: αυλή, gloss: 'cour' }
+    - { text: δρόμο, gloss: 'rue ; route (après un verbe ou une préposition)', lemma: δρόμος }
+
+    # Lesson used-to-talk
+    - { text: μιλούσα, gloss: 'je parlais', lemma: μιλάω }
+    - { text: μιλούσε, gloss: 'il parlait ; elle parlait', lemma: μιλάω }
+    - { text: μιλούσαμε, gloss: 'nous parlions ; on parlait', lemma: μιλάω }
+    - { text: ξυπνούσα, gloss: 'je me réveillais', lemma: ξυπνάω }
+    - { text: ξυπνούσε, gloss: 'il se réveillait ; elle se réveillait', lemma: ξυπνάω }
+    - { text: αγαπούσε, gloss: 'il aimait ; elle aimait', lemma: αγαπάω }
+    - { text: μπορούσα, gloss: 'je pouvais', lemma: μπορώ }
+    - { text: μπορούσε, gloss: 'il pouvait ; elle pouvait', lemma: μπορώ }
+    - { text: κολυμπούσαμε, gloss: 'nous nagions ; on nageait', lemma: κολυμπάω }
+    - { text: κολυμπούσε, gloss: 'il nageait ; elle nageait', lemma: κολυμπάω }
+    - { text: κολυμπήσει, gloss: 'nager (il, elle ; une fois, après να ou θα)', lemma: κολυμπάω }
+    - { text: κοιμηθώ, gloss: 'dormir ; m’endormir (une fois, après να ou θα)', lemma: κοιμάμαι }
+    - { text: γελάω, gloss: 'je ris ; rire' }
+    - { text: γελούσαμε, gloss: 'nous riions ; on riait', lemma: γελάω }
+    - { text: γελούσε, gloss: 'il riait ; elle riait', lemma: γελάω }
+    - { text: τραγουδάω, gloss: 'je chante ; chanter' }
+    - { text: τραγουδούσε, gloss: 'il chantait ; elle chantait', lemma: τραγουδάω }
+    - { text: τραγουδούσαμε, gloss: 'nous chantions ; on chantait', lemma: τραγουδάω }
+    - { text: ώρες, gloss: 'heures ; des heures', lemma: ώρα }
+    - { text: τηλέφωνο, gloss: 'téléphone' }
+    - { text: γιατί, gloss: 'pourquoi ; parce que' }
+
+    # Lesson ate-watched
+    - { text: έτρωγα, gloss: 'je mangeais', lemma: τρώω }
+    - { text: έτρωγε, gloss: 'il mangeait ; elle mangeait', lemma: τρώω }
+    - { text: τρώγαμε, gloss: 'nous mangions ; on mangeait', lemma: τρώω }
+    - { text: έπινε, gloss: 'il buvait ; elle buvait', lemma: πίνω }
+    - { text: πίναμε, gloss: 'nous buvions ; on buvait', lemma: πίνω }
+    - { text: έβλεπα, gloss: 'je regardais ; je voyais', lemma: βλέπω }
+    - { text: βλέπαμε, gloss: 'nous regardions ; on regardait', lemma: βλέπω }
+    - { text: έλεγε, gloss: 'il disait ; elle racontait', lemma: λέω }
+    - { text: ήξερα, gloss: 'je savais ; je connaissais', lemma: ξέρω }
+    - { text: ήξερε, gloss: 'il savait ; elle savait', lemma: ξέρω }
+    - { text: ήθελε, gloss: 'il voulait ; elle voulait', lemma: θέλω }
+    - { text: θέλαμε, gloss: 'nous voulions ; on voulait', lemma: θέλω }
+    - { text: πηγαίνω, gloss: 'je vais (souvent, ou à chaque fois ; autre forme de πάω)' }
+    - { text: πήγαινα, gloss: 'j’allais', lemma: πηγαίνω }
+    - { text: πηγαίναμε, gloss: 'nous allions ; on allait', lemma: πηγαίνω }
+    - { text: πήγαινε, gloss: 'il allait ; elle allait ; va ! (à un ami)', lemma: πηγαίνω }
+    - { text: τηλεόραση, gloss: 'télévision ; télé' }
+    - { text: ιστορία, gloss: 'histoire' }
+    - { text: ιστορίες, gloss: 'histoires', lemma: ιστορία }
+    - { text: παραμύθι, gloss: 'conte' }
+    - { text: παραμύθια, gloss: 'contes', lemma: παραμύθι }
+    - { text: βράδια, gloss: 'soirs ; dans τα βράδια : le soir', lemma: βράδυ }
+    - { text: παλιά, gloss: 'vieux (avec les mots neutres au pluriel) ; autrefois', lemma: παλιός }
+
+    # Lesson while
+    - { text: ενώ, gloss: 'pendant que ; alors que' }
+    - { text: ξαφνικά, gloss: 'soudain ; tout à coup' }
+    - { text: χτυπάω, gloss: 'je sonne ; je frappe' }
+    - { text: χτύπησε, gloss: 'il a sonné ; il a frappé', lemma: χτυπάω }
+    - { text: πέφτω, gloss: 'je tombe' }
+    - { text: έπεσα, gloss: 'je suis tombé ; je suis tombée', lemma: πέφτω }
+    - { text: έπεσε, gloss: 'il est tombé ; elle est tombée', lemma: πέφτω }
+    - { text: αρχίζω, gloss: 'je commence' }
+    - { text: άρχισε, gloss: 'il a commencé ; elle a commencé', lemma: αρχίζω }
+    - { text: έβρεχε, gloss: 'il pleuvait', lemma: βρέχει }
+    - { text: μαγείρευα, gloss: 'je cuisinais ; je faisais la cuisine', lemma: μαγειρεύω }
+    - { text: μαγείρευε, gloss: 'il cuisinait ; elle faisait la cuisine', lemma: μαγειρεύω }
+    - { text: περπατάω, gloss: 'je marche ; marcher' }
+    - { text: περπατούσα, gloss: 'je marchais', lemma: περπατάω }
+    - { text: φορά, gloss: 'fois' }
+    - { text: μια φορά, gloss: 'une fois' }
+    - { text: κάποτε, gloss: 'autrefois ; il était une fois' }
+    - { text: γυρίσαμε, gloss: 'nous sommes rentrés ; on est revenus', lemma: γυρίζω }
+    - { text: όλος, gloss: 'tout ; tout entier' }
+    - { text: όλη, gloss: 'toute ; toute entière (avec les mots féminins)', lemma: όλος }
+
+    # Lesson school-days
+    - { text: μαθητής, gloss: 'élève (un garçon)' }
+    - { text: μαθήτρια, gloss: 'élève (une fille)' }
+    - { text: μάθημα, gloss: 'leçon ; cours ; matière' }
+    - { text: μαθήματα, gloss: 'leçons ; cours ; matières', lemma: μάθημα }
+    - { text: μαθηματικά, gloss: 'maths ; mathématiques' }
+    - { text: τάξη, gloss: 'classe' }
+    - { text: αγαπημένος, gloss: 'préféré ; cher' }
+    - { text: αγαπημένο, gloss: 'préféré (avec les mots neutres)', lemma: αγαπημένος }
+    - { text: αγαπημένη, gloss: 'préférée (avec les mots féminins)', lemma: αγαπημένος }
+    - { text: δημοτικό, gloss: 'école primaire' }
+    - { text: γυμνάσιο, gloss: 'collège (de 12 à 15 ans)' }
+    - { text: λύκειο, gloss: 'lycée (de 15 à 18 ans)' }
+    - { text: γράφω, gloss: 'j’écris ; écrire' }
+    - { text: έγραφα, gloss: 'j’écrivais', lemma: γράφω }
+    - { text: έγραφε, gloss: 'il écrivait ; elle écrivait', lemma: γράφω }
+    - { text: αυστηρός, gloss: 'sévère ; strict' }
+    - { text: αυστηρή, gloss: 'sévère ; stricte (avec les mots féminins)', lemma: αυστηρός }
+    - { text: άρεσε, gloss: 'plaisait ; dans μου άρεσε : j’aimais ; ça m’a plu (une chose)', lemma: αρέσω }
+    - { text: άρεσαν, gloss: 'plaisaient ; dans μου άρεσαν : j’aimais (plusieurs choses)', lemma: αρέσω }
+    - { text: πάλι, gloss: 'de nouveau ; encore' }
+    - { text: πια, gloss: 'plus (avec δεν : ne… plus) ; enfin' }
+
+lessons:
+    - id: used-to
+      title: 'Je jouais'
+      tip: >-
+          Bonne nouvelle : le grec a un imparfait, et il s’emploie presque comme le nôtre,
+          pour ce qui durait ou se répétait : όταν ήμουν μικρός, έπαιζα στον δρόμο, « quand
+          j’étais petit, je jouais dans la rue ». Il se forme sur le radical du présent avec
+          les terminaisons du passé -α, -ες, -ε, -αμε, -ατε, -αν, et l’accent remonte à la
+          troisième syllabe en partant de la fin : παίζω, έπαιζα ; διαβάζω, διάβαζα ; δουλεύω,
+          δούλευα. Un verbe court prend un ε- accentué, qu’il perd quand l’accent avance :
+          έμενα, mais μέναμε.
+      words:
+          [
+              όταν,
+              έπαιζα,
+              έπαιζες,
+              έπαιζε,
+              παίζαμε,
+              έπαιζαν,
+              έμενα,
+              έμενες,
+              έμενε,
+              μέναμε,
+              διάβαζα,
+              δούλευε,
+              δούλευαν,
+              γυρίζαμε,
+              γειτονιά,
+              γειτονιάς,
+              αυλή,
+              δρόμο,
+          ]
+      exercises:
+          - id: used-to-01
+            type: match
+            pairs:
+                - [έπαιζα, 'je jouais']
+                - [έμενα, 'j’habitais']
+                - [διάβαζα, 'je lisais']
+                - [όταν, 'quand']
+                - [γειτονιά, 'quartier']
+
+          - id: used-to-02
+            type: choose
+            prompt: 'Όταν ήμουν μικρός, έπαιζα στην αυλή.'
+            choices:
+                [
+                    'Quand j’étais petit, je jouais dans la cour.',
+                    'Quand j’étais petit, je lisais dans la cour.',
+                    'Quand j’étais petit, je travaillais dans la cour.',
+                ]
+            answer: 'Quand j’étais petit, je jouais dans la cour.'
+
+          - id: used-to-03
+            type: gap
+            text: 'Όταν ήμουν παιδί, ___ στο χωριό.'
+            translation: 'Quand j’étais enfant, j’habitais au village.'
+            choices: [έμενα, μένω, μείνω]
+            answers: [έμενα]
+
+          - id: used-to-04
+            type: gap
+            text: Ο παππούς μου ___ κάθε μέρα στον κήπο.
+            translation: 'Mon grand-père travaillait tous les jours dans le jardin.'
+            choices: [δούλευε, δουλεύει, δούλευαν]
+            answers: [δούλευε]
+
+          - id: used-to-05
+            type: translate
+            prompt: Παίζαμε ποδόσφαιρο στη γειτονιά.
+            answers:
+                [
+                    '[Nous jouions|On jouait] au [foot|football] dans le quartier.',
+                    'Dans le quartier, [nous jouions|on jouait] au [foot|football].',
+                ]
+
+          - id: used-to-06
+            type: translate
+            from: fr
+            prompt: 'Quand j’étais petite, je lisais beaucoup. (une femme parle)'
+            answers: ['Όταν ήμουν μικρή, διάβαζα πολύ.', Διάβαζα πολύ όταν ήμουν μικρή.]
+
+          - id: used-to-07
+            type: listen
+            mode: pick
+            text: Τα παιδιά έπαιζαν στην αυλή.
+            translation: 'Les enfants jouaient dans la cour.'
+            choices: [Τα παιδιά έπαιζαν στην αυλή., Τα παιδιά έπαιξαν στην αυλή., Τα παιδιά έπαιζαν στον δρόμο.]
+
+          - id: used-to-08
+            type: build
+            from: fr
+            prompt: 'Ma grand-mère habitait en Crète.'
+            answer: Η γιαγιά μου έμενε στην Κρήτη.
+            answers: [Η γιαγιά μου στην Κρήτη έμενε.]
+            distractors: [έμενα, μένει]
+
+          - id: used-to-09
+            type: listen
+            mode: type
+            text: Πού έμενες όταν ήσουν παιδί;
+            translation: 'Où habitais-tu quand tu étais enfant ?'
+
+          - id: used-to-10
+            type: translate
+            from: fr
+            prompt: 'Nous habitions près de la mer.'
+            answers: ['Μέναμε κοντά [στη|στην] θάλασσα.', 'Εμείς μέναμε κοντά [στη|στην] θάλασσα.']
+
+          - id: used-to-11
+            type: choose
+            from: fr
+            prompt: 'Je lisais.'
+            choices: [Διάβαζα., Διάβασα., Διαβάζω.]
+            answer: Διάβαζα.
+
+          - id: used-to-12
+            type: translate
+            prompt: Το μεσημέρι γυρίζαμε σπίτι.
+            answers:
+                [
+                    'À midi, [nous rentrions|on rentrait|nous revenions|on revenait] à la maison.',
+                    '[Nous rentrions|On rentrait|Nous revenions|On revenait] à la maison à midi.',
+                    'À midi, [nous rentrions|on rentrait] chez nous.',
+                    '[Nous rentrions|On rentrait] chez nous à midi.',
+                ]
+
+          - id: used-to-13
+            type: speak
+            text: 'Όταν ήμουν παιδί, έπαιζα κάθε μέρα στη γειτονιά.'
+            translation: 'Quand j’étais enfant, je jouais tous les jours dans le quartier.'
+
+    - id: used-to-talk
+      title: 'On parlait pendant des heures'
+      tip: >-
+          Les verbes accentués sur la fin, comme μιλάω et μπορώ, font leur imparfait en
+          -ούσα : μιλούσα, μιλούσες, μιλούσε, μιλούσαμε, μιλούσατε, μιλούσαν. L’accent reste
+          sur -ού-, donc jamais d’ε- au début : ξυπνούσα, αγαπούσα, μπορούσα. « Pendant des
+          heures » se dit sans préposition : μιλούσαμε ώρες. Γιατί veut dire à la fois
+          « pourquoi » et « parce que ».
+      words:
+          [
+              μιλούσα,
+              μιλούσε,
+              μιλούσαμε,
+              ξυπνούσα,
+              ξυπνούσε,
+              αγαπούσε,
+              μπορούσα,
+              μπορούσε,
+              κολυμπούσαμε,
+              κολυμπούσε,
+              κολυμπήσει,
+              κοιμηθώ,
+              γελάω,
+              γελούσαμε,
+              γελούσε,
+              τραγουδάω,
+              τραγουδούσε,
+              τραγουδούσαμε,
+              ώρες,
+              τηλέφωνο,
+              γιατί,
+          ]
+      exercises:
+          - id: used-to-talk-01
+            type: match
+            pairs:
+                - [μιλούσα, 'je parlais']
+                - [ξυπνούσα, 'je me réveillais']
+                - [μπορούσα, 'je pouvais']
+                - [γελάω, 'je ris']
+                - [τραγουδάω, 'je chante']
+
+          - id: used-to-talk-02
+            type: choose
+            prompt: Η γιαγιά μου τραγουδούσε στην κουζίνα.
+            choices:
+                [
+                    'Ma grand-mère chantait dans la cuisine.',
+                    'Ma grand-mère chante dans la cuisine.',
+                    'Ma grand-mère cuisinait dans la cuisine.',
+                ]
+            answer: 'Ma grand-mère chantait dans la cuisine.'
+
+          - id: used-to-talk-03
+            type: gap
+            text: Κάθε καλοκαίρι ___ στη θάλασσα.
+            translation: 'Chaque été, nous nagions dans la mer.'
+            choices: [κολυμπούσαμε, κολυμπήσαμε, κολυμπάω]
+            answers: [κολυμπούσαμε]
+
+          - id: used-to-talk-04
+            type: gap
+            text: Μιλούσαμε ώρες στο ___.
+            translation: 'Nous parlions des heures au téléphone.'
+            choices: [τηλέφωνο, τραπέζι]
+            answers: [τηλέφωνο]
+
+          - id: used-to-talk-05
+            type: translate
+            prompt: Ο Νίκος ξυπνούσε πάντα νωρίς.
+            answers: ['Nikos se réveillait toujours tôt.', 'Nikos se levait toujours tôt.']
+
+          - id: used-to-talk-06
+            type: translate
+            from: fr
+            prompt: 'Je n’arrivais pas à dormir.'
+            answers: [Δεν μπορούσα να κοιμηθώ.]
+
+          - id: used-to-talk-07
+            type: listen
+            mode: pick
+            text: Μιλούσαμε πολύ.
+            translation: 'Nous parlions beaucoup.'
+            choices: [Μιλούσαμε πολύ., Γελούσαμε πολύ., Μιλούσαμε λίγο.]
+
+          - id: used-to-talk-08
+            type: build
+            from: fr
+            prompt: 'Elle aimait la mer.'
+            answer: Αγαπούσε τη θάλασσα.
+            distractors: [αγαπάει, το]
+
+          - id: used-to-talk-09
+            type: listen
+            mode: type
+            text: Η μαμά μου μιλούσε πολύ καλά αγγλικά.
+            translation: 'Ma mère parlait très bien anglais.'
+
+          - id: used-to-talk-10
+            type: translate
+            from: fr
+            prompt: 'Mon grand-père savait très bien nager.'
+            answers: [Ο παππούς μου μπορούσε να κολυμπήσει πολύ καλά., Ο παππούς μου κολυμπούσε πολύ καλά.]
+
+          - id: used-to-talk-11
+            type: choose
+            from: fr
+            prompt: 'Nous parlions.'
+            choices: [Μιλούσαμε., Μιλήσαμε., Μιλάμε.]
+            answer: Μιλούσαμε.
+
+          - id: used-to-talk-12
+            type: translate
+            prompt: Γιατί γελούσε η Μαρία;
+            answers:
+                [
+                    'Pourquoi Maria riait-elle ?',
+                    'Pourquoi est-ce que Maria riait ?',
+                    'Pourquoi Maria riait ?',
+                    'Maria riait pourquoi ?',
+                    'Pourquoi Maria a-t-elle ri ?',
+                    'Pourquoi est-ce que Maria a ri ?',
+                    'Pourquoi Maria a ri ?',
+                ]
+
+          - id: used-to-talk-13
+            type: speak
+            text: Ο παππούς τραγουδούσε και εμείς γελούσαμε.
+            translation: 'Grand-père chantait et nous, nous riions.'
+
+    - id: ate-watched
+      title: 'On mangeait, on regardait, on savait'
+      tip: >-
+          Les verbes au passé simple irrégulier sont réguliers à l’imparfait, puisqu’il garde
+          le radical du présent : πίνω, έπινα ; βλέπω, έβλεπα ; ξέρω, ήξερα ; θέλω, ήθελα.
+          Τρώω et λέω ajoutent un γ : έτρωγα, έλεγα. Κάνω a la même forme aux deux passés :
+          έκανα veut dire « j’ai fait » et « je faisais ». Pour une habitude, le grec préfère
+          πηγαίνω, la forme longue de πάω : πήγαινα, « j’allais ».
+      words:
+          [
+              έτρωγα,
+              έτρωγε,
+              τρώγαμε,
+              έπινε,
+              πίναμε,
+              έβλεπα,
+              βλέπαμε,
+              έλεγε,
+              ήξερα,
+              ήξερε,
+              ήθελε,
+              θέλαμε,
+              πηγαίνω,
+              πήγαινα,
+              πηγαίναμε,
+              πήγαινε,
+              τηλεόραση,
+              ιστορία,
+              ιστορίες,
+              παραμύθι,
+              παραμύθια,
+              βράδια,
+              παλιά,
+          ]
+      exercises:
+          - id: ate-watched-01
+            type: match
+            pairs:
+                - [έτρωγα, 'je mangeais']
+                - [έβλεπα, 'je regardais']
+                - [ήξερα, 'je savais']
+                - [πήγαινα, 'j’allais']
+                - [παραμύθι, 'conte']
+
+          - id: ate-watched-02
+            type: choose
+            prompt: Η γιαγιά έλεγε παραμύθια.
+            choices:
+                ['Grand-mère racontait des contes.', 'Grand-mère a raconté un conte.', 'Grand-mère lit des contes.']
+            answer: 'Grand-mère racontait des contes.'
+
+          - id: ate-watched-03
+            type: gap
+            text: Το βράδυ ___ τηλεόραση.
+            translation: 'Le soir, nous regardions la télé.'
+            choices: [βλέπαμε, είδαμε, βλέπω]
+            answers: [βλέπαμε]
+
+          - id: ate-watched-04
+            type: gap
+            text: Κάθε Κυριακή ___ στο χωριό.
+            translation: 'Chaque dimanche, nous allions au village.'
+            choices: [πηγαίναμε, πήγαμε, πάμε]
+            answers: [πηγαίναμε]
+
+          - id: ate-watched-05
+            type: translate
+            prompt: Δεν ήξερα τι να κάνω.
+            answers: ['Je ne savais pas quoi faire.', 'Je ne savais pas que faire.', 'Je savais pas quoi faire.']
+
+          - id: ate-watched-06
+            type: translate
+            from: fr
+            prompt: 'Je mangeais du pain avec du miel tous les matins.'
+            answers:
+                [Κάθε πρωί έτρωγα ψωμί με μέλι., Έτρωγα ψωμί με μέλι κάθε πρωί., Το πρωί έτρωγα πάντα ψωμί με μέλι.]
+
+          - id: ate-watched-07
+            type: listen
+            mode: pick
+            text: Ο παππούς έπινε πάντα ένα ούζο.
+            translation: 'Grand-père buvait toujours un ouzo.'
+            choices: [Ο παππούς έπινε πάντα ένα ούζο., Ο παππούς ήπιε ένα ούζο., Ο παππούς πίνει πάντα ένα ούζο.]
+
+          - id: ate-watched-08
+            type: build
+            from: fr
+            prompt: 'Il racontait des histoires.'
+            answer: Έλεγε ιστορίες.
+            distractors: [λέω, ιστορία]
+
+          - id: ate-watched-09
+            type: listen
+            mode: type
+            text: Τι ήθελε η Μαρία;
+            translation: 'Que voulait Maria ?'
+
+          - id: ate-watched-10
+            type: translate
+            from: fr
+            prompt: 'Quand j’étais petit, j’allais à l’école à pied. (un homme parle)'
+            answers:
+                [
+                    'Όταν ήμουν μικρός, πήγαινα στο σχολείο με τα πόδια.',
+                    Πήγαινα στο σχολείο με τα πόδια όταν ήμουν μικρός.,
+                    'Όταν ήμουν μικρός, πήγαινα με τα πόδια στο σχολείο.',
+                ]
+
+          - id: ate-watched-11
+            type: choose
+            from: fr
+            prompt: 'Nous mangions.'
+            choices: [Τρώγαμε., Φάγαμε., Τρώμε.]
+            answer: Τρώγαμε.
+
+          - id: ate-watched-12
+            type: translate
+            prompt: Τα παλιά χρόνια δεν είχαμε τηλεόραση.
+            answers:
+                [
+                    'Autrefois, [nous n’avions|on n’avait|on avait] pas la [télé|télévision].',
+                    '[Nous n’avions|On n’avait|On avait] pas la [télé|télévision] autrefois.',
+                    'Dans le temps, [nous n’avions|on n’avait|on avait] pas la [télé|télévision].',
+                    'Autrefois, [nous n’avions|on n’avait|on avait] pas de [télé|télévision].',
+                    '[Nous n’avions|On n’avait|On avait] pas de [télé|télévision] autrefois.',
+                ]
+
+          - id: ate-watched-13
+            type: speak
+            text: Κάθε βράδυ η γιαγιά έλεγε μια ιστορία.
+            translation: 'Chaque soir, grand-mère racontait une histoire.'
+
+    - id: while
+      title: 'Pendant que je lisais'
+      tip: >-
+          Le grec choisit entre ses deux passés comme le français entre l’imparfait et le
+          passé composé. L’aoriste (έπαιξα, « j’ai joué ») dit une action terminée ;
+          l’imparfait (έπαιζα, « je jouais ») une action en cours ou répétée. Dans un récit,
+          l’imparfait plante le décor et l’aoriste fait avancer l’histoire : διάβαζα, όταν
+          χτύπησε το τηλέφωνο, « je lisais quand le téléphone a sonné ». Ενώ, « pendant que »,
+          va avec l’imparfait : ενώ μαγείρευα, ήρθε ο Νίκος.
+      words:
+          [
+              ενώ,
+              ξαφνικά,
+              χτυπάω,
+              χτύπησε,
+              πέφτω,
+              έπεσα,
+              έπεσε,
+              αρχίζω,
+              άρχισε,
+              έβρεχε,
+              μαγείρευα,
+              μαγείρευε,
+              περπατάω,
+              περπατούσα,
+              φορά,
+              μια φορά,
+              κάποτε,
+              γυρίσαμε,
+              όλος,
+              όλη,
+          ]
+      exercises:
+          - id: while-01
+            type: match
+            pairs:
+                - [ενώ, 'pendant que']
+                - [ξαφνικά, 'soudain']
+                - [μια φορά, 'une fois']
+                - [περπατάω, 'je marche']
+                - [πέφτω, 'je tombe']
+
+          - id: while-02
+            type: choose
+            prompt: 'Διάβαζα, όταν χτύπησε το τηλέφωνο.'
+            choices:
+                [
+                    'Je lisais quand le téléphone a sonné.',
+                    'Je lis quand le téléphone sonne.',
+                    'Je lisais pendant que le téléphone sonnait.',
+                ]
+            answer: 'Je lisais quand le téléphone a sonné.'
+
+          - id: while-03
+            type: gap
+            text: 'Ενώ ___, ήρθε ο Νίκος.'
+            translation: 'Pendant que je faisais la cuisine, Nikos est arrivé.'
+            choices: [μαγείρευα, μαγείρεψε, μαγειρεύω]
+            answers: [μαγείρευα]
+
+          - id: while-04
+            type: gap
+            text: 'Ενώ έβρεχε, τα παιδιά ___ στο σπίτι.'
+            translation: 'Pendant qu’il pleuvait, les enfants jouaient dans la maison.'
+            choices: [έπαιζαν, έπαιξαν]
+            answers: [έπαιζαν]
+
+          - id: while-05
+            type: translate
+            prompt: 'Ενώ περπατούσα στον δρόμο, έπεσα.'
+            answers:
+                [
+                    '[Pendant que|Alors que] je marchais dans la rue, je suis [tombé|tombée].',
+                    'Je suis [tombé|tombée] [pendant que|alors que] je marchais dans la rue.',
+                    'Je suis [tombé|tombée] en marchant dans la rue.',
+                ]
+
+          - id: while-06
+            type: translate
+            from: fr
+            prompt: 'Tout à coup, le téléphone a sonné.'
+            answers: [Ξαφνικά χτύπησε το τηλέφωνο., Ξαφνικά το τηλέφωνο χτύπησε., Το τηλέφωνο χτύπησε ξαφνικά.]
+
+          - id: while-07
+            type: listen
+            mode: pick
+            text: Έβρεχε όλο το πρωί.
+            translation: 'Il pleuvait toute la matinée.'
+            choices: [Έβρεχε όλο το πρωί., Βρέχει όλο το πρωί., Έβρεχε όλο το βράδυ.]
+
+          - id: while-08
+            type: build
+            from: fr
+            prompt: 'Une fois, je suis allé en Crète.'
+            answer: Μια φορά πήγα στην Κρήτη.
+            answers: [Πήγα μια φορά στην Κρήτη.]
+            distractors: [πήγαινα, κάποτε]
+
+          - id: while-09
+            type: listen
+            mode: type
+            text: Κάποτε έμενα σε ένα μικρό χωριό.
+            translation: 'Autrefois, j’habitais dans un petit village.'
+
+          - id: while-10
+            type: translate
+            from: fr
+            prompt: 'Je marchais quand il a commencé à pleuvoir.'
+            answers: ['Περπατούσα, όταν άρχισε να βρέχει.', 'Ενώ περπατούσα, άρχισε να βρέχει.']
+
+          - id: while-11
+            type: choose
+            from: fr
+            prompt: 'Il pleuvait.'
+            choices: [Έβρεχε., Βρέχει., Θα βρέχει.]
+            answer: Έβρεχε.
+
+          - id: while-12
+            type: translate
+            prompt: 'Ο Γιώργος έπεσε, ενώ έπαιζε ποδόσφαιρο.'
+            answers:
+                [
+                    'Giorgos est tombé pendant qu’il jouait au [foot|football].',
+                    'Giorgos est tombé en jouant au [foot|football].',
+                    'Pendant qu’il jouait au [foot|football], Giorgos est tombé.',
+                ]
+
+          - id: while-13
+            type: speak
+            text: 'Ενώ μαγείρευα, χτύπησε το τηλέφωνο.'
+            translation: 'Pendant que je faisais la cuisine, le téléphone a sonné.'
+
+    - id: school-days
+      title: 'Les années d’école'
+      tip: >-
+          L’imparfait est le temps des souvenirs : ce qu’on faisait tous les jours, et comment
+          étaient les gens et les lieux. Αγαπημένος, « préféré », s’accorde comme tout
+          adjectif et se place avant le nom : το αγαπημένο μου μάθημα, « ma matière
+          préférée ». Attention, μάθημα est neutre, alors que « matière » est féminin. Le
+          passé de μου αρέσει est μου άρεσε, ou μου άρεσαν pour plusieurs choses. En Grèce, on
+          va au δημοτικό à six ans, comme à l’école primaire, puis au γυμνάσιο à douze ans, un
+          peu notre collège, et au λύκειο, le lycée, à quinze.
+      words:
+          [
+              μαθητής,
+              μαθήτρια,
+              μάθημα,
+              μαθήματα,
+              μαθηματικά,
+              τάξη,
+              αγαπημένος,
+              αγαπημένο,
+              αγαπημένη,
+              δημοτικό,
+              γυμνάσιο,
+              λύκειο,
+              γράφω,
+              έγραφα,
+              έγραφε,
+              αυστηρός,
+              αυστηρή,
+              άρεσε,
+              άρεσαν,
+              πάλι,
+              πια,
+          ]
+      exercises:
+          - id: school-days-01
+            type: match
+            pairs:
+                - [μαθητής, 'élève']
+                - [μάθημα, 'leçon']
+                - [τάξη, 'classe']
+                - [αγαπημένος, 'préféré']
+                - [μαθηματικά, 'maths']
+
+          - id: school-days-02
+            type: choose
+            prompt: Ήμουν καλή μαθήτρια.
+            choices: ['J’étais une bonne élève.', 'Je suis une bonne élève.', 'J’étais une bonne institutrice.']
+            answer: 'J’étais une bonne élève.'
+
+          - id: school-days-03
+            type: gap
+            text: Το αγαπημένο μου ___ ήταν τα μαθηματικά.
+            translation: 'Ma matière préférée, c’était les maths.'
+            choices: [μάθημα, τάξη]
+            answers: [μάθημα]
+
+          - id: school-days-04
+            type: gap
+            text: Η δασκάλα μας ήταν πολύ ___.
+            translation: 'Notre maîtresse était très sévère.'
+            choices: [αυστηρή, αυστηρός]
+            answers: [αυστηρή]
+
+          - id: school-days-05
+            type: translate
+            prompt: Στο δημοτικό έγραφα ιστορίες.
+            answers:
+                [
+                    'À l’école primaire, j’écrivais des histoires.',
+                    'J’écrivais des histoires à l’école primaire.',
+                    '[À l’école|En] primaire, j’écrivais des histoires.',
+                    'J’écrivais des histoires [à l’école|en] primaire.',
+                ]
+
+          - id: school-days-06
+            type: translate
+            from: fr
+            prompt: 'Ma maîtresse préférée était très sévère.'
+            answers: [Η αγαπημένη μου δασκάλα ήταν πολύ αυστηρή.]
+
+          - id: school-days-07
+            type: listen
+            mode: pick
+            text: Στο γυμνάσιο είχαμε πολλά μαθήματα.
+            translation: 'Au collège, nous avions beaucoup de matières.'
+            choices:
+                [
+                    Στο γυμνάσιο είχαμε πολλά μαθήματα.,
+                    Στο λύκειο είχαμε πολλά μαθήματα.,
+                    Στο γυμνάσιο έχουμε πολλά μαθήματα.,
+                ]
+
+          - id: school-days-08
+            type: build
+            from: fr
+            prompt: 'Il écrivait dans son bureau.'
+            answer: Έγραφε στο γραφείο του.
+            distractors: [γράφω, έγραφα]
+
+          - id: school-days-09
+            type: listen
+            mode: type
+            text: Η τάξη μας ήταν μικρή.
+            translation: 'Notre classe était petite.'
+
+          - id: school-days-10
+            type: translate
+            from: fr
+            prompt: 'Quand j’étais élève, je n’aimais pas les maths. (un homme parle)'
+            answers:
+                [
+                    'Όταν ήμουν μαθητής, [δεν|δε] μου άρεσαν τα μαθηματικά.',
+                    '[Δεν|Δε] μου άρεσαν τα μαθηματικά όταν ήμουν μαθητής.',
+                ]
+
+          - id: school-days-11
+            type: choose
+            from: fr
+            prompt: 'ma matière préférée'
+            choices: [το αγαπημένο μου μάθημα, η αγαπημένη μου μάθημα, το αγαπημένος μου μάθημα]
+            answer: το αγαπημένο μου μάθημα
+
+          - id: school-days-12
+            type: translate
+            prompt: Μου άρεσε πολύ το σχολείο.
+            answers:
+                [
+                    'J’aimais beaucoup l’école.',
+                    'J’aimais bien l’école.',
+                    'J’adorais l’école.',
+                    'L’école me plaisait beaucoup.',
+                    'L’école, j’aimais beaucoup.',
+                ]
+
+          - id: school-days-13
+            type: speak
+            text: Στο λύκειο το αγαπημένο μου μάθημα ήταν η ιστορία.
+            translation: 'Au lycée, ma matière préférée, c’était l’histoire.'
+
+# The unit's graded reading: only words the course has taught so far.
+reading:
+    title: Όταν ήμουν παιδί
+    text: |
+        Όταν ήμουν παιδί, έμενα με τους γονείς μου στην Αθήνα. Αλλά κάθε καλοκαίρι πηγαίναμε στο χωριό της γιαγιάς μου, στην Κρήτη.
+        Το σπίτι της γιαγιάς ήταν παλιό και μικρό, αλλά είχε μια μεγάλη αυλή. Εκεί παίζαμε ώρες με τα παιδιά της γειτονιάς.
+        Ξυπνούσα πάντα νωρίς, γιατί ο παππούς ξυπνούσε στις έξι και τραγουδούσε στον κήπο. Το πρωί τρώγαμε ψωμί με μέλι και πίναμε γάλα. Μετά πηγαίναμε στη θάλασσα με τα πόδια. Η θάλασσα ήταν κοντά, και κολυμπούσαμε όλο το πρωί.
+        Το μεσημέρι γυρίζαμε σπίτι, και η γιαγιά μαγείρευε. Μαγείρευε πάντα πολύ ωραία: ψάρι, σαλάτα με ντομάτα και λάδι, και ένα γλυκό με μέλι.
+        Το βράδυ ο παππούς έπαιζε κιθάρα και εμείς τραγουδούσαμε. Η γιαγιά έλεγε ιστορίες από τα παλιά χρόνια, και γελούσαμε πολύ. Στο χωριό δεν είχαμε τηλεόραση, και δεν τη θέλαμε!
+        Μια φορά, ενώ κολυμπούσαμε, ξαφνικά άρχισε να βρέχει. Γυρίσαμε στο σπίτι, και η γιαγιά γελούσε: «Είστε όλη μέρα στη θάλασσα, και δεν σας αρέσει η βροχή;»
+        Τον χειμώνα ήμουν πάλι στην Αθήνα, στο σχολείο. Ήμουν καλή μαθήτρια. Το αγαπημένο μου μάθημα ήταν η ιστορία, και η δασκάλα μας ήταν αυστηρή, αλλά πολύ καλή. Μου άρεσε το σχολείο, αλλά όλο τον χειμώνα ήθελα να είμαι στο χωριό.
+        Τώρα η γιαγιά και ο παππούς δεν είναι πια εκεί. Αλλά όταν πάω στην Κρήτη, πηγαίνω πάντα στο παλιό σπίτι και κάθομαι λίγο στην αυλή.
+        Ελένη
+
+# The unit test: new sentences from the whole unit.
+test:
+    - id: childhood-test-01
+      type: choose
+      prompt: 'Όταν ήμασταν παιδιά, παίζαμε στον δρόμο.'
+      choices:
+          [
+              'Quand nous étions enfants, nous jouions dans la rue.',
+              'Quand nous étions enfants, nous avons joué une fois dans la rue.',
+              'Quand nous sommes enfants, nous jouons dans la rue.',
+          ]
+      answer: 'Quand nous étions enfants, nous jouions dans la rue.'
+
+    - id: childhood-test-02
+      type: choose
+      from: fr
+      prompt: 'Je savais.'
+      choices: [Ήξερα., Ξέρω., Ήξερε.]
+      answer: Ήξερα.
+
+    - id: childhood-test-03
+      type: gap
+      text: 'Ενώ ___ τηλεόραση, χτύπησε το τηλέφωνο.'
+      translation: 'Pendant que je regardais la télé, le téléphone a sonné.'
+      choices: [έβλεπα, είδα, βλέπω]
+      answers: [έβλεπα]
+
+    - id: childhood-test-04
+      type: gap
+      text: Κάθε πρωί ο παππούς ___ νωρίς.
+      translation: 'Chaque matin, grand-père se réveillait tôt.'
+      choices: [ξυπνούσε, ξύπνησα, ξυπνάει]
+      answers: [ξυπνούσε]
+
+    - id: childhood-test-05
+      type: listen
+      mode: pick
+      text: 'Η γιαγιά μαγείρευε, ενώ εμείς παίζαμε.'
+      translation: 'Grand-mère faisait la cuisine pendant que nous jouions.'
+      choices:
+          [
+              'Η γιαγιά μαγείρευε, ενώ εμείς παίζαμε.',
+              'Η γιαγιά μαγείρεψε, ενώ εμείς παίζαμε.',
+              'Η γιαγιά μαγείρευε, ενώ εμείς τρώγαμε.',
+          ]
+
+    - id: childhood-test-06
+      type: listen
+      mode: type
+      text: Το αγαπημένο μου μάθημα ήταν τα μαθηματικά.
+      translation: 'Ma matière préférée, c’était les maths.'
+
+    - id: childhood-test-07
+      type: translate
+      prompt: Τα βράδια βλέπαμε τηλεόραση.
+      answers:
+          [
+              'Le soir, [nous regardions|on regardait] la [télé|télévision].',
+              '[Nous regardions|On regardait] la [télé|télévision] le soir.',
+          ]
+
+    - id: childhood-test-08
+      type: translate
+      from: fr
+      prompt: 'Quand j’étais enfant, j’habitais à Thessalonique.'
+      answers: ['Όταν ήμουν παιδί, έμενα [στη|στην] Θεσσαλονίκη.', 'Έμενα [στη|στην] Θεσσαλονίκη όταν ήμουν παιδί.']
+
+    - id: childhood-test-09
+      type: build
+      from: fr
+      prompt: 'Soudain, il s’est mis à pleuvoir.'
+      answer: Ξαφνικά άρχισε να βρέχει.
+      answers: [Άρχισε ξαφνικά να βρέχει.]
+      distractors: [έβρεχε, αρχίζω]
+
+    - id: childhood-test-10
+      type: translate
+      from: fr
+      prompt: 'Mon grand-père chantait dans le jardin.'
+      answers: [Ο παππούς μου τραγουδούσε στον κήπο., Στον κήπο τραγουδούσε ο παππούς μου.]
