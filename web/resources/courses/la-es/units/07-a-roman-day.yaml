@@ -1,0 +1,622 @@
+id: a-roman-day
+title: Un día romano
+description: >-
+    Decir la hora a la manera romana, hablar de tu día de la mañana a la noche y decir lo que solía
+    pasar con el imperfecto.
+cefr: A1
+words:
+    - { text: hōra, gloss: hora }
+    - { text: hōram, gloss: hora (como complemento), lemma: hōra }
+    - { text: prīmam, gloss: 'primera (con palabras femeninas, como complemento)', lemma: prīmus }
+    - { text: sextam, gloss: 'sexta (con palabras femeninas, como complemento)', lemma: sextus }
+    - { text: merīdiēs, gloss: mediodía }
+    - { text: ante, gloss: antes de; delante de (con acusativo) }
+    - { text: post, gloss: después de (con acusativo); detrás }
+    - { text: quota, gloss: 'qué (en una cuenta: quota hōra est? = ¿qué hora es?)' }
+    - { text: prīma, gloss: primera, lemma: prīmus }
+    - { text: prīmus, gloss: primero }
+    - { text: secunda, gloss: segunda, lemma: secundus }
+    - { text: secundus, gloss: segundo }
+    - { text: tertia, gloss: tercera, lemma: tertius }
+    - { text: tertius, gloss: tercero }
+    - { text: quārta, gloss: cuarta, lemma: quārtus }
+    - { text: quārtus, gloss: cuarto }
+    - { text: sexta, gloss: sexta, lemma: sextus }
+    - { text: sextus, gloss: sexto }
+    - { text: nōna, gloss: novena, lemma: nōnus }
+    - { text: nōnus, gloss: noveno }
+    - { text: merīdiē, gloss: a mediodía }
+    - { text: diēs, gloss: día; días }
+    - { text: diem, gloss: día (como complemento), lemma: diēs }
+    - { text: diē, gloss: (en) el día, lemma: diēs }
+    - { text: nox, gloss: noche }
+    - { text: nocte, gloss: de noche; por la noche, lemma: nox }
+    - { text: vesperī, gloss: por la tarde; al anochecer }
+    - { text: cotīdiē, gloss: cada día; a diario }
+    - { text: tōtum, gloss: 'todo; entero (con palabras masculinas, como complemento)', lemma: tōtus }
+    - { text: tōtus, gloss: todo; entero }
+    - { text: rēs, gloss: cosa; cosas; asunto }
+    - { text: rem, gloss: cosa (como complemento), lemma: rēs }
+    - { text: surgō, gloss: me levanto, lemma: surgere }
+    - { text: surgit, gloss: se levanta, lemma: surgere }
+    - { text: surgunt, gloss: se levantan, lemma: surgere }
+    - { text: surgere, gloss: levantarse; alzarse }
+    - { text: capiō, gloss: tomo; (con una comida) tomo, lemma: capere }
+    - { text: capimus, gloss: tomamos, lemma: capere }
+    - { text: lavat, gloss: lava; se lava, lemma: lavāre }
+    - { text: lavant, gloss: lavan; se lavan, lemma: lavāre }
+    - { text: lavāre, gloss: lavar }
+    - { text: manus, gloss: mano; (manūs) manos; de la mano }
+    - { text: ientāculum, gloss: desayuno }
+    - { text: prandium, gloss: almuerzo; comida del mediodía }
+    - { text: thermae, gloss: las termas (los baños públicos) }
+    - { text: thermās, gloss: las termas (como complemento), lemma: thermae }
+    - { text: hortō, gloss: (en) el jardín, lemma: hortus }
+    - { text: lūdit, gloss: juega, lemma: lūdere }
+    - { text: lūdunt, gloss: juegan, lemma: lūdere }
+    - { text: lūdere, gloss: jugar }
+    - { text: eram, gloss: era; estaba (yo), lemma: esse }
+    - { text: erās, gloss: eras; estabas, lemma: esse }
+    - { text: erat, gloss: era; estaba; había, lemma: esse }
+    - { text: erāmus, gloss: éramos; estábamos, lemma: esse }
+    - { text: erant, gloss: eran; estaban; había, lemma: esse }
+    - { text: heri, gloss: ayer }
+    - { text: ōlim, gloss: antaño; hace mucho; érase una vez }
+    - { text: tum, gloss: entonces }
+    - { text: iam, gloss: ya }
+    - { text: ambulābam, gloss: paseaba; caminaba (yo), lemma: ambulāre }
+    - { text: ambulābat, gloss: 'paseaba; caminaba (él, ella)', lemma: ambulāre }
+    - { text: labōrābat, gloss: 'trabajaba (él, ella)', lemma: labōrāre }
+    - { text: labōrābant, gloss: trabajaban, lemma: labōrāre }
+    - { text: habitābant, gloss: vivían, lemma: habitāre }
+    - { text: legēbam, gloss: leía (yo), lemma: legere }
+    - { text: legēbat, gloss: 'leía (él, ella)', lemma: legere }
+    - { text: dormiēbat, gloss: 'dormía (él, ella)', lemma: dormīre }
+    - { text: veniēbant, gloss: venían, lemma: venīre }
+    - { text: veniēbat, gloss: 'venía (él, ella)', lemma: venīre }
+    - { text: habitābat, gloss: 'vivía (él, ella)', lemma: habitāre }
+    - { text: magnam, gloss: 'grande (con palabras femeninas, como complemento)', lemma: magnus }
+    - { text: habēbat, gloss: 'tenía (él, ella)', lemma: habēre }
+    - { text: lūdēbāmus, gloss: jugábamos, lemma: lūdere }
+    - { text: dum, gloss: mientras }
+    - { text: fābula, gloss: historia; cuento; fábula }
+    - { text: fābulās, gloss: historias; cuentos (como complemento), lemma: fābula }
+    - { text: nārrat, gloss: cuenta; narra, lemma: nārrāre }
+    - { text: nārrāre, gloss: contar; narrar }
+    - { text: stella, gloss: estrella }
+    - { text: stellās, gloss: estrellas (como complemento), lemma: stella }
+    - { text: spectābat, gloss: 'miraba; contemplaba (él, ella)', lemma: spectāre }
+    - { text: nāvis, gloss: nave; barco }
+    - { text: nāvem, gloss: nave; barco (como complemento), lemma: nāvis }
+lessons:
+    - id: hours
+      title: ¿Qué hora es?
+      tip: >-
+          Los romanos dividían el día en doce horas, contadas desde la salida del sol: hōra prīma era a
+          primera hora de la mañana y hōra sexta, el mediodía, en cualquier estación. De la hōra sexta viene
+          «siesta», el descanso de esa hora. Quota hōra est? pregunta la hora; hōrā tertiā, con ā larga,
+          es «a la hora tercera»: el ablativo dice cuándo. Ante y post, «antes de» y «después de», llevan
+          acusativo: post hōram sextam.
+      words:
+          [
+              hōra,
+              hōram,
+              prīmam,
+              sextam,
+              merīdiēs,
+              ante,
+              post,
+              quota,
+              prīma,
+              prīmus,
+              secunda,
+              secundus,
+              tertia,
+              tertius,
+              quārta,
+              quārtus,
+              sexta,
+              sextus,
+              nōna,
+              nōnus,
+              merīdiē,
+          ]
+      exercises:
+          - id: hours-01
+            type: choose
+            prompt: Quota hōra est?
+            choices: ['¿Qué hora es?', '¿Cuántas horas hay?', '¿Dónde está el reloj?']
+            answer: ¿Qué hora es?
+          - id: hours-02
+            type: match
+            pairs:
+                - [prīma, primera]
+                - [secunda, segunda]
+                - [tertia, tercera]
+                - [quārta, cuarta]
+                - [sexta, sexta]
+          - id: hours-03
+            type: gap
+            text: Hōra ___ est, et merīdiēs est.
+            translation: Es la hora sexta, y es mediodía.
+            choices: [sexta, sextus]
+            answers: [sexta]
+          - id: hours-04
+            type: translate
+            from: la
+            prompt: Hōrā prīmā labōrō.
+            answers: [
+                    Trabajo a la hora primera.,
+                    Trabajo a primera hora.,
+                    A la hora primera trabajo.,
+                    A primera
+                    hora trabajo.,
+                    Trabajo a la primera hora.,
+                    A la primera hora trabajo.,
+                    'Empiezo a trabajar
+                    a [la hora primera|primera hora|la primera hora].',
+                ]
+          - id: hours-05
+            type: gap
+            text: Hōrā ___ cēnāmus.
+            translation: Cenamos a la hora novena.
+            choices: [nōnā, nōnus]
+            answers: [nōnā]
+          - id: hours-06
+            type: listen
+            mode: pick
+            text: Hōra tertia est.
+            translation: Es la hora tercera.
+            choices: [Hōra tertia est., Hōra quārta est., Hōra prīma est.]
+          - id: hours-07
+            type: build
+            from: es
+            prompt: Los alumnos vienen a la escuela a la hora primera.
+            answer: Discipulī hōrā prīmā in lūdum veniunt.
+            answers: [
+                    Hōrā prīmā discipulī in lūdum veniunt.,
+                    Discipulī in lūdum hōrā prīmā veniunt.,
+                    Discipulī
+                    hōrā prīmā veniunt in lūdum.,
+                ]
+            distractors: [hōram, venit]
+          - id: hours-08
+            type: translate
+            from: es
+            prompt: Es mediodía.
+            answers: [Hōra sexta est., Est hōra sexta., Merīdiēs est.]
+          - id: hours-09
+            type: choose
+            from: es
+            prompt: Papá trabaja hasta la hora sexta.
+            choices: [Pater ad hōram sextam labōrat., Pater hōrā sextā labōrat., Pater post hōram sextam labōrat.]
+            answer: Pater ad hōram sextam labōrat.
+          - id: hours-10
+            type: translate
+            from: la
+            prompt: Merīdiē in forō sumus.
+            answers: [
+                    A mediodía estamos en el foro.,
+                    Estamos en el foro a mediodía.,
+                    Al mediodía estamos
+                    en el foro.,
+                    Estamos en el foro al mediodía.,
+                ]
+    - id: day-and-night
+      title: El día y la noche
+      tip: >-
+          Diēs, “día”, y rēs, “cosa”, pertenecen a la quinta declinación: diēs, diem, diē. El ablativo solo
+          dice cuándo (nocte, “de noche”; eō diē, “ese día”), y el acusativo dice durante cuánto tiempo:
+          tōtum diem labōrat, “trabaja todo el día”.
+      words: [diēs, diem, diē, nox, nocte, vesperī, cotīdiē, tōtum, tōtus, rēs, rem]
+      exercises:
+          - id: day-and-night-01
+            type: match
+            pairs:
+                - [diēs, día]
+                - [nox, noche]
+                - [vesperī, por la tarde]
+                - [cotīdiē, cada día]
+                - [rēs, cosa]
+          - id: day-and-night-02
+            type: choose
+            prompt: Pater tōtum diem labōrat.
+            choices: [Papá trabaja todo el día., Papá trabaja cada día., Papá trabaja de noche.]
+            answer: Papá trabaja todo el día.
+          - id: day-and-night-03
+            type: gap
+            text: Avia ___ nōn dormit.
+            translation: La abuela no duerme por la noche.
+            choices: [nocte, nox]
+            answers: [nocte]
+          - id: day-and-night-04
+            type: gap
+            text: Cotīdiē ___ legimus.
+            translation: Cada día leemos por la tarde.
+            choices: [vesperī, nocte]
+            answers: [vesperī]
+          - id: day-and-night-05
+            type: translate
+            from: la
+            prompt: Hic diēs bonus est.
+            answers: [Este día es bueno., Es un buen día., Este es un buen día., Este día es un buen día.]
+          - { id: day-and-night-06, type: listen, mode: type, text: Cotīdiē ad forum ambulō., translation: Cada
+                    día voy andando al foro. }
+          - id: day-and-night-07
+            type: build
+            from: es
+            prompt: Sextus duerme todo el día y trabaja de noche.
+            answer: Sextus tōtum diem dormit et nocte labōrat.
+            answers: [Sextus dormit tōtum diem et nocte labōrat., Sextus tōtum diem dormit et labōrat nocte.]
+            distractors: [diē, nox]
+          - id: day-and-night-08
+            type: translate
+            from: es
+            prompt: Trabajo cada día.
+            answers: [
+                    Cotīdiē labōrō.,
+                    Labōrō cotīdiē.,
+                    Ego cotīdiē labōrō.,
+                    Ego labōrō cotīdiē.,
+                    Cotīdiē
+                    ego labōrō.,
+                    Cotīdiē labōrō ego.,
+                    Labōrō ego cotīdiē.,
+                    Labōrō cotīdiē ego.,
+                ]
+          - id: day-and-night-09
+            type: choose
+            from: es
+            prompt: Es una buena cosa.
+            choices: [Rēs bona est., Rēs bonus est., Rēs parva est.]
+            answer: Rēs bona est.
+          - id: day-and-night-10
+            type: translate
+            from: la
+            prompt: Haec rēs bona est.
+            answers: [
+                    'Esta [cosa|situación] es buena.',
+                    Esto es bueno.,
+                    Es una buena cosa.,
+                    Esto es una buena
+                    cosa.,
+                ]
+    - id: routine
+      title: De la mañana a la noche
+      tip: >-
+          Manus, “mano”, es de la cuarta declinación: manus, manūs, manum. Con ū larga, manūs significa
+          “manos”. Thermae, “las termas”, solo existe en plural: los romanos iban por la tarde a lavarse,
+          nadar, jugar y ver a sus amigos.
+      words:
+          [
+              surgō,
+              surgit,
+              surgunt,
+              surgere,
+              lavat,
+              lavant,
+              lavāre,
+              capiō,
+              capimus,
+              manus,
+              hortō,
+              ientāculum,
+              prandium,
+              thermae,
+              thermās,
+              lūdit,
+              lūdunt,
+              lūdere,
+          ]
+      exercises:
+          - id: routine-01
+            type: match
+            pairs:
+                - [ientāculum, desayuno]
+                - [prandium, almuerzo]
+                - [cēna, cena]
+                - [thermae, las termas]
+          - id: routine-02
+            type: choose
+            prompt: Puer manūs lavat.
+            choices: [El niño se lava las manos., El niño se lava la cara., El niño juega con las manos.]
+            answer: El niño se lava las manos.
+          - id: routine-03
+            type: gap
+            text: Māne ___ et ientāculum capiō.
+            translation: Por la mañana me levanto y desayuno.
+            choices: [surgō, surgit, surgunt]
+            answers: [surgō]
+          - id: routine-04
+            type: gap
+            text: Post prandium puerī in hortō ___.
+            translation: Después del almuerzo, los niños juegan en el jardín.
+            choices: [lūdunt, lūdit]
+            answers: [lūdunt]
+          - id: routine-05
+            type: translate
+            from: la
+            prompt: Vesperī ad thermās ambulāmus.
+            answers: [
+                    'Por la tarde vamos [andando|a pie] a las termas.',
+                    'Por la tarde [vamos|caminamos|paseamos]
+                    [a|hasta] las termas.',
+                    '[Vamos|Caminamos] a las termas por la tarde.',
+                ]
+          - id: routine-06
+            type: listen
+            mode: pick
+            text: Māter et fīlia surgunt.
+            translation: La madre y la hija se levantan.
+            choices: [Māter et fīlia surgunt., Māter et fīlia lūdunt., Māter et fīlia lavant.]
+          - id: routine-07
+            type: build
+            from: es
+            prompt: Antes de la cena, las niñas se lavan las manos.
+            answer: Ante cēnam puellae manūs lavant.
+            answers: [Puellae ante cēnam manūs lavant., Ante cēnam puellae lavant manūs.]
+            distractors: [lavat, manus]
+          - id: routine-08
+            type: translate
+            from: es
+            prompt: Marcus se levanta temprano.
+            answers:
+                [
+                    Marcus māne surgit.,
+                    Marcus surgit māne.,
+                    Māne Marcus surgit.,
+                    Māne surgit Marcus.,
+                    Surgit Marcus māne.,
+                    Surgit māne Marcus.,
+                ]
+          - id: routine-09
+            type: choose
+            from: es
+            prompt: No almorzamos en casa.
+            choices: [Prandium domī nōn capimus., Ientāculum domī nōn capimus., Prandium domī capimus.]
+            answer: Prandium domī nōn capimus.
+          - id: routine-10
+            type: translate
+            from: la
+            prompt: Post thermās cum amīcīs cēnāmus.
+            answers: [
+                    'Después de las termas cenamos con [amigos|nuestros amigos|los amigos].',
+                    'Cenamos con
+                    [amigos|nuestros amigos|los amigos] después de las termas.',
+                ]
+    - id: was
+      title: Ayer estaba cansado
+      tip: >-
+          El imperfecto de esse es eram, erās, erat, erāmus, erātis, erant: “era” o “estaba”, “eras” o “estabas”.
+          Heri, “ayer”, y ōlim, “hace mucho”, sitúan una historia en el pasado, y tum, “entonces”, la continúa.
+      words: [eram, erās, erat, erāmus, erant, heri, ōlim, tum, iam]
+      exercises:
+          - id: was-01
+            type: match
+            pairs:
+                - [eram, era; estaba (yo)]
+                - [erās, eras; estabas]
+                - [erat, era; estaba (ella)]
+                - [erant, eran; estaban]
+                - [heri, ayer]
+          - id: was-02
+            type: choose
+            prompt: Heri fessus eram.
+            choices: [Ayer estaba cansado., Hoy estoy cansado., Ayer estabas cansado.]
+            answer: Ayer estaba cansado.
+          - id: was-03
+            type: gap
+            text: Ubi ___ heri, Marce?
+            translation: ¿Dónde estabas ayer, Marcus?
+            choices: [erās, erat, eram]
+            answers: [erās]
+          - id: was-04
+            type: gap
+            text: Ōlim avus et avia in Graeciā ___.
+            translation: Hace mucho, el abuelo y la abuela estaban en Grecia.
+            choices: [erant, erat, erāmus]
+            answers: [erant]
+          - id: was-05
+            type: translate
+            from: la
+            prompt: Post cēnam iam fessī erāmus.
+            answers:
+                [
+                    Después de la cena ya estábamos cansados.,
+                    Ya estábamos cansados después de la cena.,
+                    Después de la cena estábamos ya cansados.,
+                    Después de cenar ya estábamos cansados.,
+                ]
+          - id: was-06
+            type: listen
+            mode: pick
+            text: Tum puer erat.
+            translation: Entonces era un niño.
+            choices: [Tum puer erat., Tum puer est., Nunc puer est.]
+          - id: was-07
+            type: build
+            from: es
+            prompt: Ayer la posada no estaba lejos.
+            answer: Heri taberna nōn longē erat.
+            answers: [Taberna heri nōn longē erat., Heri taberna nōn erat longē.]
+            distractors: [est, eram]
+          - id: was-08
+            type: translate
+            from: es
+            prompt: Ayer estábamos en Roma.
+            answers: [
+                    Heri Rōmae erāmus.,
+                    Heri erāmus Rōmae.,
+                    Rōmae heri erāmus.,
+                    Rōmae erāmus heri.,
+                    Erāmus
+                    heri Rōmae.,
+                    Erāmus Rōmae heri.,
+                    Nōs heri Rōmae erāmus.,
+                    Nōs heri erāmus Rōmae.,
+                    Nōs Rōmae
+                    heri erāmus.,
+                    Nōs Rōmae erāmus heri.,
+                    Nōs erāmus heri Rōmae.,
+                    Nōs erāmus Rōmae heri.,
+                    Heri
+                    nōs Rōmae erāmus.,
+                    Heri nōs erāmus Rōmae.,
+                    Heri Rōmae nōs erāmus.,
+                    Heri Rōmae erāmus nōs.,
+                    Heri erāmus nōs Rōmae.,
+                    Heri erāmus Rōmae nōs.,
+                    Rōmae nōs heri erāmus.,
+                    Rōmae nōs erāmus heri.,
+                    Rōmae heri nōs erāmus.,
+                    Rōmae heri erāmus nōs.,
+                    Rōmae erāmus nōs heri.,
+                    Rōmae erāmus heri nōs.,
+                    Erāmus nōs heri Rōmae.,
+                    Erāmus nōs Rōmae heri.,
+                    Erāmus heri nōs Rōmae.,
+                    Erāmus heri Rōmae nōs.,
+                    Erāmus Rōmae nōs heri.,
+                    Erāmus Rōmae heri nōs.,
+                ]
+          - id: was-09
+            type: choose
+            from: es
+            prompt: Antes de la hora primera, estaba en casa.
+            choices: [Ante hōram prīmam domī eram., Post hōram prīmam domī eram., Ante hōram prīmam domī erat.]
+            answer: Ante hōram prīmam domī eram.
+          - id: was-10
+            type: translate
+            from: la
+            prompt: Ōlim Rōma parva erat, nunc magna est.
+            answers: ['[Hace mucho|Antaño|Antiguamente|En otro tiempo], Roma era pequeña; ahora es grande.']
+    - id: used-to
+      title: Lo que solíamos hacer
+      tip: >-
+          El imperfecto cuenta lo que estaba pasando o lo que solía pasar, exactamente como en español,
+          y hasta se forma igual: añade -ba- antes de la terminación, con -m para «yo». Ambulābam, «paseaba»;
+          ambulābat, «paseaba» (él); ambulābant, «paseaban»: la -ba- de «paseaba» es la latina. Los verbos
+          de la tercera y la cuarta conjugación llevan -ēba-, que en español se redujo a -ía: legēbam, «leía»;
+          veniēbant, «venían».
+      words:
+          [
+              ambulābam,
+              ambulābat,
+              labōrābat,
+              labōrābant,
+              habitābant,
+              legēbam,
+              legēbat,
+              dormiēbat,
+              veniēbat,
+              veniēbant,
+              habitābat,
+              magnam,
+              habēbat,
+              lūdēbāmus,
+              dum,
+              fābula,
+              fābulās,
+              nārrat,
+              nārrāre,
+              stella,
+              stellās,
+              spectābat,
+              nāvis,
+              nāvem,
+          ]
+      exercises:
+          - id: used-to-01
+            type: choose
+            prompt: Ōlim Rōmae habitābant.
+            choices: [Antaño vivían en Roma., Antaño viven en Roma., Ahora viven en Roma.]
+            answer: Antaño vivían en Roma.
+          - id: used-to-02
+            type: match
+            pairs:
+                - [ambulābam, paseaba (yo)]
+                - [legēbat, leía (ella)]
+                - [veniēbant, venían]
+                - [habēbat, tenía (él)]
+          - id: used-to-03
+            type: gap
+            text: Pater tōtum diem ___.
+            translation: Papá trabajaba todo el día.
+            choices: [labōrābat, labōrābant, labōrat]
+            answers: [labōrābat]
+          - id: used-to-04
+            type: gap
+            text: Heri librum ___, et Sextus dormiēbat.
+            translation: Ayer yo leía un libro, y Sextus dormía.
+            choices: [legēbam, legēbat]
+            answers: [legēbam]
+          - id: used-to-05
+            type: translate
+            from: la
+            prompt: Ōlim in hortō saepe lūdēbāmus.
+            answers: [
+                    '[Hace mucho|Antaño|Antes|De pequeños] jugábamos a menudo en el jardín.',
+                    '[Hace mucho|Antaño|Antes|De
+                    pequeños] [a menudo|muchas veces] jugábamos en el jardín.',
+                    '[Antes|Antaño] solíamos jugar
+                    en el jardín.',
+                    '[Antes|Antaño] solíamos jugar a menudo en el jardín.',
+                ]
+          - id: used-to-06
+            type: listen
+            mode: pick
+            text: Avus equum habēbat.
+            translation: El abuelo tenía un caballo.
+            choices: [Avus equum habēbat., Avus equum habet., Avus equōs habēbat.]
+          - id: used-to-07
+            type: build
+            from: es
+            prompt: La niña caminaba hacia el foro.
+            answer: Puella ad forum ambulābat.
+            answers:
+                [
+                    Puella ambulābat ad forum.,
+                    Ad forum puella ambulābat.,
+                    Ad forum ambulābat puella.,
+                    Ambulābat puella ad forum.,
+                    Ambulābat ad forum puella.,
+                ]
+            distractors: [ambulābam, forō]
+          - id: used-to-08
+            type: translate
+            from: es
+            prompt: La abuela dormía.
+            answers: [Avia dormiēbat., Dormiēbat avia.]
+          - id: used-to-09
+            type: choose
+            from: es
+            prompt: Nuestros amigos venían cada día.
+            choices: [Amīcī cotīdiē veniēbant., Amīcī cotīdiē veniunt., Amīcus cotīdiē veniēbat.]
+            answer: Amīcī cotīdiē veniēbant.
+          - id: used-to-10
+            type: translate
+            from: la
+            prompt: Dum Marcus labōrābat, Iūlia legēbat.
+            answers: [
+                    'Mientras [Marcus|Marco] trabajaba, [Julia|Iulia] leía.',
+                    '[Julia|Iulia] leía mientras
+                    [Marcus|Marco] trabajaba.',
+                    'Mientras [Marcus|Marco] estaba trabajando, [Julia|Iulia] estaba
+                    leyendo.',
+                ]
+          - id: used-to-11
+            type: translate
+            from: la
+            prompt: Ubi heri erās? Domī eram et librum legēbam.
+            answers:
+                - >-
+                    ¿Dónde estabas ayer? Estaba en casa [leyendo un libro|y leía un libro|leyendo el libro|y leía
+                    el libro].
+reading:
+    title: Diēs Rōmānus
+    text: |
+        Cotīdiē Marcus hōrā prīmā surgit. Ientāculum capit: pānem et caseum. Deinde cum Sextō in lūdum ambulat.
+        In lūdō discipulī legunt et scrībunt. Merīdiē domum veniunt et prandium capiunt. Post prandium in hortō lūdunt.
+        Hōrā nōnā pater ē forō venit. Tum familia ad thermās ambulat. Post thermās cēnant. Vesperī avus fābulās nārrat.
+        Ōlim avus in Graeciā habitābat. Tum nauta erat, et nāvem magnam habēbat. Cotīdiē labōrābat, et nocte stellās spectābat.
+        Nunc avus nōn labōrat. Tōtum diem in hortō sedet, sed nōn dormit: fābulās nārrat, et puerī audiunt.
