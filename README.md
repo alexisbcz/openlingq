@@ -7,7 +7,7 @@ An open source alternative to LingQ. Try it at [openlingq.richelieu.cloud](https
 
 Read and listen to things you like in the language you're learning. Click the words you don't know. The app remembers them, and brings them back in reviews until they stick.
 
-New to a language? Start with a guided course: five-minute lessons from your first words up to A2, in Spanish, Italian, German, Russian, Ukrainian, Greek and Latin, with a daily goal and a streak, and every word joining your reviews. Then import books, articles, YouTube videos and podcasts. Mine the sentences you want to remember. Review with spaced repetition, export to Anki, and take all your data with you. Run it yourself with a single binary or a Docker image. See every screen in [`docs/screenshots`](docs/screenshots/README.md).
+New to a language? Start with a guided course: five-minute lessons from your first words up to C1, in Spanish, Italian, German, Russian, Ukrainian, Greek and Latin, taught from English, French or Spanish, with a daily goal and a streak, and every word joining your reviews. Then import books, articles, YouTube videos and podcasts. Mine the sentences you want to remember. Review with spaced repetition, export to Anki, and take all your data with you. Run it yourself with a single binary or a Docker image. See every screen in [`docs/screenshots`](docs/screenshots/README.md).
 
 ## Documentation
 
