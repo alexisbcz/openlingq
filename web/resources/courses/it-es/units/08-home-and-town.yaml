@@ -1,0 +1,679 @@
+id: home-and-town
+title: La casa y la ciudad
+description: Describir tu casa y dónde están las cosas, encontrar sitios en la ciudad, seguir indicaciones y tomar el autobús o el tren.
+cefr: A1
+
+words:
+    # Lesson home
+    - { text: appartamento, gloss: piso; departamento; apartamento }
+    - { text: cucina, gloss: cocina }
+    - { text: bagno, gloss: baño }
+    - { text: camera, gloss: habitación; cuarto (no «cámara») }
+    - { text: camere, gloss: habitaciones; cuartos, lemma: camera }
+    - { text: camera da letto, gloss: dormitorio; habitación }
+    - { text: soggiorno, gloss: salón; sala de estar }
+    - { text: stanza, gloss: habitación; cuarto }
+    - { text: stanze, gloss: habitaciones; cuartos, lemma: stanza }
+    - { text: finestra, gloss: ventana }
+    - { text: finestre, gloss: ventanas, lemma: finestra }
+    - { text: giardino, gloss: jardín }
+    - { text: piano, gloss: piso; planta (de un edificio); piano; despacio }
+    - { text: terzo, gloss: tercero; tercer }
+
+    # Lesson where
+    - { text: su, gloss: sobre; en; arriba }
+    - { text: nel, gloss: en el (in + il) }
+    - { text: nella, gloss: en la (in + la) }
+    - { text: nell', gloss: "en el; en la (in + l')" }
+    - { text: sul, gloss: sobre el; en el (su + il) }
+    - { text: sulla, gloss: sobre la; en la (su + la) }
+    - { text: sotto, gloss: debajo de; bajo }
+    - { text: sopra, gloss: encima de; arriba }
+    - { text: accanto, gloss: 'al lado (accanto a: al lado de)' }
+    - { text: davanti, gloss: 'delante (davanti a: delante de)' }
+    - { text: dietro, gloss: detrás de; detrás }
+    - { text: sedia, gloss: silla }
+    - { text: divano, gloss: sofá }
+    - { text: chiave, gloss: llave }
+    - { text: chiavi, gloss: llaves, lemma: chiave }
+    - { text: armadio, gloss: armario; ropero }
+
+    # Lesson town
+    - { text: città, gloss: ciudad (igual en plural) }
+    - { text: centro, gloss: centro }
+    - { text: piazza, gloss: plaza }
+    - { text: via, gloss: calle; vía }
+    - { text: stazione, gloss: estación }
+    - { text: chiesa, gloss: iglesia }
+    - { text: museo, gloss: museo }
+    - { text: farmacia, gloss: farmacia }
+    - { text: supermercato, gloss: supermercado }
+    - { text: ristorante, gloss: restaurante }
+    - { text: ristoranti, gloss: restaurantes, lemma: ristorante }
+    - { text: vicino, gloss: 'cerca (vicino a: cerca de); vecino' }
+    - { text: qui vicino, gloss: aquí cerca; por aquí }
+    - { text: lontano, gloss: 'lejos (lontano da: lejos de)' }
+    - { text: dal, gloss: del; desde el (da + il) }
+    - { text: dalla, gloss: de la; desde la (da + la) }
+
+    # Lesson directions
+    - { text: vada, gloss: vaya (de usted), lemma: andare }
+    - { text: girare, gloss: girar; doblar }
+    - { text: giri, gloss: gire; doble (de usted); giras (de tú), lemma: girare }
+    - { text: giro, gloss: giro; doblo; vuelta; paseo, lemma: girare }
+    - { text: gira, gloss: gira; dobla, lemma: girare }
+    - { text: lì, gloss: allí; ahí }
+    - { text: prenda, gloss: tome; coja (de usted), lemma: prendere }
+    - { text: destra, gloss: derecha }
+    - { text: a destra, gloss: a la derecha }
+    - { text: sinistra, gloss: izquierda }
+    - { text: a sinistra, gloss: a la izquierda }
+    - { text: dritto, gloss: recto; derecho }
+    - { text: sempre dritto, gloss: todo recto; todo derecho }
+    - { text: seconda, gloss: segunda, lemma: secondo }
+    - { text: metri, gloss: metros }
+    - { text: strada, gloss: calle; carretera; camino }
+    - { text: fino a, gloss: hasta }
+    - { text: fino, gloss: hasta (en fino a) }
+
+    # Lesson transport
+    - { text: autobus, gloss: autobús; bus; colectivo (igual en plural) }
+    - { text: metro, gloss: metro; subte }
+    - { text: biglietto, gloss: billete; boleto; entrada }
+    - { text: biglietti, gloss: billetes; boletos, lemma: biglietto }
+    - { text: fermata, gloss: parada }
+    - { text: arrivo, gloss: llego; llegada, lemma: arrivare }
+    - { text: arrivano, gloss: llegan, lemma: arrivare }
+    - { text: arrivi, gloss: llegas (de tú), lemma: arrivare }
+    - { text: tempo, gloss: tiempo }
+    - { text: ritardo, gloss: retraso }
+    - { text: in ritardo, gloss: con retraso; tarde }
+    - { text: andata, gloss: ida; ida (participio femenino de andare) }
+    - { text: ritorno, gloss: vuelta; regreso }
+
+lessons:
+    - id: home
+      title: Mi piso
+      tip: >-
+          Camera da letto es «dormitorio»: da dice para qué sirve algo. Ojo:
+          camera es una habitación, no una cámara de fotos. Un piso de un
+          edificio es un piano, y «en el primer piso» es al primo piano: al
+          secondo piano, al terzo piano. La planta baja es il piano terra, así
+          que el primo piano ya está un tramo de escalera más arriba.
+      words:
+          [
+              appartamento,
+              cucina,
+              bagno,
+              camera,
+              camere,
+              camera da letto,
+              soggiorno,
+              stanza,
+              stanze,
+              finestra,
+              finestre,
+              giardino,
+              piano,
+              terzo,
+          ]
+      exercises:
+          - {
+                id: home-01,
+                type: choose,
+                prompt: la cucina,
+                choices: [la cocina, el baño, el dormitorio],
+                answer: la cocina,
+            }
+          - {
+                id: home-02,
+                type: match,
+                pairs: [[bagno, baño], [soggiorno, salón], [finestra, ventana], [giardino, jardín]],
+            }
+          - {
+                id: home-03,
+                type: gap,
+                text: Abito al terzo ___.,
+                translation: Vivo en el tercer piso.,
+                choices: [piano, stanza],
+                answers: [piano],
+            }
+          - id: home-04
+            type: translate
+            from: it
+            prompt: "L'appartamento ha tre stanze e un bagno."
+            answers: ['El [piso|departamento|apartamento] tiene tres [habitaciones|cuartos] y un baño.']
+          - {
+                id: home-05,
+                type: build,
+                from: es,
+                prompt: La casa tiene dos dormitorios.,
+                answer: La casa ha due camere da letto.,
+                distractors: [camera, hanno],
+            }
+          - id: home-06
+            type: listen
+            mode: pick
+            text: La cucina è piccola ma bella.
+            translation: La cocina es pequeña pero bonita.
+            choices: [La cucina è piccola ma bella., La camera è piccola ma bella., La cucina è grande e bella.]
+          - id: home-07
+            type: translate
+            from: es
+            prompt: ¿Hay jardín?
+            answers: ["C'è un giardino?", "C'è il giardino?"]
+          - {
+                id: home-08,
+                type: gap,
+                text: Il soggiorno ha due ___.,
+                translation: El salón tiene dos ventanas.,
+                answers: [finestre],
+            }
+          - id: home-09
+            type: choose
+            from: es
+            prompt: un apartamento nuevo
+            choices: [un appartamento nuovo, un'appartamento nuovo, uno appartamento nuova]
+            answer: un appartamento nuovo
+          - id: home-10
+            type: translate
+            from: es
+            prompt: Mi dormitorio está en el segundo piso.
+            answers: [La mia camera da letto è al secondo piano., La mia camera è al secondo piano.]
+          - {
+                id: home-11,
+                type: speak,
+                text: 'Il bagno è al primo piano.',
+                translation: El baño está en el primer piso.,
+            }
+
+    - id: where
+      title: Sobre la mesa, debajo de la cama
+      tip: >-
+          In y su se unen al artículo, como a y di: nel soggiorno (in + il),
+          nella cucina, nell'armadio, sul tavolo (su + il), sulla sedia. El
+          español solo lo hace con al y del; el italiano, con casi todas las
+          preposiciones. Accanto a es «al lado de» y davanti a «delante de»:
+          accanto al letto. Sotto, «debajo de», y dietro, «detrás de», van sin
+          preposición: sotto il letto.
+      words:
+          [
+              su,
+              nel,
+              nella,
+              nell',
+              sul,
+              sulla,
+              sotto,
+              sopra,
+              accanto,
+              davanti,
+              dietro,
+              sedia,
+              divano,
+              chiave,
+              chiavi,
+              armadio,
+          ]
+      exercises:
+          - {
+                id: where-01,
+                type: choose,
+                prompt: Il gatto è sotto il letto.,
+                choices:
+                    [El gato está debajo de la cama., El gato está sobre la cama., El gato está detrás de la cama.],
+                answer: El gato está debajo de la cama.,
+            }
+          - { id: where-02, type: match, pairs: [[sotto, debajo], [dietro, detrás], [sedia, silla], [divano, sofá]] }
+          - {
+                id: where-03,
+                type: gap,
+                text: Le chiavi sono ___ tavolo.,
+                translation: Las llaves están en la mesa.,
+                choices: [sul, sulla, nel],
+                answers: [sul],
+            }
+          - {
+                id: where-04,
+                type: gap,
+                text: Il libro è ___ cucina.,
+                translation: El libro está en la cocina.,
+                choices: [nella, nel, sulla],
+                answers: [nella],
+            }
+          - id: where-05
+            type: translate
+            from: it
+            prompt: "Dov'è il telefono? È sul divano."
+            answers: ['¿Dónde está el teléfono? Está [en el|sobre el] sofá.']
+          - {
+                id: where-06,
+                type: build,
+                from: es,
+                prompt: La silla está al lado de la ventana.,
+                answer: La sedia è accanto alla finestra.,
+                distractors: [al, sulla],
+            }
+          - id: where-07
+            type: listen
+            mode: type
+            text: "Le penne sono nell'armadio."
+            translation: Los bolígrafos están en el armario.
+          - id: where-08
+            type: translate
+            from: es
+            prompt: El perro está delante de la casa.
+            answers: [Il cane è davanti alla casa., Il cane è davanti a casa.]
+          - id: where-09
+            type: choose
+            from: es
+            prompt: en el baño
+            choices: [nel bagno, nella bagno, sul bagno]
+            answer: nel bagno
+          - {
+                id: where-10,
+                type: translate,
+                from: es,
+                prompt: '¿Dónde están las llaves?',
+                answers: ['Dove sono le chiavi?', 'Le chiavi dove sono?'],
+            }
+          - { id: where-11, type: speak, text: La chiave è sulla sedia., translation: La llave está en la silla. }
+
+    - id: town
+      title: En la ciudad
+      tip: >-
+          C'è… qui vicino? pregunta si hay uno por aquí cerca. Città termina en
+          vocal con tilde, así que no cambia en plural: due città. Vicino a es
+          «cerca de» y lontano da «lejos de», y se unen al artículo: vicino alla
+          stazione, lontano dal centro. Fíjate en que «lejos de» se dice con da,
+          no con di.
+      words:
+          [
+              città,
+              centro,
+              piazza,
+              via,
+              stazione,
+              chiesa,
+              museo,
+              farmacia,
+              supermercato,
+              ristorante,
+              ristoranti,
+              vicino,
+              qui vicino,
+              lontano,
+              dal,
+              dalla,
+          ]
+      exercises:
+          - id: town-01
+            type: choose
+            prompt: "Scusi, c'è una farmacia qui vicino?"
+            choices:
+                [
+                    'Disculpe, ¿hay una farmacia por aquí cerca?',
+                    'Disculpe, ¿dónde está la farmacia?',
+                    'Disculpe, ¿está lejos la farmacia?',
+                ]
+            answer: 'Disculpe, ¿hay una farmacia por aquí cerca?'
+          - {
+                id: town-02,
+                type: match,
+                pairs: [[stazione, estación], [chiesa, iglesia], [piazza, plaza], [via, calle]],
+            }
+          - {
+                id: town-03,
+                type: gap,
+                text: Il museo è ___ alla stazione.,
+                translation: El museo está cerca de la estación.,
+                choices: [vicino, lontano],
+                answers: [vicino],
+            }
+          - id: town-04
+            type: translate
+            from: it
+            prompt: Il supermercato è lontano dal centro.
+            answers: ['El supermercado está lejos del centro.']
+          - {
+                id: town-05,
+                type: build,
+                from: es,
+                prompt: '¿Hay un restaurante por aquí cerca?',
+                answer: "C'è un ristorante qui vicino?",
+                distractors: [ci, lontano],
+            }
+          - id: town-06
+            type: listen
+            mode: pick
+            text: Abito in centro.
+            translation: Vivo en el centro.
+            choices: [Abito in centro., Abito in città., Abito lontano.]
+          - id: town-07
+            type: translate
+            from: es
+            prompt: 'Disculpe, ¿dónde está la estación?'
+            answers: ["Scusi, dov'è la stazione?"]
+          - {
+                id: town-08,
+                type: gap,
+                text: Ci sono tre ___ in piazza.,
+                translation: Hay tres restaurantes en la plaza.,
+                answers: [ristoranti],
+            }
+          - id: town-09
+            type: choose
+            from: es
+            prompt: cerca de la estación
+            choices: [vicino alla stazione, vicino la stazione, vicino al stazione]
+            answer: vicino alla stazione
+          - {
+                id: town-10,
+                type: translate,
+                from: es,
+                prompt: La iglesia está en la plaza.,
+                answers: [La chiesa è in piazza., La chiesa è nella piazza.],
+            }
+          - {
+                id: town-11,
+                type: speak,
+                text: 'Il museo è vicino alla piazza.',
+                translation: El museo está cerca de la plaza.,
+            }
+
+    - id: directions
+      title: Gire a la izquierda
+      tip: >-
+          Las indicaciones a quien tratas de Lei usan las mismas formas que
+          nuestro usted: vada, «vaya»; giri, «gire»; prenda, «tome». Como ves,
+          son casi iguales. Sempre dritto es «todo recto», a destra y a sinistra
+          «a la derecha» y «a la izquierda»: prenda la seconda a destra. Fino a es
+          «hasta».
+      words:
+          [
+              vada,
+              girare,
+              giri,
+              giro,
+              gira,
+              lì,
+              prenda,
+              destra,
+              a destra,
+              sinistra,
+              a sinistra,
+              dritto,
+              sempre dritto,
+              seconda,
+              metri,
+              strada,
+              fino a,
+              fino,
+          ]
+      exercises:
+          - {
+                id: directions-01,
+                type: choose,
+                prompt: Giri a destra.,
+                choices: [Gire a la derecha., Gire a la izquierda., Siga todo recto.],
+                answer: Gire a la derecha.,
+            }
+          - {
+                id: directions-02,
+                type: match,
+                pairs:
+                    [
+                        [a destra, a la derecha],
+                        [a sinistra, a la izquierda],
+                        [sempre dritto, todo recto],
+                        [strada, calle],
+                    ],
+            }
+          - id: directions-03
+            type: gap
+            text: Vada sempre ___ fino alla piazza.
+            translation: Siga todo recto hasta la plaza.
+            choices: [dritto, destra]
+            answers: [dritto]
+          - id: directions-04
+            type: translate
+            from: it
+            prompt: Prenda la seconda a sinistra.
+            answers: ['[Tome|Coja|Agarre] la segunda[ calle|] a la izquierda.']
+          - {
+                id: directions-05,
+                type: build,
+                from: es,
+                prompt: La estación está a la derecha.,
+                answer: La stazione è a destra.,
+                distractors: [sinistra, alla],
+            }
+          - id: directions-06
+            type: listen
+            mode: type
+            text: 'Poi giri a sinistra e la farmacia è lì.'
+            translation: 'Luego gire a la izquierda y la farmacia está ahí.'
+          - id: directions-07
+            type: translate
+            from: es
+            prompt: Siga todo recto y luego gire a la derecha.
+            answers: ['Vada [sempre |]dritto e poi giri a destra.']
+          - {
+                id: directions-08,
+                type: gap,
+                text: Il museo è a cento ___.,
+                translation: El museo está a cien metros.,
+                answers: [metri],
+            }
+          - id: directions-09
+            type: choose
+            from: es
+            prompt: Tome la primera calle a la izquierda.
+            choices:
+                [
+                    Prenda la prima strada a sinistra.,
+                    Prendi la prima strada a sinistra.,
+                    Prenda la prima strada a destra.,
+                ]
+            answer: Prenda la prima strada a sinistra.
+          - id: directions-10
+            type: translate
+            from: it
+            prompt: Giro qui a destra?
+            answers: ['¿[Giro|Doblo|Tuerzo] [aquí|acá] a la derecha?']
+          - {
+                id: directions-11,
+                type: speak,
+                text: 'Vada sempre dritto fino alla stazione.',
+                translation: Siga todo recto hasta la estación.,
+            }
+
+    - id: transport
+      title: En autobús, en tren
+      tip: >-
+          Con un medio de transporte se usa in sin artículo, como nuestro «en»:
+          in treno, in autobus, in macchina, in bicicletta; pero a piedi, como «a
+          pie». El autobús o el tren se prendono, como en español se toman: prendo
+          l'autobus. In ritardo es «con retraso», y un billete de ida y vuelta es
+          andata e ritorno.
+      words:
+          [
+              autobus,
+              metro,
+              biglietto,
+              biglietti,
+              fermata,
+              arrivo,
+              arrivano,
+              arrivi,
+              tempo,
+              ritardo,
+              in ritardo,
+              andata,
+              ritorno,
+          ]
+      exercises:
+          - {
+                id: transport-01,
+                type: choose,
+                prompt: Vado al lavoro in autobus.,
+                choices: [Voy al trabajo en autobús., Voy al trabajo a pie., Voy al trabajo en tren.],
+                answer: Voy al trabajo en autobús.,
+            }
+          - {
+                id: transport-02,
+                type: match,
+                pairs: [[biglietto, billete], [fermata, parada], [ritorno, vuelta], [autobus, autobús]],
+            }
+          - {
+                id: transport-03,
+                type: gap,
+                text: Andiamo a Firenze ___ treno.,
+                translation: Vamos a Florencia en tren.,
+                choices: [in, con, al],
+                answers: [in],
+            }
+          - id: transport-04
+            type: translate
+            from: it
+            prompt: Il treno è in ritardo.
+            answers:
+                [
+                    'El tren [viene|va|llega] con retraso.',
+                    'El tren [lleva|tiene] retraso.',
+                    'El tren [está retrasado|está atrasado|llega tarde|viene tarde].',
+                ]
+          - {
+                id: transport-05,
+                type: build,
+                from: es,
+                prompt: Tomo el autobús todos los días.,
+                answer: Prendo l'autobus ogni giorno.,
+                answers: [Ogni giorno prendo l'autobus.],
+                distractors: [prende, al],
+            }
+          - id: transport-06
+            type: listen
+            mode: pick
+            text: Un biglietto di andata e ritorno, per favore.
+            translation: Un billete de ida y vuelta, por favor.
+            choices:
+                [
+                    'Un biglietto di andata e ritorno, per favore.',
+                    'Due biglietti di andata e ritorno, per favore.',
+                    'Un biglietto di andata, per favore.',
+                ]
+          - id: transport-07
+            type: translate
+            from: es
+            prompt: ¿Dónde está la parada del autobús?
+            answers: ["Dov'è la fermata dell'autobus?", "Dov'è la fermata?"]
+          - {
+                id: transport-08,
+                type: gap,
+                text: 'A che ora ___ a Roma?',
+                translation: '¿A qué hora llegas a Roma?',
+                answers: [arrivi],
+            }
+          - id: transport-09
+            type: choose
+            from: es
+            prompt: Voy en bici.
+            choices: [Vado in bicicletta., Vado con bicicletta., Vado alla bicicletta.]
+            answer: Vado in bicicletta.
+          - id: transport-10
+            type: translate
+            from: es
+            prompt: 'Dos billetes para Milán, por favor.'
+            answers: ['Due biglietti per Milano, per favore.']
+          - {
+                id: transport-11,
+                type: speak,
+                text: 'Prendo la metro e arrivo in centro in dieci minuti.',
+                translation: Tomo el metro y llego al centro en diez minutos.,
+            }
+
+reading:
+    title: Una casa in centro
+    text: |
+        Mi chiamo Anna e abito in un appartamento in centro, a Bologna. L'appartamento è al secondo piano.
+        Ha una cucina, un soggiorno, un bagno e due camere da letto. Nel soggiorno c'è un divano grande, e sul tavolo della cucina ci sono sempre dei libri. E le chiavi? Sono sempre sotto il giornale!
+        La casa è vicino alla stazione e alla piazza. Qui vicino ci sono una farmacia, un supermercato e un ristorante molto buono.
+        Per andare al lavoro prendo l'autobus. La fermata è davanti a casa. Ma l'autobus arriva spesso in ritardo, e allora vado a piedi: vado sempre dritto fino alla piazza, poi giro a sinistra in via Roma.
+        L'ufficio è accanto al museo, a cento metri dalla chiesa. Arrivo in dieci minuti.
+
+test:
+    - {
+          id: home-and-town-test-01,
+          type: choose,
+          prompt: La farmacia è a sinistra.,
+          choices: [La farmacia está a la izquierda., La farmacia está a la derecha., La farmacia está todo recto.],
+          answer: La farmacia está a la izquierda.,
+      }
+    - {
+          id: home-and-town-test-02,
+          type: gap,
+          text: Il gatto dorme ___ divano.,
+          translation: El gato duerme en el sofá.,
+          choices: [sul, sulla, nel],
+          answers: [sul],
+      }
+    - {
+          id: home-and-town-test-03,
+          type: translate,
+          from: es,
+          prompt: '¿Hay un supermercado por aquí cerca?',
+          answers: ["C'è un supermercato qui vicino?"],
+      }
+    - {
+          id: home-and-town-test-04,
+          type: build,
+          from: es,
+          prompt: Gire a la izquierda en la iglesia.,
+          answer: Giri a sinistra alla chiesa.,
+          distractors: [destra, gira],
+      }
+    - {
+          id: home-and-town-test-05,
+          type: translate,
+          from: it,
+          prompt: 'La stazione è lontano da qui?',
+          answers: ['¿La estación está lejos de [aquí|acá]?', '¿Está la estación lejos de [aquí|acá]?'],
+      }
+    - {
+          id: home-and-town-test-06,
+          type: listen,
+          mode: pick,
+          text: Andiamo in macchina.,
+          translation: Vamos en coche.,
+          choices: [Andiamo in macchina., Andiamo a piedi., Andiamo in treno.],
+      }
+    - {
+          id: home-and-town-test-07,
+          type: gap,
+          text: Le chiavi sono ___ cucina.,
+          translation: Las llaves están en la cocina.,
+          answers: [nella, in],
+      }
+    - {
+          id: home-and-town-test-08,
+          type: choose,
+          from: es,
+          prompt: en tren,
+          choices: [in treno, nel treno, a treno],
+          answer: in treno,
+      }
+    - {
+          id: home-and-town-test-09,
+          type: translate,
+          from: es,
+          prompt: Mi apartamento está en el primer piso.,
+          answers: ['Il mio appartamento è al primo piano.'],
+      }
+    - {
+          id: home-and-town-test-10,
+          type: listen,
+          mode: type,
+          text: Il ristorante è accanto alla farmacia.,
+          translation: El restaurante está al lado de la farmacia.,
+      }
