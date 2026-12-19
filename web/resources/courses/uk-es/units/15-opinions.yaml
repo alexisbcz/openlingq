@@ -1,0 +1,919 @@
+id: opinions
+title: 'Opiniones y comparaciones'
+description: 'Decir lo que piensas, estar de acuerdo o no con tacto, y comparar lugares, cosas y formas de vivir.'
+cefr: B1
+
+words:
+    - { text: 'ду́мати', gloss: 'pensar; creer' }
+    - { text: 'ду́маю', gloss: '(yo) pienso; creo', lemma: 'ду́мати' }
+    - { text: 'ду́маєш', gloss: '(tú) piensas; crees', lemma: 'ду́мати' }
+    - { text: 'ду́має', gloss: '(él, ella) piensa; cree', lemma: 'ду́мати' }
+    - { text: 'ду́маєте', gloss: '(vosotros) pensáis; (usted, ustedes) piensa, piensan', lemma: 'ду́мати' }
+    - { text: 'вважа́ти', gloss: 'considerar; opinar; creer' }
+    - { text: 'вважа́ю', gloss: '(yo) considero; opino', lemma: 'вважа́ти' }
+    - { text: 'вважа́є', gloss: '(él, ella) considera; opina', lemma: 'вважа́ти' }
+    - { text: 'здає́ться', gloss: 'parece', lemma: 'здава́тися' }
+    - { text: 'здава́тися', gloss: 'parecer' }
+    - { text: 'мені́ здає́ться', gloss: 'me parece; creo' }
+    - { text: 'ду́мка', gloss: 'pensamiento; opinión; idea' }
+    - { text: 'ду́мку', gloss: 'opinión (como complemento: на мою́ ду́мку, en mi opinión)', lemma: 'ду́мка' }
+    - { text: 'мою́', gloss: 'mi (con una palabra femenina, como complemento)', lemma: 'мій' }
+    - { text: 'ціка́во', gloss: 'es interesante; qué interesante' }
+    - { text: 'ціка́ве', gloss: 'interesante (con una palabra neutra)', lemma: 'ціка́вий' }
+    - { text: 'ціка́ві', gloss: 'interesantes (con una palabra en plural)', lemma: 'ціка́вий' }
+    - { text: 'нудни́й', gloss: 'aburrido' }
+    - { text: 'нудна́', gloss: 'aburrida (con una palabra femenina)', lemma: 'нудни́й' }
+    - { text: 'ну́дно', gloss: 'es aburrido; me aburro' }
+    - { text: 'найкра́ще', gloss: 'el mejor; lo mejor (con una palabra neutra)', lemma: 'найкра́щий' }
+    - { text: 'найкра́щий', gloss: 'el mejor' }
+    - { text: 'зго́ден', gloss: 'de acuerdo (un hombre: я зго́ден, estoy de acuerdo)' }
+    - { text: 'зго́дна', gloss: 'de acuerdo (una mujer: я зго́дна, estoy de acuerdo)', lemma: 'зго́ден' }
+    - { text: 'зго́дні', gloss: 'de acuerdo (varias personas: ми зго́дні, estamos de acuerdo)', lemma: 'зго́ден' }
+    - { text: 'ма́ти', gloss: 'tener' }
+    - { text: 'ма́ю', gloss: '(yo) tengo', lemma: 'ма́ти' }
+    - { text: 'ма́єш', gloss: '(tú) tienes', lemma: 'ма́ти' }
+    - { text: 'ма́є', gloss: '(él, ella) tiene', lemma: 'ма́ти' }
+    - { text: 'ма́єте', gloss: '(vosotros) tenéis; (usted, ustedes) tiene, tienen', lemma: 'ма́ти' }
+    - { text: 'ра́цію', gloss: 'razón (en ма́ти ра́цію, tener razón)' }
+    - { text: 'зо́всім', gloss: 'del todo; completamente; nada (con не)' }
+    - { text: 'не зо́всім', gloss: 'no del todo; no exactamente' }
+    - { text: 'мо́жливо', gloss: 'quizás; tal vez; puede ser' }
+    - { text: 'пра́вда', gloss: 'verdad; es verdad' }
+    - { text: 'впе́внений', gloss: 'seguro (un hombre)' }
+    - { text: 'впе́внена', gloss: 'segura (una mujer)', lemma: 'впе́внений' }
+    - { text: 'при́йде', gloss: '(él, ella) vendrá', lemma: 'прийти́' }
+    - { text: 'непра́вда', gloss: 'no es verdad; mentira' }
+    - { text: 'невже́', gloss: '¿de verdad? (con sorpresa)' }
+    - { text: 'бі́льший', gloss: 'más grande; mayor' }
+    - { text: 'бі́льша', gloss: 'más grande (con una palabra femenina)', lemma: 'бі́льший' }
+    - { text: 'ме́нший', gloss: 'más pequeño; menor' }
+    - { text: 'ме́нша', gloss: 'más pequeña (con una palabra femenina)', lemma: 'ме́нший' }
+    - { text: 'кра́щий', gloss: 'mejor' }
+    - { text: 'кра́ща', gloss: 'mejor (con una palabra femenina)', lemma: 'кра́щий' }
+    - { text: 'гі́рший', gloss: 'peor' }
+    - { text: 'старі́ший', gloss: 'más viejo; más antiguo' }
+    - { text: 'старі́ша', gloss: 'más vieja; más antigua (con una palabra femenina)', lemma: 'старі́ший' }
+    - { text: 'деше́вший', gloss: 'más barato' }
+    - { text: 'деше́вша', gloss: 'más barata (con una palabra femenina)', lemma: 'деше́вший' }
+    - { text: 'доро́жчий', gloss: 'más caro' }
+    - { text: 'доро́жча', gloss: 'más cara (con una palabra femenina)', lemma: 'доро́жчий' }
+    - { text: 'ціка́віший', gloss: 'más interesante' }
+    - { text: 'ціка́віша', gloss: 'más interesante (con una palabra femenina)', lemma: 'ціка́віший' }
+    - { text: 'моло́дший', gloss: 'menor; más joven' }
+    - { text: 'моло́дша', gloss: 'menor; más joven (con una palabra femenina)', lemma: 'моло́дший' }
+    - { text: 'ста́рший', gloss: 'mayor (de edad); el mayor' }
+    - { text: 'ста́рша', gloss: 'mayor (con una palabra femenina)', lemma: 'ста́рший' }
+    - { text: 'ніж', gloss: 'que (en comparaciones)' }
+    - { text: 'на́багато', gloss: 'mucho (con un comparativo: на́багато кра́щий, mucho mejor)' }
+    - { text: 'той', gloss: 'ese; aquel (con una palabra masculina)' }
+    - { text: 'доро́жчі', gloss: 'más caros (con una palabra en plural)', lemma: 'доро́жчий' }
+    - { text: 'кра́ще', gloss: 'mejor (es mejor; hacer algo mejor)' }
+    - { text: 'гі́рше', gloss: 'peor (es peor)' }
+    - { text: 'шви́дко', gloss: 'rápido; rápidamente' }
+    - { text: 'шви́дше', gloss: 'más rápido' }
+    - { text: 'пові́льно', gloss: 'despacio; lentamente' }
+    - { text: 'пові́льніше', gloss: 'más despacio' }
+    - { text: 'часті́ше', gloss: 'más a menudo; con más frecuencia' }
+    - { text: 'ле́гко', gloss: 'fácil; fácilmente' }
+    - { text: 'ле́гше', gloss: 'más fácil' }
+    - { text: 'ва́жко', gloss: 'difícil; cuesta' }
+    - { text: 'ва́жче', gloss: 'más difícil' }
+    - { text: 'бі́льше', gloss: 'más' }
+    - { text: 'ме́нше', gloss: 'menos' }
+    - { text: 'пізні́ше', gloss: 'más tarde' }
+    - { text: 'теплі́ше', gloss: 'hace más calor; más cálido' }
+    - { text: 'теплі́ший', gloss: 'más cálido (adjetivo)' }
+    - { text: 'холодні́ше', gloss: 'hace más frío' }
+    - { text: 'говори́ти', gloss: 'hablar; decir' }
+    - { text: 'говори́ть', gloss: '(él, ella) habla', lemma: 'говори́ти' }
+    - { text: 'говори́те', gloss: '(vosotros) habláis; (usted, ustedes) habla, hablan', lemma: 'говори́ти' }
+    - { text: 'говорі́ть', gloss: 'hable; hablen; hablad (imperativo)', lemma: 'говори́ти' }
+    - { text: 'така́', gloss: 'tal; tan (con una palabra femenina)', lemma: 'таки́й' }
+    - { text: 'таки́й', gloss: 'tal; tan (таки́й ... як, tan ... como)' }
+    - { text: 'важка́', gloss: 'difícil; pesada (con una palabra femenina)', lemma: 'важки́й' }
+    - { text: 'важки́й', gloss: 'difícil; pesado' }
+    - { text: 'мого́', gloss: 'mi (genitivo o acusativo, con una palabra masculina)', lemma: 'мій' }
+    - { text: 'бра́та', gloss: 'hermano (genitivo; como complemento)', lemma: 'брат' }
+    - { text: 'приході́ть', gloss: 'venga; vengan; venid (imperativo)', lemma: 'прихо́дити' }
+    - { text: 'прихо́дити', gloss: 'venir (una y otra vez; a pie)' }
+    - { text: 'життя́', gloss: 'vida' }
+    - { text: 'спокі́йно', gloss: 'hay tranquilidad; tranquilamente' }
+    - { text: 'спокі́йніше', gloss: 'más tranquilo' }
+    - { text: 'спокі́йне', gloss: 'tranquilo (con una palabra neutra)', lemma: 'спокі́йний' }
+    - { text: 'спокі́йний', gloss: 'tranquilo' }
+    - { text: 'шу́мно', gloss: 'hay mucho ruido; ruidosamente' }
+    - { text: 'пові́тря', gloss: 'aire' }
+    - { text: 'чи́сте', gloss: 'limpio (con una palabra neutra)', lemma: 'чи́стий' }
+    - { text: 'чи́стий', gloss: 'limpio' }
+    - { text: 'приро́да', gloss: 'naturaleza' }
+    - { text: 'приро́ди', gloss: 'naturaleza (genitivo)', lemma: 'приро́да' }
+    - { text: 'тра́нспорт', gloss: 'transporte' }
+    - { text: 'зру́чно', gloss: 'es cómodo; es práctico' }
+    - { text: 'ціна́', gloss: 'precio' }
+    - { text: 'ці́ни', gloss: 'precios', lemma: 'ціна́' }
+    - { text: 'бо́ку', gloss: 'lado (genitivo: з одно́го бо́ку, por un lado)', lemma: 'бік' }
+    - { text: 'бік', gloss: 'lado' }
+    - { text: 'одно́го', gloss: 'uno (genitivo, con una palabra masculina o neutra)', lemma: 'оди́н' }
+    - { text: 'і́ншого', gloss: 'otro (genitivo, con una palabra masculina o neutra)', lemma: 'і́нший' }
+    - { text: 'і́нший', gloss: 'otro; distinto' }
+    - { text: 'доро́жче', gloss: 'más caro (es más caro; con una palabra neutra)', lemma: 'доро́жчий' }
+    - { text: 'пога́ний', gloss: 'malo' }
+    - { text: 'ни́жчі', gloss: 'más bajos (con una palabra en plural)', lemma: 'ни́жчий' }
+    - { text: 'ни́жча', gloss: 'más baja (con una palabra femenina)', lemma: 'ни́жчий' }
+    - { text: 'ни́жчий', gloss: 'más bajo' }
+    - { text: 'браку́є', gloss: 'falta (мені́ браку́є, me falta; echo de menos)', lemma: 'бракува́ти' }
+    - { text: 'бракува́ти', gloss: 'faltar; hacer falta' }
+    - { text: 'ви́щий', gloss: 'más alto' }
+    - { text: 'говоря́ть', gloss: '(ellos) hablan', lemma: 'говори́ти' }
+    - { text: 'теа́тр', gloss: 'teatro' }
+    - { text: 'теа́три', gloss: 'teatros', lemma: 'теа́тр' }
+    - { text: 'гарні́ший', gloss: 'más bonito' }
+    - { text: 'оби́два', gloss: 'los dos; ambos (con una palabra masculina o neutra)' }
+    - { text: 'смачні́ша', gloss: 'más rica; más sabrosa (con una palabra femenina)', lemma: 'смачні́ший' }
+    - { text: 'смачні́ший', gloss: 'más rico; más sabroso' }
+    - { text: 'ї́жа', gloss: 'comida' }
+    - { text: 'вече́ряє', gloss: '(él, ella) cena', lemma: 'вече́ряти' }
+    - { text: 'від', gloss: 'de; desde (від Полта́ви, desde Poltava)' }
+    - { text: 'батькі́в', gloss: 'padres (genitivo o acusativo)', lemma: 'батьки́' }
+
+lessons:
+    - id: i-think
+      title: 'Creo que…'
+      tip: 'Ду́мати, «pensar», «creer», se conjuga como чита́ти: Я ду́маю, що це ціка́во, «creo que es interesante». Що es «que»: como en español, nunca se omite, pero en ucraniano siempre lleva una coma delante. Вважа́ти, «considerar», «opinar», es algo más formal, y мені́ здає́ться es «me parece»: el dativo мені́ funciona como el «me» de «me parece». На мою́ ду́мку es «en mi opinión», y Що ти ду́маєш про це? pregunta «¿qué piensas de esto?». Fíjate: «pensar de» es ду́мати про.'
+      words:
+          [
+              'ду́мати',
+              'ду́маю',
+              'ду́маєш',
+              'ду́має',
+              'ду́маєте',
+              'вважа́ти',
+              'вважа́ю',
+              'вважа́є',
+              'здає́ться',
+              'здава́тися',
+              'мені́ здає́ться',
+              'ду́мка',
+              'ду́мку',
+              'мою́',
+              'ціка́во',
+              'ціка́ве',
+              'ціка́ві',
+              'нудни́й',
+              'нудна́',
+              'ну́дно',
+              'найкра́ще',
+              'найкра́щий',
+          ]
+      exercises:
+          - id: i-think-01
+            type: choose
+            prompt: 'Я ду́маю, що це ду́же ціка́во.'
+            choices: ['Creo que es muy interesante.', 'No creo que sea interesante.', 'Pensé que era aburrido.']
+            answer: 'Creo que es muy interesante.'
+
+          - id: i-think-02
+            type: gap
+            text: 'Що ти ___ про цей фільм?'
+            translation: '¿Qué piensas de esta película?'
+            choices: ['ду́маю', 'ду́маєш', 'ду́має']
+            answers: ['ду́маєш']
+
+          - id: i-think-03
+            type: gap
+            text: 'Мені́ ___, що він не працю́є сього́дні.'
+            translation: 'Me parece que hoy no trabaja.'
+            choices: ['здає́ться', 'подо́бається']
+            answers: ['здає́ться']
+
+          - id: i-think-04
+            type: match
+            pairs:
+                - ['ду́мати', 'pensar']
+                - ['вважа́ти', 'considerar']
+                - ['ду́мка', 'opinión']
+                - ['нудни́й', 'aburrido']
+                - ['ціка́вий', 'interesante']
+
+          - id: i-think-05
+            type: translate
+            from: uk
+            prompt: 'На мою́ ду́мку, ця кни́жка ду́же ціка́ва.'
+            answers:
+                [
+                    'En mi opinión, este libro es muy interesante.',
+                    'Creo que este libro es muy interesante.',
+                    'A mi parecer, este libro es muy interesante.',
+                    'Para mí, este libro es muy interesante.',
+                ]
+
+          - id: i-think-06
+            type: translate
+            from: es
+            prompt: 'Creo que esta película es aburrida.'
+            answers:
+                [
+                    'Я ду́маю, що цей фільм нудни́й.',
+                    'Мені́ здає́ться, що цей фільм нудни́й.',
+                    'На мою́ ду́мку, цей фільм нудни́й.',
+                    'Я вважа́ю, що цей фільм нудни́й.',
+                    'Ду́маю, що цей фільм нудни́й.',
+                ]
+
+          - id: i-think-07
+            type: listen
+            mode: pick
+            text: 'А що ви ду́маєте?'
+            translation: '¿Y usted qué piensa?'
+            choices: ['А що ви ду́маєте?', 'А що ти ду́маєш?', 'А що він ду́має?']
+
+          - id: i-think-08
+            type: build
+            from: es
+            prompt: 'Ella cree que Leópolis es muy bonita.'
+            answer: 'Вона́ ду́має, що Львів ду́же га́рний.'
+            distractors: ['ду́маю', 'га́рна']
+
+          - id: i-think-09
+            type: translate
+            from: uk
+            prompt: 'Тара́с вважа́є, що Ки́їв — найкра́ще мі́сто.'
+            answers:
+                [
+                    'Taras [cree|piensa|considera|opina] que [Kiev|Kyiv] es la mejor ciudad.',
+                    'Taras considera [Kiev|Kyiv] la mejor ciudad.',
+                    'Para Taras, [Kiev|Kyiv] es la mejor ciudad.',
+                ]
+
+          - id: i-think-10
+            type: translate
+            from: es
+            prompt: 'Aquí me aburro.'
+            answers: ['Мені́ тут ну́дно.', 'Тут мені́ ну́дно.', 'Мені́ ну́дно тут.', 'Тут ну́дно.']
+
+          - id: i-think-11
+            type: choose
+            from: es
+            prompt: 'En mi opinión, es interesante.'
+            choices: ['На мою́ ду́мку, це ну́дно.', 'На мою́ ду́мку, це ціка́во.', 'Мені́ подо́бається, це ціка́во.']
+            answer: 'На мою́ ду́мку, це ціка́во.'
+
+          - id: i-think-12
+            type: speak
+            text: 'Мені́ здає́ться, що це ду́же ціка́ва кни́жка.'
+            translation: 'Me parece que es un libro muy interesante.'
+
+    - id: agree
+      title: 'Estoy de acuerdo, no estoy seguro'
+      tip: '«Tener razón» se dice exactamente igual que en español, con ма́ти, «tener»: Ти ма́єш ра́цію; я ма́ю, ти ма́єш, він ма́є. «Estar de acuerdo» es un adjetivo que concuerda con quien habla: Я зго́ден (un hombre), Я зго́дна (una mujer), Ми зго́дні; «no estoy de acuerdo» es Я не зго́ден. «Con alguien» es з y el instrumental: з тобо́ю, з ва́ми. Para suavizar un no: Не зо́всім, «no del todo», o Я не впе́внена, «no estoy segura».'
+      words:
+          [
+              'зго́ден',
+              'зго́дна',
+              'зго́дні',
+              'ма́ти',
+              'ма́ю',
+              'ма́єш',
+              'ма́є',
+              'ма́єте',
+              'ра́цію',
+              'зо́всім',
+              'не зо́всім',
+              'мо́жливо',
+              'пра́вда',
+              'впе́внений',
+              'впе́внена',
+              'при́йде',
+              'непра́вда',
+              'невже́',
+          ]
+      exercises:
+          - id: agree-01
+            type: choose
+            prompt: 'Я з тобо́ю зго́дна.'
+            choices: ['No estoy de acuerdo contigo.', 'Me voy contigo.', 'Estoy de acuerdo contigo.']
+            answer: 'Estoy de acuerdo contigo.'
+
+          - id: agree-02
+            type: gap
+            text: 'Ти ___ ра́цію, це до́рого.'
+            translation: 'Tienes razón, es caro.'
+            choices: ['ма́єш', 'ма́ю', 'ма́є']
+            answers: ['ма́єш']
+
+          - id: agree-03
+            type: gap
+            text: 'Я не ___, що він при́йде.'
+            translation: 'No estoy seguro de que venga.'
+            choices: ['впе́внена', 'впе́внений']
+            answers: ['впе́внений']
+
+          - id: agree-04
+            type: match
+            pairs:
+                - ['зго́ден', 'de acuerdo']
+                - ['ма́ти ра́цію', 'tener razón']
+                - ['не зо́всім', 'no del todo']
+                - ['мо́жливо', 'quizás']
+                - ['пра́вда', 'verdad']
+
+          - id: agree-05
+            type: translate
+            from: uk
+            prompt: 'Ви ма́єте ра́цію, але́ не зо́всім.'
+            answers:
+                [
+                    'Tiene razón, pero no del todo.',
+                    'Tienen razón, pero no del todo.',
+                    'Tenéis razón, pero no del todo.',
+                    'Tiene razón en parte.',
+                    'Tienen razón en parte.',
+                    'Tenéis razón en parte.',
+                ]
+
+          - id: agree-06
+            type: translate
+            from: es
+            prompt: 'No estoy de acuerdo. (habla una mujer)'
+            answers:
+                [
+                    '[Я |]не зго́дна.',
+                    'Я з ва́ми не зго́дна.',
+                    'Я з тобо́ю не зго́дна.',
+                    'Я не зго́дна з ва́ми.',
+                    'Я не зго́дна з тобо́ю.',
+                ]
+
+          - id: agree-07
+            type: listen
+            mode: pick
+            text: 'Це пра́вда, я зго́ден.'
+            translation: 'Es verdad, estoy de acuerdo.'
+            choices: ['Це непра́вда, я не зго́ден.', 'Це пра́вда, я зго́дна.', 'Це пра́вда, я зго́ден.']
+
+          - id: agree-08
+            type: build
+            from: es
+            prompt: 'Quizás tienes razón.'
+            answer: 'Мо́жливо, ти ма́єш ра́цію.'
+            answers: ['Ти, мо́жливо, ма́єш ра́цію.']
+            distractors: ['ма́ю', 'ви']
+
+          - id: agree-09
+            type: translate
+            from: es
+            prompt: '¿Es verdad?'
+            answers: ['Це пра́вда?', 'Невже́ це пра́вда?', 'Це що, пра́вда?']
+
+          - id: agree-10
+            type: translate
+            from: uk
+            prompt: 'Ми зго́дні, що це не зо́всім до́бре.'
+            answers:
+                [
+                    'Estamos de acuerdo en que no está del todo bien.',
+                    'Estamos de acuerdo en que esto no está del todo bien.',
+                    'Estamos de acuerdo en que eso no está del todo bien.',
+                    'Estamos de acuerdo en que no es del todo bueno.',
+                ]
+
+          - id: agree-11
+            type: choose
+            from: es
+            prompt: 'No estoy segura.'
+            choices: ['Я не впе́внена.', 'Я не впе́внений.', 'Я не зго́дна.']
+            answer: 'Я не впе́внена.'
+
+          - id: agree-12
+            type: speak
+            text: 'Так, ти ма́єш ра́цію!'
+            translation: '¡Sí, tienes razón!'
+
+    - id: bigger
+      title: 'Más grande, más viejo, más barato'
+      tip: 'Los comparativos son una sola palabra que acaba en -і́ший o -ший y concuerda como cualquier adjetivo: стари́й, старі́ший, «más viejo»; деше́вий, деше́вший; ціка́вий, ціка́віший. Algunos son irregulares, como «mejor» y «peor» en español: вели́кий, бі́льший; мали́й, ме́нший; до́брий, кра́щий; пога́ний, гі́рший. Para personas, ста́рший y моло́дший son «mayor» y «menor». «Que» es ніж, con coma: Ки́їв бі́льший, ніж Львів; o за con acusativo: ста́рший за ме́не, «mayor que yo». На́багато es «mucho»: на́багато деше́вший, «mucho más barato».'
+      words:
+          [
+              'бі́льший',
+              'бі́льша',
+              'ме́нший',
+              'ме́нша',
+              'кра́щий',
+              'кра́ща',
+              'гі́рший',
+              'старі́ший',
+              'старі́ша',
+              'деше́вший',
+              'деше́вша',
+              'доро́жчий',
+              'доро́жча',
+              'ціка́віший',
+              'ціка́віша',
+              'моло́дший',
+              'моло́дша',
+              'ста́рший',
+              'ста́рша',
+              'ніж',
+              'на́багато',
+              'той',
+              'доро́жчі',
+              'кра́ще',
+              'гі́рше',
+          ]
+      exercises:
+          - id: bigger-01
+            type: choose
+            prompt: 'Ки́їв бі́льший, ніж Львів.'
+            choices:
+                [
+                    'Leópolis es más grande que Kiev.',
+                    'Kiev es más grande que Leópolis.',
+                    'Kiev es tan grande como Leópolis.',
+                ]
+            answer: 'Kiev es más grande que Leópolis.'
+
+          - id: bigger-02
+            type: gap
+            text: 'Моя́ сестра́ ___, ніж я.'
+            translation: 'Mi hermana es menor que yo.'
+            choices: ['моло́дший', 'молода́', 'моло́дша']
+            answers: ['моло́дша']
+
+          - id: bigger-03
+            type: gap
+            text: 'Ця су́кня ___, ніж черво́на.'
+            translation: 'Este vestido es más barato que el rojo.'
+            choices: ['деше́вша', 'деше́вший', 'деше́во']
+            answers: ['деше́вша']
+
+          - id: bigger-04
+            type: match
+            pairs:
+                - ['бі́льший', 'más grande']
+                - ['ме́нший', 'más pequeño']
+                - ['кра́щий', 'mejor']
+                - ['гі́рший', 'peor']
+                - ['ніж', 'que']
+
+          - id: bigger-05
+            type: translate
+            from: uk
+            prompt: 'Мій брат на́багато ста́рший, ніж я.'
+            answers:
+                [
+                    'Mi hermano es mucho mayor que yo.',
+                    'Mi hermano es bastante mayor que yo.',
+                    'Mi hermano tiene muchos más años que yo.',
+                ]
+
+          - id: bigger-06
+            type: translate
+            from: es
+            prompt: 'Este libro es más interesante que esa película.'
+            answers:
+                [
+                    'Ця кни́жка ціка́віша, ніж цей фільм.',
+                    'Ця кни́жка ціка́віша, ніж той фільм.',
+                    'Кни́жка ціка́віша, ніж фільм.',
+                ]
+
+          - id: bigger-07
+            type: listen
+            mode: pick
+            text: 'Нова́ кварти́ра бі́льша і деше́вша.'
+            translation: 'El piso nuevo es más grande y más barato.'
+            choices:
+                [
+                    'Нова́ кварти́ра ме́нша і доро́жча.',
+                    'Нова́ кварти́ра бі́льша і деше́вша.',
+                    'Стара́ кварти́ра бі́льша і деше́вша.',
+                ]
+
+          - id: bigger-08
+            type: build
+            from: es
+            prompt: '¿Leópolis es más antigua que Kiev? No, Kiev es más antigua.'
+            answer: 'Львів старі́ший, ніж Ки́їв? Ні, Ки́їв старі́ший.'
+            distractors: ['старі́ша', 'ста́рший']
+
+          - id: bigger-09
+            type: translate
+            from: es
+            prompt: 'Mi teléfono es peor que el tuyo.'
+            answers: ['Мій телефо́н гі́рший, ніж твій.', 'Мій телефо́н гі́рший за твій.']
+
+          - id: bigger-10
+            type: translate
+            from: uk
+            prompt: 'Квитки́ на літа́к доро́жчі, ніж на по́їзд.'
+            answers:
+                [
+                    'Los billetes de avión son más caros que los de tren.',
+                    'Los [billetes|boletos|pasajes] de avión son más caros que los de tren.',
+                    'Los [billetes|boletos|pasajes] de avión cuestan más que los de tren.',
+                    'Los [billetes|boletos|pasajes] para el avión son más caros que para el tren.',
+                ]
+
+          - id: bigger-11
+            type: choose
+            from: es
+            prompt: '¿Qué es mejor?'
+            choices: ['Що гі́рше?', 'Хто кра́щий?', 'Що кра́ще?']
+            answer: 'Що кра́ще?'
+
+          - id: bigger-12
+            type: speak
+            text: 'Цей готе́ль кра́щий, але́ доро́жчий.'
+            translation: 'Este hotel es mejor, pero más caro.'
+
+    - id: faster
+      title: 'Más rápido, más a menudo'
+      tip: 'Los adverbios comparan con -і́ше o -ше: шви́дко, шви́дше, «más rápido»; ча́сто, часті́ше; ле́гко, ле́гше; ва́жко, ва́жче. Кра́ще y гі́рше son «mejor» y «peor»: Він кра́ще говори́ть украї́нською, ніж я. Бі́льше y ме́нше, «más» y «menos», sirven con verbos y adverbios: бі́льше люблю́, ме́нше ціка́во. «Tan… como» es таки́й… як: не така́ важка́, як здає́ться; таки́й concuerda como un adjetivo.'
+      words:
+          [
+              'шви́дко',
+              'шви́дше',
+              'пові́льно',
+              'пові́льніше',
+              'часті́ше',
+              'ле́гко',
+              'ле́гше',
+              'ва́жко',
+              'ва́жче',
+              'бі́льше',
+              'ме́нше',
+              'пізні́ше',
+              'теплі́ше',
+              'теплі́ший',
+              'холодні́ше',
+              'говори́ти',
+              'говори́ть',
+              'говори́те',
+              'говорі́ть',
+              'така́',
+              'таки́й',
+              'важка́',
+              'важки́й',
+              'мого́',
+              'бра́та',
+              'приході́ть',
+              'прихо́дити',
+          ]
+      exercises:
+          - id: faster-01
+            type: choose
+            prompt: 'Говорі́ть, будь ла́ска, пові́льніше.'
+            choices: ['Hable más despacio, por favor.', 'Hable más alto, por favor.', 'No hable, por favor.']
+            answer: 'Hable más despacio, por favor.'
+
+          - id: faster-02
+            type: gap
+            text: 'Сього́дні ___, ніж учо́ра.'
+            translation: 'Hoy hace más calor que ayer.'
+            choices: ['те́пло', 'теплі́ше', 'теплі́ший']
+            answers: ['теплі́ше']
+
+          - id: faster-03
+            type: gap
+            text: 'Тара́с говори́ть украї́нською ___, ніж я.'
+            translation: 'Taras habla ucraniano mejor que yo.'
+            choices: ['кра́щий', 'до́брий', 'кра́ще']
+            answers: ['кра́ще']
+
+          - id: faster-04
+            type: match
+            pairs:
+                - ['шви́дко', 'rápido']
+                - ['пові́льно', 'despacio']
+                - ['ле́гко', 'fácil']
+                - ['ва́жко', 'difícil']
+                - ['ча́сто', 'a menudo']
+
+          - id: faster-05
+            type: translate
+            from: uk
+            prompt: 'Украї́нська мо́ва не така́ важка́, як здає́ться.'
+            answers:
+                [
+                    'El ucraniano no es tan difícil como parece.',
+                    'El idioma ucraniano no es tan difícil como parece.',
+                    'La lengua ucraniana no es tan difícil como parece.',
+                ]
+
+          - id: faster-06
+            type: translate
+            from: es
+            prompt: 'Leo más que mi hermano.'
+            answers: ['Я чита́ю бі́льше, ніж [мій |]брат.', 'Я чита́ю бі́льше за [мого́ |]бра́та.']
+
+          - id: faster-07
+            type: listen
+            mode: pick
+            text: 'По́їздом ле́гше, але́ літако́м шви́дше.'
+            translation: 'En tren es más fácil, pero en avión es más rápido.'
+            choices:
+                [
+                    'По́їздом ле́гше, але́ літако́м шви́дше.',
+                    'По́їздом шви́дше, але́ літако́м ле́гше.',
+                    'По́їздом ва́жче, але́ літако́м шви́дше.',
+                ]
+
+          - id: faster-08
+            type: build
+            from: es
+            prompt: 'Venga más tarde, por favor.'
+            answer: 'Приході́ть пізні́ше, будь ла́ска.'
+            answers: ['Будь ла́ска, приході́ть пізні́ше.', 'Приході́ть, будь ла́ска, пізні́ше.']
+            distractors: ['ра́ніше', 'при́йде']
+
+          - id: faster-09
+            type: translate
+            from: es
+            prompt: 'En invierno hace más frío en Kiev que en Londres.'
+            answers:
+                [
+                    'Взи́мку в Ки́єві холодні́ше, ніж у Ло́ндоні.',
+                    'У Ки́єві взи́мку холодні́ше, ніж у Ло́ндоні.',
+                    'Взи́мку в Ки́єві холодні́ше, ніж в Ло́ндоні.',
+                ]
+
+          - id: faster-10
+            type: translate
+            from: uk
+            prompt: 'Тепе́р я ходжу́ в парк часті́ше.'
+            answers:
+                [
+                    'Ahora voy al parque más a menudo.',
+                    'Ahora voy más a menudo al parque.',
+                    'Ahora voy al parque con más frecuencia.',
+                    'Ahora voy al parque más seguido.',
+                    'Últimamente voy al parque más a menudo.',
+                ]
+
+          - id: faster-11
+            type: choose
+            from: es
+            prompt: 'Es más fácil de lo que parece.'
+            choices: ['Це ва́жче, ніж здає́ться.', 'Це ле́гше, ніж здає́ться.', 'Це ле́гко, як здає́ться.']
+            answer: 'Це ле́гше, ніж здає́ться.'
+
+          - id: faster-12
+            type: speak
+            text: 'Ви говори́те украї́нською ду́же до́бре!'
+            translation: '¡Habla usted ucraniano muy bien!'
+
+    - id: city-or-village
+      title: '¿Ciudad o campo?'
+      tip: 'Para sopesar dos lados: З одно́го бо́ку… з і́ншого бо́ку…, «por un lado… por otro…». Las palabras en -ння y -ття, como життя́, «la vida», son neutras, aunque en español sean femeninas. Muchos adjetivos dan un adverbio en -о que sirve para «hay…», «se está…», sin verbo: у мі́сті шу́мно, «en la ciudad hay mucho ruido»; у селі́ спокі́йно, «en el pueblo se está tranquilo»; y se comparan: тут спокі́йніше. Мені́ браку́є funciona como «me falta»: lo que falta va en genitivo, Мені́ браку́є приро́ди.'
+      words:
+          [
+              'життя́',
+              'спокі́йно',
+              'спокі́йніше',
+              'спокі́йне',
+              'спокі́йний',
+              'шу́мно',
+              'пові́тря',
+              'чи́сте',
+              'чи́стий',
+              'приро́да',
+              'приро́ди',
+              'тра́нспорт',
+              'зру́чно',
+              'ціна́',
+              'ці́ни',
+              'бо́ку',
+              'бік',
+              'одно́го',
+              'і́ншого',
+              'і́нший',
+              'доро́жче',
+              'пога́ний',
+              'ни́жчі',
+              'ни́жча',
+              'ни́жчий',
+              'браку́є',
+              'бракува́ти',
+              'ви́щий',
+              'говоря́ть',
+              'теа́тр',
+              'теа́три',
+              'гарні́ший',
+              'оби́два',
+              'смачні́ша',
+              'смачні́ший',
+              'ї́жа',
+              'вече́ряє',
+              'від',
+              'батькі́в',
+          ]
+      exercises:
+          - id: city-or-village-01
+            type: choose
+            prompt: 'У селі́ спокі́йно і чи́сте пові́тря.'
+            choices:
+                [
+                    'En la ciudad hay ruido y el aire está sucio.',
+                    'En el campo hay mucho ruido.',
+                    'En el campo hay tranquilidad y el aire es limpio.',
+                ]
+            answer: 'En el campo hay tranquilidad y el aire es limpio.'
+
+          - id: city-or-village-02
+            type: gap
+            text: 'У вели́кому мі́сті ду́же ___.'
+            translation: 'En una gran ciudad hay mucho ruido.'
+            choices: ['спокі́йно', 'шу́мно']
+            answers: ['шу́мно']
+
+          - id: city-or-village-03
+            type: gap
+            text: 'З одно́го ___, тут зру́чно, а з і́ншого — до́рого.'
+            translation: 'Por un lado, aquí es cómodo, y por otro, es caro.'
+            choices: ['бо́ку', 'бік']
+            answers: ['бо́ку']
+
+          - id: city-or-village-04
+            type: match
+            pairs:
+                - ['життя́', 'vida']
+                - ['пові́тря', 'aire']
+                - ['приро́да', 'naturaleza']
+                - ['ціна́', 'precio']
+                - ['зру́чно', 'cómodo; práctico']
+
+          - id: city-or-village-05
+            type: translate
+            from: uk
+            prompt: 'Життя́ в мі́сті доро́жче, ніж у селі́.'
+            answers:
+                [
+                    'La vida en la ciudad es más cara que en el campo.',
+                    'La vida en la ciudad es más cara que en el pueblo.',
+                    'Vivir en la ciudad es más caro que en el [campo|pueblo].',
+                    'En la ciudad la vida es más cara que en el [campo|pueblo].',
+                ]
+
+          - id: city-or-village-06
+            type: translate
+            from: es
+            prompt: 'En el pueblo el aire es mejor.'
+            answers: ['У селі́ кра́ще пові́тря.', '[У|В] селі́ пові́тря кра́ще.', 'В селі́ кра́ще пові́тря.']
+
+          - id: city-or-village-07
+            type: listen
+            mode: pick
+            text: 'У Ки́єві до́брий тра́нспорт, але́ ду́же шу́мно.'
+            translation: 'Kiev tiene buen transporte, pero hay mucho ruido.'
+            choices:
+                [
+                    'У Ки́єві пога́ний тра́нспорт, але́ ду́же спокі́йно.',
+                    'У Льво́ві до́брий тра́нспорт, але́ ду́же шу́мно.',
+                    'У Ки́єві до́брий тра́нспорт, але́ ду́же шу́мно.',
+                ]
+
+          - id: city-or-village-08
+            type: build
+            from: es
+            prompt: 'Los precios en Leópolis son más bajos que en Kiev.'
+            answer: 'Ці́ни у Льво́ві ни́жчі, ніж у Ки́єві.'
+            answers: ['У Льво́ві ці́ни ни́жчі, ніж у Ки́єві.']
+            distractors: ['ціна́', 'ни́жча']
+
+          - id: city-or-village-09
+            type: translate
+            from: es
+            prompt: 'La vida en el pueblo es más tranquila.'
+            answers:
+                [
+                    'Життя́ в селі́ спокі́йніше.',
+                    'У селі́ життя́ спокі́йніше.',
+                    'Життя́ у селі́ спокі́йніше.',
+                    'В селі́ життя́ спокі́йніше.',
+                ]
+
+          - id: city-or-village-10
+            type: translate
+            from: uk
+            prompt: 'Мені́ браку́є приро́ди.'
+            answers:
+                [
+                    'Echo de menos la naturaleza.',
+                    'Extraño la naturaleza.',
+                    'Me falta naturaleza.',
+                    'Me falta la naturaleza.',
+                    'Echo en falta la naturaleza.',
+                ]
+
+          - id: city-or-village-11
+            type: choose
+            from: es
+            prompt: 'Aquí se está cómodo.'
+            choices: ['Тут зру́чно.', 'Тут шу́мно.', 'Там зру́чно.']
+            answer: 'Тут зру́чно.'
+
+          - id: city-or-village-12
+            type: speak
+            text: 'З і́ншого бо́ку, тут ду́же спокі́йно.'
+            translation: 'Por otro lado, aquí se está muy tranquilo.'
+
+reading:
+    title: 'Де кра́ще жи́ти?'
+    text: |
+        Е́мма вече́ряє в Оле́ни і Тара́са. Вони́ говоря́ть про життя́ в мі́сті і в селі́.
+        Тара́с: Я вважа́ю, що Ки́їв — найкра́ще мі́сто в Украї́ні. Він бі́льший, ніж Львів, тут бага́то робо́ти, до́брий тра́нспорт, музе́ї, теа́три…
+        Оле́на: А я не зо́всім зго́дна. З одно́го бо́ку, у Ки́єві ціка́во. З і́ншого бо́ку, тут ду́же шу́мно, і життя́ доро́жче. Львів ме́нший і старі́ший, і, на мою́ ду́мку, гарні́ший.
+        Тара́с: Мо́жливо, ти ма́єш ра́цію. Але́ у Льво́ві ча́сто йде дощ!
+        Оле́на: Пра́вда. А що ти ду́маєш, Е́ммо?
+        Е́мма: Мені́ подо́баються оби́два міста́. Ло́ндон на́багато бі́льший і доро́жчий, ніж Ки́їв, тому́ мені́ тут ле́гше. А ще тут смачні́ша ї́жа!
+        Тара́с: А село́? Мої́ батьки́ живу́ть у селі́, недале́ко від Полта́ви. Там спокі́йно, чи́сте пові́тря, рі́чка, приро́да.
+        Оле́на: Влі́тку там чудо́во, це пра́вда. Але́ взи́мку там ну́дно, і до Полта́ви ї́хати ду́же до́вго.
+        Е́мма: Я ду́маю, що в селі́ кра́ще відпочива́ти, а в мі́сті кра́ще працюва́ти.
+        Тара́с: Я з тобо́ю зго́ден. Тому́ у нас є кварти́ра в Ки́єві, а влі́тку ми ї́здимо до батькі́в у село́!
+        Оле́на: А ще, мені́ здає́ться, кра́ще жи́ти там, де твої́ дру́зі.
+        Е́мма: Ти ма́єш ра́цію!
+
+test:
+    - id: opinions-test-01
+      type: choose
+      prompt: 'Мені́ здає́ться, що ти ма́єш ра́цію.'
+      choices: ['Estoy seguro de que te equivocas.', 'Me parece que tienes razón.', 'Parece que tienes un motivo.']
+      answer: 'Me parece que tienes razón.'
+
+    - id: opinions-test-02
+      type: gap
+      text: 'Я не ___, що це до́бре.'
+      translation: 'No estoy segura de que esté bien.'
+      choices: ['впе́внений', 'зго́ден', 'впе́внена']
+      answers: ['впе́внена']
+
+    - id: opinions-test-03
+      type: translate
+      from: uk
+      prompt: 'Ця кварти́ра бі́льша, але́ доро́жча.'
+      answers:
+          [
+              'Este [piso|departamento|apartamento] es más grande, pero más caro.',
+              'Este [piso|departamento|apartamento] es más grande, pero cuesta más.',
+              'Este [piso|departamento|apartamento] es mayor, pero más caro.',
+          ]
+
+    - id: opinions-test-04
+      type: translate
+      from: es
+      prompt: 'Estoy de acuerdo contigo. (habla un hombre)'
+      answers: ['Я з тобо́ю зго́ден.', 'Я зго́ден з тобо́ю.', 'Зго́ден з тобо́ю.']
+
+    - id: opinions-test-05
+      type: gap
+      text: 'Ки́їв ___, ніж Полта́ва.'
+      translation: 'Kiev es más grande que Poltava.'
+      choices: ['бі́льший', 'бі́льша', 'бі́льше']
+      answers: ['бі́льший']
+
+    - id: opinions-test-06
+      type: listen
+      mode: pick
+      text: 'Говорі́ть, будь ла́ска, пові́льніше.'
+      translation: 'Hable más despacio, por favor.'
+      choices:
+          ['Говорі́ть, будь ла́ска, шви́дше.', 'Говорі́ть, будь ла́ска, пові́льніше.', 'Говорі́ть, будь ла́ска, украї́нською.']
+
+    - id: opinions-test-07
+      type: build
+      from: es
+      prompt: 'En mi opinión, la vida en el pueblo es más tranquila.'
+      answer: 'На мою́ ду́мку, життя́ в селі́ спокі́йніше.'
+      answers: ['На мою́ ду́мку, в селі́ життя́ спокі́йніше.']
+      distractors: ['спокі́йно', 'мій']
+
+    - id: opinions-test-08
+      type: choose
+      from: es
+      prompt: '¿Qué opina usted?'
+      choices: ['Що ти ду́маєш?', 'Що ви ду́маєш?', 'Що ви ду́маєте?']
+      answer: 'Що ви ду́маєте?'
+
+    - id: opinions-test-09
+      type: translate
+      from: uk
+      prompt: 'Мій брат моло́дший, але́ ви́щий за ме́не.'
+      answers:
+          [
+              'Mi hermano es menor, pero más alto que yo.',
+              'Mi hermano es más joven, pero más alto que yo.',
+              'Mi hermano es menor que yo, pero más alto.',
+              'Mi hermano es más joven que yo, pero más alto.',
+          ]
+
+    - id: opinions-test-10
+      type: listen
+      mode: type
+      text: 'Це ле́гше, ніж здає́ться.'
+      translation: 'Es más fácil de lo que parece.'
+
+    - id: opinions-test-11
+      type: translate
+      from: es
+      prompt: 'Hoy hace más frío que ayer.'
+      answers: ['Сього́дні холодні́ше, ніж [учо́ра|вчо́ра].']
