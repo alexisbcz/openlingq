@@ -1,0 +1,591 @@
+id: home
+title: Le logement
+description: Décrire son appartement et ses meubles, dire où sont les choses avec le datif, et accueillir un invité.
+cefr: A1
+words:
+    - { text: Wohnung, gloss: 'die Wohnung : l’appartement; le logement' }
+    - { text: Haus, gloss: 'das Haus : la maison' }
+    - { text: Küche, gloss: 'die Küche : la cuisine' }
+    - { text: Bad, gloss: 'das Bad : la salle de bains' }
+    - { text: Schlafzimmer, gloss: 'das Schlafzimmer : la chambre (à coucher)' }
+    - { text: Wohnzimmer, gloss: 'das Wohnzimmer : le salon; la salle de séjour' }
+    - { text: Balkon, gloss: 'der Balkon : le balcon' }
+    - { text: Garten, gloss: 'der Garten : le jardin' }
+    - { text: es gibt, gloss: il y a }
+    - { text: gibt, gloss: '(er, sie, es) donne (es gibt : il y a)', lemma: geben }
+    - { text: geben, gloss: donner }
+    - { text: hell, gloss: clair; lumineux }
+    - { text: dunkel, gloss: sombre }
+    - { text: neu, gloss: neuf; nouveau }
+    - { text: gemütlich, gloss: 'confortable; douillet, où l’on se sent bien' }
+    - { text: Möbel, gloss: 'die Möbel (pluriel) : les meubles' }
+    - { text: Tisch, gloss: 'der Tisch : la table' }
+    - { text: Stuhl, gloss: 'der Stuhl : la chaise' }
+    - { text: Stühle, gloss: chaises, lemma: Stuhl }
+    - { text: Sofa, gloss: 'das Sofa : le canapé' }
+    - { text: Schrank, gloss: 'der Schrank : l’armoire; le placard' }
+    - { text: Lampe, gloss: 'die Lampe : la lampe' }
+    - { text: Regal, gloss: 'das Regal : l’étagère; la bibliothèque (le meuble)' }
+    - { text: Fenster, gloss: 'das Fenster : la fenêtre; les fenêtres' }
+    - { text: Tür, gloss: 'die Tür : la porte' }
+    - { text: Bild, gloss: 'das Bild : le tableau; l’image' }
+    - { text: dem, gloss: 'le, la (mot en der ou das, au datif)', lemma: der }
+    - { text: unter, gloss: sous }
+    - { text: neben, gloss: à côté de }
+    - { text: hinter, gloss: derrière }
+    - { text: zwischen, gloss: entre }
+    - { text: liegen, gloss: 'être couché, posé à plat; (sie) sont posés' }
+    - { text: liegt, gloss: '(er, sie, es) est posé, se trouve (à plat)', lemma: liegen }
+    - { text: hängen, gloss: 'être accroché, pendre; (sie) sont accrochés' }
+    - { text: hängt, gloss: '(er, sie, es) est accroché', lemma: hängen }
+    - { text: Wand, gloss: 'die Wand : le mur' }
+    - { text: Boden, gloss: 'der Boden : le sol; le plancher' }
+    - { text: Schlüssel, gloss: 'der Schlüssel : la clé; les clés' }
+    - { text: Handy, gloss: 'das Handy : le portable (téléphone)' }
+    - { text: einem, gloss: 'un (mot en der ou das, au datif)', lemma: ein }
+    - { text: einer, gloss: 'une (mot en die, au datif)', lemma: ein }
+    - { text: meinem, gloss: 'mon (mot en der ou das, au datif)', lemma: mein }
+    - { text: meiner, gloss: 'ma (mot en die, au datif)', lemma: mein }
+    - { text: bei, gloss: chez; auprès de; près de }
+    - { text: Stadt, gloss: 'die Stadt : la ville' }
+    - { text: Dorf, gloss: 'das Dorf : le village' }
+    - { text: Land, gloss: 'das Land : le pays; la campagne (auf dem Land : à la campagne)' }
+    - { text: Zentrum, gloss: 'das Zentrum : le centre' }
+    - { text: Stock, gloss: 'der Stock : l’étage' }
+    - { text: ruhig, gloss: calme; tranquille }
+    - { text: laut, gloss: bruyant; fort }
+    - { text: Nachbar, gloss: 'der Nachbar : le voisin' }
+    - { text: Nachbarin, gloss: 'die Nachbarin : la voisine' }
+    - { text: Nachbarn, gloss: voisins, lemma: Nachbar }
+    - { text: herzlich willkommen, gloss: bienvenue ! (chaleureusement) }
+    - { text: herzlich, gloss: chaleureux; chaleureusement }
+    - { text: willkommen, gloss: bienvenu }
+    - { text: komm, gloss: viens ! (à un ami), lemma: kommen }
+    - { text: rein, gloss: 'dedans (dans komm rein : entre)' }
+    - { text: setz dich, gloss: assieds-toi ! }
+    - { text: setz, gloss: assieds ! pose ! (à un ami), lemma: setzen }
+    - { text: setzen, gloss: 'poser, mettre; sich setzen : s’asseoir' }
+    - { text: nimm, gloss: prends ! (à un ami), lemma: nehmen }
+    - { text: Platz, gloss: 'der Platz : la place; le siège; la place publique (Platz nehmen : s’asseoir)' }
+    - { text: zeigen, gloss: montrer }
+    - { text: zeige, gloss: (ich) montre, lemma: zeigen }
+    - { text: schau, gloss: regarde ! (à un ami), lemma: schauen }
+    - { text: schauen, gloss: regarder }
+    - { text: mal, gloss: donc (adoucit une demande); fois }
+    - { text: toll, gloss: super; génial }
+lessons:
+    - id: rooms
+      title: Mon appartement
+      tip: 'Es gibt, c’est « il y a », et ce qui suit est à l’accusatif : Es gibt einen Balkon. On demande Gibt es…?, « est-ce qu’il y a… ? », et on répond avec kein s’il n’y en a pas : Es gibt keinen Garten. Gemütlich n’a pas d’équivalent exact : c’est confortable, chaleureux, un endroit où l’on se sent bien.'
+      words:
+          [
+              Wohnung,
+              Haus,
+              Küche,
+              Bad,
+              Schlafzimmer,
+              Wohnzimmer,
+              Balkon,
+              Garten,
+              es gibt,
+              gibt,
+              geben,
+              hell,
+              dunkel,
+              neu,
+              gemütlich,
+          ]
+      exercises:
+          - id: rooms-01
+            type: choose
+            prompt: Die Wohnung hat drei Zimmer.
+            choices: [L’appartement a trois pièces., La maison a trois pièces., L’appartement a deux pièces.]
+            answer: L’appartement a trois pièces.
+          - id: rooms-02
+            type: match
+            pairs:
+                - [Küche, la cuisine]
+                - [Bad, la salle de bains]
+                - [Schlafzimmer, la chambre]
+                - [Wohnzimmer, le salon]
+                - [Garten, le jardin]
+          - id: rooms-03
+            type: gap
+            text: Es gibt ___ Balkon.
+            translation: Il y a un balcon.
+            choices: [einen, ein, eine]
+            answers: [einen]
+          - id: rooms-04
+            type: translate
+            from: de
+            prompt: Das Haus ist alt, aber sehr gemütlich.
+            answers: ['La maison est vieille, mais très [confortable|agréable|accueillante|chaleureuse|douillette].']
+          - id: rooms-05
+            type: build
+            from: fr
+            prompt: La cuisine est petite, mais claire.
+            answer: Die Küche ist klein, aber hell.
+            distractors: [dunkel, der]
+          - id: rooms-06
+            type: listen
+            mode: pick
+            text: Gibt es einen Garten?
+            translation: Il y a un jardin ?
+            choices: ['Gibt es einen Garten?', 'Gibt es einen Balkon?', 'Hat das Haus einen Garten?']
+          - id: rooms-07
+            type: translate
+            from: fr
+            prompt: L’appartement est neuf.
+            answers: [Die Wohnung ist neu.]
+          - id: rooms-08
+            type: gap
+            text: Das Wohnzimmer ist nicht hell, es ist ___.
+            translation: Le salon n’est pas clair, il est sombre.
+            answers: [dunkel]
+          - id: rooms-09
+            type: choose
+            from: fr
+            prompt: Il n’y a pas de salle de bains.
+            choices: [Es gibt kein Bad., Es gibt keine Bad., Es gibt keinen Bad.]
+            answer: Es gibt kein Bad.
+          - id: rooms-10
+            type: translate
+            from: fr
+            prompt: Il y a une cuisine ?
+            answers: ['Gibt es eine Küche?']
+          - id: rooms-11
+            type: translate
+            from: de
+            prompt: Wir haben ein Haus mit Garten.
+            answers: ['[Nous avons|On a] une maison avec [un |]jardin.']
+          - {
+                id: rooms-12,
+                type: speak,
+                text: 'Die Wohnung hat zwei Zimmer, eine Küche und ein Bad.',
+                translation: 'L’appartement a deux pièces, une cuisine et une salle de bains.',
+            }
+    - id: furniture
+      title: Les meubles
+      tip: 'Les meubles aussi s’apprennent avec leur article, souvent autre qu’en français : der Tisch (la table), der Stuhl (la chaise), der Schrank, die Lampe, die Tür, das Sofa, das Regal, das Fenster. Möbel est au pluriel, comme « les meubles » : Die Möbel sind neu.'
+      words: [Möbel, Tisch, Stuhl, Stühle, Sofa, Schrank, Lampe, Regal, Fenster, Tür, Bild]
+      exercises:
+          - id: furniture-01
+            type: match
+            pairs:
+                - [Tisch, la table]
+                - [Stuhl, la chaise]
+                - [Schrank, l’armoire]
+                - [Lampe, la lampe]
+                - [Fenster, la fenêtre]
+          - id: furniture-02
+            type: choose
+            from: fr
+            prompt: le canapé
+            choices: [das Sofa, der Sofa, die Sofa]
+            answer: das Sofa
+          - id: furniture-03
+            type: gap
+            text: ___ Tür ist rot.
+            translation: La porte est rouge.
+            choices: [Die, Der, Das]
+            answers: [Die]
+          - id: furniture-04
+            type: translate
+            from: de
+            prompt: Wir brauchen noch einen Tisch und vier Stühle.
+            answers:
+                [
+                    Il nous faut encore une table et quatre chaises.,
+                    Nous avons encore besoin d’une table et de quatre chaises.,
+                    '[Nous avons|On a] [encore |]besoin d’une table et de quatre chaises.',
+                ]
+          - id: furniture-05
+            type: build
+            from: fr
+            prompt: La pièce a deux fenêtres.
+            answer: Das Zimmer hat zwei Fenster.
+            distractors: [Tür, haben]
+          - { id: furniture-06, type: listen, mode: type, text: Das Regal ist neu., translation: L’étagère est neuve. }
+          - id: furniture-07
+            type: translate
+            from: fr
+            prompt: Les meubles sont très vieux.
+            answers: [Die Möbel sind sehr alt.]
+          - id: furniture-08
+            type: gap
+            text: Ich kaufe ___ Schrank.
+            translation: J’achète une armoire.
+            answers: [einen]
+          - id: furniture-09
+            type: choose
+            prompt: Das Bild ist schön.
+            choices: [Le tableau est beau., La fenêtre est belle., La lampe est belle.]
+            answer: Le tableau est beau.
+          - id: furniture-10
+            type: gap
+            text: Die Möbel ___ neu.
+            translation: Les meubles sont neufs.
+            choices: [sind, ist]
+            answers: [sind]
+          - id: furniture-11
+            type: translate
+            from: fr
+            prompt: Tu as besoin d’une lampe ?
+            answers: ['Brauchst du eine Lampe?']
+          - {
+                id: furniture-12,
+                type: speak,
+                text: 'Das Sofa ist alt, aber sehr gemütlich.',
+                translation: 'Le canapé est vieux, mais très confortable.',
+            }
+    - id: where
+      title: Où est-ce ?
+      tip: 'Pour dire où se trouve une chose, on met le datif après in, an, auf, unter, neben, hinter, vor et zwischen. Der et das deviennent dem, et die devient der : auf dem Tisch, im Schrank (in dem), an der Wand. Là où le français dit simplement « est », l’allemand précise souvent la position : liegen pour ce qui est posé à plat, stehen pour ce qui est debout, hängen pour ce qui est accroché. Das Buch liegt auf dem Tisch.'
+      words: [dem, unter, neben, hinter, zwischen, liegen, liegt, hängen, hängt, Wand, Boden, Schlüssel, Handy]
+      exercises:
+          - id: where-01
+            type: choose
+            prompt: Das Buch liegt auf dem Tisch.
+            choices: [Le livre est sur la table., Le livre est sous la table., Le livre est à côté de la table.]
+            answer: Le livre est sur la table.
+          - id: where-02
+            type: gap
+            text: Die Lampe steht neben ___ Sofa.
+            translation: La lampe est à côté du canapé.
+            choices: [dem, der, das]
+            answers: [dem]
+          - id: where-03
+            type: gap
+            text: Der Schlüssel liegt in ___ Küche.
+            translation: La clé est dans la cuisine.
+            choices: [der, dem, die]
+            answers: [der]
+          - id: where-04
+            type: match
+            pairs:
+                - [auf, sur]
+                - [unter, sous]
+                - [neben, à côté de]
+                - [hinter, derrière]
+                - [zwischen, entre]
+          - id: where-05
+            type: translate
+            from: de
+            prompt: Wo ist mein Handy? – Es liegt auf dem Sofa.
+            answers:
+                [
+                    'Où est mon portable ? [Il est|Il se trouve] sur le canapé.',
+                    'Où est mon [portable|téléphone] ? Il est sur le canapé.',
+                ]
+          - id: where-06
+            type: build
+            from: fr
+            prompt: Le tableau est accroché au mur.
+            answer: Das Bild hängt an der Wand.
+            distractors: [dem, auf]
+          - id: where-07
+            type: listen
+            mode: pick
+            text: Der Stuhl steht hinter der Tür.
+            translation: La chaise est derrière la porte.
+            choices: [Der Stuhl steht hinter der Tür., Der Stuhl steht vor der Tür., Der Stuhl steht neben der Tür.]
+          - id: where-08
+            type: translate
+            from: fr
+            prompt: Les clés sont par terre.
+            answers: [Die Schlüssel liegen auf dem Boden., Die Schlüssel sind auf dem Boden.]
+          - id: where-09
+            type: gap
+            text: Das Bad ist zwischen ___ Küche und dem Schlafzimmer.
+            translation: La salle de bains est entre la cuisine et la chambre.
+            answers: [der]
+          - id: where-10
+            type: choose
+            from: fr
+            prompt: Les chaussures sont sous le lit.
+            choices: [Die Schuhe sind unter dem Bett., Die Schuhe sind unter das Bett., Die Schuhe sind unter der Bett.]
+            answer: Die Schuhe sind unter dem Bett.
+          - id: where-11
+            type: translate
+            from: fr
+            prompt: Le portable est dans la chambre.
+            answers: [Das Handy ist im Schlafzimmer., Das Handy liegt im Schlafzimmer.]
+          - {
+                id: where-12,
+                type: speak,
+                text: Der Schlüssel liegt neben dem Handy.,
+                translation: La clé est à côté du portable.,
+            }
+    - id: neighbourhood
+      title: En ville ou à la campagne ?
+      tip: 'Ein et mein prennent aussi les terminaisons du datif : in einem Haus, in einer Wohnung, bei meinem Bruder, bei meiner Schwester. Bei, c’est exactement « chez » : bei meiner Schwester, « chez ma sœur ». Auf dem Land, c’est « à la campagne », et im Zentrum « au centre ». Les étages se comptent comme en France : im dritten Stock, « au troisième étage ». Attention, das Handy est un portable, pas un objet pratique.'
+      words:
+          [
+              einem,
+              einer,
+              meinem,
+              meiner,
+              bei,
+              Stadt,
+              Dorf,
+              Land,
+              Zentrum,
+              Stock,
+              ruhig,
+              laut,
+              Nachbar,
+              Nachbarin,
+              Nachbarn,
+          ]
+      exercises:
+          - id: neighbourhood-01
+            type: choose
+            prompt: Ich wohne in einem Dorf.
+            choices: [J’habite dans un village., J’habite dans une ville., J’habite à la campagne.]
+            answer: J’habite dans un village.
+          - id: neighbourhood-02
+            type: gap
+            text: Wir wohnen in ___ Wohnung im Zentrum.
+            translation: Nous habitons dans un appartement au centre.
+            choices: [einer, einem, eine]
+            answers: [einer]
+          - id: neighbourhood-03
+            type: gap
+            text: Ich wohne jetzt bei ___ Schwester.
+            translation: J’habite chez ma sœur maintenant.
+            choices: [meiner, meinem, meine]
+            answers: [meiner]
+          - id: neighbourhood-04
+            type: match
+            pairs:
+                - [Stadt, la ville]
+                - [Dorf, le village]
+                - [Nachbar, le voisin]
+                - [ruhig, calme]
+                - [laut, bruyant]
+          - id: neighbourhood-05
+            type: translate
+            from: de
+            prompt: Die Wohnung ist im dritten Stock.
+            answers: [L’appartement est au troisième étage., L’appartement est au 3e étage.]
+          - id: neighbourhood-06
+            type: build
+            from: fr
+            prompt: Mes parents habitent à la campagne.
+            answer: Meine Eltern wohnen auf dem Land.
+            distractors: [im, der]
+          - {
+                id: neighbourhood-07,
+                type: listen,
+                mode: type,
+                text: Es ist hier sehr ruhig.,
+                translation: C’est très calme ici.,
+            }
+          - id: neighbourhood-08
+            type: translate
+            from: fr
+            prompt: J’habite dans une maison.
+            answers: [Ich wohne in einem Haus.]
+          - id: neighbourhood-09
+            type: choose
+            from: fr
+            prompt: chez mon frère
+            choices: [bei meinem Bruder, bei meiner Bruder, bei mein Bruder]
+            answer: bei meinem Bruder
+          - id: neighbourhood-10
+            type: translate
+            from: fr
+            prompt: Les voisins sont très bruyants.
+            answers: [Die Nachbarn sind sehr laut.]
+          - id: neighbourhood-11
+            type: gap
+            text: Ich wohne in ___ Stadt.
+            translation: J’habite dans une ville.
+            answers: [einer]
+          - id: neighbourhood-12
+            type: translate
+            from: de
+            prompt: Wohnst du in der Stadt oder auf dem Land?
+            answers:
+                [
+                    'Tu habites en ville ou à la campagne ?',
+                    '[Est-ce que tu habites|Habites-tu] en ville ou à la campagne ?',
+                    'Tu vis en ville ou à la campagne ?',
+                ]
+          - {
+                id: neighbourhood-13,
+                type: speak,
+                text: Wir wohnen in einem Haus auf dem Land.,
+                translation: Nous habitons dans une maison à la campagne.,
+            }
+    - id: visit
+      title: Entre !
+      tip: 'Pour demander quelque chose à un ami, prenez la forme de du sans -st et mettez-la en tête, comme l’impératif français : du kommst devient Komm rein!, « entre ! ». Les verbes qui changent e en i le gardent : nimm, de nehmen. Avec Sie, le verbe vient d’abord et Sie le suit : Kommen Sie rein!, « entrez ! ». Mal rend la demande plus aimable : Schau mal!, « regarde donc ! ».'
+      words:
+          [
+              herzlich willkommen,
+              herzlich,
+              willkommen,
+              komm,
+              rein,
+              setz dich,
+              setz,
+              setzen,
+              nimm,
+              Platz,
+              zeigen,
+              zeige,
+              schau,
+              schauen,
+              mal,
+              toll,
+          ]
+      exercises:
+          - id: visit-01
+            type: choose
+            prompt: Komm rein!
+            choices: [Entre !, Viens avec nous !, Reviens !]
+            answer: Entre !
+          - id: visit-02
+            type: match
+            pairs:
+                - [willkommen, bienvenu]
+                - [toll, super]
+                - [Platz, la place]
+                - [zeigen, montrer]
+                - [schauen, regarder]
+          - id: visit-03
+            type: gap
+            text: ___ Platz, bitte!
+            translation: Prends place, s’il te plaît !
+            choices: [Nimm, Nehme, Nimmst]
+            answers: [Nimm]
+          - id: visit-04
+            type: translate
+            from: de
+            prompt: Herzlich willkommen! Kommen Sie rein!
+            answers:
+                [
+                    '[Bienvenue|Soyez les bienvenus|Soyez le bienvenu|Soyez la bienvenue] ! Entrez !',
+                    '[Bienvenue|Soyez les bienvenus|Soyez le bienvenu|Soyez la bienvenue] ! Entrez donc !',
+                ]
+          - id: visit-05
+            type: build
+            from: fr
+            prompt: Je te montre l’appartement.
+            answer: Ich zeige dir die Wohnung.
+            distractors: [dich, mir]
+          - id: visit-06
+            type: listen
+            mode: pick
+            text: Setz dich, bitte!
+            translation: Assieds-toi, s’il te plaît !
+            choices: ['Setz dich, bitte!', 'Komm rein, bitte!', 'Nimm Platz, bitte!']
+          - id: visit-07
+            type: translate
+            from: fr
+            prompt: Regarde, le balcon est super !
+            answers: ['Schau mal, der Balkon ist toll!', 'Schau, der Balkon ist toll!']
+          - id: visit-08
+            type: gap
+            text: ___ mal, das Bild!
+            translation: Regarde le tableau !
+            answers: [Schau]
+          - id: visit-09
+            type: choose
+            from: fr
+            prompt: Entrez ! (poli)
+            choices: [Kommen Sie rein!, Komm rein!, Kommst du rein!]
+            answer: Kommen Sie rein!
+          - id: visit-10
+            type: translate
+            from: fr
+            prompt: Tu veux boire quelque chose ?
+            answers: ['Möchtest du etwas trinken?']
+          - id: visit-11
+            type: translate
+            from: de
+            prompt: Die Wohnung ist toll! Das Wohnzimmer ist so hell.
+            answers:
+                [
+                    'L’appartement est [super|génial|magnifique] ! Le salon est si [clair|lumineux].',
+                    'L’appartement est [super|génial|magnifique] ! Le salon est tellement [clair|lumineux].',
+                ]
+          - {
+                id: visit-12,
+                type: speak,
+                text: Herzlich willkommen! Komm rein und setz dich.,
+                translation: Bienvenue ! Entre et assieds-toi.,
+            }
+reading:
+    title: Bei Felix
+    text: |
+        Felix: Hallo, Mia! Herzlich willkommen! Komm rein!
+        Mia: Hallo, Felix! Die Wohnung ist toll!
+        Felix: Danke! Ich zeige dir die Wohnung. Hier ist das Wohnzimmer. Es ist sehr hell.
+        Mia: Und das Sofa ist so gemütlich. Ist es neu?
+        Felix: Nein, das Sofa ist alt. Aber der Tisch und die Stühle sind neu.
+        Mia: Wo ist die Küche?
+        Felix: Die Küche ist neben dem Bad. Sie ist klein, aber es gibt einen Balkon.
+        Mia: Schön! Und wie sind die Nachbarn?
+        Felix: Sehr nett, und es ist hier ruhig. Die Wohnung ist im dritten Stock, aber sie ist im Zentrum.
+        Mia: Und wo ist dein Schlafzimmer?
+        Felix: Hinter der Tür hier. Aber ich räume es morgen auf! Setz dich, bitte. Möchtest du etwas trinken?
+        Mia: Ja, gern. Ein Glas Wasser, bitte.
+test:
+    - id: home-test-01
+      type: gap
+      text: Das Handy liegt auf ___ Tisch.
+      translation: Le portable est sur la table.
+      choices: [dem, der, den]
+      answers: [dem]
+    - id: home-test-02
+      type: translate
+      from: fr
+      prompt: Il y a un jardin.
+      answers: [Es gibt einen Garten.]
+    - id: home-test-03
+      type: choose
+      prompt: Wir wohnen auf dem Land.
+      choices: [Nous habitons à la campagne., Nous habitons en ville., Nous habitons dans un village.]
+      answer: Nous habitons à la campagne.
+    - id: home-test-04
+      type: build
+      from: fr
+      prompt: La lampe est à côté de la porte.
+      answer: Die Lampe steht neben der Tür.
+      distractors: [dem, hinter]
+    - id: home-test-05
+      type: translate
+      from: de
+      prompt: Das Bild hängt an der Wand.
+      answers: ['Le tableau est [accroché |]au mur.']
+    - id: home-test-06
+      type: gap
+      text: Ich wohne in ___ Haus.
+      translation: J’habite dans une maison.
+      choices: [einem, einer, ein]
+      answers: [einem]
+    - {
+          id: home-test-07,
+          type: listen,
+          mode: type,
+          text: 'Die Küche ist klein, aber hell.',
+          translation: 'La cuisine est petite, mais claire.',
+      }
+    - id: home-test-08
+      type: translate
+      from: fr
+      prompt: Assieds-toi !
+      answers: [Nimm Platz!, Setz dich!]
+    - id: home-test-09
+      type: choose
+      from: fr
+      prompt: Les meubles sont neufs.
+      choices: [Die Möbel sind neu., Die Möbel ist neu., Das Möbel sind neu.]
+      answer: Die Möbel sind neu.
+    - id: home-test-10
+      type: gap
+      text: Der Schlüssel ist im ___.
+      translation: La clé est dans l’armoire.
+      answers: [Schrank]
