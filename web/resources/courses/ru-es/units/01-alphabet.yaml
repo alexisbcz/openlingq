@@ -1,0 +1,454 @@
+id: alphabet
+title: Leer el cirílico
+description: Leer el alfabeto ruso con palabras reales, grupo de letras a grupo de letras.
+cefr: A1
+letters: [К, М, Т, Э, Р, В, Н]
+words:
+    - { text: ма́ма, gloss: mamá; madre }
+    - { text: кот, gloss: 'gato (un gato macho, o cualquier gato)' }
+    - { text: там, gloss: allí; ahí; allá }
+    - { text: кто, gloss: quién }
+    - { text: э́то, gloss: esto es; eso es; es; esto }
+    - { text: а, gloss: y; pero (al contrastar dos cosas) }
+    - { text: нет, gloss: 'no' }
+    - { text: не, gloss: no (delante de una palabra) }
+    - { text: вот, gloss: aquí está; aquí tienes; mira (al señalar) }
+    - { text: он, gloss: él; también una cosa masculina }
+    - { text: она́, gloss: ella; también una cosa femenina }
+    - { text: сестра́, gloss: hermana }
+    - { text: сок, gloss: zumo; jugo }
+    - { text: нос, gloss: nariz }
+    - { text: мо́ре, gloss: mar }
+    - { text: метро́, gloss: metro }
+    - { text: рестора́н, gloss: restaurante }
+    - { text: да, gloss: sí }
+    - { text: где, gloss: dónde }
+    - { text: дом, gloss: casa; edificio }
+    - { text: до́ма, gloss: en casa }
+    - { text: брат, gloss: hermano }
+    - { text: па́па, gloss: papá; padre }
+    - { text: и, gloss: y }
+    - { text: мой, gloss: mi (con una palabra masculina) }
+    - { text: такси́, gloss: taxi }
+    - { text: суп, gloss: sopa }
+    - { text: парк, gloss: parque }
+    - { text: фо́то, gloss: foto }
+    - { text: что, gloss: qué }
+    - { text: чай, gloss: té }
+    - { text: ры́ба, gloss: pescado; pez }
+    - { text: сыр, gloss: queso }
+    - { text: хорошо́, gloss: bien; vale; de acuerdo }
+    - { text: борщ, gloss: borsch (sopa de remolacha) }
+    - { text: у́лица, gloss: calle }
+    - { text: муж, gloss: marido }
+    - { text: жена́, gloss: mujer; esposa }
+    - { text: шко́ла, gloss: escuela; colegio }
+    - { text: я, gloss: yo }
+    - { text: моя́, gloss: mi (con una palabra femenina) }
+    - { text: тётя, gloss: tía }
+    - { text: дя́дя, gloss: tío }
+    - { text: семья́, gloss: familia }
+    - { text: меню́, gloss: menú; carta }
+    - { text: ночь, gloss: noche }
+    - { text: день, gloss: día }
+    - { text: подъе́зд, gloss: portal; entrada de un edificio de pisos }
+lessons:
+    - id: letters-familiar
+      title: Letras conocidas
+      tip: 'Seis letras rusas se parecen a las nuestras y suenan casi igual: А (a), К (k, la c de «casa»), М (m), О (o), Т (t) y Э (e, como en «mesa»). La marca sobre una vocal señala la sílaba tónica, como en ма́ма. No es una tilde española: los libros rusos no la escriben, y tú nunca la tecleas. Para escribir en ruso, añade el teclado ruso en tu dispositivo.'
+      words: [ма́ма, кот, там, кто, э́то, а]
+      exercises:
+          - id: letters-familiar-01
+            type: match
+            pairs:
+                - [ма́ма, mamá]
+                - [кот, gato]
+                - [там, allí]
+                - [кто, quién]
+          - id: letters-familiar-02
+            type: choose
+            prompt: Кот
+            choices: [gato, mamá, allí]
+            answer: gato
+          - id: letters-familiar-03
+            type: choose
+            prompt: Там
+            choices: [allí, quién, esto]
+            answer: allí
+          - id: letters-familiar-04
+            type: listen
+            mode: pick
+            text: Э́то кот.
+            translation: Es un gato.
+            choices: [Э́то кот., Э́то ма́ма., Там кот.]
+          - id: letters-familiar-05
+            type: choose
+            from: es
+            prompt: Mamá
+            choices: [ма́ма, кот, там]
+            answer: ма́ма
+          - id: letters-familiar-06
+            type: gap
+            text: ___ э́то?
+            translation: ¿Quién es?
+            choices: [Кто, Кот]
+            answers: [Кто]
+          - id: letters-familiar-07
+            type: translate
+            prompt: Э́то ма́ма.
+            answers: ['[Es|Esta es|Esa es] [mamá|mi mamá|mi madre|la madre|una madre].']
+          - id: letters-familiar-08
+            type: translate
+            prompt: Кто э́то?
+            answers: ['¿Quién es?', '¿Quién es [este|esta|ese|esa|él|ella]?']
+          - id: letters-familiar-09
+            type: build
+            from: es
+            prompt: ¿Quién está ahí?
+            answer: Кто там?
+            distractors: [кот, э́то]
+          - { id: letters-familiar-10, type: listen, mode: type, text: Там кот., translation: Allí hay un gato. }
+          - id: letters-familiar-11
+            type: translate
+            prompt: А э́то кто?
+            answers: ['¿Y quién es?', '¿Y quién es [este|esta|ese|esa|él|ella]?', '¿Y [este|esta|ese|esa] quién es?']
+          - { id: letters-familiar-12, type: speak, text: Э́то ма́ма., translation: Es mamá. }
+          - id: letters-familiar-13
+            type: match
+            pairs:
+                - [К, k]
+                - [М, m]
+                - [Т, t]
+                - [Э, e]
+    - id: letters-false-friends
+      title: Letras que engañan
+      tip: 'Estas letras parecen latinas, pero suenan distinto. Ojo con В: no es una b, sino una v de verdad, con los dientes sobre el labio, como en inglés o en francés; el ruso distingue v de b, y la b es otra letra, Б. Е es ye (como en «yema»), Н es n, Р es una r vibrante, como en «pero» o «perro», С es s, У es u, y Х suena como nuestra jota de «jamón», aunque más suave. Así, нет se lee «niet» y сок, «sok». La о átona suena casi como а: она́ se lee «aNA».'
+      words: [нет, не, вот, он, она́, сестра́, сок, нос, мо́ре, метро́, рестора́н]
+      exercises:
+          - id: letters-false-friends-01
+            type: match
+            pairs:
+                - [нет, 'no']
+                - [сок, zumo]
+                - [мо́ре, mar]
+                - [нос, nariz]
+                - [сестра́, hermana]
+          - id: letters-false-friends-02
+            type: choose
+            prompt: Метро́
+            choices: [el metro, el mar, un restaurante]
+            answer: el metro
+          - id: letters-false-friends-03
+            type: listen
+            mode: pick
+            text: Вот сок.
+            translation: Aquí está el zumo.
+            choices: [Вот сок., Вот нос., Вот кот.]
+          - id: letters-false-friends-04
+            type: choose
+            from: es
+            prompt: Ella
+            choices: [она́, он, нос]
+            answer: она́
+          - id: letters-false-friends-05
+            type: gap
+            text: Э́то ___ кот.
+            translation: No es un gato.
+            choices: [не, нет]
+            answers: [не]
+          - id: letters-false-friends-06
+            type: translate
+            prompt: Нет, э́то не сок.
+            answers: ['No, no es [zumo|jugo|el zumo|el jugo|un zumo|un jugo].']
+          - id: letters-false-friends-07
+            type: build
+            from: es
+            prompt: Aquí está el restaurante.
+            answer: Вот рестора́н.
+            distractors: [нет, он]
+          - id: letters-false-friends-08
+            type: translate
+            from: es
+            prompt: Ella está allí.
+            answers: [Она́ там., Там она́.]
+          - { id: letters-false-friends-09, type: listen, mode: type, text: Э́то мо́ре., translation: Es el mar. }
+          - id: letters-false-friends-10
+            type: translate
+            prompt: Он там?
+            answers: ['¿[Él |]está [allí|ahí|allá]?', '¿Está él [allí|ahí|allá]?']
+          - id: letters-false-friends-11
+            type: listen
+            mode: pick
+            text: Кто она́?
+            translation: ¿Quién es ella?
+            choices: ['Кто она́?', 'Кто он?', 'Кто там?']
+          - { id: letters-false-friends-12, type: speak, text: Вот метро́., translation: Aquí está el metro. }
+          - id: letters-false-friends-13
+            type: choose
+            from: es
+            prompt: ¿Qué letra suena como la r?
+            choices: [Р, В, Н]
+            answer: Р
+    - id: letters-new-shapes
+      title: Formas nuevas
+      tip: 'Estas letras son nuevas: Б (b), Г (g, siempre como en «gato», también delante de е e и: nunca como en «gente»), Д (d), З (una s sonora, como la z inglesa de «zoo», nunca la z de «zapato»), И (i), Й (una y breve, como en «hoy»), Л (l), П (p) y Ф (f). El ruso no tiene artículos, ni el, ni un, y en presente no usa ni «ser» ni «estar» en frases como Па́па до́ма: «papá está en casa».'
+      words: [да, где, дом, до́ма, брат, па́па, и, мой, такси́, суп, парк, фо́то]
+      exercises:
+          - id: letters-new-shapes-01
+            type: match
+            pairs:
+                - [да, sí]
+                - [где, dónde]
+                - [брат, hermano]
+                - [па́па, papá]
+                - [суп, sopa]
+          - id: letters-new-shapes-02
+            type: choose
+            prompt: Дом
+            choices: [casa, papá, dónde]
+            answer: casa
+          - id: letters-new-shapes-03
+            type: choose
+            from: es
+            prompt: En casa
+            choices: [до́ма, дом, да]
+            answer: до́ма
+          - id: letters-new-shapes-04
+            type: listen
+            mode: pick
+            text: Где па́па?
+            translation: ¿Dónde está papá?
+            choices: ['Где па́па?', 'Где брат?', 'Где парк?']
+          - id: letters-new-shapes-05
+            type: gap
+            text: ___ ма́ма?
+            translation: ¿Dónde está mamá?
+            choices: [Где, Да]
+            answers: [Где]
+          - id: letters-new-shapes-06
+            type: translate
+            prompt: Па́па до́ма.
+            answers: ['[Papá|Mi papá|Mi padre|El padre] está en casa.']
+          - id: letters-new-shapes-07
+            type: build
+            from: es
+            prompt: Este es mi hermano.
+            answer: Э́то мой брат.
+            distractors: [она́, сестра́]
+          - id: letters-new-shapes-08
+            type: translate
+            prompt: Да, э́то мой дом.
+            answers: ['Sí, [esta es|es|esa es] mi casa.']
+          - id: letters-new-shapes-09
+            type: translate
+            from: es
+            prompt: ¿Dónde está el taxi?
+            answers: ['Где такси́?']
+          - { id: letters-new-shapes-10, type: listen, mode: type, text: Вот парк., translation: Aquí está el parque. }
+          - id: letters-new-shapes-11
+            type: translate
+            prompt: Ма́ма и па́па до́ма.
+            answers:
+                [
+                    '[Mamá y papá|Papá y mamá|Mi madre y mi padre|Mi padre y mi madre|Mi mamá y mi papá|Mis padres] están en casa.',
+                ]
+          - { id: letters-new-shapes-12, type: speak, text: 'Где фо́то?', translation: '¿Dónde está la foto?' }
+    - id: letters-hushing
+      title: Sonidos chicheantes
+      tip: 'Ч es nuestra ch de «chico», y Ц es ts, como en «pizza» dicho a la italiana. Ш suena como cuando pedimos silencio: «¡shh!». Ж es el mismo sonido, pero sonoro, como la y de «yo» en Buenos Aires. Щ es una sh larga y suave. Ы no existe en español: di «i» con la lengua echada hacia atrás. Что, «qué», se pronuncia «shto».'
+      words: [что, чай, ры́ба, сыр, хорошо́, борщ, у́лица, муж, жена́, шко́ла]
+      exercises:
+          - id: letters-hushing-01
+            type: match
+            pairs:
+                - [чай, té]
+                - [ры́ба, pescado]
+                - [сыр, queso]
+                - [муж, marido]
+                - [жена́, esposa]
+          - id: letters-hushing-02
+            type: choose
+            prompt: Что э́то?
+            choices: ['¿Qué es esto?', '¿Quién es?', '¿Dónde está?']
+            answer: ¿Qué es esto?
+          - id: letters-hushing-03
+            type: listen
+            mode: pick
+            text: Э́то борщ.
+            translation: Es borsch.
+            choices: [Э́то борщ., Э́то суп., Э́то сок.]
+          - id: letters-hushing-04
+            type: choose
+            from: es
+            prompt: Escuela
+            choices: [шко́ла, у́лица, ры́ба]
+            answer: шко́ла
+          - id: letters-hushing-05
+            type: gap
+            text: Что э́то? Э́то ___.
+            translation: ¿Qué es esto? Es queso.
+            choices: [сыр, сок, суп]
+            answers: [сыр]
+          - id: letters-hushing-06
+            type: translate
+            prompt: Э́то чай? Да, хорошо́.
+            answers:
+                [
+                    '¿Es té? Sí, bien.',
+                    '¿Esto es té? Sí, bien.',
+                    '¿Es té? Sí, vale.',
+                    '¿Esto es té? Sí, vale.',
+                    '¿Es té? Sí, de acuerdo.',
+                    '¿Es té? Sí, muy bien.',
+                    '¿Es [el |un |]té? Sí, [bien|vale|muy bien|de acuerdo|bueno].',
+                ]
+          - id: letters-hushing-07
+            type: build
+            from: es
+            prompt: ¿Dónde está la escuela?
+            answer: Где шко́ла?
+            distractors: [что, у́лица]
+          - id: letters-hushing-08
+            type: translate
+            from: es
+            prompt: Este es mi marido.
+            answers: [Э́то мой муж.]
+          - { id: letters-hushing-09, type: listen, mode: type, text: Вот у́лица., translation: Aquí está la calle. }
+          - id: letters-hushing-10
+            type: translate
+            prompt: Вот ры́ба и сыр.
+            answers:
+                ['Aquí [está|están|hay|tienes] [el pescado|pescado] y [el queso|queso].', Aquí tienes pescado y queso.]
+          - id: letters-hushing-11
+            type: listen
+            mode: pick
+            text: Где шко́ла?
+            translation: ¿Dónde está la escuela?
+            choices: ['Где шко́ла?', 'Где у́лица?', 'Где жена́?']
+          - { id: letters-hushing-12, type: speak, text: Хорошо́!, translation: ¡Bien! }
+    - id: letters-soft
+      title: Letras blandas
+      tip: 'Я (ya), Ю (yu), Ё (yo) y Е (ye) son vocales con un sonido y delante. Ё siempre es tónica, y a menudo se imprime como Е: puedes escribir е en lugar de ё. Ь, el signo blando, no suena: ablanda la consonante anterior, como la ñ ablanda la n. Por eso день suena casi «dieñ». Ъ, el signo duro, es poco frecuente: separa un sonido y de lo anterior, como en подъе́зд.'
+      words: [я, моя́, тётя, дя́дя, семья́, меню́, ночь, день, подъе́зд]
+      exercises:
+          - id: letters-soft-01
+            type: match
+            pairs:
+                - [я, yo]
+                - [тётя, tía]
+                - [дя́дя, tío]
+                - [ночь, noche]
+                - [день, día]
+          - id: letters-soft-02
+            type: choose
+            prompt: Моя́ семья́
+            choices: [mi familia, mi tía, mi hermana]
+            answer: mi familia
+          - id: letters-soft-03
+            type: choose
+            from: es
+            prompt: Mi hermana
+            choices: [моя́ сестра́, мой брат, моя́ тётя]
+            answer: моя́ сестра́
+          - id: letters-soft-04
+            type: gap
+            text: Э́то ___ сестра́.
+            translation: Esta es mi hermana.
+            choices: [моя́, мой]
+            answers: [моя́]
+          - id: letters-soft-05
+            type: gap
+            text: Э́то ___ дя́дя.
+            translation: Este es mi tío.
+            choices: [мой, моя́]
+            answers: [мой]
+          - id: letters-soft-06
+            type: listen
+            mode: pick
+            text: Вот меню́.
+            translation: Aquí está el menú.
+            choices: [Вот меню́., Вот мо́ре., Вот метро́.]
+          - id: letters-soft-07
+            type: translate
+            prompt: Я до́ма.
+            answers: ['[Yo |]estoy en casa.']
+          - id: letters-soft-08
+            type: build
+            from: es
+            prompt: ¿Dónde está el portal?
+            answer: Где подъе́зд?
+            distractors: [что, дом]
+          - id: letters-soft-09
+            type: translate
+            from: es
+            prompt: Esta es mi tía.
+            answers: [Э́то моя́ тётя.]
+          - { id: letters-soft-10, type: listen, mode: type, text: Моя́ тётя до́ма., translation: Mi tía está en casa. }
+          - id: letters-soft-11
+            type: translate
+            prompt: Э́то моя́ семья́.
+            answers: ['[Esta es|Esa es|Es|Aquí está] mi familia.']
+          - { id: letters-soft-12, type: speak, text: 'Да, э́то моя́ семья́.', translation: 'Sí, esta es mi familia.' }
+reading:
+    title: Мой дом
+    text: |
+        Вот моя́ у́лица, а вот мой дом.
+        Э́то моя́ семья́. Вот ма́ма, вот па́па.
+        Э́то мой брат, а э́то моя́ сестра́.
+        Кто там? Э́то моя́ тётя и мой дя́дя.
+        А где кот? Кот до́ма. Вот он!
+        Брат: Ма́ма, где сок?
+        Ма́ма: Сок там. А вот чай.
+        Па́па: Что э́то? Суп?
+        Ма́ма: Да, э́то борщ. А вот ры́ба и сыр.
+        Па́па: Хорошо́!
+        Ночь. Семья́ до́ма.
+test:
+    - id: alphabet-test-01
+      type: choose
+      prompt: Сестра́
+      choices: [hermana, tía, esposa]
+      answer: hermana
+    - id: alphabet-test-02
+      type: choose
+      from: es
+      prompt: ¿Dónde?
+      choices: ['Где?', 'Да?', 'Кто?']
+      answer: Где?
+    - id: alphabet-test-03
+      type: listen
+      mode: pick
+      text: Э́то моя́ тётя.
+      translation: Esta es mi tía.
+      choices: [Э́то моя́ тётя., Э́то моя́ сестра́., Э́то мой дя́дя.]
+    - id: alphabet-test-04
+      type: gap
+      text: Где ___ брат?
+      translation: ¿Dónde está mi hermano?
+      choices: [мой, моя́]
+      answers: [мой]
+    - id: alphabet-test-05
+      type: translate
+      prompt: Э́то не чай, э́то сок.
+      answers:
+          [
+              'No es té, es [zumo|jugo].',
+              '[Esto|Eso] no es té, es [zumo|jugo].',
+              'No es [el |un |]té, es [el |un |][zumo|jugo].',
+          ]
+    - id: alphabet-test-06
+      type: build
+      from: es
+      prompt: Mi marido está en casa.
+      answer: Мой муж до́ма.
+      distractors: [моя́, дом]
+    - id: alphabet-test-07
+      type: translate
+      from: es
+      prompt: ¿Quién es?
+      answers: ['Кто э́то?']
+    - { id: alphabet-test-08, type: listen, mode: type, text: Па́па там., translation: Papá está allí. }
+    - id: alphabet-test-09
+      type: translate
+      prompt: Где рестора́н?
+      answers: ['¿Dónde está el restaurante?', '¿Dónde hay un restaurante?']
