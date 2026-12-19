@@ -1,0 +1,788 @@
+id: cooking
+title: Cuisiner pour des amis
+description: Compter les gens et les choses avec le génitif pluriel, dire ce dont on a besoin, suivre une recette et préparer une fête.
+cefr: B1
+words:
+    - { text: помидо́р, gloss: tomate }
+    - { text: помидо́ры, gloss: tomates, lemma: помидо́р }
+    - { text: помидо́ров, gloss: 'tomates (après пять, мно́го)', lemma: помидо́р }
+    - { text: огуре́ц, gloss: concombre }
+    - { text: огурцы́, gloss: concombres, lemma: огуре́ц }
+    - { text: огурцо́в, gloss: 'concombres (après пять, мно́го)', lemma: огуре́ц }
+    - { text: не́сколько, gloss: plusieurs ; quelques }
+    - { text: биле́тов, gloss: 'billets (après пять, мно́го)', lemma: биле́т }
+    - { text: музе́ев, gloss: 'musées (après пять, мно́го)', lemma: музе́й }
+    - { text: враче́й, gloss: 'médecins (après пять, мно́го)', lemma: врач }
+    - { text: друзья́, gloss: amis, lemma: друг }
+    - { text: друзе́й, gloss: 'amis (après пять, мно́го ; en complément)', lemma: друг }
+    - { text: магази́нов, gloss: 'magasins (après пять, мно́го)', lemma: магази́н }
+    - { text: купи́ли, gloss: ont acheté ; avons acheté, lemma: купи́ть }
+    - { text: стака́нов, gloss: 'verres (après пять, мно́го)', lemma: стака́н }
+    - { text: рестора́нов, gloss: 'restaurants (après пять, мно́го)', lemma: рестора́н }
+    - { text: больни́ца, gloss: hôpital }
+    - { text: больни́це, gloss: hôpital (après в), lemma: больни́ца }
+    - { text: тут, gloss: ici }
+    - { text: книг, gloss: 'livres (après пять, мно́го)', lemma: кни́га }
+    - { text: буты́лки, gloss: 'bouteilles ; bouteille (après два, три, четы́ре)', lemma: буты́лка }
+    - { text: буты́лок, gloss: 'bouteilles (après пять, мно́го)', lemma: буты́лка }
+    - { text: я́блок, gloss: 'pommes (après пять, мно́го)', lemma: я́блоко }
+    - { text: яйцо́, gloss: œuf }
+    - { text: я́йца, gloss: 'œufs ; œuf (après два, три, четы́ре)', lemma: яйцо́ }
+    - { text: яи́ц, gloss: 'œufs (après пять, мно́го)', lemma: яйцо́ }
+    - { text: ча́шки, gloss: 'tasses ; tasse (après два, три, четы́ре)', lemma: ча́шка }
+    - { text: ча́шек, gloss: 'tasses (après пять, мно́го)', lemma: ча́шка }
+    - { text: неде́ли, gloss: 'semaines ; semaine (après два, три, четы́ре)', lemma: неде́ля }
+    - { text: неде́ль, gloss: 'semaines (après пять, мно́го)', lemma: неде́ля }
+    - { text: ко́мнат, gloss: 'pièces ; chambres (après пять, мно́го)', lemma: ко́мната }
+    - { text: ме́сто, gloss: place ; endroit }
+    - { text: мест, gloss: 'places (après пять, мно́го)', lemma: ме́сто }
+    - { text: помидо́ра, gloss: 'tomates ; tomate (après два, три, четы́ре)', lemma: помидо́р }
+    - { text: вы́пил, gloss: a bu (jusqu’au bout ; un homme), lemma: вы́пить }
+    - { text: вы́пить, gloss: boire (jusqu’au bout ; perfectif) }
+    - { text: зал, gloss: salle }
+    - { text: за́ле, gloss: salle (après в), lemma: зал }
+    - { text: э́том, gloss: 'ce ; cet (masculin et neutre, après в, на, о)', lemma: э́тот }
+    - { text: челове́к, gloss: 'personne ; personnes (après un nombre : пять челове́к)' }
+    - { text: лю́ди, gloss: gens ; personnes, lemma: челове́к }
+    - { text: люде́й, gloss: 'gens (après мно́го, ма́ло ; en complément)', lemma: челове́к }
+    - { text: дете́й, gloss: 'enfants (après мно́го, ма́ло, пять)', lemma: ребёнок }
+    - { text: гость, gloss: invité }
+    - { text: госте́й, gloss: 'invités (après мно́го, пять ; en complément)', lemma: гость }
+    - { text: сосе́д, gloss: voisin }
+    - { text: сосе́ди, gloss: voisins, lemma: сосе́д }
+    - { text: сосе́дей, gloss: 'voisins (après мно́го, пять ; en complément)', lemma: сосе́д }
+    - { text: пригласи́ть, gloss: inviter }
+    - { text: приглашу́, gloss: j’inviterai, lemma: пригласи́ть }
+    - { text: пригласи́ла, gloss: a invité (une femme), lemma: пригласи́ть }
+    - { text: пригласи́л, gloss: a invité (un homme), lemma: пригласи́ть }
+    - { text: пригласи́ли, gloss: ont invité ; avons invité, lemma: пригласи́ть }
+    - { text: бра́тья, gloss: frères, lemma: брат }
+    - { text: бра́тьев, gloss: 'frères (après мно́го, пять ; en complément)', lemma: брат }
+    - { text: всё, gloss: 'tout (все : tout le monde, tous)' }
+    - { text: прийти́, gloss: venir ; arriver (à pied) }
+    - { text: пришли́, gloss: sont venus ; sont arrivés, lemma: прийти́ }
+    - { text: пра́зднике, gloss: fête (après на), lemma: пра́здник }
+    - { text: день рожде́ния, gloss: anniversaire }
+    - { text: рожде́ния, gloss: naissance (dans день рожде́ния), lemma: рожде́ние }
+    - { text: рожде́ние, gloss: naissance }
+    - { text: испо́лнилось, gloss: 'a eu (un âge : ей испо́лнилось 20 лет, elle a eu 20 ans)', lemma: испо́лниться }
+    - { text: испо́лниться, gloss: avoir (un âge) ; se réaliser }
+    - { text: пра́здник, gloss: fête ; jour férié }
+    - { text: ве́село, gloss: amusant (c’est amusant) ; gaiement }
+    - { text: э́той, gloss: 'cette (féminin, après в, на, о, у)', lemma: э́та }
+    - { text: мои́х, gloss: 'mes (pluriel, en complément ; après у, нет)', lemma: мой }
+    - { text: свои́х, gloss: 'mes ; tes ; ses ; leurs (à soi ; pluriel, en complément)', lemma: свой }
+    - { text: свой, gloss: 'son propre ; à soi (mon, ton, son, notre, leur)' }
+    - { text: ну́жен, gloss: 'nécessaire (masculin : мне ну́жен, j’ai besoin de)' }
+    - { text: нужна́, gloss: nécessaire (féminin), lemma: ну́жен }
+    - { text: ну́жно, gloss: nécessaire (neutre) ; il faut, lemma: ну́жен }
+    - { text: нужны́, gloss: nécessaires (pluriel), lemma: ну́жен }
+    - { text: соль, gloss: sel }
+    - { text: мука́, gloss: farine }
+    - { text: ма́сло, gloss: beurre ; huile }
+    - { text: лук, gloss: oignon ; oignons }
+    - { text: нож, gloss: couteau }
+    - { text: ло́жка, gloss: cuillère }
+    - { text: ви́лка, gloss: fourchette }
+    - { text: таре́лка, gloss: assiette }
+    - { text: кастрю́ля, gloss: casserole ; marmite }
+    - { text: сковорода́, gloss: poêle }
+    - { text: таре́лки, gloss: 'assiettes ; assiette (après два, три, четы́ре)', lemma: таре́лка }
+    - { text: таре́лок, gloss: 'assiettes (après пять, мно́го)', lemma: таре́лка }
+    - { text: ви́лки, gloss: 'fourchettes ; fourchette (après два, три, четы́ре)', lemma: ви́лка }
+    - { text: ви́лок, gloss: 'fourchettes (après пять, мно́го)', lemma: ви́лка }
+    - { text: реце́пт, gloss: recette }
+    - { text: вари́ть, gloss: faire bouillir ; faire cuire (à l’eau) }
+    - { text: ва́рим, gloss: nous faisons cuire ; nous faisons bouillir, lemma: вари́ть }
+    - { text: свари́ть, gloss: 'faire cuire (à l’eau, jusqu’au bout ; perfectif)' }
+    - { text: свари́ла, gloss: a fait cuire (une femme), lemma: свари́ть }
+    - { text: жа́рить, gloss: faire frire ; faire revenir }
+    - { text: жа́рим, gloss: nous faisons frire ; nous faisons revenir, lemma: жа́рить }
+    - { text: пожа́рить, gloss: faire frire (jusqu’au bout ; perfectif) }
+    - { text: пожа́рил, gloss: a fait frire ; a fait cuire (un homme), lemma: пожа́рить }
+    - { text: ре́зать, gloss: couper }
+    - { text: ре́жем, gloss: nous coupons, lemma: ре́зать }
+    - { text: наре́зать, gloss: couper ; émincer (jusqu’au bout ; perfectif) }
+    - { text: наре́зала, gloss: a coupé (une femme), lemma: наре́зать }
+    - { text: доба́вить, gloss: ajouter (une fois ; perfectif) }
+    - { text: доба́вь, gloss: ajoute, lemma: доба́вить }
+    - { text: добавля́ем, gloss: nous ajoutons, lemma: добавля́ть }
+    - { text: доба́вим, gloss: nous ajouterons, lemma: доба́вить }
+    - { text: добавля́ть, gloss: ajouter (imperfectif) }
+    - { text: положи́ть, gloss: mettre ; poser (à plat ; perfectif) }
+    - { text: кладём, gloss: nous mettons, lemma: класть }
+    - { text: класть, gloss: mettre ; poser (à plat) }
+    - { text: торт, gloss: gâteau }
+    - { text: блю́до, gloss: plat (cuisiné) }
+    - { text: блюд, gloss: 'plats (après мно́го, пять)', lemma: блю́до }
+    - { text: вку́сных, gloss: 'bons ; délicieux (pluriel, après мно́го, нет)', lemma: вку́сный }
+    - { text: своему́, gloss: 'son propre (masculin et neutre, après по, к)', lemma: свой }
+    - { text: реце́пту, gloss: 'recette (après по : по реце́пту, selon la recette)', lemma: реце́пт }
+    - { text: по, gloss: le long de ; selon (по реце́пту) }
+    - { text: поста́вить, gloss: mettre ; poser (debout ; perfectif) }
+    - { text: поста́вили, gloss: ont mis ; avons mis (debout), lemma: поста́вить }
+    - { text: ножи́, gloss: couteaux, lemma: нож }
+    - { text: ноже́й, gloss: 'couteaux (après мно́го, пять)', lemma: нож }
+    - { text: съесть, gloss: manger (jusqu’au bout ; perfectif) }
+    - { text: съе́ли, gloss: ont mangé (tout), lemma: съесть }
+    - { text: сто́ило, gloss: coûtait ; a coûté, lemma: сто́ить }
+    - { text: стака́ны, gloss: verres, lemma: стака́н }
+    - { text: пи́ли, gloss: buvaient ; ont bu, lemma: пить }
+    - { text: говори́ли, gloss: parlaient ; ont parlé, lemma: говори́ть }
+    - { text: ре́жет, gloss: il coupe ; elle coupe, lemma: ре́зать }
+    - { text: мину́ты, gloss: 'minutes ; minute (après два, три, четы́ре)', lemma: мину́та }
+    - { text: пиро́г, gloss: 'tourte ; gâteau (pirojok, tarte)' }
+    - { text: со́ли, gloss: 'sel (après мно́го, немно́го : un peu de sel)', lemma: соль }
+    - { text: ма́сла, gloss: 'beurre ; huile (après мно́го, немно́го : un peu de beurre)', lemma: ма́сло }
+    - { text: муки́, gloss: 'farine (après мно́го, стака́н : de farine)', lemma: мука́ }
+    - { text: испекла́, gloss: a fait cuire au four (une femme), lemma: испе́чь }
+    - { text: испе́чь, gloss: faire cuire au four ; faire (un gâteau) }
+lessons:
+    - id: five-tomatoes
+      title: Cinq tomates
+      tip: 'Après cinq et au-delà, et après ско́лько, мно́го, ма́ло et не́сколько, le nom se met au génitif pluriel : c’est le « de » de « beaucoup de tomates ». La plupart des noms masculins prennent -ов : помидо́р, пять помидо́ров ; огуре́ц, мно́го огурцо́в. Les noms en -й prennent -ев (музе́й, музе́ев), et ceux en -ь, -ж, -ш, -щ ou -ч prennent -ей (рубль, рубле́й ; врач, враче́й). Друг est irrégulier : друзья́, мно́го друзе́й.'
+      words:
+          [
+              помидо́р,
+              помидо́ры,
+              помидо́ров,
+              огуре́ц,
+              огурцы́,
+              огурцо́в,
+              не́сколько,
+              биле́тов,
+              музе́ев,
+              враче́й,
+              друзья́,
+              друзе́й,
+              магази́нов,
+              купи́ли,
+              стака́нов,
+              рестора́нов,
+              больни́ца,
+              больни́це,
+              тут,
+          ]
+      exercises:
+          - id: five-tomatoes-01
+            type: match
+            pairs:
+                - [помидо́р, tomate]
+                - [огуре́ц, concombre]
+                - [не́сколько, plusieurs]
+                - [друзья́, amis]
+          - id: five-tomatoes-02
+            type: choose
+            prompt: У меня́ мно́го друзе́й.
+            choices: [J’ai beaucoup d’amis., J’ai quelques amis., Mes amis ont beaucoup.]
+            answer: J’ai beaucoup d’amis.
+          - id: five-tomatoes-03
+            type: gap
+            text: Килогра́мм ___, пожа́луйста.
+            translation: Un kilo de tomates, s’il vous plaît.
+            choices: [помидо́ров, помидо́ры, помидо́р]
+            answers: [помидо́ров]
+          - id: five-tomatoes-04
+            type: gap
+            text: В на́шем го́роде пять ___.
+            translation: Il y a cinq musées dans notre ville.
+            choices: [музе́ев, музе́и, музе́й]
+            answers: [музе́ев]
+          - id: five-tomatoes-05
+            type: gap
+            text: Мы купи́ли де́сять ___.
+            translation: Nous avons acheté dix concombres.
+            answers: [огурцо́в]
+            reject: [огурцы́]
+          - id: five-tomatoes-06
+            type: translate
+            prompt: В це́нтре мно́го магази́нов и рестора́нов.
+            answers:
+                [
+                    'Dans le centre, il y a beaucoup de magasins et de restaurants.',
+                    '[Dans le|Au] centre[-ville|], il y a beaucoup de [magasins|boutiques] et de restaurants.',
+                    'Il y a beaucoup de [magasins|boutiques] et de restaurants [dans le|au] centre[-ville|].',
+                    'Le centre[-ville|] a beaucoup de [magasins|boutiques] et de restaurants.',
+                ]
+          - id: five-tomatoes-07
+            type: translate
+            from: fr
+            prompt: J’ai acheté plusieurs billets. (c’est une femme qui parle)
+            answers: [Я купи́ла не́сколько биле́тов.]
+            reject: [биле́ты]
+          - id: five-tomatoes-08
+            type: build
+            from: fr
+            prompt: Tu as combien d’amis ?
+            answer: Ско́лько у тебя́ друзе́й?
+            answers: ['У тебя́ ско́лько друзе́й?']
+            distractors: [друзья́, дру́га]
+          - id: five-tomatoes-09
+            type: listen
+            mode: pick
+            text: У нас в больни́це ма́ло враче́й.
+            translation: Il y a peu de médecins dans notre hôpital.
+            choices: [У нас в больни́це ма́ло враче́й., У нас в больни́це мно́го враче́й., У нас в больни́це пять враче́й.]
+          - id: five-tomatoes-10
+            type: listen
+            mode: type
+            text: Да́йте, пожа́луйста, шесть стака́нов.
+            translation: Six verres, s’il vous plaît.
+          - id: five-tomatoes-11
+            type: translate
+            from: fr
+            prompt: Il y a beaucoup de tomates, mais peu de concombres.
+            answers:
+                [
+                    '[Здесь |Тут |]мно́го помидо́ров, но ма́ло огурцо́в.',
+                    'Помидо́ров мно́го, а огурцо́в ма́ло.',
+                    'Помидо́ров мно́го, но огурцо́в ма́ло.',
+                    'Есть мно́го помидо́ров, но ма́ло огурцо́в.',
+                ]
+          - id: five-tomatoes-12
+            type: speak
+            text: У меня́ не́сколько друзе́й в Москве́.
+            translation: J’ai quelques amis à Moscou.
+    - id: ten-eggs
+      title: Dix œufs
+      tip: 'Au génitif pluriel, les noms féminins en -а et neutres en -о perdent leur terminaison : кни́га, мно́го книг ; ме́сто, пять мест. Quand le mot finirait par deux consonnes, une voyelle s’intercale : буты́лка, пять буты́лок ; ча́шка, ча́шек ; яйцо́, де́сять яи́ц. Les noms en -я prennent -ь : неде́ля, пять неде́ль. Retenez la règle complète : оди́н помидо́р ; два, три, четы́ре помидо́ра (génitif singulier) ; пять помидо́ров.'
+      words:
+          [
+              книг,
+              буты́лки,
+              буты́лок,
+              я́блок,
+              яйцо́,
+              я́йца,
+              яи́ц,
+              ча́шки,
+              ча́шек,
+              неде́ли,
+              неде́ль,
+              ко́мнат,
+              ме́сто,
+              мест,
+              помидо́ра,
+              вы́пил,
+              вы́пить,
+              зал,
+              за́ле,
+              э́том,
+          ]
+      exercises:
+          - id: ten-eggs-01
+            type: match
+            pairs:
+                - [яйцо́, œuf]
+                - [ме́сто, place]
+                - [буты́лка, bouteille]
+                - [ча́шка, tasse]
+          - id: ten-eggs-02
+            type: choose
+            prompt: В кварти́ре пять ко́мнат.
+            choices:
+                [L’appartement a cinq pièces., L’appartement a deux pièces., Il y a cinq appartements dans l’immeuble.]
+            answer: L’appartement a cinq pièces.
+          - id: ten-eggs-03
+            type: gap
+            text: Да́йте, пожа́луйста, де́сять ___.
+            translation: Dix œufs, s’il vous plaît.
+            choices: [яи́ц, яйцо́, я́йца]
+            answers: [яи́ц]
+          - id: ten-eggs-04
+            type: gap
+            text: У меня́ мно́го ___.
+            translation: J’ai beaucoup de livres.
+            choices: [книг, кни́ги, кни́га]
+            answers: [книг]
+          - id: ten-eggs-05
+            type: gap
+            text: Мы бы́ли в Сиби́ри три ___.
+            translation: Nous sommes restés trois semaines en Sibérie.
+            choices: [неде́ли, неде́ль, неде́ля]
+            answers: [неде́ли]
+          - id: ten-eggs-06
+            type: gap
+            text: Он вы́пил две ___ ко́фе.
+            translation: Il a bu deux tasses de café.
+            answers: [ча́шки]
+            reject: [ча́шек]
+          - id: ten-eggs-07
+            type: translate
+            prompt: В за́ле сто мест.
+            answers:
+                [
+                    Il y a cent places dans la salle.,
+                    'Il y a [cent|100] places dans [la|cette] salle.',
+                    'La salle [a|compte|fait] [cent|100] places.',
+                    'Dans la salle, il y a [cent|100] places.',
+                ]
+          - id: ten-eggs-08
+            type: translate
+            from: fr
+            prompt: Nous avons acheté deux bouteilles d’eau et cinq bouteilles de jus.
+            answers: [Мы купи́ли две буты́лки воды́ и пять буты́лок со́ка.]
+          - id: ten-eggs-09
+            type: build
+            from: fr
+            prompt: J’ai acheté un kilo de pommes et dix œufs. (c’est un homme qui parle)
+            answer: Я купи́л килогра́мм я́блок и де́сять яи́ц.
+            distractors: [я́блоки, я́йца]
+          - id: ten-eggs-10
+            type: listen
+            mode: pick
+            text: У нас две ко́мнаты.
+            translation: Nous avons deux pièces.
+            choices: [У нас две ко́мнаты., У нас пять ко́мнат., У нас одна́ ко́мната.]
+          - id: ten-eggs-11
+            type: listen
+            mode: type
+            text: Я жил в Ло́ндоне две неде́ли.
+            translation: J’ai habité deux semaines à Londres.
+          - id: ten-eggs-12
+            type: translate
+            from: fr
+            prompt: Trois tomates, s’il vous plaît.
+            answers: ['Три помидо́ра, пожа́луйста.', 'Да́йте, пожа́луйста, три помидо́ра.', 'Пожа́луйста, три помидо́ра.']
+            reject: [помидо́ров]
+          - id: ten-eggs-13
+            type: speak
+            text: В э́том до́ме мно́го ко́мнат.
+            translation: Il y a beaucoup de pièces dans cette maison.
+    - id: guests
+      title: Combien de personnes ?
+      tip: 'Челове́к, « personne », a pour pluriel лю́ди, « les gens », mais après un nombre il reste челове́к : пять челове́к, ско́лько челове́к? Après мно́го et ма́ло, on dit люде́й : мно́го люде́й. Ребёнок donne дете́й, гость « invité » госте́й, сосе́д « voisin » сосе́дей. Пригласи́ть veut dire « inviter » : я приглашу́, ты пригласи́шь. Ей испо́лнилось два́дцать лет veut dire « elle a eu vingt ans ».'
+      words:
+          [
+              челове́к,
+              лю́ди,
+              люде́й,
+              дете́й,
+              гость,
+              госте́й,
+              сосе́д,
+              сосе́ди,
+              сосе́дей,
+              пригласи́ть,
+              приглашу́,
+              пригласи́ла,
+              пригласи́л,
+              пригласи́ли,
+              бра́тья,
+              бра́тьев,
+              всё,
+              прийти́,
+              пришли́,
+              пра́зднике,
+              день рожде́ния,
+              рожде́ния,
+              рожде́ние,
+              испо́лнилось,
+              испо́лниться,
+              пра́здник,
+              ве́село,
+              э́той,
+              мои́х,
+              свои́х,
+              свой,
+          ]
+      exercises:
+          - id: guests-01
+            type: match
+            pairs:
+                - [челове́к, personne]
+                - [гость, invité]
+                - [сосе́д, voisin]
+                - [день рожде́ния, anniversaire]
+                - [пра́здник, fête]
+          - id: guests-02
+            type: choose
+            prompt: Ско́лько челове́к бы́ло на пра́зднике?
+            choices:
+                [
+                    'Combien de personnes y avait-il à la fête ?',
+                    'Combien d’invités as-tu invités ?',
+                    'Il y avait quelqu’un à la fête ?',
+                ]
+            answer: Combien de personnes y avait-il à la fête ?
+          - id: guests-03
+            type: gap
+            text: На у́лице мно́го ___.
+            translation: Il y a beaucoup de monde dans la rue.
+            choices: [люде́й, лю́ди, челове́к]
+            answers: [люде́й]
+          - id: guests-04
+            type: gap
+            text: Я пригласи́ла де́сять ___.
+            translation: J’ai invité dix personnes.
+            choices: [челове́к, люде́й, лю́ди]
+            answers: [челове́к]
+          - id: guests-05
+            type: gap
+            text: У нас в до́ме живёт мно́го ___.
+            translation: Beaucoup d’enfants habitent dans notre immeuble.
+            answers: [дете́й]
+          - id: guests-06
+            type: translate
+            prompt: В суббо́ту у меня́ день рожде́ния.
+            answers:
+                [
+                    'Samedi, c’est mon anniversaire.',
+                    '[Samedi|Ce samedi], c’est mon anniversaire.',
+                    'C’est mon anniversaire [samedi|ce samedi].',
+                    'Mon anniversaire, c’est samedi.',
+                    Mon anniversaire est samedi.,
+                    J’ai mon anniversaire samedi.,
+                    'Samedi, j’ai mon anniversaire.',
+                ]
+          - id: guests-07
+            type: translate
+            from: fr
+            prompt: J’inviterai mes voisins.
+            answers: [Я приглашу́ сосе́дей., Я приглашу́ мои́х сосе́дей., Я приглашу́ свои́х сосе́дей.]
+          - id: guests-08
+            type: build
+            from: fr
+            prompt: Hier, elle a eu trente ans.
+            answer: Вчера́ ей испо́лнилось три́дцать лет.
+            answers: [Ей вчера́ испо́лнилось три́дцать лет.]
+            distractors: [го́да, год]
+          - id: guests-09
+            type: listen
+            mode: pick
+            text: На пра́зднике бы́ло о́чень ве́село.
+            translation: On s’est beaucoup amusés à la fête.
+            choices: [На пра́зднике бы́ло о́чень ве́село., На пра́зднике бы́ло о́чень ску́чно., На пра́зднике бы́ло мно́го госте́й.]
+          - id: guests-10
+            type: listen
+            mode: type
+            text: Ско́лько госте́й ты пригласи́л?
+            translation: Combien d’invités as-tu invités ?
+          - id: guests-11
+            type: translate
+            from: fr
+            prompt: Cinq personnes habitent dans cet appartement.
+            answers:
+                [
+                    В э́той кварти́ре живу́т пять челове́к.,
+                    В э́той кварти́ре живёт пять челове́к.,
+                    Пять челове́к живу́т в э́той кварти́ре.,
+                    Пять челове́к живёт в э́той кварти́ре.,
+                ]
+            reject: [люде́й]
+          - id: guests-12
+            type: speak
+            text: У меня́ мно́го госте́й.
+            translation: J’ai beaucoup d’invités.
+    - id: need
+      title: Il me faut du sel
+      tip: '« J’ai besoin de » se dit мне ну́жен, littéralement « il m’est nécessaire » : la chose dont on a besoin est le sujet, et ну́жен s’accorde avec elle. Мне ну́жен нож (masculin), Мне нужна́ соль (féminin), Мне ну́жно ма́сло (neutre), Мне нужны́ я́йца (pluriel). Devant un verbe, ну́жно veut dire la même chose que на́до, « il faut » : Мне ну́жно купи́ть хлеб. Au passé, ajoutez был, была́, бы́ло, бы́ли : Нам нужна́ была́ мука́.'
+      words:
+          [
+              ну́жен,
+              нужна́,
+              ну́жно,
+              нужны́,
+              соль,
+              мука́,
+              ма́сло,
+              лук,
+              нож,
+              ло́жка,
+              ви́лка,
+              таре́лка,
+              кастрю́ля,
+              сковорода́,
+              таре́лки,
+              таре́лок,
+              ви́лки,
+              ви́лок,
+          ]
+      exercises:
+          - id: need-01
+            type: match
+            pairs:
+                - [соль, sel]
+                - [мука́, farine]
+                - [нож, couteau]
+                - [ло́жка, cuillère]
+                - [ви́лка, fourchette]
+          - id: need-02
+            type: choose
+            prompt: Мне нужна́ сковорода́.
+            choices: [J’ai besoin d’une poêle., J’ai une poêle., J’ai besoin d’une casserole.]
+            answer: J’ai besoin d’une poêle.
+          - id: need-03
+            type: gap
+            text: Тебе́ ___ нож?
+            translation: Tu as besoin d’un couteau ?
+            choices: [ну́жен, нужна́, нужны́]
+            answers: [ну́жен]
+          - id: need-04
+            type: gap
+            text: Нам ___ я́йца и мука́.
+            translation: Il nous faut des œufs et de la farine.
+            choices: [нужны́, ну́жен, нужна́]
+            answers: [нужны́]
+          - id: need-05
+            type: gap
+            text: Мне ___ купи́ть ма́сло.
+            translation: Je dois acheter du beurre.
+            choices: [ну́жно, нужна́, нужны́]
+            answers: [ну́жно]
+          - id: need-06
+            type: translate
+            prompt: Нам нужна́ была́ кастрю́ля.
+            answers:
+                [
+                    Nous avions besoin d’une casserole.,
+                    '[Nous avions|On avait] besoin d’une [casserole|marmite].',
+                    'Il nous fallait une [casserole|marmite].',
+                    Nous avons eu besoin d’une casserole.,
+                ]
+          - id: need-07
+            type: translate
+            from: fr
+            prompt: J’ai besoin de sel.
+            answers: [Мне нужна́ соль., 'Мне нужна́ соль, пожа́луйста.']
+            reject: [ну́жен, нужны́]
+          - id: need-08
+            type: translate
+            from: fr
+            prompt: Vous avez besoin d’assiettes ? (vouvoiement)
+            answers: ['Вам нужны́ таре́лки?', 'Таре́лки вам нужны́?']
+          - id: need-09
+            type: build
+            from: fr
+            prompt: Il nous faut des assiettes et des fourchettes.
+            answer: Нам нужны́ таре́лки и ви́лки.
+            distractors: [ну́жен, таре́лок]
+          - id: need-10
+            type: listen
+            mode: pick
+            text: Где лук? Мне ну́жен лук.
+            translation: Où sont les oignons ? J’ai besoin d’oignons.
+            choices: ['Где лук? Мне ну́жен лук.', 'Где соль? Мне нужна́ соль.', 'Где нож? Мне ну́жен нож.']
+          - id: need-11
+            type: listen
+            mode: type
+            text: Мне нужна́ ло́жка и ви́лка.
+            translation: J’ai besoin d’une cuillère et d’une fourchette.
+          - id: need-12
+            type: speak
+            text: Что тебе́ ну́жно?
+            translation: De quoi as-tu besoin ?
+    - id: recipe
+      title: Une recette
+      tip: 'Les verbes de cuisine vont par paires : вари́ть, свари́ть « faire bouillir, faire cuire à l’eau » ; жа́рить, пожа́рить « faire frire, faire revenir » ; ре́зать, наре́зать « couper » ; добавля́ть, доба́вить « ajouter » ; класть, положи́ть « mettre, poser ». Une recette dit souvent « nous » au présent : Мы ре́жем лук, Мы ва́рим карто́шку. Le temps se compte en мину́т et часо́в : Ва́рим два́дцать мину́т.'
+      words:
+          [
+              реце́пт,
+              вари́ть,
+              ва́рим,
+              свари́ть,
+              свари́ла,
+              жа́рить,
+              жа́рим,
+              пожа́рить,
+              пожа́рил,
+              ре́зать,
+              ре́жем,
+              наре́зать,
+              наре́зала,
+              доба́вить,
+              доба́вь,
+              добавля́ем,
+              доба́вим,
+              добавля́ть,
+              положи́ть,
+              кладём,
+              класть,
+              торт,
+              блю́до,
+              блюд,
+              вку́сных,
+              своему́,
+              реце́пту,
+              по,
+              поста́вить,
+              поста́вили,
+              ножи́,
+              ноже́й,
+              съесть,
+              съе́ли,
+              сто́ило,
+              стака́ны,
+              пи́ли,
+              говори́ли,
+              ре́жет,
+              мину́ты,
+              пиро́г,
+              со́ли,
+              ма́сла,
+              муки́,
+              испекла́,
+              испе́чь,
+          ]
+      exercises:
+          - id: recipe-01
+            type: match
+            pairs:
+                - [вари́ть, faire bouillir]
+                - [жа́рить, faire frire]
+                - [ре́зать, couper]
+                - [доба́вить, ajouter]
+                - [реце́пт, recette]
+          - id: recipe-02
+            type: choose
+            prompt: Снача́ла мы ре́жем лук.
+            choices:
+                [
+                    'D’abord, nous coupons les oignons.',
+                    'D’abord, nous faisons revenir les oignons.',
+                    'D’abord, nous achetons des oignons.',
+                ]
+            answer: D’abord, nous coupons les oignons.
+          - id: recipe-03
+            type: gap
+            text: Пото́м мы ___ карто́шку два́дцать мину́т.
+            translation: Ensuite, nous faisons cuire les pommes de terre vingt minutes.
+            choices: [ва́рим, жа́рим, ре́жем]
+            answers: [ва́рим]
+          - id: recipe-04
+            type: gap
+            text: Она́ ___ помидо́ры и огурцы́.
+            translation: Elle a coupé les tomates et les concombres.
+            choices: [наре́зала, ре́жет]
+            answers: [наре́зала]
+          - id: recipe-05
+            type: gap
+            text: Пото́м мы ___ немно́го со́ли.
+            translation: Ensuite, nous ajoutons un peu de sel.
+            answers: [добавля́ем, доба́вим]
+          - id: recipe-06
+            type: translate
+            prompt: Ма́ма свари́ла суп, а па́па пожа́рил мя́со.
+            answers:
+                [
+                    'Maman a fait une soupe, et papa a fait cuire la viande.',
+                    '[Maman|Ma mère] a [fait|préparé|cuisiné] [une|la] soupe, et [papa|mon père] a [fait cuire|fait frire|fait griller|cuit] la viande.',
+                    '[Maman|Ma mère] a [fait|préparé] [une|la] soupe pendant que [papa|mon père] [faisait cuire|faisait frire] la viande.',
+                ]
+          - id: recipe-07
+            type: translate
+            from: fr
+            prompt: Nous mettons du beurre dans la kacha.
+            answers: [Мы кладём ма́сло в ка́шу., В ка́шу мы кладём ма́сло., Мы кладём в ка́шу ма́сло.]
+          - id: recipe-08
+            type: build
+            from: fr
+            prompt: Voici la recette de ma grand-mère.
+            answer: Вот реце́пт мое́й ба́бушки.
+            distractors: [моя́, ба́бушка]
+          - id: recipe-09
+            type: listen
+            mode: pick
+            text: Снача́ла жа́рим лук пять мину́т.
+            translation: D’abord, nous faisons revenir les oignons cinq minutes.
+            choices: [Снача́ла жа́рим лук пять мину́т., Снача́ла ва́рим лук пять мину́т., Снача́ла жа́рим лук два́дцать мину́т.]
+          - id: recipe-10
+            type: listen
+            mode: type
+            text: На́до доба́вить стака́н муки́.
+            translation: Il faut ajouter un verre de farine.
+          - id: recipe-11
+            type: translate
+            from: fr
+            prompt: J’ai fait un gâteau et une tourte. (c’est une femme qui parle)
+            answers: [Я пригото́вила торт и пиро́г., Я сде́лала торт и пиро́г., Я испекла́ торт и пиро́г.]
+          - id: recipe-12
+            type: speak
+            text: Доба́вь немно́го ма́сла.
+            translation: Ajoute un peu de beurre.
+reading:
+    title: День рожде́ния
+    text: |
+        В суббо́ту у О́льги был день рожде́ния: ей испо́лнилось два́дцать шесть лет. Она́ пригласи́ла в го́сти мно́го люде́й, де́сять челове́к: друзе́й, сосе́дей, бра́тьев и сестру́.
+        В пя́тницу О́льга и Ми́ша пошли́ в магази́н. Им бы́ли нужны́ помидо́ры, огурцы́, лук, я́йца, мука́, ма́сло и молоко́.
+        Ми́ша: Ско́лько помидо́ров нам ну́жно?
+        О́льга: Килогра́мм помидо́ров и пять огурцо́в. И ещё де́сять яи́ц.
+        Ми́ша: А сок?
+        О́льга: Да, нам нужны́ три буты́лки со́ка и не́сколько буты́лок воды́.
+        Ми́ша: А ско́лько бу́дет госте́й?
+        О́льга: Де́сять челове́к. Нам нужны́ де́сять таре́лок, де́сять ви́лок и де́сять ноже́й.
+        В магази́не бы́ло мно́го люде́й, но они́ купи́ли всё. Всё сто́ило ты́сячу две́сти рубле́й. Э́то не до́рого.
+        В суббо́ту О́льга гото́вила весь день. Снача́ла она́ свари́ла карто́шку и я́йца, пото́м наре́зала помидо́ры, огурцы́ и лук и сде́лала сала́т. Ми́ша пожа́рил мя́со. А ба́бушка испекла́ пиро́г по своему́ реце́пту.
+        Пото́м О́льга и Ми́ша поста́вили на стол таре́лки, ви́лки, ножи́ и стака́ны. На столе́ бы́ло мно́го вку́сных блюд!
+        Ве́чером пришли́ го́сти. Они́ е́ли, пи́ли чай и до́лго говори́ли. Все говори́ли: «Сала́т о́чень вку́сный! И пиро́г то́же!»
+        Бы́ло о́чень ве́село. О́льга была́ ра́да: э́то был хоро́ший день рожде́ния.
+        В воскресе́нье О́льга вста́ла по́здно. На ку́хне бы́ло мно́го таре́лок, ча́шек и стака́нов. Она́ позвони́ла ба́бушке: «Спаси́бо, ба́бушка! Го́сти съе́ли весь пиро́г!»
+test:
+    - id: cooking-test-01
+      type: choose
+      prompt: Ско́лько челове́к ты пригласи́л?
+      choices:
+          [
+              'Combien de personnes as-tu invitées ?',
+              'Combien de personnes t’ont invité ?',
+              'Tu as invité beaucoup de monde ?',
+          ]
+      answer: Combien de personnes as-tu invitées ?
+    - id: cooking-test-02
+      type: gap
+      text: В э́том го́роде мно́го ___.
+      translation: Il y a beaucoup de musées dans cette ville.
+      choices: [музе́ев, музе́и, музе́й]
+      answers: [музе́ев]
+    - id: cooking-test-03
+      type: translate
+      from: fr
+      prompt: J’ai besoin d’un couteau et d’une fourchette.
+      answers: [Мне ну́жен нож и ви́лка., Мне нужны́ нож и ви́лка.]
+    - id: cooking-test-04
+      type: gap
+      text: Я купи́ла пять ___ воды́.
+      translation: J’ai acheté cinq bouteilles d’eau.
+      answers: [буты́лок]
+      reject: [буты́лки]
+    - id: cooking-test-05
+      type: listen
+      mode: pick
+      text: На пра́зднике бы́ло два́дцать челове́к.
+      translation: Il y avait vingt personnes à la fête.
+      choices: [На пра́зднике бы́ло два́дцать челове́к., На пра́зднике бы́ло мно́го люде́й., На пра́зднике бы́ло два́дцать госте́й.]
+    - id: cooking-test-06
+      type: translate
+      prompt: У нас не́сколько ко́мнат и больша́я ку́хня.
+      answers:
+          [
+              Nous avons plusieurs pièces et une grande cuisine.,
+              '[Nous avons|On a] [plusieurs|quelques] pièces et une grande cuisine.',
+              'Chez nous, il y a [plusieurs|quelques] pièces et une grande cuisine.',
+          ]
+    - id: cooking-test-07
+      type: build
+      from: fr
+      prompt: Ensuite, nous faisons revenir les oignons dix minutes.
+      answer: Пото́м мы жа́рим лук де́сять мину́т.
+      answers: [Пото́м мы де́сять мину́т жа́рим лук.]
+      distractors: [ва́рим, мину́ты]
+    - id: cooking-test-08
+      type: listen
+      mode: type
+      text: Мои́ сосе́ди пригласи́ли меня́ на день рожде́ния.
+      translation: Mes voisins m’ont invité à leur anniversaire.
+    - id: cooking-test-09
+      type: translate
+      from: fr
+      prompt: Dix œufs et un kilo de tomates, s’il vous plaît.
+      answers:
+          [
+              'Де́сять яи́ц и килогра́мм помидо́ров, пожа́луйста.',
+              'Да́йте, пожа́луйста, де́сять яи́ц и килогра́мм помидо́ров.',
+              'Пожа́луйста, де́сять яи́ц и килогра́мм помидо́ров.',
+          ]
+    - id: cooking-test-10
+      type: translate
+      prompt: Ему́ испо́лнилось три́дцать два го́да.
+      answers: [Il a eu trente-deux ans., 'Il [a eu|vient d’avoir|a maintenant] [trente-deux|32] ans.']
