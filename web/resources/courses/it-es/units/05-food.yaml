@@ -1,0 +1,656 @@
+id: food
+title: Comer y beber
+description: Pedir en el bar y en el restaurante, decir qué comes y qué bebes, y pedir pan o fruta con del y della.
+cefr: A1
+
+words:
+    # Lesson bar
+    - { text: caffè, gloss: café (un espresso; igual en plural) }
+    - { text: cappuccino, gloss: capuchino }
+    - { text: cornetto, gloss: cruasán; medialuna }
+    - { text: tè, gloss: té }
+    - { text: latte, gloss: 'leche (masculino: il latte)' }
+    - { text: zucchero, gloss: azúcar }
+    - { text: bicchiere, gloss: vaso; copa }
+    - { text: d', gloss: de (di delante de vocal) }
+    - { text: volere, gloss: querer }
+    - { text: vorrei, gloss: quisiera; querría; me gustaría, lemma: volere }
+    - { text: frizzante, gloss: con gas }
+    - { text: naturale, gloss: sin gas (el agua); natural }
+    - { text: senza, gloss: sin }
+
+    # Lesson eat
+    - { text: pane, gloss: pan }
+    - { text: pasta, gloss: pasta; pastel; masa }
+    - { text: pizza, gloss: pizza }
+    - { text: pesce, gloss: pescado; pez }
+    - { text: carne, gloss: carne }
+    - { text: verdura, gloss: verdura }
+    - { text: frutta, gloss: fruta }
+    - { text: formaggio, gloss: queso }
+    - { text: insalata, gloss: ensalada }
+    - { text: mangiare, gloss: comer }
+    - { text: mangio, gloss: como, lemma: mangiare }
+    - { text: mangi, gloss: comes (de tú), lemma: mangiare }
+    - { text: mangia, gloss: come; usted come, lemma: mangiare }
+    - { text: mangiamo, gloss: comemos, lemma: mangiare }
+    - { text: mangiano, gloss: comen, lemma: mangiare }
+    - { text: buono, gloss: bueno; rico }
+    - { text: buona, gloss: buena; rica, lemma: buono }
+    - { text: molta, gloss: mucha, lemma: molto }
+
+    # Lesson drink
+    - { text: prendere, gloss: tomar; coger }
+    - { text: prendo, gloss: tomo; voy a tomar, lemma: prendere }
+    - { text: prendi, gloss: tomas (de tú), lemma: prendere }
+    - { text: prende, gloss: toma; usted toma, lemma: prendere }
+    - { text: prendiamo, gloss: tomamos, lemma: prendere }
+    - { text: prendete, gloss: tomáis; ustedes toman, lemma: prendere }
+    - { text: prendono, gloss: toman, lemma: prendere }
+    - { text: bere, gloss: beber; tomar }
+    - { text: bevo, gloss: bebo, lemma: bere }
+    - { text: bevi, gloss: bebes (de tú), lemma: bere }
+    - { text: beve, gloss: bebe; usted bebe, lemma: bere }
+    - { text: beviamo, gloss: bebemos, lemma: bere }
+    - { text: vino, gloss: vino }
+    - { text: birra, gloss: cerveza }
+    - { text: birre, gloss: cervezas, lemma: birra }
+    - { text: succo, gloss: zumo; jugo }
+    - { text: rosso, gloss: rojo; tinto (el vino) }
+    - { text: bianco, gloss: blanco }
+    - { text: cosa, gloss: cosa; qué }
+    - { text: che cosa, gloss: qué }
+    - { text: me, gloss: mí (tras una preposición) }
+    - { text: per me, gloss: para mí }
+
+    # Lesson some
+    - { text: del, gloss: del; algo de (di + il) }
+    - { text: dello, gloss: del; algo de (di + lo) }
+    - { text: della, gloss: de la; algo de (di + la) }
+    - { text: dell', gloss: "del; de la; algo de (di + l')" }
+    - { text: dei, gloss: de los; unos (di + i) }
+    - { text: degli, gloss: de los; unos (di + gli) }
+    - { text: delle, gloss: de las; unas (di + le) }
+    - { text: comprare, gloss: comprar }
+    - { text: compro, gloss: compro, lemma: comprare }
+    - { text: compri, gloss: compras (de tú), lemma: comprare }
+    - { text: compra, gloss: compra; usted compra, lemma: comprare }
+    - { text: compriamo, gloss: compramos, lemma: comprare }
+    - { text: uovo, gloss: huevo }
+    - { text: uova, gloss: huevos (plural femenino de uovo), lemma: uovo }
+    - { text: pomodoro, gloss: tomate; jitomate }
+    - { text: pomodori, gloss: tomates, lemma: pomodoro }
+    - { text: mela, gloss: manzana }
+    - { text: mele, gloss: manzanas, lemma: mela }
+    - { text: spinaci, gloss: espinacas }
+
+    # Lesson restaurant
+    - { text: menù, gloss: menú; carta }
+    - { text: conto, gloss: cuenta }
+    - { text: cameriere, gloss: camarero; mesero; mozo }
+    - { text: cameriera, gloss: camarera; mesera; moza }
+    - { text: tavolo, gloss: 'mesa (masculino: il tavolo)' }
+    - { text: poi, gloss: luego; después }
+    - { text: da, gloss: de; desde; para (da bere); en casa de }
+    - { text: da bere, gloss: para beber; de beber }
+    - { text: primo, gloss: 'primero; primer plato (pasta, arroz o sopa)' }
+    - { text: secondo, gloss: segundo; segundo plato (carne o pescado) }
+    - { text: dolce, gloss: postre; dulce }
+    - { text: buon appetito, gloss: buen provecho; que aproveche }
+    - { text: buon, gloss: buen, lemma: buono }
+    - { text: appetito, gloss: apetito }
+
+lessons:
+    - id: bar
+      title: En el bar
+      tip: >-
+          Vorrei, «quisiera», es la forma cortés de pedir: Vorrei un caffè, per
+          favore. Un caffè es un espresso, un café solo. Las palabras que terminan
+          en vocal con tilde no cambian en plural: un caffè, due caffè. Di pasa a
+          d' delante de vocal: un bicchiere d'acqua. Ojo al género: latte, «la
+          leche», es masculino en italiano: il latte.
+      words:
+          [caffè, cappuccino, cornetto, tè, latte, zucchero, bicchiere, d', volere, vorrei, frizzante, naturale, senza]
+      exercises:
+          - {
+                id: bar-01,
+                type: choose,
+                prompt: 'Vorrei un caffè, per favore.',
+                choices: ['Quisiera un café, por favor.', 'Tengo un café, por favor.', 'Un té, por favor.'],
+                answer: 'Quisiera un café, por favor.',
+            }
+          - { id: bar-02, type: match, pairs: [[latte, leche], [zucchero, azúcar], [cornetto, cruasán], [tè, té]] }
+          - {
+                id: bar-03,
+                type: gap,
+                text: 'Un bicchiere ___, per favore.',
+                translation: 'Un vaso de agua, por favor.',
+                answers: ["d'acqua"],
+            }
+          - id: bar-04
+            type: translate
+            from: it
+            prompt: Un cappuccino senza zucchero.
+            answers: ['Un [capuchino|cappuccino] sin azúcar.']
+          - {
+                id: bar-05,
+                type: build,
+                from: es,
+                prompt: Quisiera un cruasán.,
+                answer: Vorrei un cornetto.,
+                distractors: [una, ho],
+            }
+          - id: bar-06
+            type: listen
+            mode: pick
+            text: Due caffè, per favore.
+            translation: Dos cafés, por favor.
+            choices: ['Due caffè, per favore.', 'Due tè, per favore.', 'Un caffè, per favore.']
+          - id: bar-07
+            type: translate
+            from: es
+            prompt: 'Agua con gas, por favor.'
+            answers:
+                [
+                    'Acqua frizzante, per favore.',
+                    "Un'acqua frizzante, per favore.",
+                    "Vorrei un'acqua frizzante, per favore.",
+                ]
+          - {
+                id: bar-08,
+                type: choose,
+                from: es,
+                prompt: agua sin gas,
+                choices: [acqua naturale, acqua frizzante, latte naturale],
+                answer: acqua naturale,
+            }
+          - {
+                id: bar-09,
+                type: gap,
+                text: 'Un tè con il ___, grazie.',
+                translation: 'Un té con leche, gracias.',
+                choices: [latte, zucchero],
+                answers: [latte],
+            }
+          - id: bar-10
+            type: translate
+            from: es
+            prompt: 'Disculpe, quisiera un capuchino y un cruasán.'
+            answers: ['Scusi, vorrei un cappuccino e un cornetto.']
+          - {
+                id: bar-11,
+                type: speak,
+                text: 'Buongiorno! Vorrei un cappuccino, per favore.',
+                translation: '¡Buenos días! Quisiera un capuchino, por favor.',
+            }
+
+    - id: eat
+      title: ¿Qué comes?
+      tip: >-
+          Mangiare es un verbo regular en -are, pero mangi y mangiamo llevan una
+          sola i. Al hablar de la comida en general, el italiano pone artículo,
+          como el español: Il pesce è buono, «el pescado es bueno». Pesce es el
+          pescado del plato y también el pez vivo: el italiano no los distingue.
+          Buono concuerda como cualquier adjetivo: la pizza è buona.
+      words:
+          [
+              pane,
+              pasta,
+              pizza,
+              pesce,
+              carne,
+              verdura,
+              frutta,
+              formaggio,
+              insalata,
+              mangiare,
+              mangio,
+              mangi,
+              mangia,
+              mangiamo,
+              mangiano,
+              buono,
+              buona,
+              molta,
+          ]
+      exercises:
+          - {
+                id: eat-01,
+                type: choose,
+                prompt: Non mangio carne.,
+                choices: [No como carne., No como pescado., Como carne.],
+                answer: No como carne.,
+            }
+          - { id: eat-02, type: match, pairs: [[pane, pan], [pesce, pescado], [formaggio, queso], [frutta, fruta]] }
+          - {
+                id: eat-03,
+                type: gap,
+                text: La pizza è molto ___.,
+                translation: La pizza está muy buena.,
+                choices: [buona, buono],
+                answers: [buona],
+            }
+          - id: eat-04
+            type: translate
+            from: it
+            prompt: Mangiamo pasta e insalata.
+            answers: ['[Comemos|Vamos a comer|Estamos comiendo] pasta y ensalada.']
+          - {
+                id: eat-05,
+                type: build,
+                from: es,
+                prompt: '¿Comes pescado?',
+                answer: 'Mangi pesce?',
+                distractors: [mangia, carne],
+            }
+          - { id: eat-06, type: listen, mode: type, text: Il formaggio è buono., translation: El queso está bueno. }
+          - id: eat-07
+            type: translate
+            from: es
+            prompt: Mis hijos no comen verdura.
+            answers: ['I miei figli non mangiano [la |]verdura.']
+          - id: eat-08
+            type: choose
+            from: es
+            prompt: El pan está bueno.
+            choices: [Il pane è buono., Il pane è buona., La pane è buono.]
+            answer: Il pane è buono.
+          - {
+                id: eat-09,
+                type: gap,
+                text: Mia sorella non ___ carne.,
+                translation: Mi hermana no come carne.,
+                answers: [mangia],
+            }
+          - id: eat-10
+            type: translate
+            from: it
+            prompt: 'Il pesce è buono, ma la carne no.'
+            answers: ['[El |]pescado [es|está] [bueno|rico], pero [la |]carne no.']
+          - { id: eat-11, type: speak, text: Mangio molta frutta., translation: Como mucha fruta. }
+
+    - id: drink
+      title: Para mí, una copa de vino
+      tip: >-
+          Los verbos en -ere terminan en -o, -i, -e, -iamo, -ete, -ono: prendo,
+          prendi, prende, prendiamo, prendete, prendono. Prendere se usa como
+          nuestro tomar para pedir algo: prendo un caffè, «tomo un café». Bere,
+          «beber», se construye sobre bev-: bevo, bevi, beve, beviamo. Che cosa
+          prendi? pregunta a un amigo qué va a tomar.
+      words:
+          [
+              prendere,
+              prendo,
+              prendi,
+              prende,
+              prendiamo,
+              prendete,
+              prendono,
+              bere,
+              bevo,
+              bevi,
+              beve,
+              beviamo,
+              vino,
+              birra,
+              birre,
+              succo,
+              rosso,
+              bianco,
+              cosa,
+              che cosa,
+              me,
+              per me,
+          ]
+      exercises:
+          - {
+                id: drink-01,
+                type: choose,
+                prompt: 'Che cosa prendi?',
+                choices: ['¿Qué vas a tomar?', '¿Adónde vas?', '¿Qué compras?'],
+                answer: '¿Qué vas a tomar?',
+            }
+          - { id: drink-02, type: match, pairs: [[vino, vino], [birra, cerveza], [succo, zumo], [rosso, rojo]] }
+          - {
+                id: drink-03,
+                type: gap,
+                text: 'Io ___ un tè. E tu?',
+                translation: 'Yo tomo un té. ¿Y tú?',
+                choices: [prendo, prendi, prende],
+                answers: [prendo],
+            }
+          - id: drink-04
+            type: translate
+            from: it
+            prompt: Non bevo vino.
+            answers: ['[Yo |]no [bebo|tomo] vino.']
+          - {
+                id: drink-05,
+                type: build,
+                from: es,
+                prompt: Tomamos dos cervezas.,
+                answer: Prendiamo due birre.,
+                distractors: [prendete, birra],
+            }
+          - id: drink-06
+            type: listen
+            mode: pick
+            text: Un bicchiere di vino bianco.
+            translation: Una copa de vino blanco.
+            choices: [Un bicchiere di vino bianco., Un bicchiere di vino rosso., Un bicchiere d'acqua.]
+          - id: drink-07
+            type: translate
+            from: es
+            prompt: ¿Qué vais a tomar?
+            answers: ['[Che cosa|Cosa|Che] prendete?', 'Voi [che cosa|cosa|che] prendete?']
+          - {
+                id: drink-08,
+                type: gap,
+                text: Luca ___ molto caffè.,
+                translation: Luca bebe mucho café.,
+                answers: [beve],
+            }
+          - id: drink-09
+            type: choose
+            from: es
+            prompt: ¿Bebes leche?
+            choices: ['Bevi latte?', 'Beve latte?', 'Bevo latte?']
+            answer: Bevi latte?
+          - id: drink-10
+            type: translate
+            from: es
+            prompt: Quisiera una copa de vino tinto.
+            answers: [Vorrei un bicchiere di vino rosso.]
+          - { id: drink-11, type: speak, text: 'Per me un succo, grazie.', translation: 'Para mí un zumo, gracias.' }
+
+    - id: some
+      title: Pan, unas manzanas
+      tip: >-
+          El italiano tiene algo que el español no: di unido al artículo para
+          decir «algo de» o «unos»: del pane, dello zucchero, della frutta,
+          dell'acqua, dei pomodori, degli spinaci, delle mele. El español suele
+          decirlo sin nada (compro pan) o con unos y unas (compro unas manzanas).
+          La forma sigue al artículo: il pane, del pane; le mele, delle mele. Uovo
+          es masculino, pero su plural es femenino: le uova.
+      words:
+          [
+              del,
+              dello,
+              della,
+              dell',
+              dei,
+              degli,
+              delle,
+              comprare,
+              compro,
+              compri,
+              compra,
+              compriamo,
+              uovo,
+              uova,
+              pomodoro,
+              pomodori,
+              mela,
+              mele,
+              spinaci,
+          ]
+      exercises:
+          - {
+                id: some-01,
+                type: choose,
+                prompt: Compro del pane.,
+                choices: [Compro pan., Como pan., Compro queso.],
+                answer: Compro pan.,
+            }
+          - {
+                id: some-02,
+                type: match,
+                pairs: [[uova, huevos], [pomodori, tomates], [mele, manzanas], [spinaci, espinacas]],
+            }
+          - {
+                id: some-03,
+                type: gap,
+                text: Vorrei ___ mele.,
+                translation: Quisiera unas manzanas.,
+                choices: [delle, dei, della],
+                answers: [delle],
+            }
+          - {
+                id: some-04,
+                type: gap,
+                text: Compriamo ___ pomodori.,
+                translation: Compramos unos tomates.,
+                choices: [dei, degli, delle],
+                answers: [dei],
+            }
+          - id: some-05
+            type: translate
+            from: it
+            prompt: Mia madre compra della frutta e delle uova.
+            answers: ['[Mi madre|Mi mamá] [compra|está comprando] [algo de |]fruta y [unos |]huevos.']
+          - {
+                id: some-06,
+                type: build,
+                from: es,
+                prompt: Compramos espinacas.,
+                answer: Compriamo degli spinaci.,
+                distractors: [dei, compri],
+            }
+          - {
+                id: some-07,
+                type: listen,
+                mode: type,
+                text: "Vorrei dell'acqua, per favore.",
+                translation: 'Quisiera agua, por favor.',
+            }
+          - id: some-08
+            type: translate
+            from: es
+            prompt: '¿Compras queso?'
+            answers: ['Compri del formaggio?', 'Tu compri del formaggio?', 'Compri formaggio?']
+          - id: some-09
+            type: choose
+            from: es
+            prompt: algo de azúcar
+            choices: [dello zucchero, del zucchero, della zucchero]
+            answer: dello zucchero
+          - {
+                id: some-10,
+                type: gap,
+                text: Marco ___ un uovo e una mela.,
+                translation: Marco compra un huevo y una manzana.,
+                answers: [compra],
+            }
+          - { id: some-11, type: speak, text: Compro del pane e del formaggio., translation: Compro pan y queso. }
+
+    - id: restaurant
+      title: En el restaurante
+      tip: >-
+          En el restaurante el camarero te trata de Lei: Che cosa prende? y Da
+          bere?, «¿y para beber?». Pide con per me… o vorrei…, y la cuenta con Il
+          conto, per favore. El primo es el primer plato (pasta, arroz o sopa) y
+          el secondo el segundo (carne o pescado), como en un menú del día. Dos
+          falsos amigos de la mesa: burro es la mantequilla, y aceto el vinagre;
+          el aceite es olio.
+      words:
+          [
+              menù,
+              conto,
+              cameriere,
+              cameriera,
+              tavolo,
+              poi,
+              da,
+              da bere,
+              primo,
+              secondo,
+              dolce,
+              buon appetito,
+              buon,
+              appetito,
+          ]
+      exercises:
+          - {
+                id: restaurant-01,
+                type: choose,
+                prompt: 'Il conto, per favore.',
+                choices: ['La cuenta, por favor.', 'La carta, por favor.', 'Una mesa, por favor.'],
+                answer: 'La cuenta, por favor.',
+            }
+          - { id: restaurant-02, type: match, pairs: [[menù, carta], [conto, cuenta], [tavolo, mesa], [dolce, postre]] }
+          - id: restaurant-03
+            type: gap
+            text: 'Buonasera, signora. Che cosa ___?'
+            translation: 'Buenas noches, señora. ¿Qué va a tomar?'
+            choices: [prende, prendi, prendo]
+            answers: [prende]
+          - id: restaurant-04
+            type: translate
+            from: it
+            prompt: 'Per me la pasta, e poi il pesce.'
+            answers:
+                [
+                    'Para mí la pasta, y [luego|después] el pescado.',
+                    'Yo [quiero|tomo|voy a tomar] la pasta, y [luego|después] el pescado.',
+                ]
+          - {
+                id: restaurant-05,
+                type: build,
+                from: es,
+                prompt: 'Una mesa para dos, por favor.',
+                answer: 'Un tavolo per due, per favore.',
+                distractors: [tre, conto],
+            }
+          - id: restaurant-06
+            type: listen
+            mode: pick
+            text: E da bere?
+            translation: ¿Y para beber?
+            choices: ['E da bere?', 'E per me?', 'E poi?']
+          - id: restaurant-07
+            type: translate
+            from: es
+            prompt: 'Disculpe, la carta, por favor.'
+            answers: ['Scusi, il menù, per favore.']
+          - {
+                id: restaurant-08,
+                type: choose,
+                from: es,
+                prompt: ¡Buen provecho!,
+                choices: [Buon appetito!, Buonanotte!, Buongiorno!],
+                answer: Buon appetito!,
+            }
+          - {
+                id: restaurant-09,
+                type: gap,
+                text: Per ___ prendo la carne.,
+                translation: De segundo tomo la carne.,
+                choices: [secondo, primo, dolce],
+                answers: [secondo],
+            }
+          - id: restaurant-10
+            type: translate
+            from: it
+            prompt: 'Il cameriere è molto simpatico.'
+            answers: ['El [camarero|mesero|mozo] es muy [simpático|amable|majo].']
+          - {
+                id: restaurant-11,
+                type: speak,
+                text: 'Per me un dolce e un caffè.',
+                translation: 'Para mí un postre y un café.',
+            }
+
+reading:
+    title: Un tavolo per due
+    text: |
+        Cameriere: Buonasera! Un tavolo per due?
+        Marco: Sì, grazie.
+        Cameriere: Ecco il menù. E da bere?
+        Giulia: Per me acqua naturale, per favore.
+        Marco: Io vorrei un bicchiere di vino rosso.
+        Cameriere: Certo. E che cosa prendete?
+        Giulia: Non mangio carne. Per primo prendo la pasta con gli spinaci.
+        Marco: Io prendo il pesce, e poi un'insalata.
+        Cameriere: Certo. Buon appetito!
+        Giulia: La pasta è molto buona! E il pesce?
+        Marco: Anche il pesce è molto buono.
+        Cameriere: Un dolce? Un caffè?
+        Giulia: Un caffè, per favore. Senza zucchero.
+        Marco: Per me un tè. E poi il conto, per favore.
+        Cameriere: Ecco il conto. Grazie, e arrivederci!
+
+test:
+    - {
+          id: food-test-01,
+          type: choose,
+          prompt: 'Che cosa bevi?',
+          choices: ['¿Qué bebes?', '¿Qué comes?', '¿Qué compras?'],
+          answer: '¿Qué bebes?',
+      }
+    - {
+          id: food-test-02,
+          type: gap,
+          text: Vorrei ___ formaggio.,
+          translation: Quisiera un poco de queso.,
+          choices: [del, della, dei],
+          answers: [del],
+      }
+    - {
+          id: food-test-03,
+          type: translate,
+          from: es,
+          prompt: 'Para mí una pizza, por favor.',
+          answers: ['[Prendo|Vorrei] una pizza, per favore.', 'Per me una pizza, per favore.'],
+      }
+    - {
+          id: food-test-04,
+          type: build,
+          from: es,
+          prompt: Mi padre bebe mucho café.,
+          answer: Mio padre beve molto caffè.,
+          distractors: [bevo, mia],
+      }
+    - {
+          id: food-test-05,
+          type: listen,
+          mode: pick,
+          text: 'Il conto, per favore.',
+          translation: 'La cuenta, por favor.',
+          choices: ['Il conto, per favore.', 'Il menù, per favore.', 'Il tavolo, per favore.'],
+      }
+    - {
+          id: food-test-06,
+          type: translate,
+          from: it,
+          prompt: Non mangiamo pesce.,
+          answers: ['[Nosotros |Nosotras |]no comemos pescado.'],
+      }
+    - {
+          id: food-test-07,
+          type: gap,
+          text: Loro ___ un cappuccino.,
+          translation: Ellos toman un capuchino.,
+          answers: [prendono],
+      }
+    - {
+          id: food-test-08,
+          type: choose,
+          from: es,
+          prompt: un vaso de agua,
+          choices: ["un bicchiere d'acqua", un bicchiere della acqua, un bicchiere di l'acqua],
+          answer: "un bicchiere d'acqua",
+      }
+    - {
+          id: food-test-09,
+          type: translate,
+          from: es,
+          prompt: La ensalada está muy buena.,
+          answers: ["L'insalata è molto buona."],
+      }
+    - {
+          id: food-test-10,
+          type: listen,
+          mode: type,
+          text: Compriamo delle mele e dei pomodori.,
+          translation: Compramos unas manzanas y unos tomates.,
+      }
