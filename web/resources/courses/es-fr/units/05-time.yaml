@@ -1,0 +1,667 @@
+id: time
+title: L’heure et les dates
+description: Compter jusqu’à cent, dire l’heure, et parler des jours, des mois et des anniversaires.
+cefr: A1
+
+words:
+    # Lesson tens
+    - { text: veintiuno, gloss: vingt et un, number: 21 }
+    - { text: veintidós, gloss: vingt-deux, number: 22 }
+    - { text: veintitrés, gloss: vingt-trois, number: 23 }
+    - { text: veinticinco, gloss: vingt-cinq, number: 25 }
+    - { text: veintiocho, gloss: vingt-huit, number: 28 }
+    - { text: treinta, gloss: trente, number: 30 }
+    - { text: cuarenta, gloss: quarante, number: 40 }
+    - { text: cincuenta, gloss: cinquante, number: 50 }
+    - { text: sesenta, gloss: soixante, number: 60 }
+    - { text: setenta, gloss: soixante-dix ; septante, number: 70 }
+    - { text: ochenta, gloss: quatre-vingts ; huitante, number: 80 }
+    - { text: noventa, gloss: quatre-vingt-dix ; nonante, number: 90 }
+    - { text: cien, gloss: cent, number: 100 }
+    - { text: número, gloss: numéro ; nombre }
+    - { text: teléfono, gloss: téléphone }
+    - { text: cuál, gloss: quel ; lequel }
+
+    # Lesson clock
+    - { text: hora, gloss: heure }
+    - { text: qué hora es, gloss: 'quelle heure est-il ?' }
+    - { text: media, gloss: demie ; moitié }
+    - { text: y media, gloss: et demie }
+    - { text: cuarto, gloss: quart ; chambre }
+    - { text: y cuarto, gloss: et quart }
+    - { text: menos cuarto, gloss: moins le quart }
+    - { text: en punto, gloss: pile ; précises (à l’heure) }
+    - { text: punto, gloss: point }
+
+    # Lesson schedule
+    - { text: a qué hora, gloss: 'à quelle heure ?' }
+    - { text: clase, gloss: cours ; classe }
+    - { text: mañana, gloss: matin ; demain }
+    - { text: tarde, gloss: après-midi ; soir ; tard }
+    - { text: noche, gloss: nuit ; soir }
+    - { text: mediodía, gloss: midi }
+    - { text: abrir, gloss: ouvrir }
+    - { text: abre, gloss: il ouvre ; elle ouvre, lemma: abrir }
+    - { text: cerrar, gloss: fermer }
+    - { text: cierra, gloss: il ferme ; elle ferme, lemma: cerrar }
+    - { text: temprano, gloss: tôt }
+
+    # Lesson days
+    - { text: lunes, gloss: lundi }
+    - { text: martes, gloss: mardi }
+    - { text: miércoles, gloss: mercredi }
+    - { text: jueves, gloss: jeudi }
+    - { text: viernes, gloss: vendredi }
+    - { text: sábado, gloss: samedi }
+    - { text: sábados, gloss: samedis ; le samedi (chaque semaine), lemma: sábado }
+    - { text: domingo, gloss: dimanche }
+    - { text: domingos, gloss: dimanches ; le dimanche (chaque semaine), lemma: domingo }
+    - { text: día, gloss: jour }
+    - { text: semana, gloss: semaine }
+    - { text: hoy, gloss: aujourd’hui }
+    - { text: fin de semana, gloss: week-end }
+    - { text: fin, gloss: fin }
+
+    # Lesson dates
+    - { text: enero, gloss: janvier }
+    - { text: febrero, gloss: février }
+    - { text: marzo, gloss: mars }
+    - { text: abril, gloss: avril }
+    - { text: mayo, gloss: mai }
+    - { text: junio, gloss: juin }
+    - { text: julio, gloss: juillet }
+    - { text: agosto, gloss: août }
+    - { text: septiembre, gloss: septembre }
+    - { text: octubre, gloss: octobre }
+    - { text: noviembre, gloss: novembre }
+    - { text: diciembre, gloss: décembre }
+    - { text: mes, gloss: mois }
+    - { text: cumpleaños, gloss: anniversaire }
+    - { text: cuándo, gloss: quand }
+    - { text: primero, gloss: premier }
+    - { text: fecha, gloss: date }
+
+lessons:
+    - id: tens
+      title: Jusqu’à cent
+      tip: >-
+          Bonne nouvelle : ni soixante-dix ni quatre-vingts. Setenta, ochenta et noventa sont réguliers,
+          comme septante et nonante en Belgique et en Suisse. De 21 à 29, les nombres s’écrivent en un mot :
+          veintidós, veintiocho. À partir de 31, on relie les dizaines et les unités par y : treinta y dos,
+          cuarenta y cinco. Cent tout seul se dit cien. Et pour « quel est ton numéro ? », l’espagnol dit
+          cuál : ¿Cuál es tu número?
+      words:
+          [
+              veintiuno,
+              veintidós,
+              veintitrés,
+              veinticinco,
+              veintiocho,
+              treinta,
+              cuarenta,
+              cincuenta,
+              sesenta,
+              setenta,
+              ochenta,
+              noventa,
+              cien,
+              número,
+              teléfono,
+              cuál,
+          ]
+      exercises:
+          - id: tens-01
+            type: match
+            pairs:
+                - [treinta, trente]
+                - [cuarenta, quarante]
+                - [cincuenta, cinquante]
+                - [sesenta, soixante]
+                - [cien, cent]
+
+          - id: tens-02
+            type: match
+            pairs:
+                - [setenta, soixante-dix]
+                - [ochenta, quatre-vingts]
+                - [noventa, quatre-vingt-dix]
+                - [veintiuno, vingt et un]
+                - [veintidós, vingt-deux]
+
+          - id: tens-03
+            type: choose
+            prompt: treinta y cinco
+            choices: [trente-cinq, cinquante-trois, vingt-cinq]
+            answer: trente-cinq
+
+          - id: tens-04
+            type: gap
+            text: Mi abuelo tiene ochenta y ___ años.
+            translation: Mon grand-père a quatre-vingt-deux ans.
+            answers: [dos]
+
+          - id: tens-05
+            type: listen
+            mode: type
+            text: Tengo cuarenta y siete años.
+            translation: J’ai quarante-sept ans.
+            answers: [Tengo 47 años.]
+
+          - id: tens-06
+            type: translate
+            from: fr
+            prompt: Ma mère a cinquante-six ans.
+            answers: ['Mi madre tiene cincuenta y seis[ años|].']
+
+          - id: tens-07
+            type: choose
+            from: fr
+            prompt: quatre-vingt-dix-neuf
+            choices: [noventa y nueve, nueve y noventa, setenta y nueve]
+            answer: noventa y nueve
+
+          - id: tens-08
+            type: build
+            from: fr
+            prompt: Quel est ton numéro de téléphone ?
+            answer: ¿Cuál es tu número de teléfono?
+            distractors: [qué, su]
+
+          - id: tens-09
+            type: translate
+            from: es
+            prompt: Tengo veintitrés años.
+            answers: ['J’ai vingt-trois ans.']
+
+          - id: tens-10
+            type: listen
+            mode: pick
+            text: Sesenta y seis.
+            translation: Soixante-six.
+            choices: [Sesenta y seis., Setenta y seis., Sesenta y siete.]
+
+          - id: tens-11
+            type: speak
+            text: Veinte, treinta, cuarenta, cincuenta.
+            translation: Vingt, trente, quarante, cinquante.
+
+    - id: clock
+      title: Quelle heure est-il ?
+      tip: >-
+          L’heure se dit presque comme en français, mais sans le mot « heure » : es la una, « il est une
+          heure », et son las… pour toutes les autres : son las tres. Y ajoute les minutes et menos les
+          retire : son las cuatro y media, « quatre heures et demie » ; son las cinco menos cuarto, « cinq
+          heures moins le quart ».
+      words: [hora, qué hora es, media, y media, cuarto, y cuarto, menos cuarto, en punto, punto]
+      exercises:
+          - id: clock-01
+            type: choose
+            prompt: ¿Qué hora es?
+            choices: ['Quelle heure est-il ?', 'Quel âge as-tu ?', 'Quel jour sommes-nous ?']
+            answer: Quelle heure est-il ?
+
+          - id: clock-02
+            type: choose
+            prompt: Son las tres y media.
+            choices: [Il est trois heures et demie., Il est trois heures et quart., Il est trois heures.]
+            answer: Il est trois heures et demie.
+
+          - id: clock-03
+            type: gap
+            text: ___ la una.
+            translation: Il est une heure.
+            choices: [Es, Son]
+            answers: [Es]
+
+          - id: clock-04
+            type: gap
+            text: Son las dos y ___.
+            translation: Il est deux heures et quart.
+            choices: [cuarto, media]
+            answers: [cuarto]
+
+          - id: clock-05
+            type: translate
+            from: es
+            prompt: Son las cinco en punto.
+            answers: ['Il est cinq heures[ pile| précises| juste|].']
+
+          - id: clock-06
+            type: listen
+            mode: pick
+            text: Son las nueve menos cuarto.
+            translation: Il est neuf heures moins le quart.
+            choices: [Son las nueve menos cuarto., Son las nueve y cuarto., Son las diez menos cuarto.]
+
+          - id: clock-07
+            type: translate
+            from: fr
+            prompt: Il est quatre heures dix.
+            answers: [Son las cuatro y diez.]
+
+          - id: clock-08
+            type: build
+            from: fr
+            prompt: Il est huit heures moins vingt.
+            answer: Son las ocho menos veinte.
+            distractors: ['y', es]
+
+          - id: clock-09
+            type: match
+            pairs:
+                - [hora, heure]
+                - [media, demie]
+                - [cuarto, quart]
+                - [en punto, pile]
+
+          - id: clock-10
+            type: translate
+            from: fr
+            prompt: Il est une heure et demie.
+            answers: [Es la una y media.]
+
+          - id: clock-11
+            type: translate
+            from: es
+            prompt: Son las doce y cuarto.
+            answers: ['Il est [midi|minuit|douze heures] [et quart|quinze].']
+
+          - id: clock-12
+            type: speak
+            text: Son las siete y veinticinco.
+            translation: Il est sept heures vingt-cinq.
+
+    - id: schedule
+      title: À quelle heure ?
+      tip: >-
+          « À » une heure se dit a : a las ocho, ¿a qué hora? Pour le moment de la journée, on ajoute de la
+          mañana, de la tarde ou de la noche, « du matin », « de l’après-midi », « du soir » : a las ocho de
+          la noche. Au quotidien, l’espagnol compte plutôt jusqu’à douze et laisse ces mots faire le reste,
+          là où le français dit « vingt heures ». Sans heure précise, « le matin » se dit por la mañana. Et
+          mañana tout seul, c’est aussi « demain ».
+      words: [a qué hora, clase, mañana, tarde, noche, mediodía, abrir, abre, cerrar, cierra, temprano]
+      exercises:
+          - id: schedule-01
+            type: choose
+            prompt: ¿A qué hora es la clase?
+            choices: ['À quelle heure est le cours ?', 'Quelle heure est-il ?', 'Où est le cours ?']
+            answer: À quelle heure est le cours ?
+
+          - id: schedule-02
+            type: match
+            pairs:
+                - [mañana, matin]
+                - [tarde, après-midi]
+                - [noche, nuit]
+                - [mediodía, midi]
+                - [clase, cours]
+
+          - id: schedule-03
+            type: gap
+            text: La tienda abre ___ las diez.
+            translation: Le magasin ouvre à dix heures.
+            choices: [a, en, de]
+            answers: [a]
+
+          - id: schedule-04
+            type: translate
+            from: es
+            prompt: Trabajo de las nueve a las cinco.
+            answers:
+                [
+                    'Je travaille de neuf heures [à|jusqu’à] [cinq|dix-sept] heures.',
+                    'Je travaille de neuf à cinq heures.',
+                ]
+
+          - id: schedule-05
+            type: build
+            from: fr
+            prompt: Le restaurant ferme à onze heures du soir.
+            answer: El restaurante cierra a las once de la noche.
+            distractors: [abre, tarde]
+
+          - id: schedule-06
+            type: listen
+            mode: type
+            text: Como a la una de la tarde.
+            translation: Je déjeune à une heure de l’après-midi.
+
+          - id: schedule-07
+            type: translate
+            from: fr
+            prompt: À quelle heure tu manges ?
+            answers: ['¿A qué hora comes[ tú|]?']
+
+          - id: schedule-08
+            type: choose
+            from: fr
+            prompt: à sept heures du matin
+            choices: [a las siete de la mañana, a las siete de la tarde, son las siete de la mañana]
+            answer: a las siete de la mañana
+
+          - id: schedule-09
+            type: translate
+            from: fr
+            prompt: Le magasin ouvre à neuf heures du matin.
+            answers: [La tienda abre a las nueve de la mañana.]
+
+          - id: schedule-10
+            type: gap
+            text: Estudio por la ___.
+            translation: J’étudie le soir.
+            answers: [noche]
+
+          - id: schedule-11
+            type: translate
+            from: es
+            prompt: Es muy temprano.
+            answers: ['[C’est|Il est] très tôt.']
+
+          - id: schedule-12
+            type: speak
+            text: La tienda abre a las nueve y cierra a las ocho.
+            translation: Le magasin ouvre à neuf heures et ferme à huit heures.
+
+    - id: days
+      title: Les jours de la semaine
+      tip: >-
+          Les jours sont masculins et s’écrivent sans majuscule, comme en français. Mais attention au piège :
+          el lunes, c’est « lundi » (ce lundi-là), et « le lundi », chaque semaine, se dit au pluriel : los
+          lunes. Lunes à viernes ne changent pas au pluriel ; sábado et domingo prennent un -s.
+      words:
+          [
+              lunes,
+              martes,
+              miércoles,
+              jueves,
+              viernes,
+              sábado,
+              sábados,
+              domingo,
+              domingos,
+              día,
+              semana,
+              hoy,
+              fin de semana,
+              fin,
+          ]
+      exercises:
+          - id: days-01
+            type: match
+            pairs:
+                - [lunes, lundi]
+                - [martes, mardi]
+                - [miércoles, mercredi]
+                - [jueves, jeudi]
+                - [viernes, vendredi]
+
+          - id: days-02
+            type: match
+            pairs:
+                - [sábado, samedi]
+                - [domingo, dimanche]
+                - [hoy, aujourd’hui]
+                - [mañana, demain]
+                - [semana, semaine]
+
+          - id: days-03
+            type: choose
+            prompt: Hoy es lunes.
+            choices: ['Aujourd’hui, c’est lundi.', 'Demain, c’est lundi.', 'Aujourd’hui, c’est dimanche.']
+            answer: Aujourd’hui, c’est lundi.
+
+          - id: days-04
+            type: gap
+            text: Trabajo de lunes ___ viernes.
+            translation: Je travaille du lundi au vendredi.
+            choices: [a, en]
+            answers: [a]
+
+          - id: days-05
+            type: translate
+            from: es
+            prompt: Mañana es sábado.
+            answers: ['Demain, [c’est|on est|nous sommes|ce sera] samedi.']
+
+          - id: days-06
+            type: listen
+            mode: pick
+            text: No trabajo los domingos.
+            translation: Je ne travaille pas le dimanche.
+            choices: [No trabajo los domingos., No trabajo el domingo., No trabajo los sábados.]
+
+          - id: days-07
+            type: build
+            from: fr
+            prompt: Le samedi, je mange avec ma famille.
+            answer: Los sábados como con mi familia.
+            answers: [Como con mi familia los sábados.]
+            distractors: [el, en]
+
+          - id: days-08
+            type: translate
+            from: fr
+            prompt: À vendredi !
+            answers: ['¡Hasta el viernes!']
+
+          - id: days-09
+            type: choose
+            from: fr
+            prompt: Quel jour sommes-nous aujourd’hui ?
+            choices: ['¿Qué día es hoy?', '¿Qué hora es hoy?', '¿Qué día es mañana?']
+            answer: ¿Qué día es hoy?
+
+          - id: days-10
+            type: translate
+            from: fr
+            prompt: J’étudie le mardi et le jeudi.
+            answers: ['[Yo |]estudio los martes y [los |]jueves.']
+
+          - id: days-11
+            type: gap
+            text: El fin de ___ no trabajo.
+            translation: Le week-end, je ne travaille pas.
+            answers: [semana]
+
+          - id: days-12
+            type: speak
+            text: Hoy es miércoles y mañana es jueves.
+            translation: Aujourd’hui, c’est mercredi, et demain, c’est jeudi.
+
+    - id: dates
+      title: Les mois et les anniversaires
+      tip: >-
+          Une date, c’est el, le nombre, de et le mois : el cinco de mayo, « le cinq mai ». N’oubliez pas le
+          de. Les mois s’écrivent sans majuscule, comme en français. Pour le premier du mois, l’Amérique
+          latine dit el primero et l’Espagne el uno : les deux sont acceptés.
+      words:
+          [
+              enero,
+              febrero,
+              marzo,
+              abril,
+              mayo,
+              junio,
+              julio,
+              agosto,
+              septiembre,
+              octubre,
+              noviembre,
+              diciembre,
+              mes,
+              cumpleaños,
+              cuándo,
+              primero,
+              fecha,
+          ]
+      exercises:
+          - id: dates-01
+            type: match
+            pairs:
+                - [enero, janvier]
+                - [febrero, février]
+                - [marzo, mars]
+                - [abril, avril]
+                - [mayo, mai]
+                - [junio, juin]
+
+          - id: dates-02
+            type: match
+            pairs:
+                - [julio, juillet]
+                - [agosto, août]
+                - [septiembre, septembre]
+                - [octubre, octobre]
+                - [noviembre, novembre]
+                - [diciembre, décembre]
+
+          - id: dates-03
+            type: choose
+            prompt: ¿Cuándo es tu cumpleaños?
+            choices: ['C’est quand, ton anniversaire ?', 'Quel âge as-tu ?', 'Quelle est la date aujourd’hui ?']
+            answer: C’est quand, ton anniversaire ?
+
+          - id: dates-04
+            type: gap
+            text: Mi cumpleaños es el doce ___ mayo.
+            translation: Mon anniversaire, c’est le douze mai.
+            choices: [de, en, a]
+            answers: [de]
+
+          - id: dates-05
+            type: translate
+            from: fr
+            prompt: Aujourd’hui, c’est le trois mars.
+            answers: ['Hoy es [el |]tres de marzo.']
+
+          - id: dates-06
+            type: listen
+            mode: type
+            text: Es el veinticinco de diciembre.
+            translation: C’est le vingt-cinq décembre.
+            answers: [Es el 25 de diciembre.]
+
+          - id: dates-07
+            type: translate
+            from: es
+            prompt: Mi cumpleaños es el primero de abril.
+            answers:
+                - Mon anniversaire[ est|, c’est] le premier avril.
+                - Mon anniversaire[ est|, c’est] le [1er|1] avril.
+
+          - id: dates-08
+            type: build
+            from: fr
+            prompt: Mon anniversaire est en août.
+            answer: Mi cumpleaños es en agosto.
+            distractors: [de, el]
+
+          - id: dates-09
+            type: choose
+            from: fr
+            prompt: le premier janvier
+            choices: [el primero de enero, el primero de junio, el primero de julio]
+            answer: el primero de enero
+
+          - id: dates-10
+            type: translate
+            from: fr
+            prompt: C’est quand, ton anniversaire ?
+            answers: ['¿Cuándo es tu cumpleaños?']
+
+          - id: dates-11
+            type: translate
+            from: es
+            prompt: ¿Qué fecha es hoy?
+            answers:
+                - '[Quelle est la date aujourd’hui|Quelle est la date d’aujourd’hui|Quelle date sommes-nous aujourd’hui|On est le combien aujourd’hui|Nous sommes le combien aujourd’hui|On est quelle date aujourd’hui] ?'
+
+          - id: dates-12
+            type: choose
+            prompt: un mes
+            choices: [un mois, une semaine, un jour]
+            answer: un mois
+
+          - id: dates-13
+            type: speak
+            text: Mi cumpleaños es el treinta de octubre.
+            translation: Mon anniversaire, c’est le trente octobre.
+
+reading:
+    title: La semana de Valeria
+    text: |
+        Me llamo Valeria y soy de Buenos Aires, Argentina. Soy estudiante: estudio inglés en la universidad.
+        Los lunes, miércoles y viernes tengo clase a las nueve de la mañana. Es muy temprano, pero me gusta.
+        Los martes y jueves trabajo en una tienda, de las cuatro de la tarde a las ocho de la noche. La tienda cierra a las ocho y media.
+        Los sábados como con mi familia a las dos. El domingo no trabajo y no estudio: es mi día.
+        Hoy es jueves, veinte de marzo. Mañana es viernes, y el sábado, veintidós de marzo, es mi cumpleaños.
+        ¿Y tú? ¿Cuándo es tu cumpleaños?
+
+test:
+    - id: time-test-01
+      type: choose
+      prompt: Son las dos menos cuarto.
+      choices: [Il est deux heures moins le quart., Il est deux heures et quart., Il est deux heures et demie.]
+      answer: Il est deux heures moins le quart.
+
+    - id: time-test-02
+      type: gap
+      text: ___ las once y media.
+      translation: Il est onze heures et demie.
+      choices: [Son, Es]
+      answers: [Son]
+
+    - id: time-test-03
+      type: translate
+      from: fr
+      prompt: Aujourd’hui, c’est mardi.
+      answers: [Hoy es martes.]
+
+    - id: time-test-04
+      type: translate
+      from: es
+      prompt: La clase es a las ocho de la mañana.
+      answers: ['Le cours [est|a lieu] à huit heures du matin.']
+
+    - id: time-test-05
+      type: build
+      from: fr
+      prompt: Je ne travaille pas le dimanche.
+      answer: No trabajo los domingos.
+      distractors: [el, domingo]
+
+    - id: time-test-06
+      type: listen
+      mode: type
+      text: Mi cumpleaños es el nueve de junio.
+      translation: Mon anniversaire, c’est le neuf juin.
+      answers: [Mi cumpleaños es el 9 de junio.]
+
+    - id: time-test-07
+      type: choose
+      from: fr
+      prompt: soixante-quatorze
+      choices: [setenta y cuatro, sesenta y cuatro, cuarenta y siete]
+      answer: setenta y cuatro
+
+    - id: time-test-08
+      type: gap
+      text: ¿A qué ___ abre la tienda?
+      translation: À quelle heure ouvre le magasin ?
+      choices: [hora, día, fecha]
+      answers: [hora]
+
+    - id: time-test-09
+      type: translate
+      from: fr
+      prompt: Il est une heure.
+      answers: ['Es la una[ en punto|].']
+
+    - id: time-test-10
+      type: translate
+      from: es
+      prompt: Los viernes estudio por la tarde.
+      answers:
+          - Le vendredi, j’étudie [l’après-midi|le soir].
+          - J’étudie le vendredi [après-midi|soir].
+          - Le vendredi [après-midi|soir], j’étudie.
