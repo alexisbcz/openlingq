@@ -307,6 +307,7 @@ lessons:
             from: la
             prompt: Puella laeta est.
             answers: ['[La|Une] [jeune |petite |]fille est [heureuse|contente].']
+            reject: [heureux, content]
           - id: people-06
             type: gap
             text: Puer ___ est.
@@ -475,6 +476,7 @@ lessons:
                     une amie à moi.',
                     '[Voici|C’est] Julia, une de mes amies.',
                 ]
+            reject: [ami]
           - id: friends-06
             type: build
             from: fr
@@ -514,6 +516,7 @@ lessons:
                     une amie à moi.',
                     '[Bonjour|Salut], Marcus ! [Voici|C’est] une de mes amies.',
                 ]
+            reject: [ami]
 reading:
     title: Salvē, Sexte!
     text: |

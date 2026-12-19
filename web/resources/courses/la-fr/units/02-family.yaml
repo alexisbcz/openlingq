@@ -1,0 +1,550 @@
+id: family
+title: La famille
+description: >-
+    Parler de sa famille, dire où sont les gens, compter jusqu’à dix, et décrire des personnes avec
+    des mots qui s’accordent.
+cefr: A1
+words:
+    - { text: familia, gloss: 'famille; maisonnée (toute la maison, esclaves compris)' }
+    - { text: pater, gloss: père }
+    - { text: māter, gloss: mère }
+    - { text: frāter, gloss: frère }
+    - { text: soror, gloss: sœur }
+    - { text: fīlius, gloss: fils }
+    - { text: fīlia, gloss: fille (l’enfant de quelqu’un) }
+    - { text: avus, gloss: grand-père }
+    - { text: avia, gloss: grand-mère }
+    - { text: sumus, gloss: nous sommes, lemma: esse }
+    - { text: estis, gloss: vous êtes (à plusieurs), lemma: esse }
+    - { text: sunt, gloss: ils sont; elles sont; il y a, lemma: esse }
+    - { text: nōs, gloss: nous }
+    - { text: vōs, gloss: vous (à plusieurs) }
+    - { text: ubi, gloss: où; (entre deux phrases) quand; dès que }
+    - { text: domī, gloss: à la maison; chez soi }
+    - { text: hodiē, gloss: aujourd’hui }
+    - { text: puellae, gloss: 'filles; (de) la fille, de la fille', lemma: puella }
+    - { text: puerī, gloss: 'garçons; enfants; (de) le garçon, du garçon', lemma: puer }
+    - { text: fēminae, gloss: 'femmes; (de) la femme, de la femme', lemma: fēmina }
+    - { text: virī, gloss: hommes, lemma: vir }
+    - { text: fīliī, gloss: 'fils (au pluriel); enfants; (de) le fils, du fils', lemma: fīlius }
+    - { text: fīliae, gloss: 'filles (au pluriel); (de) la fille, de la fille', lemma: fīlia }
+    - { text: amīcī, gloss: 'amis (des hommes, ou des hommes et des femmes); (de) l’ami, de l’ami', lemma: amīcus }
+    - { text: amīcae, gloss: amies, lemma: amīca }
+    - { text: frātrēs, gloss: frères, lemma: frāter }
+    - { text: sorōrēs, gloss: sœurs, lemma: soror }
+    - { text: nautae, gloss: marins, lemma: nauta }
+    - { text: poētae, gloss: poètes, lemma: poēta }
+    - { text: meī, gloss: mes (avec un nom masculin pluriel), lemma: meus }
+    - { text: meae, gloss: mes (avec un nom féminin pluriel), lemma: meus }
+    - { text: tuī, gloss: tes (avec un nom masculin pluriel), lemma: tuus }
+    - { text: tuae, gloss: tes (avec un nom féminin pluriel), lemma: tuus }
+    - { text: magnus, gloss: grand }
+    - { text: magna, gloss: grande (avec un nom féminin; avec un neutre pluriel), lemma: magnus }
+    - { text: parvus, gloss: petit }
+    - { text: parva, gloss: petite (avec un nom féminin; avec un neutre pluriel), lemma: parvus }
+    - { text: bonus, gloss: bon }
+    - { text: bona, gloss: bonne (avec un nom féminin), lemma: bonus }
+    - { text: fessus, gloss: fatigué }
+    - { text: fessa, gloss: fatiguée (avec un nom féminin), lemma: fessus }
+    - { text: laetī, gloss: heureux; contents (avec un nom masculin pluriel), lemma: laetus }
+    - { text: laetae, gloss: heureuses; contentes (avec un nom féminin pluriel), lemma: laetus }
+    - { text: fessae, gloss: fatiguées (avec un nom féminin pluriel), lemma: fessus }
+    - { text: fessī, gloss: fatigués (avec un nom masculin pluriel), lemma: fessus }
+    - { text: parvī, gloss: petits (avec un nom masculin pluriel), lemma: parvus }
+    - { text: parvae, gloss: petites (avec un nom féminin pluriel), lemma: parvus }
+    - { text: ūnus, gloss: un (le nombre), number: 1 }
+    - { text: ūna, gloss: 'une (le nombre, avec un nom féminin)', lemma: ūnus, number: 1 }
+    - { text: duo, gloss: deux, number: 2 }
+    - { text: duae, gloss: deux (avec un nom féminin), lemma: duo, number: 2 }
+    - { text: trēs, gloss: trois, number: 3 }
+    - { text: quattuor, gloss: quatre, number: 4 }
+    - { text: quīnque, gloss: cinq, number: 5 }
+    - { text: sex, gloss: six, number: 6 }
+    - { text: septem, gloss: sept, number: 7 }
+    - { text: octō, gloss: huit, number: 8 }
+    - { text: novem, gloss: neuf, number: 9 }
+    - { text: decem, gloss: dix, number: 10 }
+    - { text: quot, gloss: combien }
+lessons:
+    - id: my-family
+      title: Ma famille
+      tip: >-
+          Comme en français, chaque nom latin a un genre, mais il y en a trois : masculin, féminin et neutre.
+          Les pères, les frères et les fils sont masculins, les mères, les sœurs et les filles féminines,
+          même quand le mot ne se termine pas en -us ou en -a : pater meus, māter mea. Attention, la familia
+          n’est pas seulement la famille : c’est toute la maisonnée, esclaves compris. Et fīlia est la fille
+          de quelqu’un ; une fille en général, c’est puella.
+      words: [familia, pater, māter, frāter, soror, fīlius, fīlia, avus, avia]
+      exercises:
+          - id: family-01
+            type: match
+            pairs:
+                - [pater, père]
+                - [māter, mère]
+                - [frāter, frère]
+                - [soror, sœur]
+          - id: family-02
+            type: choose
+            prompt: Haec est māter mea.
+            choices: [Voici ma mère., Voici ma sœur., Voici ma fille.]
+            answer: Voici ma mère.
+          - id: family-03
+            type: gap
+            text: Hic est pater ___.
+            translation: Voici mon père.
+            choices: [meus, mea]
+            answers: [meus]
+          - id: family-04
+            type: gap
+            text: Haec est soror ___.
+            translation: Voici ta sœur.
+            choices: [tua, tuus]
+            answers: [tua]
+          - id: family-05
+            type: match
+            pairs:
+                - [fīlius, fils]
+                - [fīlia, fille (l’enfant de quelqu’un)]
+                - [avus, grand-père]
+                - [avia, grand-mère]
+                - [familia, famille]
+          - id: family-06
+            type: translate
+            from: la
+            prompt: Sextus frāter meus est.
+            answers: [Sextus est mon frère.]
+          - id: family-07
+            type: listen
+            mode: pick
+            text: Haec est avia mea.
+            translation: Voici ma grand-mère.
+            choices: [Haec est avia mea., Hic est avus meus., Haec est amīca mea.]
+          - id: family-08
+            type: build
+            from: fr
+            prompt: Julia est ma fille.
+            answer: Iūlia fīlia mea est.
+            answers:
+                [
+                    Iūlia est fīlia mea.,
+                    Fīlia mea Iūlia est.,
+                    Fīlia mea est Iūlia.,
+                    Est Iūlia fīlia mea.,
+                    Est fīlia mea Iūlia.,
+                ]
+            distractors: [meus, fīlius]
+          - id: family-09
+            type: translate
+            from: fr
+            prompt: Est-ce que c’est ton père ?
+            answers: [
+                    'Estne hic pater tuus?',
+                    'Estne hic tuus pater?',
+                    'Estne pater tuus hic?',
+                    'Hic est
+                    pater tuus?',
+                ]
+          - id: family-10
+            type: choose
+            from: fr
+            prompt: Ma mère est heureuse.
+            choices: [Māter mea laeta est., Māter mea laetus est., Pater meus laeta est.]
+            answer: Māter mea laeta est.
+    - id: we
+      title: Où êtes-vous ?
+      tip: >-
+          Voici esse en entier : sum, es, est ; sumus, estis, sunt. On y reconnaît « suis », « es », « est »,
+          « sommes », « êtes », « sont ». Mais le latin indique la personne dans la terminaison du verbe,
+          si bien qu’on n’ajoute ego, tū, nōs et vōs que pour insister : sumus veut dire « nous sommes ».
+          Vōs ne s’adresse qu’à plusieurs personnes, jamais à une seule par politesse. Domī veut dire « à
+          la maison » et Rōmae « à Rome » : ils n’ont pas besoin de préposition.
+      words: [sumus, estis, sunt, nōs, vōs, ubi, domī, hodiē]
+      exercises:
+          - id: we-01
+            type: match
+            pairs:
+                - [sumus, nous sommes]
+                - [estis, vous êtes (à plusieurs)]
+                - [sunt, ils sont]
+                - [sum, je suis]
+          - id: we-02
+            type: choose
+            prompt: Ubi estis?
+            choices: ['Où êtes-vous ?', 'Qui êtes-vous ?', 'Comment allez-vous ?']
+            answer: Où êtes-vous ?
+          - id: we-03
+            type: gap
+            text: Pater et māter domī ___.
+            translation: Le père et la mère sont à la maison.
+            choices: [sunt, est, sumus]
+            answers: [sunt]
+          - id: we-04
+            type: gap
+            text: Nōs Rōmae ___.
+            translation: Nous sommes à Rome.
+            choices: [sumus, estis, sunt]
+            answers: [sumus]
+          - id: we-05
+            type: translate
+            from: la
+            prompt: Hodiē domī sumus.
+            answers: [
+                    'Aujourd’hui, nous sommes à la maison.',
+                    Nous sommes à la maison aujourd’hui.,
+                    'Aujourd’hui,
+                    on est à la maison.',
+                    On est à la maison aujourd’hui.,
+                    'Aujourd’hui, nous sommes chez nous.',
+                    Nous sommes chez nous aujourd’hui.,
+                ]
+          - id: we-06
+            type: translate
+            from: fr
+            prompt: Où est Marcus ?
+            answers: ['Ubi est Marcus?', 'Ubi Marcus est?']
+          - id: we-07
+            type: listen
+            mode: pick
+            text: Vōs estis Rōmae.
+            translation: Vous êtes à Rome.
+            choices: [Vōs estis Rōmae., Nōs sumus Rōmae., Vōs estis domī.]
+          - id: we-08
+            type: build
+            from: fr
+            prompt: Mon frère et ma sœur sont à la maison aujourd’hui.
+            answer: Frāter meus et soror mea hodiē domī sunt.
+            answers:
+                [
+                    Hodiē frāter meus et soror mea domī sunt.,
+                    Frāter meus et soror mea domī sunt hodiē.,
+                    Hodiē frāter meus et soror mea sunt domī.,
+                    Frāter meus et soror mea hodiē sunt domī.,
+                ]
+            distractors: [est, sumus]
+          - id: we-09
+            type: translate
+            from: fr
+            prompt: Nous sommes à Rome, mais vous êtes à la maison.
+            answers: [
+                    'Nōs Rōmae sumus, sed vōs domī estis.',
+                    'Nōs sumus Rōmae, sed vōs estis domī.',
+                    'Rōmae
+                    sumus, sed vōs domī estis.',
+                    'Sumus Rōmae, sed vōs estis domī.',
+                    'Nōs Rōmae sumus, sed tū
+                    domī es.',
+                    'Nōs sumus Rōmae, sed tū es domī.',
+                    'Rōmae sumus, sed tū domī es.',
+                    'Sumus Rōmae,
+                    sed tū es domī.',
+                ]
+          - id: we-10
+            type: translate
+            from: la
+            prompt: Ubi est avia? Avia Rōmae est.
+            answers:
+                - >-
+                    Où est [la grand-mère|grand-mère|ma grand-mère|mamie] ? [La grand-mère|Grand-mère|Elle|Mamie]
+                    est à Rome.
+    - id: plural
+      title: Frères et sœurs
+      tip: >-
+          Au pluriel, les mots en -a se terminent en -ae (puella, puellae) et les mots en -us ou -er en
+          -ī (amīcus, amīcī ; puer, puerī). Les mots comme frāter et soror prennent -ēs : frātrēs, sorōrēs.
+          Comme en français, un groupe d’hommes et de femmes est masculin : amīcī, « des amis ». Ne cherchez
+          pas de s du pluriel : c’est la terminaison entière qui change.
+      words:
+          [
+              puellae,
+              puerī,
+              fēminae,
+              virī,
+              fīliī,
+              fīliae,
+              amīcī,
+              amīcae,
+              frātrēs,
+              sorōrēs,
+              nautae,
+              poētae,
+              meī,
+              meae,
+              tuī,
+              tuae,
+          ]
+      exercises:
+          - id: plural-01
+            type: match
+            pairs:
+                - [puellae, filles]
+                - [puerī, garçons]
+                - [fēminae, femmes]
+                - [virī, hommes]
+          - id: plural-02
+            type: choose
+            prompt: Puerī domī sunt.
+            choices: [Les garçons sont à la maison., Le garçon est à la maison., Les filles sont à la maison.]
+            answer: Les garçons sont à la maison.
+          - id: plural-03
+            type: gap
+            text: Amīcae meae ___.
+            translation: Ce sont mes amies.
+            choices: [sunt, est]
+            answers: [sunt]
+          - id: plural-04
+            type: gap
+            text: Iūlia et Claudia ___ sunt.
+            translation: Julia et Claudia sont sœurs.
+            choices: [sorōrēs, soror, frātrēs]
+            answers: [sorōrēs]
+          - id: plural-05
+            type: translate
+            from: la
+            prompt: Marcus et Sextus frātrēs sunt.
+            answers: ['Marcus et Sextus sont [frères|des frères].']
+          - id: plural-06
+            type: listen
+            mode: pick
+            text: Fīliae Rōmae sunt.
+            translation: Les filles sont à Rome.
+            choices: [Fīliae Rōmae sunt., Fīliī Rōmae sunt., Fīlia Rōmae est.]
+          - id: plural-07
+            type: build
+            from: fr
+            prompt: Les fils sont à la maison, mais les filles sont à Rome.
+            answer: Fīliī domī sunt, sed fīliae Rōmae sunt.
+            answers:
+                [
+                    'Fīliī sunt domī, sed fīliae sunt Rōmae.',
+                    'Fīliī domī sunt, sed fīliae sunt Rōmae.',
+                    'Fīliī sunt domī, sed fīliae Rōmae sunt.',
+                ]
+            distractors: [fīlius, est]
+          - id: plural-08
+            type: translate
+            from: fr
+            prompt: Nous sommes amis.
+            answers: [
+                    Amīcī sumus.,
+                    Sumus amīcī.,
+                    Nōs amīcī sumus.,
+                    Nōs sumus amīcī.,
+                    Amīcī nōs sumus.,
+                    Amīcī
+                    sumus nōs.,
+                    Sumus nōs amīcī.,
+                    Sumus amīcī nōs.,
+                    Amīcae sumus.,
+                    Sumus amīcae.,
+                    Nōs amīcae sumus.,
+                    Nōs sumus amīcae.,
+                    Amīcae nōs sumus.,
+                    Amīcae sumus nōs.,
+                    Sumus nōs amīcae.,
+                    Sumus amīcae nōs.,
+                ]
+          - id: plural-09
+            type: choose
+            from: fr
+            prompt: Les hommes sont marins.
+            choices: [Virī nautae sunt., Vir nauta est., Virī poētae sunt.]
+            answer: Virī nautae sunt.
+          - id: plural-10
+            type: translate
+            from: la
+            prompt: Ubi sunt amīcī tuī? Amīcī meī Rōmae sunt.
+            answers: ['Où sont tes amis ? Mes amis sont à Rome.', 'Où sont tes amis ? Ils sont à Rome.']
+    - id: describe
+      title: Grand et petit, bon et fatigué
+      tip: >-
+          Les adjectifs s’accordent avec leur nom, comme en français : -us au masculin, -a au féminin, et
+          au pluriel -ī et -ae : puer laetus, puella laeta, puerī laetī, puellae laetae. Ils se placent
+          en général après le nom. Avec père, mère, frère et sœur, on emploie la terminaison qui correspond
+          au sexe de la personne. Magnus veut dire grand par la taille comme par l’importance.
+      words: [magnus, magna, parvus, parva, bonus, bona, fessus, fessa, laetī, laetae, fessae, fessī, parvī, parvae]
+      exercises:
+          - id: describe-01
+            type: match
+            pairs:
+                - [magnus, grand]
+                - [parvus, petit]
+                - [bonus, bon]
+                - [fessus, fatigué]
+          - id: describe-02
+            type: gap
+            text: Māter mea ___ est.
+            translation: Ma mère est fatiguée.
+            choices: [fessa, fessus]
+            answers: [fessa]
+          - id: describe-03
+            type: gap
+            text: Pater meus ___ est.
+            translation: Mon père est grand.
+            choices: [magnus, magna]
+            answers: [magnus]
+          - id: describe-04
+            type: gap
+            text: Puerī ___ sunt.
+            translation: Les garçons sont fatigués.
+            choices: [fessī, fessae, fessus]
+            answers: [fessī]
+          - id: describe-05
+            type: choose
+            prompt: Soror mea parva est.
+            choices: [Ma sœur est petite., Mon frère est petit., Ma sœur est grande.]
+            answer: Ma sœur est petite.
+          - id: describe-06
+            type: translate
+            from: la
+            prompt: Avia bona est et laeta.
+            answers: ['[La grand-mère|Grand-mère|Ma grand-mère|Mamie] est [bonne|gentille] et [heureuse|contente].']
+          - id: describe-07
+            type: listen
+            mode: pick
+            text: Puellae parvae laetae sunt.
+            translation: Les petites filles sont heureuses.
+            choices: [Puellae parvae laetae sunt., Puerī parvī laetī sunt., Puella parva laeta est.]
+          - id: describe-08
+            type: build
+            from: fr
+            prompt: Mes frères sont petits, mais ils ne sont pas fatigués.
+            answer: Frātrēs meī parvī sunt, sed nōn sunt fessī.
+            answers: [
+                    'Frātrēs meī parvī sunt, sed fessī nōn sunt.',
+                    'Frātrēs meī sunt parvī, sed nōn sunt
+                    fessī.',
+                    'Frātrēs meī sunt parvī, sed fessī nōn sunt.',
+                ]
+            distractors: [parvae, fessae]
+          - id: describe-09
+            type: translate
+            from: fr
+            prompt: La fille est petite et heureuse.
+            answers:
+                [
+                    Puella parva et laeta est.,
+                    Puella parva est et laeta.,
+                    Puella est parva et laeta.,
+                    Puella laeta et parva est.,
+                    Puella est laeta et parva.,
+                ]
+          - id: describe-10
+            type: choose
+            from: fr
+            prompt: Tu es une bonne amie, Julia.
+            choices: ['Amīca bona es, Iūlia.', 'Amīcus bonus es, Iūlia.', 'Amīca bona est, Iūlia.']
+            answer: Amīca bona es, Iūlia.
+          - id: describe-11
+            type: translate
+            from: la
+            prompt: Fēminae fessae sunt, sed virī nōn sunt fessī.
+            answers: [
+                    'Les femmes sont fatiguées, mais les hommes ne sont pas fatigués.',
+                    'Les femmes sont
+                    fatiguées, mais les hommes, non.',
+                    'Les femmes sont fatiguées, mais pas les hommes.',
+                ]
+    - id: numbers
+      title: De un à dix
+      tip: >-
+          Vous reconnaîtrez presque tous les nombres : trēs, « trois », septem, « sept », decem, « dix ».
+          Comme « un » et « une » en français, un et deux s’accordent : ūnus frāter, ūna soror ; duo frātrēs,
+          duae sorōrēs. À partir de trois, les nombres ne changent pas. Pour dire qu’on a quelque chose,
+          le latin dit que la chose est à soi, comme dans « ce livre est à moi » : mihi sunt duae sorōrēs,
+          « j’ai deux sœurs ».
+      words: [ūnus, ūna, duo, duae, trēs, quattuor, quīnque, sex, septem, octō, novem, decem, quot]
+      exercises:
+          - id: numbers-01
+            type: match
+            pairs:
+                - [ūnus, un]
+                - [duo, deux]
+                - [trēs, trois]
+                - [quattuor, quatre]
+                - [quīnque, cinq]
+          - id: numbers-02
+            type: match
+            pairs:
+                - [sex, six]
+                - [septem, sept]
+                - [octō, huit]
+                - [novem, neuf]
+                - [decem, dix]
+          - id: numbers-03
+            type: gap
+            text: Mihi sunt ___ sorōrēs.
+            translation: J’ai deux sœurs.
+            choices: [duae, duo]
+            answers: [duae]
+          - id: numbers-04
+            type: gap
+            text: Mihi est ___ frāter.
+            translation: J’ai un frère.
+            choices: [ūnus, ūna]
+            answers: [ūnus]
+          - id: numbers-05
+            type: choose
+            prompt: Quot frātrēs tibi sunt?
+            choices: ['Combien de frères as-tu ?', 'Où sont tes frères ?', 'Qui sont tes frères ?']
+            answer: Combien de frères as-tu ?
+          - id: numbers-06
+            type: translate
+            from: la
+            prompt: Mihi sunt trēs fīliae et duo fīliī.
+            answers: [J’ai trois filles et deux fils., 'Moi, j’ai trois filles et deux fils.']
+          - { id: numbers-07, type: listen, mode: type, text: Decem puerī domī sunt., translation: Dix garçons
+                    sont à la maison. }
+          - id: numbers-08
+            type: build
+            from: fr
+            prompt: Combien de sœurs as-tu ?
+            answer: Quot sorōrēs tibi sunt?
+            answers: ['Quot tibi sorōrēs sunt?', 'Quot sorōrēs sunt tibi?', 'Quot tibi sunt sorōrēs?']
+            distractors: [mihi, soror]
+          - id: numbers-09
+            type: translate
+            from: fr
+            prompt: J’ai une sœur et quatre frères.
+            answers: [
+                    Mihi sunt ūna soror et quattuor frātrēs.,
+                    Mihi est ūna soror et quattuor frātrēs.,
+                    Mihi
+                    ūna soror et quattuor frātrēs sunt.,
+                    Mihi ūna soror est et quattuor frātrēs.,
+                    Ūna soror et
+                    quattuor frātrēs mihi sunt.,
+                ]
+          - id: numbers-10
+            type: choose
+            from: fr
+            prompt: Il y a sept filles et huit garçons.
+            choices: [
+                    Septem puellae et octō puerī sunt.,
+                    Sex puellae et novem puerī sunt.,
+                    Octō puellae et
+                    septem puerī sunt.,
+                ]
+            answer: Septem puellae et octō puerī sunt.
+          - id: numbers-11
+            type: translate
+            from: la
+            prompt: Quot amīcī tibi sunt? Mihi sunt quīnque amīcī.
+            answers: [
+                    'Combien d’amis as-tu ? J’ai cinq amis.',
+                    'Combien d’amis as-tu ? J’en ai cinq.',
+                    'Tu
+                    as combien d’amis ? J’ai cinq amis.',
+                    'Tu as combien d’amis ? J’en ai cinq.',
+                    'Combien d’amis
+                    est-ce que tu as ? J’ai cinq amis.',
+                    'Combien d’amis est-ce que tu as ? J’en ai cinq.',
+                ]
+reading:
+    title: Familia mea
+    text: |
+        Salvēte! Ego sum Marcus. Familia mea magna est.
+        Pater meus Lūcius est, et māter mea Cornēlia est. Pater magnus est et bonus. Māter parva est, sed nōn est fessa, et laeta est.
+        Mihi sunt duae sorōrēs et ūnus frāter. Sorōrēs meae Iūlia et Claudia sunt. Iūlia magna est, Claudia parva. Frāter meus Sextus est. Sextus nōn est parvus, sed magnus.
+        Avus et avia quoque domī sunt. Avus fessus est, sed avia bona et laeta est.
+        Ubi sumus? Rōmae sumus. Hodiē nōs domī sumus, et laetī sumus.
+        Quot frātrēs et sorōrēs tibi sunt?
