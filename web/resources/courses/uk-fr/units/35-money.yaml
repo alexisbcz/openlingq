@@ -1,0 +1,924 @@
+id: money
+title: Questions d’argent
+description: >-
+    Compter les personnes avec двоє et тро+є, dire les fractions et « un et demi », faire ses opérations
+    à la banque, établir un budget et épargner, parler des prix et de l’économie, et établir le budget
+    d’Emma avec Ihor.
+cefr: B2
+words:
+    - { text: дво́є, gloss: deux (personnes ; choses qui vont par ensembles) }
+    - { text: тро́є, gloss: trois (personnes ; choses qui vont par ensembles) }
+    - { text: че́тверо, gloss: quatre (personnes ; choses qui vont par ensembles) }
+    - { text: пʼя́теро, gloss: cinq (personnes ; choses qui vont par ensembles) }
+    - { text: обо́є, gloss: tous les deux (un homme et une femme ; un couple) }
+    - { text: ножи́ць, gloss: ciseaux (génitif), lemma: но́жиці }
+    - { text: но́жиці, gloss: ciseaux }
+    - { text: ону́к, gloss: petit-fils ; petit-enfant }
+    - { text: Ки́єві, gloss: 'Kyiv (après в, у)', lemma: Ки́їв }
+    - { text: лі́карі, gloss: médecins, lemma: лі́кар }
+    - { text: удво́х, gloss: à deux ; tous les deux ensemble }
+    - { text: вдво́х, gloss: à deux (autre forme de удво́х) }
+    - { text: цій, gloss: 'cette (après в, у, на ; avec un mot féminin)', lemma: цей }
+    - { text: тре́тіх, gloss: 'tiers (dans дві тре́тіх, deux tiers)', lemma: тре́тій }
+    - { text: четве́ртих, gloss: 'quarts (dans три четве́ртих, trois quarts)', lemma: четве́ртий }
+    - { text: ці́лих, gloss: 'entiers (dans les décimaux : дві ці́лих, deux virgule)', lemma: ці́лий }
+    - { text: деся́тих, gloss: dixièmes, lemma: деся́тий }
+    - { text: півтори́, gloss: un et demi (avec les mots féminins) }
+    - { text: ча́стку, gloss: part (complément), lemma: ча́стка }
+    - { text: ча́стка, gloss: part ; portion }
+    - { text: тре́ті, gloss: troisièmes (pluriel), lemma: тре́тій }
+    - { text: міста́х, gloss: 'villes (après в, у)', lemma: мі́сто }
+    - { text: займе́, gloss: prendra (du temps), lemma: зайня́ти }
+    - { text: зайня́ти, gloss: prendre (du temps) ; occuper }
+    - { text: ї́жу, gloss: nourriture (complément), lemma: їжа́ }
+    - { text: заплати́в, gloss: a payé (un homme), lemma: заплати́ти }
+    - { text: оре́нду, gloss: loyer (complément), lemma: оре́нда }
+    - { text: ка́ртка, gloss: carte (bancaire) }
+    - { text: ка́ртку, gloss: carte (complément), lemma: ка́ртка }
+    - { text: ка́рткою, gloss: 'carte (instrumental : par carte)', lemma: ка́ртка }
+    - { text: готі́вка, gloss: argent liquide ; espèces }
+    - { text: готі́вку, gloss: argent liquide (complément), lemma: готі́вка }
+    - { text: готі́вкою, gloss: 'espèces (instrumental : en liquide)', lemma: готі́вка }
+    - { text: зня́ти, gloss: retirer ; enlever ; louer }
+    - { text: банкома́т, gloss: distributeur de billets }
+    - { text: банкома́ті, gloss: distributeur (après в), lemma: банкома́т }
+    - { text: переказа́ти, gloss: virer (de l’argent) ; raconter à nouveau }
+    - { text: перека́з, gloss: virement }
+    - { text: креди́т, gloss: prêt ; crédit }
+    - { text: відсо́ткова, gloss: d’intérêt (avec un mot féminin), lemma: відсо́тковий }
+    - { text: відсо́тковий, gloss: d’intérêt ; en pourcentage }
+    - { text: ста́вка, gloss: taux }
+    - { text: оплати́ти, gloss: payer ; régler }
+    - { text: відкри́ти раху́нок, gloss: ouvrir un compte }
+    - { text: кредито́м, gloss: prêt (après за), lemma: креди́т }
+    - { text: переказа́ла, gloss: a viré (de l’argent) (une femme), lemma: переказа́ти }
+    - { text: світло́, gloss: électricité ; lumière }
+    - { text: пла́тите, gloss: vous payez (à plusieurs personnes ; poli), lemma: плати́ти }
+    - { text: пла́тиш, gloss: tu paies, lemma: плати́ти }
+    - { text: поблизу́, gloss: à proximité ; près d’ici }
+    - { text: бюдже́т, gloss: budget }
+    - { text: бюдже́ту, gloss: budget (génitif), lemma: бюдже́т }
+    - { text: зао́щадження, gloss: épargne ; économies }
+    - { text: заоща́джувати, gloss: économiser ; épargner (de l’argent) }
+    - { text: заоща́джую, gloss: j’économise ; je mets de côté, lemma: заоща́джувати }
+    - { text: відклада́ти, gloss: mettre de côté ; reporter }
+    - { text: відклада́ю, gloss: je mets de côté, lemma: відклада́ти }
+    - { text: ви́стачити, gloss: suffire }
+    - { text: виста́чає, gloss: 'suffit (виста́чає гроше́й, il y a assez d’argent)', lemma: вистача́ти }
+    - { text: вистача́ти, gloss: suffire }
+    - { text: позичи́ти, gloss: prêter ; emprunter }
+    - { text: пози́чиш, gloss: 'tu prêteras ; tu me prêtes ?', lemma: позичи́ти }
+    - { text: борг, gloss: dette }
+    - { text: бо́рги, gloss: dettes, lemma: борг }
+    - { text: кінці́, gloss: bouts ; fins, lemma: кіне́ць }
+    - { text: зво́дити кінці́ з кінця́ми, gloss: joindre les deux bouts }
+    - { text: кінця́ми, gloss: bouts (après з), lemma: кіне́ць }
+    - { text: зво́дити, gloss: réunir ; rapprocher }
+    - { text: ле́две, gloss: à peine ; tout juste }
+    - { text: відкла́в, gloss: a mis de côté (un homme), lemma: відкла́сти }
+    - { text: відкла́сти, gloss: mettre de côté ; reporter }
+    - { text: пере́їзду, gloss: déménagement (génitif), lemma: пере́їзд }
+    - { text: зво́дили, gloss: 'réunissaient (зво́дили кінці́ з кінця́ми, joignaient les deux bouts) (plusieurs
+              personnes)', lemma: зво́дити }
+    - { text: позичи́в, gloss: a prêté ; a emprunté (un homme), lemma: позичи́ти }
+    - { text: заробля́ю, gloss: je gagne (de l’argent), lemma: заробля́ти }
+    - { text: заробля́ти, gloss: gagner (de l’argent) }
+    - { text: відда́в, gloss: a rendu ; a remboursé (un homme), lemma: відда́ти }
+    - { text: зроста́ти, gloss: croître ; augmenter }
+    - { text: зроста́ють, gloss: augmentent ; croissent, lemma: зроста́ти }
+    - { text: подорожча́ти, gloss: augmenter (de prix) ; renchérir }
+    - { text: подорожча́ли, gloss: ont augmenté (plusieurs choses), lemma: подорожча́ти }
+    - { text: подорожча́в, gloss: a augmenté (une chose masculine), lemma: подорожча́ти }
+    - { text: подешевша́ти, gloss: baisser (de prix) }
+    - { text: подешевша́ли, gloss: ont baissé (plusieurs choses), lemma: подешевша́ти }
+    - { text: інфля́ція, gloss: inflation }
+    - { text: по́датки, gloss: impôts ; taxes, lemma: пода́ток }
+    - { text: пода́ток, gloss: impôt ; taxe }
+    - { text: перспекти́ви, gloss: perspectives }
+    - { text: бензи́н, gloss: essence }
+    - { text: доро́жчим, gloss: plus cher (instrumental), lemma: доро́жчий }
+    - { text: ста́новить, gloss: s’élève à ; est de (il ; elle), lemma: станови́ти }
+    - { text: станови́ти, gloss: s’élever à ; constituer }
+    - { text: о́воч, gloss: légume }
+    - { text: подешевша́в, gloss: a baissé (une chose masculine), lemma: подешевша́ти }
+    - { text: іні́ціатива, gloss: initiative }
+    - { text: дава́ла, gloss: donnait ; laissait (une femme ; une chose féminine), lemma: дава́ти }
+    - { text: спо́кою, gloss: tranquillité ; paix (génitif), lemma: спо́кій }
+    - { text: спо́кій, gloss: calme ; tranquillité }
+    - { text: кава́рні, gloss: 'café (après в, у)', lemma: кава́рня }
+    - { text: ноутбу́ком, gloss: ordinateur portable (après з), lemma: ноутбу́к }
+    - { text: ноутбу́к, gloss: ordinateur portable }
+    - { text: щомі́сячні, gloss: mensuelles ; mensuels (pluriel), lemma: щомі́сячний }
+    - { text: щомі́сячний, gloss: mensuel }
+    - { text: моє́ї, gloss: ma (génitif), lemma: мій }
+    - { text: хи́тро, gloss: d’un air malin ; malicieusement }
+    - { text: зали́шається, gloss: reste (il ; elle), lemma: залиша́тися }
+    - { text: записа́в, gloss: a noté (un homme), lemma: записа́ти }
+    - { text: табли́цю, gloss: tableau ; tableur (complément), lemma: табли́ця }
+    - { text: табли́ця, gloss: tableau ; tableur }
+    - { text: вияви́лося, gloss: il s’est avéré que, lemma: вияви́тися }
+    - { text: ви́трачає, gloss: dépense (il ; elle), lemma: витрача́ти }
+    - { text: чотирьо́х, gloss: quatre (génitif), lemma: чоти́ри }
+    - { text: пʼя́тих, gloss: 'cinquièmes (dans чотирьо́х пʼя́тих, quatre cinquièmes)', lemma: пʼя́тий }
+    - { text: своє́ї, gloss: 'son ; sa (à soi ; génitif, avec un mot féminin)', lemma: свій }
+    - { text: відклада́ла, gloss: mettait de côté (une femme), lemma: відклада́ти }
+    - { text: ту, gloss: 'cette ; la (complément, féminin)', lemma: той }
+    - { text: зали́шалася, gloss: restait (une chose féminine), lemma: залиша́тися }
+    - { text: то́бто, gloss: c’est-à-dire }
+    - { text: пра́вило, gloss: règle }
+    - { text: просте́, gloss: simple (avec un mot neutre), lemma: прости́й }
+    - { text: відклада́єш, gloss: tu mets de côté, lemma: відклада́ти }
+    - { text: ви́трачаєш, gloss: tu dépenses, lemma: витрача́ти }
+    - { text: зао́щаджень, gloss: économies (génitif), lemma: зао́щадження }
+    - { text: що́йно, gloss: dès que ; à peine }
+    - { text: отри́муєш, gloss: tu reçois ; tu touches, lemma: отри́мувати }
+    - { text: отри́мувати, gloss: recevoir ; toucher (régulièrement) }
+    - { text: перека́зуй, gloss: vire (à un ami), lemma: перека́зувати }
+    - { text: перека́зувати, gloss: 'virer (de l’argent, régulièrement)' }
+    - { text: порахува́ли, gloss: ont calculé ; ont compté (plusieurs personnes), lemma: порахува́ти }
+    - { text: порахува́ти, gloss: calculer ; compter }
+    - { text: рестора́ни, gloss: restaurants, lemma: рестора́н }
+    - { text: попереди́в, gloss: a prévenu (un homme), lemma: попереди́ти }
+    - { text: попереди́ти, gloss: prévenir ; avertir }
+    - { text: почне́ш, gloss: tu commenceras, lemma: поча́ти }
+    - { text: ма́тимеш, gloss: tu auras, lemma: ма́ти }
+    - { text: доста́тньо, gloss: assez ; suffisamment }
+    - { text: ви́стачить, gloss: suffira, lemma: ви́стачити }
+    - { text: доведе́ться, gloss: il faudra (bien), lemma: довести́ся }
+    - { text: довести́ся, gloss: devoir (être obligé de) }
+    - { text: удала́, gloss: a fait semblant (une femme), lemma: уда́ти }
+    - { text: уда́ти, gloss: faire semblant }
+    - { text: обра́зилася, gloss: s’est vexée (une femme), lemma: обра́зитися }
+    - { text: обра́зитися, gloss: se vexer }
+    - { text: ту́рку, gloss: cezve ; cafetière turque (complément), lemma: ту́рка }
+    - { text: ту́рка, gloss: cezve ; cafetière turque }
+    - { text: ти́жнів, gloss: semaines (génitif), lemma: ти́ждень }
+    - { text: пла́ном, gloss: 'plan (instrumental : за пла́ном, selon le plan)', lemma: план }
+    - { text: перевіря́ла, gloss: vérifiait (une femme), lemma: перевіря́ти }
+    - { text: ощадни́й, gloss: d’épargne }
+    - { text: рахува́ла, gloss: comptait (une femme), lemma: рахува́ти }
+    - { text: рахува́ти, gloss: compter }
+    - { text: перемо́гу, gloss: victoire (complément), lemma: перемо́га }
+    - { text: перемо́га, gloss: victoire }
+    - { text: ді́лом, gloss: 'affaire (dans пе́ршим ді́лом, en tout premier)', lemma: ді́ло }
+    - { text: ді́ло, gloss: affaire ; acte }
+    - { text: ви́нні, gloss: doivent ; sont coupables (pluriel), lemma: ви́нен }
+    - { text: ви́нен, gloss: doit ; est coupable (un homme) }
+    - { text: го́рдо, gloss: fièrement }
+    - { text: будь-коли́, gloss: n’importe quand }
+    - { text: підхо́дило, gloss: convenait (neutre), lemma: підхо́дити }
+    - { text: підхо́дити, gloss: convenir ; s’approcher (de) }
+    - { text: росту́ть, gloss: poussent ; grandissent, lemma: рости́ }
+    - { text: рости́, gloss: pousser ; grandir }
+    - { text: відмо́витися, gloss: renoncer ; refuser }
+    - { text: заоща́дила, gloss: a économisé (une femme), lemma: заоща́дити }
+    - { text: заоща́дити, gloss: économiser }
+    - { text: порахува́ла, gloss: a calculé (une femme), lemma: порахува́ти }
+    - { text: обняла́, gloss: a serré dans ses bras (une femme), lemma: обня́ти }
+    - { text: обня́ти, gloss: serrer dans ses bras ; étreindre }
+    - { text: ду́мали, gloss: pensions ; pensaient (plusieurs personnes), lemma: ду́мати }
+    - { text: на́шим, gloss: 'notre (instrumental, avec un mot masculin)', lemma: наш }
+    - { text: бухга́лтером, gloss: comptable (instrumental), lemma: бухга́лтер }
+lessons:
+    - id: collective
+      title: À deux, à trois
+      tip: >-
+          Les numéraux collectifs comptent les personnes et les choses qui vont par ensembles : дво́є, тро́є,
+          че́тверо, пʼя́теро. Ils prennent le génitif pluriel : дво́є діте́й, тро́є дру́зів. On les emploie
+          pour des groupes de personnes (Нас було́ тро́є, « nous étions trois », mot à mot « de nous il
+          y avait trois ») et avec les noms qui n’ont qu’un pluriel, comme « ciseaux » en français : дво́є
+          двере́й, тро́є ножи́ць. Le français n’a rien de tel, sauf peut-être « une paire de ciseaux ».
+          « Les deux » se dit оби́два (masculin), оби́дві (féminin) et обо́є (un homme et une femme).
+      words: [дво́є, тро́є, че́тверо, пʼя́теро, обо́є, ножи́ць, но́жиці, ону́к, Ки́єві, лі́карі, удво́х, вдво́х, цій]
+      exercises:
+          - id: collective-01
+            type: choose
+            prompt: Нас було́ тро́є.
+            choices: [Nous étions au troisième., Nous étions trois., Ils étaient trois.]
+            answer: Nous étions trois.
+          - id: collective-02
+            type: gap
+            text: У них ___ діте́й.
+            translation: Ils ont deux enfants.
+            choices: [два, дві, дво́є]
+            answers: [дво́є]
+          - id: collective-03
+            type: gap
+            text: Мої́ ___ сестри́ живу́ть у Ки́єві.
+            translation: Mes deux sœurs habitent à Kyiv.
+            choices: [оби́дві, обидва́, обо́є]
+            answers: [оби́дві]
+          - id: collective-04
+            type: match
+            pairs:
+                - [дво́є, deux (personnes)]
+                - [тро́є, trois (personnes)]
+                - [че́тверо, quatre (personnes)]
+                - [обо́є, tous les deux (un couple)]
+                - [но́жиці, ciseaux]
+          - id: collective-05
+            type: translate
+            from: uk
+            prompt: У цій кварти́рі живу́ть че́тверо студе́нтів.
+            answers: [
+                    Quatre étudiants vivent dans cet appartement.,
+                    Quatre étudiants habitent dans cet appartement.,
+                    Quatre étudiants habitent cet appartement.,
+                    Dans cet appartement vivent quatre étudiants.,
+                    Dans
+                    cet appartement habitent quatre étudiants.,
+                    Il y a quatre étudiants qui vivent dans cet appartement.,
+                    Il y a quatre étudiants qui habitent dans cet appartement.,
+                    'Dans cet appartement, il y a quatre
+                    étudiants.',
+                ]
+          - id: collective-06
+            type: translate
+            from: fr
+            prompt: Ils sont médecins tous les deux. (un homme et une femme)
+            answers: [Вони́ обо́є лі́карі., Обо́є вони́ лі́карі.]
+          - id: collective-07
+            type: gap
+            text: У бабу́сі пʼя́теро ___.
+            translation: Mamie a cinq petits-enfants.
+            answers: [ону́ків]
+          - id: collective-08
+            type: listen
+            mode: pick
+            text: У цій кімна́ті дво́є двере́й.
+            translation: Cette pièce a deux portes.
+            choices: [У цій кімна́ті тро́є двере́й., У цій кімна́ті дво́є двере́й., У цій кімна́ті два вікна́.]
+          - id: collective-09
+            type: build
+            from: fr
+            prompt: À la réunion, nous étions cinq.
+            answer: На зу́стрічі нас було́ пʼя́теро.
+            answers: [Нас було́ пʼя́теро на зу́стрічі.]
+            distractors: [пʼять, були́]
+          - id: collective-10
+            type: translate
+            from: fr
+            prompt: Nous y allons tous les deux.
+            answers: [Ми йде́мо удво́х., Ми пі́демо удво́х., Ми йде́мо вдво́х., Ми пі́демо вдво́х.]
+          - id: collective-11
+            type: choose
+            from: fr
+            prompt: trois (enfants)
+            choices: [три, тре́тій, тро́є]
+            answer: тро́є
+          - { id: collective-12, type: speak, text: Нас бу́де че́тверо., translation: Nous serons quatre. }
+    - id: fractions
+      title: Moitiés et quarts
+      tip: >-
+          Les fractions emploient les ordinaux au féminin (le mot части́на, « partie », est sous-entendu),
+          comme le français dit « un tiers », « un quart » : одна́ тре́тя, « un tiers » ; дві тре́тіх, « deux
+          tiers » ; три четве́ртих, « trois quarts ». Les décimaux suivent le même modèle, avec une virgule
+          comme en français : 2,5 se dit дві ці́лих пʼять деся́тих. « Un et demi » se dit півтора́ avec
+          les noms masculins et neutres et півтори́ avec les féminins : півтора́ ро́ку, « un an et demi » ;
+          півтори́ годи́ни, « une heure et demie ». Les deux prennent le génitif singulier.
+      words:
+          [
+              тре́тіх,
+              четве́ртих,
+              ці́лих,
+              деся́тих,
+              півтори́,
+              ча́стку,
+              ча́стка,
+              тре́ті,
+              міста́х,
+              займе́,
+              зайня́ти,
+              ї́жу,
+              заплати́в,
+              оре́нду,
+          ]
+      exercises:
+          - id: fractions-01
+            type: choose
+            prompt: Я живу́ у Льво́ві вже півтора́ ро́ку.
+            choices: [
+                    J’habite à Lviv depuis un an et demi.,
+                    J’habite à Lviv depuis six mois.,
+                    J’ai habité
+                    à Lviv pendant un an et demi.,
+                ]
+            answer: J’habite à Lviv depuis un an et demi.
+          - id: fractions-02
+            type: gap
+            text: Ми чека́ли ___ годи́ни.
+            translation: Nous avons attendu une heure et demie.
+            choices: [півтора́, півтори́, пів]
+            answers: [півтори́]
+          - id: fractions-03
+            type: gap
+            text: Дві ___ насе́лення живу́ть у міста́х.
+            translation: Les deux tiers de la population vivent en ville.
+            choices: [тре́ті, тре́тя, тре́тіх]
+            answers: [тре́тіх]
+          - id: fractions-04
+            type: match
+            pairs:
+                - [полови́на, moitié]
+                - [трети́на, un tiers]
+                - [чверть, un quart]
+                - [півтори́, un et demi (féminin)]
+                - [ча́стка, part]
+          - id: fractions-05
+            type: translate
+            from: uk
+            prompt: Полови́на зарпла́ти йде на оре́нду.
+            answers: [
+                    La moitié de mon salaire part dans le loyer.,
+                    La moitié du salaire part dans le loyer.,
+                    La moitié de mon salaire passe dans le loyer.,
+                    La moitié du salaire passe dans le loyer.,
+                    La
+                    moitié de mon salaire va au loyer.,
+                    La moitié du salaire va au loyer.,
+                    La moitié de mon salaire
+                    sert à payer le loyer.,
+                    La moitié de mon salaire part en loyer.,
+                ]
+          - id: fractions-06
+            type: translate
+            from: fr
+            prompt: Donnez-moi un kilo et demi de pommes, s’il vous plaît.
+            answers: [
+                    'Да́йте півтора́ кілогра́ма я́блук, будь ла́ска.',
+                    'Будь ла́ска, да́йте півтора́ кілогра́ма
+                    я́блук.',
+                    'Да́йте, будь ла́ска, півтора́ кілогра́ма я́блук.',
+                ]
+          - id: fractions-07
+            type: gap
+            text: Три ___ студе́нтів працю́ють.
+            translation: Les trois quarts des étudiants travaillent.
+            answers: [четве́ртих]
+          - id: fractions-08
+            type: listen
+            mode: pick
+            text: Це займе́ півтора́ мі́сяця.
+            translation: Cela prendra un mois et demi.
+            choices: [Це займе́ півтора́ мі́сяця., Це займе́ півтори́ годи́ни., Це займе́ пів мі́сяця.]
+          - id: fractions-09
+            type: build
+            from: fr
+            prompt: Un tiers de l’argent est pour la nourriture.
+            answer: Трети́на гроше́й — на ї́жу.
+            answers: [На ї́жу — трети́на гроше́й.]
+            distractors: [тре́тя, гро́ші]
+          - id: fractions-10
+            type: translate
+            from: fr
+            prompt: Chacun a payé sa part.
+            answers: [Ко́жен заплати́в свою́ ча́стку., Ко́жен із нас заплати́в свою́ ча́стку.]
+          - id: fractions-11
+            type: choose
+            from: fr
+            prompt: une heure et demie
+            choices: [півтора́ годи́ни, півтори́ годи́ни, пів годи́ни]
+            answer: півтори́ годи́ни
+          - { id: fractions-12, type: speak, text: Ми чека́ли півтори́ годи́ни., translation: Nous avons attendu
+                    une heure et demie. }
+    - id: bank
+      title: À la banque
+      tip: >-
+          À la banque, on відкрива́є раху́нок, « ouvre un compte », et on reçoit une ка́ртка. Готі́вка,
+          c’est l’argent liquide : зня́ти готі́вку в банкома́ті, « retirer de l’argent au distributeur ».
+          Envoyer de l’argent se dit переказа́ти гро́ші, et le virement est un перека́з. Un prêt est un
+          креди́т : comme en français, « crédit » au sens d’emprunt. Le taux d’intérêt est відсо́ткова ста́вка.
+          En Ukraine, la plupart des gens paient par téléphone ou par carte, même pour un café : оплати́ти
+          ка́рткою.
+      words:
+          [
+              ка́ртка,
+              ка́ртку,
+              ка́рткою,
+              готі́вка,
+              готі́вку,
+              готі́вкою,
+              зня́ти,
+              банкома́т,
+              банкома́ті,
+              переказа́ти,
+              перека́з,
+              креди́т,
+              відсо́ткова,
+              відсо́тковий,
+              ста́вка,
+              оплати́ти,
+              відкри́ти раху́нок,
+              кредито́м,
+              переказа́ла,
+              світло́,
+              пла́тите,
+              пла́тиш,
+              поблизу́,
+          ]
+      exercises:
+          - id: bank-01
+            type: choose
+            prompt: Мо́жна оплати́ти ка́рткою?
+            choices: ['Je peux avoir une carte ?', 'Je peux payer en liquide ?', 'Je peux payer par carte ?']
+            answer: Je peux payer par carte ?
+          - id: bank-02
+            type: gap
+            text: Мені́ тре́ба зня́ти ___.
+            translation: Je dois retirer de l’argent liquide.
+            choices: [готі́вку, готі́вка, готі́вкою]
+            answers: [готі́вку]
+          - id: bank-03
+            type: gap
+            text: Я хо́чу ___ раху́нок у ба́нку.
+            translation: Je veux ouvrir un compte en banque.
+            choices: [відкрива́ти, відкри́ти, закри́ти]
+            answers: [відкри́ти]
+          - id: bank-04
+            type: match
+            pairs:
+                - [готі́вка, argent liquide]
+                - [банкома́т, distributeur]
+                - [перека́з, virement]
+                - [креди́т, prêt]
+                - [ста́вка, taux]
+          - id: bank-05
+            type: translate
+            from: uk
+            prompt: Переказа́ти гро́ші мо́жна че́рез телефо́н.
+            answers: [
+                    On peut virer de l’argent par téléphone.,
+                    On peut faire un virement par téléphone.,
+                    On peut virer l’argent par téléphone.,
+                    On peut transférer de l’argent par téléphone.,
+                    On peut
+                    envoyer de l’argent par téléphone.,
+                    On peut virer de l’argent avec son téléphone.,
+                    On peut
+                    faire un virement avec son téléphone.,
+                    Il est possible de virer de l’argent par téléphone.,
+                ]
+          - id: bank-06
+            type: translate
+            from: fr
+            prompt: Il y a un distributeur près d’ici ?
+            answers:
+                [
+                    'Тут є банкома́т?',
+                    'Тут десь є банкома́т?',
+                    'Де тут банкома́т?',
+                    'Тут поблизу́ є банкома́т?',
+                    'Є тут банкома́т?',
+                ]
+          - id: bank-07
+            type: gap
+            text: Яка́ ___ ста́вка за креди́том?
+            translation: Quel est le taux d’intérêt du prêt ?
+            answers: [відсо́ткова]
+          - id: bank-08
+            type: listen
+            mode: pick
+            text: Я переказа́ла вам гро́ші за оре́нду.
+            translation: Je vous ai viré l’argent du loyer.
+            choices: [
+                    Я переказа́ла вам гро́ші за світло́.,
+                    Я відда́ла вам гро́ші за оре́нду.,
+                    Я переказа́ла
+                    вам гро́ші за оре́нду.,
+                ]
+          - id: bank-09
+            type: build
+            from: fr
+            prompt: Vous payez en liquide ou par carte ? (vouvoiement)
+            answer: Ви пла́тите готі́вкою чи ка́рткою?
+            answers: ['Ви пла́тите ка́рткою чи готі́вкою?']
+            distractors: [готі́вка, пла́тиш]
+          - id: bank-10
+            type: translate
+            from: fr
+            prompt: J’ai perdu ma carte. (c’est une femme qui parle)
+            answers: [Я загуби́ла ка́ртку., Я загуби́ла свою́ ка́ртку., Я загуби́ла мою́ ка́ртку.]
+          - id: bank-11
+            type: choose
+            from: fr
+            prompt: retirer de l’argent liquide
+            choices: [зня́ти готі́вку, зня́ти раху́нок, переказа́ти банкома́т]
+            answer: зня́ти готі́вку
+          - { id: bank-12, type: speak, text: 'Мо́жна оплати́ти ка́рткою?', translation: 'Je peux payer par
+                    carte ?' }
+    - id: budget
+      title: Joindre les deux bouts
+      tip: >-
+          Un budget, c’est бюдже́т ; les dépenses, ви́трати ; l’épargne, зао́щадження, et épargner se dit
+          заоща́джувати (ou відклада́ти) гро́ші. Ви́стачити veut dire « suffire », et ce qui suffit se met
+          au génitif, un peu comme notre « assez de » : Мені́ не виста́чає гроше́й, « je n’ai pas assez
+          d’argent ». Attention : là où le français distingue « prêter » et « emprunter », l’ukrainien a
+          un seul verbe, позичи́ти, et c’est la construction qui tranche : позичи́ти кому́сь (datif), c’est
+          prêter à quelqu’un ; позичи́ти в ко́гось, emprunter à quelqu’un. Une dette, c’est борг.
+      words:
+          [
+              бюдже́т,
+              бюдже́ту,
+              зао́щадження,
+              заоща́джувати,
+              заоща́джую,
+              відклада́ти,
+              відклада́ю,
+              ви́стачити,
+              виста́чає,
+              вистача́ти,
+              позичи́ти,
+              пози́чиш,
+              борг,
+              бо́рги,
+              кінці́,
+              зво́дити кінці́ з кінця́ми,
+              кінця́ми,
+              зво́дити,
+              ле́две,
+              відкла́в,
+              відкла́сти,
+              пере́їзду,
+              зво́дили,
+              позичи́в,
+              заробля́ю,
+              заробля́ти,
+              відда́в,
+          ]
+      exercises:
+          - id: budget-01
+            type: choose
+            prompt: Мені́ не виста́чає гроше́й.
+            choices: [Je n’ai pas d’argent du tout., Je n’ai pas assez d’argent., J’ai largement assez d’argent.]
+            answer: Je n’ai pas assez d’argent.
+          - id: budget-02
+            type: gap
+            text: Я щомі́сяця ___ ти́сячу гри́вень.
+            translation: Chaque mois, je mets mille hryvnias de côté.
+            choices: [відклада́ти, відкла́в, відклада́ю]
+            answers: [відклада́ю]
+          - id: budget-03
+            type: gap
+            text: Пози́чиш мені́ сто гри́вень ___ пʼя́тниці?
+            translation: Tu me prêtes cent hryvnias jusqu’à vendredi ?
+            choices: [до, на, в]
+            answers: [до]
+          - id: budget-04
+            type: match
+            pairs:
+                - [бюдже́т, budget]
+                - [ви́трати, dépenses]
+                - [зао́щадження, épargne]
+                - [борг, dette]
+                - [позичи́ти, prêter ; emprunter]
+          - id: budget-05
+            type: translate
+            from: uk
+            prompt: Пі́сля пере́їзду ми ле́две зво́дили кінці́ з кінця́ми.
+            answers: [
+                    'Après le déménagement, nous avions du mal à joindre les deux bouts.',
+                    'Après le déménagement,
+                    nous arrivions à peine à joindre les deux bouts.',
+                    'Après le déménagement, on avait du mal
+                    à joindre les deux bouts.',
+                    'Après le déménagement, on arrivait à peine à joindre les deux
+                    bouts.',
+                    'Après le déménagement, nous joignions à peine les deux bouts.',
+                    'Après notre déménagement,
+                    nous avions du mal à joindre les deux bouts.',
+                    'Après notre déménagement, nous arrivions à
+                    peine à joindre les deux bouts.',
+                    'Après le déménagement, nous avons eu du mal à joindre les
+                    deux bouts.',
+                ]
+          - id: budget-06
+            type: translate
+            from: fr
+            prompt: J’ai emprunté de l’argent à mon frère. (c’est un homme qui parle)
+            answers: [Я позичи́в гро́ші в бра́та., Я позичи́в у бра́та гро́ші.]
+          - id: budget-07
+            type: gap
+            text: Тре́ба скласти́ ___ на насту́пний мі́сяць.
+            translation: Il faut établir le budget du mois prochain.
+            answers: [бюдже́т]
+          - id: budget-08
+            type: listen
+            mode: pick
+            text: Я заоща́джую на по́дорож.
+            translation: J’économise pour un voyage.
+            choices: [Я заоща́джую на маши́ну., Я заоща́джую на по́дорож., Я заробля́ю на по́дорож.]
+          - id: budget-09
+            type: build
+            from: fr
+            prompt: J’ai remboursé toutes mes dettes.
+            answer: Я відда́в усі́ бо́рги.
+            answers: [Я відда́в бо́рги усі́.]
+            distractors: [борг, відда́ла]
+          - id: budget-10
+            type: translate
+            from: fr
+            prompt: Nos dépenses ont augmenté.
+            answers: [На́ші ви́трати зросли́., Ви́трати в нас зросли́., У нас зросли́ ви́трати.]
+          - id: budget-11
+            type: choose
+            from: fr
+            prompt: joindre les deux bouts
+            choices: [трима́ти язи́к за зуба́ми, би́ти ба́йдики, зво́дити кінці́ з кінця́ми]
+            answer: зво́дити кінці́ з кінця́ми
+          - { id: budget-12, type: speak, text: Я заоща́джую на кварти́ру., translation: J’économise pour un
+                    appartement. }
+    - id: economy
+      title: Les prix et l’économie
+      tip: >-
+          Les prix « montent » avec зроста́ти ou подорожча́ти : Ці́ни зросли́ на де́сять відсо́тків, « les
+          prix ont augmenté de dix pour cent » : на rend notre « de ». Подорожча́ти se dit de la chose qui
+          devient plus chère : Бензи́н подорожча́в, « l’essence a augmenté ». Le contraire est подешевша́ти,
+          « baisser de prix ». Інфля́ція, c’est l’inflation ; по́датки, les impôts ; курс гри́вні, le taux
+          de change de la hryvnia. Перспекти́ви, ce sont les « perspectives » : Які́ перспекти́ви еконо́міки?
+      words:
+          [
+              зроста́ти,
+              зроста́ють,
+              подорожча́ти,
+              подорожча́ли,
+              подорожча́в,
+              подешевша́ти,
+              подешевша́ли,
+              інфля́ція,
+              по́датки,
+              пода́ток,
+              перспекти́ви,
+              бензи́н,
+              доро́жчим,
+              ста́новить,
+              станови́ти,
+              о́воч,
+              подешевша́в,
+              іні́ціатива,
+              дава́ла,
+              спо́кою,
+              спо́кій,
+              кава́рні,
+              ноутбу́ком,
+              ноутбу́к,
+              щомі́сячні,
+              щомі́сячний,
+              моє́ї,
+              хи́тро,
+              зали́шається,
+              записа́в,
+              табли́цю,
+              табли́ця,
+              вияви́лося,
+              ви́трачає,
+              чотирьо́х,
+              пʼя́тих,
+              своє́ї,
+              відклада́ла,
+              ту,
+              зали́шалася,
+              то́бто,
+              пра́вило,
+              просте́,
+              відклада́єш,
+              ви́трачаєш,
+              зао́щаджень,
+              що́йно,
+              отри́муєш,
+              отри́мувати,
+              перека́зуй,
+              перека́зувати,
+              порахува́ли,
+              порахува́ти,
+              рестора́ни,
+              попереди́в,
+              попереди́ти,
+              почне́ш,
+              ма́тимеш,
+              доста́тньо,
+              ви́стачить,
+              доведе́ться,
+              довести́ся,
+              удала́,
+              уда́ти,
+              обра́зилася,
+              обра́зитися,
+              ту́рку,
+              ту́рка,
+              ти́жнів,
+              пла́ном,
+              перевіря́ла,
+              ощадни́й,
+              рахува́ла,
+              рахува́ти,
+              перемо́гу,
+              перемо́га,
+              ді́лом,
+              ді́ло,
+              ви́нні,
+              ви́нен,
+              го́рдо,
+              будь-коли́,
+              підхо́дило,
+              підхо́дити,
+              росту́ть,
+              рости́,
+              відмо́витися,
+              заоща́дила,
+              заоща́дити,
+              порахува́ла,
+              обняла́,
+              обня́ти,
+              ду́мали,
+              на́шим,
+              бухга́лтером,
+          ]
+      exercises:
+          - id: economy-01
+            type: choose
+            prompt: Ці́ни зросли́ на де́сять відсо́тків.
+            choices: [
+                    Les prix ont augmenté de dix pour cent.,
+                    Les prix ont baissé de dix pour cent.,
+                    Les
+                    prix sont dix pour cent plus élevés que les salaires.,
+                ]
+            answer: Les prix ont augmenté de dix pour cent.
+          - id: economy-02
+            type: gap
+            text: Проду́кти зно́ву ___.
+            translation: Les produits alimentaires ont encore augmenté.
+            choices: [подорожча́в, подорожча́ли, подорожча́ти]
+            answers: [подорожча́ли]
+          - id: economy-03
+            type: gap
+            text: Зарпла́та зросла́ ___ пʼять відсо́тків.
+            translation: Le salaire a augmenté de cinq pour cent.
+            choices: [в, до, на]
+            answers: [на]
+          - id: economy-04
+            type: match
+            pairs:
+                - [інфля́ція, inflation]
+                - [по́датки, impôts]
+                - [курс, taux de change]
+                - [подешевша́ти, baisser de prix]
+                - [перспекти́ви, perspectives]
+          - id: economy-05
+            type: translate
+            from: uk
+            prompt: Ці́ни зроста́ють шви́дше, ніж зарпла́ти.
+            answers: [
+                    Les prix augmentent plus vite que les salaires.,
+                    Les prix montent plus vite que les
+                    salaires.,
+                    Les prix grimpent plus vite que les salaires.,
+                    Les prix progressent plus vite que
+                    les salaires.,
+                    Les prix augmentent plus rapidement que les salaires.,
+                    Les prix montent plus
+                    rapidement que les salaires.,
+                ]
+          - id: economy-06
+            type: translate
+            from: fr
+            prompt: L’essence a augmenté.
+            answers: [Бензи́н подорожча́в., Бензи́н став доро́жчим., Бензи́н зно́ву подорожча́в.]
+          - id: economy-07
+            type: gap
+            text: Інфля́ція цього́ ро́ку ста́новить сім ___.
+            translation: Cette année, l’inflation est de sept pour cent.
+            answers: [відсо́тків]
+          - id: economy-08
+            type: listen
+            mode: pick
+            text: Ко́жен пла́тить по́датки.
+            translation: Tout le monde paie des impôts.
+            choices: [Ко́жен пла́тить по́датки., Ко́жен пла́тить за оре́нду., Ніхто́ не пла́тить по́датки.]
+          - id: economy-09
+            type: build
+            from: fr
+            prompt: Les légumes ont baissé.
+            answer: О́вочі подешевша́ли.
+            distractors: [о́воч, подешевша́в]
+          - id: economy-10
+            type: translate
+            from: fr
+            prompt: Quel est le taux de change de la hryvnia aujourd’hui ?
+            answers: ['Яки́й сього́дні курс гри́вні?', 'Яки́й курс гри́вні сього́дні?']
+          - id: economy-11
+            type: choose
+            from: fr
+            prompt: inflation
+            choices: [інфо́рмація, інфля́ція, іні́ціатива]
+            answer: інфля́ція
+          - { id: economy-12, type: speak, text: Ці́ни зно́ву зросли́., translation: Les prix ont encore augmenté. }
+reading:
+    title: Бюдже́т на трьох
+    text: |
+        У кві́тні до Е́мми ма́ли приї́хати батьки́. Вони́ ще ніко́ли не були́ в Украї́ні і хоті́ли поба́чити не ли́ше Львів, а й Карпа́ти. Е́мма була́ ду́же ра́да і щасли́ва, але́ одна́ ду́мка не дава́ла їй спо́кою: гро́ші.
+        — Ти ж бухга́лтер, — сказа́ла вона́ І́гореві одно́го ра́зу пі́сля робо́ти. — Допоможе́ш мені́ скласти́ бюдже́т?
+        — Без пробле́м, — посміхну́вся І́гор. — Неха́й ко́жна гри́вня зна́є своє́ мі́сце.
+        Вони́ сі́ли в кава́рні з ноутбу́ком. Спо́чатку І́гор попроси́в Е́мму назва́ти всі її́ щомі́сячні ви́трати.
+        — Оре́нда — це ма́йже полови́на моє́ї зарпла́ти, — почала́ Е́мма. — Ще комуна́льні, проду́кти, тра́нспорт, телефо́н…
+        — А ка́ва? — хи́тро запита́в І́гор.
+        — Ну… ка́ва, — зітхну́ла Е́мма. — Ма́буть, трети́на того́, що зали́шається.
+        І́гор засмія́вся і записа́в усе́ в табли́цю. Вияви́лося, що Е́мма щомі́сяця ви́трачає бли́зько чотирьо́х пʼя́тих своє́ї зарпла́ти. Відклада́ла вона́ ли́ше ту ча́стку, яка́ зали́шалася в кінці́ мі́сяця, то́бто ма́йже нічо́го.
+        — Так не пі́де, — сказа́в І́гор. — Пра́вило про́сте: спо́чатку відклада́єш, по́тім ви́трачаєш. Відкри́й окре́мий раху́нок для зао́щаджень і що́йно отри́муєш зарпла́ту, перека́зуй туди́ де́сять відсо́тків.
+        По́тім вони́ порахува́ли по́дорож. Їх бу́де тро́є: Е́мма і батьки́. Три дні у Льво́ві, три дні в го́рах. Потя́г до Яре́мча, готе́ль на двох і окре́мий но́мер для Е́мми, екску́рсії, рестора́ни.
+        — Ці́ни за оста́нній рік зросли́, — попереди́в І́гор. — Готе́лі в гора́х навесні́ подорожча́ли ма́йже на пʼятна́дцять відсо́тків. Але́ якщо́ ти почне́ш заоща́джувати вже зара́з, за півтора́ мі́сяця ма́тимеш доста́тньо.
+        — А якщо́ не виста́чить?
+        — Тоді́ позичи́ш у ме́не, — сказа́в І́гор. — Але́ я ду́маю, що не доведе́ться. І ще одне́: ка́ву вдо́ма ва́рити теж мо́жна.
+        Е́мма удала́, що обра́зилася, але́ того́ ж ве́чора купи́ла ту́рку.
+        Насту́пного ра́нку Е́мма відкри́ла в ба́нку ощадни́й раху́нок. Працівни́ця ба́нку поясни́ла їй, що відсо́ткова ста́вка невели́ка, зате́ гро́ші мо́жна зня́ти будь-коли́. Е́ммі це підхо́дило: вона́ не хоті́ла бра́ти креди́т, а про́сто хоті́ла ба́чити, як росту́ть її́ зао́щадження.
+        Ще вона́ ви́рішила відмо́витися від таксі́ і ї́здити на робо́ту трамва́єм. Пе́рший ти́ждень було́ ва́жко, особли́во коли́ йшов дощ. Але́ наприкі́нці мі́сяця вона́ порахува́ла: за чоти́ри ти́жні ті́льки на таксі́ вона́ заоща́дила ма́йже ти́сячу гри́вень.
+        Ці́лих шість ти́жнів вона́ жила́ за пла́ном. Ко́жну пʼя́тницю вона́ уве́чері перевіря́ла табли́цю, ко́жен перека́з на ощадни́й раху́нок рахува́ла як мале́ньку перемо́гу. Наприкі́нці бе́резня там було́ на́віть трохи́ бі́льше, ніж тре́ба.
+        Коли́ батьки́ наре́шті приї́хали, та́то пе́ршим ді́лом запита́в:
+        — Скі́льки ми тобі́ ви́нні за готе́ль?
+        — Нічо́го, — го́рдо відпові́ла Е́мма. — У ме́не є бюдже́т.
+        Ма́ма засмія́лася і обняла́ її́:
+        — Ми ду́мали, що ти пої́хала до Украї́ни вчи́ти мо́ву, а ти ще й навчи́лася рахува́ти гро́ші. Тепе́р ти бу́деш на́шим бухга́лтером!
+test:
+    - id: money-test-01
+      type: choose
+      prompt: Нас було́ че́тверо.
+      choices: [Ils étaient quatre., Nous étions au quatrième., Nous étions quatre.]
+      answer: Nous étions quatre.
+    - id: money-test-02
+      type: gap
+      text: Ми чека́ли ___ годи́ни.
+      translation: Nous avons attendu une heure et demie.
+      choices: [півтори́, півтора́, пів]
+      answers: [півтори́]
+    - id: money-test-03
+      type: gap
+      text: Мені́ тре́ба зня́ти ___.
+      translation: Je dois retirer de l’argent liquide.
+      answers: [готі́вку]
+    - id: money-test-04
+      type: translate
+      from: uk
+      prompt: Ці́ни зросли́ на пʼять відсо́тків.
+      answers: [
+              Les prix ont augmenté de cinq pour cent.,
+              Les prix ont monté de cinq pour cent.,
+              Les prix
+              ont grimpé de cinq pour cent.,
+              Les prix ont progressé de cinq pour cent.,
+              Les prix ont augmenté
+              de 5 %.,
+              Les prix sont en hausse de cinq pour cent.,
+          ]
+    - id: money-test-05
+      type: translate
+      from: fr
+      prompt: Je n’ai pas assez d’argent.
+      answers: [Мені́ не виста́чає гроше́й., У ме́не не виста́чає гроше́й.]
+    - id: money-test-06
+      type: listen
+      mode: pick
+      text: Мо́жна оплати́ти ка́рткою?
+      translation: Je peux payer par carte ?
+      choices: ['Мо́жна оплати́ти готі́вкою?', 'Мо́жна оплати́ти ка́рткою?', 'Мо́жна отри́мати ка́ртку?']
+    - id: money-test-07
+      type: build
+      from: fr
+      prompt: Ils ont trois enfants.
+      answer: У них тро́є діте́й.
+      distractors: [три, ді́ти]
+    - id: money-test-08
+      type: match
+      pairs:
+          - [борг, dette]
+          - [бюдже́т, budget]
+          - [готі́вка, argent liquide]
+          - [інфля́ція, inflation]
+          - [ча́стка, part]
+    - id: money-test-09
+      type: choose
+      from: fr
+      prompt: deux tiers
+      choices: [два тре́тій, дві тре́тя, дві тре́тіх]
+      answer: дві тре́тіх
+    - id: money-test-10
+      type: translate
+      from: fr
+      prompt: Tu me prêtes cent hryvnias ?
+      answers: ['Пози́чиш мені́ сто гри́вень?', 'Ти пози́чиш мені́ сто гри́вень?']
+    - id: money-test-11
+      type: translate
+      from: uk
+      prompt: Я заоща́джую на по́дорож.
+      answers: [
+              J’économise pour un voyage.,
+              Je mets de l’argent de côté pour un voyage.,
+              J’épargne pour
+              un voyage.,
+              Je fais des économies pour un voyage.,
+              Je mets de côté pour un voyage.,
+              J’économise
+              pour partir en voyage.,
+              Je mets de l’argent de côté pour partir en voyage.,
+          ]
+    - { id: money-test-12, type: speak, text: 'Бюдже́т — це план, а не мрі́я.', translation: 'Un budget,
+              c’est un plan, pas un rêve.' }
