@@ -1,0 +1,666 @@
+id: work
+title: El trabajo y los estudios
+description: Decir a qué te dedicas y dónde, hablar de idiomas y de planes, y dar razones con weil y dass.
+cefr: A2
+
+words:
+    # Lesson jobs
+    - { text: Beruf, gloss: 'der Beruf: la profesión (von Beruf: de profesión)' }
+    - { text: Lehrer, gloss: 'der Lehrer: el profesor; el maestro' }
+    - { text: Lehrerin, gloss: 'die Lehrerin: la profesora; la maestra' }
+    - { text: Arzt, gloss: 'der Arzt: el médico' }
+    - { text: Ärztin, gloss: 'die Ärztin: la médica' }
+    - { text: Ingenieur, gloss: 'der Ingenieur: el ingeniero' }
+    - { text: Ingenieurin, gloss: 'die Ingenieurin: la ingeniera' }
+    - { text: Student, gloss: 'der Student: el estudiante (universitario)' }
+    - { text: Studentin, gloss: 'die Studentin: la estudiante (universitaria)' }
+    - { text: Koch, gloss: 'der Koch: el cocinero; el chef' }
+    - { text: Köchin, gloss: 'die Köchin: la cocinera' }
+    - { text: Krankenpfleger, gloss: 'der Krankenpfleger: el enfermero' }
+    - { text: Krankenpflegerin, gloss: 'die Krankenpflegerin: la enfermera' }
+
+    # Lesson workplace
+    - { text: als, gloss: como; de (trabajar de); que (en comparaciones) }
+    - { text: Firma, gloss: 'die Firma: la empresa' }
+    - { text: Büro, gloss: 'das Büro: la oficina' }
+    - { text: Krankenhaus, gloss: 'das Krankenhaus: el hospital' }
+    - { text: Universität, gloss: 'die Universität: la universidad' }
+    - { text: Kollege, gloss: 'der Kollege: el compañero (de trabajo); el colega' }
+    - { text: Kollegin, gloss: 'die Kollegin: la compañera (de trabajo); la colega' }
+    - { text: Kollegen, gloss: compañeros; colegas, lemma: Kollege }
+    - { text: Chef, gloss: 'der Chef: el jefe' }
+    - { text: Chefin, gloss: 'die Chefin: la jefa' }
+
+    # Lesson languages
+    - { text: sprechen, gloss: 'hablar; (wir, sie, Sie) hablan' }
+    - { text: spreche, gloss: (ich) hablo, lemma: sprechen }
+    - { text: sprichst, gloss: (du) hablas, lemma: sprechen }
+    - { text: spricht, gloss: '(er, sie, es) habla', lemma: sprechen }
+    - { text: Sprache, gloss: 'die Sprache: el idioma; la lengua' }
+    - { text: Sprachen, gloss: idiomas; lenguas, lemma: Sprache }
+    - { text: Deutsch, gloss: el alemán (el idioma) }
+    - { text: Englisch, gloss: el inglés (el idioma) }
+    - { text: Französisch, gloss: el francés (el idioma) }
+    - { text: Spanisch, gloss: el español (el idioma) }
+    - { text: lernen, gloss: 'aprender; estudiar (fuera de la universidad); (wir, sie, Sie) aprenden' }
+    - { text: lerne, gloss: (ich) aprendo; estudio, lemma: lernen }
+    - { text: lernst, gloss: (du) aprendes; estudias, lemma: lernen }
+    - { text: lernt, gloss: '(er, sie, es) aprende; estudia', lemma: lernen }
+    - { text: studieren, gloss: 'estudiar (en la universidad); (wir, sie, Sie) estudian' }
+    - { text: studiere, gloss: (ich) estudio, lemma: studieren }
+    - { text: studierst, gloss: (du) estudias, lemma: studieren }
+    - { text: studiert, gloss: '(er, sie, es) estudia; estudiado', lemma: studieren }
+    - { text: verstehen, gloss: 'entender; (wir, sie, Sie) entienden' }
+    - { text: verstehe, gloss: (ich) entiendo, lemma: verstehen }
+    - { text: ein bisschen, gloss: un poco }
+    - { text: bisschen, gloss: poco (en ein bisschen) }
+    - { text: Medizin, gloss: 'die Medizin: la medicina' }
+    - { text: wie viele, gloss: cuántos; cuántas }
+    - { text: viele, gloss: muchos; muchas, lemma: viel }
+
+    # Lesson plans
+    - { text: wollen, gloss: 'querer; (wir, sie, Sie) quieren' }
+    - { text: will, gloss: '(ich) quiero; (er, sie, es) quiere', lemma: wollen }
+    - { text: willst, gloss: (du) quieres, lemma: wollen }
+    - { text: werden, gloss: llegar a ser; hacerse; (con otro verbo) ir a }
+    - { text: suchen, gloss: 'buscar; (wir, sie, Sie) buscan' }
+    - { text: suche, gloss: (ich) busco, lemma: suchen }
+    - { text: suchst, gloss: (du) buscas, lemma: suchen }
+    - { text: sucht, gloss: '(er, sie, es) busca', lemma: suchen }
+    - { text: Job, gloss: 'der Job: el trabajo; el empleo' }
+    - { text: Prüfung, gloss: 'die Prüfung: el examen' }
+    - { text: Praktikum, gloss: 'das Praktikum: las prácticas (en una empresa)' }
+    - { text: später, gloss: más tarde; en el futuro }
+
+    # Lesson because
+    - { text: weil, gloss: porque (manda el verbo al final) }
+    - { text: dass, gloss: que (manda el verbo al final) }
+    - { text: warum, gloss: por qué }
+    - { text: glauben, gloss: creer }
+    - { text: glaube, gloss: (ich) creo, lemma: glauben }
+    - { text: interessant, gloss: interesante }
+    - { text: langweilig, gloss: aburrido }
+    - { text: schwer, gloss: difícil; pesado }
+    - { text: leicht, gloss: fácil; ligero }
+    - { text: Spaß, gloss: 'der Spaß: la diversión (Spaß machen: ser divertido)' }
+
+lessons:
+    - id: jobs
+      title: ¿A qué te dedicas?
+      tip: >-
+          Como en español, muchas profesiones tienen una forma para la mujer, aquí con -in: Lehrer,
+          Lehrerin; Arzt, Ärztin. Y también como en español, la profesión va sin artículo detrás de
+          sein: Ich bin Ärztin, «soy médica». Se pregunta Was sind Sie von Beruf? o, a un amigo, Was
+          bist du von Beruf?, «¿a qué te dedicas?».
+      words:
+          [
+              Beruf,
+              Lehrer,
+              Lehrerin,
+              Arzt,
+              Ärztin,
+              Ingenieur,
+              Ingenieurin,
+              Student,
+              Studentin,
+              Koch,
+              Köchin,
+              Krankenpfleger,
+              Krankenpflegerin,
+          ]
+      exercises:
+          - id: jobs-01
+            type: choose
+            prompt: Was sind Sie von Beruf?
+            choices: ['¿A qué se dedica?', '¿Dónde trabaja?', '¿Es usted médico?']
+            answer: ¿A qué se dedica?
+
+          - id: jobs-02
+            type: match
+            pairs:
+                - [Lehrer, profesor]
+                - [Arzt, médico]
+                - [Ingenieur, ingeniero]
+                - [Koch, cocinero]
+                - [Krankenpfleger, enfermero]
+
+          - id: jobs-03
+            type: gap
+            text: Anna ist ___.
+            translation: Anna es médica.
+            choices: [Ärztin, Arzt, einen Arzt]
+            answers: [Ärztin]
+
+          - id: jobs-04
+            type: translate
+            from: de
+            prompt: Ich bin Lehrerin.
+            answers: ['[Soy|Yo soy] [profesora|maestra].']
+
+          - id: jobs-05
+            type: build
+            from: es
+            prompt: Mi padre es ingeniero.
+            answer: Mein Vater ist Ingenieur.
+            distractors: [ein, Ingenieurin]
+
+          - id: jobs-06
+            type: listen
+            mode: pick
+            text: Mein Bruder ist Koch.
+            translation: Mi hermano es cocinero.
+            choices: [Mein Bruder ist Koch., Mein Bruder ist Arzt., Meine Schwester ist Köchin.]
+
+          - id: jobs-07
+            type: translate
+            from: es
+            prompt: ¿A qué te dedicas?
+            answers: ['Was bist du von Beruf?', 'Was machst du?']
+
+          - id: jobs-08
+            type: gap
+            text: Sophie ist ___. Sie arbeitet in Wien.
+            translation: Sophie es enfermera. Trabaja en Viena.
+            answers: [Krankenpflegerin]
+
+          - id: jobs-09
+            type: choose
+            from: es
+            prompt: Soy estudiante. (lo dice un hombre)
+            choices: [Ich bin Student., Ich bin Studentin., Ich bin ein Student von Beruf.]
+            answer: Ich bin Student.
+
+          - id: jobs-10
+            type: translate
+            from: es
+            prompt: Ella es cocinera.
+            answers: [Sie ist Köchin., Sie ist eine Köchin.]
+
+          - id: jobs-11
+            type: translate
+            from: de
+            prompt: Sind Sie Arzt, Herr Wagner?
+            answers: ['¿[Es usted|Usted es] médico, señor Wagner?']
+
+          - id: jobs-12
+            type: speak
+            text: Ich bin Ingenieurin von Beruf.
+            translation: Soy ingeniera de profesión.
+
+    - id: workplace
+      title: ¿Dónde trabajas?
+      tip: >-
+          Als es «como» o «de»: Ich arbeite als Koch, «trabajo de cocinero». El lugar de trabajo
+          lleva in o bei con dativo: in einem Büro, in einer Firma, im Krankenhaus, bei Siemens. Ojo
+          con dos falsos amigos: die Firma es «la empresa», no una firma, y der Chef es «el jefe»;
+          el chef de cocina es der Koch.
+      words: [als, Firma, Büro, Krankenhaus, Universität, Kollege, Kollegin, Kollegen, Chef, Chefin]
+      exercises:
+          - id: workplace-01
+            type: choose
+            prompt: Ich arbeite als Koch in einem Restaurant.
+            choices:
+                [
+                    Trabajo de cocinero en un restaurante.,
+                    Trabajo de camarero en un restaurante.,
+                    Como en un restaurante.,
+                ]
+            answer: Trabajo de cocinero en un restaurante.
+
+          - id: workplace-02
+            type: match
+            pairs:
+                - [Firma, empresa]
+                - [Büro, oficina]
+                - [Krankenhaus, hospital]
+                - [Kollegin, compañera]
+                - [Chef, jefe]
+
+          - id: workplace-03
+            type: gap
+            text: Sie arbeitet in ___ Krankenhaus.
+            translation: Ella trabaja en un hospital.
+            choices: [einem, einer, ein]
+            answers: [einem]
+
+          - id: workplace-04
+            type: translate
+            from: de
+            prompt: Meine Kollegen sind sehr nett.
+            answers: ['Mis [compañeros|colegas] son muy [simpáticos|majos|amables].']
+
+          - id: workplace-05
+            type: build
+            from: es
+            prompt: Trabajo en una oficina.
+            answer: Ich arbeite in einem Büro.
+            distractors: [einer, im]
+
+          - id: workplace-06
+            type: listen
+            mode: type
+            text: Meine Chefin ist heute nicht im Büro.
+            translation: Mi jefa no está hoy en la oficina.
+
+          - id: workplace-07
+            type: translate
+            from: es
+            prompt: Él trabaja de profesor.
+            answers: [Er arbeitet als Lehrer.]
+
+          - id: workplace-08
+            type: gap
+            text: Ich arbeite bei einer ___ in Hamburg.
+            translation: Trabajo en una empresa de Hamburgo.
+            answers: [Firma]
+
+          - id: workplace-09
+            type: choose
+            from: es
+            prompt: Ella trabaja en la universidad.
+            choices:
+                [Sie arbeitet an der Universität., Sie arbeitet an dem Universität., Sie arbeitet an die Universität.]
+            answer: Sie arbeitet an der Universität.
+
+          - id: workplace-10
+            type: translate
+            from: es
+            prompt: Mi jefe es de Austria.
+            answers: [Mein Chef kommt aus Österreich., Mein Chef ist aus Österreich.]
+
+          - id: workplace-11
+            type: translate
+            from: de
+            prompt: Wo arbeitest du?
+            answers: ['¿Dónde [trabajas|estás trabajando]?', '¿Tú dónde trabajas?']
+
+          - id: workplace-12
+            type: speak
+            text: Ich arbeite als Krankenpfleger im Krankenhaus.
+            translation: Trabajo de enfermero en el hospital.
+
+    - id: languages
+      title: ¿Hablas alemán?
+      tip: >-
+          Sprechen cambia la e en i con du y er: du sprichst, er spricht. Los idiomas acaban en -isch,
+          menos Deutsch, y no llevan artículo ni siquiera como sujeto: Deutsch ist schwer, «el
+          alemán es difícil». Ojo: nuestro «estudiar» son dos verbos. Lernen es aprender, en el
+          colegio o por tu cuenta: Ich lerne Deutsch, «estudio alemán». Studieren es solo estudiar
+          en la universidad: Ich studiere Medizin.
+      words:
+          [
+              sprechen,
+              spreche,
+              sprichst,
+              spricht,
+              Sprache,
+              Sprachen,
+              Deutsch,
+              Englisch,
+              Französisch,
+              Spanisch,
+              lernen,
+              lerne,
+              lernst,
+              lernt,
+              studieren,
+              studiere,
+              studierst,
+              studiert,
+              verstehen,
+              verstehe,
+              ein bisschen,
+              bisschen,
+              Medizin,
+              wie viele,
+              viele,
+          ]
+      exercises:
+          - id: languages-01
+            type: choose
+            prompt: Sprechen Sie Deutsch?
+            choices: ['¿Habla usted alemán?', '¿Entiende usted alemán?', '¿Aprende usted alemán?']
+            answer: ¿Habla usted alemán?
+
+          - id: languages-02
+            type: match
+            pairs:
+                - [Deutsch, alemán]
+                - [Englisch, inglés]
+                - [Französisch, francés]
+                - [Spanisch, español]
+                - [Sprache, idioma]
+
+          - id: languages-03
+            type: gap
+            text: Er ___ sehr gut Englisch.
+            translation: Él habla muy bien inglés.
+            choices: [spricht, spreche, sprichst]
+            answers: [spricht]
+
+          - id: languages-04
+            type: translate
+            from: de
+            prompt: Ich spreche ein bisschen Deutsch.
+            answers: ['[Hablo|Yo hablo] un poco [de |]alemán.']
+
+          - id: languages-05
+            type: build
+            from: es
+            prompt: Estudio alemán.
+            answer: Ich lerne Deutsch.
+            distractors: [lernt, studiere]
+
+          - id: languages-06
+            type: listen
+            mode: pick
+            text: Entschuldigung, ich verstehe nicht.
+            translation: Perdone, no entiendo.
+            choices:
+                [
+                    'Entschuldigung, ich verstehe nicht.',
+                    'Entschuldigung, ich spreche nicht Deutsch.',
+                    'Entschuldigung, ich lerne Deutsch.',
+                ]
+
+          - id: languages-07
+            type: translate
+            from: es
+            prompt: Mi hermana estudia en la universidad de Viena.
+            answers: ['Meine Schwester studiert an der Universität [in |]Wien.', 'Meine Schwester studiert in Wien.']
+
+          - id: languages-08
+            type: gap
+            text: Was ___ du? – Ich studiere Medizin.
+            translation: ¿Qué estudias? – Estudio medicina.
+            answers: [studierst]
+
+          - id: languages-09
+            type: choose
+            from: es
+            prompt: ¿Cuántos idiomas hablas?
+            choices:
+                ['Wie viele Sprachen sprichst du?', 'Wie viele Sprache sprichst du?', 'Wie viele Sprachen spricht du?']
+            answer: Wie viele Sprachen sprichst du?
+
+          - id: languages-10
+            type: translate
+            from: es
+            prompt: ¿Habla usted inglés?
+            answers: ['Sprechen Sie Englisch?']
+
+          - id: languages-11
+            type: translate
+            from: de
+            prompt: Lernst du Spanisch oder Französisch?
+            answers: ['¿[Aprendes|Estudias|Estás aprendiendo|Estás estudiando] español o francés?']
+
+          - id: languages-12
+            type: speak
+            text: Ich spreche Englisch und ein bisschen Deutsch.
+            translation: Hablo inglés y un poco de alemán.
+
+    - id: plans
+      title: Deseos y planes
+      tip: >-
+          Wollen, «querer», funciona como können: ich will, du willst, er will, y el otro verbo va
+          al final: Ich will in Berlin arbeiten, «quiero trabajar en Berlín». Werden es «llegar a
+          ser», y es lo que se usa para una profesión futura: Er will Arzt werden, «quiere ser
+          médico». Suchen, «buscar», lleva acusativo, y muchas veces un artículo donde nosotros no
+          lo ponemos: Ich suche einen Job, «busco trabajo».
+      words: [wollen, will, willst, werden, suchen, suche, suchst, sucht, Job, Prüfung, Praktikum, später]
+      exercises:
+          - id: plans-01
+            type: choose
+            prompt: Ich will in Deutschland arbeiten.
+            choices: [Quiero trabajar en Alemania., Voy a trabajar en Alemania., Trabajo en Alemania.]
+            answer: Quiero trabajar en Alemania.
+
+          - id: plans-02
+            type: match
+            pairs:
+                - [wollen, querer]
+                - [werden, llegar a ser]
+                - [suchen, buscar]
+                - [Prüfung, examen]
+                - [später, más tarde]
+
+          - id: plans-03
+            type: gap
+            text: Was ___ du später machen?
+            translation: ¿Qué quieres hacer en el futuro?
+            choices: [willst, will, wollen]
+            answers: [willst]
+
+          - id: plans-04
+            type: translate
+            from: de
+            prompt: Mein Sohn will Arzt werden.
+            answers: ['Mi hijo quiere [ser|hacerse|llegar a ser] médico.']
+
+          - id: plans-05
+            type: build
+            from: es
+            prompt: Busco trabajo.
+            answer: Ich suche einen Job.
+            distractors: [ein, sucht]
+
+          - id: plans-06
+            type: listen
+            mode: type
+            text: Morgen habe ich eine Prüfung.
+            translation: Mañana tengo un examen.
+
+          - id: plans-07
+            type: translate
+            from: es
+            prompt: Ella quiere estudiar en Berlín.
+            answers: [Sie will in Berlin studieren., Sie möchte in Berlin studieren.]
+
+          - id: plans-08
+            type: gap
+            text: Wir ___ ein Praktikum machen.
+            translation: Queremos hacer prácticas.
+            answers: [wollen]
+
+          - id: plans-09
+            type: choose
+            from: es
+            prompt: Él busca un piso.
+            choices: [Er sucht eine Wohnung., Er sucht einen Wohnung., Er sucht ein Wohnung.]
+            answer: Er sucht eine Wohnung.
+
+          - id: plans-10
+            type: translate
+            from: es
+            prompt: ¿Qué quieres ser?
+            answers: ['Was willst du werden?']
+
+          - id: plans-11
+            type: translate
+            from: de
+            prompt: Ich suche ein Praktikum in einer Firma.
+            answers: ['[Busco|Estoy buscando] [unas |]prácticas en una empresa.']
+
+          - id: plans-12
+            type: speak
+            text: Ich will später Lehrerin werden.
+            translation: Más adelante quiero ser profesora.
+
+    - id: because
+      title: Porque…
+      tip: >-
+          Weil, «porque», y dass, «que», mandan el verbo al final de su parte de la frase: Ich lerne
+          Deutsch, weil ich in Berlin arbeite. Ich glaube, dass der Kurs gut ist, «creo que el curso
+          es bueno». Delante de ellos siempre va una coma, aunque en español no la pongamos delante
+          de «que». Spaß machen es «ser divertido»: Das macht Spaß, «es divertido».
+      words: [weil, dass, warum, glauben, glaube, interessant, langweilig, schwer, leicht, Spaß]
+      exercises:
+          - id: because-01
+            type: choose
+            prompt: Warum lernst du Deutsch?
+            choices: ['¿Por qué aprendes alemán?', '¿Dónde aprendes alemán?', '¿Cuándo aprendes alemán?']
+            answer: ¿Por qué aprendes alemán?
+
+          - id: because-02
+            type: gap
+            text: Ich lerne Deutsch, weil ich in Wien ___.
+            translation: Aprendo alemán porque vivo en Viena.
+            choices: [wohne, wohnst]
+            answers: [wohne]
+
+          - id: because-03
+            type: choose
+            from: es
+            prompt: Estoy cansado porque trabajo mucho.
+            choices:
+                [
+                    'Ich bin müde, weil ich viel arbeite.',
+                    'Ich bin müde, weil ich arbeite viel.',
+                    'Ich bin müde, weil arbeite ich viel.',
+                ]
+            answer: Ich bin müde, weil ich viel arbeite.
+
+          - id: because-04
+            type: match
+            pairs:
+                - [interessant, interesante]
+                - [langweilig, aburrido]
+                - [schwer, difícil]
+                - [leicht, fácil]
+                - [warum, por qué]
+
+          - id: because-05
+            type: build
+            from: es
+            prompt: Creo que el alemán es fácil.
+            answer: Ich glaube, dass Deutsch leicht ist.
+            distractors: [weil, sind]
+
+          - id: because-06
+            type: translate
+            from: de
+            prompt: Die Arbeit macht viel Spaß.
+            answers:
+                - 'El trabajo es muy divertido.'
+                - 'Me [gusta mucho|encanta] el trabajo.'
+                - 'El trabajo me [gusta mucho|encanta].'
+                - 'Disfruto mucho [con el|del] trabajo.'
+
+          - id: because-07
+            type: listen
+            mode: pick
+            text: Ich glaube, dass er heute kommt.
+            translation: Creo que hoy viene.
+            choices:
+                [
+                    'Ich glaube, dass er heute kommt.',
+                    'Ich glaube, dass er heute kommen.',
+                    'Ich glaube, weil er heute kommt.',
+                ]
+
+          - id: because-08
+            type: translate
+            from: es
+            prompt: No voy porque tengo que trabajar.
+            answers: ['Ich komme nicht, weil ich arbeiten muss.', 'Ich gehe nicht, weil ich arbeiten muss.']
+
+          - id: because-09
+            type: gap
+            text: Ich finde den Film langweilig, ___ er zu lang ist.
+            translation: La película me parece aburrida porque es demasiado larga.
+            answers: [weil]
+
+          - id: because-10
+            type: translate
+            from: de
+            prompt: Ich finde Deutsch schwer, aber interessant.
+            answers:
+                - 'El alemán me parece difícil, pero interesante.'
+                - '[Creo que el alemán es|Encuentro el alemán] difícil, pero interesante.'
+
+          - id: because-11
+            type: translate
+            from: es
+            prompt: Creo que el curso es bueno.
+            answers: ['Ich glaube, dass der Kurs gut ist.', 'Ich finde, dass der Kurs gut ist.']
+
+          - id: because-12
+            type: speak
+            text: Ich lerne Deutsch, weil ich in Deutschland arbeiten will.
+            translation: Aprendo alemán porque quiero trabajar en Alemania.
+
+reading:
+    title: Im Büro
+    text: |
+        Ich heiße Sara und ich bin Ingenieurin von Beruf. Ich komme aus Kanada, aber jetzt wohne und arbeite ich in München. Ich arbeite bei einer Firma im Zentrum.
+        Ich spreche Englisch und Französisch. Jetzt lerne ich Deutsch, weil ich hier arbeite. Deutsch ist schwer, aber es macht Spaß. Ich verstehe schon viel.
+        Meine Kollegen sind sehr nett. Mein Kollege Paul spricht ein bisschen Englisch. Meine Chefin heißt Frau Becker. Sie ist auch Ingenieurin.
+        Ich glaube, dass die Arbeit hier sehr interessant ist. Sie ist nie langweilig!
+        Mein Bruder ist Student. Er studiert in Kanada und will Arzt werden. Im Juli will er ein Praktikum in einem Krankenhaus in München machen.
+
+test:
+    - id: work-test-01
+      type: gap
+      text: Meine Mutter ist ___.
+      translation: Mi madre es profesora.
+      choices: [Lehrerin, Lehrer, eine Lehrer]
+      answers: [Lehrerin]
+
+    - id: work-test-02
+      type: translate
+      from: es
+      prompt: Trabajo en un hospital.
+      answers: [Ich arbeite in einem Krankenhaus., Ich arbeite im Krankenhaus.]
+
+    - id: work-test-03
+      type: choose
+      prompt: Ich lerne Deutsch, weil ich in Wien studiere.
+      choices:
+          [Aprendo alemán porque estudio en Viena., 'Aprendo alemán, pero estudio en Viena.', Estudio alemán en Viena.]
+      answer: Aprendo alemán porque estudio en Viena.
+
+    - id: work-test-04
+      type: build
+      from: es
+      prompt: ¿Hablas francés?
+      answer: Sprichst du Französisch?
+      distractors: [spricht, Deutsch]
+
+    - id: work-test-05
+      type: translate
+      from: de
+      prompt: Was willst du später werden?
+      answers: ['¿Qué quieres ser[ de mayor| en el futuro| más adelante|]?']
+
+    - id: work-test-06
+      type: gap
+      text: Ich glaube, dass sie heute nicht ___.
+      translation: Creo que hoy ella no trabaja.
+      choices: [arbeitet, arbeite, arbeiten]
+      answers: [arbeitet]
+
+    - id: work-test-07
+      type: listen
+      mode: type
+      text: Er spricht sehr gut Deutsch.
+      translation: Él habla muy bien alemán.
+
+    - id: work-test-08
+      type: translate
+      from: es
+      prompt: El examen es difícil.
+      answers: [Die Prüfung ist schwer.]
+
+    - id: work-test-09
+      type: choose
+      from: es
+      prompt: Mi compañera es muy simpática.
+      choices: [Meine Kollegin ist sehr nett., Mein Kollegin ist sehr nett., Meine Kollege ist sehr nett.]
+      answer: Meine Kollegin ist sehr nett.
+
+    - id: work-test-10
+      type: gap
+      text: Warum ___ du einen Job?
+      translation: ¿Por qué buscas trabajo?
+      answers: [suchst]
