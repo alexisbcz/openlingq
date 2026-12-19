@@ -1,0 +1,843 @@
+id: life-story
+title: Mi vida hasta ahora
+description: Contar tu vida, dónde naciste, dónde creciste, la escuela y las mudanzas, y decir qué has hecho ya y qué no has hecho nunca.
+cefr: B1
+
+words:
+    # Lesson born
+    - { text: geboren, gloss: 'nacido (ich bin … geboren: nací)' }
+    - { text: aufwachsen, gloss: crecer; criarse }
+    - { text: aufgewachsen, gloss: crecido; criado (aufwachsen), lemma: aufwachsen }
+    - { text: Kindheit, gloss: 'die Kindheit: la infancia; la niñez' }
+    - { text: Oma, gloss: 'die Oma: la abuela; la yaya' }
+    - { text: Opa, gloss: 'der Opa: el abuelo; el yayo' }
+    - { text: Großeltern, gloss: 'die Großeltern (plural): los abuelos' }
+    - { text: leben, gloss: 'vivir; estar vivo; (wir, sie, Sie) viven', case_sensitive: true }
+    - { text: Leben, gloss: 'das Leben: la vida', case_sensitive: true }
+    - { text: lebe, gloss: (ich) vivo, lemma: leben }
+    - { text: lebt, gloss: '(er, sie, es) vive; (ihr) vivís', lemma: leben }
+    - { text: gelebt, gloss: vivido (leben), lemma: leben }
+    - { text: dort, gloss: allí; allá }
+    - { text: damals, gloss: entonces; en aquella época }
+    - { text: Bauer, gloss: 'der Bauer: el campesino; el agricultor' }
+    - { text: Feld, gloss: 'das Feld: el campo (de cultivo)' }
+    - { text: See, gloss: 'der See: el lago' }
+    - { text: nur, gloss: solo; solamente }
+
+    # Lesson moved
+    - { text: umziehen, gloss: mudarse (de casa) }
+    - { text: umgezogen, gloss: mudado (umziehen), lemma: umziehen }
+    - { text: ziehen, gloss: tirar; mudarse (a un sitio) }
+    - { text: gezogen, gloss: tirado; mudado (ziehen), lemma: ziehen }
+    - { text: Umzug, gloss: 'der Umzug: la mudanza' }
+    - { text: Jahren, gloss: 'años (en dativo: vor zwei Jahren, seit drei Jahren)', lemma: Jahr }
+    - { text: Monaten, gloss: meses (en dativo), lemma: Monat }
+    - { text: Wochen, gloss: semanas, lemma: Woche }
+    - { text: seitdem, gloss: desde entonces; desde que (manda el verbo al final) }
+    - { text: allein, gloss: 'solo; sola; por mi (tu, su…) cuenta' }
+    - { text: vermissen, gloss: echar de menos; extrañar }
+    - { text: vermisse, gloss: (ich) echo de menos; extraño, lemma: vermissen }
+    - { text: vermisst, gloss: '(du) echas de menos; (er, sie, es) echa de menos; echado de menos', lemma: vermissen }
+    - { text: kennenlernen, gloss: conocer (por primera vez) }
+    - { text: kennengelernt, gloss: conocido (kennenlernen), lemma: kennenlernen }
+    - { text: heiraten, gloss: casarse (con) }
+    - { text: geheiratet, gloss: casado (heiraten), lemma: heiraten }
+
+    # Lesson school
+    - { text: Grundschule, gloss: 'die Grundschule: la escuela primaria' }
+    - { text: Gymnasium, gloss: 'das Gymnasium: el instituto que prepara para la universidad (no es un gimnasio)' }
+    - { text: aufs, gloss: al; sobre el (auf das) }
+    - { text: Abitur, gloss: 'das Abitur: el examen final del instituto (da acceso a la universidad)' }
+    - { text: Ausbildung, gloss: 'die Ausbildung: la formación profesional; el aprendizaje de un oficio' }
+    - { text: Studium, gloss: 'das Studium: los estudios universitarios; la carrera' }
+    - { text: Fach, gloss: 'das Fach: la asignatura; la materia' }
+    - { text: Lieblingsfach, gloss: 'das Lieblingsfach: la asignatura favorita' }
+    - { text: Mathe, gloss: 'die Mathe: las mates; las matemáticas' }
+    - { text: Geschichte, gloss: 'die Geschichte: la historia; el cuento' }
+    - { text: Geschichten, gloss: historias; cuentos, lemma: Geschichte }
+    - { text: angefangen, gloss: empezado (anfangen), lemma: anfangen }
+    - { text: bestehen, gloss: aprobar (un examen); existir }
+    - { text: bestanden, gloss: aprobado (bestehen), lemma: bestehen }
+    - { text: abschließen, gloss: terminar; acabar (estudios); cerrar con llave }
+    - { text: abgeschlossen, gloss: terminado; cerrado con llave (abschließen), lemma: abschließen }
+    - { text: geworden, gloss: llegado a ser; hecho (werden), lemma: werden }
+
+    # Lesson ever
+    - { text: einmal, gloss: una vez }
+    - { text: schon einmal, gloss: alguna vez (en preguntas) }
+    - { text: zweimal, gloss: dos veces }
+    - { text: noch nie, gloss: nunca; todavía nunca }
+    - { text: gewesen, gloss: estado; sido (sein), lemma: sein }
+    - { text: erleben, gloss: vivir (una experiencia) }
+    - { text: erlebt, gloss: vivido (erleben), lemma: erleben }
+    - { text: probieren, gloss: probar }
+    - { text: probiert, gloss: probado (probieren), lemma: probieren }
+    - { text: Ausland, gloss: 'das Ausland: el extranjero (im Ausland: en el extranjero)' }
+    - { text: gewinnen, gloss: ganar }
+    - { text: gewonnen, gloss: ganado (gewinnen), lemma: gewinnen }
+    - { text: verlieren, gloss: perder }
+    - { text: verloren, gloss: perdido (verlieren), lemma: verlieren }
+    - { text: Preis, gloss: 'der Preis: el precio; el premio' }
+    - { text: laufen, gloss: correr; andar }
+    - { text: gelaufen, gloss: corrido; andado (laufen), lemma: laufen }
+    - { text: Marathon, gloss: 'der Marathon: el maratón' }
+
+    # Lesson as-a-child
+    - { text: früher, gloss: antes; antiguamente; más temprano }
+    - { text: jung, gloss: joven }
+    - { text: Hund, gloss: 'der Hund: el perro' }
+    - { text: Katze, gloss: 'die Katze: el gato; la gata' }
+    - { text: Baum, gloss: 'der Baum: el árbol' }
+    - { text: Bäume, gloss: árboles, lemma: Baum }
+    - { text: klettern, gloss: trepar; escalar }
+    - { text: geklettert, gloss: trepado (klettern), lemma: klettern }
+    - { text: helfen, gloss: 'ayudar (a alguien, en dativo)' }
+    - { text: geholfen, gloss: ayudado (helfen), lemma: helfen }
+    - { text: erzählen, gloss: contar (una historia); hablar de }
+    - { text: erzählt, gloss: cuenta; contado (erzählen), lemma: erzählen }
+    - { text: fragen, gloss: preguntar }
+    - { text: gefragt, gloss: preguntado (fragen), lemma: fragen }
+    - { text: gefallen, gloss: 'gustar (es gefällt mir: me gusta); gustado' }
+    - { text: ihrer, gloss: 'su (de ella, de ellos); Ihrer: su (de usted) (en dativo, con palabras die)', lemma: ihr }
+    - { text: unser, gloss: nuestro }
+    - { text: unsere, gloss: nuestra; nuestros; nuestras (con palabras die y en plural), lemma: unser }
+
+lessons:
+    - id: born
+      title: Nacido y criado
+      tip: >-
+          Para decir dónde naciste, el alemán no usa un verbo como nacer sino sein y el participio
+          geboren, literalmente «soy nacido»: Ich bin in Wien geboren, nací en Viena. Aufwachsen,
+          crecer o criarse, también lleva sein en el Perfekt, aunque en español digamos he crecido:
+          Ich bin auf dem Land aufgewachsen. Leben es vivir, estar vivo; para decir dónde vives se
+          usa más wohnen.
+      words:
+          [
+              geboren,
+              aufwachsen,
+              aufgewachsen,
+              Kindheit,
+              Oma,
+              Opa,
+              Großeltern,
+              leben,
+              Leben,
+              lebe,
+              lebt,
+              gelebt,
+              dort,
+              damals,
+              Bauer,
+              Feld,
+              See,
+              nur,
+          ]
+      exercises:
+          - id: born-01
+            type: choose
+            prompt: Ich bin in Salzburg geboren.
+            choices: [Nací en Salzburgo., Vivo en Salzburgo., Crecí en Salzburgo.]
+            answer: Nací en Salzburgo.
+
+          - id: born-02
+            type: match
+            pairs:
+                - [geboren, nacido]
+                - [aufgewachsen, crecido]
+                - [Kindheit, la infancia]
+                - [Großeltern, los abuelos]
+                - [damals, entonces]
+
+          - id: born-03
+            type: gap
+            text: Wo bist du ___?
+            translation: ¿Dónde naciste?
+            choices: [geboren, gelebt, gewohnt]
+            answers: [geboren]
+
+          - id: born-04
+            type: translate
+            from: de
+            prompt: Ich bin in Köln geboren, aber in Hamburg aufgewachsen.
+            answers:
+                - Nací en [Colonia|Köln], pero [crecí|me crie|me crié] en Hamburgo.
+
+          - id: born-05
+            type: build
+            from: es
+            prompt: Mis abuelos vivían en un pueblo.
+            answer: Meine Großeltern haben in einem Dorf gelebt.
+            distractors: [hat, leben]
+
+          - id: born-06
+            type: listen
+            mode: pick
+            text: Damals hat Opa auf dem Land gelebt.
+            translation: Entonces el abuelo vivía en el campo.
+            choices:
+                [Damals hat Opa auf dem Land gelebt., Damals hat Oma auf dem Land gelebt., Heute lebt Opa auf dem Land.]
+
+          - id: born-07
+            type: translate
+            from: es
+            prompt: ¿Dónde creciste?
+            answers: ['Wo bist du aufgewachsen?']
+
+          - id: born-08
+            type: gap
+            text: Mein Opa war ___ und hat auf dem Feld gearbeitet.
+            translation: Mi abuelo era campesino y trabajaba en el campo.
+            answers: [Bauer]
+
+          - id: born-09
+            type: choose
+            from: es
+            prompt: Ella nació en Viena.
+            choices: [Sie ist in Wien geboren., Sie hat in Wien geboren., Sie wohnt in Wien.]
+            answer: Sie ist in Wien geboren.
+
+          - id: born-10
+            type: translate
+            from: de
+            prompt: Das Leben auf dem Land war damals schwer.
+            answers:
+                - '[Entonces|En aquella época|En aquel entonces|En esa época] la vida en el campo era [dura|difícil].'
+                - La vida en el campo era [dura|difícil] [entonces|en aquella época|en aquel entonces|en esa época].
+
+          - id: born-11
+            type: translate
+            from: es
+            prompt: Mi abuela vive junto a un lago.
+            answers: ['Meine Oma [wohnt|lebt] an einem See.']
+
+          - id: born-12
+            type: gap
+            text: Wir hatten damals ___ ein Zimmer.
+            translation: Entonces solo teníamos una habitación.
+            choices: [nur, noch, nie]
+            answers: [nur]
+
+          - id: born-13
+            type: speak
+            text: Ich bin auf dem Land aufgewachsen.
+            translation: Crecí en el campo.
+
+    - id: moved
+      title: Nuevos lugares, gente nueva
+      tip: >-
+          Aquí el alemán funciona como el español. Vor delante de una cantidad de tiempo es hace:
+          vor zwei Jahren, hace dos años. Seit con el presente es desde hace: Ich wohne seit drei
+          Jahren hier, vivo aquí desde hace tres años (o llevo tres años aquí). Los dos piden
+          dativo, así que Jahr pasa a Jahren y Monat a Monaten. Kennenlernen es conocer a alguien
+          por primera vez; kennen, conocer a quien ya conoces.
+      words:
+          [
+              umziehen,
+              umgezogen,
+              ziehen,
+              gezogen,
+              Umzug,
+              Jahren,
+              Monaten,
+              Wochen,
+              seitdem,
+              allein,
+              vermissen,
+              vermisse,
+              vermisst,
+              kennenlernen,
+              kennengelernt,
+              heiraten,
+              geheiratet,
+          ]
+      exercises:
+          - id: moved-01
+            type: choose
+            prompt: Wir sind vor zwei Jahren nach Berlin umgezogen.
+            choices:
+                [
+                    Nos mudamos a Berlín hace dos años.,
+                    Vivimos en Berlín desde hace dos años.,
+                    Nos mudaremos a Berlín dentro de dos años.,
+                ]
+            answer: Nos mudamos a Berlín hace dos años.
+
+          - id: moved-02
+            type: gap
+            text: Ich wohne ___ drei Jahren in Leipzig.
+            translation: Vivo en Leipzig desde hace tres años.
+            choices: [seit, vor]
+            answers: [seit]
+
+          - id: moved-03
+            type: gap
+            text: ___ einem Monat bin ich nach Hamburg gezogen.
+            translation: Hace un mes me mudé a Hamburgo.
+            choices: [Vor, Seit]
+            answers: [Vor]
+
+          - id: moved-04
+            type: match
+            pairs:
+                - [umziehen, mudarse de casa]
+                - [allein, solo]
+                - [seitdem, desde entonces]
+                - [vermissen, echar de menos]
+                - [heiraten, casarse]
+
+          - id: moved-05
+            type: translate
+            from: es
+            prompt: Vivo en Viena desde hace dos años.
+            answers:
+                ['Ich [wohne|lebe] [schon |]seit zwei Jahren in Wien.', 'Seit zwei Jahren [wohne|lebe] ich in Wien.']
+
+          - id: moved-06
+            type: build
+            from: es
+            prompt: ¿Cuándo te mudaste?
+            answer: Wann bist du umgezogen?
+            distractors: [hast, umziehen]
+
+          - id: moved-07
+            type: translate
+            from: de
+            prompt: Seitdem wohne ich allein.
+            answers:
+                [
+                    'Desde entonces vivo [solo|sola].',
+                    'Vivo [solo|sola] desde entonces.',
+                    'Desde entonces [he vivido|he estado viviendo] [solo|sola].',
+                ]
+
+          - id: moved-08
+            type: listen
+            mode: type
+            text: Ich vermisse meine Familie.
+            translation: Echo de menos a mi familia.
+
+          - id: moved-09
+            type: gap
+            text: Sie ist letztes Jahr nach Zürich ___.
+            translation: Ella se mudó a Zúrich el año pasado.
+            answers: [gezogen, umgezogen]
+
+          - id: moved-10
+            type: choose
+            from: es
+            prompt: Vivimos aquí desde hace un mes.
+            choices:
+                [
+                    Wir wohnen seit einem Monat hier.,
+                    Wir wohnen vor einem Monat hier.,
+                    Wir sind seit einem Monat umgezogen.,
+                ]
+            answer: Wir wohnen seit einem Monat hier.
+
+          - id: moved-11
+            type: translate
+            from: de
+            prompt: Meine Eltern haben sich in Köln kennengelernt.
+            answers:
+                [
+                    'Mis padres se conocieron en [Colonia|Köln].',
+                    'Mis padres se [han conocido|conocieron] en [Colonia|Köln].',
+                ]
+
+          - id: moved-12
+            type: gap
+            text: Wir haben vor zehn Jahren ___.
+            translation: Nos casamos hace diez años.
+            answers: [geheiratet]
+
+          - id: moved-13
+            type: translate
+            from: es
+            prompt: ¿Echas de menos a tus padres?
+            answers: ['Vermisst du deine Eltern?']
+
+          - id: moved-14
+            type: speak
+            text: Vor drei Wochen sind wir umgezogen.
+            translation: Nos mudamos hace tres semanas.
+
+    - id: school
+      title: La escuela y la formación
+      tip: >-
+          En Alemania la Grundschule, la primaria, dura solo cuatro años. Después se va al
+          Gymnasium, que no es un gimnasio sino el instituto que termina con el Abitur, algo así
+          como el bachillerato y la selectividad juntos, o a otro tipo de escuela. Muchos jóvenes
+          hacen luego una Ausbildung, una formación profesional entre una empresa y una escuela, en
+          lugar de un Studium en la universidad. Werden lleva sein y anfangen haben: Ich bin Ärztin
+          geworden, pero Ich habe eine Ausbildung angefangen.
+      words:
+          [
+              Grundschule,
+              Gymnasium,
+              aufs,
+              Abitur,
+              Ausbildung,
+              Studium,
+              Fach,
+              Lieblingsfach,
+              Mathe,
+              Geschichte,
+              Geschichten,
+              angefangen,
+              bestehen,
+              bestanden,
+              abschließen,
+              abgeschlossen,
+              geworden,
+          ]
+      exercises:
+          - id: school-01
+            type: choose
+            prompt: Ich habe eine Ausbildung als Koch gemacht.
+            choices: [Me formé como cocinero., Estudié cocina en la universidad., Trabajé un año de cocinero.]
+            answer: Me formé como cocinero.
+
+          - id: school-02
+            type: match
+            pairs:
+                - [Grundschule, la escuela primaria]
+                - [Fach, la asignatura]
+                - [Geschichte, la historia]
+                - [Ausbildung, la formación profesional]
+                - [Studium, los estudios universitarios]
+
+          - id: school-03
+            type: gap
+            text: Ich habe die Prüfung ___.
+            translation: Aprobé el examen.
+            choices: [bestanden, bestehen]
+            answers: [bestanden]
+
+          - id: school-04
+            type: translate
+            from: de
+            prompt: Mein Lieblingsfach war Geschichte.
+            answers:
+                [
+                    'Mi asignatura [favorita|preferida] era [la |]historia.',
+                    'Mi materia [favorita|preferida] era [la |]historia.',
+                ]
+
+          - id: school-05
+            type: translate
+            from: es
+            prompt: Después del colegio empecé una formación profesional.
+            answers:
+                [
+                    Nach der Schule habe ich eine Ausbildung angefangen.,
+                    Ich habe nach der Schule eine Ausbildung angefangen.,
+                ]
+
+          - id: school-06
+            type: build
+            from: es
+            prompt: Ella se hizo médica.
+            answer: Sie ist Ärztin geworden.
+            distractors: [hat, wird]
+
+          - id: school-07
+            type: listen
+            mode: type
+            text: Wann hast du dein Studium abgeschlossen?
+            translation: ¿Cuándo terminaste la carrera?
+
+          - id: school-08
+            type: gap
+            text: Er ___ nach dem Abitur Lehrer geworden.
+            translation: Se hizo profesor después del Abitur.
+            choices: [ist, hat]
+            answers: [ist]
+
+          - id: school-09
+            type: translate
+            from: es
+            prompt: Fui a un Gymnasium en Múnich.
+            answers:
+                - Ich bin in München [aufs|auf das|auf ein] Gymnasium gegangen.
+                - In München bin ich [aufs|auf das|auf ein] Gymnasium gegangen.
+
+          - id: school-10
+            type: choose
+            from: es
+            prompt: Las mates eran difíciles para mí.
+            choices: [Mathe war für mich schwer., Mathe ist für mich schwer., Mathe war für mich leicht.]
+            answer: Mathe war für mich schwer.
+
+          - id: school-11
+            type: translate
+            from: de
+            prompt: Hast du das Abitur bestanden?
+            answers:
+                - ¿[Has aprobado|Aprobaste] el [Abitur|bachillerato|examen final]?
+
+          - id: school-12
+            type: gap
+            text: Wann hast du mit dem Studium ___?
+            translation: ¿Cuándo empezaste la carrera?
+            answers: [angefangen]
+
+          - id: school-13
+            type: speak
+            text: Nach dem Studium bin ich Ingenieurin geworden.
+            translation: Después de la carrera me hice ingeniera.
+
+    - id: ever
+      title: ¿Alguna vez…?
+      tip: >-
+          Schon einmal, que se suele decir schon mal, es alguna vez en las preguntas: Warst du schon
+          einmal in Wien?, ¿has estado alguna vez en Viena? Se responde ja, schon zweimal o nein,
+          noch nie. Donde el español dice estar en un sitio, el alemán usa sein, y en pasado
+          prefiere war al Perfekt: war vale a la vez por estuve y he estado. Ich bin … gewesen
+          también es correcto.
+      words:
+          [
+              einmal,
+              schon einmal,
+              zweimal,
+              noch nie,
+              gewesen,
+              erleben,
+              erlebt,
+              probieren,
+              probiert,
+              Ausland,
+              gewinnen,
+              gewonnen,
+              verlieren,
+              verloren,
+              Preis,
+              laufen,
+              gelaufen,
+              Marathon,
+          ]
+      exercises:
+          - id: ever-01
+            type: choose
+            prompt: Warst du schon einmal in Wien?
+            choices: ['¿Has estado alguna vez en Viena?', '¿Estás ahora en Viena?', '¿Cuándo estuviste en Viena?']
+            answer: ¿Has estado alguna vez en Viena?
+
+          - id: ever-02
+            type: gap
+            text: Ich bin noch nie in Amerika ___.
+            translation: Nunca he estado en América.
+            choices: [gewesen, gegessen, gewohnt]
+            answers: [gewesen]
+
+          - id: ever-03
+            type: match
+            pairs:
+                - [einmal, una vez]
+                - [zweimal, dos veces]
+                - [noch nie, nunca]
+                - [Ausland, el extranjero]
+                - [Preis, el premio]
+
+          - id: ever-04
+            type: translate
+            from: es
+            prompt: ¿Has estado alguna vez en el extranjero?
+            answers: ['Warst du schon [einmal|mal] im Ausland?', 'Bist du schon [einmal|mal] im Ausland gewesen?']
+
+          - id: ever-05
+            type: translate
+            from: de
+            prompt: Ich habe noch nie einen Preis gewonnen.
+            answers:
+                [
+                    Nunca he ganado un premio.,
+                    No he ganado nunca un premio.,
+                    Nunca gané un premio.,
+                    No he ganado nunca ningún premio.,
+                    Nunca he ganado ningún premio.,
+                ]
+
+          - id: ever-06
+            type: build
+            from: es
+            prompt: Una vez corrí un maratón.
+            answer: Ich bin einmal einen Marathon gelaufen.
+            distractors: [habe, laufen]
+
+          - id: ever-07
+            type: listen
+            mode: pick
+            text: Hast du das schon einmal probiert?
+            translation: ¿Lo has probado alguna vez?
+            choices:
+                [
+                    'Hast du das schon einmal probiert?',
+                    'Hast du das noch nie probiert?',
+                    'Hast du das schon einmal gesehen?',
+                ]
+
+          - id: ever-08
+            type: gap
+            text: Wir haben im Urlaub viel ___.
+            translation: En las vacaciones vivimos muchas cosas.
+            answers: [erlebt]
+
+          - id: ever-09
+            type: choose
+            from: es
+            prompt: He perdido mi llave.
+            choices:
+                [
+                    Ich habe meinen Schlüssel verloren.,
+                    Ich bin meinen Schlüssel verloren.,
+                    Ich habe meinen Schlüssel gefunden.,
+                ]
+            answer: Ich habe meinen Schlüssel verloren.
+
+          - id: ever-10
+            type: translate
+            from: es
+            prompt: Nunca he probado eso.
+            answers: [Ich habe das noch nie probiert., Das habe ich noch nie probiert.]
+
+          - id: ever-11
+            type: translate
+            from: de
+            prompt: Bist du schon einmal Ski gefahren?
+            answers:
+                [
+                    '¿[Has esquiado|Has ido a esquiar|Esquiaste] alguna vez?',
+                    '¿Alguna vez [has esquiado|has ido a esquiar|esquiaste]?',
+                ]
+
+          - id: ever-12
+            type: gap
+            text: Mein Bruder ist schon zweimal einen Marathon ___.
+            translation: Mi hermano ya ha corrido dos veces un maratón.
+            answers: [gelaufen]
+
+          - id: ever-13
+            type: speak
+            text: Ich war noch nie im Ausland.
+            translation: Nunca he estado en el extranjero.
+
+    - id: as-a-child
+      title: Cuando era niño
+      tip: >-
+          El español tiene un solo cuando; el alemán tiene tres. Als es para una vez o una época del
+          pasado y manda el verbo al final: Als ich ein Kind war, hatte ich einen Hund. Wenn es para
+          lo que se repite o para el futuro, y wann es solo para preguntar, ¿cuándo? Como el alemán
+          no tiene imperfecto, la costumbre del pasado se marca con früher: Früher habe ich viel
+          gelesen, antes leía mucho. Gefallen se construye como gustar: Die Schule hat mir gefallen,
+          me gustó la escuela. Y helfen pide dativo: Ich helfe meinem Vater.
+      words:
+          [
+              früher,
+              jung,
+              Hund,
+              Katze,
+              Baum,
+              Bäume,
+              klettern,
+              geklettert,
+              helfen,
+              geholfen,
+              erzählen,
+              erzählt,
+              fragen,
+              gefragt,
+              gefallen,
+              ihrer,
+              unser,
+              unsere,
+          ]
+      exercises:
+          - id: as-a-child-01
+            type: choose
+            prompt: Als ich ein Kind war, hatte ich einen Hund.
+            choices: [De niño tenía un perro., 'Cuando tenga un hijo, tendré un perro.', De niño tenía un gato.]
+            answer: De niño tenía un perro.
+
+          - id: as-a-child-02
+            type: gap
+            text: ___ ich jung war, habe ich in Wien gewohnt.
+            translation: Cuando era joven, vivía en Viena.
+            choices: [Als, Wenn, Wann]
+            answers: [Als]
+
+          - id: as-a-child-03
+            type: gap
+            text: Früher ___ ich oft auf Bäume geklettert.
+            translation: Antes trepaba mucho a los árboles.
+            choices: [bin, habe]
+            answers: [bin]
+
+          - id: as-a-child-04
+            type: match
+            pairs:
+                - [Hund, el perro]
+                - [Katze, el gato]
+                - [Baum, el árbol]
+                - [jung, joven]
+                - [früher, antes]
+
+          - id: as-a-child-05
+            type: translate
+            from: de
+            prompt: Früher habe ich viel Fußball gespielt.
+            answers:
+                [
+                    Antes jugaba mucho al fútbol.,
+                    Antes jugaba mucho fútbol.,
+                    Antes jugaba al fútbol mucho.,
+                    Antes solía jugar mucho al fútbol.,
+                ]
+
+          - id: as-a-child-06
+            type: build
+            from: es
+            prompt: Cuando era niño, vivía en un pueblo.
+            answer: Als ich ein Kind war, habe ich in einem Dorf gewohnt.
+            distractors: [wenn, bin]
+
+          - id: as-a-child-07
+            type: listen
+            mode: type
+            text: Meine Oma hat mir oft Geschichten erzählt.
+            translation: Mi abuela me contaba muchas veces historias.
+
+          - id: as-a-child-08
+            type: translate
+            from: es
+            prompt: Cuando era joven, vivía en Italia.
+            answers: ['Als sie jung war, hat sie in Italien [gewohnt|gelebt].']
+
+          - id: as-a-child-09
+            type: choose
+            from: es
+            prompt: Ayudé a mi padre.
+            choices: [Ich habe meinem Vater geholfen., Ich habe meinen Vater geholfen., Ich bin meinem Vater geholfen.]
+            answer: Ich habe meinem Vater geholfen.
+
+          - id: as-a-child-10
+            type: gap
+            text: Hast du deine Lehrerin ___?
+            translation: ¿Le has preguntado a tu profesora?
+            answers: [gefragt]
+
+          - id: as-a-child-11
+            type: translate
+            from: de
+            prompt: Wie hat dir die Schule gefallen?
+            answers:
+                [
+                    '¿Qué tal [la escuela|el colegio]?',
+                    '¿Te gustó [la escuela|el colegio]?',
+                    '¿Te ha gustado [la escuela|el colegio]?',
+                    '¿Qué te pareció [la escuela|el colegio]?',
+                ]
+
+          - id: as-a-child-12
+            type: translate
+            from: es
+            prompt: Cuando era pequeño, teníamos un gato.
+            answers: ['Als ich klein war, hatten wir eine Katze.']
+
+          - id: as-a-child-13
+            type: speak
+            text: Als ich klein war, hatten wir eine Katze.
+            translation: Cuando era pequeña, teníamos un gato.
+
+reading:
+    title: Oma erzählt
+    text: |
+        Lena: Oma, wo bist du geboren?
+        Oma: Ich bin in einem Dorf bei Salzburg geboren und dort aufgewachsen. Wir waren fünf Kinder und hatten nicht viel Geld. Mein Vater war Bauer, und wir Kinder haben ihm oft auf dem Feld geholfen. Das Leben auf dem Land war damals schwer, aber wir haben auch viel gespielt. Im Sommer sind wir im See geschwommen und auf Bäume geklettert. Im Winter sind wir jeden Tag Ski gefahren.
+        Lena: Und die Schule?
+        Oma: Unsere Schule war klein, sie hatte nur zwei Zimmer. Als ich vierzehn war, bin ich nach Salzburg gezogen. Dort habe ich eine Ausbildung als Krankenpflegerin gemacht. Die Arbeit im Krankenhaus hat mir sehr gefallen.
+        Lena: Wann hast du Opa kennengelernt?
+        Oma: Vor fünfzig Jahren. Er war Lehrer an einem Gymnasium. Wir haben bald geheiratet und sind nach Wien umgezogen. Dort haben wir dreißig Jahre gelebt, und deine Mutter ist in Wien geboren.
+        Lena: Warst du schon einmal im Ausland?
+        Oma: Ja, zweimal. Mit siebzig bin ich nach Kanada geflogen. Mein Bruder wohnt seit vierzig Jahren dort. Das war toll! Aber das Meer habe ich noch nie gesehen.
+        Lena: Vermisst du Wien?
+        Oma: Manchmal. Aber seit zehn Jahren lebe ich wieder in meinem Dorf. Hier bin ich zu Hause.
+
+test:
+    - id: life-story-test-01
+      type: gap
+      text: Ich bin in einem Dorf ___.
+      translation: Nací en un pueblo.
+      choices: [geboren, gelebt, gewohnt]
+      answers: [geboren]
+
+    - id: life-story-test-02
+      type: translate
+      from: es
+      prompt: Hace dos años nos mudamos a Hamburgo.
+      answers:
+          [
+              'Vor zwei Jahren sind wir nach Hamburg [umgezogen|gezogen].',
+              'Wir sind vor zwei Jahren nach Hamburg [umgezogen|gezogen].',
+          ]
+
+    - id: life-story-test-03
+      type: choose
+      prompt: Ich lerne seit einem Jahr Deutsch.
+      choices: [Estudio alemán desde hace un año., Estudié alemán hace un año., Estudiaré alemán durante un año.]
+      answer: Estudio alemán desde hace un año.
+
+    - id: life-story-test-04
+      type: gap
+      text: ___ ich klein war, hatte ich einen Hund.
+      translation: Cuando era pequeño, tenía un perro.
+      choices: [Als, Wenn, Wann]
+      answers: [Als]
+
+    - id: life-story-test-05
+      type: translate
+      from: de
+      prompt: Warst du schon einmal im Ausland?
+      answers:
+          [
+              '¿Has estado alguna vez en el extranjero?',
+              '¿Alguna vez has estado en el extranjero?',
+              '¿Estuviste alguna vez en el extranjero?',
+          ]
+
+    - id: life-story-test-06
+      type: build
+      from: es
+      prompt: Se hizo profesor.
+      answer: Er ist Lehrer geworden.
+      distractors: [hat, wird]
+
+    - id: life-story-test-07
+      type: listen
+      mode: type
+      text: Ich bin noch nie einen Marathon gelaufen.
+      translation: Nunca he corrido un maratón.
+
+    - id: life-story-test-08
+      type: translate
+      from: es
+      prompt: ¿Dónde creció usted?
+      answers: ['Wo sind Sie aufgewachsen?']
+
+    - id: life-story-test-09
+      type: choose
+      from: es
+      prompt: Ayudé a mi abuela.
+      choices: [Ich habe meiner Oma geholfen., Ich habe meine Oma geholfen., Ich bin meiner Oma geholfen.]
+      answer: Ich habe meiner Oma geholfen.
+
+    - id: life-story-test-10
+      type: translate
+      from: de
+      prompt: Früher habe ich auf dem Land gelebt.
+      answers: [Antes vivía en el campo., Antes yo vivía en el campo., Antiguamente vivía en el campo.]
+
+    - id: life-story-test-11
+      type: gap
+      text: Ich habe meine Frau vor zehn Jahren ___.
+      translation: Conocí a mi mujer hace diez años.
+      answers: [kennengelernt]
