@@ -1,0 +1,978 @@
+id: poetry
+title: 'The language of literature'
+description: "Make comparisons with мов, немо+в and нена+че and with the instrumental, use the short adjectives рад, ви+нен and ва+рт, read the symbols of Ukrainian folk poetry, quote Shevchenko and Lesia Ukrainka, talk about a book you've read, and go with Emma to the launch of a little book made from Irena's letters."
+cefr: C1
+
+words:
+    # Lesson as-if
+    - { text: 'немо́в', gloss: 'like; as if (literary)' }
+    - { text: 'нена́че', gloss: 'like; as if (literary)' }
+    - { text: 'калата́ло', gloss: 'was pounding; was knocking (it)', lemma: 'калата́ти' }
+    - { text: 'калата́ти', gloss: 'to pound; to knock; to clang' }
+    - { text: 'дзвін', gloss: 'bell' }
+    - { text: 'ви́в', gloss: 'howled (a man; a masculine thing)', lemma: 'ви́ти' }
+    - { text: 'ви́ти', gloss: 'to howl' }
+    - { text: 'во́вком', gloss: 'wolf (instrumental; like a wolf)', lemma: 'вовк' }
+    - { text: 'вовк', gloss: 'wolf' }
+    - { text: 'леті́в', gloss: 'flew; was flying (a man; a masculine thing)', lemma: 'леті́ти' }
+    - { text: 'пта́хом', gloss: 'bird (instrumental; like a bird)', lemma: 'птах' }
+    - { text: 'птах', gloss: 'bird' }
+    - { text: 'ко́вдрою', gloss: 'blanket (instrumental; like a blanket)', lemma: 'ко́вдра' }
+    - { text: 'ко́вдра', gloss: 'blanket; duvet' }
+    - { text: 'ти́ша', gloss: 'silence' }
+    - { text: 'во́вка', gloss: 'wolf (genitive)', lemma: 'вовк' }
+    - { text: 'пта́ха', gloss: 'bird (genitive)', lemma: 'птах' }
+    - { text: 'співа́ла', gloss: 'sang (a woman)', lemma: 'співа́ти' }
+    - { text: 'біло́ю', gloss: 'white (instrumental, with a feminine word)', lemma: 'бі́лий' }
+    - { text: 'зупини́вся', gloss: 'stopped (a man; a masculine thing)', lemma: 'зупини́тися' }
+    - { text: 'солове́й', gloss: 'nightingale' }
+    - { text: 'соловʼє́м', gloss: 'nightingale (instrumental)', lemma: 'солове́й' }
+    - { text: 'спа́ло', gloss: 'slept (it)', lemma: 'спа́ти' }
+    - { text: 'леті́ли', gloss: 'flew (they)', lemma: 'леті́ти' }
+    - { text: 'пта́хи', gloss: 'birds', lemma: 'птах' }
+    - { text: 'во́вку', gloss: 'wolf (dative; locative)', lemma: 'вовк' }
+    - { text: 'во́вкові', gloss: 'wolf (dative)', lemma: 'вовк' }
+    - { text: 'па́дали', gloss: 'fell; were falling (they)', lemma: 'па́дати' }
+    - { text: 'ка́мені', gloss: 'stones', lemma: 'ка́мінь' }
+    - { text: 'ка́мінь', gloss: 'stone' }
+    # Lesson short-forms
+    - { text: 'рад', gloss: 'glad (a man; short form)' }
+    - { text: 'ви́нна', gloss: 'guilty; owe (a woman)', lemma: 'ви́нний' }
+    - { text: 'ви́нний', gloss: 'guilty' }
+    - { text: 'ва́рт', gloss: 'worth; worthy (a man; short form)' }
+    - { text: 'ва́рта', gloss: 'worth; worthy (a woman; a feminine thing)', lemma: 'ва́ртий' }
+    - { text: 'ва́ртий', gloss: 'worth; worthy' }
+    - { text: 'по́вен', gloss: 'full (a man; short form, literary)' }
+    - { text: 'по́вне', gloss: 'full (neuter)', lemma: 'по́вний' }
+    - { text: 'нагоро́ди', gloss: 'award; prize (genitive)', lemma: 'нагоро́да' }
+    - { text: 'нагоро́да', gloss: 'award; prize' }
+    - { text: 'наді́ї', gloss: 'hope (genitive)', lemma: 'наді́я' }
+    - { text: 'наді́я', gloss: 'hope' }
+    - { text: 'зе́лен', gloss: 'green (short form, poetic)', lemma: 'зеле́ний' }
+    - { text: 'гай', gloss: 'grove' }
+    - { text: 'ви́нне', gloss: 'guilty (neuter)', lemma: 'ви́нний' }
+    - { text: 'по́вна', gloss: 'full (a woman; a feminine thing)', lemma: 'по́вний' }
+    - { text: 'ріка́', gloss: 'river' }
+    # Lesson symbols
+    - { text: 'кали́на', gloss: 'viburnum; guelder rose' }
+    - { text: 'кали́ни', gloss: 'viburnum (genitive)', lemma: 'кали́на' }
+    - { text: 'верба́', gloss: 'willow' }
+    - { text: 'верби́', gloss: 'willow (genitive)', lemma: 'верба́' }
+    - { text: 'топо́ля', gloss: 'poplar' }
+    - { text: 'зоря́', gloss: 'star' }
+    - { text: 'зо́рі', gloss: 'stars', lemma: 'зоря́' }
+    - { text: 'ой', gloss: 'oh (in songs)' }
+    - { text: 'лу́зі', gloss: 'meadow (after у)', lemma: 'луг' }
+    - { text: 'луг', gloss: 'meadow' }
+    - { text: 'похили́лася', gloss: 'bent; drooped (a feminine thing)', lemma: 'похили́тися' }
+    - { text: 'похили́тися', gloss: 'to bend; to lean' }
+    - { text: 'си́мволом', gloss: 'symbol (instrumental)', lemma: 'си́мвол' }
+    - { text: 'ха́ти', gloss: 'house; home (genitive)', lemma: 'ха́та' }
+    - { text: 'ха́та', gloss: 'house; cottage' }
+    - { text: 'похили́вся', gloss: 'bent (a man; a masculine thing)', lemma: 'похили́тися' }
+    - { text: 'росла́', gloss: 'grew (a woman; a feminine thing)', lemma: 'рости́' }
+    - { text: 'само́тності', gloss: 'loneliness (genitive)', lemma: 'само́тність' }
+    - { text: 'сві́тять', gloss: 'shine (they)', lemma: 'світи́ти' }
+    - { text: 'закоха́них', gloss: 'lovers; people in love (genitive)', lemma: 'закоха́ний' }
+    - { text: 'закоха́ний', gloss: 'in love; a lover' }
+    - { text: 'во́рог', gloss: 'enemy' }
+    # Lesson quotes
+    - { text: 'Шевче́нко', gloss: 'Shevchenko (Taras Shevchenko, 1814–1861, the national poet)' }
+    - { text: 'Ле́сі', gloss: 'Lesia (genitive)', lemma: 'Ле́ся' }
+    - { text: 'Ле́ся', gloss: 'Lesia' }
+    - { text: 'Украї́нки', gloss: 'Ukrainka (genitive; Lesia Ukrainka, 1871–1913, poet)', lemma: 'Украї́нка' }
+    - { text: 'рядо́к', gloss: 'line (of a poem, of text)' }
+    - { text: 'рядки́', gloss: 'lines', lemma: 'рядо́к' }
+    - { text: 'рядкі́в', gloss: 'lines (genitive)', lemma: 'рядо́к' }
+    - { text: 'збі́рка', gloss: 'collection (of poems, of stories)' }
+    - { text: 'збі́рку', gloss: 'collection (as the object)', lemma: 'збі́рка' }
+    - { text: 'чужо́му', gloss: "(what is) foreign; others' (dative)", lemma: 'чужи́й' }
+    - { text: 'чужи́й', gloss: "foreign; someone else's" }
+    - { text: 'науча́йтесь', gloss: 'learn (to several; old form)', lemma: 'науча́тися' }
+    - { text: 'науча́тися', gloss: 'to learn (old form)' }
+    - { text: 'цура́йтесь', gloss: 'shun; disown (to several)', lemma: 'цура́тися' }
+    - { text: 'цура́йтеся', gloss: 'shun; disown (to several)', lemma: 'цура́тися' }
+    - { text: 'цура́тися', gloss: 'to shun; to disown' }
+    - { text: 'ві́чно', gloss: 'forever; eternally' }
+    - { text: 'цитува́ти', gloss: 'to quote' }
+    - { text: 'цита́та', gloss: 'quotation' }
+    - { text: 'цита́ту', gloss: 'quotation (as the object)', lemma: 'цита́та' }
+    - { text: 'цура́ються', gloss: 'shun (they)', lemma: 'цура́тися' }
+    - { text: 'сильні́ша', gloss: 'stronger (with a feminine word)', lemma: 'си́льний' }
+    - { text: 'ві́ршів', gloss: 'poems (genitive)', lemma: 'ві́рш' }
+    - { text: 'пое́зій', gloss: 'poems (genitive)', lemma: 'пое́зія' }
+    - { text: 'процитува́ти', gloss: 'to quote (once)' }
+    - { text: 'Шевче́нка', gloss: 'Shevchenko (genitive; as the object)', lemma: 'Шевче́нко' }
+    - { text: 'па́мʼять', gloss: 'memory' }
+    - { text: 'па́мʼяті', gloss: 'memory (genitive)', lemma: 'па́мʼять' }
+    # Lesson about-a-book
+    - { text: 'відбува́ється', gloss: 'takes place; happens (he; she; it)', lemma: 'відбува́тися' }
+    - { text: 'відбува́тися', gloss: 'to take place' }
+    - { text: 'чита́ється', gloss: 'reads; is read (he; she; it)', lemma: 'чита́тися' }
+    - { text: 'по́диху', gloss: 'breath (after на)', lemma: 'по́дих' }
+    - { text: 'по́дих', gloss: 'breath' }
+    - { text: 'вра́зило', gloss: 'struck; impressed (it)', lemma: 'вра́зити' }
+    - { text: 'ро́зповідь', gloss: 'story; narrative' }
+    - { text: 'кінце́м', gloss: 'end; ending (instrumental)', lemma: 'кіне́ць' }
+    - { text: 'розчарува́ла', gloss: 'disappointed (a feminine thing)', lemma: 'розчарува́ти' }
+    - { text: 'розчарува́ти', gloss: 'to disappoint' }
+    - { text: 'відбу́лося', gloss: 'took place (it)', lemma: 'відбу́тися' }
+    - { text: 'глибо́ка', gloss: 'deep (with a feminine word)', lemma: 'глибо́кий' }
+    - { text: 'ро́дом', gloss: 'by birth; originally (ро́дом зі Льво́ва, from Lviv)' }
+    - { text: 'розчарува́в', gloss: 'disappointed (a man; a masculine thing)', lemma: 'розчарува́ти' }
+    - { text: 'по́дихом', gloss: 'breath (instrumental)', lemma: 'по́дих' }
+    - { text: 'звича́йних', gloss: 'ordinary (genitive plural)', lemma: 'звича́йний' }
+    - { text: 'відбу́тися', gloss: 'to take place' }
+    - { text: 'пта́хові', gloss: 'bird (dative)', lemma: 'птах' }
+    - { text: 'мале́нькій', gloss: 'small; little (after в, у, with a feminine word)', lemma: 'мале́нький' }
+    - { text: 'відбула́ся', gloss: 'took place (a feminine thing)', lemma: 'відбу́тися' }
+    - { text: 'презента́ція', gloss: 'presentation; launch' }
+    - { text: 'презента́ції', gloss: 'presentation; launch (genitive)', lemma: 'презента́ція' }
+    - { text: 'обкла́динці', gloss: 'cover (after на)', lemma: 'обкла́динка' }
+    - { text: 'обкла́динка', gloss: 'cover (of a book)' }
+    - { text: 'світлі́й', gloss: 'light; bright (after в, у, with a feminine word)', lemma: 'сві́тлий' }
+    - { text: 'су́кні', gloss: 'dress (after в, у)', lemma: 'су́кня' }
+    - { text: 'блокно́том', gloss: 'notebook (instrumental)', lemma: 'блокно́т' }
+    - { text: 'блокно́т', gloss: 'notebook' }
+    - { text: 'трима́ючи', gloss: 'holding', lemma: 'трима́ти' }
+    - { text: 'рука́х', gloss: 'hands (after в, у)', lemma: 'рука́' }
+    - { text: 'недо́вго', gloss: 'not for long; briefly' }
+    - { text: 'чолові́кові', gloss: 'man; husband (dative)', lemma: 'чолові́к' }
+    - { text: 'поба́чить', gloss: 'will see (he; she)', lemma: 'поба́чити' }
+    - { text: 'у́ривок', gloss: 'extract; passage' }
+    - { text: 'го́лос', gloss: 'voice' }
+    - { text: 'спе́ршу', gloss: 'at first' }
+    - { text: 'тремті́в', gloss: 'trembled; shook (a man; a masculine thing)', lemma: 'тремті́ти' }
+    - { text: 'тремті́ти', gloss: 'to tremble; to shake' }
+    - { text: 'листо́к', gloss: 'leaf' }
+    - { text: 'ві́трі', gloss: 'wind (after на)', lemma: 'ві́тер' }
+    - { text: 'стою́', gloss: "I stand; I'm standing", lemma: 'стоя́ти' }
+    - { text: 'ба́чиш', gloss: 'you see (to a friend)', lemma: 'ба́чити' }
+    - { text: 'пове́рнешся', gloss: "you'll come back (to a friend)", lemma: 'поверну́тися' }
+    - { text: 'поса́димо', gloss: "we'll plant", lemma: 'посади́ти' }
+    - { text: 'посади́ти', gloss: 'to plant; to seat' }
+    - { text: 'кали́ну', gloss: 'viburnum (as the object)', lemma: 'кали́на' }
+    - { text: 'пла́кав', gloss: 'cried; was crying (a man)', lemma: 'пла́кати' }
+    - { text: 'чита́ння', gloss: 'reading' }
+    - { text: 'учи́ла', gloss: 'taught (a woman)', lemma: 'учи́ти' }
+    - { text: 'учи́ти', gloss: 'to teach; to learn' }
+    - { text: 'звича́йна', gloss: 'ordinary (with a feminine word)', lemma: 'звича́йний' }
+    - { text: 'цих', gloss: 'these (genitive)', lemma: 'цей' }
+    - { text: 'дівчи́нка', gloss: 'little girl' }
+    - { text: 'десяти́', gloss: 'ten (genitive)', lemma: 'де́сять', number: 10 }
+    - { text: 'Англі́ї', gloss: 'England (genitive)', lemma: 'Англі́я' }
+    - { text: 'Англі́я', gloss: 'England' }
+    - { text: 'навча́ло', gloss: 'taught (it)', lemma: 'навча́ти' }
+    - { text: 'розгорну́ла', gloss: 'opened (a book) (a woman)', lemma: 'розгорну́ти' }
+    - { text: 'розгорну́ти', gloss: 'to open (a book); to unfold' }
+    - { text: 'на́шою', gloss: 'ours; one of us (instrumental, with a feminine word)', lemma: 'наш' }
+
+lessons:
+    - id: as-if
+      title: 'Like a bell'
+      tip: >-
+          Literary comparisons use мов, немо́в, на́че and нена́че, all "like, as if": Се́рце калата́ло, мов дзвін. Як is
+          the neutral "like". Ukrainian also compares with the bare instrumental: Ві́тер ви́в во́вком, "The wind howled
+          like a wolf"; Час леті́в пта́хом, "Time flew like a bird". This instrumental is common in poetry and in
+          careful prose.
+      words:
+          [
+              'немо́в',
+              'нена́че',
+              'калата́ло',
+              'калата́ти',
+              'дзвін',
+              'ви́в',
+              'ви́ти',
+              'во́вком',
+              'вовк',
+              'леті́в',
+              'пта́хом',
+              'птах',
+              'ко́вдрою',
+              'ко́вдра',
+              'ти́ша',
+              'во́вка',
+              'пта́ха',
+              'співа́ла',
+              'біло́ю',
+              'зупини́вся',
+              'солове́й',
+              'соловʼє́м',
+              'спа́ло',
+              'леті́ли',
+              'пта́хи',
+              'во́вку',
+              'во́вкові',
+              'па́дали',
+              'ка́мені',
+              'ка́мінь',
+          ]
+      exercises:
+          - id: as-if-01
+            type: choose
+            prompt: 'Се́рце калата́ло, мов дзвін.'
+            choices: ['The bell rang at noon.', 'Her heart was pounding like a bell.', 'Her heart stopped.']
+            answer: 'Her heart was pounding like a bell.'
+
+          - id: as-if-02
+            type: gap
+            text: 'Ві́тер ви́в ___.'
+            translation: 'The wind howled like a wolf.'
+            choices: ['вовк', 'во́вка', 'во́вком']
+            answers: ['во́вком']
+
+          - id: as-if-03
+            type: gap
+            text: 'Час леті́в ___.'
+            translation: 'Time flew like a bird.'
+            choices: ['пта́хом', 'птах', 'пта́ха']
+            answers: ['пта́хом']
+
+          - id: as-if-04
+            type: gap
+            text: 'Вона́ говори́ла, ___ співа́ла.'
+            translation: 'She spoke as if she were singing.'
+            answers: ['на́че']
+
+          - id: as-if-05
+            type: match
+            pairs:
+                - ['мов', 'like']
+                - ['немо́в', 'as if']
+                - ['нена́че', 'as though']
+                - ['во́вком', 'like a wolf']
+                - ['пта́хом', 'like a bird']
+
+          - id: as-if-06
+            type: translate
+            from: uk
+            prompt: 'Сніг лежа́в біло́ю ко́вдрою.'
+            answers:
+                [
+                    'The snow lay like a white blanket.',
+                    'Snow lay like a white blanket.',
+                    'The snow lay [in|as] a white blanket.',
+                ]
+
+          - id: as-if-07
+            type: translate
+            from: uk
+            prompt: 'Ти́ша сто́яла така́, нена́че світ зупини́вся.'
+            answers:
+                [
+                    'The silence was such as if the world had stopped.',
+                    'It was so quiet, as if the world had stopped.',
+                    'It was so silent, as though the world had stopped.',
+                    'The silence was so deep, as if the world had stopped.',
+                ]
+
+          - id: as-if-08
+            type: translate
+            from: en
+            prompt: 'like a bird'
+            answers: ['мов птах', 'як птах', 'пта́хом', 'немо́в птах', 'на́че птах']
+
+          - id: as-if-09
+            type: translate
+            from: en
+            prompt: 'She sings like a nightingale.'
+            answers:
+                [
+                    'Вона́ співа́є, як солове́й.',
+                    'Вона́ співа́є, мов солове́й.',
+                    'Вона́ співа́є соловʼє́м.',
+                    'Вона́ співа́є, на́че солове́й.',
+                    'Вона́ співа́є, нена́че солове́й.',
+                    'Вона́ співа́є, немо́в солове́й.',
+                ]
+
+          - id: as-if-10
+            type: listen
+            mode: pick
+            text: 'Мі́сто спа́ло, нена́че дити́на.'
+            translation: 'The city slept like a child.'
+            choices: ['Мі́сто спа́ло, нена́че ста́рий.', 'Мі́сто спа́ло, нена́че дити́на.', 'Дити́на спа́ла, нена́че мі́сто.']
+
+          - id: as-if-11
+            type: build
+            from: en
+            prompt: 'The days flew like birds.'
+            answer: 'Дні́ леті́ли, мов пта́хи.'
+            distractors: ['птах', 'леті́в']
+
+          - id: as-if-12
+            type: choose
+            from: en
+            prompt: 'like a wolf'
+            choices: ['во́вку', 'во́вкові', 'во́вком']
+            answer: 'во́вком'
+
+          - id: as-if-13
+            type: speak
+            text: 'Сло́ва па́дали, мов ка́мені у во́ду.'
+            translation: 'The words fell like stones into water.'
+
+    - id: short-forms
+      title: 'Glad, guilty, worth'
+      tip: >-
+          A few adjectives have short forms used after the verb. Рад (ра́да, ра́ді) is "glad": Я рад вас ба́чити. Ви́нен
+          is "guilty, to blame" and "owe": Хто в цьо́му ви́нен? Я ви́нен тобі́ сто гри́вень. Ва́рт is "worth": Він ва́рт
+          ціє́ї нагоро́ди. По́вен is "full" in literature: Се́рце по́вне наді́ї. In poetry other short forms appear:
+          зе́лен гай, "green is the grove".
+      words:
+          [
+              'рад',
+              'ви́нна',
+              'ви́нний',
+              'ва́рт',
+              'ва́рта',
+              'ва́ртий',
+              'по́вен',
+              'по́вне',
+              'нагоро́ди',
+              'нагоро́да',
+              'наді́ї',
+              'наді́я',
+              'зе́лен',
+              'гай',
+              'ви́нне',
+              'по́вна',
+              'ріка́',
+          ]
+      exercises:
+          - id: short-forms-01
+            type: choose
+            prompt: 'Я рад вас ба́чити.'
+            choices: ["I'm glad to see you.", "I'm sorry I saw you.", "I'm sad I can't see you."]
+            answer: "I'm glad to see you."
+
+          - id: short-forms-02
+            type: gap
+            text: 'Хто в цьо́му ___?'
+            translation: 'Who is to blame for this?'
+            choices: ['ви́нна', 'ви́нен', 'ва́рт']
+            answers: ['ви́нен']
+
+          - id: short-forms-03
+            type: gap
+            text: 'Вона́ ___ тобі́ сто гри́вень.'
+            translation: 'She owes you a hundred hryvnias.'
+            choices: ['ви́нен', 'ви́нне', 'ви́нна']
+            answers: ['ви́нна']
+
+          - id: short-forms-04
+            type: gap
+            text: 'Цей фільм ___ того́, щоб його́ подиви́тися.'
+            translation: 'This film is worth seeing.'
+            answers: ['ва́рт']
+
+          - id: short-forms-05
+            type: match
+            pairs:
+                - ['рад', 'glad']
+                - ['ви́нен', 'to blame']
+                - ['ва́рт', 'worth']
+                - ['по́вен', 'full']
+                - ['наді́я', 'hope']
+
+          - id: short-forms-06
+            type: translate
+            from: uk
+            prompt: 'Ми ду́же ра́ді, що ви приї́хали.'
+            answers:
+                [
+                    "We're very glad [that |]you came.",
+                    "We are very glad [that |]you've come.",
+                    "We're very happy [that |]you came.",
+                ]
+
+          - id: short-forms-07
+            type: translate
+            from: uk
+            prompt: 'Се́рце по́вне наді́ї.'
+            answers: ['The heart is full of hope.', '[My|His|Her] heart is full of hope.']
+
+          - id: short-forms-08
+            type: translate
+            from: en
+            prompt: 'I owe you a coffee. (a man speaking, to a friend)'
+            answers: ['Я ви́нен тобі́ ка́ву.', 'Я тобі́ ви́нен ка́ву.']
+
+          - id: short-forms-09
+            type: translate
+            from: en
+            prompt: "It's not your fault. (to a friend, a man)"
+            answers: ['Ти не ви́нен.', 'Це не твоя́ прови́на.', 'Ти не ви́нний.']
+
+          - id: short-forms-10
+            type: listen
+            mode: type
+            text: 'Ця кни́жка ва́рта того́, щоб її́ прочита́ти.'
+            translation: 'This book is worth reading.'
+
+          - id: short-forms-11
+            type: build
+            from: en
+            prompt: "I'm always glad to see you. (a man speaking, formal)"
+            answer: 'Я за́вжди рад вас ба́чити.'
+            answers: ['Я рад вас за́вжди ба́чити.', 'Я вас за́вжди рад ба́чити.']
+            distractors: ['ра́да', 'ба́чу']
+
+          - id: short-forms-12
+            type: choose
+            from: en
+            prompt: "She's to blame."
+            choices: ['Вона́ ви́нна.', 'Вона́ ви́нен.', 'Вона́ ви́нні.']
+            answer: 'Вона́ ви́нна.'
+
+          - id: short-forms-13
+            type: speak
+            text: 'Зе́лен гай, і по́вна ріка́.'
+            translation: 'Green is the grove, and full the river.'
+
+    - id: symbols
+      title: 'Viburnum and willow'
+      tip: >-
+          Folk songs and poetry speak in symbols. Черво́на кали́на, "the red viburnum", is Ukraine itself and a girl's
+          beauty. Верба́, "the willow", grows by water and stands for home. Топо́ля, "the poplar", is a lonely girl
+          waiting. Зоря́, "the star", is hope; мі́сяць, "the moon", a lover's companion. The song «Ой у лу́зі черво́на
+          кали́на похили́лася» is now known around the world.
+      words:
+          [
+              'кали́на',
+              'кали́ни',
+              'верба́',
+              'верби́',
+              'топо́ля',
+              'зоря́',
+              'зо́рі',
+              'ой',
+              'лу́зі',
+              'луг',
+              'похили́лася',
+              'похили́тися',
+              'си́мволом',
+              'ха́ти',
+              'ха́та',
+              'похили́вся',
+              'росла́',
+              'само́тності',
+              'сві́тять',
+              'закоха́них',
+              'закоха́ний',
+              'во́рог',
+          ]
+      exercises:
+          - id: symbols-01
+            type: choose
+            prompt: 'Черво́на кали́на — си́мвол Украї́ни.'
+            choices:
+                [
+                    'The red viburnum grows only in Ukraine.',
+                    'The red viburnum is a symbol of Ukraine.',
+                    'The red viburnum is a rare flower.',
+                ]
+            answer: 'The red viburnum is a symbol of Ukraine.'
+
+          - id: symbols-02
+            type: gap
+            text: 'Верба́ росте́ бі́ля ___.'
+            translation: 'The willow grows by the water.'
+            choices: ['вода́', 'во́ду', 'води́']
+            answers: ['води́']
+
+          - id: symbols-03
+            type: gap
+            text: 'Ой у лу́зі черво́на кали́на ___.'
+            translation: 'Oh, in the meadow the red viburnum has bent low.'
+            choices: ['похили́лася', 'похили́вся', 'похили́тися']
+            answers: ['похили́лася']
+
+          - id: symbols-04
+            type: gap
+            text: 'На не́бі сві́тить ___.'
+            translation: 'A star is shining in the sky.'
+            answers: ['зоря́']
+
+          - id: symbols-05
+            type: match
+            pairs:
+                - ['кали́на', 'viburnum']
+                - ['верба́', 'willow']
+                - ['топо́ля', 'poplar']
+                - ['зоря́', 'star']
+                - ['мі́сяць', 'moon']
+
+          - id: symbols-06
+            type: translate
+            from: uk
+            prompt: 'Бі́ля ха́ти росла́ стара́ верба́.'
+            answers:
+                [
+                    'An old willow grew [by|near|beside] the house.',
+                    '[By|Near|Beside] the house grew an old willow.',
+                    'There was an old willow [by|near|beside] the house.',
+                ]
+
+          - id: symbols-07
+            type: translate
+            from: uk
+            prompt: 'Топо́ля — си́мвол само́тності.'
+            answers: ['The poplar is a symbol of loneliness.', 'A poplar is a symbol of loneliness.']
+
+          - id: symbols-08
+            type: translate
+            from: en
+            prompt: 'The stars are shining.'
+            answers: ['Сві́тять зо́рі.', 'Зо́рі сві́тять.']
+
+          - id: symbols-09
+            type: translate
+            from: en
+            prompt: 'a red viburnum'
+            answers: ['черво́на кали́на']
+
+          - id: symbols-10
+            type: listen
+            mode: pick
+            text: 'Мі́сяць у пі́снях — дру́г закоха́них.'
+            translation: 'In songs, the moon is the friend of lovers.'
+            choices:
+                [
+                    'Мі́сяць у пі́снях — во́рог закоха́них.',
+                    'Мі́сяць у пі́снях — дру́г закоха́них.',
+                    'Со́нце у пі́снях — дру́г закоха́них.',
+                ]
+
+          - id: symbols-11
+            type: build
+            from: en
+            prompt: 'The viburnum is a symbol of Ukraine.'
+            answer: 'Кали́на — си́мвол Украї́ни.'
+            distractors: ['си́мволом', 'кали́ни']
+
+          - id: symbols-12
+            type: choose
+            from: en
+            prompt: 'by the water'
+            choices: ['бі́ля вода́', 'бі́ля во́ду', 'бі́ля води́']
+            answer: 'бі́ля води́'
+
+          - id: symbols-13
+            type: speak
+            text: 'Без верби́ й кали́ни нема́є Украї́ни.'
+            translation: 'Without the willow and the viburnum there is no Ukraine.'
+
+    - id: quotes
+      title: 'As the poet wrote'
+      tip: >-
+          To quote: Як писа́в Шевче́нко…, "As Shevchenko wrote…"; За слова́ми Ле́сі Украї́нки…, "In the words of Lesia
+          Ukrainka…"; рядо́к (plural рядки́) is "a line", ві́рш "a poem", збі́рка "a collection". Two lines everyone
+          knows: Shevchenko's «І чужо́му науча́йтесь, / Й свого́ не цура́йтесь» ("Learn from others, and don't shun your
+          own"), and Lesia Ukrainka's «Ні! Я жива́! Я бу́ду ві́чно жи́ти!» ("No! I am alive! I will live forever!").
+      words:
+          [
+              'Шевче́нко',
+              'Ле́сі',
+              'Ле́ся',
+              'Украї́нки',
+              'рядо́к',
+              'рядки́',
+              'рядкі́в',
+              'збі́рка',
+              'збі́рку',
+              'чужо́му',
+              'чужи́й',
+              'науча́йтесь',
+              'науча́тися',
+              'цура́йтесь',
+              'цура́йтеся',
+              'цура́тися',
+              'ві́чно',
+              'цитува́ти',
+              'цита́та',
+              'цита́ту',
+              'цура́ються',
+              'сильні́ша',
+              'ві́ршів',
+              'пое́зій',
+              'процитува́ти',
+              'Шевче́нка',
+              'па́мʼять',
+              'па́мʼяті',
+          ]
+      exercises:
+          - id: quotes-01
+            type: choose
+            prompt: '«Ні! Я жива́! Я бу́ду ві́чно жи́ти!»'
+            choices:
+                [
+                    '"No! I am alive! I will live forever!"',
+                    '"No! I am tired! I will sleep forever!"',
+                    '"Yes! I was alive! I lived forever!"',
+                ]
+            answer: '"No! I am alive! I will live forever!"'
+
+          - id: quotes-02
+            type: gap
+            text: 'І чужо́му науча́йтесь, / Й свого́ не ___.'
+            translation: "Learn from others, and don't shun your own."
+            choices: ['цура́тися', 'цура́йтесь', 'цура́ються']
+            answers: ['цура́йтесь']
+
+          - id: quotes-03
+            type: gap
+            text: 'Як ___ Шевче́нко…'
+            translation: 'As Shevchenko wrote…'
+            choices: ['писа́ла', 'пи́ше', 'писа́в']
+            answers: ['писа́в']
+
+          - id: quotes-04
+            type: gap
+            text: 'Ці ___ зна́є ко́жен украї́нець.'
+            translation: 'Every Ukrainian knows these lines.'
+            answers: ['рядки́']
+
+          - id: quotes-05
+            type: match
+            pairs:
+                - ['рядо́к', 'line']
+                - ['ві́рш', 'poem']
+                - ['збі́рка', 'collection']
+                - ['цита́та', 'quotation']
+                - ['напа́мʼять', 'by heart']
+
+          - id: quotes-06
+            type: translate
+            from: uk
+            prompt: 'За слова́ми Ле́сі Украї́нки, на́дія сильні́ша за смерть.'
+            answers:
+                [
+                    'In the words of Lesia Ukrainka, hope is stronger than death.',
+                    'According to Lesia Ukrainka, hope is stronger than death.',
+                    'As Lesia Ukrainka put it, hope is stronger than death.',
+                ]
+
+          - id: quotes-07
+            type: translate
+            from: uk
+            prompt: 'Я зна́ю цей ві́рш напа́мʼять.'
+            answers: ['I know this poem by heart.']
+
+          - id: quotes-08
+            type: translate
+            from: en
+            prompt: 'She bought a collection of poems.'
+            answers: ['Вона́ купи́ла збі́рку ві́ршів.', 'Вона́ купи́ла збі́рку пое́зій.']
+
+          - id: quotes-09
+            type: translate
+            from: en
+            prompt: "Don't shun your own. (to several)"
+            answers: ['Не цура́йтесь свого́.', 'Свого́ не цура́йтесь.', 'Не цура́йтеся свого́.', 'Свого́ не цура́йтеся.']
+
+          - id: quotes-10
+            type: listen
+            mode: pick
+            text: 'Мені́ подо́баються ці рядки́.'
+            translation: 'I like these lines.'
+            choices: ['Мені́ подо́баються ці рядки́.', 'Мені́ не подо́баються ці рядки́.', 'Мені́ подо́бається ця кни́жка.']
+
+          - id: quotes-11
+            type: build
+            from: en
+            prompt: 'I want to quote Shevchenko.'
+            answer: 'Я хо́чу процитува́ти Шевче́нка.'
+            distractors: ['Шевче́нко', 'цита́та']
+
+          - id: quotes-12
+            type: choose
+            from: en
+            prompt: 'by heart'
+            choices: ['на па́мʼять', 'напа́мʼять', 'з па́мʼяті']
+            answer: 'напа́мʼять'
+
+          - id: quotes-13
+            type: speak
+            text: 'Ці рядки́ знайо́мі ко́жному з дити́нства.'
+            translation: 'These lines are familiar to everyone from childhood.'
+
+    - id: about-a-book
+      title: 'Talking about a book'
+      tip: >-
+          To talk about a book: сюже́т, "plot"; головни́й геро́й, "the main character"; Ді́я відбува́ється у Льво́ві,
+          "The story takes place in Lviv"; Кни́жка чита́ється на одному́ по́диху, "The book is a page-turner (reads in
+          one breath)"; Мене́ вра́зило…, "What struck me was…"; Ра́джу всім, "I recommend it to everyone". Авто́р is
+          "author", ро́зповідь "narrative, story".
+      words:
+          [
+              'відбува́ється',
+              'відбува́тися',
+              'чита́ється',
+              'по́диху',
+              'по́дих',
+              'вра́зило',
+              'ро́зповідь',
+              'кінце́м',
+              'розчарува́ла',
+              'розчарува́ти',
+              'відбу́лося',
+              'глибо́ка',
+              'ро́дом',
+              'розчарува́в',
+              'по́дихом',
+              'звича́йних',
+              'відбу́тися',
+              'пта́хові',
+              'мале́нькій',
+              'відбула́ся',
+              'презента́ція',
+              'презента́ції',
+              'обкла́динці',
+              'обкла́динка',
+              'світлі́й',
+              'су́кні',
+              'блокно́том',
+              'блокно́т',
+              'трима́ючи',
+              'рука́х',
+              'недо́вго',
+              'чолові́кові',
+              'поба́чить',
+              'у́ривок',
+              'го́лос',
+              'спе́ршу',
+              'тремті́в',
+              'тремті́ти',
+              'листо́к',
+              'ві́трі',
+              'стою́',
+              'ба́чиш',
+              'пове́рнешся',
+              'поса́димо',
+              'посади́ти',
+              'кали́ну',
+              'пла́кав',
+              'чита́ння',
+              'учи́ла',
+              'учи́ти',
+              'звича́йна',
+              'цих',
+              'дівчи́нка',
+              'десяти́',
+              'Англі́ї',
+              'Англі́я',
+              'навча́ло',
+              'розгорну́ла',
+              'розгорну́ти',
+              'на́шою',
+          ]
+      exercises:
+          - id: about-a-book-01
+            type: choose
+            prompt: 'Кни́жка чита́ється на одному́ по́диху.'
+            choices: ['The book is hard to read.', 'The book is too long.', 'The book is a real page-turner.']
+            answer: 'The book is a real page-turner.'
+
+          - id: about-a-book-02
+            type: gap
+            text: 'Ді́я ___ у Льво́ві пі́сля війни́.'
+            translation: 'The story takes place in Lviv after the war.'
+            choices: ['відбува́ється', 'відбува́тися', 'відбу́лося']
+            answers: ['відбува́ється']
+
+          - id: about-a-book-03
+            type: gap
+            text: 'Головна́ ___ — молода́ вчи́телька.'
+            translation: 'The main character is a young teacher.'
+            choices: ['геро́й', 'геро́їня', 'авто́р']
+            answers: ['геро́їня']
+
+          - id: about-a-book-04
+            type: gap
+            text: 'Мене́ ___ кіне́ць.'
+            translation: 'The ending struck me.'
+            answers: ['вра́зило']
+
+          - id: about-a-book-05
+            type: match
+            pairs:
+                - ['сюже́т', 'plot']
+                - ['геро́й', 'character']
+                - ['авто́р', 'author']
+                - ['ро́зповідь', 'story']
+                - ['ра́джу', 'I recommend']
+
+          - id: about-a-book-06
+            type: translate
+            from: uk
+            prompt: 'Сюже́т прости́й, але́ кни́жка ду́же глибо́ка.'
+            answers:
+                ['The plot is simple, but the book is very deep.', 'The plot is simple, but the book is very profound.']
+
+          - id: about-a-book-07
+            type: translate
+            from: uk
+            prompt: 'Ра́джу всім, хто лю́бить істо́рію.'
+            answers:
+                [
+                    'I recommend it to everyone who loves history.',
+                    'I recommend it to anyone who likes history.',
+                    "I'd recommend it to everyone who loves history.",
+                ]
+
+          - id: about-a-book-08
+            type: translate
+            from: en
+            prompt: 'The author is from Lviv. (the author is a woman)'
+            answers: ['Авто́рка зі Льво́ва.', 'Авто́рка зі Льво́ва ро́дом.', 'Авто́рка ро́дом зі Льво́ва.']
+
+          - id: about-a-book-09
+            type: translate
+            from: en
+            prompt: 'The ending disappointed me.'
+            answers: ['Кіне́ць мене́ розчарува́в.', 'Мене́ розчарува́в кіне́ць.']
+
+          - id: about-a-book-10
+            type: listen
+            mode: type
+            text: 'Ця ро́зповідь про коха́ння і війну́.'
+            translation: 'This story is about love and war.'
+
+          - id: about-a-book-11
+            type: build
+            from: en
+            prompt: 'The book disappointed me.'
+            answer: 'Кни́жка мене́ розчарува́ла.'
+            answers: ['Мене́ розчарува́ла кни́жка.']
+            distractors: ['розчарува́ти', 'кни́жку']
+
+          - id: about-a-book-12
+            type: choose
+            from: en
+            prompt: 'a page-turner (reads in one breath)'
+            choices: ['чита́є на одни́м по́дих', 'чита́ється одни́м по́дихом', 'чита́ється на одному́ по́диху']
+            answer: 'чита́ється на одному́ по́диху'
+
+          - id: about-a-book-13
+            type: speak
+            text: 'Мене́ вра́зило, як авто́р пи́ше про звича́йних люде́й.'
+            translation: 'What struck me was how the author writes about ordinary people.'
+
+reading:
+    title: 'Листи́, що ста́ли кни́жкою'
+    text: |
+        У гру́дні в мале́нькій бібліоте́ці на Лича́кові відбула́ся презента́ція кни́жки. На обкла́динці була́ стара́ світли́на: молода́ жі́нка в світлі́й су́кні сто́їть бі́ля верби́. Під не́ю — на́зва: «Листи́, яки́х він не отри́мав».
+        Ці листи́ Е́мма знайшла́ на гори́щі півтора́ ро́ку тому́. Тепе́р Оре́ста ви́дала їх кни́жкою, а Е́мма перекла́ла англі́йською — для тих ону́ків Іре́ни, які́ вже не чита́ли украї́нською.
+        Зал був по́вен. Прийшли́ сусі́ди, студе́нти, пан Богда́н з па́личкою, Ю́лія з І́горем, Оста́п із блокно́том. Па́ні Ві́ра Степа́нівна сі́ла в пе́ршому ряду́, трима́ючи в рука́х кни́жку, нена́че щось живе́.
+        Оре́ста говори́ла недо́вго.
+        — Бабу́ся писа́ла ці листи́ не для нас, — сказа́ла вона́. — Вона́ писа́ла чолові́кові, яко́го не зна́ла, чи ще поба́чить. Але́ хто́сь мав їх прочита́ти. Я ра́да, що це ста́лося тут, у Льво́ві.
+        По́тім Е́мма прочита́ла у́ривок. Вона́ хвилюва́лася, і її́ го́лос спе́ршу тремті́в, мов листо́к на ві́трі.
+        «Стефа́не, сього́дні зно́ву дощ. Я стою́ бі́ля на́шої верби́ і ду́маю, що ти, ма́буть, ба́чиш той са́мий мі́сяць, що й я. Коли́ ти пове́рнешся, ми поса́димо кали́ну під вікно́м. Я не бою́ся чека́ти. Я бою́ся забу́ти твій го́лос».
+        У за́лі ста́ло ти́хо. Хтось ти́хо пла́кав. Пан Богда́н диви́вся у вікно́, як тоді́ в ліка́рні.
+        Пі́сля чита́ння вста́ла Ві́ра Степа́нівна.
+        — Я со́рок ро́ків учи́ла діте́й літерату́ри, — сказа́ла вона́. — Ми чита́ли Шевче́нка, Ле́сю Украї́нку, Франка́. Але́ я ніко́ли не поду́мала б, що звича́йна жі́нка з на́шої ву́лиці писа́ла так, як вони́. Тут є все: і верба́, і мі́сяць, і кали́на. Тут є та са́ма на́дія, що в Ле́сі: «Ні! Я жива́! Я бу́ду ві́чно жи́ти!». Іре́на, мо́же, й не зна́ла цих рядкі́в. Але́ вона́ жила́ ни́ми.
+        Пі́сля презента́ції до Е́мми підійшла́ дівчи́нка ро́ків десяти́ з кни́жкою.
+        — Ви ні́бито з Англі́ї? — запита́ла вона́. — А чому́ ви так до́бре говори́те украї́нською?
+        Е́мма засмія́лася.
+        — Бо мене́ навча́ло ці́ле мі́сто, — сказа́ла вона́. — І одна́ жі́нка, яка́ писа́ла листи́.
+        Вве́чері, вдо́ма, вона́ ще раз розгорну́ла кни́жку. На оста́нній сторі́нці Оре́ста написа́ла слова́ Шевче́нка: «І чужо́му науча́йтесь, / Й свого́ не цура́йтесь». А ни́жче, дрібни́м по́черком, — від се́бе: «Е́ммі, яка́ навчи́лася на́шого і ста́ла на́шою».
+
+test:
+    - id: poetry-test-01
+      type: choose
+      prompt: 'Се́рце калата́ло, мов дзвін.'
+      choices: ['Her heart was pounding like a bell.', 'The bell was ringing in her heart.', 'Her heart was quiet.']
+      answer: 'Her heart was pounding like a bell.'
+
+    - id: poetry-test-02
+      type: gap
+      text: 'Ві́тер ви́в ___.'
+      translation: 'The wind howled like a wolf.'
+      choices: ['во́вка', 'во́вком', 'вовк']
+      answers: ['во́вком']
+
+    - id: poetry-test-03
+      type: gap
+      text: 'Хто в цьо́му ___?'
+      translation: 'Who is to blame for this?'
+      answers: ['ви́нен']
+
+    - id: poetry-test-04
+      type: translate
+      from: uk
+      prompt: 'Я рад вас ба́чити.'
+      answers: ["I'm glad to see you.", "I'm pleased to see you.", 'Nice to see you.']
+
+    - id: poetry-test-05
+      type: translate
+      from: en
+      prompt: 'The stars are shining.'
+      answers: ['Сві́тять зо́рі.', 'Зо́рі сві́тять.']
+
+    - id: poetry-test-06
+      type: translate
+      from: uk
+      prompt: 'Ді́я відбува́ється у Льво́ві.'
+      answers:
+          [
+              'The story takes place in Lviv.',
+              'The action takes place in Lviv.',
+              'The story is set in Lviv.',
+              'It is set in Lviv.',
+          ]
+
+    - id: poetry-test-07
+      type: listen
+      mode: type
+      text: 'І чужо́му науча́йтесь, / Й свого́ не цура́йтесь.'
+      translation: "Learn from others, and don't shun your own."
+
+    - id: poetry-test-08
+      type: build
+      from: en
+      prompt: 'I know this poem by heart.'
+      answer: 'Я зна́ю цей ві́рш напа́мʼять.'
+      answers: ['Цей ві́рш я зна́ю напа́мʼять.', 'Я зна́ю напа́мʼять цей ві́рш.']
+      distractors: ['па́мʼять', 'рядо́к']
+
+    - id: poetry-test-09
+      type: translate
+      from: en
+      prompt: 'This book is worth reading.'
+      answers: ['Ця кни́жка ва́рта того́, щоб її́ прочита́ти.', 'Цю кни́жку ва́рто прочита́ти.']
+
+    - id: poetry-test-10
+      type: match
+      pairs:
+          - ['кали́на', 'viburnum']
+          - ['верба́', 'willow']
+          - ['рядо́к', 'line']
+          - ['сюже́т', 'plot']
+          - ['ва́рт', 'worth']
+
+    - id: poetry-test-11
+      type: choose
+      from: en
+      prompt: 'like a bird'
+      choices: ['пта́хові', 'пта́ха', 'пта́хом']
+      answer: 'пта́хом'
+
+    - id: poetry-test-12
+      type: speak
+      text: 'Ні! Я жива́! Я бу́ду ві́чно жи́ти!'
+      translation: 'No! I am alive! I will live forever!'
+
+    - id: poetry-test-13
+      type: choose
+      prompt: 'Хто перекла́ла листи́ англі́йською?'
+      choices: ['Emma', 'Oresta', 'Vira Stepanivna']
+      answer: 'Emma'
+
+    - id: poetry-test-14
+      type: choose
+      prompt: 'Що Оре́ста написа́ла на оста́нній сторі́нці?'
+      choices:
+          ['A line from Lesia Ukrainka', "Shevchenko's words and a dedication to Emma", "Irena's address in Winnipeg"]
+      answer: "Shevchenko's words and a dedication to Emma"
