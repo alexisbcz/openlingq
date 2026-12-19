@@ -1,0 +1,678 @@
+id: wishes
+title: Ojalá…
+description: Hablar de deseos y sueños, pedir algo con cortesía, decir qué harías si las cosas fueran distintas y dar consejos, con el Konjunktiv II.
+cefr: B1
+
+words:
+    # Lesson would
+    - {
+          text: würde,
+          gloss: '(ich, er, sie, es) forma el condicional (ich würde gehen: iría)',
+          lemma: werden,
+          strict_accents: true,
+      }
+    - {
+          text: würdest,
+          gloss: '(du) forma el condicional (du würdest gehen: irías)',
+          lemma: werden,
+          strict_accents: true,
+      }
+    - {
+          text: würden,
+          gloss: '(wir, sie, Sie) forma el condicional (wir würden gehen: iríamos)',
+          lemma: werden,
+          strict_accents: true,
+      }
+    - { text: reisen, gloss: viajar }
+    - { text: Weltreise, gloss: 'die Weltreise: la vuelta al mundo' }
+
+    # Lesson if-only
+    - { text: wäre, gloss: '(ich, er, sie, es) sería; estaría; fuera', lemma: sein, strict_accents: true }
+    - { text: wärst, gloss: (du) serías; estarías; fueras, lemma: sein, strict_accents: true }
+    - { text: wären, gloss: '(wir, sie, Sie) seríamos; estaríamos; fuéramos', lemma: sein, strict_accents: true }
+    - { text: hättest, gloss: (du) tendrías; tuvieras, lemma: haben, strict_accents: true }
+    - { text: hätten, gloss: '(wir, sie, Sie) tendríamos; tuviéramos', lemma: haben, strict_accents: true }
+    - { text: größere, gloss: más grande (con terminación), lemma: groß }
+    - { text: glücklicher, gloss: más feliz, lemma: glücklich }
+    - { text: öfter, gloss: más a menudo }
+
+    # Lesson could-you
+    - { text: könnte, gloss: '(ich, er, sie, es) podría; pudiera', lemma: können, strict_accents: true }
+    - { text: könntest, gloss: (du) podrías; pudieras, lemma: können, strict_accents: true }
+    - { text: könnten, gloss: '(wir, sie, Sie) podríamos; pudiéramos', lemma: können, strict_accents: true }
+    - {
+          text: dürfte,
+          gloss: '(ich, er, sie, es) podría (pidiendo permiso, con cortesía)',
+          lemma: dürfen,
+          strict_accents: true,
+      }
+    - { text: müssten, gloss: '(wir, sie, Sie) tendríamos que', lemma: müssen, strict_accents: true }
+    - { text: aufmachen, gloss: abrir }
+    - { text: zumachen, gloss: cerrar }
+    - { text: leiser, gloss: más bajo; más en voz baja, lemma: leise }
+    - { text: leise, gloss: bajo; en voz baja; silencioso }
+    - { text: langsamer, gloss: más despacio; más lento, lemma: langsam }
+    - { text: langsam, gloss: despacio; lento }
+    - { text: Gefallen, gloss: 'der Gefallen: el favor', case_sensitive: true }
+
+    # Lesson if-i
+    - { text: reich, gloss: rico }
+    - { text: Million, gloss: 'die Million: el millón' }
+    - { text: Lotto, gloss: 'das Lotto: la lotería (im Lotto gewinnen: tocarle a alguien la lotería)' }
+    - { text: Insel, gloss: 'die Insel: la isla' }
+    - { text: gründen, gloss: fundar; montar (una empresa) }
+    - { text: spenden, gloss: donar }
+
+    # Lesson in-your-place
+    - { text: an deiner Stelle, gloss: yo en tu lugar; yo que tú }
+    - { text: sollten, gloss: '(wir, sie, Sie) deberíamos; deberían; tenían que', lemma: sollen }
+    - { text: Rat, gloss: 'der Rat: el consejo' }
+    - { text: Vorschlag, gloss: 'der Vorschlag: la propuesta; la sugerencia' }
+    - { text: Problem, gloss: 'das Problem: el problema' }
+    - { text: unbedingt, gloss: sin falta; a toda costa; sí o sí }
+    - { text: ehrlich gesagt, gloss: sinceramente; la verdad es que }
+    - { text: Rentner, gloss: 'der Rentner: el jubilado' }
+    - { text: Enkel, gloss: 'der Enkel: el nieto (die Enkel: los nietos)' }
+    - { text: Enkeln, gloss: nietos (en dativo), lemma: Enkel }
+    - { text: Teil, gloss: 'der Teil: la parte' }
+    - { text: ändern, gloss: cambiar }
+    - { text: ziemlich, gloss: bastante }
+
+lessons:
+    - id: would
+      title: Me gustaría…
+      tip: >-
+          El Konjunktiv II es, para casi todo, el condicional del español. Con la mayoría de los
+          verbos se forma con würde y el infinitivo al final: Ich würde gern reisen, me gustaría
+          viajar; Er würde das nie machen, él nunca haría eso. Würde lleva diéresis; sin ella, wurde
+          es se volvió. Ich würde gern … es una forma más suave de ich möchte …, como me gustaría
+          frente a quiero.
+      words: [würde, würdest, würden, reisen, Weltreise]
+      exercises:
+          - id: would-01
+            type: choose
+            prompt: Ich würde gern in Italien wohnen.
+            choices: [Me gustaría vivir en Italia., Vivo en Italia., Antes vivía en Italia.]
+            answer: Me gustaría vivir en Italia.
+
+          - id: would-02
+            type: gap
+            text: ___ du gern mitkommen?
+            translation: ¿Te gustaría venir?
+            choices: [Würdest, Würde, Würden]
+            answers: [Würdest]
+
+          - id: would-03
+            type: gap
+            text: Wir ___ gern ein Haus kaufen.
+            translation: Nos gustaría comprar una casa.
+            choices: [würden, würde, würdest]
+            answers: [würden]
+
+          - id: would-04
+            type: translate
+            from: es
+            prompt: Me gustaría viajar más.
+            answers: [Ich würde gern mehr reisen., Ich möchte mehr reisen.]
+
+          - id: would-05
+            type: translate
+            from: de
+            prompt: Was würdest du an meiner Stelle machen?
+            answers:
+                - ¿Qué harías [tú |][en mi lugar|si fueras yo|en mi situación|en mi caso]?
+                - ¿Tú qué harías [en mi lugar|si fueras yo|en mi situación|en mi caso]?
+
+          - id: would-06
+            type: build
+            from: es
+            prompt: Ella nunca haría eso.
+            answer: Das würde sie nie machen.
+            answers: [Sie würde das nie machen.]
+            distractors: [würden, hat]
+
+          - id: would-07
+            type: listen
+            mode: type
+            text: Ich würde gern eine Weltreise machen.
+            translation: Me gustaría dar la vuelta al mundo.
+
+          - id: would-08
+            type: gap
+            text: Er ___ gern Arzt werden.
+            translation: Le gustaría ser médico.
+            answers: [würde]
+
+          - id: would-09
+            type: choose
+            from: es
+            prompt: ¿Me ayudaría usted?
+            choices: ['Würden Sie mir helfen?', 'Würden Sie mich helfen?', 'Würdest Sie mir helfen?']
+            answer: Würden Sie mir helfen?
+
+          - id: would-10
+            type: translate
+            from: es
+            prompt: Nos gustaría tener más tiempo.
+            answers: [Wir würden gern mehr Zeit haben.]
+
+          - id: would-11
+            type: translate
+            from: de
+            prompt: Würdest du lieber in der Stadt oder auf dem Land wohnen?
+            answers:
+                ['¿Preferirías vivir en la ciudad o en el campo?', '¿Te gustaría más vivir en la ciudad o en el campo?']
+
+          - id: would-12
+            type: speak
+            text: Ich würde gern besser Deutsch sprechen.
+            translation: Me gustaría hablar mejor alemán.
+
+    - id: if-only
+      title: Sería bonito
+      tip: >-
+          Sein y haben tienen formas propias, más habituales que würde sein y würde haben: ich wäre,
+          yo sería o estaría; ich hätte, yo tendría. Vienen de war y hatte con diéresis y, en wäre,
+          una e: Das wäre schön!, ¡sería bonito! Ich hätte gern mehr Zeit. Para pedir algo, ich
+          hätte gern es quisiera: Ich hätte gern einen Kaffee.
+      words: [wäre, wärst, wären, hättest, hätten, größere, glücklicher, öfter]
+      exercises:
+          - id: if-only-01
+            type: choose
+            prompt: Das wäre schön!
+            choices: [¡Sería bonito!, ¡Fue bonito!, ¡Es bonito!]
+            answer: ¡Sería bonito!
+
+          - id: if-only-02
+            type: gap
+            text: Wenn ich Zeit ___, würde ich mitkommen.
+            translation: Si tuviera tiempo, iría contigo.
+            choices: [hätte, hatte, habe]
+            answers: [hätte]
+            strict_accents: true
+
+          - id: if-only-03
+            type: gap
+            text: Ich ___ gern Lehrerin.
+            translation: Me gustaría ser profesora.
+            choices: [wäre, war, bin]
+            answers: [wäre]
+
+          - id: if-only-04
+            type: translate
+            from: es
+            prompt: ¡Sería genial!
+            answers: ['Das wäre [toll|super|schön|wunderbar]!']
+
+          - id: if-only-05
+            type: translate
+            from: de
+            prompt: Hättest du morgen Zeit?
+            answers:
+                [
+                    '¿Tendrías tiempo mañana?',
+                    '¿Mañana tendrías tiempo?',
+                    '¿Tienes tiempo mañana?',
+                    '¿Estarías libre mañana?',
+                ]
+
+          - id: if-only-06
+            type: build
+            from: es
+            prompt: Nos gustaría estar ahora en la playa.
+            answer: Wir wären jetzt gern am Meer.
+            answers: [Wir wären gern jetzt am Meer.]
+            distractors: [waren, sind]
+
+          - id: if-only-07
+            type: listen
+            mode: pick
+            text: Wärst du gern wieder ein Kind?
+            translation: ¿Te gustaría volver a ser niño?
+            choices: ['Wärst du gern wieder ein Kind?', 'Warst du gern ein Kind?', 'Bist du gern wieder ein Kind?']
+
+          - id: if-only-08
+            type: gap
+            text: Wir ___ gern einen Hund.
+            translation: Nos gustaría tener un perro.
+            answers: [hätten]
+
+          - id: if-only-09
+            type: choose
+            from: es
+            prompt: Sería mejor.
+            choices: [Es wäre besser., Es war besser., Es würde besser.]
+            answer: Es wäre besser.
+
+          - id: if-only-10
+            type: translate
+            from: es
+            prompt: Quisiera un piso más grande.
+            strict_accents: true
+            answers:
+                [
+                    Ich hätte gern eine größere Wohnung.,
+                    Ich möchte eine größere Wohnung.,
+                    Ich würde gern eine größere Wohnung haben.,
+                ]
+
+          - id: if-only-11
+            type: translate
+            from: de
+            prompt: Ich wäre gern öfter zu Hause.
+            answers:
+                - Me gustaría estar [más a menudo|más|más veces|con más frecuencia] en casa.
+                - Me gustaría estar en casa [más a menudo|más|más veces|con más frecuencia].
+                - Ojalá [estuviera|pudiera estar] más [a menudo |]en casa.
+
+          - id: if-only-12
+            type: speak
+            text: Das wäre wirklich schön.
+            translation: Sería realmente bonito.
+
+    - id: could-you
+      title: ¿Podría…?
+      tip: >-
+          Igual que en español, el condicional hace que una petición sea cortés: Könnten Sie mir
+          helfen?, ¿podría ayudarme? Würden Sie bitte die Tür zumachen?, ¿le importaría cerrar la
+          puerta? Dürfte ich Sie etwas fragen? Como wäre y hätte, los modales toman el pretérito con
+          diéresis: konnte pasa a könnte, musste a müsste, durfte a dürfte. Sin diéresis, konntest
+          es pudiste, no podrías.
+      words:
+          [könnte, könntest, könnten, dürfte, müssten, aufmachen, zumachen, leiser, leise, langsamer, langsam, Gefallen]
+      exercises:
+          - id: could-you-01
+            type: choose
+            prompt: Könnten Sie mir bitte helfen?
+            choices: ['¿Podría ayudarme, por favor?', '¿Puedo ayudarle?', '¿Me ayudó?']
+            answer: ¿Podría ayudarme, por favor?
+
+          - id: could-you-02
+            type: gap
+            text: ___ du bitte das Fenster aufmachen?
+            translation: ¿Podrías abrir la ventana, por favor?
+            choices: [Könntest, Konntest]
+            answers: [Könntest]
+            strict_accents: true
+
+          - id: could-you-03
+            type: match
+            pairs:
+                - [könnte, podría]
+                - [dürfte, tendría permiso]
+                - [aufmachen, abrir]
+                - [zumachen, cerrar]
+                - [leiser, más bajo]
+
+          - id: could-you-04
+            type: translate
+            from: es
+            prompt: ¿Podría hablar más despacio, por favor?
+            answers:
+                [
+                    'Könnten Sie bitte langsamer sprechen?',
+                    'Könnten Sie langsamer sprechen, bitte?',
+                    'Würden Sie bitte langsamer sprechen?',
+                ]
+
+          - id: could-you-05
+            type: translate
+            from: de
+            prompt: Dürfte ich Sie etwas fragen?
+            answers:
+                [
+                    '¿Podría [hacerle una pregunta|preguntarle algo]?',
+                    '¿Me permite [hacerle una pregunta|preguntarle algo]?',
+                    '¿Puedo [hacerle una pregunta|preguntarle algo]?',
+                ]
+
+          - id: could-you-06
+            type: build
+            from: es
+            prompt: ¿Podrías hacerme un favor?
+            answer: Könntest du mir einen Gefallen tun?
+            distractors: [konntest, mich]
+
+          - id: could-you-07
+            type: listen
+            mode: type
+            text: Könnten Sie die Musik bitte leiser machen?
+            translation: ¿Podría bajar la música, por favor?
+
+          - id: could-you-08
+            type: gap
+            text: Wir ___ uns morgen treffen, wenn du Zeit hast.
+            translation: Podríamos quedar mañana, si tienes tiempo.
+            answers: [könnten]
+
+          - id: could-you-09
+            type: choose
+            from: es
+            prompt: ¿Le importaría cerrar la puerta, por favor?
+            choices:
+                [
+                    'Würden Sie bitte die Tür zumachen?',
+                    'Würden Sie bitte die Tür aufmachen?',
+                    'Würdest Sie bitte die Tür zumachen?',
+                ]
+            answer: Würden Sie bitte die Tür zumachen?
+
+          - id: could-you-10
+            type: translate
+            from: es
+            prompt: Quisiera un café, por favor.
+            strict_accents: true
+            answers: ['Ich [hätte gern|möchte] einen Kaffee, bitte.', 'Ich [hätte gern|möchte] bitte einen Kaffee.']
+
+          - id: could-you-11
+            type: translate
+            from: de
+            prompt: Es wäre nett, wenn du mich anrufen könntest.
+            answers:
+                - Sería [un detalle|muy amable|genial|estupendo] que me [llamaras|llamases].
+                - Estaría bien que me [llamaras|llamases].
+                - Sería [un detalle|muy amable|genial|estupendo] si me [llamaras|llamases|pudieras llamar].
+                - Te agradecería que me [llamaras|llamases].
+
+          - id: could-you-12
+            type: speak
+            text: Könnten Sie mir bitte sagen, wie spät es ist?
+            translation: ¿Podría decirme qué hora es, por favor?
+
+    - id: if-i
+      title: Si fuera rico
+      tip: >-
+          En español, lo irreal lleva subjuntivo tras si y condicional en la otra parte: si fuera
+          rico, no trabajaría. En alemán las dos partes llevan Konjunktiv II, de modo que wäre vale
+          por fuera y por sería: Wenn ich reich wäre, würde ich nicht arbeiten. Wenn ich Zeit hätte,
+          würde ich kommen. Compara con lo real: Wenn ich Zeit habe, komme ich. Y ojalá se dice con
+          wenn … nur: Wenn ich nur mehr Zeit hätte!, ¡ojalá tuviera más tiempo!
+      words: [reich, Million, Lotto, Insel, gründen, spenden]
+      exercises:
+          - id: if-i-01
+            type: choose
+            prompt: Wenn ich reich wäre, würde ich nicht mehr arbeiten.
+            choices:
+                [
+                    'Si fuera rico, ya no trabajaría.',
+                    'Cuando sea rico, ya no trabajaré.',
+                    'Si fuera rico, trabajaría más.',
+                ]
+            answer: Si fuera rico, ya no trabajaría.
+
+          - id: if-i-02
+            type: gap
+            text: Wenn ich Zeit hätte, ___ ich dich besuchen.
+            translation: Si tuviera tiempo, te visitaría.
+            choices: [würde, werde, habe]
+            answers: [würde]
+
+          - id: if-i-03
+            type: gap
+            text: Wenn es nicht so kalt ___, würden wir schwimmen gehen.
+            translation: Si no hiciera tanto frío, iríamos a nadar.
+            choices: [wäre, war, ist]
+            answers: [wäre]
+
+          - id: if-i-04
+            type: translate
+            from: es
+            prompt: Si me tocara la lotería, me compraría una casa.
+            answers:
+                - Wenn ich im Lotto gewinnen würde, würde ich [mir |]ein Haus kaufen.
+
+          - id: if-i-05
+            type: translate
+            from: de
+            prompt: Was würdest du machen, wenn du eine Million Euro hättest?
+            answers:
+                [
+                    '¿Qué harías si [tuvieras|tuvieses] un millón de euros?',
+                    'Si [tuvieras|tuvieses] un millón de euros, ¿qué harías?',
+                ]
+
+          - id: if-i-06
+            type: build
+            from: es
+            prompt: Si lloviera, nos quedaríamos en casa.
+            answer: Wenn es regnen würde, würden wir zu Hause bleiben.
+            distractors: [werden, wäre]
+
+          - id: if-i-07
+            type: listen
+            mode: type
+            text: Wenn ich mehr Geld hätte, würde ich eine Weltreise machen.
+            translation: Si tuviera más dinero, daría la vuelta al mundo.
+
+          - id: if-i-08
+            type: match
+            pairs:
+                - [reich, rico]
+                - [Million, el millón]
+                - [Lotto, la lotería]
+                - [Insel, la isla]
+                - [gründen, fundar]
+
+          - id: if-i-09
+            type: gap
+            text: Wenn ich ein Auto ___, würde ich ans Meer fahren.
+            translation: Si tuviera coche, iría al mar.
+            answers: [hätte]
+            strict_accents: true
+
+          - id: if-i-10
+            type: choose
+            from: es
+            prompt: Si tuviera tiempo, vendría.
+            choices:
+                [
+                    'Wenn ich Zeit hätte, würde ich kommen.',
+                    'Wenn ich Zeit habe, würde ich kommen.',
+                    'Wenn ich Zeit hätte, ich würde kommen.',
+                ]
+            answer: Wenn ich Zeit hätte, würde ich kommen.
+
+          - id: if-i-11
+            type: translate
+            from: es
+            prompt: Si fuera rico, viviría en una isla.
+            answers:
+                - Wenn ich reich wäre, würde ich auf einer Insel [wohnen|leben].
+
+          - id: if-i-12
+            type: speak
+            text: Wenn ich nur mehr Zeit hätte!
+            translation: ¡Ojalá tuviera más tiempo!
+
+    - id: in-your-place
+      title: Yo en tu lugar…
+      tip: >-
+          Para dar un consejo se dice du solltest, deberías, o an deiner Stelle würde ich …, yo en
+          tu lugar o yo que tú …. Es wäre besser, wenn … es sería mejor que …, pero sin subjuntivo:
+          Es wäre besser, wenn du zu Hause bleiben würdest, sería mejor que te quedaras en casa. Wie
+          wäre es mit …? propone algo: Wie wäre es mit einem Kaffee?, ¿qué tal un café?
+      words:
+          [
+              an deiner Stelle,
+              sollten,
+              Rat,
+              Vorschlag,
+              Problem,
+              unbedingt,
+              ehrlich gesagt,
+              Rentner,
+              Enkel,
+              Enkeln,
+              Teil,
+              ändern,
+              ziemlich,
+          ]
+      exercises:
+          - id: in-your-place-01
+            type: choose
+            prompt: An deiner Stelle würde ich zum Arzt gehen.
+            choices: [Yo en tu lugar iría al médico., Me gustaría ir al médico., Fui al médico por ti.]
+            answer: Yo en tu lugar iría al médico.
+
+          - id: in-your-place-02
+            type: gap
+            text: Du ___ mehr schlafen.
+            translation: Deberías dormir más.
+            choices: [solltest, sollte, sollten]
+            answers: [solltest]
+
+          - id: in-your-place-03
+            type: gap
+            text: Wie wäre es ___ einem Kaffee?
+            translation: ¿Qué tal un café?
+            choices: [mit, für, von]
+            answers: [mit]
+
+          - id: in-your-place-04
+            type: match
+            pairs:
+                - [Rat, el consejo]
+                - [Vorschlag, la propuesta]
+                - [Problem, el problema]
+                - [unbedingt, sin falta]
+                - [an deiner Stelle, yo en tu lugar]
+
+          - id: in-your-place-05
+            type: translate
+            from: es
+            prompt: Deberías beber más agua.
+            answers: [Du solltest mehr Wasser trinken.]
+
+          - id: in-your-place-06
+            type: translate
+            from: de
+            prompt: Sie sollten unbedingt das Museum besuchen.
+            answers:
+                - '[Usted |][debería|tiene que] [visitar sin falta el museo|visitar el museo sin falta|ir sin falta al museo|ir al museo sin falta].'
+                - '[Ustedes |][deberían|tienen que] [visitar sin falta el museo|visitar el museo sin falta|ir sin falta al museo|ir al museo sin falta].'
+                - No [deje|dejen] de visitar el museo.
+
+          - id: in-your-place-07
+            type: build
+            from: es
+            prompt: Sería mejor que te quedaras en casa.
+            answer: Es wäre besser, wenn du zu Hause bleiben würdest.
+            distractors: [war, wirst]
+
+          - id: in-your-place-08
+            type: listen
+            mode: pick
+            text: Was soll ich nur machen?
+            translation: ¿Y qué hago yo?
+            choices: ['Was soll ich nur machen?', 'Was soll ich nicht machen?', 'Was soll ich morgen machen?']
+
+          - id: in-your-place-09
+            type: gap
+            text: Ich habe ein Problem. Kannst du mir einen ___ geben?
+            translation: Tengo un problema. ¿Me puedes dar un consejo?
+            answers: [Rat]
+
+          - id: in-your-place-10
+            type: choose
+            from: es
+            prompt: Deberíamos irnos ya.
+            choices: [Wir sollten jetzt gehen., Wir sollte jetzt gehen., Wir sollten jetzt gegangen.]
+            answer: Wir sollten jetzt gehen.
+
+          - id: in-your-place-11
+            type: translate
+            from: es
+            prompt: ¿Qué tal el sábado?
+            answers: ['Wie wäre es mit Samstag?', 'Wie wäre es am Samstag?']
+
+          - id: in-your-place-12
+            type: translate
+            from: de
+            prompt: An deiner Stelle würde ich das nicht machen.
+            answers:
+                - '[Yo en tu lugar|En tu lugar|Yo que tú|Si yo fuera tú|Si fuera tú] no [lo haría|haría eso].'
+                - Yo no [lo haría|haría eso] en tu lugar.
+
+          - id: in-your-place-13
+            type: speak
+            text: Du solltest mal Urlaub machen.
+            translation: Deberías tomarte unas vacaciones.
+
+reading:
+    title: Was wäre, wenn …?
+    text: |
+        Was würden Sie mit einer Million Euro machen? Wir haben fünf Leute in Hamburg gefragt.
+        Max, Student: Wenn ich eine Million hätte, würde ich zuerst eine Weltreise machen. Ich würde gern nach Amerika, nach Kanada und nach Spanien fliegen. Danach würde ich mein Studium abschließen und eine Firma gründen.
+        Frau Weber, Lehrerin: Ich würde weiter als Lehrerin arbeiten, denn meine Arbeit macht mir Spaß. Aber ich würde ein Haus am Meer kaufen, und meine Kinder müssten keine Miete mehr zahlen.
+        Herr Fischer, Rentner: Ehrlich gesagt wäre ich nicht glücklicher. Geld ist nicht alles. Ich hätte gern mehr Zeit mit meinen Enkeln, aber die wohnen leider in Zürich. Vielleicht würde ich einen großen Teil spenden.
+        Sophie, Ärztin: Wenn ich so viel Geld hätte, würde ich weniger arbeiten. Ich wäre gern öfter mit meiner Familie zusammen. Und ich würde endlich Klavier lernen!
+        Lukas, Koch: Ich hätte gern ein kleines Restaurant am Meer. Ich würde jeden Tag kochen, und meine Freunde müssten nie etwas zahlen. Ein neues Auto würde ich nicht kaufen, denn ich fahre lieber Fahrrad.
+        Interessant ist: Viele würden weniger arbeiten oder mehr reisen. Aber niemand würde sein Leben ganz ändern. Vielleicht sind die Leute in Hamburg schon ziemlich glücklich.
+        Und Sie? Was würden Sie machen? Schreiben Sie uns!
+
+test:
+    - id: wishes-test-01
+      type: gap
+      text: Ich ___ gern nach Kanada fliegen.
+      translation: Me gustaría volar a Canadá.
+      choices: [würde, würden, werde]
+      answers: [würde]
+
+    - id: wishes-test-02
+      type: choose
+      prompt: Könnten Sie das Fenster zumachen?
+      choices: ['¿Podría cerrar la ventana?', '¿Podría abrir la ventana?', '¿Puedo cerrar la ventana?']
+      answer: ¿Podría cerrar la ventana?
+
+    - id: wishes-test-03
+      type: translate
+      from: es
+      prompt: Si tuviera tiempo, te visitaría.
+      answers: ['Wenn ich Zeit hätte, würde ich dich besuchen.']
+
+    - id: wishes-test-04
+      type: gap
+      text: Das ___ toll!
+      translation: ¡Sería genial!
+      choices: [wäre, war, würde]
+      answers: [wäre]
+
+    - id: wishes-test-05
+      type: translate
+      from: de
+      prompt: Du solltest weniger arbeiten.
+      answers: ['[Deberías|Tendrías que] trabajar menos.']
+
+    - id: wishes-test-06
+      type: build
+      from: es
+      prompt: Yo en tu lugar tomaría el tren.
+      answer: An deiner Stelle würde ich den Zug nehmen.
+      distractors: [werde, nimm]
+
+    - id: wishes-test-07
+      type: listen
+      mode: type
+      text: Wenn ich reich wäre, würde ich ein Haus am Meer kaufen.
+      translation: Si fuera rico, me compraría una casa junto al mar.
+
+    - id: wishes-test-08
+      type: choose
+      from: es
+      prompt: ¿Podrías ayudarme?
+      choices: ['Könntest du mir helfen?', 'Konntest du mir helfen?', 'Könntest du mich helfen?']
+      answer: Könntest du mir helfen?
+
+    - id: wishes-test-09
+      type: translate
+      from: es
+      prompt: Tendríamos más tiempo.
+      strict_accents: true
+      answers: [Wir hätten mehr Zeit., Wir würden mehr Zeit haben.]
+
+    - id: wishes-test-10
+      type: gap
+      text: Wie wäre es ___ Sonntag?
+      translation: ¿Qué tal el domingo?
+      choices: [mit, für, an]
+      answers: [mit]
