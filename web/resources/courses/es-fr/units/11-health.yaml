@@ -1,0 +1,645 @@
+id: health
+title: La santé
+description: Nommer les parties du corps, dire où l’on a mal et comment on se sent, et donner des conseils simples.
+cefr: A2
+
+words:
+    # Lesson body
+    - { text: cuerpo, gloss: corps }
+    - { text: cabeza, gloss: tête }
+    - { text: brazo, gloss: bras }
+    - { text: brazos, gloss: bras (pluriel), lemma: brazo }
+    - { text: pierna, gloss: jambe }
+    - { text: piernas, gloss: jambes, lemma: pierna }
+    - { text: mano, gloss: 'main (féminin : la mano)' }
+    - { text: manos, gloss: mains, lemma: mano }
+    - { text: ojo, gloss: œil }
+    - { text: ojos, gloss: yeux, lemma: ojo }
+    - { text: boca, gloss: bouche }
+    - { text: nariz, gloss: 'nez (féminin, la nariz)' }
+    - { text: espalda, gloss: dos }
+    - { text: estómago, gloss: estomac ; ventre }
+    - { text: pelo, gloss: cheveux ; poils }
+    - { text: largo, gloss: long }
+    - { text: corto, gloss: court }
+
+    # Lesson hurt
+    - { text: doler, gloss: faire mal }
+    - { text: duele, gloss: 'fait mal (me duele, j’ai mal)', lemma: doler }
+    - { text: duelen, gloss: font mal (avec un pluriel), lemma: doler }
+    - { text: me duele, gloss: j’ai mal à }
+    - { text: qué te pasa, gloss: 'qu’est-ce qui ne va pas ? ; qu’est-ce que tu as ?' }
+    - { text: pasar, gloss: se passer ; passer }
+    - { text: pasa, gloss: se passe ; arrive (qué te pasa), lemma: pasar }
+    - { text: dolor, gloss: 'douleur (masculin, el dolor)' }
+    - { text: garganta, gloss: gorge }
+    - { text: pies, gloss: pieds, lemma: pie }
+
+    # Lesson ill
+    - { text: enfermo, gloss: malade }
+    - { text: enferma, gloss: malade (une femme), lemma: enfermo }
+    - { text: fiebre, gloss: fièvre }
+    - { text: tos, gloss: toux }
+    - { text: gripe, gloss: grippe }
+    - { text: resfriado, gloss: rhume }
+    - { text: medicina, gloss: médicament ; médecine }
+    - { text: pastilla, gloss: comprimé ; cachet }
+    - { text: pastillas, gloss: comprimés ; cachets, lemma: pastilla }
+    - { text: mejor, gloss: mieux ; meilleur }
+    - { text: peor, gloss: pire ; plus mal }
+
+    # Lesson hungry
+    - { text: hambre, gloss: 'faim (tengo hambre, j’ai faim)' }
+    - { text: sed, gloss: 'soif (tengo sed, j’ai soif)' }
+    - { text: sueño, gloss: 'sommeil ; rêve (tengo sueño, j’ai sommeil)' }
+    - { text: miedo, gloss: 'peur (tengo miedo, j’ai peur)' }
+    - { text: prisa, gloss: 'hâte (tengo prisa, je suis pressé)' }
+
+    # Lesson advice
+    - { text: deber, gloss: devoir }
+    - { text: debo, gloss: je dois ; je devrais, lemma: deber }
+    - { text: debes, gloss: tu dois ; tu devrais, lemma: deber }
+    - { text: debe, gloss: il doit ; vous devez (usted), lemma: deber }
+    - { text: debemos, gloss: nous devons ; nous devrions, lemma: deber }
+    - { text: descansar, gloss: se reposer }
+    - { text: salud, gloss: santé }
+    - { text: fumar, gloss: fumer }
+    - { text: ejercicio, gloss: exercice }
+    - { text: hacer ejercicio, gloss: faire de l’exercice ; faire du sport }
+    - { text: bueno, gloss: bon ; bien }
+    - { text: malo, gloss: mauvais }
+    - { text: cuídate, gloss: prends soin de toi }
+    - { text: cuídese, gloss: prenez soin de vous }
+    - { text: que te mejores, gloss: bon rétablissement (à un ami) }
+    - { text: mejores, gloss: tu te remettes (dans que te mejores), lemma: mejorar }
+    - { text: mejorar, gloss: aller mieux ; améliorer }
+
+lessons:
+    - id: body
+      title: Le corps
+      tip: >-
+          Comme en français, on décrit le corps avec l’article et non le possessif : tengo los ojos verdes,
+          « j’ai les yeux verts » ; tiene el pelo largo, « elle a les cheveux longs ». Mais el pelo est au
+          singulier, là où le français dit « les cheveux ». Mano est féminin malgré son -o : la mano. Et la
+          nariz est féminin, quand le nez est masculin.
+      words:
+          [
+              cuerpo,
+              cabeza,
+              brazo,
+              brazos,
+              pierna,
+              piernas,
+              mano,
+              manos,
+              ojo,
+              ojos,
+              boca,
+              nariz,
+              espalda,
+              estómago,
+              pelo,
+              largo,
+              corto,
+          ]
+      exercises:
+          - id: body-01
+            type: choose
+            prompt: la cabeza
+            choices: [la tête, la main, le dos]
+            answer: la tête
+
+          - id: body-02
+            type: match
+            pairs:
+                - [brazo, bras]
+                - [pierna, jambe]
+                - [mano, main]
+                - [ojo, œil]
+                - [boca, bouche]
+
+          - id: body-03
+            type: gap
+            text: Tengo ___ ojos verdes.
+            translation: J’ai les yeux verts.
+            choices: [los, mis]
+            answers: [los]
+
+          - id: body-04
+            type: gap
+            text: Mi hermana tiene el pelo ___.
+            translation: Ma sœur a les cheveux longs.
+            answers: [largo]
+            reject: [larga]
+
+          - id: body-05
+            type: translate
+            from: es
+            prompt: Mi hijo tiene los ojos azules.
+            answers: ['Mon fils a les yeux bleus.']
+
+          - id: body-06
+            type: build
+            from: fr
+            prompt: Elle a les cheveux courts.
+            answer: Ella tiene el pelo corto.
+            distractors: [largo, su]
+
+          - id: body-07
+            type: listen
+            mode: pick
+            text: La nariz y la boca.
+            translation: Le nez et la bouche.
+            choices: [La nariz y la boca., La mano y la boca., La nariz y los ojos.]
+
+          - id: body-08
+            type: match
+            pairs:
+                - [espalda, dos]
+                - [estómago, estomac]
+                - [nariz, nez]
+                - [pelo, cheveux]
+                - [cuerpo, corps]
+
+          - id: body-09
+            type: choose
+            from: fr
+            prompt: la main
+            choices: [la mano, el mano, las manos]
+            answer: la mano
+
+          - id: body-10
+            type: translate
+            from: fr
+            prompt: J’ai les cheveux noirs.
+            answers: ['[Yo |]tengo el pelo negro.']
+
+          - id: body-11
+            type: translate
+            from: es
+            prompt: Tienes las manos grandes.
+            answers: ['Tu as [les mains grandes|de grandes mains].', 'Tes mains sont grandes.']
+
+          - id: body-12
+            type: speak
+            text: Tengo el pelo corto y los ojos verdes.
+            translation: J’ai les cheveux courts et les yeux verts.
+
+    - id: hurt
+      title: J’ai mal à la tête
+      tip: >-
+          Doler se construit comme gustar : me duele la cabeza, « la tête me fait mal », c’est-à-dire « j’ai
+          mal à la tête ». Le verbe s’accorde avec ce qui fait mal : me duelen los pies, « j’ai mal aux
+          pieds ». Comme en français, on emploie l’article et non mi : me duele la espalda. Attention, el
+          dolor est masculin, contrairement à « la douleur ».
+      words: [doler, duele, duelen, me duele, qué te pasa, pasar, pasa, dolor, garganta, pies]
+      exercises:
+          - id: hurt-01
+            type: choose
+            prompt: Me duele la cabeza.
+            choices: [J’ai mal à la tête., J’ai mal à la main., J’ai mal au ventre.]
+            answer: J’ai mal à la tête.
+
+          - id: hurt-02
+            type: gap
+            text: Me ___ los pies.
+            translation: J’ai mal aux pieds.
+            choices: [duelen, duele]
+            answers: [duelen]
+
+          - id: hurt-03
+            type: translate
+            from: es
+            prompt: ¿Qué te pasa?
+            answers:
+                - '[Qu’est-ce qui ne va pas|Qu’est-ce que tu as|Qu’est-ce qui t’arrive|Qu’est-ce qui se passe|Qu’est-ce qu’il y a|Ça ne va pas] ?'
+
+          - id: hurt-04
+            type: match
+            pairs:
+                - [me duele, j’ai mal]
+                - [dolor, douleur]
+                - [garganta, gorge]
+                - [pasar, se passer]
+
+          - id: hurt-05
+            type: build
+            from: fr
+            prompt: J’ai très mal au dos.
+            answer: Me duele mucho la espalda.
+            distractors: [duelen, mi]
+
+          - id: hurt-06
+            type: listen
+            mode: type
+            text: ¿Te duele el estómago?
+            translation: Tu as mal à l’estomac ?
+
+          - id: hurt-07
+            type: translate
+            from: fr
+            prompt: J’ai mal à la gorge.
+            answers: [Me duele la garganta.]
+
+          - id: hurt-08
+            type: choose
+            from: fr
+            prompt: Elle a mal aux jambes.
+            choices: [Le duelen las piernas., Le duele las piernas., Me duelen las piernas.]
+            answer: Le duelen las piernas.
+
+          - id: hurt-09
+            type: gap
+            text: A mi padre le ___ la espalda.
+            translation: Mon père a mal au dos.
+            answers: [duele]
+
+          - id: hurt-10
+            type: translate
+            from: fr
+            prompt: Tu as mal à la tête ?
+            answers: ['¿Te duele la cabeza?', '¿[Tú |]tienes dolor de cabeza?']
+
+          - id: hurt-11
+            type: translate
+            from: es
+            prompt: Tengo dolor de estómago.
+            answers: ['J’ai mal [à l’estomac|au ventre].', 'J’ai une douleur à l’estomac.']
+
+          - id: hurt-12
+            type: speak
+            text: Me duele la cabeza y me duelen los ojos.
+            translation: J’ai mal à la tête et j’ai mal aux yeux.
+
+    - id: ill
+      title: Je suis malade
+      tip: >-
+          Estar enfermo, « être malade », se dit avec estar, puisqu’il s’agit de votre état du moment. Fiebre,
+          tos et gripe se disent avec tener, comme avec « avoir » : tengo fiebre, « j’ai de la fièvre », sans
+          partitif ; tengo gripe, « j’ai la grippe ». Deux faux amis célèbres : estar constipado veut dire
+          « être enrhumé », et estar embarazada, « être enceinte », pas embarrassée !
+      words: [enfermo, enferma, fiebre, tos, gripe, resfriado, medicina, pastilla, pastillas, mejor, peor]
+      exercises:
+          - id: ill-01
+            type: choose
+            prompt: Estoy enfermo.
+            choices: [Je suis malade., Je suis fatigué., Je vais bien.]
+            answer: Je suis malade.
+
+          - id: ill-02
+            type: match
+            pairs:
+                - [fiebre, fièvre]
+                - [tos, toux]
+                - [gripe, grippe]
+                - [resfriado, rhume]
+                - [pastilla, comprimé]
+
+          - id: ill-03
+            type: gap
+            text: Mi hija ___ fiebre.
+            translation: Ma fille a de la fièvre.
+            choices: [tiene, está, es]
+            answers: [tiene]
+
+          - id: ill-04
+            type: gap
+            text: Hoy ___ enferma.
+            translation: Aujourd’hui, je suis malade.
+            choices: [estoy, soy, tengo]
+            answers: [estoy]
+
+          - id: ill-05
+            type: translate
+            from: es
+            prompt: Tengo tos y un poco de fiebre.
+            answers: ['[Je tousse|J’ai de la toux] et j’ai un peu de fièvre.']
+
+          - id: ill-06
+            type: build
+            from: fr
+            prompt: Ma mère a la grippe.
+            answer: Mi madre tiene gripe.
+            distractors: [está, fiebre]
+
+          - id: ill-07
+            type: listen
+            mode: type
+            text: Hoy estoy mejor, gracias.
+            translation: Aujourd’hui, je vais mieux, merci.
+
+          - id: ill-08
+            type: translate
+            from: fr
+            prompt: Tu es malade ?
+            answers: ['¿[Tú |]estás [enfermo|enferma]?']
+
+          - id: ill-09
+            type: choose
+            from: fr
+            prompt: J’ai un rhume.
+            choices: [Tengo un resfriado., Estoy un resfriado., Soy resfriado.]
+            answer: Tengo un resfriado.
+
+          - id: ill-10
+            type: translate
+            from: fr
+            prompt: J’ai besoin d’un médicament.
+            answers: ['[Yo |]necesito [una |]medicina.']
+
+          - id: ill-11
+            type: translate
+            from: es
+            prompt: Mi abuelo está peor.
+            answers: ['Mon grand-père va [plus mal|moins bien].']
+
+          - id: ill-12
+            type: speak
+            text: Tengo fiebre y estoy muy cansada.
+            translation: J’ai de la fièvre et je suis très fatiguée.
+
+    - id: hungry
+      title: J’ai faim
+      tip: >-
+          Encore une bonne nouvelle : comme en français, on « a » faim, soif, sommeil, peur, froid et chaud :
+          tengo hambre, tengo sed, tengo sueño, tengo miedo, tengo frío. Seule différence : ce sont des noms,
+          donc « très » se dit mucho ou mucha selon le genre : tengo mucho sueño, tengo mucha hambre. Et « je
+          suis pressé » se dit tengo prisa.
+      words: [hambre, sed, sueño, miedo, prisa]
+      exercises:
+          - id: hungry-01
+            type: choose
+            prompt: Tengo hambre.
+            choices: [J’ai faim., J’ai soif., J’ai sommeil.]
+            answer: J’ai faim.
+
+          - id: hungry-02
+            type: match
+            pairs:
+                - [hambre, faim]
+                - [sed, soif]
+                - [sueño, sommeil]
+                - [miedo, peur]
+                - [prisa, hâte]
+
+          - id: hungry-03
+            type: gap
+            text: Tengo ___ sed.
+            translation: J’ai très soif.
+            choices: [mucha, muy, mucho]
+            answers: [mucha]
+
+          - id: hungry-04
+            type: gap
+            text: Tengo mucho ___.
+            translation: J’ai très sommeil.
+            choices: [sueño, hambre]
+            answers: [sueño]
+
+          - id: hungry-05
+            type: translate
+            from: es
+            prompt: ¿Tienes frío?
+            answers: ['[Tu as froid|As-tu froid|Est-ce que tu as froid] ?']
+
+          - id: hungry-06
+            type: build
+            from: fr
+            prompt: Nous avons très faim.
+            answer: Tenemos mucha hambre.
+            distractors: [mucho, somos]
+
+          - id: hungry-07
+            type: listen
+            mode: pick
+            text: Mi hijo tiene miedo.
+            translation: Mon fils a peur.
+            choices: [Mi hijo tiene miedo., Mi hijo tiene sueño., Mi hija tiene miedo.]
+
+          - id: hungry-08
+            type: translate
+            from: fr
+            prompt: Je suis pressé.
+            answers: ['[Yo |]tengo prisa.']
+
+          - id: hungry-09
+            type: translate
+            from: fr
+            prompt: Vous avez chaud ? (vouvoiement)
+            answers: ['¿Tiene [usted |]calor?', '¿Usted tiene calor?']
+
+          - id: hungry-10
+            type: choose
+            from: fr
+            prompt: Elle n’a pas faim.
+            choices: [No tiene hambre., No es hambre., No está hambre.]
+            answer: No tiene hambre.
+
+          - id: hungry-11
+            type: translate
+            from: es
+            prompt: Mis hijos tienen sueño.
+            answers: ['Mes [enfants|fils] ont sommeil.', 'Mes enfants sont fatigués.']
+
+          - id: hungry-12
+            type: speak
+            text: Tengo frío y tengo hambre.
+            translation: J’ai froid et j’ai faim.
+
+    - id: advice
+      title: Tu devrais te reposer
+      tip: >-
+          Deber suivi de l’infinitif donne un conseil, comme « tu devrais » : debes descansar, « tu devrais
+          te reposer ». Il est plus doux que tener que, « être obligé de ». Pour souhaiter un bon
+          rétablissement, on dit ¡Que te mejores! ou ¡Cuídate!, « prends soin de toi », et à quelqu’un qu’on
+          vouvoie, ¡Cuídese!
+      words:
+          [
+              deber,
+              debo,
+              debes,
+              debe,
+              debemos,
+              descansar,
+              salud,
+              fumar,
+              ejercicio,
+              hacer ejercicio,
+              bueno,
+              malo,
+              cuídate,
+              cuídese,
+              que te mejores,
+              mejores,
+              mejorar,
+          ]
+      exercises:
+          - id: advice-01
+            type: choose
+            prompt: Debes descansar.
+            choices: [Tu devrais te reposer., Tu dois travailler., Tu peux te reposer.]
+            answer: Tu devrais te reposer.
+
+          - id: advice-02
+            type: match
+            pairs:
+                - [descansar, se reposer]
+                - [salud, santé]
+                - [fumar, fumer]
+                - [cuídate, prends soin de toi]
+                - [ejercicio, exercice]
+
+          - id: advice-03
+            type: gap
+            text: Usted ___ beber más agua.
+            translation: Vous devriez boire plus d’eau.
+            choices: [debe, debes, debo]
+            answers: [debe]
+
+          - id: advice-04
+            type: translate
+            from: es
+            prompt: No debes fumar.
+            answers: ['Tu ne [dois|devrais] pas fumer.']
+
+          - id: advice-05
+            type: build
+            from: fr
+            prompt: Je devrais faire plus d’exercice.
+            answer: Debo hacer más ejercicio.
+            distractors: [debe, menos]
+
+          - id: advice-06
+            type: listen
+            mode: type
+            text: ¡Que te mejores!
+            translation: Bon rétablissement !
+
+          - id: advice-07
+            type: translate
+            from: fr
+            prompt: Tu devrais dormir plus.
+            answers: ['[Tú |]debes dormir más.']
+
+          - id: advice-08
+            type: choose
+            from: fr
+            prompt: Prenez soin de vous !
+            choices: ['¡Cuídese!', '¡Cuídate!', '¡Que te mejores!']
+            answer: ¡Cuídese!
+
+          - id: advice-09
+            type: gap
+            text: Fumar es malo para la ___.
+            translation: Fumer est mauvais pour la santé.
+            answers: [salud]
+
+          - id: advice-10
+            type: translate
+            from: fr
+            prompt: Nous devrions nous reposer.
+            answers: ['[Nosotros |Nosotras |]debemos descansar.']
+
+          - id: advice-11
+            type: translate
+            from: es
+            prompt: Debe tomar estas pastillas.
+            answers:
+                [
+                    '[Vous devez|Il doit|Elle doit|Vous devriez|Il devrait|Elle devrait] prendre ces [comprimés|cachets|pilules].',
+                ]
+
+          - id: advice-12
+            type: translate
+            from: fr
+            prompt: Faire de l’exercice est bon pour la santé.
+            answers: ['[Hacer |El |]ejercicio es bueno para la salud.']
+
+          - id: advice-13
+            type: speak
+            text: Tienes que descansar. ¡Cuídate!
+            translation: Tu dois te reposer. Prends soin de toi !
+
+reading:
+    title: ¿Qué le pasa?
+    text: |
+        Médica: Buenos días. ¿Qué le pasa?
+        Pablo: Buenos días. Me duele mucho la cabeza y tengo tos.
+        Médica: ¿Tiene fiebre?
+        Pablo: Sí, tengo treinta y ocho grados. Y me duele la garganta.
+        Médica: ¿Le duelen los brazos y las piernas?
+        Pablo: Sí, un poco. Estoy muy cansado y no tengo hambre.
+        Médica: Tiene gripe. Debe descansar y beber mucha agua.
+        Pablo: ¿Puedo ir a trabajar?
+        Médica: No, esta semana no debe trabajar. Tiene que dormir mucho. Y tome estas pastillas dos veces al día.
+        Pablo: ¿Las compro en la farmacia?
+        Médica: Sí, la farmacia está al lado.
+        Pablo: Muchas gracias.
+        Médica: De nada. ¡Cuídese!
+
+test:
+    - id: health-test-01
+      type: choose
+      prompt: Me duelen las piernas.
+      choices: [J’ai mal aux jambes., J’ai mal à la jambe., J’ai mal aux bras.]
+      answer: J’ai mal aux jambes.
+
+    - id: health-test-02
+      type: gap
+      text: ¿Qué te ___?
+      translation: Qu’est-ce qui ne va pas ?
+      choices: [pasa, duele, tiene]
+      answers: [pasa]
+
+    - id: health-test-03
+      type: translate
+      from: fr
+      prompt: J’ai soif.
+      answers: ['[Yo |]tengo sed.']
+
+    - id: health-test-04
+      type: translate
+      from: es
+      prompt: Mi hermano está enfermo y tiene fiebre.
+      answers: ['Mon frère est malade et [il |]a de la fièvre.']
+
+    - id: health-test-05
+      type: build
+      from: fr
+      prompt: Tu devrais boire plus d’eau.
+      answer: Debes beber más agua.
+      distractors: [debe, menos]
+
+    - id: health-test-06
+      type: listen
+      mode: type
+      text: Me duele mucho la espalda.
+      translation: J’ai très mal au dos.
+
+    - id: health-test-07
+      type: choose
+      from: fr
+      prompt: J’ai très faim.
+      choices: [Tengo mucha hambre., Tengo muy hambre., Estoy mucha hambre.]
+      answer: Tengo mucha hambre.
+
+    - id: health-test-08
+      type: gap
+      text: Tiene los ojos azules y el pelo ___.
+      translation: Il a les yeux bleus et les cheveux courts.
+      choices: [corto, largo]
+      answers: [corto]
+
+    - id: health-test-09
+      type: translate
+      from: fr
+      prompt: J’ai mal à la tête.
+      answers: [Me duele la cabeza.]
+
+    - id: health-test-10
+      type: translate
+      from: es
+      prompt: Hoy estoy mejor, pero tengo sueño.
+      answers:
+          - 'Aujourd’hui, je vais mieux, mais [j’ai sommeil|je suis fatigué|je suis fatiguée].'
+          - 'Je vais mieux aujourd’hui, mais [j’ai sommeil|je suis fatigué|je suis fatiguée].'
