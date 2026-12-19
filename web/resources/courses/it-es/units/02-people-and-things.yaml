@@ -1,0 +1,558 @@
+id: people-and-things
+title: Personas y cosas
+description: Decir «un» y «el» con palabras masculinas y femeninas, formar el plural, describir cosas y decir quiénes somos.
+cefr: A1
+
+words:
+    # Lesson a-and-an
+    - { text: un, gloss: 'un (masculino: un libro, un amico)' }
+    - { text: "un'", gloss: "una (delante de vocal: un'amica)" }
+    - { text: uno, gloss: 'un (masculino, delante de s + consonante o z: uno zaino); uno' }
+    - { text: una, gloss: una }
+    - { text: libro, gloss: libro }
+    - { text: penna, gloss: bolígrafo; boli; pluma (de escribir) }
+    - { text: zaino, gloss: mochila (masculino en italiano) }
+    - { text: ragazzo, gloss: chico; muchacho; novio }
+    - { text: ragazza, gloss: chica; muchacha; novia }
+    - { text: amico, gloss: amigo }
+    - { text: amica, gloss: amiga }
+    - { text: studente, gloss: estudiante (hombre) }
+    - { text: studentessa, gloss: estudiante (mujer) }
+    - { text: ecco, gloss: aquí está; aquí tienes; mira (al señalar) }
+    - { text: cos'è, gloss: '¿qué es?; ¿qué es esto?' }
+
+    # Lesson the
+    - { text: il, gloss: el }
+    - { text: lo, gloss: 'el (delante de s + consonante o z); lo (pronombre)' }
+    - { text: la, gloss: la (artículo y pronombre) }
+    - { text: l', gloss: el; la (delante de vocal) }
+    - { text: casa, gloss: casa; hogar }
+    - { text: gatto, gloss: gato }
+    - { text: cane, gloss: perro }
+    - { text: acqua, gloss: agua }
+    - { text: telefono, gloss: teléfono }
+    - { text: ufficio, gloss: oficina }
+    - { text: scuola, gloss: escuela; colegio }
+    - { text: dov'è, gloss: '¿dónde está?' }
+
+    # Lesson plurals
+    - { text: i, gloss: los }
+    - { text: gli, gloss: "los (donde el singular lleva lo o l'); le (a él)" }
+    - { text: le, gloss: las; las (pronombre); le (a ella; a usted) }
+    - { text: libri, gloss: libros, lemma: libro }
+    - { text: penne, gloss: bolígrafos; penne (pasta), lemma: penna }
+    - { text: ragazzi, gloss: chicos; jóvenes, lemma: ragazzo }
+    - { text: ragazze, gloss: chicas, lemma: ragazza }
+    - { text: amici, gloss: amigos, lemma: amico }
+    - { text: amiche, gloss: amigas, lemma: amica }
+    - { text: studenti, gloss: estudiantes, lemma: studente }
+    - { text: gatti, gloss: gatos, lemma: gatto }
+    - { text: cani, gloss: perros, lemma: cane }
+    - { text: case, gloss: casas, lemma: casa }
+    - { text: zaini, gloss: mochilas, lemma: zaino }
+    - { text: qui, gloss: aquí; acá }
+
+    # Lesson describing
+    - { text: piccolo, gloss: pequeño; chico }
+    - { text: piccola, gloss: pequeña, lemma: piccolo }
+    - { text: piccoli, gloss: pequeños, lemma: piccolo }
+    - { text: grande, gloss: grande }
+    - { text: grandi, gloss: grandes, lemma: grande }
+    - { text: nuovo, gloss: nuevo }
+    - { text: nuova, gloss: nueva, lemma: nuovo }
+    - { text: nuovi, gloss: nuevos, lemma: nuovo }
+    - { text: nuove, gloss: nuevas, lemma: nuovo }
+    - { text: simpatico, gloss: simpático; majo }
+    - { text: simpatica, gloss: simpática, lemma: simpatico }
+    - { text: simpatici, gloss: simpáticos, lemma: simpatico }
+    - { text: simpatiche, gloss: simpáticas, lemma: simpatico }
+    - { text: ma, gloss: pero }
+
+    # Lesson we
+    - { text: noi, gloss: nosotros; nosotras }
+    - { text: voi, gloss: vosotros; vosotras; ustedes (de confianza) }
+    - { text: loro, gloss: ellos; ellas; su (de ellos) }
+    - { text: siamo, gloss: somos, lemma: essere }
+    - { text: siete, gloss: sois; ustedes son, lemma: essere }
+    - { text: italiani, gloss: italianos, lemma: italiano }
+    - { text: italiane, gloss: italianas, lemma: italiano }
+    - { text: inglesi, gloss: ingleses; inglesas, lemma: inglese }
+    - { text: americani, gloss: estadounidenses; americanos, lemma: americano }
+    - { text: americane, gloss: estadounidenses; americanas, lemma: americano }
+    - { text: tutti, gloss: todos, lemma: tutto }
+
+lessons:
+    - id: a-and-an
+      title: Un libro, una amiga
+      tip: >-
+          Como en español, todo sustantivo es masculino o femenino, y casi
+          siempre igual que en español. Pero no siempre: zaino, «mochila», es
+          masculino, y penna, «bolígrafo», femenino. Lo nuevo es uno, el «un»
+          que se usa delante de s + consonante y de z: uno zaino, uno studente.
+          Delante de vocal, una pasa a un', con apóstrofo, mientras que el
+          masculino un nunca lo lleva: un'amica, un amico.
+      words:
+          [un, "un'", uno, una, libro, penna, zaino, ragazzo, ragazza, amico, amica, studente, studentessa, ecco, cos'è]
+      exercises:
+          - {
+                id: a-and-an-01,
+                type: choose,
+                prompt: un libro,
+                choices: [un libro, un bolígrafo, una mochila],
+                answer: un libro,
+            }
+          - {
+                id: a-and-an-02,
+                type: match,
+                pairs: [[libro, libro], [penna, bolígrafo], [zaino, mochila], [ragazza, chica]],
+            }
+          - {
+                id: a-and-an-03,
+                type: gap,
+                text: È ___ zaino.,
+                translation: Es una mochila.,
+                choices: [uno, un, una],
+                answers: [uno],
+            }
+          - id: a-and-an-04
+            type: choose
+            from: es
+            prompt: una amiga
+            choices: ["un'amica", una amica, un amico]
+            answer: "un'amica"
+          - {
+                id: a-and-an-05,
+                type: translate,
+                from: it,
+                prompt: Marco è un amico.,
+                answers: ['Marco es [un amigo|amigo|un amigo mío|amigo mío].'],
+            }
+          - id: a-and-an-06
+            type: build
+            from: es
+            prompt: Ella es estudiante.
+            answer: Lei è una studentessa.
+            distractors: [studente, uno]
+          - id: a-and-an-07
+            type: listen
+            mode: pick
+            text: Ecco un libro.
+            translation: Aquí tienes un libro.
+            choices: [Ecco un libro., Ecco una penna., Ecco uno zaino.]
+          - {
+                id: a-and-an-08,
+                type: translate,
+                from: es,
+                prompt: Luca es estudiante.,
+                answers: ['Luca è uno studente.'],
+            }
+          - id: a-and-an-09
+            type: gap
+            text: Sara è ___.
+            translation: Sara es una amiga.
+            answers: ["un'amica"]
+          - {
+                id: a-and-an-10,
+                type: translate,
+                from: it,
+                prompt: "Cos'è? È una penna.",
+                answers: ['¿Qué es[ esto| eso|]? Es [un bolígrafo|un boli|una pluma|una lapicera|una birome].'],
+            }
+          - { id: a-and-an-11, type: speak, text: "Cos'è? È uno zaino.", translation: '¿Qué es? Es una mochila.' }
+          - id: a-and-an-12
+            type: gap
+            text: Sara è ___amica.
+            translation: Sara es una amiga.
+            choices: ["un'", una, un]
+            answers: ["un'"]
+
+    - id: the
+      title: La casa, el agua
+      tip: >-
+          El artículo determinado sigue el mismo patrón: il libro, lo zaino (lo
+          donde iría uno), la casa. Aquí lo es un artículo, «el», no el
+          pronombre neutro español. Delante de vocal, lo y la pasan a l':
+          l'amico, l'acqua. Dov'è…? es «¿dónde está…?»: para decir dónde está
+          algo, el italiano usa essere, no stare.
+      words: [il, lo, la, l', casa, gatto, cane, acqua, telefono, ufficio, scuola, dov'è]
+      exercises:
+          - { id: the-01, type: choose, prompt: la casa, choices: [la casa, el gato, el perro], answer: la casa }
+          - {
+                id: the-02,
+                type: match,
+                pairs: [[il gatto, el gato], [il cane, el perro], ["l'acqua", el agua], [la scuola, la escuela]],
+            }
+          - {
+                id: the-03,
+                type: gap,
+                text: "Dov'è ___ zaino?",
+                translation: '¿Dónde está la mochila?',
+                choices: [lo, il, la],
+                answers: [lo],
+            }
+          - { id: the-04, type: gap, text: Ecco ___., translation: Aquí está el agua., answers: ["l'acqua"] }
+          - id: the-05
+            type: choose
+            from: es
+            prompt: el amigo
+            choices: ["l'amico", il amico, lo amico]
+            answer: "l'amico"
+          - {
+                id: the-06,
+                type: translate,
+                from: it,
+                prompt: Il telefono è di Marco.,
+                answers: [El teléfono es de Marco.],
+            }
+          - {
+                id: the-07,
+                type: build,
+                from: es,
+                prompt: '¿Dónde está la escuela?',
+                answer: "Dov'è la scuola?",
+                distractors: [il, lo],
+            }
+          - id: the-08
+            type: listen
+            mode: type
+            text: "L'ufficio è a Milano."
+            translation: La oficina está en Milán.
+          - id: the-09
+            type: translate
+            from: es
+            prompt: ¿Dónde está el gato?
+            answers: ["Dov'è il gatto?", "Il gatto dov'è?"]
+          - id: the-10
+            type: translate
+            from: es
+            prompt: ¡Aquí está el perro!
+            answers: ['Ecco il cane!']
+          - { id: the-11, type: speak, text: Ecco la casa di Sara., translation: Aquí está la casa de Sara. }
+
+    - id: plurals
+      title: Dos, tres, muchos
+      tip: >-
+          El plural italiano no añade -s: cambia la terminación. -o pasa a -i
+          (libro, libri), -a pasa a -e (casa, case), -e pasa a -i (cane, cani).
+          Los artículos son i (de il), gli (de lo y del l' masculino) y le (de la
+          y del l' femenino): i libri, gli zaini, gli amici, le amiche. Ojo: le
+          es «las», no el le español. Amico hace amici, pero amica hace amiche,
+          con h para que la c siga sonando como k.
+      words: [i, gli, le, libri, penne, ragazzi, ragazze, amici, amiche, studenti, gatti, cani, case, zaini, qui]
+      exercises:
+          - {
+                id: plurals-01,
+                type: choose,
+                prompt: i libri,
+                choices: [los libros, el libro, los bolígrafos],
+                answer: los libros,
+            }
+          - {
+                id: plurals-02,
+                type: match,
+                pairs: [[i gatti, los gatos], [gli amici, los amigos], [le case, las casas], [i cani, los perros]],
+            }
+          - {
+                id: plurals-03,
+                type: gap,
+                text: ___ zaini sono qui.,
+                translation: Las mochilas están aquí.,
+                choices: [Gli, I, Le],
+                answers: [Gli],
+            }
+          - {
+                id: plurals-04,
+                type: translate,
+                from: it,
+                prompt: Le ragazze sono qui.,
+                answers: ['Las [chicas|muchachas] están [aquí|acá].'],
+            }
+          - {
+                id: plurals-05,
+                type: build,
+                from: es,
+                prompt: Aquí están los libros.,
+                answer: Ecco i libri.,
+                distractors: [gli, libro],
+            }
+          - id: plurals-06
+            type: gap
+            text: Ecco le ___.
+            translation: Aquí están las amigas.
+            answers: [amiche]
+          - id: plurals-07
+            type: listen
+            mode: pick
+            text: Gli studenti sono qui.
+            translation: Los estudiantes están aquí.
+            choices: [Gli studenti sono qui., Lo studente è qui., I ragazzi sono qui.]
+          - { id: plurals-08, type: translate, from: es, prompt: Los perros están aquí., answers: [I cani sono qui.] }
+          - {
+                id: plurals-09,
+                type: choose,
+                from: es,
+                prompt: las amigas,
+                choices: [le amiche, gli amici, i amici],
+                answer: le amiche,
+            }
+          - {
+                id: plurals-10,
+                type: translate,
+                from: it,
+                prompt: Ecco le penne e i libri.,
+                answers: ['Aquí están los [bolígrafos|bolis|lapiceras|plumas] y los libros.'],
+            }
+          - { id: plurals-11, type: speak, text: Ecco gli amici di Luca., translation: Aquí están los amigos de Luca. }
+
+    - id: describing
+      title: Pequeño, grande, nuevo
+      tip: >-
+          Los adjetivos suelen ir detrás del sustantivo y concuerdan con él, como
+          en español: un libro nuovo, una casa nuova, i libri nuovi, le case
+          nuove. Los que terminan en -e tienen una forma para los dos géneros y
+          -i en plural: grande, grandi. Simpatico hace simpatici y simpatiche,
+          como amico.
+      words:
+          [
+              piccolo,
+              piccola,
+              piccoli,
+              grande,
+              grandi,
+              nuovo,
+              nuova,
+              nuovi,
+              nuove,
+              simpatico,
+              simpatica,
+              simpatici,
+              simpatiche,
+              ma,
+          ]
+      exercises:
+          - {
+                id: describing-01,
+                type: choose,
+                prompt: una casa piccola,
+                choices: [una casa pequeña, una casa grande, una casa nueva],
+                answer: una casa pequeña,
+            }
+          - {
+                id: describing-02,
+                type: match,
+                pairs: [[piccolo, pequeño], [grande, grande], [nuovo, nuevo], [simpatico, simpático]],
+            }
+          - {
+                id: describing-03,
+                type: gap,
+                text: La casa è ___.,
+                translation: La casa es nueva.,
+                choices: [nuova, nuovo, nuove],
+                answers: [nuova],
+            }
+          - {
+                id: describing-04,
+                type: gap,
+                text: Gli zaini sono ___.,
+                translation: Las mochilas son grandes.,
+                choices: [grandi, grande],
+                answers: [grandi],
+            }
+          - id: describing-05
+            type: translate
+            from: it
+            prompt: Il gatto è piccolo ma simpatico.
+            answers: ['El gato es [pequeño|chiquito|pequeñito] pero [simpático|majo|mono|lindo|bueno|cariñoso].']
+          - id: describing-06
+            type: build
+            from: es
+            prompt: Las amigas son muy simpáticas.
+            answer: Le amiche sono molto simpatiche.
+            distractors: [simpatici, gli]
+          - {
+                id: describing-07,
+                type: listen,
+                mode: type,
+                text: È un telefono nuovo.,
+                translation: Es un teléfono nuevo.,
+            }
+          - {
+                id: describing-08,
+                type: translate,
+                from: es,
+                prompt: Marco y Luca son muy simpáticos.,
+                answers: [Marco e Luca sono molto simpatici.],
+            }
+          - id: describing-09
+            type: choose
+            from: es
+            prompt: un perro pequeño
+            choices: [un cane piccolo, una cane piccola, un cane piccoli]
+            answer: un cane piccolo
+          - id: describing-10
+            type: translate
+            from: es
+            prompt: Los libros son nuevos.
+            answers: [I libri sono nuovi.]
+          - {
+                id: describing-11,
+                type: speak,
+                text: La scuola è grande e nuova.,
+                translation: La escuela es grande y nueva.,
+            }
+
+    - id: we
+      title: Somos amigos
+      tip: >-
+          Essere completo: io sono, tu sei, lui y lei è, noi siamo, voi siete,
+          loro sono. Voi es vosotros y vosotras; en América, donde se dice
+          ustedes a todo el mundo, voi es ese ustedes de todos los días. Sono
+          vale a la vez «soy» y «son». Los gentilicios concuerdan: Siamo
+          italiani, siamo italiane.
+      words: [noi, voi, loro, siamo, siete, italiani, italiane, inglesi, americani, americane, tutti]
+      exercises:
+          - id: we-01
+            type: choose
+            prompt: Siamo di Bologna.
+            choices: [Somos de Bolonia., Son de Bolonia., Soy de Bolonia.]
+            answer: Somos de Bolonia.
+          - { id: we-02, type: match, pairs: [[noi, nosotros], [voi, vosotros], [loro, ellos], [siamo, somos]] }
+          - id: we-03
+            type: gap
+            text: Voi di dove ___?
+            translation: ¿Y vosotros de dónde sois?
+            choices: [siete, siamo, sono]
+            answers: [siete]
+          - {
+                id: we-04,
+                type: translate,
+                from: it,
+                prompt: Loro sono inglesi.,
+                answers: ['[Ellos |Ellas |]son [ingleses|inglesas].'],
+            }
+          - {
+                id: we-05,
+                type: build,
+                from: es,
+                prompt: Nosotros somos italianos.,
+                answer: Noi siamo italiani.,
+                distractors: [siete, italiane],
+            }
+          - id: we-06
+            type: translate
+            from: es
+            prompt: ¿Sois estadounidenses? (a dos amigas)
+            answers: ['[Voi |]siete americane?']
+          - id: we-07
+            type: listen
+            mode: pick
+            text: Siamo amici.
+            translation: Somos amigos.
+            choices: [Siamo amici., Siete amici., Sono amici.]
+          - id: we-08
+            type: translate
+            from: it
+            prompt: Giulia e Sara sono italiane, ma Anna è inglese.
+            answers: ['Giulia y Sara son italianas, pero Anna es inglesa.']
+          - id: we-09
+            type: choose
+            from: es
+            prompt: Todos son muy simpáticos.
+            choices: [Sono tutti molto simpatici., Siamo tutti molto simpatici., Siete tutti molto simpatici.]
+            answer: Sono tutti molto simpatici.
+          - id: we-10
+            type: translate
+            from: es
+            prompt: Somos amigos.
+            answers: ['[Noi |]siamo amici.']
+          - {
+                id: we-11,
+                type: speak,
+                text: 'Noi siamo di Roma. E voi?',
+                translation: 'Nosotros somos de Roma. ¿Y vosotros?',
+            }
+
+reading:
+    title: Gli amici di Sara
+    text: |
+        Ciao! Io sono Sara. Sono italiana, di Roma.
+        Ecco la casa. La casa è piccola, ma è nuova.
+        Ecco un gatto e un cane. Il gatto è piccolo e molto simpatico. Il cane è grande.
+        Ecco gli amici: Marco e Luca. Sono studenti. Marco è di Napoli e Luca è di Torino. Sono molto simpatici.
+        Ecco le amiche: Giulia e Anna. Giulia è italiana, ma Anna è inglese. Anna è una studentessa di italiano.
+        Noi siamo tutti amici. E voi? Di dove siete?
+        Ma dov'è il telefono? Ecco il telefono! Ciao, Anna, come stai?
+
+test:
+    - {
+          id: people-and-things-test-01,
+          type: gap,
+          text: Ecco ___ penna.,
+          translation: Aquí tienes un bolígrafo.,
+          choices: [una, uno, un],
+          answers: [una],
+      }
+    - {
+          id: people-and-things-test-02,
+          type: choose,
+          prompt: gli amici,
+          choices: [los amigos, el amigo, un amigo],
+          answer: los amigos,
+      }
+    - {
+          id: people-and-things-test-03,
+          type: translate,
+          from: es,
+          prompt: La casa es pequeña.,
+          answers: [La casa è piccola.],
+      }
+    - {
+          id: people-and-things-test-04,
+          type: build,
+          from: es,
+          prompt: Los estudiantes son simpáticos.,
+          answer: Gli studenti sono simpatici.,
+          distractors: [i, simpatiche],
+      }
+    - {
+          id: people-and-things-test-05,
+          type: gap,
+          text: "Dov'è ___?",
+          translation: '¿Dónde está la oficina?',
+          answers: ["l'ufficio"],
+      }
+    - id: people-and-things-test-06
+      type: translate
+      from: it
+      prompt: Siete di Milano?
+      answers: ['¿[Sois|Vosotros sois|Vosotras sois|Son|Ustedes son] de Milán?']
+    - {
+          id: people-and-things-test-07,
+          type: listen,
+          mode: pick,
+          text: Le case sono nuove.,
+          translation: Las casas son nuevas.,
+          choices: [Le case sono nuove., La casa è nuova., I cani sono nuovi.],
+      }
+    - {
+          id: people-and-things-test-08,
+          type: choose,
+          from: es,
+          prompt: una mochila,
+          choices: [uno zaino, un zaino, una zaino],
+          answer: uno zaino,
+      }
+    - {
+          id: people-and-things-test-09,
+          type: translate,
+          from: es,
+          prompt: Somos ingleses.,
+          answers: ['[Noi |]siamo inglesi.'],
+      }
+    - {
+          id: people-and-things-test-10,
+          type: listen,
+          mode: type,
+          text: Il cane e il gatto sono qui.,
+          translation: El perro y el gato están aquí.,
+      }
