@@ -13,15 +13,15 @@ struct ExerciseBody: View {
     var body: some View {
         switch exercise.type {
         case .choose:
-            PromptView(exercise: exercise)
+            PromptView(exercise: exercise, courseLanguage: attempt.course.language)
             ChoicesView(choices: exercise.choices ?? [], language: exercise.answerLanguage, disabled: disabled, result: result) {
                 draft = .text($0)
             }
         case .translate:
-            PromptView(exercise: exercise)
+            PromptView(exercise: exercise, courseLanguage: attempt.course.language)
             TypedAnswer(language: exercise.answerLanguage, disabled: disabled, draft: $draft, onSubmit: onSubmit)
         case .build:
-            PromptView(exercise: exercise)
+            PromptView(exercise: exercise, courseLanguage: attempt.course.language)
             WordBankView(tiles: exercise.tiles ?? [], language: exercise.answerLanguage, disabled: disabled, draft: $draft)
         case .match:
             MatchView(exercise: exercise, attempt: attempt, disabled: disabled, onSubmit: onSubmit)
@@ -77,8 +77,9 @@ struct ListenButton: View {
 /// A sentence's prompt, with a speaker and the words' meanings when it is in the language taught.
 private struct PromptView: View {
     let exercise: Exercise
+    let courseLanguage: String
 
-    private var inTarget: Bool { exercise.promptLanguage != exercise.answerLanguage && exercise.promptLanguage != "en" }
+    private var inTarget: Bool { exercise.promptLanguage == courseLanguage }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {

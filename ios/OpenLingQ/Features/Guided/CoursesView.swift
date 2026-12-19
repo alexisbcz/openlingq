@@ -28,7 +28,7 @@ struct CoursesView: View {
         List {
             if let catalogue {
                 Section {
-                    Text("Short lessons that teach a language from scratch, up to A2. Every word you meet joins your vocabulary and reviews, and each unit ends with a reading to open in the reader.")
+                    Text("Short lessons that teach a language from scratch, level by level. Every word you meet joins your vocabulary and reviews, and each unit ends with a reading to open in the reader.")
                         .font(.subheadline)
                         .foregroundStyle(.secondary)
                         .listRowBackground(Color.clear)
@@ -110,7 +110,7 @@ private struct CourseRow: View {
             Text(course.description)
                 .font(.subheadline)
                 .foregroundStyle(.secondary)
-            (Text("\(course.unitsCount) units") + Text(verbatim: " · ") + Text("\(course.lessonsCount) lessons") + Text(verbatim: " · ") + Text("Taught from English"))
+            (Text("\(course.unitsCount) units") + Text(verbatim: " · ") + Text("\(course.lessonsCount) lessons") + Text(verbatim: " · ") + Text(taughtFrom(course.sourceLanguage)))
                 .font(.footnote)
                 .foregroundStyle(.secondary)
             if studyLanguage != course.language {
@@ -135,6 +135,15 @@ private struct CourseRow: View {
         }
         .padding(.vertical, 6)
         .accessibilityElement(children: .combine)
+    }
+}
+
+/// Which language a course is taught from, said in the interface language.
+func taughtFrom(_ language: String) -> LocalizedStringKey {
+    switch language {
+    case "fr": "Taught from French"
+    case "es": "Taught from Spanish"
+    default: "Taught from English"
     }
 }
 

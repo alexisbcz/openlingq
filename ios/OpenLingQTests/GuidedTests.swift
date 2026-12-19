@@ -73,6 +73,51 @@ struct GuidedDecodingTests {
         #expect(path.next?.state == .available)
         #expect(path.completedCount == unit.lessons.count { $0.state == .completed })
         #expect(path.stats != nil)
+        #expect(unit.level == "A1")
+        #expect(unit.levelTitle == "Beginner")
+        #expect(path.sections.map(\.level) == ["A1"])
+    }
+
+    private func pathUnit(_ id: Int, cefr: String, level: String?, done: Bool) -> PathUnit {
+        let lesson = PathLesson(
+            id: id, slug: "l\(id)", title: "Lesson \(id)", position: 1,
+            state: done ? .completed : .available, testedOut: false, times: done ? 1 : 0, exercisesCount: 10
+        )
+        return PathUnit(
+            id: id, slug: "u\(id)", position: id, title: "Unit \(id)", description: "", cefr: cefr,
+            level: level, levelTitle: level.map { "Level \($0)" }, state: done ? .completed : .available,
+            wordsCount: 10, lessons: [lesson], readingTitle: "", readingLessonId: nil
+        )
+    }
+
+    @Test func groupsThePathIntoLevelSections() {
+        let units = [
+            pathUnit(1, cefr: "A1", level: "A1", done: true),
+            pathUnit(2, cefr: "A1–A2", level: "A1", done: true),
+            pathUnit(3, cefr: "A2", level: "A2", done: true),
+            pathUnit(4, cefr: "A2", level: "A2", done: false),
+            pathUnit(5, cefr: "B1", level: "B1", done: false),
+        ]
+        let sections = PathSection.group(units)
+        #expect(sections.map(\.level) == ["A1", "A2", "B1"])
+        #expect(sections.map(\.title) == ["Level A1", "Level A2", "Level B1"])
+        #expect(sections.map { $0.units.map(\.id) } == [[1, 2], [3, 4], [5]])
+        #expect(sections.map(\.finished) == [true, false, false])
+        #expect(sections[1].completedCount == 1)
+        #expect(sections[1].lessons.count == 2)
+    }
+
+    @Test func aPathFromAnOlderServerIsOneSection() {
+        let sections = PathSection.group([pathUnit(1, cefr: "A1", level: nil, done: false), pathUnit(2, cefr: "A2", level: nil, done: false)])
+        #expect(sections.count == 1)
+        #expect(sections[0].level.isEmpty)
+        #expect(sections[0].units.count == 2)
+    }
+
+    @Test func namesTheLanguageACourseIsTaughtFrom() {
+        #expect(taughtFrom("fr") == "Taught from French")
+        #expect(taughtFrom("es") == "Taught from Spanish")
+        #expect(taughtFrom("en") == "Taught from English")
     }
 
     @Test func decodesEveryExerciseTypeOfALesson() throws {

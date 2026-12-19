@@ -99,12 +99,43 @@ struct PathUnit: Codable, Hashable, Identifiable, Sendable {
     let title: String
     let description: String
     let cefr: String
+    /// The section of the path the unit is in: its level, or the first of a range
+    /// (A1 for A1–A2). Older servers leave it out.
+    var level: String? = nil
+    /// The section's name in the interface language (Beginner, or the course's own).
+    var levelTitle: String? = nil
     var state: PathState
     let wordsCount: Int
     var lessons: [PathLesson]
     let readingTitle: String
     /// The library lesson of the reading, once opened.
     var readingLessonId: Int?
+}
+
+/// Consecutive units of a path at the same level, shown under one header.
+struct PathSection: Hashable, Identifiable, Sendable {
+    let level: String
+    let title: String
+    var units: [PathUnit]
+
+    var id: Int { units.first?.id ?? 0 }
+    var lessons: [PathLesson] { units.flatMap(\.lessons) }
+    var completedCount: Int { lessons.count { $0.state == .completed } }
+    /// Every lesson done: the section starts folded.
+    var finished: Bool { !lessons.isEmpty && completedCount == lessons.count }
+
+    static func group(_ units: [PathUnit]) -> [PathSection] {
+        var sections: [PathSection] = []
+        for unit in units {
+            let level = unit.level ?? ""
+            if let last = sections.indices.last, sections[last].level == level {
+                sections[last].units.append(unit)
+            } else {
+                sections.append(PathSection(level: level, title: unit.levelTitle ?? "", units: [unit]))
+            }
+        }
+        return sections
+    }
 }
 
 /// A course's units and lessons, with what is open.
@@ -117,6 +148,8 @@ struct GuidedPath: Codable, Sendable {
     var stats: StudyStats?
 
     var lessons: [PathLesson] { units.flatMap(\.lessons) }
+    /// The units grouped into the path's level sections, in order.
+    var sections: [PathSection] { PathSection.group(units) }
     var completedCount: Int { lessons.count { $0.state == .completed } }
 }
 

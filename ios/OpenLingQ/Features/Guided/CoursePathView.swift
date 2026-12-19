@@ -10,6 +10,8 @@ struct CoursePathView: View {
     @State private var playing: PlayRequest?
     @State private var reading: ReadingRoute?
     @State private var openingReading: Int?
+    /// The level sections folded or unfolded by hand, against their default.
+    @State private var toggled: Set<String> = []
 
     private struct ReadingRoute: Hashable, Identifiable {
         let id: Int
@@ -22,8 +24,15 @@ struct CoursePathView: View {
                     header(path)
                         .listRowBackground(Color.clear)
                 }
-                ForEach(path.units) { unit in
-                    unitSection(unit, language: path.course.language)
+                ForEach(path.sections) { section in
+                    if !section.level.isEmpty {
+                        levelHeader(section)
+                    }
+                    if isOpen(section) {
+                        ForEach(section.units) { unit in
+                            unitSection(unit, language: path.course.language)
+                        }
+                    }
                 }
                 if let stats = path.stats {
                     Section {
@@ -107,6 +116,51 @@ struct CoursePathView: View {
         }
     }
 
+    /// Finished levels start folded, so the path opens on what's next.
+    private func isOpen(_ section: PathSection) -> Bool {
+        section.level.isEmpty || section.finished == toggled.contains(section.level)
+    }
+
+    private func levelHeader(_ section: PathSection) -> some View {
+        Section {
+            Button {
+                if toggled.contains(section.level) { toggled.remove(section.level) } else { toggled.insert(section.level) }
+            } label: {
+                VStack(alignment: .leading, spacing: 6) {
+                    HStack(spacing: 8) {
+                        CEFRBadge(level: section.level)
+                        Text(section.title)
+                            .font(.title2.weight(.bold))
+                            .foregroundStyle(.primary)
+                        Spacer()
+                        Image(systemName: isOpen(section) ? "chevron.up" : "chevron.down")
+                            .foregroundStyle(.secondary)
+                            .accessibilityHidden(true)
+                    }
+                    HStack(spacing: 10) {
+                        ProgressView(value: Double(section.completedCount), total: Double(max(1, section.lessons.count)))
+                            .frame(maxWidth: 120)
+                            .tint(Color.knownSwatch)
+                            .accessibilityHidden(true)
+                        if section.finished {
+                            Label("Level complete", systemImage: "checkmark.circle.fill")
+                                .foregroundStyle(Color.knownSwatch)
+                        }
+                        Text("\(section.completedCount) of \(section.lessons.count) lessons done")
+                            .monospacedDigit()
+                            .foregroundStyle(.secondary)
+                    }
+                    .font(.footnote)
+                }
+            }
+            .accessibilityElement(children: .combine)
+            .accessibilityAddTraits(.isHeader)
+            .accessibilityHint(isOpen(section) ? Text("Hide the units of this level") : Text("Show the units of this level"))
+            .accessibilityIdentifier("level-\(section.level)")
+            .listRowBackground(Color.clear)
+        }
+    }
+
     private func unitSection(_ unit: PathUnit, language: String) -> some View {
         Section {
             ForEach(unit.lessons) { lesson in
@@ -135,7 +189,9 @@ struct CoursePathView: View {
                         Label("Done", systemImage: "checkmark.circle.fill")
                             .foregroundStyle(Color.knownSwatch)
                     }
-                    CEFRBadge(level: unit.cefr)
+                    if unit.cefr != unit.level {
+                        CEFRBadge(level: unit.cefr)
+                    }
                 }
                 Text(unit.title)
                     .font(.title3.weight(.semibold))
