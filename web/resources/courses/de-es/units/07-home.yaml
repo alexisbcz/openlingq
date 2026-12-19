@@ -1,0 +1,669 @@
+id: home
+title: La casa
+description: Describir tu piso y sus muebles, decir dónde están las cosas con el dativo y recibir a un invitado.
+cefr: A1
+
+words:
+    # Lesson rooms
+    - { text: Wohnung, gloss: 'die Wohnung: el piso; el apartamento' }
+    - { text: Haus, gloss: 'das Haus: la casa' }
+    - { text: Küche, gloss: 'die Küche: la cocina' }
+    - { text: Bad, gloss: 'das Bad: el baño' }
+    - { text: Schlafzimmer, gloss: 'das Schlafzimmer: el dormitorio' }
+    - { text: Wohnzimmer, gloss: 'das Wohnzimmer: el salón; la sala de estar' }
+    - { text: Balkon, gloss: 'der Balkon: el balcón' }
+    - { text: Garten, gloss: 'der Garten: el jardín' }
+    - { text: es gibt, gloss: hay }
+    - { text: gibt, gloss: '(er, sie, es) da (es gibt: hay)', lemma: geben }
+    - { text: geben, gloss: dar }
+    - { text: hell, gloss: luminoso; claro }
+    - { text: dunkel, gloss: oscuro }
+    - { text: neu, gloss: nuevo }
+    - { text: gemütlich, gloss: acogedor; cómodo }
+
+    # Lesson furniture
+    - { text: Möbel, gloss: 'die Möbel (plural): los muebles' }
+    - { text: Tisch, gloss: 'der Tisch: la mesa' }
+    - { text: Stuhl, gloss: 'der Stuhl: la silla' }
+    - { text: Stühle, gloss: sillas, lemma: Stuhl }
+    - { text: Sofa, gloss: 'das Sofa: el sofá' }
+    - { text: Schrank, gloss: 'der Schrank: el armario' }
+    - { text: Lampe, gloss: 'die Lampe: la lámpara' }
+    - { text: Regal, gloss: 'das Regal: la estantería' }
+    - { text: Fenster, gloss: 'das Fenster: la ventana; las ventanas' }
+    - { text: Tür, gloss: 'die Tür: la puerta' }
+    - { text: Bild, gloss: 'das Bild: el cuadro; la imagen' }
+
+    # Lesson where
+    - { text: dem, gloss: el; la (palabras der y das en dativo), lemma: der }
+    - { text: unter, gloss: debajo de }
+    - { text: neben, gloss: al lado de; junto a }
+    - { text: hinter, gloss: detrás de }
+    - { text: zwischen, gloss: entre }
+    - { text: liegen, gloss: 'estar (tumbado o en plano); (sie) están' }
+    - { text: liegt, gloss: '(er, sie, es) está (tumbado o en plano)', lemma: liegen }
+    - { text: hängen, gloss: 'colgar; estar colgado; (sie) cuelgan' }
+    - { text: hängt, gloss: '(er, sie, es) cuelga; está colgado', lemma: hängen }
+    - { text: Wand, gloss: 'die Wand: la pared' }
+    - { text: Boden, gloss: 'der Boden: el suelo' }
+    - { text: Schlüssel, gloss: 'der Schlüssel: la llave; las llaves' }
+    - { text: Handy, gloss: 'das Handy: el móvil; el celular' }
+
+    # Lesson where-you-live
+    - { text: einem, gloss: un; una (palabras der y das en dativo), lemma: ein }
+    - { text: einer, gloss: una (palabras die en dativo), lemma: ein }
+    - { text: meinem, gloss: mi (palabras der y das en dativo), lemma: mein }
+    - { text: meiner, gloss: mi (palabras die en dativo), lemma: mein }
+    - { text: bei, gloss: en casa de; con; cerca de }
+    - { text: Stadt, gloss: 'die Stadt: la ciudad' }
+    - { text: Dorf, gloss: 'das Dorf: el pueblo' }
+    - { text: Land, gloss: 'das Land: el país; el campo (auf dem Land: en el campo)' }
+    - { text: Zentrum, gloss: 'das Zentrum: el centro' }
+    - { text: Stock, gloss: 'der Stock: el piso; la planta' }
+    - { text: ruhig, gloss: tranquilo }
+    - { text: laut, gloss: ruidoso; fuerte (el sonido) }
+    - { text: Nachbar, gloss: 'der Nachbar: el vecino' }
+    - { text: Nachbarin, gloss: 'die Nachbarin: la vecina' }
+    - { text: Nachbarn, gloss: vecinos, lemma: Nachbar }
+
+    # Lesson visit
+    - { text: herzlich willkommen, gloss: ¡bienvenido!; ¡bienvenidos! }
+    - { text: herzlich, gloss: cordial; de corazón }
+    - { text: willkommen, gloss: bienvenido }
+    - { text: komm, gloss: ¡ven!; ¡pasa! (a un amigo), lemma: kommen }
+    - { text: rein, gloss: 'dentro (en komm rein: pasa)' }
+    - { text: setz dich, gloss: ¡siéntate! }
+    - { text: setz, gloss: ¡pon!; ¡sienta! (a un amigo), lemma: setzen }
+    - { text: setzen, gloss: 'poner; sentar; sich setzen: sentarse' }
+    - { text: nimm, gloss: ¡toma! (a un amigo), lemma: nehmen }
+    - { text: Platz, gloss: 'der Platz: el sitio; el asiento; la plaza (Platz nehmen: tomar asiento)' }
+    - { text: zeigen, gloss: enseñar; mostrar }
+    - { text: zeige, gloss: (ich) enseño; muestro, lemma: zeigen }
+    - { text: schau, gloss: ¡mira! (a un amigo), lemma: schauen }
+    - { text: schauen, gloss: mirar }
+    - { text: mal, gloss: a ver (suaviza una petición); veces }
+    - { text: toll, gloss: genial; estupendo }
+
+lessons:
+    - id: rooms
+      title: Mi piso
+      tip: >-
+          Es gibt es nuestro «hay», y tampoco cambia en plural: es gibt einen Balkon, es gibt zwei
+          Zimmer. Lo que sigue va en acusativo: Es gibt einen Balkon. Se pregunta Gibt es…? y, si no
+          hay, se responde con kein: Es gibt keinen Garten, «no hay jardín».
+      words:
+          [
+              Wohnung,
+              Haus,
+              Küche,
+              Bad,
+              Schlafzimmer,
+              Wohnzimmer,
+              Balkon,
+              Garten,
+              es gibt,
+              gibt,
+              geben,
+              hell,
+              dunkel,
+              neu,
+              gemütlich,
+          ]
+      exercises:
+          - id: rooms-01
+            type: choose
+            prompt: Die Wohnung hat drei Zimmer.
+            choices:
+                [El piso tiene tres habitaciones., La casa tiene tres habitaciones., El piso tiene dos habitaciones.]
+            answer: El piso tiene tres habitaciones.
+
+          - id: rooms-02
+            type: match
+            pairs:
+                - [Küche, cocina]
+                - [Bad, baño]
+                - [Schlafzimmer, dormitorio]
+                - [Wohnzimmer, salón]
+                - [Garten, jardín]
+
+          - id: rooms-03
+            type: gap
+            text: Es gibt ___ Balkon.
+            translation: Hay un balcón.
+            choices: [einen, ein, eine]
+            answers: [einen]
+
+          - id: rooms-04
+            type: translate
+            from: de
+            prompt: Das Haus ist alt, aber sehr gemütlich.
+            answers: ['La casa es [vieja|antigua], pero muy [acogedora|cómoda].']
+
+          - id: rooms-05
+            type: build
+            from: es
+            prompt: La cocina es pequeña, pero luminosa.
+            answer: Die Küche ist klein, aber hell.
+            distractors: [dunkel, der]
+
+          - id: rooms-06
+            type: listen
+            mode: pick
+            text: Gibt es einen Garten?
+            translation: ¿Hay jardín?
+            choices: ['Gibt es einen Garten?', 'Gibt es einen Balkon?', 'Hat das Haus einen Garten?']
+
+          - id: rooms-07
+            type: translate
+            from: es
+            prompt: El piso es nuevo.
+            answers: [Die Wohnung ist neu.]
+
+          - id: rooms-08
+            type: gap
+            text: Das Wohnzimmer ist nicht hell, es ist ___.
+            translation: El salón no es luminoso, es oscuro.
+            answers: [dunkel]
+
+          - id: rooms-09
+            type: choose
+            from: es
+            prompt: No hay baño.
+            choices: [Es gibt kein Bad., Es gibt keine Bad., Es gibt keinen Bad.]
+            answer: Es gibt kein Bad.
+
+          - id: rooms-10
+            type: translate
+            from: es
+            prompt: ¿Hay cocina?
+            answers: ['Gibt es eine Küche?']
+
+          - id: rooms-11
+            type: translate
+            from: de
+            prompt: Wir haben ein Haus mit Garten.
+            answers: ['[Tenemos|Nosotros tenemos] una casa con jardín.']
+
+          - id: rooms-12
+            type: speak
+            text: Die Wohnung hat zwei Zimmer, eine Küche und ein Bad.
+            translation: El piso tiene dos habitaciones, una cocina y un baño.
+
+    - id: furniture
+      title: Los muebles
+      tip: >-
+          Los muebles también traen su artículo, que no siempre coincide con el nuestro: der Tisch
+          («la mesa»), der Stuhl («la silla»), der Schrank, die Lampe, die Tür, das Sofa, das
+          Regal, das Fenster («la ventana»). Möbel va en plural, como «los muebles»: Die Möbel sind
+          neu.
+      words: [Möbel, Tisch, Stuhl, Stühle, Sofa, Schrank, Lampe, Regal, Fenster, Tür, Bild]
+      exercises:
+          - id: furniture-01
+            type: match
+            pairs:
+                - [Tisch, mesa]
+                - [Stuhl, silla]
+                - [Schrank, armario]
+                - [Lampe, lámpara]
+                - [Fenster, ventana]
+
+          - id: furniture-02
+            type: choose
+            from: es
+            prompt: el sofá
+            choices: [das Sofa, der Sofa, die Sofa]
+            answer: das Sofa
+
+          - id: furniture-03
+            type: gap
+            text: ___ Tür ist rot.
+            translation: La puerta es roja.
+            choices: [Die, Der, Das]
+            answers: [Die]
+
+          - id: furniture-04
+            type: translate
+            from: de
+            prompt: Wir brauchen noch einen Tisch und vier Stühle.
+            answers:
+                [
+                    '[Todavía necesitamos|Aún necesitamos|También necesitamos|Necesitamos|Nos faltan] una mesa y cuatro sillas.',
+                ]
+
+          - id: furniture-05
+            type: build
+            from: es
+            prompt: La habitación tiene dos ventanas.
+            answer: Das Zimmer hat zwei Fenster.
+            distractors: [Tür, haben]
+
+          - id: furniture-06
+            type: listen
+            mode: type
+            text: Das Regal ist neu.
+            translation: La estantería es nueva.
+
+          - id: furniture-07
+            type: translate
+            from: es
+            prompt: Los muebles son muy viejos.
+            answers: [Die Möbel sind sehr alt.]
+
+          - id: furniture-08
+            type: gap
+            text: Ich kaufe ___ Schrank.
+            translation: Compro un armario.
+            answers: [einen]
+
+          - id: furniture-09
+            type: choose
+            prompt: Das Bild ist schön.
+            choices: [El cuadro es bonito., La ventana es bonita., La lámpara es bonita.]
+            answer: El cuadro es bonito.
+
+          - id: furniture-10
+            type: gap
+            text: Die Möbel ___ neu.
+            translation: Los muebles son nuevos.
+            choices: [sind, ist]
+            answers: [sind]
+
+          - id: furniture-11
+            type: translate
+            from: es
+            prompt: ¿Necesitas una lámpara?
+            answers: ['Brauchst du eine Lampe?']
+
+          - id: furniture-12
+            type: speak
+            text: Das Sofa ist alt, aber sehr gemütlich.
+            translation: El sofá es viejo, pero muy cómodo.
+
+    - id: where
+      title: ¿Dónde está?
+      tip: >-
+          Donde el español dice siempre «en», el alemán elige: in (dentro), auf (encima) o an
+          (pegado a algo, como una pared). Con ellos y con unter, neben, hinter, vor y zwischen, el
+          sitio donde está algo va en dativo: der y das pasan a dem, y die pasa a der: auf dem
+          Tisch, im Schrank (in dem), an der Wand. Y donde decimos «está», el alemán prefiere liegen
+          (tumbado), stehen (de pie) o hängen (colgado): Das Buch liegt auf dem Tisch.
+      words: [dem, unter, neben, hinter, zwischen, liegen, liegt, hängen, hängt, Wand, Boden, Schlüssel, Handy]
+      exercises:
+          - id: where-01
+            type: choose
+            prompt: Das Buch liegt auf dem Tisch.
+            choices: [El libro está en la mesa., El libro está debajo de la mesa., El libro está al lado de la mesa.]
+            answer: El libro está en la mesa.
+
+          - id: where-02
+            type: gap
+            text: Die Lampe steht neben ___ Sofa.
+            translation: La lámpara está al lado del sofá.
+            choices: [dem, der, das]
+            answers: [dem]
+
+          - id: where-03
+            type: gap
+            text: Der Schlüssel liegt in ___ Küche.
+            translation: La llave está en la cocina.
+            choices: [der, dem, die]
+            answers: [der]
+
+          - id: where-04
+            type: match
+            pairs:
+                - [auf, encima de]
+                - [unter, debajo de]
+                - [neben, al lado de]
+                - [hinter, detrás de]
+                - [zwischen, entre]
+
+          - id: where-05
+            type: translate
+            from: de
+            prompt: Wo ist mein Handy? – Es liegt auf dem Sofa.
+            answers: ['¿Dónde está mi [móvil|celular|teléfono]? Está [en el|sobre el|encima del] sofá.']
+
+          - id: where-06
+            type: build
+            from: es
+            prompt: El cuadro está colgado en la pared.
+            answer: Das Bild hängt an der Wand.
+            distractors: [dem, auf]
+
+          - id: where-07
+            type: listen
+            mode: pick
+            text: Der Stuhl steht hinter der Tür.
+            translation: La silla está detrás de la puerta.
+            choices: [Der Stuhl steht hinter der Tür., Der Stuhl steht vor der Tür., Der Stuhl steht neben der Tür.]
+
+          - id: where-08
+            type: translate
+            from: es
+            prompt: Las llaves están en el suelo.
+            answers: [Die Schlüssel liegen auf dem Boden., Die Schlüssel sind auf dem Boden.]
+
+          - id: where-09
+            type: gap
+            text: Das Bad ist zwischen ___ Küche und dem Schlafzimmer.
+            translation: El baño está entre la cocina y el dormitorio.
+            answers: [der]
+
+          - id: where-10
+            type: choose
+            from: es
+            prompt: Los zapatos están debajo de la cama.
+            choices: [Die Schuhe sind unter dem Bett., Die Schuhe sind unter das Bett., Die Schuhe sind unter der Bett.]
+            answer: Die Schuhe sind unter dem Bett.
+
+          - id: where-11
+            type: translate
+            from: es
+            prompt: El móvil está en el dormitorio.
+            answers: [Das Handy ist im Schlafzimmer., Das Handy liegt im Schlafzimmer.]
+
+          - id: where-12
+            type: speak
+            text: Der Schlüssel liegt neben dem Handy.
+            translation: La llave está al lado del móvil.
+
+    - id: neighbourhood
+      title: ¿Ciudad o campo?
+      tip: >-
+          Ein y mein también llevan terminaciones de dativo: in einem Haus, in einer Wohnung, bei
+          meinem Bruder, bei meiner Schwester. Bei es «en casa de»: bei meiner Schwester, «en casa
+          de mi hermana». Auf dem Land es «en el campo», e im Zentrum, «en el centro». Como en
+          España, la planta baja no cuenta: im dritten Stock es «en el tercer piso».
+      words:
+          [
+              einem,
+              einer,
+              meinem,
+              meiner,
+              bei,
+              Stadt,
+              Dorf,
+              Land,
+              Zentrum,
+              Stock,
+              ruhig,
+              laut,
+              Nachbar,
+              Nachbarin,
+              Nachbarn,
+          ]
+      exercises:
+          - id: neighbourhood-01
+            type: choose
+            prompt: Ich wohne in einem Dorf.
+            choices: [Vivo en un pueblo., Vivo en una ciudad., Vivo en el campo.]
+            answer: Vivo en un pueblo.
+
+          - id: neighbourhood-02
+            type: gap
+            text: Wir wohnen in ___ Wohnung im Zentrum.
+            translation: Vivimos en un piso en el centro.
+            choices: [einer, einem, eine]
+            answers: [einer]
+
+          - id: neighbourhood-03
+            type: gap
+            text: Ich wohne jetzt bei ___ Schwester.
+            translation: Ahora vivo en casa de mi hermana.
+            choices: [meiner, meinem, meine]
+            answers: [meiner]
+
+          - id: neighbourhood-04
+            type: match
+            pairs:
+                - [Stadt, ciudad]
+                - [Dorf, pueblo]
+                - [Nachbar, vecino]
+                - [ruhig, tranquilo]
+                - [laut, ruidoso]
+
+          - id: neighbourhood-05
+            type: translate
+            from: de
+            prompt: Die Wohnung ist im dritten Stock.
+            answers: ['El [piso|apartamento] está en [el tercer piso|la tercera planta].']
+
+          - id: neighbourhood-06
+            type: build
+            from: es
+            prompt: Mis padres viven en el campo.
+            answer: Meine Eltern wohnen auf dem Land.
+            distractors: [im, der]
+
+          - id: neighbourhood-07
+            type: listen
+            mode: type
+            text: Es ist hier sehr ruhig.
+            translation: Aquí se está muy tranquilo.
+
+          - id: neighbourhood-08
+            type: translate
+            from: es
+            prompt: Vivo en una casa.
+            answers: [Ich wohne in einem Haus.]
+
+          - id: neighbourhood-09
+            type: choose
+            from: es
+            prompt: en casa de mi hermano
+            choices: [bei meinem Bruder, bei meiner Bruder, bei mein Bruder]
+            answer: bei meinem Bruder
+
+          - id: neighbourhood-10
+            type: translate
+            from: es
+            prompt: Los vecinos son muy ruidosos.
+            answers: [Die Nachbarn sind sehr laut.]
+
+          - id: neighbourhood-11
+            type: gap
+            text: Ich wohne in ___ Stadt.
+            translation: Vivo en una ciudad.
+            answers: [einer]
+
+          - id: neighbourhood-12
+            type: translate
+            from: de
+            prompt: Wohnst du in der Stadt oder auf dem Land?
+            answers: ['¿[Vives|Tú vives] en la ciudad o en el campo?']
+
+          - id: neighbourhood-13
+            type: speak
+            text: Wir wohnen in einem Haus auf dem Land.
+            translation: Vivimos en una casa en el campo.
+
+    - id: visit
+      title: ¡Pasa!
+      tip: >-
+          Para pedirle algo a un amigo, toma la forma de du sin -st y ponla delante: du kommst da
+          Komm rein!, «¡pasa!». Los verbos que cambian la e en i la conservan: nimm, de nehmen. Setz
+          dich, «siéntate», lleva el pronombre detrás, como en español. Con Sie, el verbo va delante
+          y Sie detrás: Kommen Sie rein!, «¡pase!». Ojo: en Ich zeige dir die Wohnung, «te enseño
+          el piso», ese «te» es dir, no dich. Mal suaviza una petición: Schau mal!, «¡mira!».
+      words:
+          [
+              herzlich willkommen,
+              herzlich,
+              willkommen,
+              komm,
+              rein,
+              setz dich,
+              setz,
+              setzen,
+              nimm,
+              Platz,
+              zeigen,
+              zeige,
+              schau,
+              schauen,
+              mal,
+              toll,
+          ]
+      exercises:
+          - id: visit-01
+            type: choose
+            prompt: Komm rein!
+            choices: ['¡Pasa!', '¡Ven con nosotros!', '¡Vuelve!']
+            answer: ¡Pasa!
+
+          - id: visit-02
+            type: match
+            pairs:
+                - [willkommen, bienvenido]
+                - [toll, genial]
+                - [Platz, asiento]
+                - [zeigen, enseñar]
+                - [schauen, mirar]
+
+          - id: visit-03
+            type: gap
+            text: ___ Platz, bitte!
+            translation: ¡Toma asiento, por favor!
+            choices: [Nimm, Nehme, Nimmst]
+            answers: [Nimm]
+
+          - id: visit-04
+            type: translate
+            from: de
+            prompt: Herzlich willkommen! Kommen Sie rein!
+            answers:
+                ['¡[Bienvenido|Bienvenida|Bienvenidos|Bienvenidas]! ¡[Pase|Pasen|Adelante|Pase usted|Pasen ustedes]!']
+
+          - id: visit-05
+            type: build
+            from: es
+            prompt: Te enseño el piso.
+            answer: Ich zeige dir die Wohnung.
+            distractors: [dich, mir]
+
+          - id: visit-06
+            type: listen
+            mode: pick
+            text: Setz dich, bitte!
+            translation: ¡Siéntate, por favor!
+            choices: ['Setz dich, bitte!', 'Komm rein, bitte!', 'Nimm Platz, bitte!']
+
+          - id: visit-07
+            type: translate
+            from: es
+            prompt: ¡Mira, el balcón es genial!
+            answers: ['Schau mal, der Balkon ist toll!', 'Schau, der Balkon ist toll!']
+
+          - id: visit-08
+            type: gap
+            text: ___ mal, das Bild!
+            translation: ¡Mira el cuadro!
+            answers: [Schau]
+
+          - id: visit-09
+            type: choose
+            from: es
+            prompt: ¡Pase usted!
+            choices: ['Kommen Sie rein!', 'Komm rein!', 'Kommst du rein!']
+            answer: Kommen Sie rein!
+
+          - id: visit-10
+            type: translate
+            from: es
+            prompt: ¿Quieres algo de beber?
+            answers: ['Möchtest du etwas trinken?']
+
+          - id: visit-11
+            type: translate
+            from: de
+            prompt: Die Wohnung ist toll! Das Wohnzimmer ist so hell.
+            answers:
+                - '¡El [piso|apartamento] es [genial|estupendo|precioso]! El salón es [tan|muy] luminoso.'
+                - '¡El [piso|apartamento] es [genial|estupendo|precioso]! ¡Qué luminoso es el salón!'
+
+          - id: visit-12
+            type: speak
+            text: Herzlich willkommen! Komm rein und setz dich.
+            translation: ¡Bienvenido! Pasa y siéntate.
+
+reading:
+    title: Bei Felix
+    text: |
+        Felix: Hallo, Mia! Herzlich willkommen! Komm rein!
+        Mia: Hallo, Felix! Die Wohnung ist toll!
+        Felix: Danke! Ich zeige dir die Wohnung. Hier ist das Wohnzimmer. Es ist sehr hell.
+        Mia: Und das Sofa ist so gemütlich. Ist es neu?
+        Felix: Nein, das Sofa ist alt. Aber der Tisch und die Stühle sind neu.
+        Mia: Wo ist die Küche?
+        Felix: Die Küche ist neben dem Bad. Sie ist klein, aber es gibt einen Balkon.
+        Mia: Schön! Und wie sind die Nachbarn?
+        Felix: Sehr nett, und es ist hier ruhig. Die Wohnung ist im dritten Stock, aber sie ist im Zentrum.
+        Mia: Und wo ist dein Schlafzimmer?
+        Felix: Hinter der Tür hier. Aber ich räume es morgen auf! Setz dich, bitte. Möchtest du etwas trinken?
+        Mia: Ja, gern. Ein Glas Wasser, bitte.
+
+test:
+    - id: home-test-01
+      type: gap
+      text: Das Handy liegt auf ___ Tisch.
+      translation: El móvil está en la mesa.
+      choices: [dem, der, den]
+      answers: [dem]
+
+    - id: home-test-02
+      type: translate
+      from: es
+      prompt: Hay un jardín.
+      answers: [Es gibt einen Garten.]
+
+    - id: home-test-03
+      type: choose
+      prompt: Wir wohnen auf dem Land.
+      choices: [Vivimos en el campo., Vivimos en la ciudad., Vivimos en un pueblo.]
+      answer: Vivimos en el campo.
+
+    - id: home-test-04
+      type: build
+      from: es
+      prompt: La lámpara está al lado de la puerta.
+      answer: Die Lampe steht neben der Tür.
+      distractors: [dem, hinter]
+
+    - id: home-test-05
+      type: translate
+      from: de
+      prompt: Das Bild hängt an der Wand.
+      answers: ['El cuadro [está colgado|cuelga|está] en la pared.']
+
+    - id: home-test-06
+      type: gap
+      text: Ich wohne in ___ Haus.
+      translation: Vivo en una casa.
+      choices: [einem, einer, ein]
+      answers: [einem]
+
+    - id: home-test-07
+      type: listen
+      mode: type
+      text: Die Küche ist klein, aber hell.
+      translation: La cocina es pequeña, pero luminosa.
+
+    - id: home-test-08
+      type: translate
+      from: es
+      prompt: ¡Siéntate!
+      answers: ['Nimm Platz!', 'Setz dich!']
+
+    - id: home-test-09
+      type: choose
+      from: es
+      prompt: Los muebles son nuevos.
+      choices: [Die Möbel sind neu., Die Möbel ist neu., Das Möbel sind neu.]
+      answer: Die Möbel sind neu.
+
+    - id: home-test-10
+      type: gap
+      text: Der Schlüssel ist im ___.
+      translation: La llave está en el armario.
+      answers: [Schrank]
