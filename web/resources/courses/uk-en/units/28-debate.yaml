@@ -1,0 +1,948 @@
+id: debate
+title: 'For and against'
+description: "Build an argument point by point, set one side against the other, add emphasis with particles, agree in part, sum up, and follow a debate in Emma's office."
+cefr: B2
+
+words:
+    # Lesson first-second
+    - { text: 'по-пе́рше', gloss: 'firstly; first of all' }
+    - { text: 'по-дру́ге', gloss: 'secondly' }
+    - { text: 'по-тре́тє', gloss: 'thirdly' }
+    - { text: 'крім то́го', gloss: "besides; what's more" }
+    - { text: 'крім', gloss: 'besides; apart from' }
+    - { text: 'до то́го ж', gloss: "moreover; what's more" }
+    - { text: 'переко́наний', gloss: 'convinced (a man)' }
+    - { text: 'переко́нана', gloss: 'convinced (a woman)', lemma: 'переко́наний' }
+    - { text: 'аргуме́нт', gloss: 'argument; point' }
+    - { text: 'аргуме́нти', gloss: 'arguments', lemma: 'аргуме́нт' }
+    - { text: 'віддале́на робо́та', gloss: 'remote work' }
+    - { text: 'віддале́на', gloss: 'remote; distant (with a feminine word)', lemma: 'віддале́ний' }
+    - { text: 'віддале́ний', gloss: 'remote; distant' }
+    - { text: 'еконо́мимо', gloss: 'we save', lemma: 'еконо́мити' }
+    - { text: 'еконо́мити', gloss: 'to save (money, time)' }
+    - { text: 'ефекти́вніше', gloss: 'more efficiently' }
+    - { text: 'майбу́тнє', gloss: 'the future' }
+    - { text: 'зеконо́мити', gloss: 'to save (perfective)' }
+    - { text: 'уде́ма', gloss: 'at home (after a vowel)', lemma: 'вдо́ма' }
+    - { text: 'про́сто', gloss: 'simply; just' }
+    - { text: 'зру́чний', gloss: 'convenient; comfortable' }
+    - { text: 'еконо́мить', gloss: 'saves (he; she; it)', lemma: 'еконо́мити' }
+    - { text: 'працю́ємо', gloss: 'we work', lemma: 'працюва́ти' }
+    # Lesson whereas
+    - { text: 'натомі́сть', gloss: 'on the other hand; instead' }
+    - { text: 'тоді́ як', gloss: 'whereas; while' }
+    - { text: 'в той час як', gloss: 'whereas; while' }
+    - { text: 'водно́час', gloss: 'at the same time' }
+    - { text: 'перева́га', gloss: 'advantage' }
+    - { text: 'перева́ги', gloss: 'advantages', lemma: 'перева́га' }
+    - { text: 'недо́лік', gloss: 'drawback; disadvantage' }
+    - { text: 'недо́ліки', gloss: 'drawbacks; disadvantages', lemma: 'недо́лік' }
+    - { text: 'спілкува́ння', gloss: 'communication; contact (with people)' }
+    - { text: 'самі́тньо', gloss: 'lonely' }
+    - { text: 'віддале́ної', gloss: 'remote (genitive, with a feminine word)', lemma: 'віддале́ний' }
+    - { text: 'брак', gloss: 'lack; shortage' }
+    - { text: 'велосипе́д', gloss: 'bicycle' }
+    - { text: 'со́нця', gloss: 'sun (genitive)', lemma: 'со́нце' }
+    - { text: 'маши́ни', gloss: 'car (genitive); cars', lemma: 'маши́на' }
+    # Lesson particles
+    - { text: 'хіба́', gloss: 'surely not; really (expecting "no")' }
+    - { text: 'а́дже', gloss: 'after all; because, you know' }
+    - { text: 'оче́видно', gloss: 'obvious; obviously' }
+    - { text: 'таки́', gloss: 'after all; still; in the end' }
+    - { text: 'каза́в', gloss: 'said; told (a man)', lemma: 'каза́ти' }
+    - { text: 'каза́ла', gloss: 'said; told (a woman)', lemma: 'каза́ти' }
+    # Lesson point-of-view
+    - { text: 'то́чку зо́ру', gloss: 'point of view (as the object)' }
+    - { text: 'то́чку', gloss: 'point (as the object)', lemma: 'то́чка' }
+    - { text: 'зо́ру', gloss: 'sight (genitive; in то́чка зо́ру, point of view)', lemma: 'зір' }
+    - { text: 'зір', gloss: 'sight; eyesight' }
+    - { text: 'пого́джуватися', gloss: 'to agree (with)' }
+    - { text: 'пого́джуюся', gloss: 'I agree', lemma: 'пого́джуватися' }
+    - { text: 'погоди́тися', gloss: 'to agree (perfective)' }
+    - { text: 'погоди́лася', gloss: 'agreed (a woman)', lemma: 'погоди́тися' }
+    - { text: 'части́ково', gloss: 'partly; in part' }
+    - { text: 'перекона́ти', gloss: 'to convince' }
+    - { text: 'перекона́ли', gloss: 'convinced (several people)', lemma: 'перекона́ти' }
+    - { text: 'навести́', gloss: 'to give (an example); to cite' }
+    - { text: 'наведі́ть', gloss: 'give (an example) (to several; formal)', lemma: 'навести́' }
+    - { text: 'при́клад', gloss: 'example' }
+    - { text: 'при́клади', gloss: 'examples', lemma: 'при́клад' }
+    - { text: 'при́кладом', gloss: 'example (instrumental)', lemma: 'при́клад' }
+    - { text: 'і́нша', gloss: 'other; different (with a feminine word)', lemma: 'і́нший' }
+    - { text: 'при́кладу', gloss: 'example (genitive)', lemma: 'при́клад' }
+    # Lesson sum-up
+    - { text: 'о́тже', gloss: 'so; therefore' }
+    - { text: 'таки́м чи́ном', gloss: 'thus; in this way' }
+    - { text: 'таки́м', gloss: 'such; this (instrumental)', lemma: 'таки́й' }
+    - { text: 'чи́ном', gloss: 'way; manner (instrumental)', lemma: 'чин' }
+    - { text: 'чин', gloss: 'way; manner; rank' }
+    - { text: 'підсумо́вуючи', gloss: 'summing up; to sum up', lemma: 'підсумо́вувати' }
+    - { text: 'підсумо́вувати', gloss: 'to sum up' }
+    - { text: 'у підсу́мку', gloss: 'in the end; all in all' }
+    - { text: 'підсу́мку', gloss: 'total; sum (after у)', lemma: 'підсу́мок' }
+    - { text: 'підсу́мок', gloss: 'total; result; summary' }
+    - { text: 'есе́', gloss: 'essay' }
+    - { text: 'компромі́с', gloss: 'compromise' }
+    - { text: 'зеконо́мимо', gloss: "we'll save", lemma: 'зеконо́мити' }
+    - { text: 'віддале́ну', gloss: 'remote (feminine, as the object)', lemma: 'віддале́ний' }
+    - { text: 'спро́буємо', gloss: "we'll try", lemma: 'спро́бувати' }
+    - { text: 'вигра́ємо', gloss: 'we win; we gain', lemma: 'вигра́вати' }
+    - { text: 'підсумо́вує', gloss: 'sums up (he; she)', lemma: 'підсумо́вувати' }
+    - { text: 'компромі́су', gloss: 'compromise (genitive)', lemma: 'компромі́с' }
+    - { text: 'за́лі', gloss: 'hall; room (after у, в)', lemma: 'зал' }
+    - { text: 'зал', gloss: 'hall; (large) room' }
+    - { text: 'на́рад', gloss: 'meetings (genitive)', lemma: 'на́рада' }
+    - { text: 'зна́єте', gloss: 'you know (to several; formal)', lemma: 'зна́ти' }
+    - { text: 'почу́ти', gloss: 'to hear (perfective)' }
+    - { text: 'узагалі́', gloss: 'at all; in general' }
+    - { text: 'веді́ть', gloss: 'lead; run (to several; formal)', lemma: 'вести́' }
+    - { text: 'вести́', gloss: 'to lead; to run (a meeting); to keep' }
+    - { text: 'диску́сію', gloss: 'discussion; debate (as the object)', lemma: 'диску́сія' }
+    - { text: 'диску́сія', gloss: 'discussion; debate' }
+    - { text: 'вела́', gloss: 'led; ran (a woman)', lemma: 'вести́' }
+    - { text: 'вели́', gloss: 'led; ran (to several; formal: ви вели́)', lemma: 'вести́' }
+    - { text: 'взяв', gloss: 'took (a man)', lemma: 'взя́ти' }
+    - { text: 'ї́хав', gloss: 'went; was going (by transport; a man)', lemma: 'ї́хати' }
+    - { text: 'вмика́ю', gloss: 'I switch on; I turn on', lemma: 'вмика́ти' }
+    - { text: 'вмика́ти', gloss: 'to switch on; to turn on' }
+    - { text: 'зеконо́мить', gloss: 'will save (he; she; it)', lemma: 'зеконо́мити' }
+    - { text: 'оре́нді', gloss: 'rent (after на)', lemma: 'оре́нда' }
+    - { text: 'підняла́', gloss: 'raised (a woman)', lemma: 'підня́ти' }
+    - { text: 'ру́ку', gloss: 'hand; arm (as the object)', lemma: 'рука́' }
+    - { text: 'рука́', gloss: 'hand; arm' }
+    - { text: 'спілку́ємося', gloss: 'we communicate; we talk', lemma: 'спілкува́тися' }
+    - { text: 'спілкува́тися', gloss: 'to communicate; to talk (to each other)' }
+    - { text: 'диза́йнера', gloss: 'designer (genitive)', lemma: 'диза́йнер' }
+    - { text: 'ва́жливо', gloss: 'important (it is)' }
+    - { text: 'зʼявля́ються', gloss: 'appear; come up (they)', lemma: 'зʼявля́тися' }
+    - { text: 'зʼявля́тися', gloss: 'to appear (to be appearing)' }
+    - { text: 'екра́ном', gloss: 'screen (after пе́ред)', lemma: 'екра́н' }
+    - { text: 'екра́н', gloss: 'screen' }
+    - { text: 'онла́йн', gloss: 'online' }
+    - { text: 'ска́ржився', gloss: 'complained (a man)', lemma: 'ска́ржитися' }
+    - { text: 'розмовля́в', gloss: 'talked; was talking (a man)', lemma: 'розмовля́ти' }
+    - { text: 'засмія́лися', gloss: 'laughed; burst out laughing (several people)', lemma: 'засмія́тися' }
+    - { text: 'визна́в', gloss: 'admitted (a man)', lemma: 'ви́знати' }
+    - { text: 'ви́знати', gloss: 'to admit' }
+    - { text: 'бухга́лтер', gloss: 'accountant' }
+    - { text: 'обидві́', gloss: 'both (with a feminine word)', lemma: 'оби́два' }
+    - { text: 'нагада́ти', gloss: 'to remind' }
+    - { text: 'ци́фри', gloss: 'figures; numbers', lemma: 'ци́фра' }
+    - { text: 'ци́фра', gloss: 'figure; number' }
+    - { text: 'всіх', gloss: 'all (genitive plural)', lemma: 'весь' }
+    - { text: 'ви́трат', gloss: 'expenses (genitive)', lemma: 'ви́трати' }
+    - { text: 'ви́трати', gloss: 'expenses; costs' }
+    - { text: 'здивува́лася', gloss: 'was surprised (a woman)', lemma: 'здивува́тися' }
+    - { text: 'здивува́тися', gloss: 'to be surprised' }
+    - { text: 'трива́ла', gloss: 'lasted; went on (a feminine thing)', lemma: 'трива́ти' }
+    - { text: 'підсумува́ла', gloss: 'summed up (a woman)', lemma: 'підсумува́ти' }
+    - { text: 'підсумува́ти', gloss: 'to sum up (perfective)' }
+    - { text: 'живо́го', gloss: 'live; living (genitive, with a masculine or neuter word)', lemma: 'живи́й' }
+    - { text: 'живи́й', gloss: 'alive; live; living' }
+    - { text: 'знайде́мо', gloss: "we'll find", lemma: 'знайти́' }
+    - { text: 'змо́жемо', gloss: "we'll be able to", lemma: 'змогти́' }
+    - { text: 'ба́читися', gloss: 'to see each other; to meet' }
+    - { text: 'перекона́ла', gloss: 'convinced (a woman)', lemma: 'перекона́ти' }
+    - { text: 'на́ради', gloss: 'meeting (genitive)', lemma: 'на́рада' }
+    - { text: 'познайо́мився', gloss: 'got to know; met (a man)', lemma: 'познайо́митися' }
+    - { text: 'досві́дчених', gloss: 'experienced (genitive plural)', lemma: 'досві́дчений' }
+    - { text: 'досві́дчений', gloss: 'experienced' }
+    - { text: 'коле́г', gloss: 'colleagues (genitive)', lemma: 'коле́га' }
+    - { text: 'зно́ву', gloss: 'again' }
+    - { text: 'змогла́', gloss: 'could; managed (a woman)', lemma: 'змогти́' }
+    - { text: 'розмо́ву', gloss: 'conversation (as the object)', lemma: 'розмо́ва' }
+    - { text: 'розмо́ва', gloss: 'conversation' }
+    - { text: 'поду́мавши', gloss: 'having thought (it over)', lemma: 'поду́мати' }
+    - { text: 'ціло́ком', gloss: 'entirely; completely' }
+
+lessons:
+    - id: first-second
+      title: 'Firstly, secondly'
+      tip: >-
+          An argument goes point by point: по-пе́рше, по-дру́ге, по-тре́тє, "firstly, secondly, thirdly", each followed
+          by a comma. Крім то́го and до то́го ж add a point, "besides, what's more"; наре́шті brings in the last one. Я
+          переко́наний (a man) or Я переко́нана (a woman), що… is "I'm convinced that…".
+      words:
+          [
+              'по-пе́рше',
+              'по-дру́ге',
+              'по-тре́тє',
+              'крім то́го',
+              'крім',
+              'до то́го ж',
+              'переко́наний',
+              'переко́нана',
+              'аргуме́нт',
+              'аргуме́нти',
+              'віддале́на робо́та',
+              'віддале́на',
+              'віддале́ний',
+              'еконо́мимо',
+              'еконо́мити',
+              'ефекти́вніше',
+              'майбу́тнє',
+              'зеконо́мити',
+              'уде́ма',
+              'про́сто',
+              'зру́чний',
+              'еконо́мить',
+              'працю́ємо',
+          ]
+      exercises:
+          - id: first-second-01
+            type: choose
+            prompt: 'По-пе́рше, це до́рого. По-дру́ге, це до́вго.'
+            choices:
+                [
+                    'At first it was expensive, then it got cheaper.',
+                    "Firstly, it's expensive. Secondly, it takes a long time.",
+                    "It's expensive for some, and long for others.",
+                ]
+            answer: "Firstly, it's expensive. Secondly, it takes a long time."
+
+          - id: first-second-02
+            type: gap
+            text: '___ то́го, це ду́же ціка́во.'
+            translation: "Besides, it's very interesting."
+            choices: ['Пі́сля', 'Пе́ред', 'Крім']
+            answers: ['Крім']
+
+          - id: first-second-03
+            type: gap
+            text: 'Я ___, що ти ма́єш ра́цію.'
+            translation: "I'm convinced you're right. (a man speaking)"
+            choices: ['переко́наний', 'переко́нана', 'зго́дна']
+            answers: ['переко́наний']
+
+          - id: first-second-04
+            type: match
+            pairs:
+                - ['по-пе́рше', 'firstly']
+                - ['по-дру́ге', 'secondly']
+                - ['крім то́го', 'besides']
+                - ['наре́шті', 'finally']
+                - ['аргуме́нт', 'argument']
+
+          - id: first-second-05
+            type: translate
+            from: uk
+            prompt: 'Я переко́нана, що віддале́на робо́та — це майбу́тнє.'
+            answers:
+                [
+                    "I'm convinced [that |]remote work is the future.",
+                    "I'm sure [that |]remote work is the future.",
+                    "I'm convinced [that |]working remotely is the future.",
+                ]
+
+          - id: first-second-06
+            type: translate
+            from: en
+            prompt: 'Firstly, we save time.'
+            answers: ['По-пе́рше, ми еконо́мимо час.']
+
+          - id: first-second-07
+            type: gap
+            text: 'По-пе́рше, це шви́дко. По-___, це деше́во.'
+            translation: "Firstly, it's quick. Secondly, it's cheap."
+            answers: ['дру́ге']
+
+          - id: first-second-08
+            type: listen
+            mode: pick
+            text: 'До то́го ж уде́ма ми працю́ємо ефекти́вніше.'
+            translation: "What's more, we work more efficiently at home."
+            choices:
+                [
+                    'До то́го ж в о́фісі ми працю́ємо ефекти́вніше.',
+                    'До то́го ж уде́ма ми працю́ємо ефекти́вніше.',
+                    'До то́го ж уде́ма ми працю́ємо ме́нше.',
+                ]
+
+          - id: first-second-09
+            type: build
+            from: en
+            prompt: "Finally, it's simply convenient."
+            answer: 'Наре́шті, це про́сто зру́чно.'
+            distractors: ['зру́чний', 'шви́дко']
+
+          - id: first-second-10
+            type: translate
+            from: en
+            prompt: 'I have three arguments.'
+            answers: ['У ме́не три аргуме́нти.', 'Я ма́ю три аргуме́нти.']
+
+          - id: first-second-11
+            type: choose
+            from: en
+            prompt: 'thirdly'
+            choices: ['по-пе́рше', 'тре́тій', 'по-тре́тє']
+            answer: 'по-тре́тє'
+
+          - id: first-second-12
+            type: translate
+            from: uk
+            prompt: 'Крім то́го, віддале́на робо́та еконо́мить гро́ші.'
+            answers:
+                [
+                    'Besides, remote work saves money.',
+                    "What's more, remote work saves money.",
+                    'Moreover, remote work saves money.',
+                    'In addition, remote work saves money.',
+                    'Besides that, remote work saves money.',
+                ]
+
+          - id: first-second-13
+            type: speak
+            text: 'По-пе́рше, я з ва́ми зго́дна.'
+            translation: 'Firstly, I agree with you.'
+
+    - id: whereas
+      title: 'Whereas, instead'
+      tip: >-
+          To set two sides against each other, use натомі́сть, "on the other hand, instead": Уде́ма ти́хо, натомі́сть в
+          о́фісі ве́село. Тоді́ як and в той час як are "whereas": Оста́п лю́бить працюва́ти вдо́ма, тоді́ як Ю́лія
+          лю́бить о́фіс. Водно́час is "at the same time": Це зру́чно і водно́час до́рого.
+      words:
+          [
+              'натомі́сть',
+              'тоді́ як',
+              'в той час як',
+              'водно́час',
+              'перева́га',
+              'перева́ги',
+              'недо́лік',
+              'недо́ліки',
+              'спілкува́ння',
+              'самі́тньо',
+              'віддале́ної',
+              'брак',
+              'велосипе́д',
+              'со́нця',
+              'маши́ни',
+          ]
+      exercises:
+          - id: whereas-01
+            type: choose
+            prompt: 'Уде́ма ти́хо, натомі́сть в о́фісі ве́село.'
+            choices:
+                [
+                    "It's quiet at home, whereas the office is fun.",
+                    "It's quiet both at home and at the office.",
+                    "It's fun at home, but quiet at the office.",
+                ]
+            answer: "It's quiet at home, whereas the office is fun."
+
+          - id: whereas-02
+            type: gap
+            text: 'Оста́п лю́бить працюва́ти вдо́ма, ___ як Ю́лія лю́бить о́фіс.'
+            translation: 'Ostap likes working from home, whereas Yulia likes the office.'
+            choices: ['тому́', 'тоді́', 'ті́льки']
+            answers: ['тоді́']
+
+          - id: whereas-03
+            type: gap
+            text: 'Це зру́чно і ___ ду́же до́рого.'
+            translation: "It's convenient and at the same time very expensive."
+            choices: ['натомі́сть', 'крім', 'водно́час']
+            answers: ['водно́час']
+
+          - id: whereas-04
+            type: match
+            pairs:
+                - ['перева́га', 'advantage']
+                - ['недо́лік', 'drawback']
+                - ['натомі́сть', 'instead']
+                - ['водно́час', 'at the same time']
+                - ['спілкува́ння', 'communication']
+
+          - id: whereas-05
+            type: translate
+            from: uk
+            prompt: 'У віддале́ної робо́ти є і перева́ги, і недо́ліки.'
+            answers:
+                [
+                    'Remote work has both advantages and disadvantages.',
+                    'Remote work has both advantages and drawbacks.',
+                    'Working from home has both advantages and disadvantages.',
+                    'Working from home has both advantages and drawbacks.',
+                    'Remote work has [its |]pros and cons.',
+                ]
+
+          - id: whereas-06
+            type: translate
+            from: en
+            prompt: 'The main drawback is the lack of contact.'
+            answers: ['Головни́й недо́лік — брак спілкува́ння.', 'Головни́й недо́лік — це брак спілкува́ння.']
+
+          - id: whereas-07
+            type: gap
+            text: 'У Льво́ві ча́сто йде дощ, ___ в Оде́сі бага́то со́нця.'
+            translation: "It often rains in Lviv, whereas there's a lot of sun in Odesa."
+            answers: ['натомі́сть', 'тоді́ як', 'в той час як', 'а']
+
+          - id: whereas-08
+            type: listen
+            mode: pick
+            text: 'Мені́ подо́бається вдо́ма, але́ водно́час тро́хи самі́тньо.'
+            translation: "I like it at home, but at the same time it's a bit lonely."
+            choices:
+                [
+                    'Мені́ подо́бається вдо́ма, але́ водно́час тро́хи самі́тньо.',
+                    'Мені́ подо́бається вдо́ма, і зо́всім не самі́тньо.',
+                    'Мені́ подо́бається в о́фісі, але́ водно́час тро́хи шу́мно.',
+                ]
+
+          - id: whereas-09
+            type: build
+            from: en
+            prompt: 'Instead of a car, I bought a bicycle.'
+            answer: 'Замі́сть маши́ни я купи́в велосипе́д.'
+            answers: ['Я купи́в велосипе́д замі́сть маши́ни.']
+            distractors: ['маши́на', 'купи́ла']
+
+          - id: whereas-10
+            type: translate
+            from: en
+            prompt: "Whereas in the city it's noisy, in the village it's quiet."
+            answers:
+                [
+                    'Тоді́ як у мі́сті шу́мно, у селі́ ти́хо.',
+                    'В той час як у мі́сті шу́мно, у селі́ ти́хо.',
+                    'У мі́сті шу́мно, тоді́ як у селі́ ти́хо.',
+                    'У мі́сті шу́мно, натомі́сть у селі́ ти́хо.',
+                ]
+
+          - id: whereas-11
+            type: choose
+            from: en
+            prompt: 'advantages and drawbacks'
+            choices: ['перева́га і недо́лік', 'перева́ги і недо́ліки', 'перева́ги і недо́лік']
+            answer: 'перева́ги і недо́ліки'
+
+          - id: whereas-12
+            type: speak
+            text: 'У ко́жного рі́шення є свої́ перева́ги.'
+            translation: 'Every decision has its advantages.'
+
+    - id: particles
+      title: 'Surely not!'
+      tip: >-
+          Particles colour a sentence. Невже́? is surprise, "really?": Невже́ ти не зна́в?. Хіба́ asks a question that
+          expects "no", "surely…not": Хіба́ це до́рого?. А́дже, "after all", gives a reason the listener knows: Не
+          хвилю́йся, а́дже ти все зна́єш. Ж (after a vowel) or же stresses a word: Це ж оче́видно!, "But it's obvious!".
+          Таки́ is "after all, still": Він таки́ прийшо́в.
+      words: ['хіба́', 'а́дже', 'оче́видно', 'таки́', 'каза́в', 'каза́ла']
+      exercises:
+          - id: particles-01
+            type: choose
+            prompt: 'Невже́ ти не зна́в?'
+            choices: ["You knew it, didn't you?", 'When did you find out?', "Didn't you really know?"]
+            answer: "Didn't you really know?"
+
+          - id: particles-02
+            type: gap
+            text: 'Не хвилю́йся, ___ ти все зна́єш.'
+            translation: "Don't worry, after all, you know everything."
+            choices: ['а́дже', 'невже́', 'хіба́']
+            answers: ['а́дже']
+
+          - id: particles-03
+            type: gap
+            text: 'Це ___ оче́видно!'
+            translation: "But it's obvious!"
+            choices: ['же', 'ж', 'ще']
+            answers: ['ж']
+
+          - id: particles-04
+            type: match
+            pairs:
+                - ['невже́', 'really?']
+                - ['хіба́', 'surely not']
+                - ['а́дже', 'after all']
+                - ['таки́', 'in the end']
+                - ['оче́видно', 'obvious']
+
+          - id: particles-05
+            type: translate
+            from: uk
+            prompt: 'Хіба́ це до́рого?'
+            answers:
+                [
+                    'Is that really expensive?',
+                    'Is that expensive, really?',
+                    "Surely that's not expensive?",
+                    "That's not expensive, is it?",
+                    'Is it really expensive?',
+                ]
+
+          - id: particles-06
+            type: translate
+            from: en
+            prompt: 'He came after all.'
+            answers: ['Він таки́ прийшо́в.']
+
+          - id: particles-07
+            type: gap
+            text: 'Він ___ прийшо́в, хоча́ каза́в, що не при́йде.'
+            translation: "He did come in the end, although he said he wouldn't."
+            answers: ['таки́']
+
+          - id: particles-08
+            type: listen
+            mode: pick
+            text: 'Невже́ вже пʼя́тниця?'
+            translation: 'Is it Friday already?'
+            choices: ['Невже́ вже субо́та?', 'Хіба́ вже пʼя́тниця?', 'Невже́ вже пʼя́тниця?']
+
+          - id: particles-09
+            type: build
+            from: en
+            prompt: 'But I told you! (a man speaking, to a friend)'
+            answer: 'Я ж тобі́ каза́в!'
+            distractors: ['ще', 'же']
+
+          - id: particles-10
+            type: translate
+            from: en
+            prompt: "Really? I didn't know!"
+            answers: ['Невже́? Я не зна́в!', 'Невже́? Я не зна́ла!', 'Спра́вді? Я не зна́в!', 'Спра́вді? Я не зна́ла!']
+
+          - id: particles-11
+            type: choose
+            from: en
+            prompt: 'after all, you know'
+            choices: ['а́дже', 'хіба́', 'невже́']
+            answer: 'а́дже'
+
+          - id: particles-12
+            type: speak
+            text: 'Не хвилю́йтеся, а́дже ми всти́гли.'
+            translation: "Don't worry, after all, we made it."
+
+    - id: point-of-view
+      title: 'You have a point, but…'
+      tip: >-
+          To agree in part, say Мо́жливо, ви ма́єте ра́цію, але́… or Я розумі́ю ва́шу то́чку зо́ру, але́….
+          Пого́джуватися з, with the instrumental, is "to agree with": Я пого́джуюся з ва́ми лише́ части́ково. To
+          convince is перекона́ти, and to give an example навести́ при́клад: Наведі́ть при́клад, будь ла́ска.
+      words:
+          [
+              'то́чку зо́ру',
+              'то́чку',
+              'зо́ру',
+              'зір',
+              'пого́джуватися',
+              'пого́джуюся',
+              'погоди́тися',
+              'погоди́лася',
+              'части́ково',
+              'перекона́ти',
+              'перекона́ли',
+              'навести́',
+              'наведі́ть',
+              'при́клад',
+              'при́клади',
+              'при́кладом',
+              'і́нша',
+              'при́кладу',
+          ]
+      exercises:
+          - id: point-of-view-01
+            type: choose
+            prompt: 'Я розумі́ю ва́шу то́чку зо́ру, але́ не зго́ден.'
+            choices:
+                [
+                    "I don't understand your point of view, but I agree.",
+                    "I understand your point of view, but I don't agree.",
+                    'I understand your point of view and I agree.',
+                ]
+            answer: "I understand your point of view, but I don't agree."
+
+          - id: point-of-view-02
+            type: gap
+            text: 'Я пого́джуюся з ___ лише́ части́ково.'
+            translation: 'I only partly agree with you.'
+            choices: ['вас', 'вам', 'ва́ми']
+            answers: ['ва́ми']
+
+          - id: point-of-view-03
+            type: gap
+            text: 'Наведі́ть ___, будь ла́ска.'
+            translation: 'Give an example, please.'
+            choices: ['при́клад', 'при́кладом', 'при́кладу']
+            answers: ['при́клад']
+
+          - id: point-of-view-04
+            type: match
+            pairs:
+                - ['то́чка зо́ру', 'point of view']
+                - ['части́ково', 'partly']
+                - ['перекона́ти', 'to convince']
+                - ['при́клад', 'example']
+                - ['пого́джуватися', 'to agree']
+
+          - id: point-of-view-05
+            type: translate
+            from: uk
+            prompt: 'Мо́жливо, ви ма́єте ра́цію, але́ в ме́не і́нша ду́мка.'
+            answers:
+                [
+                    "[Perhaps|Maybe] you're right, but I have a different opinion.",
+                    "[Perhaps|Maybe] you're right, but I see it differently.",
+                    "[Perhaps|Maybe] you're right, but I think differently.",
+                    "[Perhaps|Maybe] you're right, but my opinion is different.",
+                ]
+
+          - id: point-of-view-06
+            type: translate
+            from: en
+            prompt: "You've convinced me. (to several people)"
+            answers: ['Ви ме́не перекона́ли.', 'Ви перекона́ли ме́не.']
+
+          - id: point-of-view-07
+            type: gap
+            text: 'Вона́ ___ з на́ми, хоча́ спо́чатку була́ про́ти.'
+            translation: 'She agreed with us, although she was against it at first.'
+            answers: ['погоди́лася']
+
+          - id: point-of-view-08
+            type: listen
+            mode: pick
+            text: 'Ці аргуме́нти ме́не не перекона́ли.'
+            translation: "These arguments didn't convince me."
+            choices:
+                ['Ці аргуме́нти ме́не перекона́ли.', 'Ці аргуме́нти ме́не не перекона́ли.', 'Ці при́клади ме́не не перекона́ли.']
+
+          - id: point-of-view-09
+            type: build
+            from: en
+            prompt: 'Can you give an example? (to a friend)'
+            answer: 'Мо́жеш навести́ при́клад?'
+            distractors: ['наведі́ть', 'при́клади']
+
+          - id: point-of-view-10
+            type: translate
+            from: en
+            prompt: 'I partly agree with you. (formal)'
+            answers:
+                [
+                    'Я части́ково з ва́ми пого́джуюся.',
+                    'Я части́ково пого́джуюся з ва́ми.',
+                    'Я з ва́ми части́ково пого́джуюся.',
+                    'Я пого́джуюся з ва́ми части́ково.',
+                    'Я части́ково з ва́ми зго́дна.',
+                    'Я части́ково з ва́ми зго́ден.',
+                ]
+
+          - id: point-of-view-11
+            type: choose
+            from: en
+            prompt: 'point of view'
+            choices: ['то́чка зір', 'то́чку зір', 'то́чка зо́ру']
+            answer: 'то́чка зо́ру'
+
+          - id: point-of-view-12
+            type: speak
+            text: 'Я розумі́ю ва́шу то́чку зо́ру.'
+            translation: 'I understand your point of view.'
+
+    - id: sum-up
+      title: 'To sum up'
+      tip: >-
+          О́тже, "so, therefore", and таки́м чи́ном, "thus, in this way", draw a conclusion. Підсумо́вуючи, "summing
+          up", is a verbal adverb used as a set phrase, and so is у підсу́мку, "in the end, all in all". In writing, an
+          argument is an есе́ (it never changes), and its conclusion is the ви́сновок: Ро́бимо ви́сновок, що….
+      words:
+          [
+              'о́тже',
+              'таки́м чи́ном',
+              'таки́м',
+              'чи́ном',
+              'чин',
+              'підсумо́вуючи',
+              'підсумо́вувати',
+              'у підсу́мку',
+              'підсу́мку',
+              'підсу́мок',
+              'есе́',
+              'компромі́с',
+              'зеконо́мимо',
+              'віддале́ну',
+              'спро́буємо',
+              'вигра́ємо',
+              'підсумо́вує',
+              'компромі́су',
+              'за́лі',
+              'зал',
+              'на́рад',
+              'зна́єте',
+              'почу́ти',
+              'узагалі́',
+              'веді́ть',
+              'вести́',
+              'диску́сію',
+              'диску́сія',
+              'вела́',
+              'вели́',
+              'взяв',
+              'ї́хав',
+              'вмика́ю',
+              'вмика́ти',
+              'зеконо́мить',
+              'оре́нді',
+              'підняла́',
+              'ру́ку',
+              'рука́',
+              'спілку́ємося',
+              'спілкува́тися',
+              'диза́йнера',
+              'ва́жливо',
+              'зʼявля́ються',
+              'зʼявля́тися',
+              'екра́ном',
+              'екра́н',
+              'онла́йн',
+              'ска́ржився',
+              'розмовля́в',
+              'засмія́лися',
+              'визна́в',
+              'ви́знати',
+              'бухга́лтер',
+              'обидві́',
+              'нагада́ти',
+              'ци́фри',
+              'ци́фра',
+              'всіх',
+              'ви́трат',
+              'ви́трати',
+              'здивува́лася',
+              'здивува́тися',
+              'трива́ла',
+              'підсумува́ла',
+              'підсумува́ти',
+              'живо́го',
+              'живи́й',
+              'знайде́мо',
+              'змо́жемо',
+              'ба́читися',
+              'перекона́ла',
+              'на́ради',
+              'познайо́мився',
+              'досві́дчених',
+              'досві́дчений',
+              'коле́г',
+              'зно́ву',
+              'змогла́',
+              'розмо́ву',
+              'розмо́ва',
+              'поду́мавши',
+              'ціло́ком',
+          ]
+      exercises:
+          - id: sum-up-01
+            type: choose
+            prompt: 'О́тже, ми всі зго́дні.'
+            choices: ['So, we all agree.', "So, we're all against it.", 'Still, not all of us agree.']
+            answer: 'So, we all agree.'
+
+          - id: sum-up-02
+            type: gap
+            text: 'Таки́м ___, ми зеконо́мимо гро́ші.'
+            translation: "In this way, we'll save money."
+            choices: ['чин', 'чи́ном', 'ра́зом']
+            answers: ['чи́ном']
+
+          - id: sum-up-03
+            type: gap
+            text: '___, я скажу́, що це до́бра іде́я.'
+            translation: "To sum up, I'd say it's a good idea."
+            choices: ['Підсумо́вувати', 'Підсумо́вує', 'Підсумо́вуючи']
+            answers: ['Підсумо́вуючи']
+
+          - id: sum-up-04
+            type: match
+            pairs:
+                - ['о́тже', 'therefore']
+                - ['підсумо́вуючи', 'to sum up']
+                - ['ви́сновок', 'conclusion']
+                - ['есе́', 'essay']
+                - ['компромі́с', 'compromise']
+
+          - id: sum-up-05
+            type: translate
+            from: uk
+            prompt: 'У підсу́мку ми знайшли́ компромі́с.'
+            answers:
+                [
+                    'In the end we found a compromise.',
+                    'All in all we found a compromise.',
+                    'In the end we reached a compromise.',
+                ]
+
+          - id: sum-up-06
+            type: translate
+            from: en
+            prompt: "So, we've decided."
+            answers: ['О́тже, ми ви́рішили.']
+
+          - id: sum-up-07
+            type: gap
+            text: 'Я пишу́ ___ про віддале́ну робо́ту.'
+            translation: "I'm writing an essay about remote work."
+            answers: ['есе́']
+
+          - id: sum-up-08
+            type: listen
+            mode: pick
+            text: 'Ро́бимо ви́сновок, що цей план пра́цює.'
+            translation: 'We conclude that this plan works.'
+            choices:
+                [
+                    'Ро́бимо ви́сновок, що цей план пра́цює.',
+                    'Ро́бимо ви́сновок, що цей план не пра́цює.',
+                    'Ро́бимо ви́сновок, що цей план пога́ний.',
+                ]
+
+          - id: sum-up-09
+            type: build
+            from: en
+            prompt: "So, we'll try a compromise."
+            answer: 'О́тже, ми спро́буємо компромі́с.'
+            distractors: ['спро́бувати', 'компромі́су']
+
+          - id: sum-up-10
+            type: translate
+            from: en
+            prompt: 'To sum up, everyone was right.'
+            answers: ['Підсумо́вуючи, всі ма́ли ра́цію.', 'Підсумо́вуючи, усі́ ма́ли ра́цію.', 'У підсу́мку всі ма́ли ра́цію.']
+
+          - id: sum-up-11
+            type: choose
+            from: en
+            prompt: 'therefore'
+            choices: ['хіба́', 'о́тже', 'невже́']
+            answer: 'о́тже'
+
+          - id: sum-up-12
+            type: speak
+            text: 'Таки́м чи́ном, ми всі вигра́ємо.'
+            translation: 'In this way, we all win.'
+
+reading:
+    title: 'О́фіс чи дім?'
+    text: |
+        У четве́р па́ні Ната́лія зібра́ла всю кома́нду у за́лі для на́рад.
+        — Коле́ги, ви зна́єте, що з насту́пного ро́ку ми ма́ємо нови́й о́фіс. Але́ спо́чатку я хо́чу почу́ти ва́шу ду́мку. Чи потрі́бен нам о́фіс узагалі́? Мо́же, кра́ще працюва́ти вдо́ма? Е́ммо, будь ла́ска, веді́ть диску́сію.
+        Е́мма тро́хи хвилюва́лася: вона́ ще ніко́ли не вела́ диску́сію украї́нською. Пе́ршим сло́во взяв програмі́ст Оста́п.
+        — Я переко́наний, що віддале́на робо́та — це майбу́тнє. По-пе́рше, ми еконо́мимо час: я ра́ніше ї́хав до о́фісу со́рок хвили́н, а тепе́р про́сто вмика́ю компʼю́тер. По-дру́ге, уде́ма ти́хо, і я працю́ю ефекти́вніше. Крім то́го, компа́нія зеконо́мить на оре́нді.
+        — Дя́кую, Оста́пе, — сказа́ла Е́мма. — Хто хо́че відпові́сти?
+        — Я, — підняла́ ру́ку Ю́лія. — Мо́жливо, Оста́п ма́є ра́цію, але́ лише́ части́ково. Так, уде́ма ти́хо. Натомі́сть в о́фісі ми спілку́ємося, а для диза́йнера це ду́же ва́жливо. Найкра́щі іде́ї в ме́не зʼявля́ються за ка́вою з коле́гами, а не пе́ред екра́ном. До то́го ж уде́ма бува́є самі́тньо.
+        — Хіба́ ми не спілку́ємося онла́йн? — запита́в Оста́п.
+        — Спілку́ємося, звича́йно. Але́ це не те са́ме. А́дже ти ж сам мину́лого ти́жня ска́ржився, що ці́лий день ні з ким не розмовля́в!
+        Усі́ засмія́лися, на́віть Оста́п.
+        — Таки́ так, — визна́в він.
+        По́тім сло́ва попроси́в бухга́лтер пан І́гор.
+        — Я розумі́ю обидві́ сто́рони. Водно́час хо́чу нагада́ти про ци́фри. Оре́нда о́фісу ко́штує нам ма́йже трети́ну всіх ви́трат. Тоді́ як віддале́на робо́та ко́штує ма́йже нічо́го.
+        — Невже́ так бага́то? — здивува́лася Ю́лія.
+        — Так, на жаль.
+        — А я ду́маю іна́кше, — сказа́в наймоло́дший у кома́нді, програмі́ст Наза́р. — Я тут лише́ пів ро́ку і ще не всіх зна́ю. Якби́ ми працюва́ли ті́льки вдо́ма, я б ніко́ли не познайо́мився з ва́ми. По-пе́рше, в о́фісі я вчу́ся в досві́дчених коле́г. По-дру́ге, мені́ про́сто подо́бається обі́дати ра́зом. А по-тре́тє, у ме́не вдо́ма ду́же пові́льний інтерне́т!
+        Усі́ зно́ву засмія́лися.
+        Диску́сія трива́ла ще пів годи́ни. Наре́шті Е́мма, поду́мавши, підсумува́ла:
+        — О́тже, у віддале́ної робо́ти є і перева́ги, і недо́ліки. Вона́ еконо́мить час і гро́ші, але́ нам браку́є живо́го спілкува́ння. Мо́же, ми знайде́мо компромі́с? Напри́клад, два дні в о́фісі, три дні вдо́ма. Таки́м чи́ном, ми змо́жемо ма́ти ме́нший і деше́вший о́фіс, і водно́час бу́демо ба́читися.
+        Па́ні Ната́лія усміхну́лася.
+        — Це до́бра іде́я. Підсумо́вуючи, я скажу́ так: о́фіс нам потрі́бен, але́ не щодня́. Дя́кую всім. І вам, Е́ммо: ви ду́же до́бре вели́ диску́сію.
+        Пі́сля на́ради Ю́лія підійшла́ до Е́мми.
+        — Зна́єш, ти ме́не таки́ перекона́ла. Два дні вдо́ма — це не так пога́но.
+        — А ти перекона́ла Оста́па, що в о́фісі ве́село, — засмія́лася Е́мма.
+        Уве́чері, ідучи́ додо́му, Е́мма поду́мала, що ще рік тому́ не змогла́ б вести́ таку́ розмо́ву украї́нською.
+
+test:
+    - id: debate-test-01
+      type: choose
+      prompt: 'По-пе́рше, це шви́дко. По-дру́ге, це деше́во.'
+      choices:
+          [
+              "It's quick at first, then it gets cheap.",
+              "It's quick for one person and cheap for another.",
+              "Firstly, it's quick. Secondly, it's cheap.",
+          ]
+      answer: "Firstly, it's quick. Secondly, it's cheap."
+
+    - id: debate-test-02
+      type: gap
+      text: '___ то́го, це зру́чно.'
+      translation: "Besides, it's convenient."
+      choices: ['Крім', 'Пі́сля', 'Тоді́']
+      answers: ['Крім']
+
+    - id: debate-test-03
+      type: translate
+      from: uk
+      prompt: 'У ко́жного рі́шення є перева́ги і недо́ліки.'
+      answers:
+          [
+              'Every decision has [its |]advantages and disadvantages.',
+              'Every decision has [its |]advantages and drawbacks.',
+              'Each decision has [its |]advantages and disadvantages.',
+              'Every decision has [its |]pros and cons.',
+          ]
+
+    - id: debate-test-04
+      type: translate
+      from: en
+      prompt: 'Really? (surprised)'
+      answers: ['Невже́?', 'Спра́вді?']
+
+    - id: debate-test-05
+      type: gap
+      text: 'Не хвилю́йся, ___ ми всти́гли.'
+      translation: "Don't worry, after all, we made it."
+      answers: ['а́дже']
+
+    - id: debate-test-06
+      type: listen
+      mode: pick
+      text: 'Я пого́джуюся з ва́ми лише́ части́ково.'
+      translation: 'I only partly agree with you.'
+      choices: ['Я пого́джуюся з ва́ми ціло́ком.', 'Я пого́джуюся з ва́ми лише́ части́ково.', 'Я не пого́джуюся з ва́ми.']
+
+    - id: debate-test-07
+      type: build
+      from: en
+      prompt: 'So, we all agree.'
+      answer: 'О́тже, ми всі зго́дні.'
+      answers: ['О́тже, всі ми зго́дні.']
+      distractors: ['хіба́', 'зго́ден']
+
+    - id: debate-test-08
+      type: match
+      pairs:
+          - ['натомі́сть', 'instead']
+          - ['хіба́', 'surely not']
+          - ['при́клад', 'example']
+          - ['о́тже', 'therefore']
+          - ['недо́лік', 'drawback']
+
+    - id: debate-test-09
+      type: choose
+      from: en
+      prompt: 'whereas'
+      choices: ['тому́ що', 'як ті́льки', 'тоді́ як']
+      answer: 'тоді́ як'
+
+    - id: debate-test-10
+      type: translate
+      from: en
+      prompt: 'Give an example, please. (formal)'
+      answers: ['Наведі́ть при́клад, будь ла́ска.', 'Будь ла́ска, наведі́ть при́клад.']
+
+    - id: debate-test-11
+      type: translate
+      from: uk
+      prompt: 'Таки́м чи́ном, ми зеконо́мимо час і гро́ші.'
+      answers: ["[In this way|Thus|This way], we'll save time and money."]
+
+    - id: debate-test-12
+      type: speak
+      text: 'Я розумі́ю ва́шу то́чку зо́ру, але́ не зго́дна.'
+      translation: "I understand your point of view, but I don't agree."
