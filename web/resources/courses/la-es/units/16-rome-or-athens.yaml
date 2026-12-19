@@ -175,10 +175,10 @@ lessons:
             type: translate
             from: la
             prompt: Dēmētrius doctior est quam omnēs magistrī Rōmānī.
-            answers: [
-                    'Demetrio es más [docto|culto|sabio|instruido] que todos los maestros romanos.',
-                    'Demetrio
-                    es más [docto|culto|sabio|instruido] que todos los profesores romanos.',
+            answers:
+                [
+                    '[Demetrio|Demetrius] es más [docto|culto|sabio|instruido] que todos los maestros romanos.',
+                    '[Demetrio|Demetrius] es más [docto|culto|sabio|instruido] que todos los profesores romanos.',
                 ]
           - id: bigger-06
             type: listen
@@ -287,10 +287,10 @@ lessons:
             type: translate
             from: la
             prompt: Dēmētrius vir doctissimus est.
-            answers: [
-                    'Demetrio es un hombre [doctísimo|muy docto|muy culto|muy sabio|sapientísimo].',
-                    'Demetrio
-                    es el hombre más [docto|culto|sabio].',
+            answers:
+                [
+                    '[Demetrio|Demetrius] es un hombre [doctísimo|muy docto|muy culto|muy sabio|sapientísimo].',
+                    '[Demetrio|Demetrius] es el hombre más [docto|culto|sabio].',
                 ]
           - { id: the-most-06, type: listen, mode: type, text: Mīlitēs fortissimī sunt., translation: Los soldados
                     son valentísimos. }
@@ -682,7 +682,7 @@ test:
       type: translate
       from: la
       prompt: Iūlia melius cantat quam Claudia.
-      answers: [Julia canta mejor que Claudia.]
+      answers: ['[Julia|Iulia] canta mejor que Claudia.']
     - id: rome-or-athens-test-03
       type: choose
       from: es

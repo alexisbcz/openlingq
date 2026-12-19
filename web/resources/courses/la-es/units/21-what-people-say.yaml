@@ -150,17 +150,17 @@ lessons:
             from: la
             prompt: Pater putat Sextum bonum discipulum nōn esse.
             answers: [
-                    '[Papá|Mi padre|El padre] cree que Sexto no es buen alumno.',
-                    '[Papá|Mi padre|El padre]
-                    piensa que Sexto no es buen alumno.',
-                    '[Papá|Mi padre|El padre] [cree|piensa] que Sexto no
-                    es un buen alumno.',
-                    '[Papá|Mi padre|El padre] [cree|piensa] que Sexto no es buen estudiante.',
-                    '[Papá|Mi padre|El padre] [cree|piensa] que Sexto no es un buen estudiante.',
+                    '[Papá|Mi padre|El padre] cree que [Sexto|Sextus] no es buen alumno.',
                     '[Papá|Mi padre|El
-                    padre] no cree que Sexto sea buen alumno.',
-                    '[Papá|Mi padre|El padre] no cree que Sexto sea
-                    un buen alumno.',
+                    padre] piensa que [Sexto|Sextus] no es buen alumno.',
+                    '[Papá|Mi padre|El padre] [cree|piensa]
+                    que [Sexto|Sextus] no es un buen alumno.',
+                    '[Papá|Mi padre|El padre] [cree|piensa] que [Sexto|Sextus]
+                    no es buen estudiante.',
+                    '[Papá|Mi padre|El padre] [cree|piensa] que [Sexto|Sextus] no es
+                    un buen estudiante.',
+                    '[Papá|Mi padre|El padre] no cree que [Sexto|Sextus] sea buen alumno.',
+                    '[Papá|Mi padre|El padre] no cree que [Sexto|Sextus] sea un buen alumno.',
                 ]
           - id: i-think-that-06
             type: listen
@@ -367,12 +367,14 @@ lessons:
             from: la
             prompt: Marcus dīcit sē in Graeciā multa vīdisse.
             answers: [
-                    Marco dice que vio muchas cosas en Grecia.,
-                    Marco dice que ha visto muchas cosas en
-                    Grecia.,
-                    Marco dice que vio mucho en Grecia.,
-                    Marco dice que en Grecia vio muchas cosas.,
-                    Marco dice que en Grecia ha visto muchas cosas.,
+                    '[Marco|Marcus] dice que vio muchas cosas en Grecia.',
+                    '[Marco|Marcus] dice que ha visto
+                    muchas cosas en Grecia.',
+                    '[Marco|Marcus] dice que vio mucho en Grecia.',
+                    '[Marco|Marcus]
+                    dice que en Grecia vio muchas cosas.',
+                    '[Marco|Marcus] dice que en Grecia ha visto muchas
+                    cosas.',
                 ]
           - id: it-happened-06
             type: listen
@@ -516,14 +518,14 @@ lessons:
             from: la
             prompt: Omnēs putant Lūcium proximō annō aedīlem futūrum esse.
             answers: [
-                    'Todos [creen|piensan] que [Lucius|Lucio] será edil el año que viene.',
+                    'Todos [creen|piensan] que [Lucio|Lucius] será edil el año que viene.',
                     'Todos [creen|piensan]
-                    que [Lucius|Lucio] será edil el próximo año.',
+                    que [Lucio|Lucius] será edil el próximo año.',
                     'Todos [creen|piensan] que el año que viene
-                    [Lucius|Lucio] será edil.',
-                    'Todos [creen|piensan] que el próximo año [Lucius|Lucio] será
+                    [Lucio|Lucius] será edil.',
+                    'Todos [creen|piensan] que el próximo año [Lucio|Lucius] será
                     edil.',
-                    'Todo el mundo [cree|piensa] que [Lucius|Lucio] será edil el [año que viene|próximo
+                    'Todo el mundo [cree|piensa] que [Lucio|Lucius] será edil el [año que viene|próximo
                     año].',
                 ]
     - id: rumours
@@ -619,11 +621,10 @@ lessons:
             from: la
             prompt: Sextus mendāx nōn est, sed rūmōrēs amat.
             answers: [
-                    'Sexto no es [mentiroso|un mentiroso], pero le [encantan|gustan] los rumores.',
-                    'Sexto
-                    no es [mentiroso|un mentiroso], pero adora los rumores.',
-                    'Sexto no es [mentiroso|un mentiroso],
-                    pero ama los rumores.',
+                    '[Sexto|Sextus] no es [mentiroso|un mentiroso], pero le [encantan|gustan] los rumores.',
+                    '[Sexto|Sextus] no es [mentiroso|un mentiroso], pero adora los rumores.',
+                    '[Sexto|Sextus] no
+                    es [mentiroso|un mentiroso], pero ama los rumores.',
                 ]
           - id: rumours-06
             type: listen
@@ -702,11 +703,11 @@ test:
       type: translate
       from: la
       prompt: Iūlia dīcit sē Quīntum amāre.
-      answers:
-          [
-              'Julia dice que [quiere|ama] a [Quintus|Quinto].',
-              'Julia dice que le gusta [Quintus|Quinto].',
-              'Julia dice que está enamorada de [Quintus|Quinto].',
+      answers: [
+              '[Julia|Iulia] dice que [quiere|ama] a [Quinto|Quintus].',
+              '[Julia|Iulia] dice que le
+              gusta [Quinto|Quintus].',
+              '[Julia|Iulia] dice que está enamorada de [Quinto|Quintus].',
           ]
     - id: what-people-say-test-03
       type: choose
@@ -730,13 +731,13 @@ test:
       from: la
       prompt: Lūcius hoc falsum esse putat.
       answers: [
-              '[Lucius|Lucio] cree que esto es falso.',
-              '[Lucius|Lucio] piensa que esto es falso.',
-              '[Lucius|Lucio] cree que eso es falso.',
-              '[Lucius|Lucio] piensa que eso es falso.',
-              '[Lucius|Lucio]
+              '[Lucio|Lucius] cree que esto es falso.',
+              '[Lucio|Lucius] piensa que esto es falso.',
+              '[Lucio|Lucius] cree que eso es falso.',
+              '[Lucio|Lucius] piensa que eso es falso.',
+              '[Lucio|Lucius]
               [cree|piensa] que esto no es verdad.',
-              '[Lucius|Lucio] no cree que esto sea verdad.',
+              '[Lucio|Lucius] no cree que esto sea verdad.',
           ]
     - id: what-people-say-test-07
       type: gap

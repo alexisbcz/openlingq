@@ -250,14 +250,14 @@ lessons:
             from: la
             prompt: Lūcius māne surrēxit ut prīmus in forō esset.
             answers: [
-                    '[Lucius|Lucio] se levantó temprano para ser el primero en el foro.',
-                    '[Lucius|Lucio]
+                    '[Lucio|Lucius] se levantó temprano para ser el primero en el foro.',
+                    '[Lucio|Lucius]
                     se levantó temprano para llegar el primero al foro.',
-                    '[Lucius|Lucio] se levantó [pronto|temprano|de
+                    '[Lucio|Lucius] se levantó [pronto|temprano|de
                     madrugada] para ser el primero en el foro.',
-                    '[Lucius|Lucio] madrugó para ser el primero en
+                    '[Lucio|Lucius] madrugó para ser el primero en
                     el foro.',
-                    '[Lucius|Lucio] madrugó para llegar el primero al foro.',
+                    '[Lucio|Lucius] madrugó para llegar el primero al foro.',
                 ]
     - id: asked-them
       title: Les pidió que lo ayudaran
@@ -326,8 +326,8 @@ lessons:
             prompt: Iūlia Quīntum ōrāvit nē discēderet.
             answers:
                 [
-                    'Julia le [rogó|suplicó|pidió] a [Quintus|Quinto] que no se [fuera|fuese|marchara|marchase].',
-                    'Julia [rogó|suplicó|pidió] a [Quintus|Quinto] que no se [fuera|fuese|marchara|marchase].',
+                    '[Julia|Iulia] le [rogó|suplicó|pidió] a [Quinto|Quintus] que no se [fuera|fuese|marchara|marchase].',
+                    '[Julia|Iulia] [rogó|suplicó|pidió] a [Quinto|Quintus] que no se [fuera|fuese|marchara|marchase].',
                 ]
           - { id: asked-them-06, type: listen, mode: type, text: Multī cīvēs Lūciō favent., translation: Muchos
                     ciudadanos apoyan a Lucio. }
@@ -470,14 +470,14 @@ lessons:
             from: la
             prompt: Cum cīvēs Lūcium vīdissent, eum salūtāvērunt.
             answers: [
-                    'Cuando los ciudadanos vieron a [Lucius|Lucio], lo saludaron.',
+                    'Cuando los ciudadanos vieron a [Lucio|Lucius], lo saludaron.',
                     'Cuando los ciudadanos
-                    [vieron|habían visto|hubieron visto] a [Lucius|Lucio], lo saludaron.',
-                    'Al ver a [Lucius|Lucio],
+                    [vieron|habían visto|hubieron visto] a [Lucio|Lucius], lo saludaron.',
+                    'Al ver a [Lucio|Lucius],
                     los ciudadanos lo saludaron.',
-                    'Los ciudadanos, al ver a [Lucius|Lucio], lo saludaron.',
+                    'Los ciudadanos, al ver a [Lucio|Lucius], lo saludaron.',
                     'Cuando
-                    los ciudadanos vieron a [Lucius|Lucio], le saludaron.',
+                    los ciudadanos vieron a [Lucio|Lucius], le saludaron.',
                 ]
     - id: so-great
       title: Tan cansado que se durmió
@@ -545,12 +545,12 @@ lessons:
             from: la
             prompt: Tanta erat turba ut nēmō Lūcium vidēre posset.
             answers: [
-                    'La multitud era tan grande que nadie podía ver a [Lucius|Lucio].',
+                    'La multitud era tan grande que nadie podía ver a [Lucio|Lucius].',
                     'Había tanta gente
-                    que nadie podía ver a [Lucius|Lucio].',
+                    que nadie podía ver a [Lucio|Lucius].',
                     'La muchedumbre era tan grande que nadie podía ver
-                    a [Lucius|Lucio].',
-                    'Era tan grande la multitud que nadie podía ver a [Lucius|Lucio].',
+                    a [Lucio|Lucius].',
+                    'Era tan grande la multitud que nadie podía ver a [Lucio|Lucius].',
                 ]
           - { id: so-great-06, type: listen, mode: type, text: Tot iocōs nārrāvit ut omnēs rīdērent., translation: Contó
                     tantos chistes que todos se rieron. }
@@ -581,14 +581,14 @@ lessons:
             from: la
             prompt: Lūcius cīvibus tantum prōmīsit ut eum amārent.
             answers: [
-                    '[Lucius|Lucio] prometió tanto a los ciudadanos que lo [querían|amaban].',
-                    '[Lucius|Lucio]
+                    '[Lucio|Lucius] prometió tanto a los ciudadanos que lo [querían|amaban].',
+                    '[Lucio|Lucius]
                     les prometió tanto a los ciudadanos que lo [querían|amaban].',
-                    '[Lucius|Lucio] prometió tantas
+                    '[Lucio|Lucius] prometió tantas
                     cosas a los ciudadanos que lo [querían|amaban].',
-                    '[Lucius|Lucio] les prometió tantas cosas
+                    '[Lucio|Lucius] les prometió tantas cosas
                     a los ciudadanos que lo [querían|amaban].',
-                    '[Lucius|Lucio] prometió tanto a los ciudadanos
+                    '[Lucio|Lucius] prometió tanto a los ciudadanos
                     que le [querían|amaban].',
                 ]
     - id: voting
@@ -769,15 +769,16 @@ test:
       type: translate
       from: la
       prompt: Pater Sextō imperāvit nē in mūrīs scrīberet.
-      answers: [
-              '[Papá|Mi padre|El padre] le [ordenó|mandó|dijo] a Sexto que no escribiera en las paredes.',
-              '[Papá|Mi padre|El padre] le [ordenó|mandó|dijo] a Sexto que no escribiese en las paredes.',
-              '[Papá|Mi
-              padre|El padre] [ordenó|mandó] a Sexto que no [escribiera|escribiese] en las paredes.',
-              '[Papá|Mi
-              padre|El padre] le [ordenó|mandó|dijo] a Sexto que no [escribiera|escribiese] en los muros.',
-              '[Papá|Mi padre|El padre] le prohibió a Sexto escribir en las paredes.',
-          ]
+      answers:
+          - '[Papá|Mi padre|El padre] le [ordenó|mandó|dijo] a [Sexto|Sextus] que no escribiera en las paredes.'
+          - '[Papá|Mi padre|El padre] le [ordenó|mandó|dijo] a [Sexto|Sextus] que no escribiese en las paredes.'
+          - >-
+              [Papá|Mi padre|El padre] [ordenó|mandó] a [Sexto|Sextus] que no [escribiera|escribiese] en las
+              paredes.
+          - >-
+              [Papá|Mi padre|El padre] le [ordenó|mandó|dijo] a [Sexto|Sextus] que no [escribiera|escribiese]
+              en los muros.
+          - '[Papá|Mi padre|El padre] le prohibió a [Sexto|Sextus] escribir en las paredes.'
     - id: the-election-test-03
       type: choose
       from: es
@@ -801,12 +802,12 @@ test:
       from: la
       prompt: Lūcius aedīlis factus est!
       answers: [
-              '¡[Lucius|Lucio] ha sido elegido edil!',
-              '¡[Lucius|Lucio] ha sido nombrado edil!',
-              '¡[Lucius|Lucio]
+              '¡[Lucio|Lucius] ha sido elegido edil!',
+              '¡[Lucio|Lucius] ha sido nombrado edil!',
+              '¡[Lucio|Lucius]
               ha llegado a edil!',
-              '¡[Lucius|Lucio] fue elegido edil!',
-              '¡[Lucius|Lucio] se ha hecho edil!',
+              '¡[Lucio|Lucius] fue elegido edil!',
+              '¡[Lucio|Lucius] se ha hecho edil!',
           ]
     - id: the-election-test-07
       type: gap

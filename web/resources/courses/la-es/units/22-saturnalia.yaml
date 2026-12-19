@@ -331,14 +331,14 @@ lessons:
             from: la
             prompt: Utinam Titus Athēnīs ad nōs veniat!
             answers: [
-                    ¡Ojalá venga Tito de Atenas a vernos!,
-                    '¡Ojalá [Titus|Tito] venga [a vernos |]desde
-                    Atenas!',
-                    '¡Ojalá [Titus|Tito] venga de Atenas a [vernos|nuestra casa|casa]!',
-                    '¡Ojalá [Titus|Tito]
-                    venga con nosotros desde Atenas!',
-                    '¡Ojalá venga [Titus|Tito] [de|desde] Atenas a [vernos|nuestra
-                    casa]!',
+                    '¡Ojalá venga [Tito|Titus] de Atenas a vernos!',
+                    '¡Ojalá [Tito|Titus] venga [a vernos
+                    |]desde Atenas!',
+                    '¡Ojalá [Tito|Titus] venga de Atenas a [vernos|nuestra casa|casa]!',
+                    '¡Ojalá
+                    [Tito|Titus] venga con nosotros desde Atenas!',
+                    '¡Ojalá venga [Tito|Titus] [de|desde] Atenas
+                    a [vernos|nuestra casa]!',
                 ]
     - id: so-that
       title: Para que todos lo vean
@@ -402,8 +402,8 @@ lessons:
             from: la
             prompt: Lūcius ad templum it ut sacrificium faciat.
             answers: [
-                    '[Lucius|Lucio] va al templo a [hacer|ofrecer] un sacrificio.',
-                    '[Lucius|Lucio] va al
+                    '[Lucio|Lucius] va al templo a [hacer|ofrecer] un sacrificio.',
+                    '[Lucio|Lucius] va al
                     templo para [hacer|ofrecer] un sacrificio.',
                 ]
           - id: so-that-06
@@ -442,11 +442,11 @@ lessons:
             prompt: Pater Marcum Athēnās mīsit ut philosophiam discat.
             answers:
                 - >-
-                    [Papá|Mi padre|El padre] envió a Marco a Atenas [para que aprendiera|para que aprendiese|a aprender|para
-                    aprender|a estudiar|para estudiar|para que estudiara|para que estudiase] filosofía.
+                    [Papá|Mi padre|El padre] envió a [Marco|Marcus] a Atenas [para que aprendiera|para que aprendiese|a
+                    aprender|para aprender|a estudiar|para estudiar|para que estudiara|para que estudiase] filosofía.
                 - >-
-                    [Papá|Mi padre|El padre] mandó a Marco a Atenas [para que aprendiera|para que aprendiese|a aprender|para
-                    aprender|a estudiar|para estudiar|para que estudiara|para que estudiase] filosofía.
+                    [Papá|Mi padre|El padre] mandó a [Marco|Marcus] a Atenas [para que aprendiera|para que aprendiese|a
+                    aprender|para aprender|a estudiar|para estudiar|para que estudiara|para que estudiase] filosofía.
     - id: asks-that
       title: Les ordena que se callen
       tip: >-
@@ -515,10 +515,11 @@ lessons:
             type: translate
             from: la
             prompt: Quīntus Marcō persuādet ut carmen scrībat.
-            answers:
-                [
-                    '[Quintus|Quinto] [convence|persuade] a Marco [de que|para que] escriba un poema.',
-                    '[Quintus|Quinto] [convence|persuade] a Marco [de que|para que] escriba una canción.',
+            answers: [
+                    '[Quinto|Quintus] [convence|persuade] a [Marco|Marcus] [de que|para que] escriba un
+                    poema.',
+                    '[Quinto|Quintus] [convence|persuade] a [Marco|Marcus] [de que|para que] escriba
+                    una canción.',
                 ]
           - { id: asks-that-06, type: listen, mode: type, text: Omnēs rēgī pārent., translation: Todos obedecen
                     al rey. }
@@ -734,7 +735,7 @@ test:
       type: translate
       from: la
       prompt: Utinam Titus adsit!
-      answers: ['¡Ojalá esté aquí [Titus|Tito]!', '¡Ojalá [Titus|Tito] esté aquí!', '¡Que esté aquí [Titus|Tito]!']
+      answers: ['¡Ojalá esté aquí [Tito|Titus]!', '¡Ojalá [Tito|Titus] esté aquí!', '¡Que esté aquí [Tito|Titus]!']
     - id: saturnalia-test-03
       type: choose
       from: es

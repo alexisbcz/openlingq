@@ -583,11 +583,12 @@ lessons:
             from: la
             prompt: Marcus, ad forum veniēns, Quīntum vīdit.
             answers: [
-                    'Marco, [viniendo|al venir|cuando venía|cuando iba] al foro, vio a [Quintus|Quinto].',
-                    '[Al venir|Cuando venía|Cuando iba] al foro, Marco vio a [Quintus|Quinto].',
-                    'Marco vio a [Quintus|Quinto]
-                    [cuando venía|cuando iba|al ir|yendo] al foro.',
-                    'Viniendo al foro, Marco vio a [Quintus|Quinto].',
+                    '[Marco|Marcus], [viniendo|al venir|cuando venía|cuando iba] al foro, vio a [Quinto|Quintus].',
+                    '[Al venir|Cuando venía|Cuando iba] al foro, [Marco|Marcus] vio a [Quinto|Quintus].',
+                    '[Marco|Marcus]
+                    vio a [Quinto|Quintus] [cuando venía|cuando iba|al ir|yendo] al foro.',
+                    'Viniendo al foro,
+                    [Marco|Marcus] vio a [Quinto|Quintus].',
                 ]
     - id: wedding
       title: Ubi tū Gāius, ego Gāia
@@ -753,13 +754,11 @@ test:
       from: la
       prompt: Iūlia diū cum mātre locūta est.
       answers: [
-              'Julia habló [mucho tiempo|largo rato|mucho rato|un buen rato] con su madre.',
-              'Julia
-              estuvo hablando [mucho tiempo|largo rato|mucho rato|un buen rato] con su madre.',
-              'Julia habló
-              con su madre [mucho tiempo|largo rato|mucho rato|un buen rato].',
-              'Julia estuvo hablando con
-              su madre [mucho tiempo|largo rato|mucho rato|un buen rato].',
+              '[Julia|Iulia] habló [mucho tiempo|largo rato|mucho rato|un buen rato] con su madre.',
+              '[Julia|Iulia] estuvo hablando [mucho tiempo|largo rato|mucho rato|un buen rato] con su madre.',
+              '[Julia|Iulia] habló con su madre [mucho tiempo|largo rato|mucho rato|un buen rato].',
+              '[Julia|Iulia]
+              estuvo hablando con su madre [mucho tiempo|largo rato|mucho rato|un buen rato].',
           ]
     - id: a-wedding-test-03
       type: choose

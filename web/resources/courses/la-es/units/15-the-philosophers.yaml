@@ -131,14 +131,14 @@ lessons:
             from: la
             prompt: Dēmētrius, quī scholam habet, multa docet.
             answers: [
-                    'Demetrio, que tiene una escuela, enseña muchas cosas.',
-                    'Demetrio, quien tiene una
-                    escuela, enseña muchas cosas.',
-                    'Demetrio, que tiene una escuela, enseña mucho.',
-                    'Demetrio,
-                    quien tiene una escuela, enseña mucho.',
-                    'Demetrio, el cual tiene una escuela, enseña muchas
-                    cosas.',
+                    '[Demetrio|Demetrius], que tiene una escuela, enseña muchas cosas.',
+                    '[Demetrio|Demetrius],
+                    quien tiene una escuela, enseña muchas cosas.',
+                    '[Demetrio|Demetrius], que tiene una escuela,
+                    enseña mucho.',
+                    '[Demetrio|Demetrius], quien tiene una escuela, enseña mucho.',
+                    '[Demetrio|Demetrius],
+                    el cual tiene una escuela, enseña muchas cosas.',
                 ]
           - id: who-06
             type: listen
@@ -302,10 +302,11 @@ lessons:
             prompt: Puella cui Quīntus rosās dedit Iūlia est.
             answers:
                 - >-
-                    La chica a [quien|la que|la cual] [Quintus|Quinto] [dio|regaló|le dio|le regaló] [las |unas
-                    |]rosas es Julia.
-                - La chica a [quien|la que|la cual] [Quintus|Quinto] ha [dado|regalado] [las |unas |]rosas es
-                  Julia.
+                    La chica a [quien|la que|la cual] [Quinto|Quintus] [dio|regaló|le dio|le regaló] [las |unas
+                    |]rosas es [Julia|Iulia].
+                - >-
+                    La chica a [quien|la que|la cual] [Quinto|Quintus] ha [dado|regalado] [las |unas |]rosas es
+                    [Julia|Iulia].
           - id: to-whom-06
             type: listen
             mode: pick
@@ -466,12 +467,13 @@ lessons:
             type: translate
             from: la
             prompt: Philippus, cum quō habitō, mē cotīdiē ad scholam dūcit.
-            answers: [
-                    'Filipo, con [quien|el que|el cual] vivo, me lleva [todos los días|cada día|a diario]
-                    a la escuela.',
-                    'Filipo, con [quien|el que|el cual] vivo, me lleva a la escuela [todos los
-                    días|cada día|a diario].',
-                ]
+            answers:
+                - >-
+                    [Filipo|Philippus], con [quien|el que|el cual] vivo, me lleva [todos los días|cada día|a diario]
+                    a la escuela.
+                - >-
+                    [Filipo|Philippus], con [quien|el que|el cual] vivo, me lleva a la escuela [todos los días|cada
+                    día|a diario].
     - id: philosophers
       title: Lo que dicen los filósofos
       tip: >-
@@ -656,13 +658,13 @@ test:
       from: la
       prompt: Titus, quī voluptātem amat, Epicūrēus est.
       answers: [
-              '[Titus|Tito], que ama el placer, es epicúreo.',
-              '[Titus|Tito], quien ama el placer, es
+              '[Tito|Titus], que ama el placer, es epicúreo.',
+              '[Tito|Titus], quien ama el placer, es
               epicúreo.',
-              '[Titus|Tito], al que le gusta el placer, es epicúreo.',
-              '[Titus|Tito], a quien
+              '[Tito|Titus], al que le gusta el placer, es epicúreo.',
+              '[Tito|Titus], a quien
               le gusta el placer, es epicúreo.',
-              '[Titus|Tito], que ama el placer, es un epicúreo.',
+              '[Tito|Titus], que ama el placer, es un epicúreo.',
           ]
     - id: the-philosophers-test-08
       type: gap
