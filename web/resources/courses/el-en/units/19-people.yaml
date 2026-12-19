@@ -1,0 +1,829 @@
+id: people
+title: The people around me
+description: 'Describe what people look like and what they are like, and say who is who: relative clauses with που and ο οποίος, and όποιος, όπου and όποτε.'
+cefr: B1
+
+words:
+    # Lesson looks
+    - { text: μάτια, gloss: eyes, lemma: μάτι }
+    - { text: ξανθός, gloss: blond; fair-haired }
+    - { text: ξανθή, gloss: blonde; fair-haired (of a woman), lemma: ξανθός }
+    - { text: ξανθά, gloss: 'blond (with neuter plural words, like μαλλιά)', lemma: ξανθός }
+    - { text: καστανά, gloss: brown (of hair or eyes; with neuter plural words), lemma: καστανός }
+    - { text: καστανός, gloss: brown (of hair or eyes); chestnut }
+    - { text: μελαχρινός, gloss: dark-haired; dark }
+    - { text: μελαχρινή, gloss: dark-haired (of a woman), lemma: μελαχρινός }
+    - { text: σγουρά, gloss: 'curly (with neuter plural words, like μαλλιά)', lemma: σγουρός }
+    - { text: σγουρός, gloss: curly }
+    - { text: ίσια, gloss: straight (of hair; with neuter plural words), lemma: ίσιος }
+    - { text: ίσιος, gloss: straight }
+    - { text: γαλανά, gloss: blue (of eyes; with neuter plural words), lemma: γαλανός }
+    - { text: γαλανός, gloss: blue (of eyes or the sky) }
+    - { text: γυαλιά, gloss: glasses; spectacles }
+    - { text: μούσι, gloss: beard }
+    - { text: αδύνατος, gloss: thin; slim; weak }
+    - { text: αδύνατη, gloss: thin; slim (of a woman), lemma: αδύνατος }
+    - { text: όμορφος, gloss: beautiful; handsome }
+    - { text: όμορφη, gloss: beautiful; pretty (of a woman), lemma: όμορφος }
+    - { text: φοράω, gloss: I wear }
+    - { text: φοράει, gloss: he wears; she wears; he is wearing, lemma: φοράω }
+    - { text: πράσινα, gloss: green (with neuter plural words), lemma: πράσινος }
+    - { text: πράσινος, gloss: green }
+
+    # Lesson character
+    - { text: χαρακτήρα, gloss: character; personality (after a verb or a preposition), lemma: χαρακτήρας }
+    - { text: χαρακτήρας, gloss: character; personality }
+    - { text: έξυπνος, gloss: clever; smart; intelligent }
+    - { text: έξυπνη, gloss: clever; smart (of a woman), lemma: έξυπνος }
+    - { text: ευγενικός, gloss: polite; kind }
+    - { text: ευγενική, gloss: polite; kind (of a woman), lemma: ευγενικός }
+    - { text: τεμπέλης, gloss: lazy }
+    - { text: τεμπέλα, gloss: lazy (of a woman), lemma: τεμπέλης }
+    - { text: εργατικός, gloss: hard-working }
+    - { text: εργατική, gloss: hard-working (of a woman), lemma: εργατικός }
+    - { text: ντροπαλός, gloss: shy }
+    - { text: ντροπαλή, gloss: shy (of a woman), lemma: ντροπαλός }
+    - { text: φιλικός, gloss: friendly }
+    - { text: φιλική, gloss: friendly (of a woman), lemma: φιλικός }
+    - { text: σοβαρός, gloss: serious }
+    - { text: θυμωμένος, gloss: angry }
+    - { text: θυμωμένη, gloss: angry (of a woman), lemma: θυμωμένος }
+    - { text: χαρούμενη, gloss: happy; cheerful (of a woman), lemma: χαρούμενος }
+    - { text: δάσκαλός, gloss: 'teacher (δάσκαλος, with a second tonos before μου, μας…)', lemma: δάσκαλος }
+
+    # Lesson who-that
+    - { text: κοπέλα, gloss: girl; young woman; girlfriend }
+    - { text: αγόρι, gloss: boy; boyfriend }
+    - { text: κορίτσι, gloss: girl }
+    - { text: γειτόνισσα, gloss: neighbour; neighbor (a woman) }
+    - { text: συνάδελφος, gloss: colleague }
+    - { text: συνάδελφοι, gloss: colleagues, lemma: συνάδελφος }
+    - { text: έδωσες, gloss: you gave (to a friend), lemma: δίνω }
+    - { text: δουλεύουμε, gloss: we work, lemma: δουλεύω }
+    - { text: γνωρίσαμε, gloss: we met (for the first time), lemma: γνωρίζω }
+    - { text: μιλούσες, gloss: you were talking; you used to talk (to a friend), lemma: μιλάω }
+    - { text: μαζί μου, gloss: with me }
+
+    # Lesson which
+    - { text: οποίος, gloss: 'who; which (in ο οποίος, written and formal)' }
+    - { text: οποία, gloss: 'who; which (with feminine words, in η οποία)', lemma: οποίος }
+    - {
+          text: οποίο,
+          gloss: 'who; which (with neuter words, or masculine after a verb, in το οποίο, τον οποίο)',
+          lemma: οποίος,
+      }
+    - { text: οποίους, gloss: 'whom; which (masculine plural, after a verb or a preposition)', lemma: οποίος }
+    - { text: οποίες, gloss: 'whom; which (feminine plural, after a verb or a preposition)', lemma: οποίος }
+    - { text: εταιρεία, gloss: company; firm }
+    - { text: εταιρείας, gloss: of the company, lemma: εταιρεία }
+    - { text: διευθυντής, gloss: manager; director; head }
+    - { text: διευθύντρια, gloss: manager; director (a woman) }
+    - { text: ζητάμε, gloss: we are looking for; we ask for, lemma: ζητάω }
+    - { text: ζητάω, gloss: I ask for; I look for }
+    - { text: γεννήθηκα, gloss: I was born, lemma: γεννιέμαι }
+    - { text: γεννιέμαι, gloss: I am born }
+    - { text: φοιτητές, gloss: students (at university), lemma: φοιτητής }
+    - { text: συνάδελφο, gloss: colleague (after a verb or a preposition), lemma: συνάδελφος }
+    - { text: κορίτσια, gloss: girls, lemma: κορίτσι }
+
+    # Lesson whoever
+    - { text: όποιος, gloss: whoever; anyone who }
+    - { text: όποια, gloss: whoever; whichever (with feminine words), lemma: όποιος }
+    - { text: όπου, gloss: wherever; where }
+    - { text: όποτε, gloss: whenever; any time }
+    - { text: ξέρει κανείς, gloss: who knows; you never know }
+    - { text: κανείς, gloss: anyone; no one (another form of κανένας), lemma: κανένας }
+    - { text: βοηθάμε, gloss: we help, lemma: βοηθάω }
+    - { text: ανοίγει, gloss: he opens; she opens; it opens, lemma: ανοίγω }
+    - { text: βοηθήσει, gloss: 'help (he, she; one time, after να or θα)', lemma: βοηθάω }
+    - { text: κυρίας, gloss: of the lady; Mrs (in the genitive), lemma: κυρία }
+    - { text: ξενοδοχεία, gloss: hotels, lemma: ξενοδοχείο }
+    - { text: καθίσετε, gloss: 'you sit (polite, or to several people; one time, after να or θα)', lemma: κάθομαι }
+    - { text: ας, gloss: "let (in ας έρθει: let him come; ας πάμε: let's go)" }
+    - { text: οργανώνει, gloss: he organises; she organizes, lemma: οργανώνω }
+    - { text: οργανώνω, gloss: I organise; I organize }
+    - { text: συναδέλφους, gloss: colleagues (after a verb or a preposition), lemma: συνάδελφος }
+    - { text: σοβαρή, gloss: serious (of a woman), lemma: σοβαρός }
+    - { text: δίκαιη, gloss: fair; just (of a woman), lemma: δίκαιος }
+    - { text: δίκαιος, gloss: fair; just }
+    - { text: αρχή, gloss: 'beginning; start; in στην αρχή: at first' }
+    - { text: καφενείο, gloss: traditional café; coffee house }
+    - { text: φρέντο, gloss: iced espresso (freddo) }
+    - { text: υπέροχοι, gloss: wonderful (masculine plural), lemma: υπέροχος }
+    - { text: υπέροχος, gloss: wonderful; marvellous }
+    - { text: πολλή, gloss: much; a lot of (with feminine words), lemma: πολύς }
+    - { text: ο ένας τον άλλο, gloss: each other; one another }
+    - { text: τριών, gloss: 'three (in the genitive, as in είκοσι τριών χρονών)', lemma: τρεις }
+    - { text: φέρνει, gloss: he brings; she brings, lemma: φέρνω }
+    - { text: γειτόνισσά, gloss: 'neighbour (γειτόνισσα, with a second tonos before μου, μας…)', lemma: γειτόνισσα }
+
+lessons:
+    - id: looks
+      title: 'What does she look like?'
+      tip: >-
+          To ask what someone looks like, say πώς είναι;. Hair, τα μαλλιά, is plural
+          in Greek, so its adjectives are neuter plural: έχει ξανθά, σγουρά μαλλιά.
+          Eyes are τα μάτια: blue eyes are γαλανά or μπλε μάτια. Γυαλιά, "glasses", is
+          plural too: φοράει γυαλιά. Μελαχρινός is someone with dark hair.
+      words:
+          [
+              μάτια,
+              ξανθός,
+              ξανθή,
+              ξανθά,
+              καστανά,
+              καστανός,
+              μελαχρινός,
+              μελαχρινή,
+              σγουρά,
+              σγουρός,
+              ίσια,
+              ίσιος,
+              γαλανά,
+              γαλανός,
+              γυαλιά,
+              μούσι,
+              αδύνατος,
+              αδύνατη,
+              όμορφος,
+              όμορφη,
+              φοράω,
+              φοράει,
+              πράσινα,
+              πράσινος,
+          ]
+      exercises:
+          - id: looks-01
+            type: match
+            pairs:
+                - [μάτια, eyes]
+                - [γυαλιά, glasses]
+                - [μούσι, beard]
+                - [ξανθός, blond]
+                - [αδύνατος, thin]
+
+          - id: looks-02
+            type: choose
+            prompt: Η Μαρία έχει καστανά μαλλιά.
+            choices: [Maria has brown hair., Maria has blond hair., Maria has brown eyes.]
+            answer: Maria has brown hair.
+
+          - id: looks-03
+            type: gap
+            text: Ο Νίκος έχει μαύρα ___.
+            translation: Nikos has black hair.
+            choices: [μαλλιά, μάτι]
+            answers: [μαλλιά]
+
+          - id: looks-04
+            type: gap
+            text: Η αδερφή μου είναι ψηλή και ___.
+            translation: My sister is tall and slim.
+            choices: [αδύνατη, αδύνατος]
+            answers: [αδύνατη]
+
+          - id: looks-05
+            type: translate
+            prompt: Ο παππούς μου φοράει γυαλιά.
+            answers: [My grandfather wears glasses., My grandpa wears glasses.]
+
+          - id: looks-06
+            type: translate
+            from: en
+            prompt: 'What does your brother look like? (to a friend)'
+            answers: [Πώς είναι ο αδερφός σου;]
+
+          - id: looks-07
+            type: listen
+            mode: pick
+            text: Έχει γαλανά μάτια και ξανθά μαλλιά.
+            translation: She has blue eyes and blond hair.
+            choices:
+                [
+                    Έχει γαλανά μάτια και ξανθά μαλλιά.,
+                    Έχει πράσινα μάτια και ξανθά μαλλιά.,
+                    Έχει γαλανά μάτια και καστανά μαλλιά.,
+                ]
+
+          - id: looks-08
+            type: build
+            from: en
+            prompt: He has a black beard.
+            answer: Έχει μαύρο μούσι.
+            distractors: [μαύρα, μάτια]
+
+          - id: looks-09
+            type: listen
+            mode: type
+            text: Η Ελένη έχει σγουρά μαλλιά.
+            translation: Eleni has curly hair.
+
+          - id: looks-10
+            type: translate
+            from: en
+            prompt: She is very beautiful.
+            answers: [Είναι πολύ όμορφη., Αυτή είναι πολύ όμορφη.]
+
+          - id: looks-11
+            type: choose
+            from: en
+            prompt: dark-haired (of a woman)
+            choices: [μελαχρινή, ξανθή, αδύνατη]
+            answer: μελαχρινή
+
+          - id: looks-12
+            type: translate
+            prompt: Τι φοράει η Σοφία σήμερα;
+            answers: ['What is Sofia wearing today?']
+
+          - id: looks-13
+            type: speak
+            text: 'Ο φίλος μου είναι ψηλός, μελαχρινός και φοράει γυαλιά.'
+            translation: 'My friend is tall, dark-haired and wears glasses.'
+
+    - id: character
+      title: 'What is he like?'
+      tip: >-
+          Character adjectives agree like the others: ο Νίκος είναι έξυπνος, η Άννα
+          είναι έξυπνη. Τεμπέλης, "lazy", has its own feminine, τεμπέλα. Και… και is
+          "both… and": είναι και έξυπνη και ευγενική. Πώς είναι; asks about looks and
+          character alike; τι χαρακτήρα έχει; asks only about character.
+      words:
+          [
+              χαρακτήρα,
+              χαρακτήρας,
+              έξυπνος,
+              έξυπνη,
+              ευγενικός,
+              ευγενική,
+              τεμπέλης,
+              τεμπέλα,
+              εργατικός,
+              εργατική,
+              ντροπαλός,
+              ντροπαλή,
+              φιλικός,
+              φιλική,
+              σοβαρός,
+              θυμωμένος,
+              θυμωμένη,
+              χαρούμενη,
+              δάσκαλός,
+          ]
+      exercises:
+          - id: character-01
+            type: match
+            pairs:
+                - [έξυπνος, clever]
+                - [ευγενικός, polite]
+                - [τεμπέλης, lazy]
+                - [ντροπαλός, shy]
+                - [σοβαρός, serious]
+
+          - id: character-02
+            type: choose
+            prompt: Η Άννα είναι πολύ εργατική.
+            choices: [Anna is very hard-working., Anna is very lazy., Anna is very shy.]
+            answer: Anna is very hard-working.
+
+          - id: character-03
+            type: gap
+            text: Η Σοφία είναι και έξυπνη ___ ευγενική.
+            translation: Sofia is both clever and polite.
+            choices: [και, ή]
+            answers: [και]
+
+          - id: character-04
+            type: translate
+            prompt: Τι χαρακτήρα έχει ο Κώστας;
+            answers: ['What is Kostas like?', 'What kind of person is Kostas?']
+
+          - id: character-05
+            type: translate
+            from: en
+            prompt: 'My sister is lazy, but very friendly.'
+            answers: ['Η αδερφή μου είναι τεμπέλα, αλλά πολύ φιλική.', 'Η αδερφή μου είναι τεμπέλα, όμως πολύ φιλική.']
+
+          - id: character-06
+            type: listen
+            mode: pick
+            text: Ο δάσκαλός μας ήταν πολύ σοβαρός.
+            translation: Our teacher was very serious.
+            choices:
+                [
+                    Ο δάσκαλός μας ήταν πολύ σοβαρός.,
+                    Ο δάσκαλός μας ήταν πολύ αστείος.,
+                    Ο δάσκαλός μας ήταν πολύ αυστηρός.,
+                ]
+
+          - id: character-07
+            type: build
+            from: en
+            prompt: 'Why are you angry? (to a woman friend)'
+            answer: Γιατί είσαι θυμωμένη;
+            distractors: [θυμωμένος, επειδή]
+
+          - id: character-08
+            type: listen
+            mode: type
+            text: Ο Τομ είναι πολύ ευγενικός.
+            translation: Tom is very polite.
+
+          - id: character-09
+            type: translate
+            from: en
+            prompt: He is clever and hard-working.
+            answers: [Είναι έξυπνος και εργατικός., Είναι και έξυπνος και εργατικός.]
+
+          - id: character-10
+            type: choose
+            from: en
+            prompt: shy (of a woman)
+            choices: [ντροπαλή, ντροπαλός, φιλική]
+            answer: ντροπαλή
+
+          - id: character-11
+            type: translate
+            prompt: Η γιαγιά μου ήταν πάντα χαρούμενη.
+            answers: ['My grandmother was always [happy|cheerful].', 'My grandma was always [happy|cheerful].']
+
+          - id: character-12
+            type: speak
+            text: 'Ο Δημήτρης είναι σοβαρός, αλλά πολύ καλός άνθρωπος.'
+            translation: 'Dimitris is serious, but a very good person.'
+
+    - id: who-that
+      title: The friend who lives in London
+      tip: >-
+          Που, with no tonos, joins a description to a noun: ο φίλος που μένει στο
+          Λονδίνο, "the friend who lives in London"; η ταινία που είδαμε, "the film we
+          saw". It never changes, and Greek never leaves it out, as English leaves out
+          "that". Πού; with a tonos is "where?".
+      words:
+          [
+              κοπέλα,
+              αγόρι,
+              κορίτσι,
+              γειτόνισσα,
+              συνάδελφος,
+              συνάδελφοι,
+              έδωσες,
+              δουλεύουμε,
+              γνωρίσαμε,
+              μιλούσες,
+              μαζί μου,
+          ]
+      exercises:
+          - id: who-that-01
+            type: match
+            pairs:
+                - [κοπέλα, young woman]
+                - [αγόρι, boy]
+                - [κορίτσι, girl]
+                - [γειτόνισσα, neighbour]
+                - [συνάδελφος, colleague]
+
+          - id: who-that-02
+            type: choose
+            prompt: Ο φίλος που μένει στο Λονδίνο είναι ο Τομ.
+            choices:
+                [
+                    The friend who lives in London is Tom.,
+                    The friend who lived in London was Tom.,
+                    Tom lives with a friend in London.,
+                ]
+            answer: The friend who lives in London is Tom.
+
+          - id: who-that-03
+            type: gap
+            text: Η ταινία ___ είδαμε ήταν πολύ καλή.
+            translation: The film we saw was very good.
+            choices: [που, πού, ότι]
+            answers: [που]
+
+          - id: who-that-04
+            type: gap
+            text: Πού είναι το βιβλίο που σου ___;
+            translation: 'Where is the book I gave you?'
+            choices: [έδωσα, έδωσες, δώσε]
+            answers: [έδωσα]
+
+          - id: who-that-05
+            type: translate
+            prompt: Η κοπέλα που μιλούσε με τον Νίκο είναι η αδερφή του.
+            answers:
+                [
+                    The girl who was talking to Nikos is his sister.,
+                    'The [girl|young woman] [who|that] was talking [to|with] Nikos is his sister.',
+                ]
+
+          - id: who-that-06
+            type: translate
+            from: en
+            prompt: The colleague who works with me is from Crete.
+            answers:
+                [
+                    Ο συνάδελφος που δουλεύει μαζί μου είναι από την Κρήτη.,
+                    Η συνάδελφος που δουλεύει μαζί μου είναι από την Κρήτη.,
+                ]
+
+          - id: who-that-07
+            type: listen
+            mode: pick
+            text: Το αγόρι που παίζει κιθάρα είναι ο γιος μου.
+            translation: The boy who is playing the guitar is my son.
+            choices:
+                [
+                    Το αγόρι που παίζει κιθάρα είναι ο γιος μου.,
+                    Το κορίτσι που παίζει κιθάρα είναι η κόρη μου.,
+                    Το αγόρι που παίζει ποδόσφαιρο είναι ο γιος μου.,
+                ]
+
+          - id: who-that-08
+            type: build
+            from: en
+            prompt: This is the cat I found.
+            answer: Αυτή είναι η γάτα που βρήκα.
+            distractors: [πού, ότι]
+
+          - id: who-that-09
+            type: listen
+            mode: type
+            text: Η γειτόνισσα που γνωρίσαμε χτες είναι πολύ φιλική.
+            translation: The neighbour we met yesterday is very friendly.
+
+          - id: who-that-10
+            type: translate
+            from: en
+            prompt: 'Who was the man who was talking to you? (to a friend)'
+            answers: [Ποιος ήταν ο άντρας που σου μιλούσε;, Ποιος ήταν ο κύριος που σου μιλούσε;]
+
+          - id: who-that-11
+            type: choose
+            from: en
+            prompt: the girl who lives here
+            choices: [το κορίτσι που μένει εδώ, το κορίτσι πού μένει εδώ, το κορίτσι ότι μένει εδώ]
+            answer: το κορίτσι που μένει εδώ
+
+          - id: who-that-12
+            type: translate
+            prompt: Οι συνάδελφοι που γνώρισα χτες είναι πολύ καλοί.
+            answers:
+                [
+                    'The colleagues I met yesterday are very [nice|good|kind].',
+                    'The colleagues [that|who] I met yesterday are very [nice|good|kind].',
+                ]
+
+          - id: who-that-13
+            type: speak
+            text: Αυτός είναι ο φίλος που μένει στη Θεσσαλονίκη.
+            translation: This is the friend who lives in Thessaloniki.
+
+    - id: which
+      title: 'With whom, in which'
+      tip: >-
+          In writing and formal speech, Greek also uses ο οποίος, η οποία, το οποίο,
+          "who" or "which". It takes the gender and number of the noun, and its
+          article changes like any other: στον οποίο, με την οποία, για τους οποίους.
+          That makes it the clearest choice after a preposition: η φίλη με την οποία
+          ταξίδεψα, "the friend with whom I travelled". In everyday speech που does
+          the same work.
+      words:
+          [
+              οποίος,
+              οποία,
+              οποίο,
+              οποίους,
+              οποίες,
+              εταιρεία,
+              εταιρείας,
+              διευθυντής,
+              διευθύντρια,
+              ζητάμε,
+              ζητάω,
+              γεννήθηκα,
+              γεννιέμαι,
+              φοιτητές,
+              συνάδελφο,
+              κορίτσια,
+          ]
+      exercises:
+          - id: which-01
+            type: match
+            pairs:
+                - [ο οποίος, 'who, which']
+                - [εταιρεία, company]
+                - [διευθυντής, manager]
+                - [ζητάω, I ask for]
+                - [γεννήθηκα, I was born]
+
+          - id: which-02
+            type: choose
+            prompt: Η φίλη με την οποία ταξίδεψα είναι από την Ισπανία.
+            choices:
+                [
+                    The friend with whom I travelled is from Spain.,
+                    The friend who travelled to Spain is from here.,
+                    I travelled to Spain with my friend.,
+                ]
+            answer: The friend with whom I travelled is from Spain.
+
+          - id: which-03
+            type: gap
+            text: Το σπίτι στο ___ γεννήθηκα είναι στην Κρήτη.
+            translation: The house in which I was born is in Crete.
+            choices: [οποίο, οποία, οποίος]
+            answers: [οποίο]
+
+          - id: which-04
+            type: gap
+            text: Η εταιρεία για την ___ δουλεύω είναι ελληνική.
+            translation: The company I work for is Greek.
+            choices: [οποία, οποίο, που]
+            answers: [οποία]
+
+          - id: which-05
+            type: translate
+            prompt: 'Ο διευθυντής, ο οποίος είναι από την Αθήνα, μιλάει πολύ καλά αγγλικά.'
+            answers:
+                [
+                    'The manager, who is from Athens, speaks English very well.',
+                    'The director, who is from Athens, speaks very good English.',
+                    'The manager, who is from Athens, speaks very good English.',
+                ]
+
+          - id: which-06
+            type: translate
+            from: en
+            prompt: The friends with whom I live are students.
+            answers: [Οι φίλοι με τους οποίους μένω είναι φοιτητές., Οι φίλοι που μένω μαζί τους είναι φοιτητές.]
+
+          - id: which-07
+            type: listen
+            mode: pick
+            text: 'Η διευθύντρια, η οποία είναι πολύ αυστηρή, θέλει να σας δει.'
+            translation: 'The manager, who is very strict, wants to see you.'
+            choices:
+                [
+                    'Η διευθύντρια, η οποία είναι πολύ αυστηρή, θέλει να σας δει.',
+                    'Η διευθύντρια, η οποία είναι πολύ ευγενική, θέλει να σας δει.',
+                    'Ο διευθυντής, ο οποίος είναι πολύ αυστηρός, θέλει να σας δει.',
+                ]
+
+          - id: which-08
+            type: build
+            from: en
+            prompt: The town in which I live is small.
+            answer: Η πόλη στην οποία μένω είναι μικρή.
+            distractors: [οποίο, στο]
+
+          - id: which-09
+            type: listen
+            mode: type
+            text: Ζητάμε έναν συνάδελφο ο οποίος μιλάει ελληνικά.
+            translation: We are looking for a colleague who speaks Greek.
+
+          - id: which-10
+            type: choose
+            from: en
+            prompt: the girls with whom I play
+            choices: [τα κορίτσια με τα οποία παίζω, τα κορίτσια με τις οποίες παίζω, τα κορίτσια με τους οποίους παίζω]
+            answer: τα κορίτσια με τα οποία παίζω
+
+          - id: which-11
+            type: translate
+            prompt: Αυτή είναι η ταβέρνα για την οποία σου είπα.
+            answers:
+                [
+                    This is the taverna I told you about.,
+                    This is the taverna (that) I told you about.,
+                    This is the taverna about which I told you.,
+                ]
+
+          - id: which-12
+            type: speak
+            text: Ο φίλος για τον οποίο σου μίλησα θα έρθει αύριο.
+            translation: The friend I told you about will come tomorrow.
+
+    - id: whoever
+      title: 'Whoever, wherever, whenever'
+      tip: >-
+          Όποιος is "whoever", and agrees like ο οποίος: όποιος θέλει, μπορεί να
+          έρθει, "whoever wants can come". Όπου is "wherever" or "where", and όποτε
+          "whenever": κάτσε όπου θέλεις, έλα όποτε θέλεις. Όσο is "as much as": φάε
+          όσο θέλεις. "Whatever" is ό,τι, written with a comma so as not to read ότι:
+          κάνε ό,τι θέλεις.
+      words:
+          [
+              όποιος,
+              όποια,
+              όπου,
+              όποτε,
+              ξέρει κανείς,
+              κανείς,
+              βοηθάμε,
+              ανοίγει,
+              βοηθήσει,
+              κυρίας,
+              ξενοδοχεία,
+              καθίσετε,
+              ας,
+              οργανώνει,
+              οργανώνω,
+              συναδέλφους,
+              σοβαρή,
+              δίκαιη,
+              δίκαιος,
+              αρχή,
+              καφενείο,
+              φρέντο,
+              υπέροχοι,
+              υπέροχος,
+              πολλή,
+              ο ένας τον άλλο,
+              τριών,
+              φέρνει,
+              γειτόνισσά,
+          ]
+      exercises:
+          - id: whoever-01
+            type: match
+            pairs:
+                - [όποιος, whoever]
+                - [όπου, wherever]
+                - [όποτε, whenever]
+                - [όσο, as much as]
+                - [κανείς, anyone]
+
+          - id: whoever-02
+            type: choose
+            prompt: Έλα όποτε θέλεις.
+            choices: [Come whenever you like., Come when I say., Come every day.]
+            answer: Come whenever you like.
+
+          - id: whoever-03
+            type: gap
+            text: Κάτσε ___ θέλεις.
+            translation: Sit wherever you like.
+            choices: [όπου, όποτε, όποιος]
+            answers: [όπου]
+
+          - id: whoever-04
+            type: gap
+            text: '___ θέλει, μπορεί να έρθει μαζί μας.'
+            translation: Whoever wants can come with us.
+            choices: [Όποιος, Όπου, Όποτε]
+            answers: [Όποιος]
+
+          - id: whoever-05
+            type: translate
+            prompt: Φάε όσο θέλεις.
+            answers: ['Eat as much as you [like|want].', 'Have as much as you [like|want].']
+
+          - id: whoever-06
+            type: translate
+            from: en
+            prompt: 'Wherever you go, call me. (to a friend)'
+            answers:
+                ['Όπου κι αν πας, πάρε με τηλέφωνο.', 'Όπου πας, πάρε με τηλέφωνο.', 'Όπου κι αν πας, τηλεφώνησέ μου.']
+
+          - id: whoever-07
+            type: listen
+            mode: pick
+            text: 'Όποτε πάω στην Κρήτη, μένω στο χωριό.'
+            translation: 'Whenever I go to Crete, I stay in the village.'
+            choices:
+                [
+                    'Όποτε πάω στην Κρήτη, μένω στο χωριό.',
+                    'Όποτε πάω στην Κρήτη, μένω στο ξενοδοχείο.',
+                    'Όταν πήγα στην Κρήτη, έμεινα στο χωριό.',
+                ]
+
+          - id: whoever-08
+            type: build
+            from: en
+            prompt: 'Whoever comes first, opens the shop.'
+            answer: 'Όποιος έρθει πρώτος, ανοίγει το μαγαζί.'
+            distractors: [όπου, πρώτο]
+
+          - id: whoever-09
+            type: listen
+            mode: type
+            text: Μπορείτε να καθίσετε όπου θέλετε.
+            translation: You can sit wherever you like.
+
+          - id: whoever-10
+            type: translate
+            from: en
+            prompt: Take whichever you want. (to a friend; a bag)
+            answers: [Πάρε όποια θέλεις., Πάρε όποια τσάντα θέλεις.]
+
+          - id: whoever-11
+            type: choose
+            from: en
+            prompt: whenever
+            choices: [όποτε, όπου, όσο]
+            answer: όποτε
+
+          - id: whoever-12
+            type: translate
+            prompt: Ποιος ξέρει; Ίσως έρθει.
+            answers:
+                [
+                    'Who knows? [He|She] may come.',
+                    'Who knows? Maybe [he|she] will come.',
+                    'Who knows? [He|She] might come.',
+                ]
+
+          - id: whoever-13
+            type: speak
+            text: 'Όποιος έχει χρόνο, ας έρθει να με βοηθήσει.'
+            translation: 'Whoever has time, let them come and help me.'
+
+# The unit's graded reading: only words the course has taught so far.
+reading:
+    title: Η καινούργια μου δουλειά
+    text: |
+        Από τη Δευτέρα δουλεύω σε μια εταιρεία στο κέντρο της Αθήνας. Είναι μια μικρή εταιρεία που οργανώνει ταξίδια στα ελληνικά νησιά. Ας σας πω για τους συναδέλφους μου.
+        Η διευθύντρια, η κυρία Παπαδοπούλου, είναι μια ψηλή, μελαχρινή κυρία με γυαλιά. Είναι σοβαρή και λίγο αυστηρή, αλλά πολύ δίκαιη. Είναι η κόρη της κυρίας Παπαδοπούλου από την οποία νοικιάζω το διαμέρισμα. Έτσι βρήκα τη δουλειά!
+        Ο Γιώργος είναι ο συνάδελφος με τον οποίο μοιράζομαι το γραφείο. Είναι ένας ψηλός άντρας με μαύρο μούσι και σγουρά μαλλιά. Είναι πολύ αστείος και μιλάει όλη μέρα στο τηλέφωνο. Ξέρει όλα τα ξενοδοχεία της Κρήτης, γιατί η γυναίκα του, η Κατερίνα, είναι από εκεί.
+        Η Ζωή είναι η πιο μικρή από όλους. Είναι είκοσι τριών χρονών, ξανθή, με γαλανά μάτια. Στην αρχή ήταν πολύ ντροπαλή, αλλά τώρα είναι η φίλη μου. Είναι πολύ έξυπνη και εργατική, και μιλάει τέσσερις γλώσσες!
+        Και ο κύριος Κώστας; Είναι ο κύριος που φέρνει τους καφέδες από το καφενείο απέναντι. Δεν δουλεύει στην εταιρεία, αλλά τον ξέρουν όλοι. Ξέρει τι πίνει ο καθένας: ο Γιώργος έναν ελληνικό σκέτο, η Ζωή έναν φρέντο, κι εγώ ένα τσάι.
+        Η δουλειά δεν είναι εύκολη, αλλά οι άνθρωποι με τους οποίους δουλεύω είναι υπέροχοι. Όποτε έχουμε πολλή δουλειά, βοηθάμε ο ένας τον άλλο.
+        Σάρα
+
+# The unit test: new sentences from the whole unit.
+test:
+    - id: people-test-01
+      type: choose
+      prompt: Η κοπέλα που φοράει γυαλιά είναι η αδερφή μου.
+      choices:
+          [
+              The girl who is wearing glasses is my sister.,
+              "My sister is the girl who doesn't wear glasses.",
+              The girl who has blue eyes is my sister.,
+          ]
+      answer: The girl who is wearing glasses is my sister.
+
+    - id: people-test-02
+      type: choose
+      from: en
+      prompt: clever (of a woman)
+      choices: [έξυπνη, έξυπνος, ευγενικός]
+      answer: έξυπνη
+
+    - id: people-test-03
+      type: gap
+      text: Ο φίλος ___ ήρθε χτες είναι από την Ιταλία.
+      translation: The friend who came yesterday is from Italy.
+      choices: [που, πού, όπου]
+      answers: [που]
+
+    - id: people-test-04
+      type: gap
+      text: Η εταιρεία στην ___ δουλεύω είναι μικρή.
+      translation: The company in which I work is small.
+      choices: [οποία, οποίο, οποίος]
+      answers: [οποία]
+
+    - id: people-test-05
+      type: listen
+      mode: pick
+      text: 'Ο Νίκος είναι ψηλός, με καστανά μαλλιά.'
+      translation: 'Nikos is tall, with brown hair.'
+      choices:
+          [
+              'Ο Νίκος είναι ψηλός, με καστανά μαλλιά.',
+              'Ο Νίκος είναι κοντός, με καστανά μαλλιά.',
+              'Ο Νίκος είναι ψηλός, με ξανθά μαλλιά.',
+          ]
+
+    - id: people-test-06
+      type: listen
+      mode: type
+      text: 'Όποιος θέλει καφέ, ας μου πει.'
+      translation: 'Whoever wants coffee, let them tell me.'
+
+    - id: people-test-07
+      type: translate
+      prompt: Η γειτόνισσά μας είναι πολύ ευγενική.
+      answers: [Our neighbour is very polite., 'Our neighbor is very [polite|kind].']
+
+    - id: people-test-08
+      type: translate
+      from: en
+      prompt: The book you gave me is very interesting. (to a friend)
+      answers: [Το βιβλίο που μου έδωσες είναι πολύ ενδιαφέρον.]
+
+    - id: people-test-09
+      type: build
+      from: en
+      prompt: My brother is shy but very friendly.
+      answer: Ο αδερφός μου είναι ντροπαλός αλλά πολύ φιλικός.
+      distractors: [ντροπαλή, φιλική]
+
+    - id: people-test-10
+      type: translate
+      from: en
+      prompt: Sit wherever you like. (polite)
+      answers: [Καθίστε όπου θέλετε.]
