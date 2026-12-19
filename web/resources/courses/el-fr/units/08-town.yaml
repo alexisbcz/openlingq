@@ -1,0 +1,632 @@
+id: around-town
+title: 'En ville'
+description: 'Dire où l’on habite et où l’on va, demander son chemin, prendre le bus ou le ferry, et dire à qui sont les choses.'
+cefr: A1
+
+words:
+    # Lesson in-and-to
+    - { text: στο, gloss: 'au ; dans le ; à la (avec les mots neutres)' }
+    - { text: στη, gloss: 'à la ; dans la ; en (avec les mots féminins)' }
+    - { text: στην, gloss: 'à la ; dans la ; en (avec les mots féminins, devant une voyelle et certaines consonnes)' }
+    - { text: στον, gloss: 'au ; dans le (avec les mots masculins)' }
+    - { text: στα, gloss: 'aux ; dans les (avec les mots neutres au pluriel)' }
+    - { text: πάω, gloss: 'je vais ; aller' }
+    - { text: πας, gloss: 'tu vas', lemma: πάω }
+    - { text: πάει, gloss: 'il va ; elle va', lemma: πάω }
+    - { text: πάμε, gloss: 'nous allons ; allons-y ; on y va', lemma: πάω }
+    - { text: πάτε, gloss: 'vous allez', lemma: πάω }
+    - { text: πάνε, gloss: 'ils vont ; elles vont', lemma: πάω }
+    - { text: φούρνο, gloss: 'boulangerie ; four (après un verbe ou une préposition)', lemma: φούρνος }
+
+    # Lesson home
+    - { text: μένω, gloss: 'j’habite ; je reste' }
+    - { text: μένεις, gloss: 'tu habites', lemma: μένω }
+    - { text: μένει, gloss: 'il habite ; elle habite', lemma: μένω }
+    - { text: μένουμε, gloss: 'nous habitons', lemma: μένω }
+    - { text: μένετε, gloss: 'vous habitez', lemma: μένω }
+    - { text: διαμέρισμα, gloss: 'appartement' }
+    - { text: σαλόνι, gloss: 'salon ; séjour' }
+    - { text: μπάνιο, gloss: 'salle de bains ; bain ; baignade' }
+    - { text: μπαλκόνι, gloss: 'balcon' }
+    - { text: δωμάτια, gloss: 'chambres ; pièces', lemma: δωμάτιο }
+    - { text: κήπος, gloss: 'jardin' }
+    - { text: κήπο, gloss: 'jardin (après un verbe ou une préposition)', lemma: κήπος }
+
+    # Lesson directions
+    - { text: δεξιά, gloss: 'à droite ; droite' }
+    - { text: αριστερά, gloss: 'à gauche ; gauche' }
+    - { text: ευθεία, gloss: 'tout droit' }
+    - { text: κοντά, gloss: 'près ; tout près' }
+    - { text: μακριά, gloss: 'loin' }
+    - { text: δίπλα, gloss: 'à côté' }
+    - { text: απέναντι, gloss: 'en face' }
+    - { text: τράπεζα, gloss: 'banque' }
+    - { text: πλατεία, gloss: 'place' }
+    - { text: μουσείο, gloss: 'musée' }
+    - { text: ξενοδοχείο, gloss: 'hôtel' }
+    - { text: εκκλησία, gloss: 'église' }
+    - { text: μετά, gloss: 'ensuite ; puis ; après' }
+
+    # Lesson transport
+    - { text: λεωφορείο, gloss: 'bus ; autobus' }
+    - { text: πόδια, gloss: 'pieds ; jambes' }
+    - { text: εισιτήριο, gloss: 'billet ; ticket' }
+    - { text: αεροδρόμιο, gloss: 'aéroport' }
+    - { text: λιμάνι, gloss: 'port' }
+    - { text: πλοίο, gloss: 'bateau ; ferry' }
+    - { text: παίρνω, gloss: 'je prends ; prendre' }
+    - { text: παίρνεις, gloss: 'tu prends', lemma: παίρνω }
+    - { text: παίρνει, gloss: 'il prend ; elle prend', lemma: παίρνω }
+    - { text: παίρνουμε, gloss: 'nous prenons', lemma: παίρνω }
+    - { text: για, gloss: 'pour ; à destination de' }
+    - { text: δουλειά, gloss: 'travail ; boulot' }
+    - { text: εισιτήρια, gloss: 'billets', lemma: εισιτήριο }
+
+    # Lesson genitive
+    - { text: κέντρο, gloss: 'centre ; centre-ville' }
+    - { text: πόλης, gloss: 'de la ville', lemma: πόλη }
+    - { text: λεωφορείου, gloss: 'du bus', lemma: λεωφορείο }
+    - { text: μητέρας, gloss: 'de la mère', lemma: μητέρα }
+    - { text: γιαγιάς, gloss: 'de la grand-mère', lemma: γιαγιά }
+    - { text: φίλου, gloss: 'de l’ami', lemma: φίλος }
+    - { text: των, gloss: 'des (au génitif pluriel)' }
+    - { text: παιδιών, gloss: 'des enfants', lemma: παιδί }
+
+lessons:
+    - id: in-and-to
+      title: 'À, en, dans'
+      tip: >-
+          Σε veut dire à la fois « à », « en » et « dans », pour l’endroit où l’on est comme
+          pour celui où l’on va. Devant l’article, il s’y soude, comme « à le » devient
+          « au » : σε + το donne στο, σε + τη(ν) donne στη(ν), σε + τον donne στον, et ainsi
+          de suite : είμαι στο σπίτι, πάω στην Αθήνα, πάμε στον φούρνο. Πάω, « je vais », est
+          accentué sur la terminaison : πάω, πας, πάει, πάμε, πάτε, πάνε. Πάμε! veut aussi
+          dire « allons-y ! ».
+      words: [στο, στη, στην, στον, στα, πάω, πας, πάει, πάμε, πάτε, πάνε, φούρνο]
+      exercises:
+          - id: in-and-to-01
+            type: gap
+            text: Είμαι ___ σπίτι.
+            translation: 'Je suis à la maison.'
+            choices: [στο, στη, στον]
+            answers: [στο]
+
+          - id: in-and-to-02
+            type: gap
+            text: Πάμε ___ θάλασσα;
+            translation: 'On va à la mer ?'
+            choices: [στη, στο, στον]
+            answers: [στη]
+
+          - id: in-and-to-03
+            type: gap
+            text: Ο Νίκος είναι ___ φούρνο.
+            translation: 'Nikos est à la boulangerie.'
+            choices: [στον, στο, στην]
+            answers: [στον]
+
+          - id: in-and-to-04
+            type: match
+            pairs:
+                - [πάω, 'je vais']
+                - [πας, 'tu vas']
+                - [πάει, 'elle va']
+                - [πάμε, 'allons-y']
+                - [πάνε, 'ils vont']
+
+          - id: in-and-to-05
+            type: choose
+            prompt: Πού πας;
+            choices: ['Où vas-tu ?', 'Où es-tu ?', 'Où est-ce ?']
+            answer: 'Où vas-tu ?'
+
+          - id: in-and-to-06
+            type: translate
+            prompt: 'Πάμε στην ταβέρνα!'
+            answers: ['[On va|Allons|Nous allons] à la taverne !']
+
+          - id: in-and-to-07
+            type: translate
+            from: fr
+            prompt: 'Ils vont au marché.'
+            answers: ['Πάνε [στη|στην] λαϊκή.']
+
+          - id: in-and-to-08
+            type: listen
+            mode: pick
+            text: Τα παιδιά είναι στο σπίτι.
+            translation: 'Les enfants sont à la maison.'
+            choices: [Τα παιδιά είναι στο σπίτι., Τα παιδιά είναι στη θάλασσα., Τα παιδιά είναι στο μετρό.]
+
+          - id: in-and-to-09
+            type: build
+            from: fr
+            prompt: 'Demain, je vais à Athènes.'
+            answer: Αύριο πάω στην Αθήνα.
+            answers: [Πάω στην Αθήνα αύριο.]
+            distractors: [πάει, στο]
+
+          - id: in-and-to-10
+            type: listen
+            mode: type
+            text: Πού πάτε;
+            translation: 'Où allez-vous ?'
+
+          - id: in-and-to-11
+            type: translate
+            from: fr
+            prompt: 'Mon livre est dans la cuisine.'
+            answers: [Το βιβλίο μου είναι στην κουζίνα.]
+
+          - id: in-and-to-12
+            type: choose
+            from: fr
+            prompt: 'à la pharmacie'
+            choices: [στο φαρμακείο, στη φαρμακείο, στον φαρμακείο]
+            answer: στο φαρμακείο
+
+          - id: in-and-to-13
+            type: speak
+            text: 'Πάμε στη θάλασσα!'
+            translation: 'Allons à la mer !'
+
+    - id: home
+      title: 'Où habites-tu ?'
+      tip: >-
+          Μένω veut dire « j’habite », et aussi « je reste » : μένω στην Αθήνα, μένω σε ένα
+          διαμέρισμα. Il se conjugue comme έχω : μένω, μένεις, μένει, μένουμε, μένετε, μένουν.
+          En ville, la plupart des Grecs habitent en appartement, un διαμέρισμα, souvent avec
+          un μπαλκόνι où l’on vit une bonne partie de l’année.
+      words: [μένω, μένεις, μένει, μένουμε, μένετε, διαμέρισμα, σαλόνι, μπάνιο, μπαλκόνι, δωμάτια, κήπος, κήπο]
+      exercises:
+          - id: home-01
+            type: choose
+            prompt: Πού μένεις;
+            choices: ['Où habites-tu ?', 'Où vas-tu ?', 'D’où viens-tu ?']
+            answer: 'Où habites-tu ?'
+
+          - id: home-02
+            type: gap
+            text: Εμείς ___ στη Θεσσαλονίκη.
+            translation: 'Nous habitons à Thessalonique.'
+            choices: [μένουμε, μένει, μένεις]
+            answers: [μένουμε]
+
+          - id: home-03
+            type: match
+            pairs:
+                - [διαμέρισμα, 'appartement']
+                - [σαλόνι, 'salon']
+                - [μπάνιο, 'salle de bains']
+                - [μπαλκόνι, 'balcon']
+                - [κήπος, 'jardin']
+
+          - id: home-04
+            type: translate
+            prompt: Μένω σε ένα μικρό διαμέρισμα.
+            answers: ['[J’habite|Je vis] dans un petit appartement.']
+
+          - id: home-05
+            type: translate
+            from: fr
+            prompt: 'L’appartement a trois pièces.'
+            answers: [Το διαμέρισμα έχει τρία δωμάτια.]
+
+          - id: home-06
+            type: listen
+            mode: pick
+            text: Η γιαγιά μένει στην Κρήτη.
+            translation: 'Grand-mère habite en Crète.'
+            choices: [Η γιαγιά μένει στην Κρήτη., Η γιαγιά μένει στη Νάξο., Η γιαγιά πάει στην Κρήτη.]
+
+          - id: home-07
+            type: build
+            from: fr
+            prompt: 'Le chat est sur le balcon.'
+            answer: Η γάτα είναι στο μπαλκόνι.
+            distractors: [στον, στη]
+
+          - id: home-08
+            type: translate
+            from: fr
+            prompt: 'Où habitez-vous ?'
+            answers: [Πού μένετε;, Εσείς πού μένετε;]
+
+          - id: home-09
+            type: listen
+            mode: type
+            text: Το σπίτι μας έχει κήπο.
+            translation: 'Notre maison a un jardin.'
+
+          - id: home-10
+            type: translate
+            prompt: Το μπάνιο είναι μικρό αλλά ωραίο.
+            answers: ['La salle de bains est petite mais [jolie|belle|bien|agréable].']
+
+          - id: home-11
+            type: choose
+            from: fr
+            prompt: 'dans le salon'
+            choices: [στο σαλόνι, στη σαλόνι, στον σαλόνι]
+            answer: στο σαλόνι
+
+          - id: home-12
+            type: speak
+            text: 'Μένω στην Αθήνα, σε ένα διαμέρισμα με μπαλκόνι.'
+            translation: 'J’habite à Athènes, dans un appartement avec balcon.'
+
+    - id: directions
+      title: 'Demander son chemin'
+      tip: >-
+          Δεξιά veut dire « à droite » et αριστερά « à gauche » ; ευθεία, c’est « tout
+          droit ». Attention : là où le français dit « près de », « à côté de », « en face
+          de », le grec emploie σε et non « de » : κοντά στο μουσείο, δίπλα στην τράπεζα,
+          απέναντι στην πλατεία. Pour demander poliment son chemin, commencez par συγγνώμη :
+          συγγνώμη, πού είναι το μουσείο;
+      words:
+          [
+              δεξιά,
+              αριστερά,
+              ευθεία,
+              κοντά,
+              μακριά,
+              δίπλα,
+              απέναντι,
+              τράπεζα,
+              πλατεία,
+              μουσείο,
+              ξενοδοχείο,
+              εκκλησία,
+              μετά,
+          ]
+      exercises:
+          - id: directions-01
+            type: match
+            pairs:
+                - [δεξιά, 'à droite']
+                - [αριστερά, 'à gauche']
+                - [ευθεία, 'tout droit']
+                - [κοντά, 'près']
+                - [μακριά, 'loin']
+
+          - id: directions-02
+            type: choose
+            prompt: Το ξενοδοχείο είναι δεξιά.
+            choices: ['L’hôtel est à droite.', 'L’hôtel est à gauche.', 'L’hôtel est tout droit.']
+            answer: 'L’hôtel est à droite.'
+
+          - id: directions-03
+            type: gap
+            text: Η τράπεζα είναι ___ στο μουσείο.
+            translation: 'La banque est à côté du musée.'
+            choices: [δίπλα, δεξιά]
+            answers: [δίπλα]
+
+          - id: directions-04
+            type: translate
+            prompt: 'Συγγνώμη, πού είναι η πλατεία;'
+            answers: ['[Pardon|Excusez-moi], où est la place ?']
+
+          - id: directions-05
+            type: translate
+            from: fr
+            prompt: 'L’église est en face de l’hôtel.'
+            answers: [Η εκκλησία είναι απέναντι στο ξενοδοχείο., Η εκκλησία είναι απέναντι από το ξενοδοχείο.]
+
+          - id: directions-06
+            type: listen
+            mode: pick
+            text: Πάτε ευθεία και μετά αριστερά.
+            translation: 'Allez tout droit, puis à gauche.'
+            choices: [Πάτε ευθεία και μετά αριστερά., Πάτε ευθεία και μετά δεξιά., Πάτε αριστερά και μετά ευθεία.]
+
+          - id: directions-07
+            type: build
+            from: fr
+            prompt: 'Le musée est loin ?'
+            answer: Είναι μακριά το μουσείο;
+            answers: [Το μουσείο είναι μακριά;]
+            distractors: [κοντά, στο]
+
+          - id: directions-08
+            type: listen
+            mode: type
+            text: Είναι πολύ κοντά.
+            translation: 'C’est tout près.'
+
+          - id: directions-09
+            type: translate
+            prompt: 'Η στάση είναι αριστερά, απέναντι στην τράπεζα.'
+            answers: ['L’arrêt [de bus |]est à gauche, en face de la banque.']
+
+          - id: directions-10
+            type: choose
+            from: fr
+            prompt: 'Il y a une banque près d’ici ?'
+            choices: [Έχει τράπεζα εδώ κοντά;, Έχει τράπεζα εδώ μακριά;, Είναι η τράπεζα δεξιά;]
+            answer: Έχει τράπεζα εδώ κοντά;
+
+          - id: directions-11
+            type: translate
+            from: fr
+            prompt: 'Allez tout droit.'
+            answers: [Πάτε ευθεία.]
+
+          - id: directions-12
+            type: speak
+            text: 'Συγγνώμη, πού είναι το μουσείο;'
+            translation: 'Excusez-moi, où est le musée ?'
+
+    - id: transport
+      title: 'En bus et en bateau'
+      tip: >-
+          « En bus » se dit με το λεωφορείο, mot à mot « avec le bus », et « à pied » με τα
+          πόδια, « avec les pieds ». Παίρνω, « je prends », se conjugue comme έχω : παίρνω το
+          μετρό. Για veut dire « pour », comme dans « le bateau pour Naxos » : το πλοίο για τη
+          Νάξο. Pour les îles, les Grecs prennent le πλοίο, le ferry, depuis un λιμάνι, un
+          port, comme le Pirée, Πειραιάς, près d’Athènes.
+      words:
+          [
+              λεωφορείο,
+              πόδια,
+              εισιτήριο,
+              αεροδρόμιο,
+              λιμάνι,
+              πλοίο,
+              παίρνω,
+              παίρνεις,
+              παίρνει,
+              παίρνουμε,
+              για,
+              δουλειά,
+              εισιτήρια,
+          ]
+      exercises:
+          - id: transport-01
+            type: match
+            pairs:
+                - [λεωφορείο, 'bus']
+                - [εισιτήριο, 'billet']
+                - [αεροδρόμιο, 'aéroport']
+                - [λιμάνι, 'port']
+                - [πλοίο, 'ferry']
+
+          - id: transport-02
+            type: choose
+            prompt: Πάω με τα πόδια.
+            choices: ['J’y vais à pied.', 'J’y vais en bus.', 'J’y vais en taxi.']
+            answer: 'J’y vais à pied.'
+
+          - id: transport-03
+            type: gap
+            text: Παίρνω ___ μετρό.
+            translation: 'Je prends le métro.'
+            choices: [το, τον, τη]
+            answers: [το]
+
+          - id: transport-04
+            type: translate
+            from: fr
+            prompt: 'Nous prenons le ferry pour Naxos.'
+            answers: ['Παίρνουμε το πλοίο για [τη|την] Νάξο.']
+
+          - id: transport-05
+            type: listen
+            mode: pick
+            text: Πάμε στο αεροδρόμιο με ταξί.
+            translation: 'Nous allons à l’aéroport en taxi.'
+            choices: [Πάμε στο αεροδρόμιο με ταξί., Πάμε στο αεροδρόμιο με το μετρό., Πάμε στο λιμάνι με ταξί.]
+
+          - id: transport-06
+            type: translate
+            prompt: Πού παίρνω το λεωφορείο;
+            answers: ['[Où est-ce que je prends|Où je prends|Où prendre|Où puis-je prendre] le bus ?']
+
+          - id: transport-07
+            type: build
+            from: fr
+            prompt: 'Elle va au travail en bus.'
+            answer: Πάει στη δουλειά με το λεωφορείο.
+            distractors: [πάω, στο]
+
+          - id: transport-08
+            type: listen
+            mode: type
+            text: 'Ένα εισιτήριο, παρακαλώ.'
+            translation: 'Un billet, s’il vous plaît.'
+
+          - id: transport-09
+            type: translate
+            from: fr
+            prompt: 'Tu prends le métro ?'
+            answers: [Παίρνεις το μετρό;]
+
+          - id: transport-10
+            type: translate
+            prompt: Μετά παίρνουμε ταξί.
+            answers: ['[Ensuite|Après|Puis], [on prend|nous prenons] un taxi.']
+
+          - id: transport-11
+            type: choose
+            from: fr
+            prompt: 'en bus'
+            choices: [με το λεωφορείο, με τα πόδια, με το πλοίο]
+            answer: με το λεωφορείο
+
+          - id: transport-12
+            type: speak
+            text: 'Δύο εισιτήρια για τον Πειραιά, παρακαλώ.'
+            translation: 'Deux billets pour le Pirée, s’il vous plaît.'
+
+    - id: genitive
+      title: 'C’est à qui ?'
+      tip: >-
+          Là où le français dit « la maison de Nikos », le grec n’a pas de « de » : il change
+          la fin du nom, et garde l’article. C’est le génitif : το σπίτι του Νίκου. L’article
+          est του pour les masculins et les neutres, της pour les féminins, et le nom change :
+          -ος devient -ου, -ας devient -α, et les féminins prennent un -ς : της Μαρίας, της
+          πόλης. Les neutres en -ο prennent -ου : η στάση του λεωφορείου, « l’arrêt de bus ».
+          Au pluriel, l’article est των.
+      words: [κέντρο, πόλης, λεωφορείου, μητέρας, γιαγιάς, φίλου, των, παιδιών]
+      exercises:
+          - id: genitive-01
+            type: gap
+            text: Το σπίτι ___ Νίκου είναι μεγάλο.
+            translation: 'La maison de Nikos est grande.'
+            choices: [του, της, των]
+            answers: [του]
+
+          - id: genitive-02
+            type: gap
+            text: Πού είναι η στάση του ___;
+            translation: 'Où est l’arrêt de bus ?'
+            choices: [λεωφορείου, λεωφορείο]
+            answers: [λεωφορείου]
+
+          - id: genitive-03
+            type: choose
+            prompt: Το κέντρο της πόλης
+            choices: ['Le centre-ville', 'Le bus de la ville', 'La mairie']
+            answer: 'Le centre-ville'
+
+          - id: genitive-04
+            type: translate
+            prompt: Αυτό είναι το αυτοκίνητο της μητέρας μου.
+            answers: ['[C’est|Voici] la voiture de ma mère.']
+
+          - id: genitive-05
+            type: translate
+            from: fr
+            prompt: 'La maison de grand-mère est près de la mer.'
+            answers: ['Το σπίτι της γιαγιάς είναι κοντά [στη|στην] θάλασσα.']
+
+          - id: genitive-06
+            type: listen
+            mode: pick
+            text: Το δωμάτιο των παιδιών είναι εδώ.
+            translation: 'La chambre des enfants est ici.'
+            choices:
+                [Το δωμάτιο των παιδιών είναι εδώ., Το δωμάτιο της Μαρίας είναι εδώ., Το δωμάτιο του Νίκου είναι εδώ.]
+
+          - id: genitive-07
+            type: build
+            from: fr
+            prompt: 'L’appartement de mon ami est dans le centre.'
+            answer: Το διαμέρισμα του φίλου μου είναι στο κέντρο.
+            distractors: [φίλος, της]
+
+          - id: genitive-08
+            type: listen
+            mode: type
+            text: Η κόρη της Ελένης μένει στο Λονδίνο.
+            translation: 'La fille d’Eleni habite à Londres.'
+
+          - id: genitive-09
+            type: match
+            pairs:
+                - [πόλης, 'de la ville']
+                - [μητέρας, 'de la mère']
+                - [φίλου, 'de l’ami']
+                - [των, 'des']
+                - [παιδιών, 'des enfants']
+
+          - id: genitive-10
+            type: translate
+            from: fr
+            prompt: 'le travail de Maria'
+            answers: [η δουλειά της Μαρίας]
+
+          - id: genitive-11
+            type: choose
+            from: fr
+            prompt: 'le ticket de bus'
+            choices: [το εισιτήριο του λεωφορείου, το εισιτήριο το λεωφορείο, το εισιτήριο της λεωφορείου]
+            answer: το εισιτήριο του λεωφορείου
+
+          - id: genitive-12
+            type: speak
+            text: Πού είναι το κέντρο της πόλης;
+            translation: 'Où est le centre-ville ?'
+
+# The unit's graded reading: only words the course has taught so far.
+reading:
+    title: Πού είναι το μουσείο;
+    text: |
+        Η Σάρα είναι στην Αθήνα. Μένει σε ένα ξενοδοχείο στο κέντρο της πόλης, κοντά στο Σύνταγμα. Τώρα θέλει να πάει στο μουσείο της Ακρόπολης.
+        Σάρα: Συγγνώμη, πού είναι το μουσείο της Ακρόπολης;
+        Ένας κύριος: Το μουσείο; Δεν είναι μακριά. Πάτε ευθεία και μετά δεξιά.
+        Σάρα: Μπορώ να πάω με τα πόδια;
+        Κύριος: Ναι, είναι κοντά. Ή μπορείτε να πάτε με το μετρό.
+        Σάρα: Και πού είναι η στάση του μετρό;
+        Κύριος: Εκεί, αριστερά, απέναντι στην τράπεζα.
+        Σάρα: Ευχαριστώ πολύ!
+        Κύριος: Παρακαλώ. Από πού είστε;
+        Σάρα: Από την Αγγλία. Μένω στο Λονδίνο.
+        Κύριος: Η κόρη μου μένει στο Λονδίνο! Γεια σας!
+        Η Σάρα πάει στο μουσείο με τα πόδια. Το μουσείο είναι πολύ ωραίο. Μετά παίρνει το μετρό για τον Πειραιά. Αύριο παίρνει το πλοίο για τη Νάξο!
+
+# The unit test: new sentences from the whole unit.
+test:
+    - id: around-town-test-01
+      type: choose
+      prompt: Πάμε με το πλοίο.
+      choices: ['Nous y allons en ferry.', 'Nous y allons en bus.', 'Nous y allons à pied.']
+      answer: 'Nous y allons en ferry.'
+
+    - id: around-town-test-02
+      type: choose
+      from: fr
+      prompt: 'à la banque'
+      choices: [στην τράπεζα, στον τράπεζα, στο τράπεζα]
+      answer: στην τράπεζα
+
+    - id: around-town-test-03
+      type: gap
+      text: Το ξενοδοχείο είναι ___ στην πλατεία.
+      translation: 'L’hôtel est en face de la place.'
+      choices: [απέναντι, ευθεία]
+      answers: [απέναντι]
+
+    - id: around-town-test-04
+      type: listen
+      mode: pick
+      text: Πού μένει η φίλη σου;
+      translation: 'Où habite ton amie ?'
+      choices: [Πού μένει η φίλη σου;, Πού πάει η φίλη σου;, Πού μένει ο φίλος σου;]
+
+    - id: around-town-test-05
+      type: listen
+      mode: type
+      text: Παίρνω το λεωφορείο κάθε μέρα.
+      translation: 'Je prends le bus tous les jours.'
+
+    - id: around-town-test-06
+      type: translate
+      prompt: Το σπίτι της γιαγιάς μου είναι στην Κρήτη.
+      answers: ['La maison de [ma grand-mère|ma mamie|mamie] est en Crète.']
+
+    - id: around-town-test-07
+      type: translate
+      from: fr
+      prompt: 'Où est l’aéroport ?'
+      answers: [Πού είναι το αεροδρόμιο;]
+
+    - id: around-town-test-08
+      type: build
+      from: fr
+      prompt: 'Nous habitons dans le centre-ville.'
+      answer: Μένουμε στο κέντρο της πόλης.
+      distractors: [πόλη, του]
+
+    - id: around-town-test-09
+      type: translate
+      from: fr
+      prompt: 'Le musée est à gauche.'
+      answers: [Το μουσείο είναι αριστερά.]
+
+    - id: around-town-test-10
+      type: gap
+      text: Πάνε ___ λιμάνι.
+      translation: 'Ils vont au port.'
+      choices: [στο, στη, στον]
+      answers: [στο]
