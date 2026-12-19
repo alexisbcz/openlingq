@@ -1,0 +1,618 @@
+id: routine
+title: La journée
+description: Raconter sa journée, du lever au coucher, avec des verbes qui se coupent en deux.
+cefr: A1
+words:
+    - { text: aufstehen, gloss: se lever }
+    - { text: stehen, gloss: être debout }
+    - { text: stehe, gloss: '(ich) suis debout (ich stehe … auf : je me lève)', lemma: stehen }
+    - { text: stehst, gloss: '(du) es debout (du stehst … auf : tu te lèves)', lemma: stehen }
+    - { text: steht, gloss: '(er, sie, es) est debout (er steht … auf : il se lève)', lemma: stehen }
+    - {
+          text: frühstücken,
+          gloss: 'prendre le petit-déjeuner; (wir) prenons; (sie, Sie) prennent, prenez le petit-déjeuner',
+      }
+    - { text: frühstücke, gloss: (ich) prends le petit-déjeuner, lemma: frühstücken }
+    - { text: frühstückst, gloss: (du) prends le petit-déjeuner, lemma: frühstücken }
+    - { text: frühstückt, gloss: '(er, sie, es) prend le petit-déjeuner', lemma: frühstücken }
+    - { text: Frühstück, gloss: 'das Frühstück : le petit-déjeuner' }
+    - { text: duschen, gloss: 'se doucher; (wir) nous douchons; (sie, Sie) se douchent, vous douchez' }
+    - { text: dusche, gloss: (ich) me douche, lemma: duschen }
+    - { text: duschst, gloss: (du) te douches, lemma: duschen }
+    - { text: duscht, gloss: '(er, sie, es) se douche', lemma: duschen }
+    - { text: zuerst, gloss: d’abord }
+    - { text: dann, gloss: puis; ensuite }
+    - { text: danach, gloss: après; ensuite }
+    - { text: anfangen, gloss: commencer }
+    - { text: fangen, gloss: attraper }
+    - { text: fange, gloss: '(ich) attrape (ich fange … an : je commence)', lemma: fangen }
+    - { text: fängst, gloss: '(du) attrapes (du fängst … an : tu commences)', lemma: fangen }
+    - { text: fängt, gloss: '(er, sie, es) attrape (es fängt … an : ça commence)', lemma: fangen }
+    - { text: an, gloss: 'à; contre; (préfixe d’un verbe) début, contact' }
+    - { text: einkaufen, gloss: faire les courses (ich kaufe … ein) }
+    - { text: Arbeit, gloss: 'die Arbeit : le travail' }
+    - { text: Schule, gloss: 'die Schule : l’école' }
+    - { text: Pause, gloss: 'die Pause : la pause' }
+    - { text: Mittag, gloss: 'der Mittag : midi' }
+    - { text: nach Hause, gloss: à la maison (pour y aller) }
+    - { text: zu Hause, gloss: à la maison (pour y être); chez soi }
+    - { text: Hause, gloss: maison (dans nach Hause et zu Hause) }
+    - { text: fernsehen, gloss: regarder la télé (ich sehe … fern) }
+    - { text: sehen, gloss: 'voir; (wir) voyons; (sie, Sie) voient, voyez' }
+    - { text: sehe, gloss: (ich) vois, lemma: sehen }
+    - { text: siehst, gloss: (du) vois, lemma: sehen }
+    - { text: sieht, gloss: '(er, sie, es) voit', lemma: sehen }
+    - { text: fern, gloss: 'loin (ich sehe fern : je regarde la télé)' }
+    - { text: kochen, gloss: 'cuisiner; faire cuire; (wir) cuisinons; (sie, Sie) cuisinent, cuisinez' }
+    - { text: koche, gloss: (ich) cuisine, lemma: kochen }
+    - { text: kochst, gloss: (du) cuisines, lemma: kochen }
+    - { text: kocht, gloss: '(er, sie, es) cuisine', lemma: kochen }
+    - { text: Abendessen, gloss: 'das Abendessen : le dîner' }
+    - { text: lesen, gloss: 'lire; (wir) lisons; (sie, Sie) lisent, lisez' }
+    - { text: lese, gloss: (ich) lis, lemma: lesen }
+    - { text: liest, gloss: '(du) lis; (er, sie, es) lit', lemma: lesen }
+    - { text: Buch, gloss: 'das Buch : le livre' }
+    - { text: schlafen, gloss: 'dormir; (wir) dormons; (sie, Sie) dorment, dormez' }
+    - { text: schlafe, gloss: (ich) dors, lemma: schlafen }
+    - { text: schläfst, gloss: (du) dors, lemma: schlafen }
+    - { text: schläft, gloss: '(er, sie, es) dort', lemma: schlafen }
+    - { text: Bett, gloss: 'das Bett : le lit' }
+    - { text: müde, gloss: fatigué }
+    - { text: anrufen, gloss: appeler; téléphoner à (ich rufe … an) }
+    - { text: rufen, gloss: appeler; crier }
+    - { text: rufe, gloss: (ich) appelle, lemma: rufen }
+    - { text: rufst, gloss: (du) appelles, lemma: rufen }
+    - { text: ruft, gloss: '(er, sie, es) appelle', lemma: rufen }
+    - { text: mitkommen, gloss: venir aussi; accompagner (ich komme … mit) }
+    - { text: aufräumen, gloss: ranger (ich räume … auf) }
+    - { text: räumen, gloss: débarrasser; ranger }
+    - { text: räume, gloss: '(ich) débarrasse (ich räume … auf : je range)', lemma: räumen }
+    - { text: räumst, gloss: '(du) débarrasses (du räumst … auf : tu ranges)', lemma: räumen }
+    - { text: räumt, gloss: '(er, sie, es) débarrasse (er räumt … auf : il range)', lemma: räumen }
+    - { text: Zimmer, gloss: 'das Zimmer : la chambre; la pièce' }
+    - { text: zurück, gloss: de retour; en arrière }
+    - { text: jeden, gloss: 'chaque; tous les (mot en der, à l’accusatif)' }
+    - { text: meistens, gloss: la plupart du temps }
+    - { text: normalerweise, gloss: normalement; d’habitude }
+    - { text: lange, gloss: longtemps }
+    - { text: Stunde, gloss: 'die Stunde : l’heure (la durée); la leçon' }
+    - { text: Stunden, gloss: heures (la durée), lemma: Stunde }
+    - { text: ungefähr, gloss: environ }
+    - { text: dauern, gloss: durer }
+    - { text: dauert, gloss: dure, lemma: dauern }
+    - { text: nichts, gloss: rien }
+lessons:
+    - id: morning
+      title: Le lever
+      tip: 'Certains verbes commencent par une particule qui se détache : aufstehen, « se lever ». Dans une phrase déclarative, le verbe est en deuxième position et la particule part tout à la fin : Ich stehe um sieben Uhr auf. Notez aussi que se lever et se doucher ne sont pas pronominaux en allemand : ich dusche, « je me douche ». Zuerst, dann et danach mettent la matinée en ordre, et le verbe reste deuxième après eux : Dann frühstücke ich.'
+      words:
+          [
+              aufstehen,
+              stehen,
+              stehe,
+              stehst,
+              steht,
+              frühstücken,
+              frühstücke,
+              frühstückst,
+              frühstückt,
+              Frühstück,
+              duschen,
+              dusche,
+              duschst,
+              duscht,
+              zuerst,
+              dann,
+              danach,
+          ]
+      exercises:
+          - id: morning-01
+            type: choose
+            prompt: Ich stehe um sieben Uhr auf.
+            choices:
+                [Je me lève à sept heures., Je me couche à sept heures., Je prends le petit-déjeuner à sept heures.]
+            answer: Je me lève à sept heures.
+          - id: morning-02
+            type: match
+            pairs:
+                - [aufstehen, se lever]
+                - [frühstücken, prendre le petit-déjeuner]
+                - [duschen, se doucher]
+                - [zuerst, d’abord]
+                - [danach, ensuite]
+          - id: morning-03
+            type: gap
+            text: Ich stehe um sechs Uhr ___.
+            translation: Je me lève à six heures.
+            choices: [auf, aus]
+            answers: [auf]
+          - id: morning-04
+            type: translate
+            from: de
+            prompt: Zuerst dusche ich, dann frühstücke ich.
+            answers:
+                [
+                    'D’abord, je [me douche|prends une douche], [puis|ensuite] je [prends le|prends mon] petit-déjeuner.',
+                    'D’abord, je [me douche|prends une douche], [puis|ensuite] je déjeune.',
+                ]
+          - id: morning-05
+            type: build
+            from: fr
+            prompt: Je me lève à six heures et demie.
+            answer: Ich stehe um halb sieben auf.
+            distractors: [stehst, aus]
+          - {
+                id: morning-06,
+                type: listen,
+                mode: type,
+                text: 'Wann stehst du auf?',
+                translation: 'Tu te lèves quand ?',
+            }
+          - id: morning-07
+            type: gap
+            text: Er ___ um acht Uhr auf.
+            translation: Il se lève à huit heures.
+            answers: [steht]
+          - id: morning-08
+            type: translate
+            from: fr
+            prompt: Je prends le petit-déjeuner à sept heures.
+            answers: ['Ich frühstücke um sieben[ Uhr|].', 'Um sieben[ Uhr|] frühstücke ich.']
+          - id: morning-09
+            type: choose
+            from: fr
+            prompt: Ensuite, je me lève.
+            choices: [Dann stehe ich auf., Dann ich stehe auf., Dann stehe auf ich.]
+            answer: Dann stehe ich auf.
+          - id: morning-10
+            type: translate
+            from: fr
+            prompt: Après, je prends une douche.
+            answers: [Danach dusche ich., Dann dusche ich.]
+          - id: morning-11
+            type: translate
+            from: de
+            prompt: Frühstückst du morgens?
+            answers:
+                [
+                    'Tu prends un petit-déjeuner le matin ?',
+                    '[Est-ce que tu prends|Prends-tu] [un|le|ton] petit-déjeuner le matin ?',
+                    'Tu prends [le|ton] petit-déjeuner le matin ?',
+                ]
+          - {
+                id: morning-12,
+                type: speak,
+                text: Ich stehe um sieben Uhr auf und dusche.,
+                translation: Je me lève à sept heures et je prends une douche.,
+            }
+    - id: workday
+      title: Le travail et les courses
+      tip: 'Anfangen, « commencer », et einkaufen, « faire les courses », se coupent de la même façon : Die Arbeit fängt um neun an. Ich kaufe am Samstag ein. Là où le français dit « à la maison » dans les deux cas, l’allemand distingue : nach Hause pour y aller (Ich gehe nach Hause), zu Hause pour y être (Ich bin zu Hause). Pause machen, c’est « faire une pause ».'
+      words:
+          [
+              anfangen,
+              fangen,
+              fange,
+              fängst,
+              fängt,
+              an,
+              einkaufen,
+              Arbeit,
+              Schule,
+              Pause,
+              Mittag,
+              nach Hause,
+              zu Hause,
+              Hause,
+          ]
+      exercises:
+          - id: workday-01
+            type: choose
+            prompt: Die Arbeit fängt um neun an.
+            choices:
+                [Le travail commence à neuf heures., Le travail finit à neuf heures., Le travail commence à dix heures.]
+            answer: Le travail commence à neuf heures.
+          - id: workday-02
+            type: gap
+            text: Ich ___ am Samstag ein.
+            translation: Je fais les courses le samedi.
+            choices: [kaufe, kaufst, kauft]
+            answers: [kaufe]
+          - id: workday-03
+            type: match
+            pairs:
+                - [Arbeit, le travail]
+                - [Pause, la pause]
+                - [Mittag, midi]
+                - [zu Hause, à la maison (y être)]
+                - [Schule, l’école]
+          - id: workday-04
+            type: translate
+            from: de
+            prompt: Um zwölf Uhr mache ich Pause.
+            answers:
+                [
+                    'À midi, je fais une pause.',
+                    Je fais une pause à midi.,
+                    'À [douze heures|12 h], je fais une pause.',
+                    'Je fais une pause à [douze heures|12 h].',
+                ]
+          - id: workday-05
+            type: build
+            from: fr
+            prompt: Quand commence le cours ?
+            answer: Wann fängt der Kurs an?
+            distractors: [fange, auf]
+          - id: workday-06
+            type: listen
+            mode: pick
+            text: Um fünf gehe ich nach Hause.
+            translation: À cinq heures, je rentre à la maison.
+            choices: [Um fünf gehe ich nach Hause., Um fünf bin ich zu Hause., Um vier gehe ich nach Hause.]
+          - id: workday-07
+            type: translate
+            from: fr
+            prompt: Je suis à la maison aujourd’hui.
+            answers: [Ich bin heute zu Hause., Heute bin ich zu Hause.]
+          - id: workday-08
+            type: gap
+            text: Wann ___ die Schule an?
+            translation: Quand commence l’école ?
+            answers: [fängt]
+          - id: workday-09
+            type: choose
+            from: fr
+            prompt: Nous faisons les courses le vendredi.
+            choices: [Wir kaufen am Freitag ein., Wir einkaufen am Freitag., Wir kaufen ein am Freitag.]
+            answer: Wir kaufen am Freitag ein.
+          - id: workday-10
+            type: translate
+            from: fr
+            prompt: Ma mère fait les courses le samedi.
+            answers: [Meine Mutter kauft am Samstag ein., Am Samstag kauft meine Mutter ein.]
+          - id: workday-11
+            type: translate
+            from: de
+            prompt: Fängst du um acht an?
+            answers: ['Tu commences à huit heures ?', '[Est-ce que tu commences|Commences-tu] à huit heures ?']
+          - {
+                id: workday-12,
+                type: speak,
+                text: Die Schule fängt um acht Uhr an.,
+                translation: L’école commence à huit heures.,
+            }
+    - id: evening
+      title: Le soir
+      tip: 'Fernsehen se coupe comme les autres : Ich sehe fern, « je regarde la télé ». Sehen, lesen et schlafen changent de voyelle après du et er : du siehst, er liest, sie schläft. Le dîner, c’est das Abendessen, « le repas du soir ».'
+      words:
+          [
+              fernsehen,
+              sehen,
+              sehe,
+              siehst,
+              sieht,
+              fern,
+              kochen,
+              koche,
+              kochst,
+              kocht,
+              Abendessen,
+              lesen,
+              lese,
+              liest,
+              Buch,
+              schlafen,
+              schlafe,
+              schläfst,
+              schläft,
+              Bett,
+              müde,
+          ]
+      exercises:
+          - id: evening-01
+            type: choose
+            prompt: Abends sehe ich fern.
+            choices: ['Le soir, je regarde la télé.', 'Le soir, je lis.', 'Le soir, je fais la cuisine.']
+            answer: Le soir, je regarde la télé.
+          - id: evening-02
+            type: match
+            pairs:
+                - [fernsehen, regarder la télé]
+                - [kochen, cuisiner]
+                - [lesen, lire]
+                - [schlafen, dormir]
+                - [müde, fatigué]
+          - id: evening-03
+            type: gap
+            text: Mein Vater ___ ein Buch.
+            translation: Mon père lit un livre.
+            choices: [liest, lese, lesen]
+            answers: [liest]
+          - id: evening-04
+            type: translate
+            from: de
+            prompt: Ich koche das Abendessen.
+            answers: ['Je [prépare|fais] le dîner.', Je cuisine le dîner.]
+          - id: evening-05
+            type: build
+            from: fr
+            prompt: Elle regarde la télé.
+            answer: Sie sieht fern.
+            distractors: [sehe, an]
+          - {
+                id: evening-06,
+                type: listen,
+                mode: type,
+                text: Ich bin müde. Ich gehe ins Bett.,
+                translation: Je suis fatigué. Je vais au lit.,
+            }
+          - id: evening-07
+            type: gap
+            text: Am Sonntag ___ ich bis zehn.
+            translation: Le dimanche, je dors jusqu’à dix heures.
+            answers: [schlafe]
+          - id: evening-08
+            type: translate
+            from: fr
+            prompt: Tu regardes la télé le soir ?
+            answers: ['Siehst du abends fern?', 'Siehst du am Abend fern?']
+          - id: evening-09
+            type: choose
+            from: fr
+            prompt: Il lit un livre.
+            choices: [Er liest ein Buch., Er lese ein Buch., Er liest einen Buch.]
+            answer: Er liest ein Buch.
+          - id: evening-10
+            type: translate
+            from: fr
+            prompt: Nous cuisinons ensemble.
+            answers: [Wir kochen zusammen.]
+          - id: evening-11
+            type: translate
+            from: de
+            prompt: Um elf Uhr gehe ich ins Bett.
+            answers:
+                [
+                    'À onze heures, je vais [au lit|me coucher].',
+                    'Je vais [au lit|me coucher] à onze heures.',
+                    'À onze heures, je me couche.',
+                    Je me couche à onze heures.,
+                ]
+          - id: evening-12
+            type: translate
+            from: de
+            prompt: Das Kind schläft schon.
+            answers: [L’enfant dort déjà.]
+          - { id: evening-13, type: speak, text: Ich bin müde. Gute Nacht!, translation: Je suis fatigué. Bonne nuit ! }
+    - id: calls
+      title: Tu viens avec nous ?
+      tip: 'Dans une question, le verbe vient en tête ou juste après le mot interrogatif, et la particule reste tout à la fin : Wann stehst du auf? Kommst du mit?, « tu viens aussi ? ». Rufst du mich an?, « tu m’appelles ? » : anrufen se construit avec l’accusatif, comme « appeler quelqu’un ».'
+      words: [anrufen, rufen, rufe, rufst, ruft, mitkommen, aufräumen, räumen, räume, räumst, räumt, Zimmer, zurück]
+      exercises:
+          - id: calls-01
+            type: choose
+            prompt: Kommst du mit?
+            choices: ['Tu viens avec nous ?', 'Tu reviens ?', 'Tu m’appelles ?']
+            answer: Tu viens avec nous ?
+          - id: calls-02
+            type: match
+            pairs:
+                - [anrufen, téléphoner]
+                - [mitkommen, venir aussi]
+                - [aufräumen, ranger]
+                - [zurück, de retour]
+                - [Zimmer, la chambre]
+          - id: calls-03
+            type: gap
+            text: Rufst du mich morgen ___?
+            translation: Tu m’appelles demain ?
+            choices: [an, auf, mit]
+            answers: [an]
+          - id: calls-04
+            type: translate
+            from: de
+            prompt: Ich rufe meine Mutter an.
+            answers: ['[J’appelle|Je téléphone à|Je vais appeler] ma mère.', '[J’appelle|Je téléphone à] maman.']
+          - id: calls-05
+            type: build
+            from: fr
+            prompt: Tu reviens quand ?
+            answer: Wann kommst du zurück?
+            distractors: [komme, mit]
+          - id: calls-06
+            type: listen
+            mode: pick
+            text: Räumst du heute dein Zimmer auf?
+            translation: Tu ranges ta chambre aujourd’hui ?
+            choices:
+                [
+                    'Räumst du heute dein Zimmer auf?',
+                    'Räumst du morgen dein Zimmer auf?',
+                    'Räumt ihr heute das Zimmer auf?',
+                ]
+          - id: calls-07
+            type: translate
+            from: fr
+            prompt: Tu viens au cinéma avec nous ?
+            answers: ['Kommst du mit ins Kino?', 'Kommst du ins Kino mit?']
+          - id: calls-08
+            type: gap
+            text: Mein Bruder ___ sein Zimmer nie auf.
+            translation: Mon frère ne range jamais sa chambre.
+            answers: [räumt]
+          - id: calls-09
+            type: choose
+            from: fr
+            prompt: Je t’appelle ce soir.
+            choices: [Ich rufe dich heute Abend an., Ich rufe dich heute Abend auf., Ich rufe an dich heute Abend.]
+            answer: Ich rufe dich heute Abend an.
+          - id: calls-10
+            type: translate
+            from: fr
+            prompt: Malheureusement, je ne viens pas.
+            answers: [Leider komme ich nicht mit., Ich komme leider nicht mit.]
+          - id: calls-11
+            type: translate
+            from: de
+            prompt: Wann ruft Paul an?
+            answers:
+                [
+                    'Quand est-ce que Paul [appelle|va appeler|téléphone] ?',
+                    'Paul [appelle|téléphone] quand ?',
+                    'Quand Paul [appelle-t-il|téléphone-t-il] ?',
+                ]
+          - {
+                id: calls-12,
+                type: speak,
+                text: Ich räume mein Zimmer auf und dann rufe ich dich an.,
+                translation: 'Je range ma chambre et après, je t’appelle.',
+            }
+    - id: usually
+      title: Tous les jours
+      tip: 'Les expressions de temps sans préposition sont à l’accusatif : jeden Tag, « tous les jours », jeden Morgen, jeden Abend. Dauern dit combien de temps dure quelque chose : Der Film dauert zwei Stunden. Faire la grasse matinée, c’est lange schlafen, « dormir longtemps ».'
+      words: [jeden, meistens, normalerweise, lange, Stunde, Stunden, ungefähr, dauern, dauert, nichts]
+      exercises:
+          - id: usually-01
+            type: choose
+            prompt: Ich arbeite jeden Tag.
+            choices: [Je travaille tous les jours., Je travaille tous les soirs., Je travaille aujourd’hui.]
+            answer: Je travaille tous les jours.
+          - id: usually-02
+            type: match
+            pairs:
+                - [meistens, la plupart du temps]
+                - [normalerweise, normalement]
+                - [lange, longtemps]
+                - [Stunde, l’heure]
+                - [ungefähr, environ]
+          - id: usually-03
+            type: gap
+            text: Der Film dauert zwei ___.
+            translation: Le film dure deux heures.
+            choices: [Stunden, Stunde]
+            answers: [Stunden]
+          - id: usually-04
+            type: translate
+            from: de
+            prompt: Normalerweise stehe ich um sechs Uhr auf.
+            answers:
+                [
+                    '[Normalement|D’habitude], je me lève à six heures.',
+                    'Je me lève [normalement|d’habitude] à six heures.',
+                ]
+          - id: usually-05
+            type: build
+            from: fr
+            prompt: Je dors environ sept heures.
+            answer: Ich schlafe ungefähr sieben Stunden.
+            distractors: [Stunde, schläft]
+          - {
+                id: usually-06,
+                type: listen,
+                mode: type,
+                text: 'Wie lange dauert der Kurs?',
+                translation: 'Le cours dure combien de temps ?',
+            }
+          - id: usually-07
+            type: gap
+            text: Ich koche ___ Abend.
+            translation: Je cuisine tous les soirs.
+            answers: [jeden]
+          - id: usually-08
+            type: translate
+            from: fr
+            prompt: Le dimanche, je fais la grasse matinée.
+            answers: [Am Sonntag schlafe ich lange., Ich schlafe am Sonntag lange.]
+          - id: usually-09
+            type: choose
+            from: fr
+            prompt: tous les matins
+            choices: [jeden Morgen, jeden Abend, jeden Tag]
+            answer: jeden Morgen
+          - id: usually-10
+            type: translate
+            from: fr
+            prompt: Le soir, je regarde la télé la plupart du temps.
+            answers: [Meistens sehe ich abends fern., Ich sehe meistens abends fern., Abends sehe ich meistens fern.]
+          - id: usually-11
+            type: translate
+            from: de
+            prompt: Die Arbeit dauert acht Stunden.
+            answers: [Le travail dure huit heures., Je travaille huit heures.]
+          - id: usually-13
+            type: translate
+            from: fr
+            prompt: Le dimanche, je ne fais rien.
+            answers: [Am Sonntag mache ich nichts., Ich mache am Sonntag nichts.]
+          - {
+                id: usually-12,
+                type: speak,
+                text: Normalerweise frühstücke ich um sieben Uhr.,
+                translation: 'D’habitude, je prends le petit-déjeuner à sept heures.',
+            }
+reading:
+    title: Mein Tag
+    text: |
+        Ich heiße Jonas und ich wohne in Köln. Normalerweise stehe ich um halb sieben auf. Zuerst dusche ich, dann frühstücke ich. Das Frühstück ist kurz: ein Kaffee und ein Brötchen.
+        Die Arbeit fängt um acht Uhr an. Um zwölf mache ich Pause. Um fünf gehe ich nach Hause. Danach kaufe ich ein.
+        Abends koche ich das Abendessen, manchmal zusammen mit Lena. Dann sehe ich fern oder ich lese ein Buch. Meistens rufe ich meine Mutter an. Das dauert immer lange!
+        Um elf bin ich sehr müde und gehe ins Bett.
+        Am Wochenende schlafe ich lange. Am Samstag räume ich mein Zimmer auf. Am Sonntag bin ich zu Hause und mache nichts.
+test:
+    - id: routine-test-01
+      type: gap
+      text: Ich stehe jeden Tag um sechs Uhr ___.
+      translation: Je me lève tous les jours à six heures.
+      choices: [auf, an, mit]
+      answers: [auf]
+    - id: routine-test-02
+      type: translate
+      from: fr
+      prompt: Le film commence à huit heures.
+      answers: ['Der Film fängt um acht[ Uhr|] an.', 'Der Film beginnt um acht[ Uhr|].']
+    - id: routine-test-03
+      type: choose
+      from: fr
+      prompt: Elle lit un livre.
+      choices: [Sie liest ein Buch., Sie lese ein Buch., Sie lesen ein Buch.]
+      answer: Sie liest ein Buch.
+    - id: routine-test-04
+      type: build
+      from: fr
+      prompt: Tu viens avec nous ?
+      answer: Kommst du mit?
+      distractors: [komme, an]
+    - id: routine-test-05
+      type: translate
+      from: de
+      prompt: Am Samstag kaufe ich ein.
+      answers: ['[Samedi|Le samedi], je fais les courses.', 'Je fais les courses [samedi|le samedi].']
+    - id: routine-test-06
+      type: gap
+      text: Er ___ abends oft fern.
+      translation: Le soir, il regarde souvent la télé.
+      choices: [sieht, sehe, siehst]
+      answers: [sieht]
+    - {
+          id: routine-test-07,
+          type: listen,
+          mode: type,
+          text: Ich rufe dich morgen an.,
+          translation: Je t’appelle demain.,
+      }
+    - id: routine-test-08
+      type: translate
+      from: fr
+      prompt: Je suis fatigué. Je rentre à la maison.
+      answers: [Ich bin müde. Ich gehe nach Hause.]
+    - id: routine-test-09
+      type: choose
+      prompt: Die Arbeit dauert ungefähr acht Stunden.
+      choices:
+          [Le travail dure environ huit heures., Le travail commence vers huit heures., Je travaille tous les jours.]
+      answer: Le travail dure environ huit heures.
+    - id: routine-test-10
+      type: gap
+      text: Wann ___ du auf?
+      translation: Tu te lèves quand ?
+      answers: [stehst]
