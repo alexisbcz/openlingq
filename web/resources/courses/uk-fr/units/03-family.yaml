@@ -1,0 +1,630 @@
+id: family
+title: La famille et les gens
+description: Présenter sa famille, dire ce que sont les choses et où elles sont, et décrire des gens et des lieux.
+cefr: A1
+
+words:
+    # Lesson family
+    - { text: батьки́, gloss: parents }
+    - { text: до́нька, gloss: fille (l’enfant) }
+    - { text: дружи́на, gloss: femme ; épouse }
+    - { text: бабу́ся, gloss: grand-mère ; mamie }
+    - { text: діду́сь, gloss: grand-père ; papi }
+    - { text: дити́на, gloss: enfant }
+    - { text: ді́ти, gloss: enfants, lemma: дити́на }
+    - { text: хло́пець, gloss: garçon ; jeune homme ; petit ami }
+    - { text: ді́вчина, gloss: fille ; jeune femme ; petite amie }
+    - { text: й, gloss: et (après une voyelle) }
+    - { text: та, gloss: et }
+
+    # Lesson gender
+    - { text: воно́, gloss: il ; elle (pour un mot neutre) }
+    - { text: де, gloss: où }
+    - { text: телефо́н, gloss: téléphone }
+    - { text: су́мка, gloss: sac }
+    - { text: кни́жка, gloss: livre }
+    - { text: вікно́, gloss: fenêtre }
+    - { text: мі́сто, gloss: ville }
+    - { text: село́, gloss: village ; la campagne }
+    - { text: мо́ре, gloss: mer }
+    - { text: ключ, gloss: clé ; clef }
+
+    # Lesson whose
+    - { text: моє́, gloss: mon ; ma (avec un mot neutre), lemma: мій }
+    - { text: мої́, gloss: mes, lemma: мій }
+    - { text: твій, gloss: ton (à un ami ; avec un mot masculin) }
+    - { text: твоя́, gloss: ta ; ton (à un ami ; avec un mot féminin), lemma: твій }
+    - { text: твоє́, gloss: ton ; ta (à un ami ; avec un mot neutre), lemma: твій }
+    - { text: твої́, gloss: tes (à un ami), lemma: твій }
+    - { text: наш, gloss: notre (avec un mot masculin) }
+    - { text: на́ша, gloss: notre (avec un mot féminin), lemma: наш }
+    - { text: на́ше, gloss: notre (avec un mot neutre), lemma: наш }
+    - { text: на́ші, gloss: nos, lemma: наш }
+    - { text: ваш, gloss: 'votre (poli, ou à plusieurs ; avec un mot masculin)' }
+    - { text: ва́ша, gloss: 'votre (poli, ou à plusieurs ; avec un mot féminin)', lemma: ваш }
+    - { text: ва́ше, gloss: 'votre (poli, ou à plusieurs ; avec un mot neutre)', lemma: ваш }
+    - { text: ва́ші, gloss: 'vos (poli, ou à plusieurs)', lemma: ваш }
+    - { text: його́, gloss: 'son ; sa ; ses (à lui) ; le (lui, complément)' }
+    - { text: ї́хній, gloss: leur ; le leur }
+
+    # Lesson plurals
+    - { text: вони́, gloss: ils ; elles }
+    - { text: брати́, gloss: frères, lemma: брат }
+    - { text: се́стри, gloss: sœurs, lemma: сестра́ }
+    - { text: сини́, gloss: fils (plusieurs), lemma: син }
+    - { text: до́ньки, gloss: filles (les enfants), lemma: до́нька }
+    - { text: дру́зі, gloss: amis, lemma: друг }
+    - { text: телефо́ни, gloss: téléphones, lemma: телефо́н }
+    - { text: кни́жки, gloss: livres, lemma: кни́жка }
+    - { text: ві́кна, gloss: fenêtres, lemma: вікно́ }
+    - { text: міста́, gloss: villes, lemma: мі́сто }
+    - { text: ключі́, gloss: clés, lemma: ключ }
+
+    # Lesson describing
+    - { text: вели́кий, gloss: grand ; gros }
+    - { text: вели́ка, gloss: grande (avec un mot féminin), lemma: вели́кий }
+    - { text: вели́ке, gloss: grand (avec un mot neutre), lemma: вели́кий }
+    - { text: вели́кі, gloss: grands ; grandes, lemma: вели́кий }
+    - { text: мале́нький, gloss: petit }
+    - { text: мале́нька, gloss: petite (avec un mot féminin), lemma: мале́нький }
+    - { text: мале́ньке, gloss: petit (avec un mot neutre), lemma: мале́нький }
+    - { text: мале́нькі, gloss: petits ; petites, lemma: мале́нький }
+    - { text: нови́й, gloss: nouveau ; neuf }
+    - { text: нова́, gloss: nouvelle ; neuve (avec un mot féminin), lemma: нови́й }
+    - { text: нове́, gloss: nouveau ; neuf (avec un mot neutre), lemma: нови́й }
+    - { text: нові́, gloss: nouveaux ; neufs, lemma: нови́й }
+    - { text: стари́й, gloss: vieux ; ancien }
+    - { text: стара́, gloss: vieille (avec un mot féminin), lemma: стари́й }
+    - { text: старе́, gloss: vieux ; ancien (avec un mot neutre), lemma: стари́й }
+    - { text: старі́, gloss: vieux ; vieilles, lemma: стари́й }
+    - { text: га́рний, gloss: beau ; joli }
+    - { text: га́рна, gloss: belle ; jolie (avec un mot féminin), lemma: га́рний }
+    - { text: га́рне, gloss: beau ; joli (avec un mot neutre), lemma: га́рний }
+    - { text: га́рні, gloss: beaux ; belles ; jolis, lemma: га́рний }
+    - { text: молоди́й, gloss: jeune }
+    - { text: молода́, gloss: jeune (avec un mot féminin), lemma: молоди́й }
+    - { text: молоді́, gloss: jeunes, lemma: молоди́й }
+    - { text: але́, gloss: mais }
+
+lessons:
+    - id: my-family
+      title: Ma famille
+      tip: >-
+          Pour présenter quelqu’un, on dit це et qui c’est : Це моя́ дружи́на, « c’est ma femme ». Мій va
+          avec un homme ou un garçon, моя́ avec une femme ou une fille. Attention, « fille » a deux
+          traductions : до́нька est la fille de ses parents, ді́вчина une jeune fille. Ді́ти, « les
+          enfants », est le pluriel de дити́на.
+      words: [батьки́, до́нька, дружи́на, бабу́ся, діду́сь, дити́на, ді́ти, хло́пець, ді́вчина, й, та]
+      exercises:
+          - id: my-family-01
+            type: choose
+            prompt: Це моя́ бабу́ся.
+            choices: [C’est ma grand-mère., C’est ma fille., C’est ma femme.]
+            answer: C’est ma grand-mère.
+
+          - id: my-family-02
+            type: match
+            pairs:
+                - [батьки́, parents]
+                - [до́нька, fille (l’enfant)]
+                - [дружи́на, épouse]
+                - [діду́сь, grand-père]
+                - [ді́ти, enfants]
+
+          - id: my-family-03
+            type: gap
+            text: Це ___ діду́сь.
+            translation: C’est mon grand-père.
+            choices: [мій, моя́]
+            answers: [мій]
+
+          - id: my-family-04
+            type: listen
+            mode: pick
+            text: Це мій чолові́к, а це моя́ до́нька.
+            translation: 'C’est mon mari, et voici ma fille.'
+            choices:
+                - Це мій чолові́к, а це моя́ до́нька.
+                - Це мій чолові́к, а це моя́ дружи́на.
+                - Це мій брат, а це моя́ до́нька.
+
+          - id: my-family-05
+            type: translate
+            from: uk
+            prompt: Хто це? Це її́ хло́пець.
+            answers:
+                [
+                    'Qui est-ce ? C’est son [petit ami|copain|petit copain|mec].',
+                    'C’est qui ? C’est son [petit ami|copain|petit copain|mec].',
+                ]
+
+          - id: my-family-06
+            type: build
+            from: fr
+            prompt: C’est ma femme Olena.
+            answer: Це моя́ дружи́на Оле́на.
+            distractors: [мій, чолові́к]
+
+          - id: my-family-07
+            type: choose
+            from: fr
+            prompt: enfant
+            choices: [дити́на, ді́ти, ді́вчина]
+            answer: дити́на
+
+          - id: my-family-08
+            type: translate
+            from: fr
+            prompt: Grand-mère et grand-père sont ici.
+            answers: ['[Бабу́ся і діду́сь|Бабу́ся й діду́сь|Бабу́ся та діду́сь] тут.', 'Тут бабу́ся [і|й|та] діду́сь.']
+
+          - id: my-family-09
+            type: translate
+            from: uk
+            prompt: Ді́вчина тут, а хло́пець там.
+            answers:
+                [
+                    'La fille est ici, [et|mais|tandis que] le garçon est [là-bas|là].',
+                    'La jeune fille est ici, [et|mais|tandis que] le jeune homme est [là-bas|là].',
+                ]
+
+          - id: my-family-10
+            type: speak
+            text: Це моя́ сімʼя́. Це батьки́, а це ді́ти.
+            translation: 'Voici ma famille. Voici les parents, et voici les enfants.'
+
+    - id: gender
+      title: Il, elle ou neutre
+      tip: >-
+          Chaque nom est masculin, féminin ou neutre : l’ukrainien a un genre de plus que le français, et
+          він, вона́ et воно́ peuvent tous trois désigner une chose. La plupart des noms masculins se
+          terminent par une consonne (телефо́н), les féminins par -а ou -я (су́мка), les neutres par -о ou
+          -е (вікно́, мо́ре). Ne vous fiez pas au français : кни́жка, « le livre », est féminin, ключ,
+          « la clé », masculin, et вікно́, « la fenêtre », neutre.
+      words: [воно́, де, телефо́н, су́мка, кни́жка, вікно́, мі́сто, село́, мо́ре, ключ]
+      exercises:
+          - id: gender-01
+            type: choose
+            prompt: Де мій телефо́н?
+            choices: ['Où est mon téléphone ?', 'Où est mon sac ?', 'C’est mon téléphone ?']
+            answer: Où est mon téléphone ?
+
+          - id: gender-02
+            type: gap
+            text: Де моя́ су́мка? Ось ___.
+            translation: 'Où est mon sac ? Le voici.'
+            choices: [вона́, він, воно́]
+            answers: [вона́]
+
+          - id: gender-03
+            type: gap
+            text: Де фо́то? Ось ___.
+            translation: 'Où est la photo ? La voici.'
+            choices: [воно́, вона́, він]
+            answers: [воно́]
+
+          - id: gender-04
+            type: match
+            pairs:
+                - [кни́жка, livre]
+                - [вікно́, fenêtre]
+                - [мі́сто, ville]
+                - [село́, village]
+                - [мо́ре, mer]
+                - [ключ, clé]
+
+          - id: gender-05
+            type: listen
+            mode: pick
+            text: Ключ тут, а телефо́н там.
+            translation: 'La clé est ici, et le téléphone est là-bas.'
+            choices: ['Ключ тут, а телефо́н там.', 'Ключ там, а телефо́н тут.', 'Кни́жка тут, а телефо́н там.']
+
+          - id: gender-06
+            type: translate
+            from: uk
+            prompt: Де ключ? Ось він.
+            answers: ['Où est la clé ? [La voici|La voilà|Elle est ici|Elle est là|Ici].']
+
+          - id: gender-07
+            type: build
+            from: fr
+            prompt: 'Où est le livre ? Le voici.'
+            answer: Де кни́жка? Ось вона́.
+            distractors: [він, воно́]
+
+          - id: gender-08
+            type: translate
+            from: fr
+            prompt: Où est la mer ?
+            answers: ['Де мо́ре?']
+
+          - id: gender-09
+            type: choose
+            from: fr
+            prompt: La voici. (la fenêtre)
+            choices: [Ось воно́., Ось він., Ось вона́.]
+            answer: Ось воно́.
+
+          - id: gender-10
+            type: listen
+            mode: type
+            text: Де моя́ кни́жка?
+            translation: Où est mon livre ?
+
+          - id: gender-11
+            type: speak
+            text: Мо́ре там, а село́ тут.
+            translation: 'La mer est là-bas, et le village est ici.'
+
+    - id: whose
+      title: Mon, ton, notre
+      tip: >-
+          Comme mon et ma, les possessifs s’accordent avec le nom : мій брат, моя́ сестра́, моє́ мі́сто,
+          мої́ ді́ти. Твій est « ton » à un ami, ваш est « votre », poli ou à plusieurs. Mais « son » et
+          « sa » marchent autrement : l’ukrainien regarde le possesseur, pas la chose. Його́ veut dire « à
+          lui », її́ « à elle », et ils ne changent jamais : його́ дружи́на, « sa femme » (à lui), її́
+          чолові́к, « son mari » (à elle). Ї́хній, « leur », ne change pas non plus dans cette unité.
+      words: [моє́, мої́, твій, твоя́, твоє́, твої́, наш, на́ша, на́ше, на́ші, ваш, ва́ша, ва́ше, ва́ші, його́, ї́хній]
+      exercises:
+          - id: whose-01
+            type: gap
+            text: Це ___ мі́сто.
+            translation: C’est ma ville.
+            choices: [моє́, мій, моя́]
+            answers: [моє́]
+
+          - id: whose-02
+            type: gap
+            text: Це ___ ді́ти.
+            translation: Ce sont nos enfants.
+            choices: [на́ші, наш, на́ша]
+            answers: [на́ші]
+
+          - id: whose-03
+            type: choose
+            prompt: Це ваш ключ?
+            choices: ['C’est votre clé ?', 'C’est notre clé ?', 'Où est votre clé ?']
+            answer: C’est votre clé ?
+
+          - id: whose-04
+            type: match
+            pairs:
+                - [твій, ton (à un ami)]
+                - [наш, notre]
+                - [ваш, votre]
+                - [його́, son (à lui)]
+                - [її́, son (à elle)]
+
+          - id: whose-05
+            type: translate
+            from: uk
+            prompt: Це його́ дружи́на, а це її́ чолові́к.
+            answers: ['[C’est|Voici] sa femme, et [c’est|voici|voilà] son mari.']
+
+          - id: whose-06
+            type: build
+            from: fr
+            prompt: Où est ton téléphone ?
+            answer: Де твій телефо́н?
+            distractors: [твоя́, ваш]
+
+          - id: whose-07
+            type: translate
+            from: fr
+            prompt: C’est votre sac ? (poli)
+            answers: ['Це ва́ша су́мка?', 'Це ва́ша су́мка чи ні?']
+
+          - id: whose-08
+            type: listen
+            mode: pick
+            text: Це на́ше фо́то.
+            translation: C’est notre photo.
+            choices: [Це на́ше фо́то., Це на́ша кни́жка., Це ва́ше фо́то.]
+
+          - id: whose-09
+            type: gap
+            text: Де ___ батьки́, Тара́се?
+            translation: 'Où sont tes parents, Taras ?'
+            choices: [твої́, твій, твоя́]
+            answers: [твої́]
+
+          - id: whose-10
+            type: translate
+            from: fr
+            prompt: C’est leur maison.
+            answers: [Це ї́хній дім.]
+
+          - id: whose-11
+            type: speak
+            text: Це моє́ село́, а це мій дім.
+            translation: 'C’est mon village, et voici ma maison.'
+
+          - id: whose-12
+            type: choose
+            from: fr
+            prompt: C’est sa sœur. (la sœur d’Ivan)
+            choices: [Це його́ сестра́., Це її́ сестра́., Це твоя́ сестра́.]
+            answer: Це його́ сестра́.
+
+    - id: plurals
+      title: Plusieurs
+      tip: >-
+          La plupart des pluriels se terminent par -и ou -і : су́мка, су́мки ; кни́жка, кни́жки. Les noms
+          neutres prennent -а ou -я : вікно́, ві́кна ; мі́сто, міста́. L’accent se déplace souvent, comme
+          dans сестра́, се́стри. Certains pluriels sont irréguliers : друг, дру́зі ; дити́на, ді́ти. Et
+          contrairement au français, la fin du mot s’entend toujours.
+      words: [вони́, брати́, се́стри, сини́, до́ньки, дру́зі, телефо́ни, кни́жки, ві́кна, міста́, ключі́]
+      exercises:
+          - id: plurals-01
+            type: choose
+            prompt: Це мої́ дру́зі.
+            choices: [Ce sont mes amis., C’est mon ami., Ce sont mes frères.]
+            answer: Ce sont mes amis.
+
+          - id: plurals-02
+            type: match
+            pairs:
+                - [брати́, frères]
+                - [се́стри, sœurs]
+                - [сини́, fils]
+                - [до́ньки, filles]
+                - [дру́зі, amis]
+
+          - id: plurals-03
+            type: gap
+            text: Де мої́ ___?
+            translation: Où sont mes livres ?
+            choices: [кни́жки, кни́жка]
+            answers: [кни́жки]
+
+          - id: plurals-04
+            type: translate
+            from: uk
+            prompt: Де вони́? Вони́ там.
+            answers:
+                [
+                    'Où sont-ils ? Ils sont [là-bas|là].',
+                    'Où sont-elles ? Elles sont [là-bas|là].',
+                    'Ils sont où ? Ils sont [là-bas|là].',
+                ]
+
+          - id: plurals-05
+            type: listen
+            mode: pick
+            text: Це на́ші сини́.
+            translation: Ce sont nos fils.
+            choices: [Це на́ші сини́., Це наш син., Це на́ші до́ньки.]
+
+          - id: plurals-06
+            type: build
+            from: fr
+            prompt: Mes frères et sœurs sont ici.
+            answer: Мої́ брати́ і се́стри тут.
+            answers: [Тут мої́ брати́ і се́стри.]
+            distractors: [брат, сестра́]
+
+          - id: plurals-07
+            type: translate
+            from: fr
+            prompt: Où sont les téléphones ?
+            answers: ['Де телефо́ни?']
+
+          - id: plurals-08
+            type: choose
+            from: fr
+            prompt: fenêtres
+            choices: [ві́кна, вікно́, міста́]
+            answer: ві́кна
+
+          - id: plurals-09
+            type: translate
+            from: uk
+            prompt: Ді́ти тут, а батьки́ там.
+            answers: ['Les enfants sont ici, [et|mais|tandis que] les parents sont [là-bas|là].']
+
+          - id: plurals-10
+            type: listen
+            mode: type
+            text: Вони́ мої́ дру́зі.
+            translation: Ce sont mes amis.
+
+          - id: plurals-11
+            type: speak
+            text: Це на́ші ді́ти, а це на́ші дру́зі.
+            translation: 'Ce sont nos enfants, et ce sont nos amis.'
+
+    - id: describing
+      title: Grand et petit, vieux et neuf
+      tip: >-
+          Comme en français, l’adjectif s’accorde avec son nom, et la terminaison change à l’oral aussi :
+          -ий avec un nom masculin (нови́й телефо́н), -а avec un féminin (нова́ су́мка), -е avec un neutre
+          (нове́ мі́сто) et -і au pluriel (нові́ кни́жки), pour les deux genres. Quand il accompagne le nom, il se place
+          toujours avant, même là où le français le met après : нова́ су́мка, « un sac neuf ». Pour décrire quelque chose, on le met après, sans verbe : Дім
+          стари́й, « la maison est vieille ».
+      words:
+          [
+              вели́кий,
+              вели́ка,
+              вели́ке,
+              вели́кі,
+              мале́нький,
+              мале́нька,
+              мале́ньке,
+              мале́нькі,
+              нови́й,
+              нова́,
+              нове́,
+              нові́,
+              стари́й,
+              стара́,
+              старе́,
+              старі́,
+              га́рний,
+              га́рна,
+              га́рне,
+              га́рні,
+              молоди́й,
+              молода́,
+              молоді́,
+              але́,
+          ]
+      exercises:
+          - id: describing-01
+            type: choose
+            prompt: Наш дім стари́й, але́ га́рний.
+            choices:
+                [
+                    'Notre maison est vieille, mais belle.',
+                    'Notre maison est neuve et grande.',
+                    'Votre maison est vieille, mais grande.',
+                ]
+            answer: 'Notre maison est vieille, mais belle.'
+
+          - id: describing-02
+            type: gap
+            text: Моя́ су́мка ___.
+            translation: Mon sac est neuf.
+            choices: [нова́, нови́й, нове́]
+            answers: [нова́]
+
+          - id: describing-03
+            type: gap
+            text: Це ___ мі́сто.
+            translation: C’est une grande ville.
+            choices: [вели́ке, вели́кий, вели́ка]
+            answers: [вели́ке]
+
+          - id: describing-04
+            type: match
+            pairs:
+                - [вели́кий, grand]
+                - [мале́нький, petit]
+                - [нови́й, neuf]
+                - [стари́й, vieux]
+                - [молоди́й, jeune]
+
+          - id: describing-05
+            type: translate
+            from: uk
+            prompt: Мої́ телефо́ни старі́.
+            answers: ['Mes téléphones sont [vieux|anciens].']
+
+          - id: describing-06
+            type: build
+            from: fr
+            prompt: Notre fille est petite.
+            answer: На́ша до́нька мале́нька.
+            distractors: [мале́нький, наш]
+
+          - id: describing-07
+            type: listen
+            mode: pick
+            text: Це нове́ фо́то.
+            translation: C’est une nouvelle photo.
+            choices: [Це нове́ фо́то., Це старе́ фо́то., Це нова́ кни́жка.]
+
+          - id: describing-08
+            type: translate
+            from: fr
+            prompt: 'Le village est petit, mais beau.'
+            answers: ['Село́ мале́ньке, але́ га́рне.']
+
+          - id: describing-09
+            type: translate
+            from: uk
+            prompt: Її́ брат молоди́й, і сестра́ теж молода́.
+            answers:
+                - 'Son frère est jeune, et sa sœur [aussi|est jeune aussi|est aussi jeune|l’est aussi].'
+
+          - id: describing-10
+            type: choose
+            from: fr
+            prompt: Les livres sont grands.
+            choices: [Кни́жки вели́кі., Кни́жка вели́ка., Кни́жки мале́нькі.]
+            answer: Кни́жки вели́кі.
+
+          - id: describing-11
+            type: speak
+            text: Ки́їв — вели́ке і га́рне мі́сто.
+            translation: Kyiv est une grande et belle ville.
+
+reading:
+    title: Моя́ сімʼя́
+    text: |
+        Приві́т! Мене́ звуть Окса́на. Я украї́нка, з Полта́ви. Ось на́ше фо́то. Це моя́ сімʼя́.
+        Це мій чолові́к Андрі́й. Він з Ки́єва.
+        А це на́ші ді́ти: син Тара́с і до́нька Марі́я. Тара́с вели́кий, а Марі́я мале́нька.
+        Це мої́ батьки́. Вони́ тут, у Полта́ві. Ї́хній дім стари́й, але́ ду́же га́рний.
+        А це бабу́ся і діду́сь. Вони́ теж тут.
+        Ось наш кіт. Він мале́нький, але́ ду́же га́рний!
+        А де мої́ дру́зі? Ось вони́! Це Оле́на і її́ чолові́к Іва́н. Вони́ молоді́ і ду́же га́рні.
+
+test:
+    - id: family-test-01
+      type: choose
+      prompt: Де на́ші ключі́?
+      choices: ['Où sont nos clés ?', 'Où est notre clé ?', 'Ce sont nos clés ?']
+      answer: Où sont nos clés ?
+
+    - id: family-test-02
+      type: gap
+      text: Це ___ сімʼя́.
+      translation: C’est notre famille.
+      choices: [на́ша, наш, на́ше]
+      answers: [на́ша]
+
+    - id: family-test-03
+      type: translate
+      from: uk
+      prompt: Мій телефо́н стари́й, а її́ телефо́н нови́й.
+      answers:
+          - 'Mon téléphone est vieux, [et|mais|tandis que] son téléphone est neuf.'
+          - 'Mon téléphone est vieux, [et|mais|tandis que] le sien est neuf.'
+          - 'Mon téléphone est vieux, [et|mais|tandis que] son téléphone à elle est neuf.'
+
+    - id: family-test-04
+      type: build
+      from: fr
+      prompt: C’est ton livre ?
+      answer: Це твоя́ кни́жка?
+      distractors: [твій, ва́ша]
+
+    - id: family-test-05
+      type: listen
+      mode: pick
+      text: Вони́ на́ші дру́зі.
+      translation: Ce sont nos amis.
+      choices: [Вони́ на́ші дру́зі., Вони́ на́ші брати́., Ви на́ші дру́зі.]
+
+    - id: family-test-06
+      type: gap
+      text: Де ва́ше ___?
+      translation: Où est votre fenêtre ?
+      choices: [вікно́, ві́кна]
+      answers: [вікно́]
+
+    - id: family-test-07
+      type: translate
+      from: fr
+      prompt: 'La ville est vieille, mais la maison est neuve.'
+      answers: ['Мі́сто старе́, але́ дім нови́й.', 'Мі́сто старе́, а дім нови́й.']
+
+    - id: family-test-08
+      type: choose
+      from: fr
+      prompt: Où est-il ? (le sac)
+      choices: ['Де вона́?', 'Де воно́?', 'Де він?']
+      answer: Де вона́?
+
+    - id: family-test-09
+      type: listen
+      mode: type
+      text: Це його́ се́стри.
+      translation: Ce sont ses sœurs (à lui).
+
+    - id: family-test-10
+      type: translate
+      from: uk
+      prompt: Це мої́ батьки́, а це мої́ брати́.
+      answers: ['[Ce sont|Voici] mes parents, et [ce sont|voici|voilà|là, ce sont] mes frères.']
