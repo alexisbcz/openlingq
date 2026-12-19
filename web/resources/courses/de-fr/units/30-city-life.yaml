@@ -1,0 +1,912 @@
+id: city-life
+title: Une ville qui change
+description: Décrire avec des participes employés comme adjectifs, des loyers en hausse aux maisons rénovées, lire les longs groupes que l’allemand place devant un nom, et parler de logement, de quartiers et de bénévolat.
+cefr: B2
+words:
+    - { text: steigend, gloss: croissant; en hausse (steigen) }
+    - { text: steigenden, gloss: en hausse; croissants (avec une terminaison), lemma: steigend }
+    - { text: lachend, gloss: en riant; riant (lachen) }
+    - { text: schlafend, gloss: endormi; qui dort (schlafen) }
+    - { text: schlafende, gloss: endormi (avec une terminaison), lemma: schlafend }
+    - { text: kochend, gloss: bouillant (kochen) }
+    - { text: kochendes, gloss: bouillant (avec une terminaison), lemma: kochend }
+    - { text: wachsend, gloss: croissant; en pleine croissance (wachsen) }
+    - { text: wachsende, gloss: en pleine croissance (avec une terminaison), lemma: wachsend }
+    - { text: wachsen, gloss: grandir; pousser; croître }
+    - {
+          text: kommende,
+          gloss: 'prochain; à venir (avec une terminaison; kommende Woche : la semaine prochaine)',
+          lemma: kommend,
+      }
+    - { text: kommenden, gloss: prochain; à venir (avec une terminaison), lemma: kommend }
+    - { text: kommend, gloss: prochain; à venir (kommen) }
+    - { text: fließend, gloss: couramment; courant (eau) }
+    - { text: folgenden, gloss: suivant (avec une terminaison), lemma: folgend }
+    - { text: folgend, gloss: suivant (folgen) }
+    - { text: gefolgten, gloss: suivi (avec une terminaison), lemma: folgen }
+    - { text: weck, gloss: réveille ! (à un ami; wecken), lemma: wecken }
+    - { text: wecken, gloss: réveiller (quelqu’un) }
+    - { text: liefen, gloss: '(wir, sie, Sie) couraient; marchaient', lemma: laufen }
+    - { text: renovierte, gloss: rénové (avec une terminaison), lemma: renovieren }
+    - { text: renovierten, gloss: rénovés (avec une terminaison), lemma: renovieren }
+    - { text: gestohlene, gloss: volé (avec une terminaison), lemma: stehlen }
+    - { text: gekochtes, gloss: cuit; dur (œuf) (avec une terminaison), lemma: kochen }
+    - { text: gebackenes, gloss: cuit (au four) (avec une terminaison), lemma: backen }
+    - { text: gebrauchtes, gloss: d’occasion (avec une terminaison), lemma: gebraucht }
+    - { text: verlorene, gloss: perdu (avec une terminaison), lemma: verlieren }
+    - { text: geschlossenen, gloss: fermé (avec une terminaison), lemma: geschlossen }
+    - { text: bestellten, gloss: commandés (avec une terminaison), lemma: bestellen }
+    - { text: gemischten, gloss: mixte; mélangé (avec une terminaison), lemma: gemischt }
+    - { text: leer, gloss: vide }
+    - { text: leer stehende, gloss: vide; inoccupé (d’un bâtiment) }
+    - { text: stehende, gloss: debout; qui se trouve (avec une terminaison), lemma: stehen }
+    - { text: gebauten, gloss: construits (avec une terminaison), lemma: bauen }
+    - { text: bauenden, gloss: en train de construire (avec une terminaison), lemma: bauen }
+    - { text: gebaute, gloss: construit (avec une terminaison), lemma: bauen }
+    - { text: neu gebaute, gloss: nouvellement construit (avec une terminaison) }
+    - { text: wartende, gloss: qui attend (avec une terminaison), lemma: warten }
+    - { text: wartenden, gloss: qui attendent (avec une terminaison), lemma: warten }
+    - { text: gewartete, gloss: entretenu; révisé (avec une terminaison), lemma: warten }
+    - { text: angekommenen, gloss: arrivés (avec une terminaison), lemma: ankommen }
+    - { text: spielenden, gloss: qui jouent (avec une terminaison), lemma: spielen }
+    - { text: gespielten, gloss: joués (avec une terminaison), lemma: spielen }
+    - { text: geschätzter, gloss: apprécié; estimé (avec une terminaison), lemma: schätzen }
+    - { text: schätzen, gloss: apprécier; estimer }
+    - { text: Brücke, gloss: 'die Brücke : le pont' }
+    - { text: geschlossene, gloss: fermé (avec une terminaison), lemma: geschlossen }
+    - { text: lebende, gloss: qui vit (avec une terminaison), lemma: leben }
+    - { text: wohnende, gloss: qui habite (avec une terminaison), lemma: wohnen }
+    - { text: ungeduldiger, gloss: plus impatient, lemma: ungeduldig }
+    - { text: liegenden, gloss: situé (avec une terminaison), lemma: liegen }
+    - { text: Mieter, gloss: 'der Mieter : le locataire; les locataires' }
+    - { text: Eigentümer, gloss: 'der Eigentümer : le propriétaire; les propriétaires' }
+    - { text: leisten, gloss: 'sich leisten : se permettre (financièrement); accomplir' }
+    - { text: bezahlbar, gloss: abordable }
+    - { text: bezahlbare, gloss: abordable (avec une terminaison), lemma: bezahlbar }
+    - { text: Sozialwohnung, gloss: 'die Sozialwohnung : le logement social; le HLM' }
+    - { text: Sozialwohnungen, gloss: logements sociaux, lemma: Sozialwohnung }
+    - { text: Gentrifizierung, gloss: 'die Gentrifizierung : la gentrification; l’embourgeoisement' }
+    - { text: verdrängen, gloss: chasser; évincer }
+    - { text: verdrängt, gloss: chassé; évincé (verdrängen), lemma: verdrängen }
+    - { text: Stadtteil, gloss: 'der Stadtteil : le quartier' }
+    - { text: Stadtrand, gloss: 'der Stadtrand : la périphérie; la banlieue' }
+    - { text: erhöhen, gloss: augmenter (quelque chose); relever }
+    - { text: erhöht, gloss: augmenté (erhöhen), lemma: erhöhen }
+    - { text: Bewohner, gloss: 'der Bewohner : l’habitant; les habitants' }
+    - { text: beliebt, gloss: apprécié; prisé; populaire }
+    - { text: Ehrenamt, gloss: 'das Ehrenamt : le bénévolat; la fonction bénévole' }
+    - { text: ehrenamtlich, gloss: bénévole; bénévolement }
+    - { text: engagieren, gloss: 'sich engagieren : s’engager; s’investir' }
+    - { text: engagiert, gloss: '(er, sie, es) s’engage; engagé', lemma: engagieren }
+    - { text: vorlesen, gloss: lire à voix haute; faire la lecture }
+    - { text: Senioren, gloss: 'die Senioren : les seniors; les personnes âgées', lemma: Senior }
+    - { text: Senior, gloss: 'der Senior : le senior; la personne âgée' }
+    - { text: betreuen, gloss: s’occuper de; encadrer }
+    - { text: Tafel, gloss: 'die Tafel : la banque alimentaire; le tableau' }
+    - { text: Lebensmittel, gloss: 'die Lebensmittel : les denrées alimentaires; les courses' }
+    - { text: organisieren, gloss: organiser }
+    - { text: beraten, gloss: conseiller }
+    - { text: zurückgeben, gloss: rendre }
+    - { text: Wandel, gloss: 'der Wandel : le changement; la mutation' }
+    - { text: Leipziger, gloss: de Leipzig (der Leipziger Westen) }
+    - { text: Westen, gloss: 'der Westen : l’ouest' }
+    - { text: Fabriken, gloss: usines, lemma: Fabrik }
+    - { text: Fabrik, gloss: 'die Fabrik : l’usine' }
+    - { text: kaputte, gloss: cassé (avec une terminaison), lemma: kaputt }
+    - { text: DDR, gloss: 'die DDR : la RDA; l’Allemagne de l’Est (1949–1990)' }
+    - { text: wiederzuerkennen, gloss: 'à reconnaître (kaum wiederzuerkennen : méconnaissable)', lemma: wiedererkennen }
+    - { text: wiedererkennen, gloss: reconnaître }
+    - { text: Fabrikhallen, gloss: halles d’usine; bâtiments industriels, lemma: Fabrikhalle }
+    - { text: Fabrikhalle, gloss: 'die Fabrikhalle : la halle d’usine; le bâtiment industriel' }
+    - { text: Ateliers, gloss: ateliers (d’artistes), lemma: Atelier }
+    - { text: Atelier, gloss: 'das Atelier : l’atelier (d’artiste)' }
+    - { text: Cafés, gloss: cafés, lemma: Café }
+    - { text: Altbauwohnungen, gloss: appartements anciens, lemma: Altbauwohnung }
+    - { text: Altbauwohnung, gloss: 'die Altbauwohnung : l’appartement dans un immeuble ancien' }
+    - { text: Künstler, gloss: 'der Künstler : l’artiste; les artistes' }
+    - { text: Seiten, gloss: côtés; pages, lemma: Seite }
+    - { text: Seite, gloss: 'die Seite : le côté; la page' }
+    - { text: Kanals, gloss: du canal (der Kanal au génitif), lemma: Kanal }
+    - { text: Kanal, gloss: 'der Kanal : le canal; la chaîne' }
+    - { text: überhaupt, gloss: seulement; même; du tout }
+    - {
+          text: werdende,
+          gloss: 'qui devient (avec une terminaison; frei werdende Wohnungen : les appartements qui se libèrent)',
+          lemma: werden,
+      }
+    - { text: Anfragen, gloss: demandes, lemma: Anfrage }
+    - { text: vermietet, gloss: loué (vermieten), lemma: vermieten }
+    - { text: vermieten, gloss: louer (en tant que propriétaire) }
+    - { text: ältere, gloss: âgé; plus âgé (avec une terminaison), lemma: alt }
+    - { text: älteren, gloss: âgés; plus âgés (avec une terminaison), lemma: alt }
+    - { text: Jahrzehnten, gloss: décennies (au datif), lemma: Jahrzehnt }
+    - { text: Jahrzehnt, gloss: 'das Jahrzehnt : la décennie' }
+    - { text: kleinere, gloss: plus petit (avec une terminaison), lemma: klein }
+    - { text: Hauptstraße, gloss: 'die Hauptstraße : la rue principale; la grand-rue' }
+    - { text: Entwicklung, gloss: 'die Entwicklung : l’évolution; le développement' }
+    - {
+          text: Gefühlen,
+          gloss: 'sentiments (au datif; mit gemischten Gefühlen : avec des sentiments mitigés)',
+          lemma: Gefühl,
+      }
+    - { text: Gefühl, gloss: 'das Gefühl : le sentiment; l’impression' }
+    - { text: verliert, gloss: '(er, sie, es) perd', lemma: verlieren }
+    - { text: besonders, gloss: particulier; surtout }
+    - { text: einige, gloss: quelques; certains }
+    - { text: Nachbarschaftsfeste, gloss: fêtes des voisins, lemma: Nachbarschaftsfest }
+    - { text: Nachbarschaftsfest, gloss: 'das Nachbarschaftsfest : la fête des voisins; la fête de quartier' }
+    - { text: Anträgen, gloss: demandes; formulaires (au datif), lemma: Antrag }
+    - { text: letztem, gloss: dernier (avec une terminaison; seit letztem Herbst), lemma: letzte }
+    - { text: hierhergezogen, gloss: venu s’installer ici (hierherziehen), lemma: hierherziehen }
+    - { text: hierherziehen, gloss: venir s’installer ici }
+    - { text: reagiert, gloss: réagi (reagieren), lemma: reagieren }
+    - { text: reagieren, gloss: réagir }
+    - { text: ungenutzten, gloss: inutilisé (avec une terminaison), lemma: ungenutzt }
+    - { text: ungenutzt, gloss: inutilisé }
+    - { text: Gelände, gloss: 'das Gelände : le terrain; le site' }
+    - { text: fünfhundert, gloss: cinq cents, number: 500 }
+    - { text: niedrigen, gloss: bas (avec une terminaison), lemma: niedrig }
+    - { text: niedrig, gloss: bas; faible }
+    - { text: reicht, gloss: '(er, sie, es) suffit (reichen)', lemma: reichen }
+    - { text: reichen, gloss: suffire; passer (quelque chose à quelqu’un) }
+    - { text: optimistisch, gloss: optimiste }
+    - { text: überlebt, gloss: survécu (überleben), lemma: überleben }
+    - { text: überleben, gloss: survivre }
+    - { text: gestiegen, gloss: monté; augmenté (steigen), lemma: steigen }
+    - { text: niedriger, gloss: plus bas, lemma: niedrig }
+    - { text: teure, gloss: cher (avec une terminaison), lemma: teuer }
+    - { text: lachende, gloss: riant; qui rit (avec une terminaison), lemma: lachend }
+    - { text: bestellen, gloss: commander }
+    - { text: bestellt, gloss: commandé (bestellen), lemma: bestellen }
+    - { text: gestohlenen, gloss: volés (avec une terminaison), lemma: stehlen }
+    - { text: gebackene, gloss: cuit (au four) (avec une terminaison), lemma: backen }
+    - { text: renovierend, gloss: en rénovant (renovieren), lemma: renovieren }
+    - { text: stehlende, gloss: qui vole (avec une terminaison), lemma: stehlen }
+    - { text: bauende, gloss: qui construit (avec une terminaison), lemma: bauen }
+    - { text: gewarteten, gloss: entretenus (avec une terminaison), lemma: warten }
+    - { text: Besuch, gloss: 'der Besuch : la visite; les visiteurs' }
+    - { text: berät, gloss: '(er, sie, es) conseille', lemma: beraten }
+    - { text: berätst, gloss: (du) conseilles, lemma: beraten }
+    - { text: zog, gloss: '(ich, er, sie, es) partit s’installer; tira', lemma: ziehen }
+    - { text: Büros, gloss: bureaux, lemma: Büro }
+    - { text: beide, gloss: les deux }
+    - { text: junges, gloss: jeune (avec une terminaison), lemma: jung }
+    - { text: gesucht, gloss: cherché (suchen), lemma: suchen }
+    - { text: unseren, gloss: nos (avec une terminaison), lemma: unser }
+    - { text: gebrauchte, gloss: d’occasion (avec une terminaison), lemma: gebraucht }
+    - { text: Hausaufgaben, gloss: devoirs, lemma: Hausaufgabe }
+    - { text: Hausaufgabe, gloss: 'die Hausaufgabe : le devoir (à la maison)' }
+lessons:
+    - id: rising
+      title: Des loyers en hausse
+      tip: 'Le participe présent allemand est l’infinitif plus -d, comme notre participe en -ant : steigen, steigend, « croissant » ; lachen, lachend, « riant ». Devant un nom, il prend les terminaisons habituelles : die steigenden Mieten, « les loyers en hausse », ein schlafendes Kind, kochendes Wasser. Seul, il dit comment on fait quelque chose, comme notre gérondif, mais sans « en » : Sie kam lachend ins Zimmer, « elle est entrée dans la pièce en riant ». Kommende Woche, c’est simplement « la semaine prochaine ».'
+      words:
+          [
+              lachende,
+              steigend,
+              steigenden,
+              lachend,
+              schlafend,
+              schlafende,
+              kochend,
+              kochendes,
+              wachsend,
+              wachsende,
+              wachsen,
+              kommende,
+              kommenden,
+              kommend,
+              fließend,
+              folgenden,
+              folgend,
+              gefolgten,
+              weck,
+              wecken,
+              liefen,
+          ]
+      exercises:
+          - id: rising-01
+            type: choose
+            prompt: Die steigenden Mieten sind ein großes Problem.
+            choices:
+                [Les loyers en hausse sont un gros problème., Les loyers ont un peu augmenté., Les loyers vont baisser.]
+            answer: Les loyers en hausse sont un gros problème.
+          - id: rising-02
+            type: gap
+            text: Wir sehen uns ___ Woche.
+            translation: On se voit la semaine prochaine.
+            choices: [kommende, kommenden, kommend]
+            answers: [kommende]
+          - id: rising-03
+            type: gap
+            text: Sie kam ___ ins Zimmer.
+            translation: Elle est entrée dans la pièce en riant.
+            choices: [lachend, gelacht, lachen]
+            answers: [lachend]
+          - id: rising-04
+            type: match
+            pairs:
+                - [steigend, 'croissant, en hausse']
+                - [lachend, en riant]
+                - [schlafend, endormi]
+                - [kochend, bouillant]
+                - [wachsend, en pleine croissance]
+          - id: rising-05
+            type: translate
+            from: de
+            prompt: Er spricht fließend Deutsch.
+            answers:
+                [
+                    Il parle couramment allemand.,
+                    Il parle couramment l’allemand.,
+                    Il parle allemand couramment.,
+                    Il parle l’allemand couramment.,
+                    Il parle un allemand courant.,
+                    Il parle parfaitement allemand.,
+                ]
+          - id: rising-06
+            type: translate
+            from: fr
+            prompt: Leipzig est une ville en pleine croissance.
+            answers: [Leipzig ist eine wachsende Stadt.]
+          - id: rising-07
+            type: build
+            from: fr
+            prompt: Ne réveille pas l’enfant qui dort !
+            answer: Weck das schlafende Kind nicht!
+            distractors: [schlafend, geschlafen]
+          - {
+                id: rising-08,
+                type: listen,
+                mode: type,
+                text: Kochendes Wasser ist gefährlich.,
+                translation: L’eau bouillante est dangereuse.,
+            }
+          - id: rising-09
+            type: gap
+            text: Wegen der ___ Mieten ziehen viele Leute weg.
+            translation: À cause de la hausse des loyers, beaucoup de gens déménagent.
+            answers: [steigenden]
+          - id: rising-10
+            type: choose
+            from: fr
+            prompt: le jour suivant
+            choices: [am folgenden Tag, am gefolgten Tag, am folgend Tag]
+            answer: am folgenden Tag
+          - id: rising-11
+            type: translate
+            from: fr
+            prompt: Les enfants se sont précipités dans le jardin en riant.
+            answers:
+                [
+                    Die Kinder sind lachend in den Garten gelaufen.,
+                    Die Kinder liefen lachend in den Garten.,
+                    Lachend sind die Kinder in den Garten gelaufen.,
+                    Lachend liefen die Kinder in den Garten.,
+                ]
+          - {
+                id: rising-12,
+                type: speak,
+                text: In der kommenden Woche haben wir wenig Zeit.,
+                translation: 'La semaine prochaine, nous aurons peu de temps.',
+            }
+    - id: renovated
+      title: Un appartement rénové
+      tip: 'Le participe passé s’emploie aussi comme adjectif, comme en français, mais il prend les terminaisons de l’adjectif : renovieren, die renovierte Wohnung, « l’appartement rénové » ; stehlen, das gestohlene Fahrrad. Son sens est passif ou accompli : ein gekochtes Ei, « un œuf dur » ; frisch gebackenes Brot, « du pain frais sorti du four ». Comparez avec le participe présent : kochendes Wasser bout encore, gekochtes Wasser a été bouilli. Attention à la place : l’adjectif allemand se met toujours devant le nom.'
+      words:
+          [
+              gebrauchte,
+              stehlende,
+              renovierend,
+              gebackene,
+              gestohlenen,
+              bestellt,
+              bestellen,
+              renovierte,
+              renovierten,
+              gestohlene,
+              gekochtes,
+              gebackenes,
+              gebrauchtes,
+              verlorene,
+              geschlossenen,
+              bestellten,
+              gemischten,
+          ]
+      exercises:
+          - id: renovated-01
+            type: choose
+            prompt: Wir haben eine frisch renovierte Wohnung gefunden.
+            choices:
+                [
+                    Nous avons trouvé un appartement fraîchement rénové.,
+                    Nous avons rénové l’appartement nous-mêmes.,
+                    Nous cherchons un appartement à rénover.,
+                ]
+            answer: Nous avons trouvé un appartement fraîchement rénové.
+          - id: renovated-02
+            type: gap
+            text: Die Polizei hat das ___ Fahrrad gefunden.
+            translation: La police a retrouvé le vélo volé.
+            choices: [gestohlene, gestohlen, gestohlenen]
+            answers: [gestohlene]
+          - id: renovated-03
+            type: gap
+            text: Zum Frühstück esse ich ein ___ Ei.
+            translation: Au petit-déjeuner, je mange un œuf dur.
+            choices: [gekochtes, gekocht, kochendes]
+            answers: [gekochtes]
+          - id: renovated-04
+            type: match
+            pairs:
+                - [renoviert, rénové]
+                - [gebraucht, d’occasion]
+                - [verloren, perdu]
+                - [gemischt, mélangé]
+                - [gestohlen, volé]
+          - id: renovated-05
+            type: translate
+            from: de
+            prompt: Ich habe ein gebrauchtes Auto gekauft.
+            answers:
+                [
+                    J’ai acheté une voiture d’occasion.,
+                    Je me suis acheté une voiture d’occasion.,
+                    J’ai acheté une voiture usagée.,
+                ]
+          - id: renovated-06
+            type: translate
+            from: fr
+            prompt: du pain frais sorti du four
+            answers: [frisch gebackenes Brot]
+          - id: renovated-07
+            type: build
+            from: fr
+            prompt: Les livres commandés arrivent demain.
+            answer: Die bestellten Bücher kommen morgen.
+            distractors: [bestellt, kommt]
+          - {
+                id: renovated-08,
+                type: listen,
+                mode: type,
+                text: Die verlorene Zeit kommt nicht zurück.,
+                translation: Le temps perdu ne revient pas.,
+            }
+          - id: renovated-09
+            type: gap
+            text: Hinter der ___ Tür war es ganz ruhig.
+            translation: Derrière la porte fermée, tout était calme.
+            answers: [geschlossenen]
+          - id: renovated-10
+            type: choose
+            from: fr
+            prompt: les appartements rénovés
+            choices: [die renovierten Wohnungen, die renovierte Wohnungen, die renovierend Wohnungen]
+            answer: die renovierten Wohnungen
+          - id: renovated-11
+            type: translate
+            from: fr
+            prompt: Je prendrai la salade mixte.
+            answers:
+                [
+                    Ich nehme den gemischten Salat.,
+                    Ich hätte gern den gemischten Salat.,
+                    'Für mich den gemischten Salat, bitte.',
+                ]
+          - {
+                id: renovated-12,
+                type: speak,
+                text: Das gestohlene Auto wurde in Hamburg gefunden.,
+                translation: La voiture volée a été retrouvée à Hambourg.,
+            }
+    - id: extended
+      title: La boutique vide depuis des années
+      tip: 'L’allemand peut glisser tout un groupe de mots entre l’article et le nom, avec un participe à la fin : der seit Jahren leer stehende Laden, mot à mot « la depuis des années vide restant boutique ». Le français ne connaît rien de tel et emploie une relative : « la boutique qui est vide depuis des années ». Lisez de l’article jusqu’au nom, puis revenez en arrière : tout ce qui est entre les deux décrit le nom. Die 1900 gebauten Häuser, « les maisons construites en 1900 ». Les journaux en raffolent ; à l’oral, on préfère la relative : die Häuser, die 1900 gebaut wurden.'
+      words:
+          [
+              gewarteten,
+              bauende,
+              leer,
+              leer stehende,
+              stehende,
+              gebauten,
+              bauenden,
+              gebaute,
+              neu gebaute,
+              wartende,
+              wartenden,
+              gewartete,
+              angekommenen,
+              spielenden,
+              gespielten,
+              geschätzter,
+              schätzen,
+              Brücke,
+              geschlossene,
+              lebende,
+              wohnende,
+              ungeduldiger,
+              liegenden,
+          ]
+      exercises:
+          - id: extended-01
+            type: choose
+            prompt: der seit Jahren leer stehende Laden
+            choices:
+                [
+                    la boutique vide depuis des années,
+                    la boutique qui a été ouverte pendant des années,
+                    les années pendant lesquelles la boutique était vide,
+                ]
+            answer: la boutique vide depuis des années
+          - id: extended-02
+            type: gap
+            text: die im Jahr 1900 ___ Häuser
+            translation: les maisons construites en 1900
+            choices: [gebauten, gebaut, bauenden]
+            answers: [gebauten]
+          - id: extended-03
+            type: gap
+            text: der auf den Bus ___ Mann
+            translation: l’homme qui attend le bus
+            choices: [wartende, gewartete, warten]
+            answers: [wartende]
+          - id: extended-04
+            type: translate
+            from: de
+            prompt: die gestern angekommenen Gäste
+            answers:
+                [
+                    'les [invités|clients|hôtes] [arrivés|qui sont arrivés] hier',
+                    'les [invités|clients] qui étaient arrivés hier',
+                ]
+          - id: extended-05
+            type: translate
+            from: fr
+            prompt: l’appartement qui a été rénové l’année dernière
+            answers:
+                [
+                    'die [letztes Jahr|im letzten Jahr] renovierte Wohnung',
+                    'die Wohnung, die [letztes Jahr|im letzten Jahr] renoviert wurde',
+                    'die Wohnung, die [letztes Jahr|im letzten Jahr] renoviert worden ist',
+                ]
+          - id: extended-06
+            type: build
+            from: fr
+            prompt: les enfants qui jouent dans le jardin
+            answer: die im Garten spielenden Kinder
+            distractors: [gespielten, spielen]
+          - id: extended-07
+            type: choose
+            prompt: Er ist ein von allen geschätzter Kollege.
+            choices:
+                [
+                    C’est un collègue apprécié de tous.,
+                    C’est un collègue qui apprécie tout le monde.,
+                    C’est un collègue que personne ne connaît.,
+                ]
+            answer: C’est un collègue apprécié de tous.
+          - {
+                id: extended-08,
+                type: listen,
+                mode: type,
+                text: Die seit Monaten geschlossene Brücke ist wieder offen.,
+                translation: 'Le pont, fermé depuis des mois, est de nouveau ouvert.',
+            }
+          - id: extended-09
+            type: gap
+            text: der seit drei Jahren in Leipzig ___ Koch
+            translation: le cuisinier qui vit à Leipzig depuis trois ans
+            answers: [lebende, wohnende]
+          - id: extended-10
+            type: translate
+            from: de
+            prompt: Die vor dem Kino wartenden Leute wurden immer ungeduldiger.
+            answers:
+                [
+                    Les gens qui attendaient devant le cinéma s’impatientaient de plus en plus.,
+                    Les gens qui attendaient devant le cinéma devenaient de plus en plus impatients.,
+                    'Les personnes qui attendaient devant le cinéma [s’impatientaient de plus en plus|devenaient de plus en plus impatientes].',
+                    'Les gens qui faisaient la queue devant le cinéma [s’impatientaient de plus en plus|devenaient de plus en plus impatients].',
+                    'Les gens attendant devant le cinéma [s’impatientaient de plus en plus|devenaient de plus en plus impatients].',
+                    Les gens qui attendaient devant le cinéma sont devenus de plus en plus impatients.,
+                ]
+          - id: extended-11
+            type: choose
+            from: fr
+            prompt: l’école nouvellement construite
+            choices: [die neu gebaute Schule, die neu bauende Schule, die neu gebauten Schule]
+            answer: die neu gebaute Schule
+          - {
+                id: extended-12,
+                type: speak,
+                text: Die in der Altstadt liegenden Häuser sind sehr teuer.,
+                translation: Les maisons de la vieille ville sont très chères.,
+            }
+    - id: housing
+      title: Qui peut encore se le permettre ?
+      tip: 'Der Mieter loue, der Vermieter met en location, der Eigentümer possède : le français dit « louer » des deux côtés, l’allemand distingue mieten et vermieten. Gentrifizierung, c’est quand un quartier pauvre devient à la mode, que les loyers montent et que ses habitants sont chassés, verdrängt. Sich leisten, « se permettre », prend un datif, comme le « me » de « je ne peux pas me le permettre » : Ich kann mir die Wohnung nicht leisten. Bezahlbar veut dire « abordable », et une Sozialwohnung correspond à notre logement social. Attention : erhöhen, c’est augmenter quelque chose (die Miete erhöhen), steigen, augmenter tout seul (die Miete steigt).'
+      words:
+          [
+              teure,
+              niedriger,
+              gestiegen,
+              Mieter,
+              Eigentümer,
+              leisten,
+              bezahlbar,
+              bezahlbare,
+              Sozialwohnung,
+              Sozialwohnungen,
+              Gentrifizierung,
+              verdrängen,
+              verdrängt,
+              Stadtteil,
+              Stadtrand,
+              erhöhen,
+              erhöht,
+              Bewohner,
+              beliebt,
+          ]
+      exercises:
+          - id: housing-01
+            type: choose
+            prompt: Ich kann mir die Wohnung nicht leisten.
+            choices:
+                [
+                    Je n’ai pas les moyens de me payer cet appartement.,
+                    L’appartement ne me plaît pas.,
+                    Je ne trouve pas l’appartement.,
+                ]
+            answer: Je n’ai pas les moyens de me payer cet appartement.
+          - id: housing-02
+            type: match
+            pairs:
+                - [Mieter, le locataire]
+                - [Vermieter, le bailleur]
+                - [Eigentümer, le propriétaire]
+                - [Stadtrand, la périphérie]
+                - [beliebt, prisé]
+          - id: housing-03
+            type: gap
+            text: Der Vermieter hat die Miete schon wieder ___.
+            translation: Le propriétaire a encore augmenté le loyer.
+            choices: [erhöht, gestiegen, verdrängt]
+            answers: [erhöht]
+          - id: housing-04
+            type: translate
+            from: de
+            prompt: In der Stadt fehlen bezahlbare Wohnungen.
+            answers:
+                [
+                    '[La ville manque|On manque] de logements abordables.',
+                    Il manque des logements abordables dans la ville.,
+                    Il n’y a pas assez de logements abordables en ville.,
+                    Il n’y a pas assez de logements abordables dans la ville.,
+                    'En ville, il manque des logements abordables.',
+                    'En ville, on manque de logements abordables.',
+                    Il manque des logements abordables en ville.,
+                    La ville manque d’appartements abordables.,
+                    Il manque des appartements abordables en ville.,
+                    Les logements abordables manquent en ville.,
+                ]
+          - id: housing-05
+            type: translate
+            from: fr
+            prompt: Nous n’avons pas les moyens d’avoir une voiture.
+            answers: [Wir können uns kein Auto leisten.]
+          - id: housing-06
+            type: build
+            from: fr
+            prompt: Beaucoup d’anciens habitants sont chassés.
+            answer: Viele alte Bewohner werden verdrängt.
+            distractors: [wird, verdrängen]
+          - {
+                id: housing-07,
+                type: listen,
+                mode: type,
+                text: Der Stadtteil ist in den letzten Jahren sehr beliebt geworden.,
+                translation: 'Ces dernières années, le quartier est devenu très prisé.',
+            }
+          - id: housing-08
+            type: gap
+            text: Kannst du dir so eine teure Wohnung ___?
+            translation: Tu peux te permettre un appartement aussi cher ?
+            answers: [leisten]
+          - id: housing-09
+            type: choose
+            from: fr
+            prompt: Les locataires se plaignent du propriétaire.
+            choices:
+                [
+                    Die Mieter beschweren sich über den Vermieter.,
+                    Die Vermieter beschweren sich über den Mieter.,
+                    Die Mieter beschweren sich an den Vermieter.,
+                ]
+            answer: Die Mieter beschweren sich über den Vermieter.
+          - id: housing-10
+            type: translate
+            from: fr
+            prompt: La ville veut construire plus de logements sociaux.
+            answers: [Die Stadt will mehr Sozialwohnungen bauen., Die Stadt möchte mehr Sozialwohnungen bauen.]
+          - {
+                id: housing-11,
+                type: speak,
+                text: 'Wir wohnen am Stadtrand, weil die Mieten dort niedriger sind.',
+                translation: 'Nous habitons en périphérie, parce que les loyers y sont moins élevés.',
+            }
+    - id: volunteering
+      title: Rendre un peu de ce qu’on a reçu
+      tip: 'Ein Ehrenamt est une activité bénévole, et ehrenamtlich veut dire « bénévole, bénévolement » : Sie arbeitet ehrenamtlich. Sich engagieren, c’est s’engager, s’investir : Sie engagiert sich in einem Verein. Des millions d’Allemands font partie d’un Verein, l’équivalent de nos associations, pour le sport, la musique, la nature ou l’entraide. Vorlesen, c’est lire à voix haute : Ich lese den Kindern vor, « je fais la lecture aux enfants ». Une Tafel distribue de la nourriture aux personnes dans le besoin, comme nos banques alimentaires ou les Restos du cœur.'
+      words:
+          [
+              Hausaufgabe,
+              Hausaufgaben,
+              unseren,
+              gesucht,
+              junges,
+              beide,
+              Büros,
+              zog,
+              berätst,
+              berät,
+              Besuch,
+              Ehrenamt,
+              ehrenamtlich,
+              engagieren,
+              engagiert,
+              vorlesen,
+              Senioren,
+              Senior,
+              betreuen,
+              Tafel,
+              Lebensmittel,
+              organisieren,
+              beraten,
+              zurückgeben,
+              Wandel,
+              Leipziger,
+              Westen,
+              Fabriken,
+              Fabrik,
+              kaputte,
+              DDR,
+              wiederzuerkennen,
+              wiedererkennen,
+              Fabrikhallen,
+              Fabrikhalle,
+              Ateliers,
+              Atelier,
+              Cafés,
+              Altbauwohnungen,
+              Altbauwohnung,
+              Künstler,
+              Seiten,
+              Seite,
+              Kanals,
+              Kanal,
+              überhaupt,
+              werdende,
+              Anfragen,
+              vermietet,
+              vermieten,
+              ältere,
+              älteren,
+              Jahrzehnten,
+              Jahrzehnt,
+              kleinere,
+              Hauptstraße,
+              Entwicklung,
+              Gefühlen,
+              Gefühl,
+              verliert,
+              besonders,
+              einige,
+              Nachbarschaftsfeste,
+              Nachbarschaftsfest,
+              Anträgen,
+              letztem,
+              hierhergezogen,
+              hierherziehen,
+              reagiert,
+              reagieren,
+              ungenutzten,
+              ungenutzt,
+              Gelände,
+              fünfhundert,
+              niedrigen,
+              niedrig,
+              reicht,
+              reichen,
+              optimistisch,
+              überlebt,
+              überleben,
+          ]
+      exercises:
+          - id: volunteering-01
+            type: choose
+            prompt: Sie arbeitet ehrenamtlich bei der Tafel.
+            choices:
+                [
+                    Elle est bénévole à la banque alimentaire.,
+                    Elle travaille à plein temps à la banque alimentaire.,
+                    Elle reçoit sa nourriture de la banque alimentaire.,
+                ]
+            answer: Elle est bénévole à la banque alimentaire.
+          - id: volunteering-02
+            type: match
+            pairs:
+                - [Ehrenamt, le bénévolat]
+                - [vorlesen, lire à voix haute]
+                - [betreuen, s’occuper de]
+                - [Lebensmittel, les denrées alimentaires]
+                - [beraten, conseiller]
+          - id: volunteering-03
+            type: gap
+            text: Mia engagiert ___ seit einem Jahr im Verein.
+            translation: Mia s’investit dans l’association depuis un an.
+            choices: [sich, ihr, sie]
+            answers: [sich]
+          - id: volunteering-04
+            type: translate
+            from: de
+            prompt: Einmal in der Woche lese ich den Kindern vor.
+            answers:
+                [
+                    'Une fois par semaine, je fais la lecture aux enfants.',
+                    Je fais la lecture aux enfants une fois par semaine.,
+                    'Une fois par semaine, je lis [des histoires |]aux enfants.',
+                    'Je lis [des histoires |]aux enfants une fois par semaine.',
+                    'Une fois par semaine, je lis à voix haute pour les enfants.',
+                    Je lis à voix haute pour les enfants une fois par semaine.,
+                    'Une fois par semaine, je lis [des histoires |]à voix haute aux enfants.',
+                ]
+          - id: volunteering-05
+            type: translate
+            from: fr
+            prompt: Chaque été, nous organisons une fête pour les voisins.
+            answers:
+                [
+                    Wir organisieren jeden Sommer ein Fest für die Nachbarn.,
+                    Jeden Sommer organisieren wir ein Fest für die Nachbarn.,
+                    Wir organisieren jeden Sommer ein Nachbarschaftsfest.,
+                    Jeden Sommer organisieren wir ein Nachbarschaftsfest.,
+                ]
+          - id: volunteering-06
+            type: build
+            from: fr
+            prompt: J’aimerais rendre un peu de ce qu’on m’a donné.
+            answer: Ich möchte etwas zurückgeben.
+            distractors: [zurück, gibt]
+          - {
+                id: volunteering-07,
+                type: listen,
+                mode: type,
+                text: Die Senioren freuen sich über jeden Besuch.,
+                translation: Les personnes âgées sont contentes de chaque visite.,
+            }
+          - id: volunteering-08
+            type: gap
+            text: Wer hilft mir, das Fest zu ___?
+            translation: Qui m’aide à organiser la fête ?
+            answers: [organisieren]
+          - id: volunteering-09
+            type: choose
+            from: fr
+            prompt: L’association conseille les locataires.
+            choices: [Der Verein berät Mieter., Der Verein berätst Mieter., Der Verein beraten Mieter.]
+            answer: Der Verein berät Mieter.
+          - id: volunteering-10
+            type: translate
+            from: fr
+            prompt: Le quartier est méconnaissable.
+            answers: [Das Viertel ist kaum wiederzuerkennen., Der Stadtteil ist kaum wiederzuerkennen.]
+          - {
+                id: volunteering-11,
+                type: speak,
+                text: Viele Menschen in Deutschland engagieren sich ehrenamtlich.,
+                translation: 'En Allemagne, beaucoup de gens font du bénévolat.',
+            }
+reading:
+    title: Ein Viertel im Wandel
+    text: |
+        Wer vor zwanzig Jahren durch den Leipziger Westen ging, sah viele leer stehende Fabriken und kaputte Fenster. Viele Häuser waren seit dem Ende der DDR nicht mehr renoviert worden, und wer konnte, zog weg. Heute ist das Viertel kaum wiederzuerkennen. In den alten Fabrikhallen gibt es Ateliers, Cafés und Büros, und in den frisch renovierten Altbauwohnungen wohnen junge Familien, Studenten und Künstler.
+        Frau Schmidt kennt beide Seiten. Ihr gehört seit dreißig Jahren ein Haus in der Nähe des Kanals. "Am Anfang war es schwierig, überhaupt Mieter zu finden", erzählt sie. "Heute bekomme ich für jede frei werdende Wohnung über hundert Anfragen." Vor zwei Jahren hat sie eine Wohnung an ein junges Paar vermietet, Mia und Felix. Die Miete hat sie seitdem nicht erhöht. "Ich will keine Mieter, die nach einem Jahr wieder ausziehen, weil sie sich die Wohnung nicht mehr leisten können", sagt sie.
+        Nicht alle Vermieter denken so. Die steigenden Mieten sind das größte Thema im Viertel. Laut einer Studie der Stadt sind die Mieten hier in zehn Jahren um fast sechzig Prozent gestiegen. Viele ältere Bewohner, die seit Jahrzehnten hier leben, können sich ihre Wohnung kaum noch leisten. Manche haben schon eine kleinere Wohnung am Stadtrand gesucht. Man nennt das Gentrifizierung: Ein Viertel wird beliebt, die Preise steigen, und die Menschen mit wenig Geld werden verdrängt.
+        Felix, der als Koch in einem Restaurant an der Hauptstraße arbeitet, sieht die Entwicklung mit gemischten Gefühlen. "Natürlich ist es schön, dass hier so viel passiert", sagt er. "Aber wenn nur noch Leute mit viel Geld hier wohnen können, verliert das Viertel genau das, was es so besonders macht."
+        Einige Bewohner haben deshalb einen Verein gegründet. Sie organisieren Nachbarschaftsfeste, helfen älteren Menschen bei Anträgen und beraten Mieter, die Probleme mit ihrem Vermieter haben. Alle Mitglieder arbeiten ehrenamtlich, also ohne Geld. Mia engagiert sich seit letztem Herbst im Verein. Einmal in der Woche liest sie den Kindern in der Bibliothek vor. "Wir haben so viel Hilfe von unseren Nachbarn bekommen, als wir hierhergezogen sind", sagt sie. "Jetzt möchte ich etwas zurückgeben."
+        Frau Schmidt ist übrigens auch Mitglied im Verein. Sie war früher Lehrerin und hilft heute jeden Dienstag Kindern aus dem Viertel bei den Hausaufgaben. "So bleibe ich jung", sagt sie.
+        Auch die Stadt hat reagiert. In den nächsten Jahren sollen auf einem lange ungenutzten Gelände am Kanal fünfhundert neue Wohnungen gebaut werden, ein Drittel davon Sozialwohnungen mit niedrigen Mieten. Ob das reicht, weiß niemand. Aber Frau Schmidt ist optimistisch. "Dieses Viertel hat schon viel überlebt", sagt sie und lacht. "Es wird auch das überleben."
+test:
+    - id: city-life-test-01
+      type: gap
+      text: Die ___ Mieten sind ein großes Problem.
+      translation: Les loyers en hausse sont un gros problème.
+      choices: [steigenden, gestiegen, steigend]
+      answers: [steigenden]
+    - id: city-life-test-02
+      type: choose
+      prompt: die 1900 gebauten Häuser
+      choices:
+          [
+              les maisons construites en 1900,
+              les maisons qui seront construites en 1900,
+              les maisons de 1900 à construire,
+          ]
+      answer: les maisons construites en 1900
+    - id: city-life-test-03
+      type: translate
+      from: fr
+      prompt: Je ne peux pas me le permettre.
+      answers: [Das kann ich mir nicht leisten., Ich kann mir das nicht leisten.]
+    - id: city-life-test-04
+      type: gap
+      text: Die Polizei hat das ___ Auto gefunden.
+      translation: La police a retrouvé la voiture volée.
+      choices: [gestohlene, gestohlen, stehlende]
+      answers: [gestohlene]
+    - id: city-life-test-05
+      type: translate
+      from: de
+      prompt: Sie arbeitet ehrenamtlich in einem Verein.
+      answers:
+          [
+              Elle est bénévole dans une association.,
+              Elle travaille bénévolement dans une association.,
+              Elle fait du bénévolat dans une association.,
+              Elle travaille comme bénévole dans une association.,
+              Elle est bénévole dans un club.,
+              Elle fait du bénévolat dans un club.,
+              Elle s’engage bénévolement dans une association.,
+              Elle travaille bénévolement pour une association.,
+              Elle est bénévole pour une association.,
+          ]
+    - id: city-life-test-06
+      type: build
+      from: fr
+      prompt: Elle est entrée dans la cuisine en riant.
+      answer: Sie kam lachend in die Küche.
+      distractors: [gelacht, lachende]
+    - {
+          id: city-life-test-07,
+          type: listen,
+          mode: type,
+          text: Der Vermieter hat die Miete erhöht.,
+          translation: Le propriétaire a augmenté le loyer.,
+      }
+    - id: city-life-test-08
+      type: choose
+      from: fr
+      prompt: un vélo d’occasion
+      choices: [ein gebrauchtes Fahrrad, ein gebrauchte Fahrrad, ein gebraucht Fahrrad]
+      answer: ein gebrauchtes Fahrrad
+    - id: city-life-test-09
+      type: gap
+      text: Sie spricht ___ Englisch.
+      translation: Elle parle couramment anglais.
+      answers: [fließend]
+    - id: city-life-test-10
+      type: translate
+      from: fr
+      prompt: Beaucoup de gens s’engagent dans leur quartier.
+      answers:
+          [
+              'Viele Menschen engagieren sich in ihrem [Viertel|Stadtteil].',
+              'Viele Leute engagieren sich in ihrem [Viertel|Stadtteil].',
+              'Viele engagieren sich in ihrem [Viertel|Stadtteil].',
+          ]
+    - id: city-life-test-11
+      type: translate
+      from: de
+      prompt: Der Stadtteil ist sehr beliebt geworden.
+      answers:
+          [
+              'Le quartier est devenu très [prisé|populaire|apprécié|à la mode|recherché].',
+              'Ce quartier est devenu très [prisé|populaire|apprécié|à la mode|recherché].',
+          ]
+    - id: city-life-test-12
+      type: gap
+      text: die vor dem Kino ___ Leute
+      translation: les gens qui attendent devant le cinéma
+      choices: [wartenden, gewarteten, warten]
+      answers: [wartenden]
