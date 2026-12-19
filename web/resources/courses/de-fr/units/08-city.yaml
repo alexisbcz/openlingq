@@ -1,0 +1,615 @@
+id: city
+title: Se déplacer
+description: Trouver son chemin en ville, demander la route, prendre le bus et le train, et dire ce qu’on peut et doit faire.
+cefr: A1
+words:
+    - { text: Bahnhof, gloss: 'der Bahnhof : la gare' }
+    - { text: Post, gloss: 'die Post : la poste; le courrier' }
+    - { text: Bank, gloss: 'die Bank : la banque; le banc' }
+    - { text: Apotheke, gloss: 'die Apotheke : la pharmacie' }
+    - { text: Museum, gloss: 'das Museum : le musée' }
+    - { text: Hotel, gloss: 'das Hotel : l’hôtel' }
+    - { text: Restaurant, gloss: 'das Restaurant : le restaurant' }
+    - { text: Park, gloss: 'der Park : le parc' }
+    - { text: Kirche, gloss: 'die Kirche : l’église' }
+    - { text: Straße, gloss: 'die Straße : la rue; la route' }
+    - { text: in der Nähe, gloss: près d’ici; à proximité }
+    - { text: Nähe, gloss: 'die Nähe : la proximité (in der Nähe : tout près)' }
+    - { text: weit, gloss: loin }
+    - { text: links, gloss: à gauche }
+    - { text: rechts, gloss: à droite }
+    - { text: geradeaus, gloss: tout droit }
+    - { text: erste, gloss: premier; première }
+    - { text: zweite, gloss: deuxième }
+    - { text: Ecke, gloss: 'die Ecke : le coin' }
+    - { text: Ampel, gloss: 'die Ampel : le feu (de circulation)' }
+    - { text: zum, gloss: 'au, à la (zu dem)' }
+    - { text: zur, gloss: 'à la, au (zu der)' }
+    - { text: über, gloss: au-dessus de; par-dessus; à travers; sur (un sujet) }
+    - { text: gegenüber, gloss: en face de }
+    - { text: fahren, gloss: 'aller (en véhicule); conduire; rouler; (wir) allons; (sie, Sie) vont, allez' }
+    - { text: fahre, gloss: (ich) vais; conduis, lemma: fahren }
+    - { text: fährst, gloss: (du) vas; conduis, lemma: fahren }
+    - { text: fährt, gloss: '(er, sie, es) va; conduit; part', lemma: fahren }
+    - { text: Bus, gloss: 'der Bus : le bus' }
+    - { text: Zug, gloss: 'der Zug : le train' }
+    - { text: U-Bahn, gloss: 'die U-Bahn : le métro' }
+    - { text: Straßenbahn, gloss: 'die Straßenbahn : le tram' }
+    - { text: Auto, gloss: 'das Auto : la voiture' }
+    - { text: Fahrrad, gloss: 'das Fahrrad : le vélo' }
+    - { text: Taxi, gloss: 'das Taxi : le taxi' }
+    - { text: Flugzeug, gloss: 'das Flugzeug : l’avion' }
+    - { text: fliegen, gloss: voler; aller en avion }
+    - { text: fliegt, gloss: '(er, sie, es) vole; prend l’avion', lemma: fliegen }
+    - { text: zu Fuß, gloss: à pied }
+    - { text: Fuß, gloss: 'der Fuß : le pied' }
+    - { text: können, gloss: 'pouvoir; savoir faire; (wir) pouvons; (sie, Sie) peuvent, pouvez' }
+    - { text: kann, gloss: '(ich) peux; (er, sie, es) peut', lemma: können }
+    - { text: kannst, gloss: (du) peux, lemma: können }
+    - { text: müssen, gloss: 'devoir; être obligé de; (wir) devons; (sie, Sie) doivent, devez' }
+    - { text: muss, gloss: '(ich) dois; (er, sie, es) doit', lemma: müssen }
+    - { text: musst, gloss: (du) dois, lemma: müssen }
+    - { text: umsteigen, gloss: 'changer (de train, de bus)' }
+    - { text: einsteigen, gloss: monter (dans un véhicule) }
+    - { text: aussteigen, gloss: descendre (d’un véhicule) }
+    - { text: Fahrkarte, gloss: 'die Fahrkarte : le billet; le ticket (de bus, de train)' }
+    - { text: Haltestelle, gloss: 'die Haltestelle : l’arrêt (de bus, de tram)' }
+    - { text: ankommen, gloss: arriver (ich komme … an) }
+    - { text: abfahren, gloss: partir (en véhicule) (ich fahre … ab) }
+    - { text: ab, gloss: '(préfixe d’un verbe) départ, éloignement; à partir de' }
+    - { text: Gleis, gloss: 'das Gleis : la voie; le quai' }
+    - { text: Verspätung, gloss: 'die Verspätung : le retard (Verspätung haben : avoir du retard)' }
+    - { text: pünktlich, gloss: à l’heure; ponctuel }
+    - { text: Minute, gloss: 'die Minute : la minute' }
+    - { text: Minuten, gloss: minutes, lemma: Minute }
+    - { text: nächste, gloss: prochain; prochaine }
+    - { text: einfach, gloss: simple; facile; aller simple }
+    - { text: hin und zurück, gloss: aller-retour }
+    - { text: hin, gloss: là-bas (pour y aller) }
+    - { text: Reise, gloss: 'die Reise : le voyage' }
+lessons:
+    - id: places
+      title: En ville
+      tip: 'Pour demander son chemin, commencez par Entschuldigung et vouvoyez : Entschuldigung, wo ist die Post? In der Nähe veut dire « près d’ici », et weit « loin ». Les lieux ont un genre comme tous les noms : der Bahnhof, die Post, das Museum. Die Bank est la banque, mais aussi le banc.'
+      words: [Bahnhof, Post, Bank, Apotheke, Museum, Hotel, Restaurant, Park, Kirche, Straße, in der Nähe, Nähe, weit]
+      exercises:
+          - id: places-01
+            type: match
+            pairs:
+                - [Bahnhof, la gare]
+                - [Post, la poste]
+                - [Bank, la banque]
+                - [Apotheke, la pharmacie]
+                - [Kirche, l’église]
+          - id: places-02
+            type: choose
+            prompt: Entschuldigung, wo ist der Bahnhof?
+            choices:
+                ['Excusez-moi, où est la gare ?', 'Excusez-moi, où est la banque ?', 'Excusez-moi, la gare est loin ?']
+            answer: Excusez-moi, où est la gare ?
+          - id: places-03
+            type: gap
+            text: Gibt es hier ___ Apotheke?
+            translation: Il y a une pharmacie ici ?
+            choices: [eine, einen, ein]
+            answers: [eine]
+          - id: places-04
+            type: translate
+            from: de
+            prompt: Das Hotel ist hier in der Nähe.
+            answers: ['L’hôtel est [près d’ici|tout près|à côté|pas loin d’ici|dans le coin].']
+          - id: places-05
+            type: build
+            from: fr
+            prompt: Le musée est loin ?
+            answer: Ist das Museum weit?
+            distractors: [der, hier]
+          - id: places-06
+            type: listen
+            mode: pick
+            text: Das Restaurant ist neben der Post.
+            translation: Le restaurant est à côté de la poste.
+            choices:
+                [
+                    Das Restaurant ist neben der Post.,
+                    Das Restaurant ist neben der Bank.,
+                    Das Restaurant ist hinter der Post.,
+                ]
+          - id: places-07
+            type: translate
+            from: fr
+            prompt: Il y a un parc près d’ici ?
+            answers:
+                [
+                    'Gibt es [hier |]in der Nähe einen Park?',
+                    'Gibt es einen Park [hier |]in der Nähe?',
+                    'Ist [hier |]in der Nähe ein Park?',
+                ]
+          - id: places-08
+            type: gap
+            text: Der Bahnhof ist nicht ___.
+            translation: La gare n’est pas loin.
+            answers: [weit]
+          - id: places-09
+            type: choose
+            from: fr
+            prompt: la rue
+            choices: [die Straße, der Straße, das Straße]
+            answer: die Straße
+          - id: places-10
+            type: translate
+            from: fr
+            prompt: Excusez-moi, où est la poste ?
+            answers: ['Entschuldigung, wo ist die Post?']
+          - id: places-11
+            type: translate
+            from: de
+            prompt: Ist die Bank weit von hier?
+            answers: ['La banque est loin d’ici ?', '[Est-ce que la banque est|La banque est-elle] loin d’ici ?']
+          - {
+                id: places-12,
+                type: speak,
+                text: 'Entschuldigung, wo ist das Hotel?',
+                translation: 'Excusez-moi, où est l’hôtel ?',
+            }
+    - id: directions
+      title: À gauche, à droite, tout droit
+      tip: 'On indique le chemin au vouvoiement, le verbe en tête : Gehen Sie geradeaus, dann links, « allez tout droit, puis à gauche ». Zu, « à », est suivi du datif et se contracte avec l’article, comme à le devient au : zu dem donne zum, zu der donne zur. Wie komme ich zum Bahnhof?, c’est « comment je vais à la gare ? ».'
+      words: [links, rechts, geradeaus, erste, zweite, Ecke, Ampel, zum, zur, über, gegenüber]
+      exercises:
+          - id: directions-01
+            type: match
+            pairs:
+                - [links, à gauche]
+                - [rechts, à droite]
+                - [geradeaus, tout droit]
+                - [Ecke, le coin]
+                - [Ampel, le feu]
+          - id: directions-02
+            type: choose
+            prompt: Wie komme ich zum Bahnhof?
+            choices: ['Comment je vais à la gare ?', 'Où est la gare ?', 'La gare est loin ?']
+            answer: Comment je vais à la gare ?
+          - id: directions-03
+            type: gap
+            text: Wie komme ich ___ Post?
+            translation: Comment je vais à la poste ?
+            choices: [zur, zum]
+            answers: [zur]
+          - id: directions-04
+            type: gap
+            text: Gehen Sie hier ___.
+            translation: Allez tout droit ici.
+            choices: [geradeaus, gegenüber]
+            answers: [geradeaus]
+          - id: directions-05
+            type: translate
+            from: de
+            prompt: Gehen Sie geradeaus und dann die zweite Straße rechts.
+            answers: ['Allez tout droit et [puis|ensuite] [prenez |]la deuxième rue à droite.']
+          - id: directions-06
+            type: build
+            from: fr
+            prompt: La banque est au coin.
+            answer: Die Bank ist an der Ecke.
+            distractors: [dem, auf]
+          - {
+                id: directions-07,
+                type: listen,
+                mode: type,
+                text: Das Museum ist gegenüber dem Bahnhof.,
+                translation: Le musée est en face de la gare.,
+            }
+          - id: directions-08
+            type: translate
+            from: fr
+            prompt: Comment je vais au musée ?
+            answers: ['Wie komme ich zum Museum?']
+          - id: directions-09
+            type: gap
+            text: Die Post ist ___, nicht rechts.
+            translation: La poste est à gauche, pas à droite.
+            answers: [links]
+          - id: directions-10
+            type: choose
+            from: fr
+            prompt: Au feu, tournez à gauche.
+            choices: [Gehen Sie an der Ampel links., Gehen Sie an die Ampel links., Gehen Sie an dem Ampel links.]
+            answer: Gehen Sie an der Ampel links.
+          - id: directions-11
+            type: translate
+            from: fr
+            prompt: Prenez la première rue à gauche.
+            answers: [Nehmen Sie die erste Straße links., Gehen Sie die erste Straße links.]
+          - id: directions-12
+            type: translate
+            from: de
+            prompt: Gehen Sie hier über die Straße.
+            answers: [Traversez la rue ici.]
+          - {
+                id: directions-13,
+                type: speak,
+                text: Gehen Sie geradeaus und dann an der Ampel rechts.,
+                translation: 'Allez tout droit, puis à droite au feu.',
+            }
+    - id: transport
+      title: En bus, en train
+      tip: 'Là où le français dit « aller » dans tous les cas, l’allemand distingue : fahren pour aller en véhicule, gehen pour aller à pied. Fahren change a en ä après du et er : du fährst, er fährt. Le moyen de transport se met avec mit et le datif : mit dem Bus, « en bus », mit der U-Bahn, « en métro ». À pied, c’est zu Fuß.'
+      words:
+          [
+              fahren,
+              fahre,
+              fährst,
+              fährt,
+              Bus,
+              Zug,
+              U-Bahn,
+              Straßenbahn,
+              Auto,
+              Fahrrad,
+              Taxi,
+              Flugzeug,
+              fliegen,
+              fliegt,
+              zu Fuß,
+              Fuß,
+          ]
+      exercises:
+          - id: transport-01
+            type: choose
+            prompt: Ich fahre mit dem Bus.
+            choices: [J’y vais en bus., J’y vais à pied., J’y vais en train.]
+            answer: J’y vais en bus.
+          - id: transport-02
+            type: match
+            pairs:
+                - [Zug, le train]
+                - [Auto, la voiture]
+                - [Fahrrad, le vélo]
+                - [Flugzeug, l’avion]
+                - [Straßenbahn, le tram]
+          - id: transport-03
+            type: gap
+            text: Er ___ mit dem Auto zur Arbeit.
+            translation: Il va au travail en voiture.
+            choices: [fährt, fahre, fährst]
+            answers: [fährt]
+          - id: transport-04
+            type: gap
+            text: Wir fahren mit ___ U-Bahn.
+            translation: Nous y allons en métro.
+            choices: [der, dem, die]
+            answers: [der]
+          - id: transport-05
+            type: translate
+            from: de
+            prompt: Gehst du zu Fuß oder fährst du mit dem Fahrrad?
+            answers:
+                [
+                    'Tu y vas à pied ou à vélo ?',
+                    'Tu vas à pied ou à vélo ?',
+                    'Tu marches ou tu prends le vélo ?',
+                    'Tu y vas à pied ou tu prends le vélo ?',
+                ]
+          - id: transport-06
+            type: build
+            from: fr
+            prompt: Je vais au travail à pied.
+            answer: Ich gehe zu Fuß zur Arbeit.
+            distractors: [fahre, zum]
+          - id: transport-07
+            type: listen
+            mode: pick
+            text: Fährst du mit dem Zug nach Wien?
+            translation: Tu vas à Vienne en train ?
+            choices:
+                [
+                    'Fährst du mit dem Zug nach Wien?',
+                    'Fährst du mit dem Auto nach Wien?',
+                    'Fahren Sie mit dem Zug nach Wien?',
+                ]
+          - id: transport-08
+            type: translate
+            from: fr
+            prompt: Nous prenons un taxi.
+            answers: [Wir nehmen ein Taxi., Wir fahren mit dem Taxi.]
+          - id: transport-09
+            type: gap
+            text: Wie ___ du zur Schule?
+            translation: Comment tu vas à l’école ?
+            answers: [kommst, fährst]
+          - id: transport-10
+            type: choose
+            from: fr
+            prompt: Elle prend l’avion pour Londres.
+            choices: [Sie fliegt nach London., Sie fährt nach London., Sie fliegen nach London.]
+            answer: Sie fliegt nach London.
+          - id: transport-11
+            type: translate
+            from: fr
+            prompt: Vous prenez le tram ? (poli)
+            answers: ['Fahren Sie mit der Straßenbahn?']
+          - id: transport-12
+            type: translate
+            from: de
+            prompt: Mein Vater fährt nie Auto.
+            answers:
+                [
+                    Mon père ne conduit jamais.,
+                    Mon père ne conduit jamais de voiture.,
+                    Mon père ne prend jamais la voiture.,
+                ]
+          - {
+                id: transport-13,
+                type: speak,
+                text: Ich fahre jeden Tag mit der U-Bahn zur Arbeit.,
+                translation: Je vais au travail en métro tous les jours.,
+            }
+    - id: must
+      title: Pouvoir et devoir
+      tip: 'Können, « pouvoir », et müssen, « devoir », sont en deuxième position, et le verbe principal part à la fin, à l’infinitif : Ich muss in Köln umsteigen, « je dois changer à Cologne ». Ich kann hier eine Fahrkarte kaufen. Avec ich et er, ils n’ont pas de terminaison : ich kann, er muss.'
+      words: [können, kann, kannst, müssen, muss, musst, umsteigen, einsteigen, aussteigen, Fahrkarte, Haltestelle]
+      exercises:
+          - id: must-01
+            type: choose
+            prompt: Wo kann ich eine Fahrkarte kaufen?
+            choices:
+                [
+                    'Où est-ce que je peux acheter un billet ?',
+                    'Où est-ce que je dois acheter un billet ?',
+                    'Je peux acheter un billet ici ?',
+                ]
+            answer: Où est-ce que je peux acheter un billet ?
+          - id: must-02
+            type: gap
+            text: Sie müssen in Köln ___.
+            translation: Vous devez changer à Cologne.
+            choices: [umsteigen, einsteigen]
+            answers: [umsteigen]
+          - id: must-03
+            type: gap
+            text: Ich ___ heute arbeiten.
+            translation: Je dois travailler aujourd’hui.
+            choices: [muss, müssen, musst]
+            answers: [muss]
+          - id: must-04
+            type: translate
+            from: de
+            prompt: Kannst du mich anrufen?
+            answers:
+                [
+                    'Tu peux m’appeler ?',
+                    '[Est-ce que tu peux|Peux-tu|Tu pourrais|Pourrais-tu] m’appeler ?',
+                    'Tu peux me téléphoner ?',
+                    '[Est-ce que tu peux|Peux-tu|Tu pourrais|Pourrais-tu] me téléphoner ?',
+                ]
+          - id: must-05
+            type: build
+            from: fr
+            prompt: Nous devons descendre ici.
+            answer: Wir müssen hier aussteigen.
+            distractors: [muss, einsteigen]
+          - { id: must-06, type: listen, mode: type, text: 'Wo ist die Haltestelle?', translation: 'Où est l’arrêt ?' }
+          - id: must-07
+            type: match
+            pairs:
+                - [können, pouvoir]
+                - [müssen, devoir]
+                - [umsteigen, changer de train]
+                - [einsteigen, monter]
+                - [aussteigen, descendre]
+          - id: must-08
+            type: translate
+            from: fr
+            prompt: Où est-ce que je dois changer ?
+            answers: ['Wo muss ich umsteigen?']
+          - id: must-09
+            type: choose
+            from: fr
+            prompt: Je ne peux pas venir aujourd’hui.
+            choices: [Ich kann heute nicht kommen., Ich kann heute nicht komme., Ich kann kommen heute nicht.]
+            answer: Ich kann heute nicht kommen.
+          - id: must-10
+            type: gap
+            text: Wann ___ wir einsteigen?
+            translation: Quand est-ce que nous devons monter ?
+            answers: [müssen]
+          - id: must-11
+            type: translate
+            from: fr
+            prompt: Tu dois acheter un billet.
+            answers: [Du musst eine Fahrkarte kaufen.]
+          - id: must-12
+            type: translate
+            from: de
+            prompt: Kann ich hier mit Karte zahlen?
+            answers:
+                [
+                    'Je peux payer par carte ici ?',
+                    '[Est-ce que je peux|Puis-je] payer par carte ici ?',
+                    'On peut payer par carte ici ?',
+                ]
+          - {
+                id: must-13,
+                type: speak,
+                text: Wir müssen in München umsteigen.,
+                translation: Nous devons changer à Munich.,
+            }
+    - id: station
+      title: À la gare
+      tip: 'Ankommen et abfahren se coupent comme aufstehen : Der Zug fährt um zehn ab und kommt um zwölf an. Après un verbe de modalité, ils restent entiers : Wir müssen um sechs abfahren. Au guichet, on vous demandera Einfach oder hin und zurück?, « aller simple ou aller-retour ? ». Le train « a » du retard, comme en français : Der Zug hat Verspätung.'
+      words:
+          [
+              ankommen,
+              abfahren,
+              ab,
+              Gleis,
+              Verspätung,
+              pünktlich,
+              Minute,
+              Minuten,
+              nächste,
+              einfach,
+              hin und zurück,
+              hin,
+              Reise,
+          ]
+      exercises:
+          - id: station-01
+            type: choose
+            prompt: Der Zug hat zehn Minuten Verspätung.
+            choices:
+                [Le train a dix minutes de retard., Le train a dix minutes d’avance., Le train part dans dix minutes.]
+            answer: Le train a dix minutes de retard.
+          - id: station-02
+            type: match
+            pairs:
+                - [einfach, aller simple]
+                - [pünktlich, à l’heure]
+                - [Verspätung, le retard]
+                - [Gleis, la voie]
+                - [Reise, le voyage]
+          - id: station-03
+            type: gap
+            text: Der Zug fährt um acht Uhr ___.
+            translation: Le train part à huit heures.
+            choices: [ab, an]
+            answers: [ab]
+          - id: station-04
+            type: gap
+            text: Wann kommen wir in Berlin ___?
+            translation: Quand est-ce que nous arrivons à Berlin ?
+            choices: [an, ab]
+            answers: [an]
+          - id: station-05
+            type: translate
+            from: fr
+            prompt: Un billet pour Hambourg, s’il vous plaît. Aller-retour.
+            answers: ['Eine Fahrkarte nach Hamburg, bitte. Hin und zurück.']
+          - id: station-06
+            type: build
+            from: fr
+            prompt: Le prochain train part de la voie deux.
+            answer: Der nächste Zug fährt von Gleis zwei ab.
+            distractors: [an, um]
+          - id: station-07
+            type: listen
+            mode: pick
+            text: Der Zug ist heute pünktlich.
+            translation: Le train est à l’heure aujourd’hui.
+            choices: [Der Zug ist heute pünktlich., Der Zug ist heute nicht pünktlich., Der Bus ist heute pünktlich.]
+          - id: station-08
+            type: translate
+            from: de
+            prompt: Einfach oder hin und zurück?
+            answers: ['Aller simple ou aller-retour ?']
+          - id: station-09
+            type: gap
+            text: Der Bus hat zwanzig Minuten ___.
+            translation: Le bus a vingt minutes de retard.
+            answers: [Verspätung]
+          - id: station-10
+            type: choose
+            from: fr
+            prompt: Quand est-ce que le train arrive ?
+            choices: ['Wann kommt der Zug an?', 'Wann fährt der Zug ab?', 'Wann kommt an der Zug?']
+            answer: Wann kommt der Zug an?
+          - id: station-11
+            type: translate
+            from: fr
+            prompt: Bon voyage !
+            answers: [Gute Reise!]
+          - id: station-12
+            type: translate
+            from: de
+            prompt: Wir müssen um sechs Uhr abfahren.
+            answers:
+                [
+                    Nous devons partir à six heures.,
+                    Il faut que nous partions à six heures.,
+                    On doit partir à six heures.,
+                ]
+          - {
+                id: station-13,
+                type: speak,
+                text: 'Eine Fahrkarte nach Wien, bitte. Einfach.',
+                translation: 'Un billet pour Vienne, s’il vous plaît. Aller simple.',
+            }
+reading:
+    title: Tom in Berlin
+    text: |
+        Tom: Entschuldigung, wie komme ich zum Museum?
+        Frau: Das ist nicht weit. Gehen Sie hier geradeaus bis zur Ampel. Dann gehen Sie links. Das Museum ist gegenüber der Post.
+        Tom: Kann ich auch mit dem Bus fahren?
+        Frau: Ja, aber Sie müssen am Bahnhof umsteigen. Zu Fuß dauert es ungefähr zehn Minuten.
+        Tom: Danke! Morgen fahre ich mit dem Zug nach Leipzig. Wo kann ich eine Fahrkarte kaufen?
+        Frau: Am Bahnhof, oder mit dem Handy.
+        Am Morgen ist Tom am Bahnhof.
+        Tom: Eine Fahrkarte nach Leipzig, bitte.
+        Verkäufer: Einfach oder hin und zurück?
+        Tom: Hin und zurück, bitte. Wann fährt der nächste Zug ab?
+        Verkäufer: Um zehn nach neun, von Gleis vier. Er kommt um halb elf in Leipzig an.
+        Tom: Ist er heute pünktlich?
+        Verkäufer: Nein, leider hat er zehn Minuten Verspätung. Gute Reise!
+test:
+    - id: city-test-01
+      type: gap
+      text: Wie komme ich ___ Bahnhof?
+      translation: Comment je vais à la gare ?
+      choices: [zum, zur]
+      answers: [zum]
+    - id: city-test-02
+      type: translate
+      from: fr
+      prompt: Je vais au travail à vélo.
+      answers: [Ich fahre mit dem Fahrrad zur Arbeit.]
+    - id: city-test-03
+      type: choose
+      prompt: Gehen Sie die erste Straße rechts.
+      choices: [Prenez la première rue à droite., Prenez la première rue à gauche., Prenez la deuxième rue à droite.]
+      answer: Prenez la première rue à droite.
+    - id: city-test-04
+      type: build
+      from: fr
+      prompt: Je dois changer à Hambourg.
+      answer: Ich muss in Hamburg umsteigen.
+      distractors: [müssen, aussteigen]
+    - id: city-test-05
+      type: translate
+      from: de
+      prompt: Der Zug kommt um zwölf Uhr an.
+      answers: [Le train arrive à midi., Le train arrive à douze heures.]
+    - id: city-test-06
+      type: gap
+      text: Du ___ mit dem Auto.
+      translation: Tu y vas en voiture.
+      choices: [fährst, fahre, fährt]
+      answers: [fährst]
+    - {
+          id: city-test-07,
+          type: listen,
+          mode: type,
+          text: Die Apotheke ist hier in der Nähe.,
+          translation: La pharmacie est près d’ici.,
+      }
+    - id: city-test-08
+      type: translate
+      from: fr
+      prompt: Je peux acheter un billet ici ?
+      answers: ['Kann ich hier eine Fahrkarte kaufen?']
+    - id: city-test-09
+      type: choose
+      from: fr
+      prompt: La gare est en face du parc.
+      choices:
+          [
+              Der Bahnhof ist gegenüber dem Park.,
+              Der Bahnhof ist gegenüber den Park.,
+              Der Bahnhof ist gegenüber der Park.,
+          ]
+      answer: Der Bahnhof ist gegenüber dem Park.
+    - id: city-test-10
+      type: gap
+      text: Der Bus fährt um neun Uhr ___.
+      translation: Le bus part à neuf heures.
+      answers: [ab]
