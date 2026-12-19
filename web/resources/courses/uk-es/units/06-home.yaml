@@ -1,0 +1,653 @@
+id: home
+title: La casa y la ciudad
+description: Decir dónde vives, qué hay en tu casa y dónde están las personas y las cosas en la ciudad.
+cefr: A1
+
+words:
+    # Lesson live
+    - { text: жи́ти, gloss: vivir }
+    - { text: живу́, gloss: (yo) vivo, lemma: жи́ти }
+    - { text: живе́ш, gloss: (tú) vives, lemma: жи́ти }
+    - { text: живе́, gloss: '(él, ella) vive', lemma: жи́ти }
+    - { text: живемо́, gloss: (nosotros) vivimos, lemma: жи́ти }
+    - { text: живете́, gloss: '(vosotros) vivís; (usted, ustedes) vive, viven', lemma: жи́ти }
+    - { text: живу́ть, gloss: (ellos) viven, lemma: жи́ти }
+    - { text: мі́сті, gloss: 'ciudad (después de у, в, на)', lemma: мі́сто }
+    - { text: селі́, gloss: 'pueblo; el campo (después de у, в, на)', lemma: село́ }
+    - { text: столи́ця, gloss: capital }
+
+    # Lesson rooms
+    - { text: кварти́ра, gloss: piso; apartamento; departamento }
+    - { text: кварти́рі, gloss: 'piso (después de у, в, на)', lemma: кварти́ра }
+    - { text: буди́нок, gloss: edificio; casa }
+    - { text: буди́нку, gloss: 'edificio; casa (después de у, в, на)', lemma: буди́нок }
+    - { text: кімна́та, gloss: habitación; cuarto }
+    - { text: кімна́ті, gloss: 'habitación (después de у, в, на)', lemma: кімна́та }
+    - { text: кімна́ти, gloss: habitaciones, lemma: кімна́та }
+    - { text: ку́хня, gloss: cocina }
+    - { text: ку́хні, gloss: cocina (después de на), lemma: ку́хня }
+    - { text: спа́льня, gloss: dormitorio; habitación }
+    - { text: спа́льні, gloss: 'dormitorio (después de у, в)', lemma: спа́льня }
+    - { text: віта́льня, gloss: salón; sala de estar }
+    - { text: віта́льні, gloss: 'salón (después de у, в)', lemma: віта́льня }
+
+    # Lesson furniture
+    - { text: стіл, gloss: mesa; escritorio }
+    - { text: столі́, gloss: 'mesa (después de на, у)', lemma: стіл }
+    - { text: лі́жко, gloss: cama }
+    - { text: лі́жку, gloss: 'cama (después de на, у)', lemma: лі́жко }
+    - { text: ша́фа, gloss: armario }
+    - { text: ша́фі, gloss: 'armario (después de у, в)', lemma: ша́фа }
+    - { text: дива́н, gloss: sofá }
+    - { text: дива́ні, gloss: sofá (después de на), lemma: дива́н }
+    - { text: вікні́, gloss: 'ventana (después de на, у)', lemma: вікно́ }
+    - { text: лежи́ть, gloss: está tumbado; está (una cosa puesta en plano), lemma: лежа́ти }
+    - { text: лежа́ть, gloss: están tumbados; están (cosas puestas en plano), lemma: лежа́ти }
+    - { text: лежа́ти, gloss: estar tumbado; estar (una cosa puesta en plano) }
+    - { text: стої́ть, gloss: está de pie; está (una cosa en vertical), lemma: стоя́ти }
+    - { text: стоя́ть, gloss: están de pie; están (cosas en vertical), lemma: стоя́ти }
+    - { text: стоя́ти, gloss: estar de pie; estar (una cosa en vertical) }
+
+    # Lesson town
+    - { text: магази́н, gloss: tienda }
+    - { text: магази́ні, gloss: 'tienda (después de у, в)', lemma: магази́н }
+    - { text: парк, gloss: parque }
+    - { text: па́рку, gloss: 'parque (después de у, в)', lemma: парк }
+    - { text: шко́ла, gloss: escuela; colegio }
+    - { text: шко́лі, gloss: 'escuela (después de у, в)', lemma: шко́ла }
+    - { text: апте́ка, gloss: farmacia }
+    - { text: апте́ці, gloss: 'farmacia (después de у, в)', lemma: апте́ка }
+    - { text: робо́та, gloss: trabajo }
+    - { text: робо́ті, gloss: trabajo (después de на), lemma: робо́та }
+    - { text: ву́лиця, gloss: calle }
+    - { text: ву́лиці, gloss: calle (después de на); fuera, lemma: ву́лиця }
+    - { text: ри́нок, gloss: mercado }
+    - { text: ри́нку, gloss: mercado (después de на), lemma: ри́нок }
+    - { text: банк, gloss: banco (de dinero) }
+    - { text: ба́нку, gloss: 'banco (después de у, в)', lemma: банк }
+    - { text: по́шта, gloss: correos; oficina de correos }
+    - { text: по́шті, gloss: correos (después de на), lemma: по́шта }
+    - { text: по́руч, gloss: cerca; al lado }
+    - { text: недале́ко, gloss: no muy lejos; cerca }
+
+    # Lesson describing-places
+    - { text: вели́кому, gloss: 'grande (después de у, в, на; con una palabra masculina o neutra)', lemma: вели́кий }
+    - { text: мале́нькому, gloss: 'pequeño (después de у, в, на; con una palabra masculina o neutra)', lemma: мале́нький }
+    - { text: ново́му, gloss: 'nuevo (después de у, в, на; con una palabra masculina o neutra)', lemma: нови́й }
+    - { text: старо́му, gloss: 'viejo (después de у, в, на; con una palabra masculina o neutra)', lemma: стари́й }
+    - { text: вели́кій, gloss: 'grande (después de у, в, на; con una palabra femenina)', lemma: вели́кий }
+    - { text: нові́й, gloss: 'nueva (después de у, в, на)', lemma: нови́й }
+    - { text: старі́й, gloss: 'vieja (después de у, в, на)', lemma: стари́й }
+    - { text: ти́хий, gloss: tranquilo; silencioso }
+    - { text: ти́ха, gloss: tranquila, lemma: ти́хий }
+    - { text: ти́хій, gloss: 'tranquila (después de у, в, на)', lemma: ти́хий }
+    - { text: ти́хо, gloss: hay tranquilidad; en voz baja }
+    - { text: сві́тла, gloss: luminosa; clara, lemma: сві́тлий }
+    - { text: сві́тлий, gloss: luminoso; claro }
+    - { text: це́нтр, gloss: centro }
+    - { text: це́нтрі, gloss: 'centro (después de у, в)', lemma: це́нтр }
+
+lessons:
+    - id: live
+      title: ¿Dónde vives?
+      tip: >-
+          Donde el español dice «en», el ucraniano dice у (в) o на, y el lugar cambia de forma: va en
+          locativo. La mayoría de los sustantivos terminan en -і: Ки́їв, у Ки́єві; Оде́са, в Оде́сі; мі́сто,
+          у мі́сті; село́, у селі́. Жи́ти se conjuga я живу́, ти живе́ш, він живе́, ми живемо́, ви живете́,
+          вони́ живу́ть.
+      words: [жи́ти, живу́, живе́ш, живе́, живемо́, живете́, живу́ть, мі́сті, селі́, столи́ця]
+      exercises:
+          - id: live-01
+            type: choose
+            prompt: Де ти живе́ш?
+            choices: ['¿Dónde vives?', '¿De dónde eres?', '¿Dónde está tu casa?']
+            answer: ¿Dónde vives?
+
+          - id: live-02
+            type: gap
+            text: Я живу́ у ___.
+            translation: Vivo en Kiev.
+            choices: [Ки́єві, Ки́їв, Ки́єва]
+            answers: [Ки́єві]
+
+          - id: live-03
+            type: match
+            pairs:
+                - [живу́, vivo]
+                - [живе́ш, vives]
+                - [живемо́, vivimos]
+                - [живу́ть, viven]
+                - [столи́ця, capital]
+
+          - id: live-04
+            type: listen
+            mode: pick
+            text: Ми живемо́ в Оде́сі.
+            translation: Vivimos en Odesa.
+            choices: [Ми живемо́ в Оде́сі., Ви живете́ в Оде́сі., Ми живемо́ у Льво́ві.]
+
+          - id: live-05
+            type: translate
+            from: uk
+            prompt: Мої́ батьки́ живу́ть у селі́.
+            answers: ['Mis padres viven en [un pueblo|el pueblo|una aldea|el campo].']
+
+          - id: live-06
+            type: build
+            from: es
+            prompt: Kiev es la capital de Ucrania.
+            answer: Ки́їв — столи́ця Украї́ни.
+            distractors: [Украї́на, мі́сто]
+
+          - id: live-07
+            type: translate
+            from: es
+            prompt: ¿Dónde vive usted?
+            answers: ['Де ви живете́?', 'Ви де живете́?']
+
+          - id: live-08
+            type: gap
+            text: Він живе́ не в селі́, а в ___.
+            translation: No vive en un pueblo, sino en una ciudad.
+            choices: [мі́сті, мі́сто]
+            answers: [мі́сті]
+
+          - id: live-09
+            type: translate
+            from: es
+            prompt: Ella vive en Leópolis.
+            answers: ['Вона́ живе́ [у|в] Льво́ві.']
+            reject: [Льво́ва, Льво́ву]
+
+          - id: live-10
+            type: listen
+            mode: type
+            text: Я живу́ в Украї́ні.
+            translation: Vivo en Ucrania.
+            answers: [Я живу́ у Украї́ні.]
+            reject: [Украї́на, Украї́ну, Украї́ни]
+
+          - id: live-11
+            type: speak
+            text: Ми живемо́ в Ха́ркові.
+            translation: Vivimos en Járkov.
+
+    - id: rooms
+      title: Mi piso
+      tip: >-
+          Algunos lugares llevan на, no у: на ку́хні, «en la cocina». Hay que aprenderlos uno a uno, porque
+          en español todos son «en». Los masculinos en -ок suelen llevar -у: буди́нок, у буди́нку. Los
+          sustantivos blandos en -я también terminan en -і: спа́льня, у спа́льні.
+      words:
+          [
+              кварти́ра,
+              кварти́рі,
+              буди́нок,
+              буди́нку,
+              кімна́та,
+              кімна́ті,
+              кімна́ти,
+              ку́хня,
+              ку́хні,
+              спа́льня,
+              спа́льні,
+              віта́льня,
+              віта́льні,
+          ]
+      exercises:
+          - id: rooms-01
+            type: choose
+            prompt: Ма́ма на ку́хні.
+            choices: [Mamá está en la cocina., Mamá está en el dormitorio., Mamá está en casa.]
+            answer: Mamá está en la cocina.
+
+          - id: rooms-02
+            type: match
+            pairs:
+                - [кварти́ра, piso]
+                - [буди́нок, edificio]
+                - [кімна́та, habitación]
+                - [ку́хня, cocina]
+                - [спа́льня, dormitorio]
+                - [віта́льня, salón]
+
+          - id: rooms-03
+            type: gap
+            text: Ді́ти у ___.
+            translation: Los niños están en el salón.
+            choices: [віта́льні, віта́льня]
+            answers: [віта́льні]
+
+          - id: rooms-04
+            type: gap
+            text: Ми живемо́ в ___ у Ки́єві.
+            translation: Vivimos en un piso en Kiev.
+            choices: [кварти́рі, кварти́ра]
+            answers: [кварти́рі]
+
+          - id: rooms-05
+            type: translate
+            from: uk
+            prompt: У кварти́рі три кімна́ти.
+            answers:
+                - 'El [piso|apartamento|departamento] tiene tres [habitaciones|cuartos].'
+                - 'En el [piso|apartamento|departamento] hay tres [habitaciones|cuartos].'
+
+          - id: rooms-06
+            type: listen
+            mode: pick
+            text: Де та́то? На ку́хні.
+            translation: ¿Dónde está papá? En la cocina.
+            choices: ['Де та́то? На ку́хні.', 'Де та́то? У спа́льні.', 'Де ма́ма? На ку́хні.']
+
+          - id: rooms-07
+            type: build
+            from: es
+            prompt: La abuela está en el dormitorio.
+            answer: Бабу́ся у спа́льні.
+            answers: [У спа́льні бабу́ся.]
+            distractors: [спа́льня, на]
+
+          - id: rooms-08
+            type: translate
+            from: es
+            prompt: ¿Dónde está la cocina?
+            answers: ['Де ку́хня?']
+
+          - id: rooms-09
+            type: choose
+            from: es
+            prompt: en el edificio
+            choices: [у буди́нку, на буди́нку, у кварти́рі]
+            answer: у буди́нку
+
+          - id: rooms-10
+            type: listen
+            mode: type
+            text: Я в кімна́ті.
+            translation: Estoy en la habitación.
+            answers: [Я у кімна́ті.]
+
+          - id: rooms-11
+            type: speak
+            text: У кварти́рі є ку́хня, спа́льня і віта́льня.
+            translation: El piso tiene cocina, dormitorio y salón.
+
+    - id: furniture
+      title: En la mesa, en el armario
+      tip: >-
+          El ucraniano suele decir cómo están colocadas las cosas: Кни́жка лежи́ть на столі́, «el libro está
+          (tumbado) en la mesa»; Ша́фа стої́ть у кімна́ті, «el armario está (de pie) en la habitación». En
+          español basta con «está», o con «hay»: У віта́льні стої́ть дива́н, «en el salón hay un sofá».
+      words:
+          [стіл, столі́, лі́жко, лі́жку, ша́фа, ша́фі, дива́н, дива́ні, вікні́, лежи́ть, лежа́ть, лежа́ти, стої́ть, стоя́ть, стоя́ти]
+      exercises:
+          - id: furniture-01
+            type: choose
+            prompt: Кіт лежи́ть на дива́ні.
+            choices: [El gato está en el sofá., El gato está en la cama., El perro está en el sofá.]
+            answer: El gato está en el sofá.
+
+          - id: furniture-02
+            type: match
+            pairs:
+                - [стіл, mesa]
+                - [лі́жко, cama]
+                - [ша́фа, armario]
+                - [дива́н, sofá]
+                - [стої́ть, está de pie]
+
+          - id: furniture-03
+            type: gap
+            text: Телефо́н лежи́ть на ___.
+            translation: El teléfono está en la mesa.
+            choices: [столі́, стіл]
+            answers: [столі́]
+
+          - id: furniture-04
+            type: gap
+            text: Ша́фа ___ у спа́льні.
+            translation: El armario está en el dormitorio.
+            choices: [стої́ть, лежи́ть]
+            answers: [стої́ть]
+
+          - id: furniture-05
+            type: translate
+            from: uk
+            prompt: Кни́жки лежа́ть на лі́жку.
+            answers: ['Los libros están [en la|sobre la|encima de la] cama.']
+
+          - id: furniture-06
+            type: listen
+            mode: pick
+            text: Де мої́ ключі́? У ша́фі.
+            translation: ¿Dónde están mis llaves? En el armario.
+            choices: ['Де мої́ ключі́? У ша́фі.', 'Де мої́ ключі́? На столі́.', 'Де моя́ су́мка? У ша́фі.']
+
+          - id: furniture-07
+            type: build
+            from: es
+            prompt: El bolso está en el sofá.
+            answer: Су́мка лежи́ть на дива́ні.
+            answers: [Су́мка на дива́ні лежи́ть., На дива́ні лежи́ть су́мка.]
+            distractors: [стої́ть, дива́н]
+
+          - id: furniture-08
+            type: translate
+            from: es
+            prompt: El gato está en la ventana.
+            answers: ['Кіт [лежи́ть |]на вікні́.', 'На вікні́ [лежи́ть |]кіт.']
+
+          - id: furniture-09
+            type: choose
+            from: es
+            prompt: La mesa está en la cocina.
+            choices: [Стіл стої́ть на ку́хні., Стіл лежи́ть на ку́хні., Стіл стої́ть на столі́.]
+            answer: Стіл стої́ть на ку́хні.
+
+          - id: furniture-10
+            type: listen
+            mode: type
+            text: Фо́то лежи́ть на столі́.
+            translation: La foto está en la mesa.
+            reject: [стола́]
+
+          - id: furniture-11
+            type: speak
+            text: У віта́льні стої́ть вели́кий дива́н.
+            translation: En el salón hay un sofá grande.
+
+    - id: town
+      title: En la ciudad
+      tip: >-
+          Delante de la -і del locativo, к pasa a ц: апте́ка, в апте́ці. Los parques, los bancos y los
+          mercados llevan -у: у па́рку, у ба́нку, на ри́нку. El trabajo, la calle, el mercado y correos llevan
+          на: на робо́ті, «en el trabajo»; на ву́лиці, «en la calle», es decir, «fuera».
+      words:
+          [
+              магази́н,
+              магази́ні,
+              парк,
+              па́рку,
+              шко́ла,
+              шко́лі,
+              апте́ка,
+              апте́ці,
+              робо́та,
+              робо́ті,
+              ву́лиця,
+              ву́лиці,
+              ри́нок,
+              ри́нку,
+              банк,
+              ба́нку,
+              по́шта,
+              по́шті,
+              по́руч,
+              недале́ко,
+          ]
+      exercises:
+          - id: town-01
+            type: choose
+            prompt: Та́то на робо́ті.
+            choices: [Papá está en el trabajo., Papá está en el colegio., Papá está en casa.]
+            answer: Papá está en el trabajo.
+
+          - id: town-02
+            type: match
+            pairs:
+                - [магази́н, tienda]
+                - [шко́ла, colegio]
+                - [апте́ка, farmacia]
+                - [ри́нок, mercado]
+                - [по́шта, correos]
+                - [ву́лиця, calle]
+
+          - id: town-03
+            type: gap
+            text: Ма́ма в ___.
+            translation: Mamá está en la farmacia.
+            choices: [апте́ці, апте́ка]
+            answers: [апте́ці]
+
+          - id: town-04
+            type: gap
+            text: Ді́ти у ___.
+            translation: Los niños están en el parque.
+            choices: [па́рку, парк]
+            answers: [па́рку]
+
+          - id: town-05
+            type: translate
+            from: uk
+            prompt: Бабу́ся на ри́нку, а діду́сь на по́шті.
+            answers:
+                - 'La abuela está en el mercado, [y|pero|mientras que] el abuelo está en [correos|la oficina de correos|el correo].'
+                - 'La abuela está en el mercado, y el abuelo, en [correos|la oficina de correos|el correo].'
+
+          - id: town-06
+            type: listen
+            mode: pick
+            text: По́руч є банк і апте́ка.
+            translation: Cerca hay un banco y una farmacia.
+            choices: [По́руч є банк і апте́ка., По́руч є парк і апте́ка., Тут є банк і шко́ла.]
+
+          - id: town-07
+            type: build
+            from: es
+            prompt: Mi hijo está en el colegio, y mi hija, en el trabajo.
+            answer: Мій син у шко́лі, а моя́ до́нька на робо́ті.
+            distractors: [шко́ла, робо́та]
+
+          - id: town-08
+            type: translate
+            from: es
+            prompt: ¿Hay una tienda cerca?
+            answers: ['По́руч є магази́н?', 'Тут по́руч є магази́н?', 'Тут є магази́н?']
+
+          - id: town-09
+            type: gap
+            text: Ді́ти на ___.
+            translation: Los niños están en la calle.
+            choices: [ву́лиці, ву́лиця]
+            answers: [ву́лиці]
+
+          - id: town-10
+            type: choose
+            from: es
+            prompt: en el banco
+            choices: [у ба́нку, на ба́нку, у па́рку]
+            answer: у ба́нку
+
+          - id: town-11
+            type: listen
+            mode: type
+            text: Оле́на в магази́ні.
+            translation: Olena está en la tienda.
+            answers: [Оле́на у магази́ні.]
+
+          - id: town-12
+            type: speak
+            text: Я на робо́ті, а ти?
+            translation: Estoy en el trabajo, ¿y tú?
+
+    - id: describing-places
+      title: En una calle tranquila
+      tip: >-
+          En locativo, los adjetivos terminan en -ому con sustantivos masculinos y neutros, y en -ій con
+          femeninos: у вели́кому мі́сті, у нові́й кварти́рі, на ти́хій ву́лиці. Recuerda que el adjetivo va
+          delante: «en una calle tranquila» es на ти́хій ву́лиці.
+      words:
+          [
+              вели́кому,
+              мале́нькому,
+              ново́му,
+              старо́му,
+              вели́кій,
+              нові́й,
+              старі́й,
+              ти́хий,
+              ти́ха,
+              ти́хій,
+              ти́хо,
+              сві́тлий,
+              сві́тла,
+              це́нтр,
+              це́нтрі,
+          ]
+      exercises:
+          - id: describing-places-01
+            type: choose
+            prompt: Ми живемо́ в старо́му буди́нку.
+            choices: [Vivimos en un edificio antiguo., Vivimos en un edificio nuevo., Vivimos en un pueblo antiguo.]
+            answer: Vivimos en un edificio antiguo.
+
+          - id: describing-places-02
+            type: gap
+            text: Він живе́ у ___ селі́.
+            translation: Vive en un pueblo pequeño.
+            choices: [мале́нькому, мале́нький, мале́ньке]
+            answers: [мале́нькому]
+
+          - id: describing-places-03
+            type: gap
+            text: Моя́ кварти́ра на ___ ву́лиці.
+            translation: Mi piso está en una calle tranquila.
+            choices: [ти́хій, ти́хий, ти́ха]
+            answers: [ти́хій]
+
+          - id: describing-places-04
+            type: match
+            pairs:
+                - [ти́хий, tranquilo]
+                - [сві́тлий, luminoso]
+                - [це́нтр, centro]
+                - [по́руч, cerca]
+
+          - id: describing-places-05
+            type: translate
+            from: uk
+            prompt: На́ша кварти́ра вели́ка і сві́тла.
+            answers:
+                - 'Nuestro [piso|apartamento|departamento] es grande y luminoso.'
+                - 'Nuestro [piso|apartamento|departamento] es grande y tiene mucha luz.'
+
+          - id: describing-places-06
+            type: listen
+            mode: pick
+            text: Вони́ живу́ть у це́нтрі.
+            translation: Viven en el centro.
+            choices: [Вони́ живу́ть у це́нтрі., Вони́ живу́ть у селі́., Ви живете́ у це́нтрі.]
+
+          - id: describing-places-07
+            type: build
+            from: es
+            prompt: Vivimos en un edificio nuevo.
+            answer: Ми живемо́ в ново́му буди́нку.
+            distractors: [нові́й, буди́нок]
+
+          - id: describing-places-08
+            type: translate
+            from: es
+            prompt: Aquí se está tranquilo.
+            answers: [Тут ти́хо., Тут ду́же ти́хо.]
+
+          - id: describing-places-09
+            type: translate
+            from: es
+            prompt: Ella vive en una ciudad grande.
+            answers: ['Вона́ живе́ [у|в] вели́кому мі́сті.']
+
+          - id: describing-places-10
+            type: choose
+            from: es
+            prompt: en un piso viejo
+            choices: [у старі́й кварти́рі, у старо́му кварти́рі, у стара́ кварти́ра]
+            answer: у старі́й кварти́рі
+
+          - id: describing-places-11
+            type: speak
+            text: Я живу́ на ти́хій ву́лиці в це́нтрі.
+            translation: Vivo en una calle tranquila del centro.
+
+reading:
+    title: Моя́ кварти́ра
+    text: |
+        Мене́ звуть Окса́на. Я живу́ у Льво́ві, у це́нтрі. Львів — вели́ке і старе́ мі́сто.
+        Моя́ кварти́ра нова́, але́ буди́нок стари́й. У кварти́рі три кімна́ти: віта́льня, спа́льня і ку́хня.
+        У віта́льні стої́ть вели́кий дива́н. Зара́з на дива́ні лежи́ть наш кіт. На ку́хні стої́ть стіл, а на столі́ лежа́ть кни́жки.
+        Мій чолові́к зара́з на робо́ті, а ді́ти в шко́лі.
+        Ми живемо́ на ти́хій ву́лиці. По́руч є парк, апте́ка і магази́н, а ри́нок і по́шта теж недале́ко.
+        Мої́ батьки́ живу́ть у селі́, у мале́нькому буди́нку. Там ду́же ти́хо і га́рно.
+
+test:
+    - id: home-test-01
+      type: choose
+      prompt: Ключі́ лежа́ть на столі́.
+      choices: [Las llaves están en la mesa., Las llaves están en el armario., La llave está en la mesa.]
+      answer: Las llaves están en la mesa.
+
+    - id: home-test-02
+      type: gap
+      text: Ми живемо́ в ___.
+      translation: Vivimos en Odesa.
+      choices: [Оде́сі, Оде́са, Оде́си]
+      answers: [Оде́сі]
+
+    - id: home-test-03
+      type: translate
+      from: uk
+      prompt: Мій брат живе́ у Ха́ркові, в ново́му буди́нку.
+      answers:
+          - 'Mi hermano vive en [Járkov|Járkiv|Kharkiv|Jarkov], en [un edificio nuevo|una casa nueva].'
+          - 'Mi hermano vive en [un edificio nuevo|una casa nueva] en [Járkov|Járkiv|Kharkiv|Jarkov].'
+
+    - id: home-test-04
+      type: build
+      from: es
+      prompt: ¿Dónde viven ellos?
+      answer: Де вони́ живу́ть?
+      distractors: [живе́, ви]
+
+    - id: home-test-05
+      type: listen
+      mode: pick
+      text: Ма́ма на ку́хні, а та́то в ба́нку.
+      translation: Mamá está en la cocina, y papá, en el banco.
+      choices:
+          - Ма́ма на ку́хні, а та́то в ба́нку.
+          - Ма́ма на робо́ті, а та́то в ба́нку.
+          - Ма́ма на ку́хні, а та́то в па́рку.
+
+    - id: home-test-06
+      type: gap
+      text: Шко́ла на ___ ву́лиці.
+      translation: El colegio está en una calle antigua.
+      choices: [старі́й, старо́му, стара́]
+      answers: [старі́й]
+
+    - id: home-test-07
+      type: translate
+      from: es
+      prompt: Los niños están en el parque.
+      answers: ['Ді́ти [у|в] па́рку.', '[У|В] па́рку ді́ти.']
+
+    - id: home-test-08
+      type: choose
+      from: es
+      prompt: en la farmacia
+      choices: [в апте́ці, на апте́ці, в апте́ка]
+      answer: в апте́ці
+
+    - id: home-test-09
+      type: listen
+      mode: type
+      text: Кни́жка лежи́ть у ша́фі.
+      translation: El libro está en el armario.
+      answers: [Кни́жка лежи́ть в ша́фі.]
+
+    - id: home-test-10
+      type: translate
+      from: uk
+      prompt: Ви живете́ в це́нтрі?
+      answers: ['¿[Vive usted|Usted vive|Vive|Vivís|Viven|Vosotros vivís|Ustedes viven] en el centro?']
