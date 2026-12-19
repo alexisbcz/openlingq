@@ -1,0 +1,985 @@
+id: university
+title: University life
+description: Talk about degrees, subjects and exams, say how long you've been doing something, and give purposes and advice with para que, antes de que, sin que and the subjunctive.
+cefr: B2
+
+words:
+    # Lesson degree
+    - { text: aprobado, gloss: passed, lemma: aprobar }
+    - { text: asignatura, gloss: subject (at school or university) }
+    - { text: asignaturas, gloss: subjects, lemma: asignatura }
+    - { text: materia, gloss: subject (in Latin America); matter }
+    - { text: beca, gloss: grant; scholarship }
+    - { text: matrícula, gloss: enrolment; enrolment fee; registration }
+    - { text: matemáticas, gloss: maths; mathematics }
+    - { text: suspendí, gloss: I failed (an exam), lemma: suspender }
+    - { text: suspendes, gloss: you fail (an exam; to a friend), lemma: suspender }
+    - { text: aprobé, gloss: I passed (an exam), lemma: aprobar }
+    - { text: saqué, gloss: I got (a mark); I took out, lemma: sacar }
+    - { text: sacó, gloss: he got; she got (a mark); he took out, lemma: sacar }
+    - { text: notas, gloss: marks; grades; notes, lemma: nota }
+    - { text: máster, gloss: "master's degree" }
+    - { text: estudiado, gloss: studied, lemma: estudiar }
+    - { text: presentarte, gloss: to sit (an exam; to a friend); to introduce yourself, lemma: presentarse }
+    - { text: volver a, gloss: 'to (do) again: volver a llamar is to call again' }
+    - { text: periodismo, gloss: journalism }
+
+    # Lesson how-long
+    - { text: dejar de, gloss: to stop (doing) }
+    - { text: sigo, gloss: "I'm still (doing); I follow", lemma: seguir }
+    - { text: sigues, gloss: "you're still (doing); you follow (to a friend)", lemma: seguir }
+    - { text: siguió, gloss: he kept on (doing); he followed, lemma: seguir }
+    - { text: llevamos, gloss: "we've been (doing) for (a time); we carry; we wear", lemma: llevar }
+    - { text: aprendiendo, gloss: learning, lemma: aprender }
+    - { text: lloviendo, gloss: raining, lemma: llover }
+    - { text: fumando, gloss: smoking, lemma: fumar }
+    - { text: meses, gloss: months, lemma: mes }
+
+    # Lesson so-that
+    - { text: apruebe, gloss: I pass; he passes (que apruebe), lemma: aprobar }
+    - { text: para que, gloss: so that (with the subjunctive) }
+    - { text: entiendas, gloss: you understand (que entiendas; to a friend), lemma: entender }
+    - { text: entiendan, gloss: they understand (que entiendan), lemma: entender }
+    - { text: apuntes, gloss: notes (taken in class) }
+    - { text: repasar, gloss: to revise; to go over }
+    - { text: repasa, gloss: 'revise! (to a friend); he revises', lemma: repasar }
+    - { text: traducir, gloss: to translate }
+    - { text: diccionario, gloss: dictionary }
+    - { text: texto, gloss: text }
+    - { text: dejo, gloss: I leave; I let; I lend, lemma: dejar }
+    - { text: leas, gloss: you read (que leas; to a friend), lemma: leer }
+    - { text: ahorro, gloss: I save (money), lemma: ahorrar }
+    - { text: ahorrando, gloss: saving, lemma: ahorrar }
+    - { text: sepas, gloss: you know (que sepas; to a friend), lemma: saber }
+    - { text: sabes, gloss: you know (to a friend), lemma: saber }
+    - { text: saberlo, gloss: to know it, lemma: saber }
+    - { text: tutorías, gloss: office hours; tutorials, lemma: tutoría }
+    - { text: preguntas, gloss: questions; you ask (to a friend), lemma: pregunta }
+    - { text: pille, gloss: it catches (que te pille; in Spain), lemma: pillar }
+    - { text: por sorpresa, gloss: by surprise }
+    - { text: oigan, gloss: they hear (que oigan), lemma: oír }
+
+    # Lesson before
+    - { text: repaso, gloss: I revise; revision, lemma: repasar }
+    - { text: antes de, gloss: before }
+    - { text: antes de que, gloss: before (with the subjunctive) }
+    - { text: después de, gloss: after }
+    - { text: sin que, gloss: 'without (someone doing), with the subjunctive' }
+    - { text: empiece, gloss: it starts; I start (que empiece), lemma: empezar }
+    - { text: darse cuenta, gloss: to realise; to notice }
+    - { text: darse, gloss: to give each other; to be (good at); darse cuenta is to realise, lemma: dar }
+    - { text: diera, gloss: I gave; he gave (que diera); se diera cuenta is he noticed, lemma: dar }
+    - { text: vámonos, gloss: "let's go" }
+    - { text: termínalo, gloss: 'finish it! (to a friend)', lemma: terminar }
+    - { text: viera, gloss: I saw; he saw (que viera), lemma: ver }
+    - { text: vean, gloss: they see (que vean), lemma: ver }
+    - { text: lávate, gloss: 'wash! (lávate las manos is wash your hands; to a friend)', lemma: lavar }
+    - { text: lávense, gloss: 'wash! (to several people)', lemma: lavar }
+    - { text: avísame, gloss: 'let me know! (to a friend)', lemma: avisar }
+    - { text: demasiado tarde, gloss: too late }
+
+    # Lesson study-tips
+    - { text: becas, gloss: grants; scholarships, lemma: beca }
+    - { text: suspendido, gloss: failed, lemma: suspender }
+    - { text: reprobé, gloss: 'I failed (an exam, in Mexico)', lemma: reprobar }
+    - { text: reprobar, gloss: 'to fail (an exam, in Mexico)' }
+    - { text: presentarse, gloss: to sit (an exam); to turn up; to introduce yourself }
+    - { text: repases, gloss: you revise (que repases; to a friend), lemma: repasar }
+    - { text: tutoría, gloss: office hours; tutorial }
+    - { text: pillar, gloss: 'to catch (in Spain, informal)' }
+    - { text: empecé, gloss: I started, lemma: empezar }
+    - { text: lo mejor es que, gloss: 'the best thing is for (someone to), with the subjunctive' }
+    - { text: conviene, gloss: "it's a good idea; it's advisable", lemma: convenir }
+    - { text: convenir, gloss: to be advisable; to suit }
+    - { text: hace falta, gloss: "it's necessary; (someone) needs" }
+    - { text: organizarse, gloss: to get organised }
+    - { text: organices, gloss: you organise (que te organices; to a friend), lemma: organizarse }
+    - { text: organízate, gloss: 'get organised! (to a friend)', lemma: organizarse }
+    - { text: organizarme, gloss: to get (myself) organised, lemma: organizarse }
+    - { text: fuerza de voluntad, gloss: willpower }
+    - { text: fuerza, gloss: strength; force }
+    - { text: voluntad, gloss: will }
+    - { text: preguntes, gloss: you ask (que preguntes; to a friend), lemma: preguntar }
+    - { text: buscarme, gloss: to pick me up; to look for me, lemma: buscar }
+    - { text: traes, gloss: you bring (to a friend), lemma: traer }
+    - { text: reservar, gloss: to book; to reserve }
+    - { text: antelación, gloss: notice (con antelación is in advance) }
+    - { text: idea, gloss: idea }
+    - { text: dé, gloss: "he gives; it makes (que dé; no te dé vergüenza is don't be embarrassed)", lemma: dar }
+    - { text: vergüenza, gloss: embarrassment; shame }
+    - { text: preocupas, gloss: you worry (te preocupas; to a friend), lemma: preocuparse }
+    - { text: decirte, gloss: to tell you (to a friend), lemma: decir }
+    - { text: conseguí, gloss: I got; I managed, lemma: conseguir }
+    - { text: consiguió, gloss: he got; she managed to get, lemma: conseguir }
+    - { text: conseguir, gloss: to get; to manage; to achieve }
+    - { text: aún, gloss: still; yet }
+    - { text: salió, gloss: he went out; she left, lemma: salir }
+    - { text: universitaria, gloss: university (with feminine words), lemma: universitario }
+    - { text: universitario, gloss: university; university student }
+    - { text: revista, gloss: magazine }
+    - { text: facultad, gloss: faculty (of a university) }
+    - { text: pedido, gloss: asked (for); ordered, lemma: pedir }
+    - { text: escriba, gloss: I write; he writes (que escriba), lemma: escribir }
+    - { text: consejos, gloss: advice; tips, lemma: consejo }
+    - { text: llegan, gloss: they arrive, lemma: llegar }
+    - { text: evidente, gloss: obvious }
+    - { text: trimestre, gloss: term (at school); quarter }
+    - { text: deja, gloss: he stops; he leaves; he lets, lemma: dejar }
+    - { text: internet, gloss: internet }
+    - { text: error, gloss: mistake; error }
+    - { text: explican, gloss: they explain, lemma: explicar }
+    - { text: a menudo, gloss: often }
+    - { text: menudo, gloss: small (a menudo is often) }
+    - { text: entra, gloss: "it comes in; it goes in; entra en el examen is it's in the exam", lemma: entrar }
+    - { text: tercer, gloss: third (before a masculine word), lemma: tercero }
+    - { text: tercero, gloss: third }
+    - { text: en tercer lugar, gloss: thirdly }
+    - { text: en cuarto lugar, gloss: fourthly }
+    - { text: hacerles, gloss: to ask them (hacerles preguntas); to do for them, lemma: hacer }
+    - { text: interesen, gloss: they take an interest (que se interesen), lemma: interesarse }
+    - { text: interesarse, gloss: to take an interest; to be interested }
+    - { text: infórmate, gloss: 'find out! (to a friend)', lemma: informarse }
+    - { text: informarse, gloss: to find out; to inform yourself }
+    - { text: encierres, gloss: shut yourself away (no te encierres; to a friend), lemma: encerrarse }
+    - { text: encerrarse, gloss: to shut yourself away }
+    - { text: grupos, gloss: groups, lemma: grupo }
+    - { text: grupo, gloss: group }
+    - { text: teatro, gloss: theatre; drama }
+    - { text: equipos, gloss: teams, lemma: equipo }
+    - { text: intercambios, gloss: exchanges, lemma: intercambio }
+    - { text: intercambio, gloss: exchange }
+    - { text: viajes, gloss: trips; journeys, lemma: viaje }
+    - { text: apuntado, gloss: "signed up (me he apuntado is I've signed up)", lemma: apuntarse }
+    - { text: apuntarse, gloss: to sign up; to join }
+    - { text: club, gloss: club }
+    - { text: debate, gloss: debate }
+    - { text: en público, gloss: in public }
+    - { text: tiemblen, gloss: they shake (que tiemblen), lemma: temblar }
+    - { text: temblar, gloss: to shake; to tremble }
+    - { text: contarles, gloss: to tell them, lemma: contar }
+    - { text: duro, gloss: hard; tough }
+    - { text: por primera vez, gloss: for the first time }
+    - { text: normal, gloss: normal }
+    - { text: sentirse, gloss: to feel }
+    - { text: disfruto, gloss: I enjoy, lemma: disfrutar }
+    - { text: serás, gloss: you will be (to a friend), lemma: ser }
+    - { text: disfrutar, gloss: to enjoy }
+    - { text: faltes, gloss: "you miss (no faltes a clase is don't miss class; to a friend)", lemma: faltar }
+    - { text: faltar, gloss: to be missing; to miss (class or work) }
+    - { text: mejorado, gloss: improved; got better, lemma: mejorar }
+
+lessons:
+    - id: degree
+      title: What are you studying?
+      tip: >-
+          In Spain a carrera is a university degree and each subject in it is una asignatura (una materia in much of
+          Latin America). You aprobar an exam when you pass it and suspender it when you fail (reprobar in Mexico).
+          Sacar una buena nota is "to get a good mark".
+      words:
+          [
+              aprobado,
+              asignatura,
+              asignaturas,
+              materia,
+              beca,
+              matrícula,
+              matemáticas,
+              suspendí,
+              suspendes,
+              aprobé,
+              saqué,
+              sacó,
+              notas,
+              máster,
+              estudiado,
+              presentarte,
+              volver a,
+              periodismo,
+          ]
+      exercises:
+          - id: degree-01
+            type: choose
+            prompt: Este año he aprobado todas las asignaturas.
+            choices:
+                [
+                    "This year I've passed all my subjects.",
+                    "This year I've approved all the subjects.",
+                    "This year I've failed all my subjects.",
+                ]
+            answer: "This year I've passed all my subjects."
+
+          - id: degree-02
+            type: match
+            pairs:
+                - [asignatura, subject]
+                - [aprobar, to pass]
+                - [suspender, to fail]
+                - [beca, grant]
+                - [matrícula, enrolment fee]
+
+          - id: degree-03
+            type: gap
+            text: Estudié mucho, pero ___ el examen de matemáticas.
+            translation: I studied a lot, but I failed the maths exam.
+            choices: [suspendí, aprobé, saqué]
+            answers: [suspendí]
+
+          - id: degree-04
+            type: translate
+            from: es
+            prompt: ¿Qué carrera estudias?
+            answers:
+                [
+                    'What [degree|subject|course] are you [studying|doing]?',
+                    'What are you studying[ at university| at uni| at college|]?',
+                    'What [degree|subject|course] do you study?',
+                    'What do you study?',
+                ]
+
+          - id: degree-05
+            type: build
+            from: en
+            prompt: She got a very good mark in history.
+            answer: Sacó una nota muy buena en historia.
+            answers: [Sacó una muy buena nota en historia.]
+            distractors: [saqué, notas]
+
+          - id: degree-06
+            type: listen
+            mode: type
+            text: Mi hermana está haciendo un máster en Barcelona.
+            translation: My sister is doing a master's degree in Barcelona.
+
+          - id: degree-07
+            type: translate
+            from: en
+            prompt: I passed the exam!
+            answers: ['¡[He aprobado|Aprobé] el examen!']
+
+          - id: degree-08
+            type: choose
+            from: en
+            prompt: They gave me a grant to study abroad.
+            choices:
+                [
+                    'Me dieron una beca para estudiar en el extranjero.',
+                    'Me dieron una nota para estudiar en el extranjero.',
+                    'Me dieron una matrícula para estudiar en el extranjero.',
+                ]
+            answer: 'Me dieron una beca para estudiar en el extranjero.'
+
+          - id: degree-09
+            type: translate
+            from: es
+            prompt: Tengo que pagar la matrícula antes del viernes.
+            answers:
+                [
+                    "I [have to|must|'ve got to|need to] pay the [enrolment|enrollment|registration|tuition] [fee|fees] [before|by] Friday.",
+                    "I [have to|must|'ve got to|need to] pay [my|the] [enrolment|enrollment|registration|tuition] [before|by] Friday.",
+                ]
+
+          - id: degree-10
+            type: gap
+            text: Mañana tengo un ___ de inglés y no he estudiado nada.
+            translation: Tomorrow I have an English exam and I haven't studied at all.
+            answers: [examen]
+
+          - id: degree-11
+            type: translate
+            from: en
+            prompt: Which subject do you like best?
+            answers:
+                [
+                    '¿Qué asignatura te gusta más?',
+                    '¿Cuál es la asignatura que más te gusta?',
+                    '¿Qué materia te gusta más?',
+                    '¿Cuál es la materia que más te gusta?',
+                ]
+
+          - id: degree-12
+            type: translate
+            from: es
+            prompt: Si suspendes, puedes volver a presentarte en julio.
+            answers:
+                [
+                    'If you fail, you can [take|sit|do] [it|the exam] again in July.',
+                    'If you fail, you can [retake|resit|redo] [it|the exam] in July.',
+                ]
+
+          - id: degree-13
+            type: speak
+            text: Estudio segundo de Periodismo en la Universidad de Sevilla.
+            translation: I'm in my second year of Journalism at the University of Seville.
+
+    - id: how-long
+      title: I've been studying for two years
+      tip: >-
+          Llevar with a length of time and a gerund says how long you've been doing something: llevo dos años estudiando
+          alemán. Hace… que and desde hace do the same with the verb in the present: hace dos años que estudio alemán,
+          estudio alemán desde hace dos años. Seguir with a gerund is "to still be doing", and dejar de with an
+          infinitive is "to stop doing": sigo viviendo aquí, dejé de fumar.
+      words: [dejar de, sigo, sigues, siguió, llevamos, aprendiendo, lloviendo, fumando, meses]
+      exercises:
+          - id: how-long-01
+            type: choose
+            prompt: Llevo tres años estudiando alemán.
+            choices:
+                [
+                    "I've been studying German for three years.",
+                    'I studied German three years ago.',
+                    "I'll study German for three years.",
+                ]
+            answer: "I've been studying German for three years."
+
+          - id: how-long-02
+            type: match
+            pairs:
+                - [desde hace, for (a length of time)]
+                - [dejar de, to stop (doing)]
+                - [sigo, I'm still]
+                - [aprendiendo, learning]
+                - [lloviendo, raining]
+
+          - id: how-long-03
+            type: gap
+            text: Llevo una hora ___ el autobús.
+            translation: I've been waiting for the bus for an hour.
+            choices: [esperando, esperar, espero]
+            answers: [esperando]
+
+          - id: how-long-04
+            type: translate
+            from: es
+            prompt: Hace dos años que vivo en Madrid.
+            answers: ["I've [been living|lived] in Madrid for two years."]
+
+          - id: how-long-05
+            type: build
+            from: en
+            prompt: We've been working together for ten years.
+            answer: Llevamos diez años trabajando juntos.
+            answers: [Llevamos trabajando juntos diez años.]
+            distractors: [llevo, trabajar]
+
+          - id: how-long-06
+            type: listen
+            mode: type
+            text: Sigue lloviendo y no podemos salir.
+            translation: It's still raining and we can't go out.
+
+          - id: how-long-07
+            type: translate
+            from: en
+            prompt: How long have you been learning Spanish?
+            answers:
+                [
+                    '¿Cuánto tiempo llevas [aprendiendo|estudiando] español?',
+                    '¿Cuánto llevas [aprendiendo|estudiando] español?',
+                    '¿Cuánto tiempo hace que [aprendes|estudias] español?',
+                    '¿Desde cuándo [aprendes|estudias] español?',
+                ]
+
+          - id: how-long-08
+            type: choose
+            from: en
+            prompt: He stopped smoking last year.
+            choices: ['Dejó de fumar el año pasado.', 'Siguió fumando el año pasado.', 'Lleva un año fumando.']
+            answer: 'Dejó de fumar el año pasado.'
+
+          - id: how-long-09
+            type: translate
+            from: es
+            prompt: ¿Sigues trabajando en el hospital?
+            answers: ['Are you still working [at|in] the hospital?', 'Do you still work [at|in] the hospital?']
+
+          - id: how-long-10
+            type: gap
+            text: Estudio alemán desde ___ seis meses.
+            translation: I've been studying German for six months.
+            answers: [hace]
+
+          - id: how-long-11
+            type: translate
+            from: en
+            prompt: I've been living here for a year.
+            answers: ['Llevo un año viviendo aquí.', 'Vivo aquí desde hace un año.', 'Hace un año que vivo aquí.']
+
+          - id: how-long-12
+            type: translate
+            from: es
+            prompt: Dejé de estudiar piano cuando tenía doce años.
+            answers:
+                [
+                    'I stopped [studying|learning|playing] [the |]piano when I was twelve[ years old|].',
+                    'I gave up [the |]piano when I was twelve[ years old|].',
+                ]
+
+          - id: how-long-13
+            type: speak
+            text: Llevo casi dos años estudiando Periodismo.
+            translation: I've been studying Journalism for almost two years.
+
+    - id: so-that
+      title: So that you understand
+      tip: >-
+          Para with an infinitive gives a purpose when the subject stays the same: estudio para aprobar. When someone
+          else is meant to do it, use para que with the subjunctive: te lo explico para que lo entiendas, "I'll explain it
+          so that you understand it". Para que always takes the subjunctive.
+      words:
+          [
+              apruebe,
+              para que,
+              entiendas,
+              entiendan,
+              apuntes,
+              repasar,
+              repasa,
+              traducir,
+              diccionario,
+              texto,
+              dejo,
+              leas,
+              ahorro,
+              ahorrando,
+              sepas,
+              sabes,
+              saberlo,
+              tutorías,
+              preguntas,
+              pille,
+              por sorpresa,
+              oigan,
+          ]
+      exercises:
+          - id: so-that-01
+            type: choose
+            prompt: Te lo explico otra vez para que lo entiendas.
+            choices:
+                [
+                    "I'll explain it to you again so that you understand it.",
+                    'I explain it to you again because you understand it.',
+                    "I'll explain it again so that I understand it.",
+                ]
+            answer: "I'll explain it to you again so that you understand it."
+
+          - id: so-that-02
+            type: match
+            pairs:
+                - [para que, so that]
+                - [apuntes, notes]
+                - [repasar, to revise]
+                - [traducir, to translate]
+                - [diccionario, dictionary]
+
+          - id: so-that-03
+            type: gap
+            text: Estudio mucho para ___ el examen.
+            translation: I study a lot to pass the exam.
+            choices: [aprobar, apruebe, apruebo]
+            answers: [aprobar]
+
+          - id: so-that-04
+            type: translate
+            from: es
+            prompt: La profesora habla despacio para que todos la entiendan.
+            answers:
+                [
+                    'The teacher speaks slowly so [that |][everyone|everybody] [understands|can understand] her.',
+                    'The teacher speaks slowly [for everyone|for everybody] to understand her.',
+                ]
+
+          - id: so-that-05
+            type: build
+            from: en
+            prompt: I'm leaving you my notes so you can study.
+            answer: Te dejo mis apuntes para que puedas estudiar.
+            distractors: [puedes, poder]
+
+          - id: so-that-06
+            type: listen
+            mode: type
+            text: Te dejo el libro para que lo leas este fin de semana.
+            translation: I'm leaving you the book so that you can read it this weekend.
+
+          - id: so-that-07
+            type: translate
+            from: en
+            prompt: I'm saving so that my children can go to university.
+            answers: ['[Ahorro|Estoy ahorrando] para que mis hijos puedan ir a la universidad.']
+
+          - id: so-that-08
+            type: choose
+            from: en
+            prompt: I'm telling you so you know.
+            choices: ['Te lo digo para que lo sepas.', 'Te lo digo para saberlo.', 'Te lo digo para que lo sabes.']
+            answer: 'Te lo digo para que lo sepas.'
+
+          - id: so-that-09
+            type: translate
+            from: es
+            prompt: Abre la ventana para que entre aire.
+            answers:
+                [
+                    'Open the window to let [some |][fresh |]air in.',
+                    'Open the window so [that |][some |][fresh |]air [comes|gets] in.',
+                ]
+
+          - id: so-that-10
+            type: gap
+            text: Los profesores tienen tutorías para que los estudiantes ___ hacer preguntas.
+            translation: The teachers have office hours so that the students can ask questions.
+            answers: [puedan]
+
+          - id: so-that-11
+            type: translate
+            from: en
+            prompt: I need the dictionary to translate this text.
+            answers: ['Necesito el diccionario para traducir este texto.']
+
+          - id: so-that-12
+            type: translate
+            from: es
+            prompt: Repasa cada semana para que el examen no te pille por sorpresa.
+            answers:
+                [
+                    "[Revise|Review|Study] [every|each] week so [that |]the exam doesn't [catch|take] you by surprise.",
+                    "[Revise|Review|Study] [every|each] week so [that |]the exam doesn't catch you off guard.",
+                ]
+
+          - id: so-that-13
+            type: speak
+            text: Habla más alto para que te oigan todos.
+            translation: Speak louder so that everyone can hear you.
+
+    - id: before
+      title: Before the exam starts
+      tip: >-
+          Antes de que always takes the subjunctive, because what it introduces hasn't happened yet: llámame antes de que
+          empiece el examen. With the same subject, use antes de and an infinitive: repaso antes de dormir. Sin que works
+          the same way, and in the past it takes the imperfect subjunctive: salió sin que nadie lo viera.
+      words:
+          [
+              repaso,
+              antes de,
+              antes de que,
+              después de,
+              sin que,
+              empiece,
+              darse cuenta,
+              darse,
+              diera,
+              vámonos,
+              termínalo,
+              viera,
+              vean,
+              lávate,
+              lávense,
+              avísame,
+              demasiado tarde,
+          ]
+      exercises:
+          - id: before-01
+            type: choose
+            prompt: Llámame antes de que empiece el examen.
+            choices:
+                ['Call me before the exam starts.', 'Call me after the exam starts.', "I'll call you before the exam."]
+            answer: 'Call me before the exam starts.'
+
+          - id: before-02
+            type: match
+            pairs:
+                - [antes de que, before]
+                - [sin que, without (someone doing)]
+                - [empiece, it starts (que empiece)]
+                - [darse cuenta, to realise; to notice]
+                - [demasiado tarde, too late]
+
+          - id: before-03
+            type: gap
+            text: Vámonos antes de que ___ a llover.
+            translation: Let's go before it starts to rain.
+            choices: [empiece, empieza, empezar]
+            answers: [empiece]
+
+          - id: before-04
+            type: translate
+            from: es
+            prompt: Siempre repaso los apuntes antes de dormir.
+            answers:
+                [
+                    'I always [revise|review|go over|read over|look over] [my|the] notes before [I go to sleep|going to sleep|sleeping|bed|going to bed|I go to bed].',
+                ]
+
+          - id: before-05
+            type: build
+            from: en
+            prompt: Finish it before your father arrives.
+            answer: Termínalo antes de que llegue tu padre.
+            answers: [Termínalo antes de que tu padre llegue.]
+            distractors: [llega, terminar]
+
+          - id: before-06
+            type: listen
+            mode: type
+            text: Salimos de casa sin que nadie nos viera.
+            translation: We left the house without anyone seeing us.
+
+          - id: before-07
+            type: translate
+            from: en
+            prompt: Wash your hands before eating.
+            answers: ['Lávate las manos antes de comer.', 'Lávense las manos antes de comer.']
+
+          - id: before-08
+            type: choose
+            from: en
+            prompt: I'll leave before they see me.
+            choices: ['Me iré antes de que me vean.', 'Me iré antes de que me ven.', 'Me iré después de que me vean.']
+            answer: 'Me iré antes de que me vean.'
+
+          - id: before-09
+            type: translate
+            from: es
+            prompt: Después de terminar la carrera, quiero viajar.
+            answers:
+                [
+                    'After [finishing|I finish] [my degree|university|uni|college], I want to travel.',
+                    'When I finish [my degree|university|uni|college], I want to travel.',
+                    'I want to travel after [finishing|I finish] [my degree|university|uni|college].',
+                ]
+
+          - id: before-10
+            type: gap
+            text: Te lo devuelvo antes de que te ___.
+            translation: I'll give it back to you before you leave.
+            answers: [vayas]
+
+          - id: before-11
+            type: translate
+            from: en
+            prompt: She came in without anyone noticing.
+            answers: ['Entró sin que nadie se diera cuenta.', 'Entró sin que nadie la viera.']
+
+          - id: before-12
+            type: translate
+            from: es
+            prompt: Avísame antes de que sea demasiado tarde.
+            answers: ["[Let me know|Tell me|Warn me] before it's too late."]
+
+          - id: before-13
+            type: speak
+            text: Pide ayuda antes de que sea demasiado tarde.
+            translation: Ask for help before it's too late.
+
+    - id: study-tips
+      title: The best thing is to start early
+      tip: >-
+          Lo mejor es que, conviene que, "it's a good idea that", and hace falta que, "it's necessary that", give advice
+          and take the subjunctive when they name someone: lo mejor es que repases cada día. With no one named, use the
+          infinitive: conviene descansar. No hace falta que vengas is "you don't need to come".
+      words:
+          [
+              becas,
+              suspendido,
+              reprobé,
+              reprobar,
+              presentarse,
+              repases,
+              tutoría,
+              pillar,
+              empecé,
+              lo mejor es que,
+              conviene,
+              convenir,
+              hace falta,
+              organizarse,
+              organices,
+              organízate,
+              organizarme,
+              fuerza de voluntad,
+              fuerza,
+              voluntad,
+              preguntes,
+              buscarme,
+              traes,
+              reservar,
+              antelación,
+              idea,
+              dé,
+              vergüenza,
+              preocupas,
+              decirte,
+              conseguí,
+              consiguió,
+              conseguir,
+              aún,
+              salió,
+              universitaria,
+              universitario,
+              revista,
+              facultad,
+              pedido,
+              escriba,
+              consejos,
+              llegan,
+              evidente,
+              trimestre,
+              deja,
+              internet,
+              error,
+              explican,
+              a menudo,
+              menudo,
+              entra,
+              tercer,
+              tercero,
+              en tercer lugar,
+              en cuarto lugar,
+              hacerles,
+              interesen,
+              interesarse,
+              infórmate,
+              informarse,
+              encierres,
+              encerrarse,
+              grupos,
+              grupo,
+              teatro,
+              equipos,
+              intercambios,
+              intercambio,
+              viajes,
+              apuntado,
+              apuntarse,
+              club,
+              debate,
+              en público,
+              tiemblen,
+              temblar,
+              contarles,
+              duro,
+              por primera vez,
+              normal,
+              sentirse,
+              disfruto,
+              serás,
+              disfrutar,
+              faltes,
+              faltar,
+              mejorado,
+          ]
+      exercises:
+          - id: study-tips-01
+            type: choose
+            prompt: Lo mejor es que estudies un poco cada día.
+            choices:
+                [
+                    'The best thing is for you to study a little every day.',
+                    'The best thing was to study all day.',
+                    'You study best a little every day.',
+                ]
+            answer: 'The best thing is for you to study a little every day.'
+
+          - id: study-tips-02
+            type: match
+            pairs:
+                - [lo mejor es que, the best thing is]
+                - [conviene, it's a good idea]
+                - [hace falta, it's necessary]
+                - [organizarse, to get organised]
+                - [fuerza de voluntad, willpower]
+
+          - id: study-tips-03
+            type: gap
+            text: Conviene que ___ bien antes del examen.
+            translation: You should sleep well before the exam.
+            choices: [duermas, duermes, dormir]
+            answers: [duermas]
+
+          - id: study-tips-04
+            type: translate
+            from: es
+            prompt: Hace falta que alguien me ayude con la mudanza.
+            answers:
+                [
+                    'I need someone to help me with the move.',
+                    'Someone needs to help me with the move.',
+                    'I need somebody to help me with the move.',
+                    'Somebody needs to help me with the move.',
+                ]
+
+          - id: study-tips-05
+            type: build
+            from: en
+            prompt: It's better for you to ask the teacher.
+            answer: Es mejor que le preguntes al profesor.
+            distractors: [preguntas, pregunta]
+
+          - id: study-tips-06
+            type: listen
+            mode: type
+            text: No hace falta que vengas a buscarme.
+            translation: You don't need to come and pick me up.
+
+          - id: study-tips-07
+            type: translate
+            from: en
+            prompt: The best thing is to sleep eight hours.
+            answers: ['Lo mejor es dormir ocho horas.']
+
+          - id: study-tips-08
+            type: choose
+            from: en
+            prompt: You don't need to bring anything.
+            choices: ['No hace falta que traigas nada.', 'No hace falta que traes nada.', 'No hace falta traer algo.']
+            answer: 'No hace falta que traigas nada.'
+
+          - id: study-tips-09
+            type: translate
+            from: es
+            prompt: Te aconsejo que te organices desde el principio.
+            answers:
+                [
+                    'I advise you to get [organised|organized] from the [start|beginning|outset].',
+                    'My advice is to get [organised|organized] from the [start|beginning|outset].',
+                ]
+
+          - id: study-tips-10
+            type: gap
+            text: Lo mejor es que ___ a clase todos los días.
+            translation: The best thing is for you to go to class every day.
+            answers: [vayas]
+
+          - id: study-tips-11
+            type: translate
+            from: en
+            prompt: It's a good idea to book in advance.
+            answers:
+                [
+                    'Conviene reservar [con antelación|con tiempo|antes].',
+                    'Es buena idea reservar [con antelación|con tiempo|antes].',
+                ]
+
+          - id: study-tips-12
+            type: translate
+            from: es
+            prompt: No te dé vergüenza preguntar.
+            answers:
+                [
+                    "Don't be [embarrassed|shy|afraid] to ask.",
+                    "Don't feel [embarrassed|shy] to ask.",
+                    "Don't be embarrassed about asking.",
+                ]
+
+          - id: study-tips-13
+            type: speak
+            text: Lo mejor es que repases un poco cada semana.
+            translation: The best thing is for you to revise a little every week.
+
+reading:
+    title: 'Primer año: lo que nadie te cuenta'
+    text: |
+        Me llamo Diego, tengo veinte años y llevo casi dos años estudiando Periodismo en Madrid. Cuando empecé la carrera, no sabía casi nada de la vida universitaria. Por eso, la revista de la facultad me ha pedido que escriba unos consejos para los que llegan este año. Aquí van.
+        En primer lugar, no faltes a clase. Parece evidente, pero en el primer trimestre mucha gente deja de ir porque los apuntes están en internet. Es un error. Los profesores explican cosas que no están en los apuntes, y a menudo dicen qué entra en el examen. Además, si vas a clase, conoces a tus compañeros, y eso es más importante de lo que parece.
+        En segundo lugar, organízate desde el principio. Yo, el primer año, no estudié nada hasta diciembre, y en enero tenía cinco exámenes en dos semanas. Suspendí dos asignaturas y tuve que pasar el verano estudiando. Lo mejor es que repases un poco cada semana, para que el examen no te pille por sorpresa. Hace falta mucha menos fuerza de voluntad para estudiar una hora al día que para estudiar diez horas el día antes del examen.
+        En tercer lugar, pide ayuda antes de que sea demasiado tarde. Los profesores tienen horas de tutoría para que los estudiantes puedan hacerles preguntas, pero casi nadie va. No te dé vergüenza: a los profesores les gusta que los estudiantes se interesen por su asignatura. Y si tienes problemas de dinero, infórmate sobre las becas. Mi compañera de piso consiguió una beca que le paga la matrícula y una parte del alquiler.
+        En cuarto lugar, no te encierres en la biblioteca. La universidad no es solo estudiar: hay grupos de teatro, equipos de deporte, intercambios de idiomas y viajes. Este año me he apuntado a un club de debate, y he aprendido a hablar en público sin que me tiemblen las piernas.
+        Por último, cuídate. Duerme bien, come bien y llama a tu familia de vez en cuando, aunque sea para contarles que todo va bien. El primer año puede ser duro, sobre todo si vives lejos de casa por primera vez. Es normal sentirse un poco perdido al principio.
+        Ahora, en segundo, mis notas han mejorado mucho y disfruto más de la carrera. No es que se haya vuelto más fácil, sino que he aprendido a organizarme. Así que, si acabas de llegar, tranquilo: dentro de un año, serás tú el que dé los consejos.
+        Diego, estudiante de segundo de Periodismo
+
+test:
+    - id: university-test-01
+      type: choose
+      prompt: Llevamos una hora esperando.
+      choices: ["We've been waiting for an hour.", "We'll wait for an hour.", 'We waited for an hour yesterday.']
+      answer: "We've been waiting for an hour."
+
+    - id: university-test-02
+      type: gap
+      text: Te lo digo para que no te ___.
+      translation: I'm telling you so that you don't worry.
+      choices: [preocupes, preocupas, preocupar]
+      answers: [preocupes]
+
+    - id: university-test-03
+      type: translate
+      from: en
+      prompt: I failed maths.
+      answers:
+          [
+              '[Suspendí|He suspendido|Reprobé] matemáticas.',
+              '[Suspendí|He suspendido|Reprobé] el examen de matemáticas.',
+          ]
+
+    - id: university-test-04
+      type: translate
+      from: es
+      prompt: Antes de que te vayas, quiero decirte algo.
+      answers:
+          [
+              'Before you [go|leave], I [want|would like] to tell you something.',
+              'I [want|would like] to tell you something before you [go|leave].',
+          ]
+
+    - id: university-test-05
+      type: build
+      from: en
+      prompt: She has been studying medicine for four years.
+      answer: Lleva cuatro años estudiando medicina.
+      answers: [Lleva estudiando medicina cuatro años.]
+      distractors: [llevo, estudiar]
+
+    - id: university-test-06
+      type: listen
+      mode: type
+      text: Conseguí una beca para hacer un máster en Lima.
+      translation: I got a grant to do a master's degree in Lima.
+
+    - id: university-test-07
+      type: choose
+      from: en
+      prompt: Close the door so the cat doesn't get out.
+      choices:
+          [
+              'Cierra la puerta para que no salga el gato.',
+              'Cierra la puerta porque no sale el gato.',
+              'Cierra la puerta antes de salir con el gato.',
+          ]
+      answer: 'Cierra la puerta para que no salga el gato.'
+
+    - id: university-test-08
+      type: gap
+      text: Hace tres años ___ trabajo aquí.
+      translation: I've been working here for three years.
+      answers: [que]
+
+    - id: university-test-09
+      type: translate
+      from: en
+      prompt: Do you still live in Seville?
+      answers: ['¿Sigues viviendo en Sevilla?', '¿Todavía vives en Sevilla?', '¿Aún vives en Sevilla?']
+
+    - id: university-test-10
+      type: translate
+      from: es
+      prompt: Salió sin que nadie lo viera.
+      answers:
+          [
+              'He [left|went out] without [anyone|anybody] seeing him.',
+              'He [left|went out] without being seen.',
+              'He [left|went out] and nobody saw him.',
+          ]
+
+    - id: university-test-11
+      type: match
+      pairs:
+          - [asignatura, subject]
+          - [beca, grant]
+          - [apuntes, notes]
+          - [aprobar, to pass]
+
+    - id: university-test-12
+      type: speak
+      text: Hace dos años que estudio español.
+      translation: I've been studying Spanish for two years.
