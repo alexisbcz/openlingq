@@ -1,0 +1,982 @@
+id: culture
+title: 'Livres, films et art'
+description: 'Parler de films, de livres et d’expositions, lire et écrire une critique, et relier les idées dans un style soutenu avec cuyo, lo cual, el cual et lo bonito que es.'
+cefr: B2
+
+words:
+    # Lesson films
+    - { text: basada, gloss: tirée ; basée (au féminin), lemma: basado }
+    - { text: novela, gloss: roman }
+    - { text: estreno, gloss: sortie (d’un film) ; première }
+    - { text: guion, gloss: scénario }
+    - { text: subtítulos, gloss: sous-titres, lemma: subtítulo }
+    - { text: titulares, gloss: gros titres, lemma: titular }
+    - { text: versión, gloss: version }
+    - { text: versión original, gloss: version originale ; VO }
+    - { text: original, gloss: original }
+    - { text: taquilla, gloss: guichet ; box-office }
+    - { text: series, gloss: séries, lemma: serie }
+    - { text: cuentes, gloss: 'que tu racontes (no me cuentes : ne me raconte pas)', lemma: contar }
+    - { text: interpreta, gloss: elle joue (un rôle) ; il interprète, lemma: interpretar }
+    - { text: interpreto, gloss: je joue (un rôle) ; j’interprète, lemma: interpretar }
+    - { text: dura, gloss: il dure ; dure, lemma: durar }
+    - { text: lenta, gloss: lente, lemma: lento }
+    - { text: actores, gloss: acteurs ; comédiens, lemma: actor }
+    - { text: públicos, gloss: 'publics (para todos los públicos : tous publics)', lemma: público }
+    - { text: rodó, gloss: il a tourné ; elle a tourné (un film), lemma: rodar }
+
+    # Lesson cuyo
+    - { text: novelas, gloss: romans, lemma: novela }
+    - { text: cuyo, gloss: dont le (devant un nom masculin) }
+    - { text: cuya, gloss: dont la (devant un nom féminin), lemma: cuyo }
+    - { text: cuyos, gloss: dont les (devant un nom masculin pluriel), lemma: cuyo }
+    - { text: cuyas, gloss: dont les (devant un nom féminin pluriel), lemma: cuyo }
+    - { text: ganó, gloss: il a gagné ; elle a remporté, lemma: ganar }
+    - { text: escritor, gloss: écrivain }
+    - { text: desconocido, gloss: inconnu }
+    - { text: cuadros, gloss: tableaux, lemma: cuadro }
+    - { text: autora, gloss: autrice ; auteure, lemma: autor }
+    - { text: autor, gloss: auteur }
+    - { text: traducido, gloss: traduit, lemma: traducir }
+    - { text: cantante, gloss: chanteur ; chanteuse }
+    - { text: canciones, gloss: chansons, lemma: canción }
+    - { text: conoce, gloss: 'il connaît (todo el mundo conoce : tout le monde connaît)', lemma: conocer }
+    - { text: murió, gloss: il est mort ; elle est morte, lemma: morir }
+    - { text: premios, gloss: prix ; récompenses, lemma: premio }
+
+    # Lesson which
+    - { text: cual, gloss: 'lequel ; laquelle (el cual, lo cual)' }
+    - { text: lo cual, gloss: ce qui ; ce que (pour une idée entière) }
+    - { text: cuales, gloss: lesquels ; lesquelles (los cuales), lemma: cual }
+    - { text: los cuales, gloss: lesquels ; dont (au pluriel) }
+    - { text: la razón por la cual, gloss: la raison pour laquelle }
+    - { text: personaje, gloss: personnage }
+    - { text: raro, gloss: bizarre ; étrange ; rare }
+    - { text: llovió, gloss: il a plu, lemma: llover }
+    - { text: crecí, gloss: j’ai grandi, lemma: crecer }
+    - { text: sencilla, gloss: simple, lemma: sencillo }
+    - { text: motivo, gloss: raison ; motif }
+    - { text: larga, gloss: longue, lemma: largo }
+    - { text: obliga, gloss: il oblige ; ça force, lemma: obligar }
+
+    # Lesson books
+    - { text: personajes, gloss: personnages, lemma: personaje }
+    - { text: enganchó, gloss: il a accroché ; il m’a happé, lemma: enganchar }
+    - { text: protagonista, gloss: personnage principal ; héros }
+    - { text: capítulo, gloss: chapitre }
+    - { text: de un tirón, gloss: d’une traite ; d’un seul coup }
+    - { text: tirón, gloss: 'coup sec (de un tirón : d’une traite)' }
+    - { text: aparece, gloss: il apparaît, lemma: aparecer }
+    - { text: nace, gloss: il naît, lemma: nacer }
+    - { text: describe, gloss: elle décrit ; il décrit, lemma: describir }
+    - { text: principal, gloss: principal }
+    - { text: escribía, gloss: il écrivait, lemma: escribir }
+    - { text: dejaré, gloss: je prêterai ; je laisserai, lemma: dejar }
+    - { text: presto, gloss: je prête, lemma: prestar }
+    - { text: prestaré, gloss: je prêterai, lemma: prestar }
+    - { text: acabe, gloss: 'que je finisse (cuando lo acabe : quand je l’aurai fini)', lemma: acabar }
+    - { text: sentido, gloss: sens }
+    - { text: sentido del humor, gloss: sens de l’humour }
+
+    # Lesson art
+    - { text: basado, gloss: tiré ; basé }
+    - { text: basa, gloss: il fonde ; il base, lemma: basar }
+    - { text: basar, gloss: fonder ; baser }
+    - { text: subtítulo, gloss: sous-titre }
+    - { text: serie, gloss: série }
+    - { text: cuentan, gloss: ils racontent ; ils comptent, lemma: contar }
+    - { text: interpretar, gloss: jouer (un rôle) ; interpréter }
+    - { text: durar, gloss: durer }
+    - { text: rodar, gloss: tourner (un film) ; rouler }
+    - { text: canción, gloss: chanson }
+    - { text: crecer, gloss: grandir ; pousser }
+    - { text: obligó, gloss: il a obligé, lemma: obligar }
+    - { text: obligar, gloss: obliger ; forcer }
+    - { text: enganchar, gloss: accrocher ; captiver }
+    - { text: describir, gloss: décrire }
+    - { text: exposición, gloss: exposition }
+    - { text: escultura, gloss: sculpture }
+    - { text: obra maestra, gloss: chef-d’œuvre }
+    - { text: maestra, gloss: 'maîtresse ; institutrice (obra maestra : chef-d’œuvre)', lemma: maestro }
+    - { text: imaginas, gloss: 'tu imagines (no te imaginas : tu n’imagines pas)', lemma: imaginar }
+    - { text: imagino, gloss: j’imagine, lemma: imaginar }
+    - { text: reúne, gloss: il réunit ; il rassemble, lemma: reunir }
+    - { text: reunir, gloss: réunir ; rassembler }
+    - { text: pintora, gloss: peintre (une femme), lemma: pintor }
+    - { text: pinta, gloss: elle peint ; il peint, lemma: pintar }
+    - { text: hay que ver, gloss: il faut voir ; c’est fou (hay que ver lo bien que pinta) }
+    - { text: retrato, gloss: portrait }
+    - { text: inaugura, gloss: 'il inaugure (se inaugura : ouvre ses portes)', lemma: inaugurar }
+    - { text: arte, gloss: art }
+    - { text: moderno, gloss: moderne }
+    - { text: moderna, gloss: moderne, lemma: moderno }
+    - { text: dentro, gloss: dedans ; à l’intérieur }
+    - { text: películas, gloss: films, lemma: película }
+    - { text: real, gloss: vrai ; réel ; royal }
+    - { text: admiro, gloss: j’admire, lemma: admirar }
+    - { text: admirar, gloss: admirer }
+    - { text: gustará, gloss: il plaira, lemma: gustar }
+    - { text: olvidan, gloss: ils sont oubliés (se olvidan) ; ils oublient, lemma: olvidar }
+    - { text: encienden, gloss: on les allume (se encienden), lemma: encender }
+    - { text: acompañan, gloss: ils accompagnent, lemma: acompañar }
+    - { text: sevillana, gloss: sévillane, lemma: sevillano }
+    - { text: sevillano, gloss: sévillan }
+    - { text: pertenece, gloss: il appartient, lemma: pertenecer }
+    - { text: pertenecer, gloss: appartenir }
+    - { text: recuerda, gloss: il se souvient ; il rappelle, lemma: recordar }
+    - { text: poca, gloss: 'peu de (au féminin : poca gente)', lemma: poco }
+    - { text: demuestra, gloss: il montre ; il prouve, lemma: demostrar }
+    - { text: demostrar, gloss: montrer ; démontrer }
+    - { text: trama, gloss: intrigue }
+    - { text: venderla, gloss: la vendre, lemma: vender }
+    - { text: comidas, gloss: repas, lemma: comida }
+    - { text: siestas, gloss: siestes, lemma: siesta }
+    - { text: siesta, gloss: sieste }
+    - { text: discusiones, gloss: disputes, lemma: discusión }
+    - { text: discusión, gloss: dispute ; discussion }
+    - { text: salen, gloss: ils sortent (salen a la luz), lemma: salir }
+    - { text: salir a la luz, gloss: éclater au grand jour ; voir le jour }
+    - { text: secretos, gloss: secrets, lemma: secreto }
+    - { text: secreto, gloss: secret }
+    - { text: malos, gloss: mauvais ; méchants, lemma: malo }
+    - { text: daño, gloss: 'mal ; dégâts (hacer daño : faire mal)' }
+    - { text: hacer daño, gloss: faire mal ; blesser }
+    - { text: veterana, gloss: vétérane ; chevronnée, lemma: veterano }
+    - { text: veterano, gloss: vétéran ; chevronné }
+    - { text: sencillamente, gloss: tout simplement }
+    - { text: extraordinaria, gloss: extraordinaire, lemma: extraordinario }
+    - { text: extraordinario, gloss: extraordinaire }
+    - { text: escena, gloss: scène }
+    - { text: palabra, gloss: mot ; parole }
+    - { text: mirada, gloss: regard }
+    - { text: fotografía, gloss: photographie ; photo }
+    - { text: merece, gloss: il mérite, lemma: merecer }
+    - { text: comentario, gloss: commentaire }
+    - { text: aparte, gloss: à part }
+    - { text: natural, gloss: naturel }
+    - { text: andaluz, gloss: andalou }
+    - { text: grillos, gloss: grillons, lemma: grillo }
+    - { text: grillo, gloss: grillon }
+    - { text: innecesaria, gloss: inutile ; superflue, lemma: innecesario }
+    - { text: innecesario, gloss: inutile ; superflu }
+    - { text: momentos, gloss: moments, lemma: momento }
+    - { text: silencio, gloss: silence }
+    - { text: ponerle, gloss: 'lui mettre (ponerle un pero : lui trouver un défaut)', lemma: poner }
+    - { text: poner un pero, gloss: trouver à redire }
+    - { text: espectadores, gloss: spectateurs, lemma: espectador }
+    - { text: espectador, gloss: spectateur }
+    - { text: parecerá, gloss: il semblera, lemma: parecer }
+    - { text: terminarla, gloss: la finir, lemma: terminar }
+    - { text: paso, gloss: 'passage ; pas (el paso del tiempo : le temps qui passe)' }
+    - { text: memoria, gloss: mémoire }
+    - { text: busque, gloss: 'qui cherche (quien busque : celui qui cherche)', lemma: buscar }
+    - { text: acción, gloss: action }
+    - { text: aburrirá, gloss: il s’ennuiera (se aburrirá), lemma: aburrirse }
+    - { text: encontrará, gloss: il trouvera, lemma: encontrar }
+    - { text: bonitas, gloss: belles, lemma: bonito }
+    - { text: sinceras, gloss: sincères, lemma: sincero }
+    - { text: pierdas, gloss: 'que tu rates (no te la pierdas : ne le rate pas)', lemma: perder }
+    - { text: maestro, gloss: maître ; instituteur }
+    - { text: imaginar, gloss: imaginer }
+    - { text: merecer, gloss: mériter }
+    - { text: reconocerá, gloss: il reconnaîtra, lemma: reconocer }
+    - { text: libertades, gloss: 'libertés (tomarse libertades : prendre des libertés)', lemma: libertad }
+    - { text: libertad, gloss: liberté }
+
+lessons:
+    - id: films
+      title: Au cinéma
+      tip: >-
+          Voir un film en versión original, c’est le voir en VO, en général avec des subtítulos. El estreno
+          est la sortie d’un film, el guion son scénario, et une réalisatrice se dit la directora. Me pareció,
+          « je l’ai trouvé », est la façon habituelle de donner son avis : la película me pareció lenta. Et si
+          quelqu’un va vous gâcher la surprise : ¡No me cuentes el final!
+      words:
+          [
+              basada,
+              novela,
+              estreno,
+              guion,
+              subtítulos,
+              titulares,
+              versión,
+              versión original,
+              original,
+              taquilla,
+              series,
+              cuentes,
+              interpreta,
+              interpreto,
+              dura,
+              lenta,
+              actores,
+              públicos,
+              rodó,
+          ]
+      exercises:
+          - id: films-01
+            type: choose
+            prompt: La película está basada en una novela.
+            choices:
+                - Le film est tiré d’un roman.
+                - Le film est meilleur que le roman.
+                - Le roman est tiré d’un film.
+            answer: Le film est tiré d’un roman.
+
+          - id: films-02
+            type: match
+            pairs:
+                - [estreno, sortie (d’un film)]
+                - [guion, scénario]
+                - [subtítulos, sous-titres]
+                - [versión original, version originale]
+                - [taquilla, box-office]
+
+          - id: films-03
+            type: gap
+            text: Prefiero ver las series en versión original con ___.
+            translation: Je préfère regarder les séries en VO avec des sous-titres.
+            choices: [subtítulos, títulos, titulares]
+            answers: [subtítulos]
+
+          - id: films-04
+            type: translate
+            from: es
+            prompt: '¡No me cuentes el final!'
+            answers:
+                - 'Ne me [raconte|dis] pas [la fin|comment ça finit|comment ça se termine] !'
+
+          - id: films-05
+            type: build
+            from: fr
+            prompt: L’actrice joue une infirmière.
+            answer: La actriz interpreta a una enfermera.
+            distractors: [interpreto, actor]
+
+          - id: films-06
+            type: listen
+            mode: type
+            text: El estreno de la película es el viernes que viene.
+            translation: Le film sort vendredi prochain.
+
+          - id: films-07
+            type: translate
+            from: fr
+            prompt: 'Qu’est-ce que tu as pensé du film ?'
+            answers:
+                - '¿Qué te [pareció|ha parecido] la película?'
+                - '¿Qué le [pareció|ha parecido] la película?'
+                - '¿Qué opinas de la película?'
+
+          - id: films-08
+            type: choose
+            from: fr
+            prompt: Le film dure presque trois heures.
+            choices:
+                - La película dura casi tres horas.
+                - La película tarda casi tres horas.
+                - La película es casi tres horas.
+            answer: La película dura casi tres horas.
+
+          - id: films-09
+            type: translate
+            from: es
+            prompt: 'La película me pareció lenta, pero los actores están muy bien.'
+            answers:
+                - '[J’ai trouvé le film lent|Le film m’a paru lent|Le film m’a semblé lent|Je trouve le film lent], mais les acteurs [sont très bons|sont très bien|sont excellents|étaient très bons|étaient très bien|jouent très bien].'
+
+          - id: films-10
+            type: gap
+            text: Es una película para todos los ___.
+            translation: C’est un film tous publics.
+            answers: [públicos]
+
+          - id: films-11
+            type: translate
+            from: fr
+            prompt: Le scénario est très bon.
+            answers: [El guion es muy bueno., El guion está muy bien.]
+
+          - id: films-12
+            type: translate
+            from: es
+            prompt: La directora rodó la película en un pueblo de verdad.
+            answers:
+                - 'La [réalisatrice|directrice] a [tourné|filmé] le film dans un [vrai village|véritable village|village réel].'
+
+          - id: films-13
+            type: speak
+            text: Lo que más me gustó de la película fue la música.
+            translation: 'Ce qui m’a le plus plu dans le film, c’est la musique.'
+
+    - id: cuyo
+      title: L’écrivaine dont le roman…
+      tip: >-
+          Cuyo traduit « dont » quand il exprime la possession, mais il se place juste devant le nom, sans
+          article, et s’accorde avec ce qui est possédé, pas avec le possesseur. « L’écrivaine dont j’ai lu le
+          livre » se dit la escritora cuyo libro leí ; « le peintre dont nous avons vu les œuvres », el pintor
+          cuyas obras vimos. Il appartient à la langue soignée ; à l’oral, on tourne souvent la phrase
+          autrement. Ne dites jamais que su : el actor cuyo nombre no recuerdo, et non el actor que su nombre.
+      words:
+          [
+              novelas,
+              cuyo,
+              cuya,
+              cuyos,
+              cuyas,
+              ganó,
+              escritor,
+              desconocido,
+              cuadros,
+              autora,
+              autor,
+              traducido,
+              cantante,
+              canciones,
+              conoce,
+              murió,
+              premios,
+          ]
+      exercises:
+          - id: cuyo-01
+            type: choose
+            prompt: Es una escritora cuya novela ganó un premio.
+            choices:
+                - C’est une écrivaine dont le roman a gagné un prix.
+                - C’est une écrivaine qui a gagné un roman.
+                - C’est une écrivaine dont le prix a gagné un roman.
+            answer: C’est une écrivaine dont le roman a gagné un prix.
+
+          - id: cuyo-02
+            type: match
+            pairs:
+                - [cuyo, dont le (+ nom masculin)]
+                - [cuya, dont la (+ nom féminin)]
+                - [escritor, écrivain]
+                - [obra, œuvre]
+                - [desconocido, inconnu]
+
+          - id: cuyo-03
+            type: gap
+            text: 'El director, ___ película vi ayer, es mexicano.'
+            translation: 'Le réalisateur, dont j’ai vu le film hier, est mexicain.'
+            choices: [cuya, cuyo, que]
+            answers: [cuya]
+
+          - id: cuyo-04
+            type: translate
+            from: es
+            prompt: Conocí a un pintor cuyos cuadros están en museos de todo el mundo.
+            answers:
+                - 'J’ai [rencontré un|connu un|fait la connaissance d’un] peintre dont les [tableaux|toiles] sont dans des musées [du monde entier|partout dans le monde|dans le monde entier].'
+
+          - id: cuyo-05
+            type: build
+            from: fr
+            prompt: l’acteur dont je ne me rappelle pas le nom
+            answer: el actor cuyo nombre no recuerdo
+            distractors: [cuya, su]
+
+          - id: cuyo-06
+            type: listen
+            mode: type
+            text: Es una autora cuyas novelas se han traducido a veinte idiomas.
+            translation: C’est une autrice dont les romans ont été traduits en vingt langues.
+
+          - id: cuyo-07
+            type: translate
+            from: fr
+            prompt: C’est un village dont les rues sont très étroites.
+            answers: [Es un pueblo cuyas calles son muy estrechas.]
+
+          - id: cuyo-08
+            type: choose
+            from: fr
+            prompt: L’écrivaine dont je lis le livre vit à Lima.
+            choices:
+                - La escritora cuyo libro estoy leyendo vive en Lima.
+                - La escritora cuya libro estoy leyendo vive en Lima.
+                - La escritora que su libro estoy leyendo vive en Lima.
+            answer: La escritora cuyo libro estoy leyendo vive en Lima.
+
+          - id: cuyo-09
+            type: translate
+            from: es
+            prompt: Es una actriz de teatro cuyo trabajo en el cine es casi desconocido.
+            answers:
+                - 'C’est une actrice de théâtre dont le travail [au cinéma|pour le cinéma] est [presque|quasiment] [inconnu|méconnu].'
+
+          - id: cuyo-10
+            type: gap
+            text: Es un cantante ___ canciones conoce todo el mundo.
+            translation: C’est un chanteur dont tout le monde connaît les chansons.
+            answers: [cuyas]
+
+          - id: cuyo-11
+            type: translate
+            from: fr
+            prompt: C’est la fille dont le père est médecin.
+            answers: [Esa es la chica cuyo padre es médico.]
+
+          - id: cuyo-12
+            type: translate
+            from: es
+            prompt: 'La novela, cuyo autor murió joven, se publicó hace cuarenta años.'
+            answers:
+                - 'Le roman, dont l’auteur est mort jeune, [a été publié|est paru] il y a quarante ans.'
+
+          - id: cuyo-13
+            type: speak
+            text: Es una directora cuya primera película ganó varios premios.
+            translation: C’est une réalisatrice dont le premier film a remporté plusieurs prix.
+
+    - id: which
+      title: Ce qui a surpris tout le monde
+      tip: >-
+          Lo cual, comme lo que, reprend toute une idée qui précède, comme « ce qui » ou « ce que » : llegó
+          tarde, lo cual me molestó, « il est arrivé en retard, ce qui m’a agacé ». El cual, la cual, los
+          cuales et las cuales correspondent à « lequel », « laquelle », « lesquels », surtout après une
+          préposition : la razón por la cual no fui, « la raison pour laquelle je n’y suis pas allé ». Ils
+          s’accordent avec ce qu’ils remplacent, et dos de los cuales se dit « dont deux ».
+      words:
+          [
+              cual,
+              lo cual,
+              cuales,
+              los cuales,
+              la razón por la cual,
+              personaje,
+              raro,
+              llovió,
+              crecí,
+              sencilla,
+              motivo,
+              larga,
+              obliga,
+          ]
+      exercises:
+          - id: which-01
+            type: choose
+            prompt: 'Llegó tarde, lo cual me molestó mucho.'
+            choices:
+                - 'Il est arrivé en retard, ce qui m’a beaucoup agacé.'
+                - 'Il est arrivé en retard, qui m’a beaucoup agacé.'
+                - 'Je suis arrivé en retard, ce qui l’a beaucoup agacé.'
+            answer: 'Il est arrivé en retard, ce qui m’a beaucoup agacé.'
+
+          - id: which-02
+            type: match
+            pairs:
+                - [lo cual, ce qui (une idée entière)]
+                - [los cuales, dont ; lesquels (au pluriel)]
+                - [la razón por la cual, la raison pour laquelle]
+                - [personaje, personnage]
+                - [raro, bizarre]
+
+          - id: which-03
+            type: gap
+            text: Esa es la razón por la ___ no fui.
+            translation: C’est la raison pour laquelle je n’y suis pas allé.
+            choices: [cual, cuya, quien]
+            answers: [cual]
+
+          - id: which-04
+            type: translate
+            from: es
+            prompt: 'No llamó, lo cual es raro en ella.'
+            answers:
+                - 'Elle n’a pas appelé, ce qui est [bizarre|étrange|rare|inhabituel] [de sa part|venant d’elle|chez elle].'
+                - 'Elle n’a pas appelé, ce qui ne lui ressemble pas.'
+
+          - id: which-05
+            type: build
+            from: fr
+            prompt: 'Le film n’explique pas tout, ce qui fait réfléchir.'
+            answer: 'La película no lo explica todo, lo cual te hace pensar.'
+            distractors: [cuyo, cuales]
+
+          - id: which-06
+            type: listen
+            mode: type
+            text: 'Los actores, la mayoría de los cuales son muy jóvenes, están muy bien.'
+            translation: 'Les acteurs, dont la plupart sont très jeunes, sont très bons.'
+
+          - id: which-07
+            type: translate
+            from: fr
+            prompt: 'Il a plu toute la semaine, ce qui était dommage.'
+            answers:
+                - 'Llovió toda la semana, lo [cual|que] fue una pena.'
+                - 'Ha llovido toda la semana, lo [cual|que] ha sido una pena.'
+
+          - id: which-08
+            type: choose
+            from: fr
+            prompt: la maison dans laquelle j’ai grandi
+            choices: [la casa en la cual crecí, la casa la cual crecí, la casa cuya crecí]
+            answer: la casa en la cual crecí
+
+          - id: which-09
+            type: translate
+            from: es
+            prompt: 'Tengo tres hermanos, dos de los cuales viven en el extranjero.'
+            answers:
+                - 'J’ai trois [frères|frères et sœurs], dont deux [vivent|habitent] à l’étranger.'
+                - 'J’ai trois [frères|frères et sœurs] ; deux d’entre eux [vivent|habitent] à l’étranger.'
+
+          - id: which-10
+            type: gap
+            text: 'Aprobé todos los exámenes, lo ___ me sorprendió.'
+            translation: 'J’ai réussi tous mes examens, ce qui m’a surpris.'
+            answers: [cual, que]
+
+          - id: which-11
+            type: translate
+            from: fr
+            prompt: La raison pour laquelle j’appelle est très simple.
+            answers:
+                - 'La razón por la [cual|que] [te |le |os |les |]llamo es muy [sencilla|simple].'
+                - 'El motivo por el [cual|que] [te |le |os |les |]llamo es muy [sencillo|simple].'
+
+          - id: which-12
+            type: translate
+            from: es
+            prompt: 'Es una película muy larga, lo cual no es un problema si te gusta la historia.'
+            answers:
+                - 'C’est un film très long, ce qui [n’est pas un problème|ne pose pas de problème] si [tu aimes|on aime|vous aimez] l’histoire.'
+
+          - id: which-13
+            type: speak
+            text: 'La película no lo explica todo, lo cual obliga a pensar.'
+            translation: 'Le film n’explique pas tout, ce qui oblige à réfléchir.'
+
+    - id: books
+      title: Une bonne lecture
+      tip: >-
+          Donde relie un lieu à une description, comme « où » : el pueblo donde nació. Mais pour un moment ou
+          une manière, l’espagnol dit en que, là où le français dit « où » ou « dont » : el año en que se
+          publicó, « l’année où il a été publié » ; la forma en que escribe, « la façon dont elle écrit ». Ne
+          dites donc pas el día donde : on dit el día en que. Leerse un libro de un tirón, c’est le lire d’une
+          traite, et un livre qui engancha est un livre qu’on ne lâche plus.
+      words:
+          [
+              personajes,
+              enganchó,
+              protagonista,
+              capítulo,
+              de un tirón,
+              tirón,
+              aparece,
+              nace,
+              describe,
+              principal,
+              escribía,
+              dejaré,
+              presto,
+              prestaré,
+              acabe,
+              sentido,
+              sentido del humor,
+          ]
+      exercises:
+          - id: books-01
+            type: choose
+            prompt: El libro me enganchó desde la primera página.
+            choices:
+                - Le livre m’a accroché dès la première page.
+                - J’ai accroché le livre à la première page.
+                - Le livre m’a ennuyé dès la première page.
+            answer: Le livre m’a accroché dès la première page.
+
+          - id: books-02
+            type: match
+            pairs:
+                - [novela, roman]
+                - [protagonista, personnage principal]
+                - [capítulo, chapitre]
+                - [de un tirón, d’une traite]
+                - [autor, auteur]
+
+          - id: books-03
+            type: gap
+            text: 'El año en ___ se publicó la novela, su autor tenía veinte años.'
+            translation: 'L’année où le roman a été publié, son auteur avait vingt ans.'
+            choices: [que, cuyo, donde]
+            answers: [que]
+
+          - id: books-04
+            type: translate
+            from: es
+            prompt: Me leí la novela de un tirón.
+            answers:
+                - 'J’ai [lu|dévoré] [le roman|le livre] [d’une traite|d’un seul coup|d’un trait].'
+
+          - id: books-05
+            type: build
+            from: fr
+            prompt: Le village où elle est née apparaît dans le roman.
+            answer: El pueblo donde nació aparece en la novela.
+            distractors: [nace, cuyo]
+
+          - id: books-06
+            type: listen
+            mode: type
+            text: Me encanta la forma en que describe a los personajes.
+            translation: J’adore la façon dont elle décrit les personnages.
+
+          - id: books-07
+            type: translate
+            from: fr
+            prompt: 'Qui est le personnage principal ?'
+            answers:
+                - '¿Quién es [el|la] protagonista?'
+                - '¿Quién es el personaje principal?'
+
+          - id: books-08
+            type: choose
+            from: fr
+            prompt: Je me souviens du jour où je l’ai rencontrée.
+            choices:
+                - Recuerdo el día en que la conocí.
+                - Recuerdo el día cuyo la conocí.
+                - Recuerdo el día en cual la conocí.
+            answer: Recuerdo el día en que la conocí.
+
+          - id: books-09
+            type: translate
+            from: es
+            prompt: El último capítulo es el mejor de todo el libro.
+            answers: [Le dernier chapitre est le meilleur de tout le livre.]
+
+          - id: books-10
+            type: gap
+            text: Ese es el café ___ escribía sus novelas.
+            translation: C’est le café où il écrivait ses romans.
+            answers: [donde]
+
+          - id: books-11
+            type: translate
+            from: fr
+            prompt: Je te prêterai le livre quand je l’aurai fini.
+            answers:
+                - '[Te dejo|Te dejaré|Te presto|Te prestaré] el libro cuando lo [termine|acabe].'
+
+          - id: books-12
+            type: translate
+            from: es
+            prompt: Lo que más me gusta de esta autora es su sentido del humor.
+            answers:
+                - '[Ce que j’aime le plus|Ce qui me plaît le plus|Ce que je préfère] chez cette [autrice|auteure|auteur|écrivaine], c’est son sens de l’humour.'
+
+          - id: books-13
+            type: speak
+            text: La novela me enganchó y me la leí de un tirón.
+            translation: Le roman m’a accroché et je l’ai lu d’une traite.
+
+    - id: art
+      title: Au musée
+      tip: >-
+          Lo suivi d’un adjectif et de que veut dire « à quel point » ou « comme » : no sabes lo bonito que
+          es, « tu ne sais pas à quel point c’est beau ». L’adjectif s’accorde avec ce qu’il décrit, même
+          après lo : lo bonita que es la ciudad, lo caros que son los cuadros. Un tableau se dit un cuadro,
+          une œuvre d’art una obra, et un chef-d’œuvre una obra maestra.
+      words:
+          [
+              basado,
+              basa,
+              basar,
+              subtítulo,
+              serie,
+              cuentan,
+              interpretar,
+              durar,
+              rodar,
+              canción,
+              crecer,
+              obligó,
+              obligar,
+              enganchar,
+              describir,
+              exposición,
+              escultura,
+              obra maestra,
+              maestra,
+              imaginas,
+              imagino,
+              reúne,
+              reunir,
+              pintora,
+              pinta,
+              hay que ver,
+              retrato,
+              inaugura,
+              arte,
+              moderno,
+              moderna,
+              dentro,
+              películas,
+              real,
+              admiro,
+              admirar,
+              gustará,
+              olvidan,
+              encienden,
+              acompañan,
+              sevillana,
+              sevillano,
+              pertenece,
+              pertenecer,
+              recuerda,
+              poca,
+              demuestra,
+              demostrar,
+              trama,
+              venderla,
+              comidas,
+              siestas,
+              siesta,
+              discusiones,
+              discusión,
+              salen,
+              salir a la luz,
+              secretos,
+              secreto,
+              malos,
+              daño,
+              hacer daño,
+              veterana,
+              veterano,
+              sencillamente,
+              extraordinaria,
+              extraordinario,
+              escena,
+              palabra,
+              mirada,
+              fotografía,
+              merece,
+              comentario,
+              aparte,
+              natural,
+              andaluz,
+              grillos,
+              grillo,
+              innecesaria,
+              innecesario,
+              momentos,
+              silencio,
+              ponerle,
+              poner un pero,
+              espectadores,
+              espectador,
+              parecerá,
+              terminarla,
+              paso,
+              memoria,
+              busque,
+              acción,
+              aburrirá,
+              encontrará,
+              bonitas,
+              sinceras,
+              pierdas,
+              maestro,
+              imaginar,
+              merecer,
+              reconocerá,
+              libertades,
+              libertad,
+          ]
+      exercises:
+          - id: art-01
+            type: choose
+            prompt: No sabes lo bonito que es este cuadro.
+            choices:
+                - Tu ne sais pas à quel point ce tableau est beau.
+                - Tu ne connais pas ce beau tableau.
+                - Tu sais que ce tableau est beau.
+            answer: Tu ne sais pas à quel point ce tableau est beau.
+
+          - id: art-02
+            type: match
+            pairs:
+                - [cuadro, tableau]
+                - [pintor, peintre]
+                - [exposición, exposition]
+                - [escultura, sculpture]
+                - [obra maestra, chef-d’œuvre]
+
+          - id: art-03
+            type: gap
+            text: Me sorprendió lo ___ que era la exposición.
+            translation: J’ai été surpris de voir à quel point l’exposition était grande.
+            choices: [grande, grandes, mayor]
+            answers: [grande]
+
+          - id: art-04
+            type: translate
+            from: es
+            prompt: Ese cuadro me dejó frío.
+            answers:
+                - 'Ce tableau [m’a laissé froid|m’a laissée froide|ne m’a rien fait|ne m’a pas touché|ne m’a pas touchée|ne m’a fait ni chaud ni froid].'
+
+          - id: art-05
+            type: build
+            from: fr
+            prompt: Tu n’imagines pas à quel point le musée est grand.
+            answer: No te imaginas lo grande que es el museo.
+            distractors: [imagino, cual]
+
+          - id: art-06
+            type: listen
+            mode: type
+            text: La exposición reúne más de cien obras de la pintora.
+            translation: L’exposition réunit plus de cent œuvres de la peintre.
+
+          - id: art-07
+            type: translate
+            from: fr
+            prompt: C’est un chef-d’œuvre.
+            answers: [Es una obra maestra.]
+
+          - id: art-08
+            type: choose
+            from: fr
+            prompt: Je ne savais pas à quel point c’était difficile.
+            choices:
+                - No sabía lo difícil que era.
+                - No sabía lo difícil cual era.
+                - No sabía la difícil que era.
+            answer: No sabía lo difícil que era.
+
+          - id: art-09
+            type: translate
+            from: es
+            prompt: '¡Hay que ver lo bien que pinta!'
+            answers:
+                - 'Qu’est-ce qu’[il|elle] peint bien !'
+                - '[Il|Elle] peint vraiment bien !'
+                - '[Il faut voir comme|Comme] [il|elle] peint bien !'
+
+          - id: art-10
+            type: gap
+            text: 'Es un retrato de la reina, pintado hace tres ___.'
+            translation: 'C’est un portrait de la reine, peint il y a trois siècles.'
+            answers: [siglos]
+
+          - id: art-11
+            type: translate
+            from: fr
+            prompt: L’exposition ouvre la semaine prochaine.
+            answers:
+                - 'La exposición [se inaugura|abre] la semana que viene.'
+                - 'La exposición [se inaugura|abre] la próxima semana.'
+
+          - id: art-12
+            type: translate
+            from: es
+            prompt: A mí el arte moderno no me dice nada.
+            answers:
+                - '[Moi, l’art moderne|L’art moderne|L’art moderne, ça] ne me [dit rien|parle pas].'
+
+          - id: art-13
+            type: speak
+            text: No te imaginas lo bonito que es el museo por dentro.
+            translation: Tu n’imagines pas à quel point le musée est beau à l’intérieur.
+
+reading:
+    title: 'El último verano: una película que se queda contigo'
+    text: |
+        Hay películas que se olvidan en cuanto se encienden las luces del cine y otras que te acompañan durante días. El último verano, la segunda película de una joven directora sevillana cuya primera obra ganó varios premios hace tres años, pertenece sin duda al segundo grupo.
+        La historia está basada en una novela de los años ochenta que hoy recuerda poca gente, lo cual es una pena, porque la película demuestra lo moderna que era. Quien haya leído el libro reconocerá a sus personajes, aunque la directora se ha tomado algunas libertades. La trama es sencilla: una familia se reúne por última vez en la casa del pueblo donde los abuelos han pasado toda su vida, antes de venderla. Durante una semana de agosto, entre comidas largas, siestas y discusiones, salen a la luz secretos que nadie se había atrevido a contar.
+        Lo mejor de la película son los personajes. No hay buenos ni malos: hay personas que se quieren y se hacen daño al mismo tiempo, como en cualquier familia. La actriz que interpreta a la abuela, una veterana del teatro cuyo trabajo en el cine era hasta ahora casi desconocido, está sencillamente extraordinaria. Hay una escena, en la cocina, en la que no dice ni una palabra y, sin embargo, lo cuenta todo con la mirada. Los actores jóvenes, la mayoría de los cuales trabajan por primera vez delante de una cámara, también están muy bien.
+        La fotografía merece un comentario aparte. La directora rodó en un pueblo de verdad, con la luz natural del verano andaluz, y se nota: casi se puede sentir el calor de la tarde y oír los grillos por la noche. La música, en cambio, me pareció innecesaria en algunos momentos, en los que el silencio habría dicho más.
+        Si hay que ponerle un pero, es el final, que a algunos espectadores les parecerá demasiado abierto. A mí no me molestó: la película no lo explica todo, lo cual obliga a pensar y, en cierto modo, a terminarla uno mismo. Eso sí, conviene ir con tiempo, porque dura casi dos horas y media, y no es una película para ver con prisa ni mirando el móvil.
+        En resumen, es una película sobre el paso del tiempo, sobre la memoria y sobre la forma en que las familias se cuentan su propia historia. No es para todos los públicos: quien busque acción se aburrirá. Pero quien tenga paciencia encontrará una de las obras más bonitas y sinceras del año. No te la pierdas.
+
+test:
+    - id: culture-test-01
+      type: choose
+      prompt: Es un escritor cuyos libros leo desde pequeño.
+      choices:
+          - C’est un écrivain dont je lis les livres depuis que je suis petit.
+          - C’est un écrivain qui lit mes livres depuis qu’il est petit.
+          - C’est un écrivain dont je lis les petits livres.
+      answer: C’est un écrivain dont je lis les livres depuis que je suis petit.
+
+    - id: culture-test-02
+      type: gap
+      text: 'Suspendí, lo ___ me obligó a estudiar en verano.'
+      translation: 'J’ai échoué, ce qui m’a obligé à étudier pendant l’été.'
+      choices: [cual, cuyo, quien]
+      answers: [cual]
+
+    - id: culture-test-03
+      type: translate
+      from: fr
+      prompt: 'Qu’est-ce que tu as pensé du livre ?'
+      answers:
+          - '¿Qué te [pareció|ha parecido] el libro?'
+          - '¿Qué le [pareció|ha parecido] el libro?'
+          - '¿Qué opinas del libro?'
+
+    - id: culture-test-04
+      type: translate
+      from: es
+      prompt: No te imaginas lo largo que es el libro.
+      answers:
+          - '[Tu n’imagines pas|Tu ne peux pas imaginer] [à quel point|comme] le livre est long.'
+
+    - id: culture-test-05
+      type: build
+      from: fr
+      prompt: le peintre dont nous avons vu les tableaux
+      answer: el pintor cuyos cuadros vimos
+      distractors: [cuyas, su]
+
+    - id: culture-test-06
+      type: listen
+      mode: type
+      text: Prefiero ver las películas en versión original.
+      translation: Je préfère regarder les films en VO.
+
+    - id: culture-test-07
+      type: choose
+      from: fr
+      prompt: Le film est tiré d’une histoire vraie.
+      choices:
+          - La película está basada en una historia real.
+          - La película es basada en una historia real.
+          - La película basa una historia real.
+      answer: La película está basada en una historia real.
+
+    - id: culture-test-08
+      type: gap
+      text: Es la ciudad ___ nació mi abuela.
+      translation: C’est la ville où ma grand-mère est née.
+      answers: [donde]
+
+    - id: culture-test-09
+      type: translate
+      from: fr
+      prompt: C’est une actrice dont j’admire le travail.
+      answers: [Es una actriz cuyo trabajo admiro.]
+
+    - id: culture-test-10
+      type: translate
+      from: es
+      prompt: 'El final es demasiado abierto, lo cual no gustará a todos.'
+      answers:
+          - 'La fin est trop ouverte, ce qui [ne plaira pas|ne va pas plaire] à tout le monde.'
+
+    - id: culture-test-11
+      type: match
+      pairs:
+          - [cuadro, tableau]
+          - [guion, scénario]
+          - [capítulo, chapitre]
+          - [estreno, sortie (d’un film)]
+
+    - id: culture-test-12
+      type: speak
+      text: Lo que más me gustó fueron los personajes.
+      translation: 'Ce qui m’a le plus plu, ce sont les personnages.'
