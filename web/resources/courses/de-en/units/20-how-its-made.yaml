@@ -1,0 +1,776 @@
+id: how-its-made
+title: How it's made
+description: Say what is done, what was done and what must be done with the passive, read about a bakery and its history, and understand signs.
+cefr: B1
+
+words:
+    # Lesson is-made
+    - { text: verkaufen, gloss: to sell }
+    - { text: verkauft, gloss: '(er, sie, es) sells; sold', lemma: verkaufen }
+    - { text: öffnen, gloss: to open }
+    - { text: öffnet, gloss: '(er, sie, es) opens', lemma: öffnen }
+    - { text: geöffnet, gloss: opened; open (öffnen), lemma: öffnen }
+    - { text: reparieren, gloss: to repair; to fix }
+    - { text: repariert, gloss: '(er, sie, es) repairs; repaired', lemma: reparieren }
+    - { text: gebracht, gloss: brought; taken (bringen), lemma: bringen }
+    - { text: Briefe, gloss: letters, lemma: Brief }
+    - { text: backen, gloss: to bake }
+    - { text: gebacken, gloss: baked (backen), lemma: backen }
+    - { text: frisch, gloss: fresh; freshly }
+    - { text: Kunde, gloss: 'der Kunde: customer' }
+    - { text: Kunden, gloss: customers; customer (in the accusative and dative), lemma: Kunde }
+    - { text: Laden, gloss: 'der Laden: shop; store' }
+    - { text: diesem, gloss: this (der and das words in the dative), lemma: dieser }
+
+    # Lesson bakery
+    - { text: Bäckerei, gloss: "die Bäckerei: bakery; baker's" }
+    - { text: Bäcker, gloss: 'der Bäcker: baker' }
+    - { text: Teig, gloss: 'der Teig: dough' }
+    - { text: Mehl, gloss: 'das Mehl: flour' }
+    - { text: Salz, gloss: 'das Salz: salt' }
+    - { text: Hefe, gloss: 'die Hefe: yeast' }
+    - { text: mischen, gloss: to mix }
+    - { text: gemischt, gloss: mixed (mischen), lemma: mischen }
+    - { text: Ofen, gloss: 'der Ofen: oven' }
+    - { text: formen, gloss: to shape; to form }
+    - { text: geformt, gloss: shaped; formed (formen), lemma: formen }
+    - { text: ruhen, gloss: to rest }
+    - { text: schmecken, gloss: to taste (good) }
+    - { text: schmeckt, gloss: '(er, sie, es) tastes (es schmeckt mir: I like it)', lemma: schmecken }
+    - { text: Brote, gloss: loaves (of bread), lemma: Brot }
+    - { text: ein paar, gloss: a few; a couple of }
+    - { text: schneiden, gloss: to cut }
+    - { text: geschnitten, gloss: cut (schneiden), lemma: schneiden }
+
+    # Lesson was-built
+    - { text: wurde, gloss: '(ich, er, sie, es) was (in the passive); became', lemma: werden, strict_accents: true }
+    - { text: wurden, gloss: '(wir, sie, Sie) were (in the passive); became', lemma: werden, strict_accents: true }
+    - { text: bauen, gloss: to build }
+    - { text: gebaut, gloss: built (bauen), lemma: bauen }
+    - { text: gegründet, gloss: founded (gründen), lemma: gründen }
+    - { text: zerstören, gloss: to destroy }
+    - { text: zerstört, gloss: destroyed (zerstören), lemma: zerstören }
+    - { text: aufbauen, gloss: to build up; to set up }
+    - { text: aufgebaut, gloss: built up; rebuilt (wieder aufgebaut) (aufbauen), lemma: aufbauen }
+    - { text: renovieren, gloss: to renovate; to do up }
+    - { text: renoviert, gloss: renovated (renovieren), lemma: renovieren }
+    - { text: erfinden, gloss: to invent }
+    - { text: erfunden, gloss: invented (erfinden), lemma: erfinden }
+    - { text: eröffnen, gloss: to open (for the first time) }
+    - { text: eröffnet, gloss: opened (eröffnen), lemma: eröffnen }
+    - { text: Krieg, gloss: 'der Krieg: war' }
+    - { text: Jahrhundert, gloss: 'das Jahrhundert: century' }
+    - { text: Häuser, gloss: houses, lemma: Haus }
+    - { text: Telefon, gloss: 'das Telefon: telephone; phone' }
+    - { text: Stück, gloss: 'das Stück: piece; bit' }
+    - { text: Bilder, gloss: pictures, lemma: Bild }
+    - { text: führen, gloss: to lead; to run (a business) }
+    - { text: geführt, gloss: led; run (führen), lemma: führen }
+    - { text: seiner, gloss: 'his; its (in the dative, with die words)', lemma: sein }
+    - { text: vieles, gloss: many things; a lot }
+    - { text: Maschine, gloss: 'die Maschine: machine' }
+    - { text: Maschinen, gloss: machines, lemma: Maschine }
+
+    # Lesson must-be
+    - { text: bezahlen, gloss: to pay (for) }
+    - { text: bezahlt, gloss: paid (bezahlen), lemma: bezahlen }
+    - { text: geraucht, gloss: smoked (rauchen), lemma: rauchen }
+    - { text: parken, gloss: to park }
+    - { text: geparkt, gloss: parked (parken), lemma: parken }
+    - { text: ausfüllen, gloss: to fill in; to fill out (a form) }
+    - { text: ausgefüllt, gloss: filled in (ausfüllen), lemma: ausfüllen }
+    - { text: Formular, gloss: 'das Formular: form' }
+    - { text: unterschreiben, gloss: to sign }
+    - { text: unterschrieben, gloss: signed (unterschreiben), lemma: unterschreiben }
+    - { text: gewaschen, gloss: washed (waschen), lemma: waschen }
+    - { text: Hunde, gloss: dogs, lemma: Hund }
+    - { text: Regel, gloss: 'die Regel: rule' }
+    - { text: Regeln, gloss: rules, lemma: Regel }
+
+    # Lesson by-whom
+    - { text: geschrieben, gloss: written (schreiben), lemma: schreiben }
+    - { text: gemalt, gloss: painted (malen), lemma: malen }
+    - { text: übersetzen, gloss: to translate }
+    - { text: übersetzt, gloss: translated (übersetzen), lemma: übersetzen }
+    - { text: entdecken, gloss: to discover }
+    - { text: entdeckt, gloss: discovered (entdecken), lemma: entdecken }
+    - { text: gesungen, gloss: sung (singen), lemma: singen }
+    - { text: Lied, gloss: 'das Lied: song' }
+    - { text: Roman, gloss: 'der Roman: novel' }
+    - { text: Autorin, gloss: 'die Autorin: author; writer (a woman)' }
+    - { text: Autor, gloss: 'der Autor: author; writer' }
+    - { text: wem, gloss: (to) whom; who (in the dative) }
+    - { text: überall, gloss: everywhere }
+
+lessons:
+    - id: is-made
+      title: German is spoken here
+      tip: >-
+          The passive says what is done, not who does it. It is made with werden and the past
+          participle at the end: Hier wird Deutsch gesprochen, German is spoken here. Die
+          Brötchen werden frisch gebacken. Don't mix it up with the future, werden plus the
+          infinitive: Er wird kochen, he will cook; Das Essen wird gekocht, the food is being
+          cooked.
+      words:
+          [
+              verkaufen,
+              verkauft,
+              öffnen,
+              öffnet,
+              geöffnet,
+              reparieren,
+              repariert,
+              gebracht,
+              Briefe,
+              backen,
+              gebacken,
+              frisch,
+              Kunde,
+              Kunden,
+              Laden,
+              diesem,
+          ]
+      exercises:
+          - id: is-made-01
+            type: choose
+            prompt: Hier wird Deutsch gesprochen.
+            choices: [German is spoken here., German will be spoken here soon., German was spoken here.]
+            answer: German is spoken here.
+
+          - id: is-made-02
+            type: gap
+            text: Das Museum ___ um neun Uhr geöffnet.
+            translation: The museum is opened at nine.
+            choices: [wird, werden, würde]
+            answers: [wird]
+
+          - id: is-made-03
+            type: gap
+            text: Die Brötchen ___ frisch gebacken.
+            translation: The rolls are freshly baked.
+            choices: [werden, wird]
+            answers: [werden]
+
+          - id: is-made-04
+            type: match
+            pairs:
+                - [verkaufen, to sell]
+                - [öffnen, to open]
+                - [reparieren, to repair]
+                - [Kunde, customer]
+                - [Laden, shop]
+
+          - id: is-made-05
+            type: translate
+            from: de
+            prompt: Das Auto wird gerade repariert.
+            answers: ['The car is being repaired [right now|at the moment|now].', 'The car is being repaired.']
+
+          - id: is-made-06
+            type: translate
+            from: en
+            prompt: The shop is opened at eight.
+            answers:
+                [
+                    'Der Laden wird um acht [Uhr |]geöffnet.',
+                    'Der Laden öffnet um acht.',
+                    'Der Laden öffnet um acht Uhr.',
+                ]
+
+          - id: is-made-07
+            type: build
+            from: en
+            prompt: The letters are brought in the morning.
+            answer: Die Briefe werden am Morgen gebracht.
+            answers: [Am Morgen werden die Briefe gebracht.]
+            distractors: [wird, brachte]
+
+          - id: is-made-08
+            type: listen
+            mode: type
+            text: In diesem Laden werden Fahrräder verkauft.
+            translation: Bikes are sold in this shop.
+
+          - id: is-made-09
+            type: gap
+            text: Das Essen ___ gerade gekocht.
+            translation: The food is being cooked right now.
+            answers: [wird]
+
+          - id: is-made-10
+            type: choose
+            from: en
+            prompt: Is English spoken here?
+            choices:
+                ['Wird hier Englisch gesprochen?', 'Wird hier Englisch sprechen?', 'Werden hier Englisch gesprochen?']
+            answer: Wird hier Englisch gesprochen?
+
+          - id: is-made-11
+            type: translate
+            from: de
+            prompt: In Österreich wird viel Kaffee getrunken.
+            answers:
+                - 'A lot of coffee is drunk in Austria.'
+                - 'In Austria a lot of coffee is drunk.'
+                - 'People drink a lot of coffee in Austria.'
+                - 'In Austria people drink a lot of coffee.'
+
+          - id: is-made-12
+            type: speak
+            text: Hier werden Schuhe repariert.
+            translation: Shoes are repaired here.
+
+    - id: bakery
+      title: At the bakery
+      tip: >-
+          Recipes and descriptions of how things are done often use the passive, step by step:
+          Zuerst wird der Teig gemacht. Dann werden die Brote gebacken. The verb agrees with what
+          is done: wird for one thing, werden for several. Schmecken, to taste, is used for food
+          you like: Das Brot schmeckt mir.
+      words:
+          [
+              Bäckerei,
+              Bäcker,
+              Teig,
+              Mehl,
+              Salz,
+              Hefe,
+              mischen,
+              gemischt,
+              Ofen,
+              formen,
+              geformt,
+              ruhen,
+              schmecken,
+              schmeckt,
+              Brote,
+              ein paar,
+              schneiden,
+              geschnitten,
+          ]
+      exercises:
+          - id: bakery-01
+            type: choose
+            prompt: Zuerst wird das Mehl mit dem Wasser gemischt.
+            choices:
+                [
+                    First the flour is mixed with the water.,
+                    First the bread is baked.,
+                    First the flour is mixed with salt.,
+                ]
+            answer: First the flour is mixed with the water.
+
+          - id: bakery-02
+            type: match
+            pairs:
+                - [Mehl, flour]
+                - [Salz, salt]
+                - [Teig, dough]
+                - [Ofen, oven]
+                - [Bäcker, baker]
+
+          - id: bakery-03
+            type: gap
+            text: Dann ___ die Brote im Ofen gebacken.
+            translation: Then the loaves are baked in the oven.
+            choices: [werden, wird]
+            answers: [werden]
+
+          - id: bakery-04
+            type: translate
+            from: de
+            prompt: Das Brot schmeckt sehr gut.
+            answers: ['The bread tastes very good.', 'The bread is very tasty.', 'The bread tastes really good.']
+
+          - id: bakery-05
+            type: translate
+            from: en
+            prompt: The dough has to rest for a few hours.
+            answers: ['Der Teig muss ein paar Stunden ruhen.']
+
+          - id: bakery-06
+            type: build
+            from: en
+            prompt: The bread is being cut.
+            answer: Das Brot wird geschnitten.
+            distractors: [werden, schneiden]
+
+          - id: bakery-07
+            type: listen
+            mode: type
+            text: Die Brötchen sind noch ganz frisch.
+            translation: The rolls are still really fresh.
+
+          - id: bakery-08
+            type: gap
+            text: Wie ___ dir der Kuchen?
+            translation: How do you like the cake?
+            answers: [schmeckt]
+
+          - id: bakery-09
+            type: choose
+            from: en
+            prompt: The flour, the salt and the yeast are mixed.
+            choices:
+                [
+                    'Mehl, Salz und Hefe werden gemischt.',
+                    'Mehl, Salz und Hefe wird mischen.',
+                    'Mehl, Salz und Hefe werden mischen.',
+                ]
+            answer: Mehl, Salz und Hefe werden gemischt.
+
+          - id: bakery-10
+            type: translate
+            from: en
+            prompt: I'd like a few rolls, please.
+            strict_accents: true
+            answers:
+                [
+                    'Ich [hätte gern|möchte] ein paar Brötchen, bitte.',
+                    'Ich [hätte gern|möchte] bitte ein paar Brötchen.',
+                ]
+
+          - id: bakery-11
+            type: translate
+            from: de
+            prompt: Bei uns wird jeden Tag frisch gebacken.
+            answers:
+                - 'We bake fresh [bread |]every day.'
+                - 'Fresh bread is baked here every day.'
+                - 'Here we bake fresh [bread |]every day.'
+
+          - id: bakery-12
+            type: speak
+            text: Der Bäcker steht jeden Morgen um drei Uhr auf.
+            translation: The baker gets up at three every morning.
+
+    - id: was-built
+      title: It was built in 1900
+      tip: >-
+          The passive in the past uses wurde, the simple past of werden: Das Haus wurde 1900
+          gebaut. Die Häuser wurden nach dem Krieg wieder aufgebaut. Wurde has no umlaut; würde,
+          with one, means would. For years, German says just the number or im Jahr: 1900, im Jahr
+          1900, never in 1900.
+      words:
+          [
+              wurde,
+              wurden,
+              bauen,
+              gebaut,
+              gegründet,
+              zerstören,
+              zerstört,
+              aufbauen,
+              aufgebaut,
+              renovieren,
+              renoviert,
+              erfinden,
+              erfunden,
+              eröffnen,
+              eröffnet,
+              Krieg,
+              Jahrhundert,
+              Häuser,
+              Telefon,
+              Stück,
+              Bilder,
+              führen,
+              geführt,
+              seiner,
+              vieles,
+              Maschine,
+              Maschinen,
+          ]
+      exercises:
+          - id: was-built-01
+            type: choose
+            prompt: Das Haus wurde 1900 gebaut.
+            choices: [The house was built in 1900., The house is being built., The house will be built in 1900.]
+            answer: The house was built in 1900.
+
+          - id: was-built-02
+            type: gap
+            text: Die Kirche ___ im Krieg zerstört.
+            translation: The church was destroyed in the war.
+            choices: [wurde, wird, würde]
+            answers: [wurde]
+
+          - id: was-built-03
+            type: gap
+            text: Die Häuser ___ nach dem Krieg wieder aufgebaut.
+            translation: The houses were rebuilt after the war.
+            choices: [wurden, wurde]
+            answers: [wurden]
+
+          - id: was-built-04
+            type: match
+            pairs:
+                - [gebaut, built]
+                - [zerstört, destroyed]
+                - [gegründet, founded]
+                - [erfunden, invented]
+                - [renoviert, renovated]
+
+          - id: was-built-05
+            type: translate
+            from: en
+            prompt: The company was founded in 1950.
+            answers: ['Die Firma wurde [im Jahr |]1950 gegründet.']
+
+          - id: was-built-06
+            type: translate
+            from: de
+            prompt: Wann wurde das Telefon erfunden?
+            answers: ['When was the [telephone|phone] invented?']
+
+          - id: was-built-07
+            type: build
+            from: en
+            prompt: The museum was opened last year.
+            answer: Das Museum wurde letztes Jahr eröffnet.
+            answers: [Letztes Jahr wurde das Museum eröffnet.]
+            distractors: [wird, eröffnen]
+
+          - id: was-built-08
+            type: listen
+            mode: type
+            text: Die Wohnung wurde letztes Jahr renoviert.
+            translation: The flat was renovated last year.
+
+          - id: was-built-09
+            type: gap
+            text: Der Laden ___ von meinem Opa gegründet.
+            translation: The shop was founded by my grandpa.
+            answers: [wurde]
+
+          - id: was-built-10
+            type: choose
+            from: en
+            prompt: When was the house built?
+            choices: ['Wann wurde das Haus gebaut?', 'Wann wird das Haus gebaut?', 'Wann wurde das Haus bauen?']
+            answer: Wann wurde das Haus gebaut?
+
+          - id: was-built-11
+            type: translate
+            from: en
+            prompt: Many old houses were destroyed.
+            answers: ['Viele alte Häuser wurden zerstört.']
+
+          - id: was-built-12
+            type: speak
+            text: Die Bäckerei wurde vor hundert Jahren gegründet.
+            translation: The bakery was founded a hundred years ago.
+
+    - id: must-be
+      title: No parking
+      tip: >-
+          With a modal verb, the passive ends in participle plus werden: Die Rechnung muss bezahlt
+          werden. Hier darf nicht geraucht werden. In everyday speech, man, one or you, is often
+          simpler than the passive: Hier darf man nicht rauchen. Kann man hier mit Karte bezahlen?
+      words:
+          [
+              bezahlen,
+              bezahlt,
+              geraucht,
+              parken,
+              geparkt,
+              ausfüllen,
+              ausgefüllt,
+              Formular,
+              unterschreiben,
+              unterschrieben,
+              gewaschen,
+              Hunde,
+              Regel,
+              Regeln,
+          ]
+      exercises:
+          - id: must-be-01
+            type: choose
+            prompt: Hier darf nicht geraucht werden.
+            choices: ['Smoking is not allowed here.', 'You can smoke here.', 'Smoking is allowed outside.']
+            answer: Smoking is not allowed here.
+
+          - id: must-be-02
+            type: gap
+            text: Die Rechnung muss bis Freitag bezahlt ___.
+            translation: The bill must be paid by Friday.
+            choices: [werden, wird]
+            answers: [werden]
+
+          - id: must-be-03
+            type: gap
+            text: Das Formular muss ___ werden.
+            translation: The form has to be filled in.
+            choices: [ausgefüllt, ausfüllen]
+            answers: [ausgefüllt]
+
+          - id: must-be-04
+            type: match
+            pairs:
+                - [bezahlen, to pay]
+                - [parken, to park]
+                - [ausfüllen, to fill in]
+                - [unterschreiben, to sign]
+                - [Formular, form]
+
+          - id: must-be-05
+            type: translate
+            from: de
+            prompt: Hier darf nicht geparkt werden.
+            answers:
+                - '[Parking is not allowed|No parking] here.'
+                - 'You [cannot|may not|must not|are not allowed to] park here.'
+
+          - id: must-be-06
+            type: translate
+            from: en
+            prompt: The form has to be signed.
+            answers: ['Das Formular muss unterschrieben werden.']
+
+          - id: must-be-07
+            type: build
+            from: en
+            prompt: The car has to be washed.
+            answer: Das Auto muss gewaschen werden.
+            distractors: [wird, waschen]
+
+          - id: must-be-08
+            type: listen
+            mode: type
+            text: Kann man hier mit Karte bezahlen?
+            translation: Can you pay by card here?
+
+          - id: must-be-09
+            type: gap
+            text: Die Tabletten müssen dreimal am Tag genommen ___.
+            translation: The tablets must be taken three times a day.
+            answers: [werden]
+
+          - id: must-be-10
+            type: choose
+            from: en
+            prompt: Can this be repaired?
+            choices: ['Kann das repariert werden?', 'Kann das repariert wird?', 'Kann das reparieren werden?']
+            answer: Kann das repariert werden?
+
+          - id: must-be-11
+            type: translate
+            from: en
+            prompt: You can pay at the till.
+            answers:
+                - 'Man kann an der Kasse [bezahlen|zahlen].'
+                - 'An der Kasse kann man [bezahlen|zahlen].'
+                - 'Sie können an der Kasse [bezahlen|zahlen].'
+                - 'Du kannst an der Kasse [bezahlen|zahlen].'
+
+          - id: must-be-12
+            type: speak
+            text: Das muss bis morgen gemacht werden.
+            translation: That has to be done by tomorrow.
+
+    - id: by-whom
+      title: Written by a woman from Vienna
+      tip: >-
+          To say who did it, add von with the dative: Das Bild wurde von meiner Oma gemalt. Von
+          dem becomes vom: Das Haus wurde vom Vater gebaut. Von wem? asks by whom: Von wem wurde
+          das Buch geschrieben?
+      words:
+          [
+              geschrieben,
+              gemalt,
+              übersetzen,
+              übersetzt,
+              entdecken,
+              entdeckt,
+              gesungen,
+              Lied,
+              Roman,
+              Autorin,
+              Autor,
+              wem,
+              überall,
+          ]
+      exercises:
+          - id: by-whom-01
+            type: choose
+            prompt: Das Bild wurde von meiner Oma gemalt.
+            choices:
+                [
+                    The picture was painted by my grandma.,
+                    My grandma bought the picture.,
+                    The picture was painted for my grandma.,
+                ]
+            answer: The picture was painted by my grandma.
+
+          - id: by-whom-02
+            type: gap
+            text: Der Roman wurde ___ einer jungen Autorin geschrieben.
+            translation: The novel was written by a young author.
+            choices: [von, mit, für]
+            answers: [von]
+
+          - id: by-whom-03
+            type: match
+            pairs:
+                - [schreiben, to write]
+                - [übersetzen, to translate]
+                - [entdecken, to discover]
+                - [Lied, song]
+                - [Roman, novel]
+
+          - id: by-whom-04
+            type: translate
+            from: de
+            prompt: Das Buch wurde in viele Sprachen übersetzt.
+            answers: ['The book [was|has been] translated into many languages.']
+
+          - id: by-whom-05
+            type: translate
+            from: en
+            prompt: The song was sung by a child.
+            answers: ['Das Lied wurde von einem Kind gesungen.']
+
+          - id: by-whom-06
+            type: build
+            from: en
+            prompt: The house was built by my father.
+            answer: Das Haus wurde von meinem Vater gebaut.
+            distractors: [vom, wird]
+
+          - id: by-whom-07
+            type: listen
+            mode: pick
+            text: Von wem wurde das Buch geschrieben?
+            translation: Who was the book written by?
+            choices:
+                [
+                    'Von wem wurde das Buch geschrieben?',
+                    'Für wen wurde das Buch geschrieben?',
+                    'Von wem wird das Buch geschrieben?',
+                ]
+
+          - id: by-whom-08
+            type: gap
+            text: Die Briefe wurden mit der Hand ___.
+            translation: The letters were written by hand.
+            answers: [geschrieben]
+
+          - id: by-whom-09
+            type: choose
+            from: en
+            prompt: Who painted the picture?
+            choices: ['Wer hat das Bild gemalt?', 'Wer hat das Bild gekauft?', 'Wen hat das Bild gemalt?']
+            answer: Wer hat das Bild gemalt?
+
+          - id: by-whom-10
+            type: translate
+            from: en
+            prompt: The letter was written by my mother.
+            answers: ['Der Brief wurde von meiner Mutter geschrieben.']
+
+          - id: by-whom-11
+            type: translate
+            from: de
+            prompt: Das Lied wird überall gesungen.
+            answers:
+                [
+                    'The song is sung everywhere.',
+                    'People sing the song everywhere.',
+                    'Everybody sings the song.',
+                    'Everyone sings the song.',
+                ]
+
+          - id: by-whom-12
+            type: speak
+            text: Dieser Roman wurde von einer Frau aus Wien geschrieben.
+            translation: This novel was written by a woman from Vienna.
+
+reading:
+    title: In der Bäckerei Weber
+    text: |
+        Die Bäckerei Weber in Leipzig wurde 1925 gegründet. "Damals wurde das Brot noch ganz anders gemacht", erzählt Herr Weber. Heute wird die Bäckerei von ihm und seiner Tochter Emma geführt.
+        Jeden Morgen um drei Uhr beginnt die Arbeit. Zuerst wird der Teig gemacht: Mehl, Wasser, Salz und Hefe werden gemischt. Dann muss der Teig ein paar Stunden ruhen. Danach werden die Brote geformt und im Ofen gebacken. Um sechs Uhr wird die Bäckerei geöffnet. "Viele Kunden kommen schon früh", sagt Emma. "Die ersten Brötchen werden schon um halb sieben verkauft."
+        Vieles wird heute mit Maschinen gemacht, aber nicht alles. "Unser Brot wird noch mit der Hand geformt", erklärt Herr Weber. "Das ist mehr Arbeit, aber man schmeckt den Unterschied."
+        Die Bäckerei ist auch ein Stück Geschichte. Das Haus wurde vor über hundert Jahren gebaut. Im Krieg wurde es zerstört, aber danach wurde es wieder aufgebaut. Vor zehn Jahren wurde der Laden renoviert. An der Wand hängen alte Bilder, die vom ersten Bäcker gemalt wurden.
+        Gibt es auch Regeln? "Natürlich", lacht Emma. "Hier darf nicht geraucht werden, und Hunde müssen draußen bleiben."
+        Am Sonntag ist die Bäckerei geschlossen. "Dann wird bei uns zu Hause nicht gebacken", sagt Herr Weber. "Dann wird nur gegessen!"
+
+test:
+    - id: how-its-made-test-01
+      type: gap
+      text: In der Schule ___ Englisch gelernt.
+      translation: English is learnt at school.
+      choices: [wird, werden, würde]
+      answers: [wird]
+
+    - id: how-its-made-test-02
+      type: choose
+      prompt: Die Kirche wurde im Krieg zerstört.
+      choices:
+          [The church was destroyed in the war., The church was built after the war., The church is being repaired.]
+      answer: The church was destroyed in the war.
+
+    - id: how-its-made-test-03
+      type: translate
+      from: en
+      prompt: The bread is baked every morning.
+      answers: ['Das Brot wird jeden Morgen gebacken.', 'Jeden Morgen wird das Brot gebacken.']
+
+    - id: how-its-made-test-04
+      type: gap
+      text: Die Brötchen ___ gestern nicht verkauft.
+      translation: The rolls weren't sold yesterday.
+      choices: [wurden, wurde, werden]
+      answers: [wurden]
+
+    - id: how-its-made-test-05
+      type: translate
+      from: de
+      prompt: Das Formular muss unterschrieben werden.
+      answers: ['The form [must|has to|needs to] be signed.']
+
+    - id: how-its-made-test-06
+      type: build
+      from: en
+      prompt: The flat was renovated.
+      answer: Die Wohnung wurde renoviert.
+      distractors: [würde, renovieren]
+
+    - id: how-its-made-test-07
+      type: listen
+      mode: type
+      text: Hier wird jeden Tag frisch gebacken.
+      translation: Fresh bread is baked here every day.
+
+    - id: how-its-made-test-08
+      type: choose
+      from: en
+      prompt: The book was written by a woman.
+      choices:
+          [
+              Das Buch wurde von einer Frau geschrieben.,
+              Das Buch wird von einer Frau geschrieben.,
+              Das Buch wurde für eine Frau geschrieben.,
+          ]
+      answer: Das Buch wurde von einer Frau geschrieben.
+
+    - id: how-its-made-test-09
+      type: translate
+      from: en
+      prompt: Smoking is not allowed here.
+      answers:
+          [
+              'Hier darf nicht geraucht werden.',
+              'Hier darf man nicht rauchen.',
+              'Rauchen ist hier verboten.',
+              'Rauchen ist hier nicht erlaubt.',
+              'Hier ist Rauchen verboten.',
+              'Hier ist Rauchen nicht erlaubt.',
+          ]
+
+    - id: how-its-made-test-10
+      type: gap
+      text: Das Telefon wurde im 19. Jahrhundert ___.
+      translation: The telephone was invented in the 19th century.
+      answers: [erfunden]
