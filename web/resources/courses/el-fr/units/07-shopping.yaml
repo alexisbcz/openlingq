@@ -1,0 +1,721 @@
+id: shopping
+title: 'Les courses et l’argent'
+description: 'Acheter des vêtements, demander les prix, dire les couleurs, et employer les verbes en -άω et le verbe μπορώ, « je peux ».'
+cefr: A1
+
+words:
+    # Lesson shop
+    - { text: μαγαζί, gloss: 'magasin ; boutique' }
+    - { text: αγοράζω, gloss: 'j’achète ; acheter' }
+    - { text: αγοράζεις, gloss: 'tu achètes', lemma: αγοράζω }
+    - { text: αγοράζει, gloss: 'il achète ; elle achète', lemma: αγοράζω }
+    - { text: αγοράζουμε, gloss: 'nous achetons', lemma: αγοράζω }
+    - { text: ρούχα, gloss: 'vêtements' }
+    - { text: πουκάμισο, gloss: 'chemise' }
+    - { text: φόρεμα, gloss: 'robe' }
+    - { text: μπλούζα, gloss: 'haut ; tee-shirt ; chemisier' }
+    - { text: παντελόνι, gloss: 'pantalon' }
+    - { text: παπούτσια, gloss: 'chaussures' }
+    - { text: φούστα, gloss: 'jupe' }
+
+    # Lesson price
+    - { text: πόσο κάνει, gloss: 'combien ça coûte ? ; ça fait combien ?' }
+    - { text: κάνει, gloss: 'ça coûte ; ça fait ; il fait ; elle fait', lemma: κάνω }
+    - { text: κάνουν, gloss: 'ils coûtent ; ils font', lemma: κάνω }
+    - { text: λεπτά, gloss: 'centimes ; minutes' }
+    - { text: ακριβό, gloss: 'cher (avec les mots neutres)', lemma: ακριβός }
+    - { text: ακριβός, gloss: 'cher' }
+    - { text: ακριβά, gloss: 'chers (avec les mots neutres au pluriel)', lemma: ακριβός }
+    - { text: φτηνό, gloss: 'bon marché ; pas cher (avec les mots neutres)', lemma: φτηνός }
+    - { text: φτηνός, gloss: 'bon marché ; pas cher' }
+    - { text: διακόσια, gloss: 'deux cents (avec les mots neutres)', number: 200 }
+    - { text: πεντακόσια, gloss: 'cinq cents (avec les mots neutres)', number: 500 }
+    - { text: χίλια, gloss: 'mille (avec les mots neutres)', number: 1000 }
+    - { text: κάρτα, gloss: 'carte ; carte bancaire' }
+    - { text: μετρητά, gloss: 'espèces ; liquide' }
+    - { text: λίγο, gloss: 'un peu' }
+
+    # Lesson colours
+    - { text: χρώμα, gloss: 'couleur' }
+    - { text: άσπρος, gloss: 'blanc' }
+    - { text: άσπρη, gloss: 'blanche (avec les mots féminins)', lemma: άσπρος }
+    - { text: άσπρο, gloss: 'blanc (avec les mots neutres)', lemma: άσπρος }
+    - { text: μαύρος, gloss: 'noir' }
+    - { text: μαύρη, gloss: 'noire (avec les mots féminins)', lemma: μαύρος }
+    - { text: μαύρο, gloss: 'noir (avec les mots neutres)', lemma: μαύρος }
+    - { text: μαύρα, gloss: 'noirs (avec les mots neutres au pluriel)', lemma: μαύρος }
+    - { text: κόκκινος, gloss: 'rouge' }
+    - { text: κόκκινη, gloss: 'rouge (avec les mots féminins)', lemma: κόκκινος }
+    - { text: κόκκινο, gloss: 'rouge (avec les mots neutres)', lemma: κόκκινος }
+    - { text: πράσινο, gloss: 'vert (avec les mots neutres)' }
+    - { text: κίτρινο, gloss: 'jaune (avec les mots neutres)' }
+    - { text: κίτρινη, gloss: 'jaune (avec les mots féminins)' }
+    - { text: αυτοκίνητό, gloss: 'voiture (αυτοκίνητο, avec un second tonos devant μου, σου…)', lemma: αυτοκίνητο }
+
+    # Lesson speak
+    - { text: μιλάω, gloss: 'je parle ; parler' }
+    - { text: μιλάς, gloss: 'tu parles', lemma: μιλάω }
+    - { text: μιλάει, gloss: 'il parle ; elle parle', lemma: μιλάω }
+    - { text: μιλάμε, gloss: 'nous parlons', lemma: μιλάω }
+    - { text: μιλάτε, gloss: 'vous parlez', lemma: μιλάω }
+    - { text: μιλάνε, gloss: 'ils parlent ; elles parlent', lemma: μιλάω }
+    - { text: αγαπάω, gloss: 'j’aime (d’amour, d’affection) ; aimer' }
+    - { text: αγαπάει, gloss: 'il aime ; elle aime', lemma: αγαπάω }
+    - { text: μιλώ, gloss: 'je parle (autre forme de μιλάω)', lemma: μιλάω }
+    - { text: μιλά, gloss: 'il parle ; elle parle (autre forme de μιλάει)', lemma: μιλάω }
+    - { text: ρωτάω, gloss: 'je demande ; demander ; poser une question' }
+    - { text: πουλάει, gloss: 'il vend ; elle vend', lemma: πουλάω }
+    - { text: πουλάω, gloss: 'je vends ; vendre' }
+    - { text: γαλλικά, gloss: 'le français (la langue) ; en français' }
+    - { text: γερμανικά, gloss: 'l’allemand (la langue) ; en allemand' }
+
+    # Lesson can
+    - { text: μπορώ, gloss: 'je peux ; pouvoir' }
+    - { text: μπορείς, gloss: 'tu peux', lemma: μπορώ }
+    - { text: μπορεί, gloss: 'il peut ; elle peut ; peut-être', lemma: μπορώ }
+    - { text: μπορούμε, gloss: 'nous pouvons', lemma: μπορώ }
+    - { text: μπορείτε, gloss: 'vous pouvez', lemma: μπορώ }
+    - { text: να, gloss: 'que (devant un verbe, là où le français met souvent l’infinitif)' }
+    - { text: πληρώνω, gloss: 'je paie ; payer' }
+    - { text: πληρώσω, gloss: 'payer (une fois, après να ou θα)', lemma: πληρώνω }
+    - { text: δοκιμάσω, gloss: 'essayer ; goûter (une fois, après να ou θα)', lemma: δοκιμάζω }
+    - { text: δοκιμάζω, gloss: 'j’essaie ; essayer (un vêtement) ; goûter' }
+    - { text: ψάχνω, gloss: 'je cherche ; chercher' }
+    - { text: ψάχνετε, gloss: 'vous cherchez', lemma: ψάχνω }
+    - { text: πληρώσουμε, gloss: 'payer (nous ; une fois, après να ou θα)', lemma: πληρώνω }
+    - { text: νούμερο, gloss: 'taille ; pointure ; numéro' }
+    - { text: μεγαλύτερο, gloss: 'plus grand (avec les mots neutres)', lemma: μεγάλος }
+
+lessons:
+    - id: shop
+      title: 'Au magasin'
+      tip: >-
+          Αγοράζω, « j’achète », se conjugue comme έχω : αγοράζω, αγοράζεις, αγοράζει,
+          αγοράζουμε, αγοράζετε, αγοράζουν. Τα ρούχα, « les vêtements », et τα παπούτσια,
+          « les chaussures », sont des neutres pluriels. Comme « un pantalon » en français, το
+          παντελόνι est au singulier.
+      words:
+          [
+              μαγαζί,
+              αγοράζω,
+              αγοράζεις,
+              αγοράζει,
+              αγοράζουμε,
+              ρούχα,
+              πουκάμισο,
+              φόρεμα,
+              μπλούζα,
+              παντελόνι,
+              παπούτσια,
+              φούστα,
+          ]
+      exercises:
+          - id: shop-01
+            type: match
+            pairs:
+                - [πουκάμισο, 'chemise']
+                - [φόρεμα, 'robe']
+                - [παντελόνι, 'pantalon']
+                - [παπούτσια, 'chaussures']
+                - [φούστα, 'jupe']
+
+          - id: shop-02
+            type: choose
+            prompt: Τα ρούχα
+            choices: ['Les vêtements', 'Les chaussures', 'Le magasin']
+            answer: 'Les vêtements'
+
+          - id: shop-03
+            type: choose
+            from: fr
+            prompt: 'un tee-shirt'
+            choices: [μια μπλούζα, ένα μπλούζα, ένας μπλούζα]
+            answer: μια μπλούζα
+
+          - id: shop-04
+            type: gap
+            text: Η Μαρία ___ ένα φόρεμα.
+            translation: 'Maria achète une robe.'
+            choices: [αγοράζει, αγοράζω, αγοράζουμε]
+            answers: [αγοράζει]
+
+          - id: shop-05
+            type: translate
+            prompt: Το μαγαζί είναι κλειστό.
+            answers: ['Le magasin est fermé.', 'La boutique est fermée.']
+
+          - id: shop-06
+            type: translate
+            from: fr
+            prompt: 'J’achète des chaussures.'
+            answers: [Αγοράζω παπούτσια.]
+
+          - id: shop-07
+            type: listen
+            mode: pick
+            text: Αγοράζουμε ρούχα.
+            translation: 'Nous achetons des vêtements.'
+            choices: [Αγοράζουμε ρούχα., Αγοράζουμε παπούτσια., Αγοράζεις ρούχα.]
+
+          - id: shop-08
+            type: build
+            from: fr
+            prompt: 'Tu achètes la jupe ?'
+            answer: Αγοράζεις τη φούστα;
+            distractors: [αγοράζει, το]
+
+          - id: shop-09
+            type: listen
+            mode: type
+            text: Ένα πουκάμισο και ένα παντελόνι.
+            translation: 'Une chemise et un pantalon.'
+
+          - id: shop-10
+            type: translate
+            prompt: Πού είναι το μαγαζί σου;
+            answers: ['Où est [ton magasin|ta boutique] ?', '[Ton magasin|Ta boutique] est où ?']
+
+          - id: shop-11
+            type: choose
+            from: fr
+            prompt: 'la robe'
+            choices: [το φόρεμα, η φόρεμα, ο φόρεμα]
+            answer: το φόρεμα
+
+          - id: shop-12
+            type: speak
+            text: Αγοράζω μια μπλούζα και μια φούστα.
+            translation: 'J’achète un haut et une jupe.'
+
+    - id: price
+      title: 'C’est combien ?'
+      tip: >-
+          Πόσο κάνει; se construit comme « ça fait combien ? », avec κάνω, « faire » : πόσο
+          κάνει;, et au pluriel πόσο κάνουν;. Les centaines changent avec le nom, comme des
+          adjectifs : διακόσια ευρώ, mais διακόσιες κάρτες. Χίλια, c’est mille. Ακριβό veut
+          dire « cher » et φτηνό « bon marché », avec les terminaisons de tous les adjectifs.
+          Les centimes d’euro s’appellent λεπτά, le même mot que « minutes ».
+      words:
+          [
+              πόσο κάνει,
+              κάνει,
+              κάνουν,
+              λεπτά,
+              ακριβό,
+              ακριβός,
+              ακριβά,
+              φτηνό,
+              φτηνός,
+              διακόσια,
+              πεντακόσια,
+              χίλια,
+              κάρτα,
+              μετρητά,
+              λίγο,
+          ]
+      exercises:
+          - id: price-01
+            type: choose
+            prompt: Πόσο κάνει;
+            choices: ['C’est combien ?', 'Qu’est-ce que c’est ?', 'Il y en a combien ?']
+            answer: 'C’est combien ?'
+
+          - id: price-02
+            type: gap
+            text: Πόσο ___ τα παπούτσια;
+            translation: 'Combien coûtent les chaussures ?'
+            choices: [κάνουν, κάνει]
+            answers: [κάνουν]
+
+          - id: price-03
+            type: listen
+            mode: pick
+            text: Κάνει δέκα ευρώ και πενήντα λεπτά.
+            translation: 'Ça fait dix euros cinquante.'
+            choices:
+                [
+                    Κάνει δέκα ευρώ και πενήντα λεπτά.,
+                    Κάνει δέκα ευρώ και δεκαπέντε λεπτά.,
+                    Κάνει έντεκα ευρώ και πενήντα λεπτά.,
+                ]
+
+          - id: price-04
+            type: translate
+            from: fr
+            prompt: 'La robe est très chère.'
+            answers: [Το φόρεμα είναι πολύ ακριβό.]
+
+          - id: price-05
+            type: translate
+            prompt: Τα παπούτσια είναι ακριβά.
+            answers: ['Les chaussures sont chères.']
+
+          - id: price-06
+            type: match
+            pairs:
+                - [ακριβός, 'cher']
+                - [φτηνός, 'bon marché']
+                - [κάρτα, 'carte']
+                - [μετρητά, 'espèces']
+                - [χίλια, 'mille']
+
+          - id: price-07
+            type: build
+            from: fr
+            prompt: 'Combien coûte la chemise ?'
+            answer: Πόσο κάνει το πουκάμισο;
+            distractors: [κάνουν, η]
+
+          - id: price-08
+            type: translate
+            from: fr
+            prompt: 'deux cents euros'
+            answers: [διακόσια ευρώ, 200 ευρώ]
+
+          - id: price-09
+            type: listen
+            mode: type
+            text: Πεντακόσια ευρώ.
+            translation: 'Cinq cents euros.'
+            answers: [500 ευρώ.]
+
+          - id: price-10
+            type: choose
+            from: fr
+            prompt: 'C’est bon marché.'
+            choices: [Είναι φτηνό., Είναι ακριβό., Είναι μικρό.]
+            answer: Είναι φτηνό.
+
+          - id: price-11
+            type: translate
+            prompt: Είναι λίγο ακριβό.
+            answers: ['C’est un peu cher.']
+
+          - id: price-12
+            type: translate
+            prompt: Με κάρτα ή μετρητά;
+            answers: ['[Par carte|Carte] ou [en espèces|espèces|en liquide|liquide] ?']
+
+          - id: price-13
+            type: speak
+            text: 'Συγγνώμη, πόσο κάνει αυτό;'
+            translation: 'Excusez-moi, c’est combien ?'
+
+    - id: colours
+      title: 'Les couleurs'
+      tip: >-
+          Les couleurs sont des adjectifs et s’accordent comme les autres : ένα άσπρο
+          πουκάμισο, μια άσπρη μπλούζα, ένας άσπρος σκύλος. Mais contrairement au français,
+          elles se placent avant le nom : μια κόκκινη φούστα, « une jupe rouge ». Μπλε et
+          γκρι, empruntés à « bleu » et « gris », ne changent jamais. Pour demander la
+          couleur : τι χρώμα;.
+      words:
+          [
+              χρώμα,
+              άσπρος,
+              άσπρη,
+              άσπρο,
+              μαύρος,
+              μαύρη,
+              μαύρο,
+              μαύρα,
+              κόκκινος,
+              κόκκινη,
+              κόκκινο,
+              πράσινο,
+              κίτρινο,
+              κίτρινη,
+              αυτοκίνητό,
+          ]
+      exercises:
+          - id: colours-01
+            type: match
+            pairs:
+                - [άσπρος, 'blanc']
+                - [μαύρος, 'noir']
+                - [κόκκινος, 'rouge']
+                - [πράσινο, 'vert']
+                - [κίτρινο, 'jaune']
+
+          - id: colours-02
+            type: gap
+            text: Θέλω μια ___ φούστα.
+            translation: 'Je veux une jupe rouge.'
+            choices: [κόκκινη, κόκκινο, κόκκινος]
+            answers: [κόκκινη]
+
+          - id: colours-03
+            type: gap
+            text: Το πουκάμισο είναι ___.
+            translation: 'La chemise est blanche.'
+            choices: [άσπρο, άσπρη, άσπρος]
+            answers: [άσπρο]
+
+          - id: colours-04
+            type: choose
+            prompt: Τι χρώμα;
+            choices: ['Quelle couleur ?', 'Combien ?', 'Quelle taille ?']
+            answer: 'Quelle couleur ?'
+
+          - id: colours-05
+            type: translate
+            prompt: Η γάτα μας είναι μαύρη.
+            answers: ['Notre chat est noir.', 'Notre chatte est noire.']
+
+          - id: colours-06
+            type: translate
+            from: fr
+            prompt: 'une robe noire'
+            answers: [ένα μαύρο φόρεμα]
+
+          - id: colours-07
+            type: listen
+            mode: pick
+            text: Τα παπούτσια είναι μαύρα.
+            translation: 'Les chaussures sont noires.'
+            choices: [Τα παπούτσια είναι μαύρα., Τα παπούτσια είναι μπλε., Τα παπούτσια είναι γκρι.]
+
+          - id: colours-08
+            type: build
+            from: fr
+            prompt: 'Une voiture rouge et un taxi vert.'
+            answer: Ένα κόκκινο αυτοκίνητο και ένα πράσινο ταξί.
+            distractors: [κόκκινη, κίτρινη]
+
+          - id: colours-09
+            type: choose
+            from: fr
+            prompt: 'un tee-shirt blanc'
+            choices: [μια άσπρη μπλούζα, μια άσπρο μπλούζα, μια άσπρος μπλούζα]
+            answer: μια άσπρη μπλούζα
+
+          - id: colours-10
+            type: listen
+            mode: type
+            text: Ένα κίτρινο ταξί.
+            translation: 'Un taxi jaune.'
+
+          - id: colours-11
+            type: translate
+            from: fr
+            prompt: 'De quelle couleur est ta voiture ?'
+            answers: [Τι χρώμα είναι το αυτοκίνητό σου;, Τι χρώμα έχει το αυτοκίνητό σου;]
+
+          - id: colours-12
+            type: translate
+            prompt: Η θάλασσα είναι μπλε.
+            answers: ['La mer est bleue.']
+
+          - id: colours-13
+            type: speak
+            text: Θέλω ένα άσπρο πουκάμισο.
+            translation: 'Je veux une chemise blanche.'
+
+    - id: speak
+      title: 'Vous parlez anglais ?'
+      tip: >-
+          Certains verbes sont accentués sur la terminaison : μιλάω, « je parle », μιλάς,
+          μιλάει, μιλάμε, μιλάτε, μιλάνε. Αγαπάω, ρωτάω et πουλάω se conjuguent de la même
+          façon. On voit aussi μιλώ pour μιλάω : les deux sont corrects. Le français a un seul
+          « aimer », le grec en a deux : αγαπάω pour l’amour et l’affection (αγαπάω την
+          οικογένειά μου), μου αρέσει pour ce qui vous plaît (μου αρέσει ο καφές). Le français
+          se dit γαλλικά : μιλάω γαλλικά.
+      words:
+          [
+              μιλάω,
+              μιλάς,
+              μιλάει,
+              μιλάμε,
+              μιλάτε,
+              μιλάνε,
+              αγαπάω,
+              αγαπάει,
+              μιλώ,
+              μιλά,
+              ρωτάω,
+              πουλάει,
+              πουλάω,
+              γαλλικά,
+              γερμανικά,
+          ]
+      exercises:
+          - id: speak-01
+            type: match
+            pairs:
+                - [μιλάω, 'je parle']
+                - [αγαπάω, 'j’aime (d’amour)']
+                - [ρωτάω, 'je demande']
+                - [πουλάω, 'je vends']
+                - [γαλλικά, 'le français']
+
+          - id: speak-02
+            type: choose
+            prompt: Μιλάτε αγγλικά;
+            choices: ['Vous parlez anglais ?', 'Vous connaissez l’Angleterre ?', 'Vous êtes anglais ?']
+            answer: 'Vous parlez anglais ?'
+
+          - id: speak-03
+            type: gap
+            text: Εσύ ___ ελληνικά;
+            translation: 'Tu parles grec ?'
+            choices: [μιλάς, μιλάει, μιλάμε]
+            answers: [μιλάς]
+
+          - id: speak-04
+            type: gap
+            text: Τα παιδιά ___ γερμανικά.
+            translation: 'Les enfants parlent allemand.'
+            choices: [μιλάνε, μιλάτε]
+            answers: [μιλάνε]
+
+          - id: speak-05
+            type: translate
+            from: fr
+            prompt: 'Je parle un peu grec.'
+            answers: [Μιλάω λίγα ελληνικά., Μιλώ λίγα ελληνικά.]
+
+          - id: speak-06
+            type: translate
+            prompt: Το περίπτερο πουλάει εφημερίδες.
+            answers: ['Le kiosque vend des journaux.']
+
+          - id: speak-07
+            type: listen
+            mode: pick
+            text: Αγαπάω την Ελλάδα.
+            translation: 'J’adore la Grèce.'
+            choices: [Αγαπάω την Ελλάδα., Αγαπάω την Αθήνα., Αγαπάει την Ελλάδα.]
+
+          - id: speak-08
+            type: build
+            from: fr
+            prompt: 'Nous parlons anglais et français.'
+            answer: Μιλάμε αγγλικά και γαλλικά.
+            distractors: [μιλάνε, γερμανικά]
+
+          - id: speak-09
+            type: listen
+            mode: type
+            text: Μιλάτε γαλλικά;
+            translation: 'Vous parlez français ?'
+
+          - id: speak-10
+            type: translate
+            from: fr
+            prompt: 'Ma mère parle allemand.'
+            answers: [Η μητέρα μου μιλάει γερμανικά., Η μητέρα μου μιλά γερμανικά.]
+
+          - id: speak-11
+            type: choose
+            from: fr
+            prompt: 'Ils parlent grec.'
+            choices: [Μιλάνε ελληνικά., Μιλάμε ελληνικά., Μιλάει ελληνικά.]
+            answer: Μιλάνε ελληνικά.
+
+          - id: speak-12
+            type: translate
+            prompt: Ρωτάω τον πατέρα μου.
+            answers: ['Je [demande|vais demander] à mon père.', 'Je pose la question à mon père.']
+
+          - id: speak-13
+            type: speak
+            text: 'Συγγνώμη, μιλάτε αγγλικά;'
+            translation: 'Excusez-moi, vous parlez anglais ?'
+
+    - id: can
+      title: 'Je peux payer par carte ?'
+      tip: >-
+          Μπορώ, « je peux », a les terminaisons -ώ, -είς, -εί, -ούμε, -είτε, -ούν. Le grec
+          n’a pas d’infinitif : après μπορώ, le verbe suivant vient après να et se conjugue,
+          un peu comme « je peux que je paie ». Μπορώ να πληρώσω, c’est « je peux payer ».
+          Après να, un verbe pour une action unique prend une forme courte : πληρώνω, « je
+          paie », mais μπορώ να πληρώσω;, « je peux payer ? ». Une unité suivante montre
+          comment se forment ces formes.
+      words:
+          [
+              μπορώ,
+              μπορείς,
+              μπορεί,
+              μπορούμε,
+              μπορείτε,
+              να,
+              πληρώνω,
+              πληρώσω,
+              δοκιμάσω,
+              δοκιμάζω,
+              ψάχνω,
+              ψάχνετε,
+              πληρώσουμε,
+              νούμερο,
+              μεγαλύτερο,
+          ]
+      exercises:
+          - id: can-01
+            type: choose
+            prompt: Μπορώ να πληρώσω με κάρτα;
+            choices: ['Je peux payer par carte ?', 'Je peux payer en espèces ?', 'Vous pouvez payer par carte ?']
+            answer: 'Je peux payer par carte ?'
+
+          - id: can-02
+            type: gap
+            text: ___ να δοκιμάσω το φόρεμα;
+            translation: 'Je peux essayer la robe ?'
+            choices: [Μπορώ, Μπορεί, Μπορείτε]
+            answers: [Μπορώ]
+
+          - id: can-03
+            type: match
+            pairs:
+                - [μπορώ, 'je peux']
+                - [πληρώνω, 'je paie']
+                - [ψάχνω, 'je cherche']
+                - [δοκιμάζω, 'j’essaie']
+                - [νούμερο, 'taille']
+
+          - id: can-04
+            type: translate
+            prompt: Ψάχνω ένα μαύρο παντελόνι.
+            answers: ['Je cherche un pantalon noir.']
+
+          - id: can-05
+            type: translate
+            from: fr
+            prompt: 'Vous avez une taille plus grande ?'
+            answers: [Έχετε μεγαλύτερο νούμερο;, Έχετε ένα μεγαλύτερο νούμερο;]
+
+          - id: can-06
+            type: listen
+            mode: pick
+            text: Ψάχνω ένα μαγαζί.
+            translation: 'Je cherche un magasin.'
+            choices: [Ψάχνω ένα μαγαζί., Ψάχνω ένα φαρμακείο., Ψάχνω ένα περίπτερο.]
+
+          - id: can-07
+            type: build
+            from: fr
+            prompt: 'Je peux essayer les chaussures ?'
+            answer: Μπορώ να δοκιμάσω τα παπούτσια;
+            distractors: [μπορείς, πληρώσω]
+
+          - id: can-08
+            type: listen
+            mode: type
+            text: Τι νούμερο;
+            translation: 'Quelle taille ?'
+
+          - id: can-09
+            type: translate
+            from: fr
+            prompt: 'Nous pouvons payer en espèces.'
+            answers: [Μπορούμε να πληρώσουμε με μετρητά., Μπορούμε να πληρώσουμε μετρητά.]
+
+          - id: can-10
+            type: translate
+            prompt: Τι ψάχνετε;
+            answers: ['[Qu’est-ce que vous cherchez|Vous cherchez quoi|Que cherchez-vous] ?']
+
+          - id: can-11
+            type: choose
+            from: fr
+            prompt: 'Tu peux… ?'
+            choices: [Μπορείς;, Μπορώ;, Μπορούμε;]
+            answer: Μπορείς;
+
+          - id: can-12
+            type: translate
+            prompt: Μπορεί.
+            answers: ['Peut-être.', '[Il|Elle] peut.']
+
+          - id: can-13
+            type: speak
+            text: Μπορώ να δοκιμάσω το πουκάμισο;
+            translation: 'Je peux essayer la chemise ?'
+
+# The unit's graded reading: only words the course has taught so far.
+reading:
+    title: Ένα κόκκινο φόρεμα
+    text: |
+        Η Ελένη και η μητέρα της είναι σε ένα μαγαζί με ρούχα.
+        Κατερίνα: Καλημέρα σας! Τι ψάχνετε;
+        Ελένη: Καλημέρα! Ψάχνω ένα φόρεμα.
+        Κατερίνα: Τι χρώμα;
+        Ελένη: Κόκκινο ή μαύρο.
+        Κατερίνα: Αυτό το κόκκινο είναι πολύ ωραίο. Τι νούμερο;
+        Ελένη: Τριάντα οχτώ. Μπορώ να το δοκιμάσω;
+        Κατερίνα: Ναι, εκεί.
+        Ελένη: Μαμά, σου αρέσει;
+        Μητέρα: Ναι, πολύ! Αλλά είναι λίγο μικρό.
+        Ελένη: Έχετε μεγαλύτερο νούμερο;
+        Κατερίνα: Ναι, ορίστε. Σαράντα.
+        Ελένη: Ωραίο! Πόσο κάνει;
+        Κατερίνα: Εξήντα πέντε ευρώ.
+        Μητέρα: Είναι λίγο ακριβό...
+        Ελένη: Εντάξει, μαμά. Μου αρέσει πολύ! Μπορώ να πληρώσω με κάρτα;
+        Κατερίνα: Ναι, ορίστε. Ευχαριστώ πολύ!
+
+# The unit test: new sentences from the whole unit.
+test:
+    - id: shopping-test-01
+      type: choose
+      prompt: Ψάχνω τα παπούτσια μου.
+      choices: ['Je cherche mes chaussures.', 'J’achète mes chaussures.', 'J’essaie mes chaussures.']
+      answer: 'Je cherche mes chaussures.'
+
+    - id: shopping-test-02
+      type: choose
+      from: fr
+      prompt: 'une jupe noire'
+      choices: [μια μαύρη φούστα, μια μαύρο φούστα, ένα μαύρη φούστα]
+      answer: μια μαύρη φούστα
+
+    - id: shopping-test-03
+      type: gap
+      text: Πόσο ___ το παντελόνι;
+      translation: 'Combien coûte le pantalon ?'
+      choices: [κάνει, κάνουν]
+      answers: [κάνει]
+
+    - id: shopping-test-04
+      type: listen
+      mode: pick
+      text: Μιλάμε λίγα ελληνικά.
+      translation: 'Nous parlons un peu grec.'
+      choices: [Μιλάμε λίγα ελληνικά., Μιλάνε λίγα ελληνικά., Μιλάτε λίγα ελληνικά.]
+
+    - id: shopping-test-05
+      type: listen
+      mode: type
+      text: Είναι πολύ φτηνό.
+      translation: 'C’est très bon marché.'
+
+    - id: shopping-test-06
+      type: translate
+      prompt: Ο Νίκος αγοράζει ένα κόκκινο αυτοκίνητο.
+      answers: ['Nikos achète une voiture rouge.']
+
+    - id: shopping-test-07
+      type: translate
+      from: fr
+      prompt: 'Je peux payer par carte ?'
+      answers: [Μπορώ να πληρώσω με κάρτα;]
+
+    - id: shopping-test-08
+      type: build
+      from: fr
+      prompt: 'Elle parle français et allemand.'
+      answer: Μιλάει γαλλικά και γερμανικά.
+      answers: [Μιλάει γερμανικά και γαλλικά.]
+      distractors: [μιλάω, μιλάς]
+
+    - id: shopping-test-09
+      type: translate
+      from: fr
+      prompt: 'cinq cents euros'
+      answers: [πεντακόσια ευρώ, 500 ευρώ]
+
+    - id: shopping-test-10
+      type: gap
+      text: Αγαπάω την ___ μου.
+      translation: 'J’aime ma famille.'
+      choices: [οικογένειά, οικογένεια]
+      answers: [οικογένειά]
