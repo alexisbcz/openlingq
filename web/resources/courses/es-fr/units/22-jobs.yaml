@@ -1,0 +1,854 @@
+id: job-search
+title: Chercher du travail
+description: 'Parler de votre travail, lire une offre d’emploi et passer un entretien, et décrire des personnes, des lieux et des choses avec des propositions relatives.'
+cefr: B1
+
+words:
+    # Lesson workplace
+    - { text: reunión, gloss: réunion }
+    - { text: reuniones, gloss: réunions, lemma: reunión }
+    - { text: cliente, gloss: client }
+    - { text: clientes, gloss: clients, lemma: cliente }
+    - { text: proyecto, gloss: projet }
+    - { text: equipo, gloss: équipe ; équipement }
+    - { text: horario, gloss: horaires ; emploi du temps }
+    - { text: jefa, gloss: patronne ; cheffe, lemma: jefe }
+    - { text: compañeros, gloss: collègues ; camarades, lemma: compañero }
+    - { text: donde, gloss: où (hors question) }
+    - { text: empresas, gloss: entreprises, lemma: empresa }
+    - { text: quien, gloss: 'qui (après une préposition : con quien)' }
+
+    # Lesson lo-que
+    - { text: lo que, gloss: ce que ; ce qui }
+    - { text: el que, gloss: celui qui ; celui que }
+    - { text: la que, gloss: celle qui ; celle que }
+    - { text: los que, gloss: ceux qui ; ceux que }
+    - { text: las que, gloss: celles qui ; celles que }
+    - { text: lo único, gloss: la seule chose }
+    - { text: único, gloss: seul ; unique }
+    - { text: todo lo que, gloss: tout ce que ; tout ce qui }
+    - { text: elegir, gloss: choisir }
+    - { text: elegí, gloss: j’ai choisi, lemma: elegir }
+    - { text: tuyo, gloss: le tien ; à toi }
+    - { text: sueldo, gloss: salaire }
+    - { text: necesites, gloss: que tu aies besoin (que necesites), lemma: necesitar }
+    - { text: simpáticos, gloss: sympathiques, lemma: simpático }
+
+    # Lesson looking-for
+    - { text: alguien, gloss: quelqu’un }
+    - { text: ningún, gloss: aucun (devant un nom masculin) }
+    - { text: ninguna, gloss: aucune, lemma: ninguno }
+    - { text: ninguno, gloss: aucun ; personne }
+    - { text: anuncio, gloss: annonce ; publicité }
+    - { text: camarero, gloss: serveur }
+    - { text: camareros, gloss: serveurs, lemma: camarero }
+    - { text: camarera, gloss: serveuse, lemma: camarero }
+    - { text: dependiente, gloss: vendeur }
+    - { text: dependienta, gloss: vendeuse, lemma: dependiente }
+    - { text: terraza, gloss: terrasse ; balcon }
+    - { text: busco, gloss: je cherche, lemma: buscar }
+    - { text: buscan, gloss: ils cherchent, lemma: buscar }
+    - { text: buscamos, gloss: nous cherchons, lemma: buscar }
+    - { text: buscando, gloss: en train de chercher, lemma: buscar }
+    - { text: arreglar, gloss: réparer }
+    - { text: entienda, gloss: qu’il comprenne (que me entienda), lemma: entender }
+    - { text: conozca, gloss: que je connaisse ; qu’il connaisse (que conozca), lemma: conocer }
+    - { text: ordenadores, gloss: ordinateurs (en Espagne), lemma: ordenador }
+    - { text: puede, gloss: il peut ; elle peut ; vous pouvez (usted) ; peut-être, lemma: poder }
+
+    # Lesson interview
+    - { text: entrevista, gloss: entretien ; interview }
+    - { text: entrevista de trabajo, gloss: entretien d’embauche }
+    - { text: currículum, gloss: CV }
+    - { text: contrato, gloss: contrat }
+    - { text: responsable, gloss: responsable ; sérieux }
+    - { text: puntual, gloss: ponctuel }
+    - { text: puntuales, gloss: ponctuels, lemma: puntual }
+    - { text: punto fuerte, gloss: point fort }
+    - { text: fuerte, gloss: fort }
+    - { text: trabajo en equipo, gloss: travail d’équipe }
+    - { text: a tiempo completo, gloss: à temps plein }
+    - { text: a tiempo parcial, gloss: à temps partiel }
+    - { text: a media jornada, gloss: à mi-temps (en Espagne) }
+    - { text: jornada, gloss: journée (de travail) }
+    - { text: completo, gloss: complet }
+    - { text: parcial, gloss: partiel }
+    - { text: enviado, gloss: envoyé, lemma: enviar }
+    - { text: quiera, gloss: que je veuille ; qu’il veuille (que quiera), lemma: querer }
+    - { text: mañanas, gloss: 'matins (por las mañanas : le matin)', lemma: mañana }
+
+    # Lesson with-whom
+    - { text: quienes, gloss: 'qui (au pluriel, après une préposition : con quienes)' }
+    - { text: amable, gloss: aimable ; gentil }
+    - { text: presentar, gloss: présenter }
+    - { text: presento, gloss: 'je présente (te presento a : je te présente)', lemma: presentar }
+    - { text: chico, gloss: garçon ; jeune homme }
+    - { text: chica, gloss: fille ; jeune femme, lemma: chico }
+    - { text: ofrecer, gloss: offrir ; proposer }
+    - { text: ofrecemos, gloss: nous offrons ; nous proposons, lemma: ofrecer }
+    - { text: ambiente, gloss: ambiance ; environnement }
+    - { text: interesar, gloss: intéresser }
+    - { text: interesa, gloss: 'ça intéresse (si te interesa : si ça t’intéresse)', lemma: interesar }
+    - { text: envíanos, gloss: envoie-nous, lemma: enviar }
+    - { text: asunto, gloss: objet (d’un e-mail) ; affaire }
+    - { text: página web, gloss: site web ; site internet }
+    - { text: página, gloss: page }
+    - { text: web, gloss: web ; site }
+    - { text: termino, gloss: je finis ; je termine, lemma: terminar }
+    - { text: clases, gloss: cours, lemma: clase }
+    - { text: perfecto, gloss: parfait }
+    - { text: envío, gloss: j’envoie ; envoi ; livraison, lemma: enviar }
+    - { text: llamarme, gloss: m’appeler, lemma: llamar }
+    - { text: cualquier, gloss: 'n’importe quel (cualquier hora : n’importe quelle heure)' }
+    - { text: saludo, gloss: 'salutation (un saludo : cordialement)' }
+    - { text: extranjeros, gloss: étrangers, lemma: extranjero }
+    - { text: busca, gloss: il cherche ; elle cherche, lemma: buscar }
+    - { text: necesitan, gloss: ils ont besoin ; vous avez besoin (ustedes), lemma: necesitar }
+    - { text: pueden, gloss: ils peuvent ; vous pouvez (ustedes), lemma: poder }
+    - { text: preparaba, gloss: je préparais ; il préparait, lemma: preparar }
+    - { text: profesores, gloss: professeurs, lemma: profesor }
+    - { text: preparar, gloss: préparer }
+
+lessons:
+    - id: workplace
+      title: Au travail
+      tip: >-
+          Là où le français choisit entre « qui » et « que », l’espagnol dit toujours que : la mujer que
+          trabaja conmigo, « la femme qui travaille avec moi » ; el proyecto que tenemos, « le projet que nous
+          avons ». Ne traduisez pas « qui » par quien dans ces phrases : quien ne s’emploie qu’après une
+          préposition ou entre virgules. Pour un lieu, « où » se dit donde, sans accent : la oficina donde
+          trabajo.
+      words:
+          [reunión, reuniones, cliente, clientes, proyecto, equipo, horario, jefa, compañeros, donde, empresas, quien]
+      exercises:
+          - id: workplace-01
+            type: choose
+            prompt: La mujer que trabaja conmigo es de Perú.
+            choices:
+                - La femme qui travaille avec moi est péruvienne.
+                - La femme qui travaillait avec moi était péruvienne.
+                - La femme pour qui je travaille est péruvienne.
+            answer: La femme qui travaille avec moi est péruvienne.
+
+          - id: workplace-02
+            type: match
+            pairs:
+                - [reunión, réunion]
+                - [cliente, client]
+                - [proyecto, projet]
+                - [equipo, équipe]
+                - [horario, horaires]
+
+          - id: workplace-03
+            type: gap
+            text: Esta es la oficina ___ trabajo.
+            translation: Voici le bureau où je travaille.
+            choices: [donde, que, quien]
+            answers: [donde]
+
+          - id: workplace-04
+            type: translate
+            from: es
+            prompt: El proyecto que tenemos ahora es muy interesante.
+            answers:
+                - 'Le projet que [nous avons|nous faisons|on a] en ce moment est très intéressant.'
+                - 'Le projet sur lequel [nous travaillons|on travaille] en ce moment est très intéressant.'
+
+          - id: workplace-05
+            type: build
+            from: fr
+            prompt: Ma patronne est une femme qui travaille beaucoup.
+            answer: Mi jefa es una mujer que trabaja mucho.
+            distractors: [quien, jefe]
+
+          - id: workplace-06
+            type: listen
+            mode: type
+            text: Tengo una reunión con un cliente a las diez.
+            translation: J’ai une réunion avec un client à dix heures.
+
+          - id: workplace-07
+            type: translate
+            from: fr
+            prompt: Le restaurant où nous avons déjeuné est près du bureau.
+            answers: [El restaurante donde comimos está cerca de la oficina.]
+
+          - id: workplace-08
+            type: choose
+            from: fr
+            prompt: l’homme qui habite à côté
+            choices:
+                - el hombre que vive al lado
+                - el hombre quien vive al lado
+                - el hombre donde vive al lado
+            answer: el hombre que vive al lado
+
+          - id: workplace-09
+            type: translate
+            from: es
+            prompt: Mi horario es de nueve a cinco.
+            answers:
+                - '[Mes horaires sont|Je travaille] de neuf heures à dix-sept heures.'
+                - '[Mes horaires sont|Je travaille] de neuf heures à cinq heures.'
+                - '[Mes horaires sont|Je travaille] de 9 h à 17 h.'
+
+          - id: workplace-10
+            type: gap
+            text: Es un trabajo ___ me gusta mucho.
+            translation: C’est un travail qui me plaît beaucoup.
+            answers: [que]
+
+          - id: workplace-11
+            type: translate
+            from: fr
+            prompt: Nous travaillons dans une équipe de dix personnes.
+            answers: [Trabajamos en un equipo de diez personas.]
+
+          - id: workplace-12
+            type: translate
+            from: es
+            prompt: La ciudad donde vivo tiene muchas empresas.
+            answers:
+                - 'La ville où [j’habite|je vis] a beaucoup d’entreprises.'
+                - 'Dans la ville où [j’habite|je vis], il y a beaucoup d’entreprises.'
+
+          - id: workplace-13
+            type: speak
+            text: La empresa donde trabajo tiene clientes en todo el mundo.
+            translation: L’entreprise où je travaille a des clients dans le monde entier.
+
+    - id: lo-que
+      title: Ce qui me plaît le plus
+      tip: >-
+          Lo que traduit « ce que » et « ce qui » : lo que más me gusta es el horario, « ce qui me plaît le
+          plus, ce sont les horaires ». Notez qu’après lo que, l’espagnol n’a pas besoin de « c’est ». El que,
+          la que, los que et las que traduisent « celui qui », « celle que », « ceux qui » et s’accordent avec
+          ce qu’ils remplacent : ¿Qué chaqueta? La que está en la silla, « celle qui est sur la chaise ».
+      words:
+          [
+              lo que,
+              el que,
+              la que,
+              los que,
+              las que,
+              lo único,
+              único,
+              todo lo que,
+              elegir,
+              elegí,
+              tuyo,
+              sueldo,
+              necesites,
+              simpáticos,
+          ]
+      exercises:
+          - id: lo-que-01
+            type: choose
+            prompt: Lo que más me gusta de mi trabajo es el equipo.
+            choices:
+                - 'Ce qui me plaît le plus dans mon travail, c’est l’équipe.'
+                - J’aime mon travail plus que l’équipe.
+                - C’est l’équipe qui aime le plus mon travail.
+            answer: 'Ce qui me plaît le plus dans mon travail, c’est l’équipe.'
+
+          - id: lo-que-02
+            type: match
+            pairs:
+                - [lo que, ce que]
+                - [el que, celui qui]
+                - [lo único, la seule chose]
+                - [todo lo que, tout ce que]
+                - [elegir, choisir]
+
+          - id: lo-que-03
+            type: gap
+            text: No entiendo ___ dices.
+            translation: Je ne comprends pas ce que tu dis.
+            choices: [lo que, el que, que]
+            answers: [lo que]
+
+          - id: lo-que-04
+            type: translate
+            from: es
+            prompt: '¿Qué ordenador es el tuyo? El que está en la mesa.'
+            answers:
+                - 'C’est quel ordinateur, le tien ? Celui qui est sur la table.'
+                - 'Quel ordinateur est le tien ? Celui qui est sur la table.'
+                - 'Lequel est ton ordinateur ? Celui qui est sur la table.'
+
+          - id: lo-que-05
+            type: build
+            from: fr
+            prompt: Tout ce dont tu as besoin est ici.
+            answer: Todo lo que necesitas está aquí.
+            distractors: [necesites, es]
+
+          - id: lo-que-06
+            type: listen
+            mode: pick
+            text: Los que trabajan aquí son muy simpáticos.
+            translation: Les gens qui travaillent ici sont très sympathiques.
+            choices:
+                - Los que trabajan aquí son muy simpáticos.
+                - Las que trabajan aquí son muy simpáticas.
+                - Los que trabajaban aquí eran muy simpáticos.
+
+          - id: lo-que-07
+            type: translate
+            from: fr
+            prompt: C’est ce que je veux.
+            answers: [Eso es lo que quiero., Es lo que quiero.]
+
+          - id: lo-que-08
+            type: choose
+            from: fr
+            prompt: 'Quelles chaussures ? Celles qui sont à côté de la porte.'
+            choices:
+                - '¿Qué zapatos? Los que están en la puerta.'
+                - '¿Qué zapatos? Lo que están en la puerta.'
+                - '¿Qué zapatos? Las que están en la puerta.'
+            answer: '¿Qué zapatos? Los que están en la puerta.'
+
+          - id: lo-que-09
+            type: translate
+            from: es
+            prompt: Lo único que no me gusta es el sueldo.
+            answers:
+                - 'La seule chose qui ne me plaît pas, c’est le salaire.'
+                - 'La seule chose que je n’aime pas, c’est le salaire.'
+                - 'Le seul truc qui ne me plaît pas, c’est le salaire.'
+
+          - id: lo-que-10
+            type: gap
+            text: '¿Qué casa es? ___ que tiene el jardín grande.'
+            translation: 'C’est quelle maison ? Celle qui a le grand jardin.'
+            answers: [La]
+
+          - id: lo-que-11
+            type: translate
+            from: fr
+            prompt: Ce que tu dis est vrai.
+            answers: [Lo que dices es verdad., Es verdad lo que dices.]
+
+          - id: lo-que-12
+            type: translate
+            from: es
+            prompt: Elegí el trabajo que tenía mejor horario.
+            answers:
+                - 'J’ai choisi le travail qui avait [les meilleurs horaires|de meilleurs horaires].'
+                - 'J’ai choisi le poste qui avait [les meilleurs horaires|de meilleurs horaires].'
+
+          - id: lo-que-13
+            type: speak
+            text: Lo que más me gusta de mi trabajo son mis compañeros.
+            translation: 'Ce qui me plaît le plus dans mon travail, ce sont mes collègues.'
+
+    - id: looking-for
+      title: Quelqu’un qui parle anglais
+      tip: >-
+          Ici, l’espagnol fonctionne comme le français soutenu : « je cherche quelqu’un qui sache ». Quand on
+          cherche quelqu’un ou quelque chose sans savoir s’il existe, le verbe après que se met au
+          subjonctif : busco a alguien que hable inglés. Quand il existe, on garde l’indicatif : conozco a
+          alguien que habla inglés. Ningún et ninguna, « aucun », « aucune », font de même : no hay ningún
+          trabajo que me guste. Et n’oubliez pas le a devant alguien.
+      words:
+          [
+              alguien,
+              ningún,
+              ninguna,
+              ninguno,
+              anuncio,
+              camarero,
+              camareros,
+              camarera,
+              dependiente,
+              dependienta,
+              terraza,
+              busco,
+              buscan,
+              buscamos,
+              buscando,
+              arreglar,
+              entienda,
+              conozca,
+              ordenadores,
+              puede,
+          ]
+      exercises:
+          - id: looking-for-01
+            type: choose
+            prompt: Busco un piso que tenga terraza.
+            choices:
+                - Je cherche un appartement avec une terrasse.
+                - J’ai trouvé un appartement avec une terrasse.
+                - J’habite dans un appartement avec une terrasse.
+            answer: Je cherche un appartement avec une terrasse.
+
+          - id: looking-for-02
+            type: match
+            pairs:
+                - [alguien, quelqu’un]
+                - [ninguno, aucun]
+                - [anuncio, annonce]
+                - [camarero, serveur]
+                - [dependienta, vendeuse]
+
+          - id: looking-for-03
+            type: gap
+            text: Necesitamos una persona que ___ alemán.
+            translation: Nous avons besoin d’une personne qui parle allemand.
+            choices: [hable, habla, habló]
+            answers: [hable]
+
+          - id: looking-for-04
+            type: translate
+            from: es
+            prompt: Conozco a alguien que trabaja en esa empresa.
+            answers:
+                - Je connais quelqu’un qui travaille dans cette entreprise.
+                - Je connais quelqu’un qui travaille pour cette entreprise.
+
+          - id: looking-for-05
+            type: build
+            from: fr
+            prompt: 'Est-ce qu’il y a quelqu’un qui puisse m’aider ?'
+            answer: '¿Hay alguien que pueda ayudarme?'
+            distractors: [puede, nadie]
+
+          - id: looking-for-06
+            type: listen
+            mode: type
+            text: No hay ningún restaurante que abra los lunes.
+            translation: Il n’y a aucun restaurant qui ouvre le lundi.
+
+          - id: looking-for-07
+            type: translate
+            from: fr
+            prompt: Je cherche un travail qui me plaise.
+            answers: ['[Busco|Estoy buscando] un trabajo que me guste.']
+
+          - id: looking-for-08
+            type: choose
+            from: fr
+            prompt: J’ai un ami qui habite à Lima.
+            choices:
+                - Tengo un amigo que vive en Lima.
+                - Tengo un amigo que viva en Lima.
+                - Tengo un amigo quien vive en Lima.
+            answer: Tengo un amigo que vive en Lima.
+
+          - id: looking-for-09
+            type: translate
+            from: es
+            prompt: El anuncio dice que buscan camareros con experiencia.
+            answers:
+                - 'L’annonce dit qu’ils cherchent des serveurs [avec de l’expérience|expérimentés].'
+                - 'L’annonce dit qu’ils recherchent des serveurs [avec de l’expérience|expérimentés].'
+
+          - id: looking-for-10
+            type: gap
+            text: '¿Conoces a alguien que ___ arreglar ordenadores?'
+            translation: 'Tu connais quelqu’un qui sache réparer les ordinateurs ?'
+            answers: [sepa]
+
+          - id: looking-for-11
+            type: translate
+            from: fr
+            prompt: Il n’y a personne qui me comprenne.
+            answers: [No hay nadie que me entienda.]
+
+          - id: looking-for-12
+            type: translate
+            from: es
+            prompt: Quiero una casa que esté cerca del centro.
+            answers:
+                - Je veux une maison qui soit près du centre.
+                - Je veux une maison près du centre.
+                - Je voudrais une maison qui soit près du centre.
+
+          - id: looking-for-13
+            type: speak
+            text: Buscamos a alguien que tenga experiencia y que hable inglés.
+            translation: Nous cherchons quelqu’un qui ait de l’expérience et qui parle anglais.
+
+    - id: interview
+      title: L’entretien d’embauche
+      tip: >-
+          Un entretien d’embauche se passe en général en usted : ¿Por qué quiere trabajar con nosotros?,
+          « pourquoi voulez-vous travailler avec nous ? ». Le CV se dit el currículum, un temps plein a tiempo
+          completo, et un temps partiel a tiempo parcial ou, en Espagne, a media jornada. Faux ami : el
+          sueldo, c’est le salaire, rien à voir avec les soldes. Et un puesto, c’est un poste.
+      words:
+          [
+              entrevista,
+              entrevista de trabajo,
+              currículum,
+              contrato,
+              responsable,
+              puntual,
+              puntuales,
+              punto fuerte,
+              fuerte,
+              trabajo en equipo,
+              a tiempo completo,
+              a tiempo parcial,
+              a media jornada,
+              jornada,
+              completo,
+              parcial,
+              enviado,
+              quiera,
+              mañanas,
+          ]
+      exercises:
+          - id: interview-01
+            type: choose
+            prompt: Mañana tengo una entrevista de trabajo.
+            choices:
+                - 'Demain, j’ai un entretien d’embauche.'
+                - 'Hier, j’ai eu un entretien d’embauche.'
+                - 'Demain, je commence un nouveau travail.'
+            answer: 'Demain, j’ai un entretien d’embauche.'
+
+          - id: interview-02
+            type: match
+            pairs:
+                - [entrevista, entretien]
+                - [contrato, contrat]
+                - [sueldo, salaire]
+                - [puntual, ponctuel]
+                - [responsable, sérieux]
+
+          - id: interview-03
+            type: gap
+            text: '¿Por qué ___ trabajar con nosotros?'
+            translation: 'Pourquoi voulez-vous travailler avec nous ?'
+            choices: [quiere, quieres, quiera]
+            answers: [quiere]
+
+          - id: interview-04
+            type: translate
+            from: es
+            prompt: Es un trabajo a tiempo completo con un contrato de un año.
+            answers:
+                - C’est un travail à temps plein avec un contrat d’un an.
+                - C’est un poste à temps plein avec un contrat d’un an.
+
+          - id: interview-05
+            type: build
+            from: fr
+            prompt: Je suis une personne sérieuse et ponctuelle.
+            answer: Soy una persona responsable y puntual.
+            distractors: [estoy, puntuales]
+
+          - id: interview-06
+            type: listen
+            mode: type
+            text: Le he enviado mi currículum por correo.
+            translation: Je vous ai envoyé mon CV par e-mail.
+
+          - id: interview-07
+            type: translate
+            from: fr
+            prompt: 'Mon point fort, c’est le travail d’équipe.'
+            answers:
+                - Mi punto fuerte es el trabajo en equipo.
+                - Mi punto fuerte es trabajar en equipo.
+
+          - id: interview-08
+            type: choose
+            from: fr
+            prompt: 'Quelles langues parlez-vous ? (à une personne que vous vouvoyez)'
+            choices:
+                - '¿Qué idiomas habla?'
+                - '¿Qué idiomas hablas?'
+                - '¿Qué idiomas hablan?'
+            answer: '¿Qué idiomas habla?'
+
+          - id: interview-09
+            type: translate
+            from: es
+            prompt: 'El puesto es a media jornada, por las mañanas.'
+            answers:
+                - 'Le poste est à mi-temps, le matin.'
+                - 'C’est un poste à mi-temps, le matin.'
+                - 'Le poste est à temps partiel, le matin.'
+                - 'C’est un poste à temps partiel, le matin.'
+
+          - id: interview-10
+            type: gap
+            text: Tengo tres años de ___ como camarero.
+            translation: J’ai trois ans d’expérience comme serveur.
+            answers: [experiencia]
+
+          - id: interview-11
+            type: translate
+            from: fr
+            prompt: 'Quand pouvez-vous commencer ? (à une personne que vous vouvoyez)'
+            answers:
+                - '¿Cuándo puede empezar?'
+                - '¿Cuándo podría empezar?'
+                - '¿Cuándo puede usted empezar?'
+                - '¿Cuándo podría usted empezar?'
+
+          - id: interview-12
+            type: translate
+            from: es
+            prompt: '¿Cuál es el sueldo?'
+            answers:
+                - 'Quel est le salaire ?'
+                - 'C’est combien, le salaire ?'
+                - 'Le salaire est de combien ?'
+
+          - id: interview-13
+            type: speak
+            text: Buenos días. Vengo por la entrevista de trabajo.
+            translation: Bonjour. Je viens pour l’entretien d’embauche.
+
+    - id: with-whom
+      title: Les gens avec qui je travaille
+      tip: >-
+          Après une préposition, le français dit « avec qui », « pour laquelle », « dans lequel » ; l’espagnol
+          dit con quien ou con el que, para la que, en el que. La empresa para la que trabajo, « l’entreprise
+          pour laquelle je travaille ». Et « dont » n’a pas d’équivalent en un mot : on dit del que, de la que
+          ou de quien. El chico del que te hablé, « le garçon dont je t’ai parlé ».
+      words:
+          [
+              quienes,
+              amable,
+              presentar,
+              presento,
+              chico,
+              chica,
+              ofrecer,
+              ofrecemos,
+              ambiente,
+              interesar,
+              interesa,
+              envíanos,
+              asunto,
+              página web,
+              página,
+              web,
+              termino,
+              clases,
+              perfecto,
+              envío,
+              llamarme,
+              cualquier,
+              saludo,
+              extranjeros,
+              busca,
+              necesitan,
+              pueden,
+              preparaba,
+              profesores,
+              preparar,
+          ]
+      exercises:
+          - id: with-whom-01
+            type: choose
+            prompt: Esta es la empresa para la que trabajo.
+            choices:
+                - Voici l’entreprise pour laquelle je travaille.
+                - Voici l’entreprise qui travaille pour moi.
+                - Cette entreprise travaille pour moi.
+            answer: Voici l’entreprise pour laquelle je travaille.
+
+          - id: with-whom-02
+            type: match
+            pairs:
+                - [con quien, avec qui]
+                - [para la que, pour laquelle]
+                - [en el que, dans lequel]
+                - [del que, dont]
+                - [amable, aimable]
+
+          - id: with-whom-03
+            type: gap
+            text: El compañero con ___ vivo es de Chile.
+            translation: Le collègue avec qui je vis est chilien.
+            choices: [quien, que, quienes]
+            answers: [quien]
+
+          - id: with-whom-04
+            type: translate
+            from: es
+            prompt: La ciudad en la que nací es muy pequeña.
+            answers:
+                - 'La ville où je suis [né|née] est très petite.'
+                - 'La ville dans laquelle je suis [né|née] est très petite.'
+
+          - id: with-whom-05
+            type: build
+            from: fr
+            prompt: Les amis avec qui je voyage sont mexicains.
+            answer: Los amigos con los que viajo son de México.
+            distractors: [viajé, las]
+
+          - id: with-whom-06
+            type: listen
+            mode: pick
+            text: Ese es el chico del que te hablé.
+            translation: C’est le garçon dont je t’ai parlé.
+            choices:
+                - Ese es el chico del que te hablé.
+                - Ese es el chico que te habló.
+                - Esa es la chica de la que te hablé.
+
+          - id: with-whom-07
+            type: translate
+            from: fr
+            prompt: L’entreprise pour laquelle je travaille est très grande.
+            answers: ['La empresa [para la que|en la que|donde] trabajo es muy grande.']
+
+          - id: with-whom-08
+            type: choose
+            from: fr
+            prompt: la raison pour laquelle j’apprends l’espagnol
+            choices:
+                - la razón por la que aprendo español
+                - la razón para que aprendo español
+                - la razón porque aprendo español
+            answer: la razón por la que aprendo español
+
+          - id: with-whom-09
+            type: translate
+            from: es
+            prompt: 'Mis compañeros, con quienes como todos los días, son muy divertidos.'
+            answers:
+                - 'Mes collègues, avec qui je déjeune tous les jours, sont très [drôles|marrants|amusants].'
+                - 'Mes collègues, avec lesquels je déjeune tous les jours, sont très [drôles|marrants|amusants].'
+                - 'Mes collègues, avec qui je mange tous les jours, sont très [drôles|marrants|amusants].'
+
+          - id: with-whom-10
+            type: gap
+            text: Es la mesa en ___ que trabajo.
+            translation: C’est la table à laquelle je travaille.
+            answers: [la]
+
+          - id: with-whom-11
+            type: translate
+            from: fr
+            prompt: La personne à qui j’ai parlé était très aimable.
+            answers: ['La persona con [la que|quien] hablé [fue|era] muy amable.']
+
+          - id: with-whom-12
+            type: translate
+            from: es
+            prompt: 'Te presento a Laura, la compañera con la que trabajo.'
+            answers:
+                - 'Je te présente Laura, la collègue avec qui je travaille.'
+                - 'Je te présente Laura, la collègue avec laquelle je travaille.'
+
+          - id: with-whom-13
+            type: speak
+            text: Esta es la oficina en la que trabajo y estos son mis compañeros.
+            translation: 'Voici le bureau dans lequel je travaille, et voici mes collègues.'
+
+reading:
+    title: Un anuncio y una respuesta
+    text: |
+        Escuela de idiomas en Madrid busca profesor o profesora de español para extranjeros. Buscamos a una persona que tenga experiencia, que sea responsable y que sepa trabajar en equipo. Ofrecemos un contrato de un año a media jornada, por las tardes, y un buen ambiente de trabajo. Si te interesa, envíanos tu currículum antes del 15 de junio.
+        Asunto: Puesto de profesora de español
+        Buenos días:
+        Me llamo Valeria y soy de Buenos Aires. Les escribo por el anuncio que vi ayer en su página web.
+        Este año termino la carrera de Inglés en la universidad, y el año pasado di clases de español a extranjeros en una escuela de mi barrio. Fue una experiencia que me encantó: lo que más me gustó fue conocer a gente de todo el mundo.
+        Creo que soy la persona que buscan. Soy responsable y puntual, hablo español, inglés y un poco de italiano, y me gusta mucho trabajar en equipo. Además, el horario de tarde es perfecto para mí, porque por las mañanas quiero estudiar alemán.
+        Estoy en Madrid desde enero y puedo empezar a trabajar en julio. En la escuela de mi barrio preparaba las clases con otros profesores y aprendí mucho de ellos.
+        Les envío mi currículum. Si necesitan algo más, pueden llamarme a cualquier hora.
+        Muchas gracias por su tiempo.
+        Un saludo,
+        Valeria
+
+test:
+    - id: job-search-test-01
+      type: choose
+      prompt: Busco a alguien que sepa cocinar.
+      choices:
+          - Je cherche quelqu’un qui sache cuisiner.
+          - Je connais quelqu’un qui sait cuisiner.
+          - Je cherche quelque chose à cuisiner.
+      answer: Je cherche quelqu’un qui sache cuisiner.
+
+    - id: job-search-test-02
+      type: gap
+      text: La empresa ___ trabaja mi madre es muy grande.
+      translation: L’entreprise où travaille ma mère est très grande.
+      choices: [donde, que, quien]
+      answers: [donde]
+
+    - id: job-search-test-03
+      type: translate
+      from: fr
+      prompt: 'Ce dont j’ai besoin, c’est d’un nouveau travail.'
+      answers:
+          - Lo que necesito es un trabajo nuevo.
+          - Lo que necesito es un nuevo trabajo.
+
+    - id: job-search-test-04
+      type: translate
+      from: es
+      prompt: El chico con quien hablé ayer es mi nuevo jefe.
+      answers:
+          - 'Le [garçon|jeune homme|type] à qui j’ai parlé hier est mon nouveau [patron|chef].'
+          - 'Le [garçon|jeune homme|type] avec qui j’ai parlé hier est mon nouveau [patron|chef].'
+
+    - id: job-search-test-05
+      type: build
+      from: fr
+      prompt: 'Est-ce qu’il y a quelqu’un qui parle allemand ?'
+      answer: '¿Hay alguien que hable alemán?'
+      distractors: [habla, nadie]
+
+    - id: job-search-test-06
+      type: listen
+      mode: type
+      text: Tengo una entrevista de trabajo el lunes a las diez.
+      translation: J’ai un entretien d’embauche lundi à dix heures.
+
+    - id: job-search-test-07
+      type: choose
+      from: fr
+      prompt: 'Celle qui me plaît, c’est la bleue.'
+      choices:
+          - La que me gusta es la azul.
+          - Lo que me gusta es la azul.
+          - Quien me gusta es la azul.
+      answer: La que me gusta es la azul.
+
+    - id: job-search-test-08
+      type: gap
+      text: No hay ningún trabajo que me ___.
+      translation: Il n’y a aucun travail qui me plaise.
+      answers: [guste]
+
+    - id: job-search-test-09
+      type: translate
+      from: fr
+      prompt: L’appartement où j’habite a une terrasse.
+      answers:
+          - 'El piso [en el que|donde] vivo tiene terraza.'
+          - 'El piso [en el que|donde] vivo tiene una terraza.'
+
+    - id: job-search-test-10
+      type: translate
+      from: es
+      prompt: Es un trabajo a tiempo parcial con un buen sueldo.
+      answers:
+          - C’est un travail à temps partiel avec un bon salaire.
+          - C’est un poste à temps partiel avec un bon salaire.
+          - C’est un travail à mi-temps avec un bon salaire.
+
+    - id: job-search-test-11
+      type: match
+      pairs:
+          - [currículum, CV]
+          - [equipo, équipe]
+          - [reunión, réunion]
+          - [alguien, quelqu’un]
+
+    - id: job-search-test-12
+      type: speak
+      text: Lo que más me gusta es el ambiente de trabajo.
+      translation: 'Ce qui me plaît le plus, c’est l’ambiance de travail.'
