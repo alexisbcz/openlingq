@@ -1,0 +1,737 @@
+id: stories
+title: Raconter une histoire
+description: Raconter et lire des histoires, avec le prétérit des verbes de modalité, des verbes réguliers et des verbes irréguliers courants.
+cefr: B1
+words:
+    - { text: konnte, gloss: '(ich, er, sie, es) pouvais, pouvait; a pu', lemma: können }
+    - { text: konntest, gloss: (du) pouvais; as pu, lemma: können }
+    - { text: konnten, gloss: '(wir, sie, Sie) pouvions, pouvaient, pouviez; avons pu, ont pu', lemma: können }
+    - { text: musste, gloss: '(ich, er, sie, es) devais, devait; a dû', lemma: müssen }
+    - { text: musstest, gloss: (du) devais; as dû, lemma: müssen }
+    - { text: mussten, gloss: '(wir, sie, Sie) devions, devaient, deviez; avons dû, ont dû', lemma: müssen }
+    - { text: wollte, gloss: '(ich, er, sie, es) voulais, voulait; a voulu', lemma: wollen }
+    - { text: wolltest, gloss: (du) voulais; as voulu, lemma: wollen }
+    - { text: wollten, gloss: '(wir, sie, Sie) voulions, voulaient, vouliez', lemma: wollen }
+    - { text: durfte, gloss: '(ich, er, sie, es) avais, avait le droit de; pouvait', lemma: dürfen }
+    - { text: durften, gloss: '(wir, sie, Sie) avions, avaient, aviez le droit de', lemma: dürfen }
+    - {
+          text: sollte,
+          gloss: '(ich, er, sie, es) devais, devait (on me l’avait demandé); devrais, devrait',
+          lemma: sollen,
+      }
+    - { text: solltest, gloss: (du) devais (on te l’avait demandé); devrais, lemma: sollen }
+    - { text: doch, gloss: pourtant; quand même; si (en réponse à une question négative); (renforce une remarque) }
+    - { text: machte, gloss: '(ich, er, sie, es) faisais, faisait; a fait', lemma: machen }
+    - { text: machten, gloss: '(wir, sie, Sie) faisions, faisaient, faisiez; avons fait, ont fait', lemma: machen }
+    - { text: sagte, gloss: '(ich, er, sie, es) disais, disait; a dit', lemma: sagen }
+    - { text: fragte, gloss: '(ich, er, sie, es) demandais, demandait; a demandé', lemma: fragen }
+    - { text: wohnte, gloss: '(ich, er, sie, es) habitais, habitait', lemma: wohnen }
+    - { text: wohnten, gloss: '(wir, sie, Sie) habitions, habitaient, habitiez', lemma: wohnen }
+    - { text: arbeitete, gloss: '(ich, er, sie, es) travaillais, travaillait', lemma: arbeiten }
+    - { text: spielte, gloss: '(ich, er, sie, es) jouais, jouait', lemma: spielen }
+    - { text: spielten, gloss: '(wir, sie, Sie) jouions, jouaient, jouiez', lemma: spielen }
+    - { text: kaufte, gloss: '(ich, er, sie, es) achetais, achetait; a acheté', lemma: kaufen }
+    - { text: warten, gloss: 'attendre (warten auf : attendre quelque chose ou quelqu’un)' }
+    - { text: wartete, gloss: '(ich, er, sie, es) attendais, attendait; a attendu', lemma: warten }
+    - {
+          text: warteten,
+          gloss: '(wir, sie, Sie) attendions, attendaient, attendiez; avons attendu, ont attendu',
+          lemma: warten,
+      }
+    - { text: erzählte, gloss: '(ich, er, sie, es) racontais, racontait; a raconté', lemma: erzählen }
+    - { text: lachen, gloss: rire }
+    - { text: lachte, gloss: '(ich, er, sie, es) riais, riait; a ri', lemma: lachen }
+    - { text: ging, gloss: '(ich, er, sie, es) allais, allait; est allé (à pied)', lemma: gehen }
+    - { text: gingen, gloss: '(wir, sie, Sie) allions, allaient, alliez; sommes allés, sont allés', lemma: gehen }
+    - { text: kam, gloss: '(ich, er, sie, es) venais, venait; est venu', lemma: kommen }
+    - { text: kamen, gloss: '(wir, sie, Sie) venions, venaient, veniez; sommes venus, sont venus', lemma: kommen }
+    - { text: sah, gloss: '(ich, er, sie, es) voyais, voyait; a vu', lemma: sehen }
+    - { text: fuhr, gloss: '(ich, er, sie, es) allais, allait (en véhicule); conduisait; est allé', lemma: fahren }
+    - {
+          text: fuhren,
+          gloss: '(wir, sie, Sie) allions, allaient (en véhicule); sommes allés, sont allés',
+          lemma: fahren,
+      }
+    - { text: lief, gloss: '(ich, er, sie, es) courais, courait; a couru; marchait', lemma: laufen }
+    - { text: fand, gloss: '(ich, er, sie, es) trouvais, trouvait; a trouvé', lemma: finden }
+    - { text: nahm, gloss: '(ich, er, sie, es) prenais, prenait; a pris', lemma: nehmen }
+    - { text: gab, gloss: '(ich, er, sie, es) donnais, donnait; a donné', lemma: geben }
+    - { text: es gab, gloss: il y avait; il y a eu }
+    - { text: aß, gloss: '(ich, er, sie, es) mangeais, mangeait; a mangé', lemma: essen }
+    - { text: aßen, gloss: '(wir, sie, Sie) mangions, mangeaient, mangiez; avons mangé, ont mangé', lemma: essen }
+    - { text: tranken, gloss: '(wir, sie, Sie) buvions, buvaient, buviez; avons bu, ont bu', lemma: trinken }
+    - { text: las, gloss: '(ich, er, sie, es) lisais, lisait; a lu', lemma: lesen }
+    - { text: blieb, gloss: '(ich, er, sie, es) restais, restait; est resté', lemma: bleiben }
+    - { text: wissen, gloss: savoir (un fait) }
+    - { text: weißt, gloss: (du) sais, lemma: wissen }
+    - { text: wusste, gloss: '(ich, er, sie, es) savais, savait', lemma: wissen }
+    - { text: denken, gloss: 'penser (denken an : penser à)' }
+    - { text: denke, gloss: (ich) pense, lemma: denken }
+    - { text: dachte, gloss: '(ich, er, sie, es) pensais, pensait; a pensé', lemma: denken }
+    - { text: kennen, gloss: 'connaître (une personne, un lieu)' }
+    - { text: kennst, gloss: (du) connais, lemma: kennen }
+    - { text: kannte, gloss: '(ich, er, sie, es) connaissais, connaissait', lemma: kennen }
+    - { text: bringen, gloss: apporter; emmener; amener }
+    - { text: brachte, gloss: '(ich, er, sie, es) apportais, apportait; a apporté; a emmené', lemma: bringen }
+    - { text: schreiben, gloss: écrire }
+    - { text: schrieb, gloss: '(ich, er, sie, es) écrivais, écrivait; a écrit', lemma: schreiben }
+    - { text: Brief, gloss: 'der Brief : la lettre' }
+    - { text: schlief, gloss: '(ich, er, sie, es) dormais, dormait', lemma: schlafen }
+    - { text: rief, gloss: '(ich, er, sie, es) appelais, appelait; a appelé', lemma: rufen }
+    - { text: sitzen, gloss: être assis }
+    - { text: saß, gloss: '(ich, er, sie, es) étais, était assis', lemma: sitzen }
+    - { text: plötzlich, gloss: soudain; tout à coup }
+    - { text: endlich, gloss: enfin }
+    - { text: schließlich, gloss: finalement; après tout }
+    - { text: eines Tages, gloss: un jour }
+    - { text: Glück, gloss: 'das Glück : la chance; le bonheur' }
+    - { text: zum Glück, gloss: heureusement }
+    - { text: Pech, gloss: 'das Pech : la malchance' }
+    - { text: denn, gloss: car (le verbe reste en deuxième position) }
+    - { text: voll, gloss: plein }
+    - { text: schnell, gloss: rapide; vite }
+    - { text: gerade, gloss: juste (à l’instant); en ce moment; droit }
+    - { text: schlimm, gloss: grave; mauvais }
+    - { text: Geschenk, gloss: 'das Geschenk : le cadeau' }
+    - { text: Tasche, gloss: 'die Tasche : le sac; la poche' }
+    - { text: Polizei, gloss: 'die Polizei : la police' }
+    - { text: Bahn, gloss: 'die Bahn : le chemin de fer; le train; le tram' }
+    - { text: Anruf, gloss: 'der Anruf : l’appel (téléphonique)' }
+    - { text: Information, gloss: 'die Information : l’information; l’accueil (le guichet d’information)' }
+    - { text: nervös, gloss: nerveux; tendu }
+    - { text: da, gloss: là; ici }
+    - { text: vom, gloss: du; de la (von dem) }
+    - { text: abholen, gloss: aller chercher; récupérer }
+    - { text: holten, gloss: '(wir, sie, Sie) allions, allaient chercher; sommes allés chercher', lemma: holen }
+    - { text: holte, gloss: '(ich, er, sie, es) allais, allait chercher; est allé chercher', lemma: holen }
+    - { text: holen, gloss: aller chercher }
+    - { text: abgeholt, gloss: allé chercher; récupéré (abholen), lemma: abholen }
+    - { text: steigen, gloss: 'monter; descendre (d’un véhicule, avec ein- ou aus-)' }
+    - { text: stieg, gloss: '(ich, er, sie, es) montait; descendait; est monté; est descendu', lemma: steigen }
+    - { text: aufwachen, gloss: se réveiller }
+    - { text: wachte, gloss: '(ich, er, sie, es) se réveillait; s’est réveillé (dans wachte … auf)', lemma: aufwachen }
+    - { text: aufgewacht, gloss: réveillé (aufwachen), lemma: aufwachen }
+    - { text: einschlafen, gloss: s’endormir }
+    - { text: ankam, gloss: '(ich, er, sie, es) arrivais, arrivait; est arrivé', lemma: ankommen }
+    - { text: seine, gloss: 'sa, ses (avec un mot en die, et au pluriel)', lemma: sein }
+    - { text: ganze, gloss: toute; entière (avec un mot en die), lemma: ganz }
+lessons:
+    - id: could
+      title: Je pouvais, je devais, je voulais
+      tip: 'Au passé, les verbes de modalité s’emploient presque toujours au prétérit, le Präteritum, et non au Perfekt. Ils perdent leur Umlaut et ajoutent -te : können, konnte ; müssen, musste ; dürfen, durfte ; wollen, wollte ; sollen, sollte. Ich et er ont la même forme : ich konnte, er konnte, du konntest, wir konnten. Le prétérit allemand n’a qu’une forme là où le français choisit entre imparfait et passé composé : Ich konnte nicht kommen, c’est « je ne pouvais pas venir » ou « je n’ai pas pu venir », selon le contexte.'
+      words:
+          [
+              konnte,
+              konntest,
+              konnten,
+              musste,
+              musstest,
+              mussten,
+              wollte,
+              wolltest,
+              wollten,
+              durfte,
+              durften,
+              sollte,
+              solltest,
+              doch,
+          ]
+      exercises:
+          - id: could-01
+            type: choose
+            prompt: Ich konnte gestern nicht kommen.
+            choices: [Je n’ai pas pu venir hier., Je ne peux pas venir demain., Je n’ai pas voulu venir hier.]
+            answer: Je n’ai pas pu venir hier.
+          - id: could-02
+            type: match
+            pairs:
+                - [konnte, pouvait]
+                - [musste, devait]
+                - [wollte, voulait]
+                - [durfte, avait le droit de]
+                - [sollte, était censé]
+          - id: could-03
+            type: gap
+            text: Als Kind ___ ich nicht fernsehen.
+            translation: Enfant, je n’avais pas le droit de regarder la télé.
+            choices: [durfte, darf, dürfen]
+            answers: [durfte]
+          - id: could-04
+            type: translate
+            from: fr
+            prompt: Nous avons dû beaucoup travailler.
+            answers: [Wir mussten viel arbeiten.]
+          - id: could-05
+            type: translate
+            from: de
+            prompt: Warum konntest du nicht schlafen?
+            answers:
+                [
+                    'Pourquoi tu n’as pas pu dormir ?',
+                    'Pourquoi [n’as-tu pas pu|est-ce que tu n’as pas pu] dormir ?',
+                    'Pourquoi tu ne pouvais pas dormir ?',
+                    'Pourquoi [ne pouvais-tu pas|est-ce que tu ne pouvais pas] dormir ?',
+                    'Tu n’as pas pu dormir, pourquoi ?',
+                    'Pourquoi tu n’arrivais pas à dormir ?',
+                    'Pourquoi [n’arrivais-tu pas|est-ce que tu n’arrivais pas] à dormir ?',
+                ]
+          - id: could-06
+            type: build
+            from: fr
+            prompt: Elle voulait rendre visite à sa grand-mère.
+            answer: Sie wollte ihre Oma besuchen.
+            distractors: [will, wolltest]
+          - {
+                id: could-07,
+                type: listen,
+                mode: type,
+                text: Wir mussten den ganzen Tag arbeiten.,
+                translation: Nous avons dû travailler toute la journée.,
+            }
+          - id: could-08
+            type: gap
+            text: Du ___ mich doch anrufen!
+            translation: Tu devais m’appeler !
+            answers: [solltest]
+          - id: could-09
+            type: choose
+            from: fr
+            prompt: Je voulais rentrer à la maison.
+            choices: [Ich wollte nach Hause gehen., Ich will nach Hause gehen., Ich wollte zu Hause gehen.]
+            answer: Ich wollte nach Hause gehen.
+          - id: could-10
+            type: translate
+            from: fr
+            prompt: Je n’arrivais pas à trouver ma clé.
+            answers: [Ich konnte meinen Schlüssel nicht finden.]
+          - id: could-11
+            type: gap
+            text: Die Kinder ___ im Garten spielen.
+            translation: Les enfants avaient le droit de jouer dans le jardin.
+            choices: [durften, durfte, dürfen]
+            answers: [durften]
+          - {
+                id: could-12,
+                type: speak,
+                text: Leider konnte ich nicht mitkommen.,
+                translation: 'Malheureusement, je n’ai pas pu venir.',
+            }
+    - id: told
+      title: Il a dit, elle a demandé, nous avons attendu
+      tip: 'Les récits et les journaux emploient le prétérit. Les verbes réguliers ajoutent -te au radical, et -ten pour wir et sie : machen, ich machte, wir machten. Un radical en -t ou -d ajoute -ete : arbeiten, er arbeitete ; warten, sie wartete. Selon le contexte, on le traduit par l’imparfait ou par le passé composé. À l’oral, la plupart des verbes restent au Perfekt. Attention : warten se construit avec auf : Ich warte auf den Bus, « j’attends le bus ». Et fragen prend l’accusatif, alors qu’on dit « demander à » : Ich fragte meine Lehrerin.'
+      words:
+          [
+              machte,
+              machten,
+              sagte,
+              fragte,
+              wohnte,
+              wohnten,
+              arbeitete,
+              spielte,
+              spielten,
+              kaufte,
+              warten,
+              wartete,
+              warteten,
+              erzählte,
+              lachen,
+              lachte,
+          ]
+      exercises:
+          - id: told-01
+            type: choose
+            prompt: Er sagte nichts.
+            choices: [Il n’a rien dit., Il ne dit rien., Il n’a rien fait.]
+            answer: Il n’a rien dit.
+          - id: told-02
+            type: gap
+            text: Früher ___ wir in einem Dorf.
+            translation: Avant, nous habitions dans un village.
+            choices: [wohnten, wohnte, wohnen]
+            answers: [wohnten]
+          - id: told-03
+            type: match
+            pairs:
+                - [sagte, disait]
+                - [fragte, demandait]
+                - [kaufte, achetait]
+                - [wartete, attendait]
+                - [lachte, riait]
+          - id: told-04
+            type: translate
+            from: de
+            prompt: Das Kind lachte und spielte im Garten.
+            answers: [L’enfant riait et jouait dans le jardin., L’enfant a ri et a joué dans le jardin.]
+          - id: told-05
+            type: build
+            from: fr
+            prompt: Nous attendions le bus.
+            answer: Wir warteten auf den Bus.
+            distractors: [wartete, für]
+          - id: told-06
+            type: listen
+            mode: pick
+            text: Meine Mutter erzählte mir eine Geschichte.
+            translation: Ma mère m’a raconté une histoire.
+            choices:
+                [
+                    Meine Mutter erzählte mir eine Geschichte.,
+                    Meine Mutter erzählt mir eine Geschichte.,
+                    Mein Vater erzählte mir eine Geschichte.,
+                ]
+          - id: told-07
+            type: translate
+            from: fr
+            prompt: Il travaillait dans une banque.
+            answers: ['Er arbeitete [in|bei] einer Bank.', 'Er hat [in|bei] einer Bank gearbeitet.']
+          - id: told-08
+            type: gap
+            text: Was ___ die Kinder am Wochenende?
+            translation: Qu’est-ce que les enfants ont fait ce week-end ?
+            answers: [machten]
+          - id: told-09
+            type: choose
+            from: fr
+            prompt: J’ai posé la question à ma professeure.
+            choices: [Ich fragte meine Lehrerin., Ich fragte meiner Lehrerin., Ich sagte meine Lehrerin.]
+            answer: Ich fragte meine Lehrerin.
+          - id: told-10
+            type: translate
+            from: de
+            prompt: Wir spielten den ganzen Abend Karten.
+            answers:
+                [
+                    Nous avons joué aux cartes toute la soirée.,
+                    Nous jouions aux cartes toute la soirée.,
+                    On a joué aux cartes toute la soirée.,
+                    On jouait aux cartes toute la soirée.,
+                ]
+          - id: told-11
+            type: translate
+            from: fr
+            prompt: Elle a acheté une veste et une robe.
+            answers: [Sie kaufte eine Jacke und ein Kleid., Sie hat eine Jacke und ein Kleid gekauft.]
+          - {
+                id: told-12,
+                type: speak,
+                text: Wir warteten lange auf den Zug.,
+                translation: Nous avons longtemps attendu le train.,
+            }
+    - id: came
+      title: Il alla, il vint, il vit
+      tip: 'Les verbes irréguliers changent de voyelle au prétérit et ne prennent pas de terminaison avec ich et er : gehen, ich ging ; kommen, er kam ; sehen, sie sah ; fahren, ich fuhr ; finden, ich fand. Pour wir et sie, on ajoute -en : wir gingen, sie kamen. C’est un peu le passé simple des romans français, mais bien plus vivant : on le lit dans tous les journaux. Es gab veut dire « il y avait ».'
+      words: [ging, gingen, kam, kamen, sah, fuhr, fuhren, lief, fand, nahm, gab, es gab, aß, aßen, tranken, las, blieb]
+      exercises:
+          - id: came-01
+            type: choose
+            prompt: Gestern ging ich ins Kino.
+            choices: ['Hier, je suis allé au cinéma.', 'Demain, je vais au cinéma.', 'Hier, je suis allé au musée.']
+            answer: Hier, je suis allé au cinéma.
+          - id: came-02
+            type: match
+            pairs:
+                - [ging, alla]
+                - [kam, vint]
+                - [sah, vit]
+                - [fand, trouva]
+                - [nahm, prit]
+          - id: came-03
+            type: gap
+            text: Der Zug ___ um neun Uhr in Wien an.
+            translation: Le train est arrivé à Vienne à neuf heures.
+            choices: [kam, kamen, kommt]
+            answers: [kam]
+          - id: came-04
+            type: translate
+            from: de
+            prompt: Im Dorf gab es nur eine Schule.
+            answers:
+                [
+                    Il n’y avait qu’une école dans le village.,
+                    'Dans le village, il n’y avait qu’une [école|seule école].',
+                    Il n’y avait qu’une seule école dans le village.,
+                    'Le village n’avait qu’une [école|seule école].',
+                ]
+          - id: came-05
+            type: build
+            from: fr
+            prompt: Nous sommes allés à la montagne.
+            answer: Wir fuhren in die Berge.
+            distractors: [fuhr, nach]
+          - {
+                id: came-06,
+                type: listen,
+                mode: type,
+                text: Er nahm den Bus und fuhr nach Hause.,
+                translation: Il a pris le bus et il est rentré à la maison.,
+            }
+          - id: came-07
+            type: translate
+            from: fr
+            prompt: Elle a vu un film.
+            answers: [Sie sah einen Film., Sie hat einen Film gesehen.]
+          - id: came-08
+            type: gap
+            text: Ich ___ meinen Schlüssel unter dem Bett.
+            translation: J’ai trouvé ma clé sous le lit.
+            answers: [fand]
+          - id: came-09
+            type: choose
+            from: fr
+            prompt: Ils sont arrivés tard.
+            choices: [Sie kamen spät., Sie kam spät., Sie kommen spät.]
+            answer: Sie kamen spät.
+          - id: came-10
+            type: translate
+            from: de
+            prompt: Wir aßen Fisch und tranken Wein.
+            answers:
+                [
+                    Nous avons mangé du poisson et bu du vin.,
+                    Nous mangions du poisson et buvions du vin.,
+                    Nous avons mangé du poisson et nous avons bu du vin.,
+                    On a mangé du poisson et bu du vin.,
+                ]
+          - id: came-11
+            type: gap
+            text: Am Abend ___ er ein Buch.
+            translation: Le soir, il a lu un livre.
+            choices: [las, liest, lesen]
+            answers: [las]
+          - id: came-12
+            type: translate
+            from: fr
+            prompt: Elle est restée à la maison parce qu’elle était malade.
+            answers: ['Sie blieb zu Hause, weil sie krank war.', 'Sie ist zu Hause geblieben, weil sie krank war.']
+          - {
+                id: came-13,
+                type: speak,
+                text: Wir gingen zusammen in den Park.,
+                translation: Nous sommes allés ensemble au parc.,
+            }
+    - id: knew
+      title: Savoir, penser, écrire
+      tip: 'Ici, aucune difficulté pour un francophone : wissen, c’est « savoir », pour les faits (Ich weiß, wo er wohnt), et kennen, c’est « connaître », pour les personnes et les lieux (Ich kenne Tom). Quelques verbes mélangent les deux sortes de prétérit : ils changent de voyelle et ajoutent -te : wissen, wusste ; denken, dachte ; kennen, kannte ; bringen, brachte. Denken an, c’est « penser à ».'
+      words:
+          [
+              wissen,
+              weißt,
+              wusste,
+              denken,
+              denke,
+              dachte,
+              kennen,
+              kennst,
+              kannte,
+              bringen,
+              brachte,
+              schreiben,
+              schrieb,
+              Brief,
+              schlief,
+              rief,
+              sitzen,
+              saß,
+          ]
+      exercises:
+          - id: knew-01
+            type: choose
+            prompt: Ich wusste das nicht.
+            choices: [Je ne le savais pas., Je ne le sais pas., Je n’ai pas dit ça.]
+            answer: Je ne le savais pas.
+          - id: knew-02
+            type: gap
+            text: ___ du, wo Tom wohnt?
+            translation: Tu sais où Tom habite ?
+            choices: [Weißt, Kennst]
+            answers: [Weißt]
+          - id: knew-03
+            type: gap
+            text: ___ du meine Schwester?
+            translation: Tu connais ma sœur ?
+            choices: [Kennst, Weißt]
+            answers: [Kennst]
+          - id: knew-04
+            type: match
+            pairs:
+                - [wusste, savait]
+                - [kannte, connaissait]
+                - [dachte, pensait]
+                - [brachte, apportait]
+                - [schrieb, écrivait]
+          - id: knew-05
+            type: translate
+            from: fr
+            prompt: Je ne le connaissais pas.
+            answers: [Ich kannte ihn nicht.]
+          - id: knew-06
+            type: translate
+            from: de
+            prompt: Sie schrieb ihrer Oma einen Brief.
+            answers:
+                [
+                    'Elle a écrit une lettre à sa [grand-mère|mamie].',
+                    'Elle écrivait une lettre à sa [grand-mère|mamie].',
+                ]
+          - id: knew-07
+            type: build
+            from: fr
+            prompt: Il m’a apporté un café.
+            answer: Er brachte mir einen Kaffee.
+            distractors: [bringen, mich]
+          - id: knew-08
+            type: listen
+            mode: pick
+            text: Er saß lange im Café.
+            translation: Il est resté longtemps assis au café.
+            choices: [Er saß lange im Café., Er war lange im Café., Er saß lange im Zug.]
+          - id: knew-09
+            type: gap
+            text: Das Kind ___ schon um acht Uhr.
+            translation: L’enfant dormait déjà à huit heures.
+            answers: [schlief]
+          - id: knew-10
+            type: choose
+            from: fr
+            prompt: Elle a appelé sa mère.
+            choices: [Sie rief ihre Mutter an., Sie rief ihre Mutter., Sie ruft ihre Mutter an.]
+            answer: Sie rief ihre Mutter an.
+          - id: knew-11
+            type: translate
+            from: fr
+            prompt: Tu sais où est la gare ?
+            answers: ['Weißt du, wo der Bahnhof ist?']
+          - id: knew-12
+            type: translate
+            from: de
+            prompt: Ich denke oft an meine Kindheit.
+            answers: [Je pense souvent à mon enfance.]
+          - {
+                id: knew-13,
+                type: speak,
+                text: Ich kannte dort nur meine Kollegen.,
+                translation: 'Là-bas, je ne connaissais que mes collègues.',
+            }
+    - id: story
+      title: Et puis…
+      tip: 'Un récit avance avec des mots comme plötzlich, « soudain », endlich, « enfin », eines Tages, « un jour », et zum Glück, « heureusement ». Quand l’un d’eux ouvre la phrase, le verbe reste en deuxième position, et le sujet passe derrière : Plötzlich wachte er auf. Denn, « car », garde le verbe en deuxième position, alors que weil, « parce que », l’envoie à la fin : Ich blieb zu Hause, denn ich war krank.'
+      words:
+          [
+              plötzlich,
+              endlich,
+              schließlich,
+              eines Tages,
+              Glück,
+              zum Glück,
+              Pech,
+              denn,
+              voll,
+              schnell,
+              gerade,
+              schlimm,
+              Geschenk,
+              Tasche,
+              Polizei,
+              Bahn,
+              Anruf,
+              Information,
+              nervös,
+              da,
+              vom,
+              abholen,
+              holten,
+              holte,
+              holen,
+              abgeholt,
+              steigen,
+              stieg,
+              aufwachen,
+              wachte,
+              aufgewacht,
+              einschlafen,
+              ankam,
+              seine,
+              ganze,
+          ]
+      exercises:
+          - id: story-01
+            type: choose
+            prompt: Plötzlich kam ein Mann ins Zimmer.
+            choices:
+                [
+                    'Soudain, un homme est entré dans la pièce.',
+                    'Enfin, un homme est entré dans la pièce.',
+                    Un homme entrait souvent dans la pièce.,
+                ]
+            answer: Soudain, un homme est entré dans la pièce.
+          - id: story-02
+            type: match
+            pairs:
+                - [plötzlich, soudain]
+                - [endlich, enfin]
+                - [zum Glück, heureusement]
+                - [eines Tages, un jour]
+                - [Pech, la malchance]
+          - id: story-03
+            type: gap
+            text: Ich blieb zu Hause, ___ ich war krank.
+            translation: Je suis resté à la maison, car j’étais malade.
+            choices: [denn, weil]
+            answers: [denn]
+          - id: story-04
+            type: translate
+            from: de
+            prompt: Zum Glück war die Tasche noch da.
+            answers:
+                [
+                    'Heureusement, le sac était encore là.',
+                    Le sac était heureusement encore là.,
+                    'Heureusement, le sac était toujours là.',
+                    Le sac était heureusement toujours là.,
+                ]
+          - id: story-05
+            type: translate
+            from: fr
+            prompt: Soudain, je me suis réveillé.
+            answers:
+                [
+                    Plötzlich wachte ich auf.,
+                    Ich wachte plötzlich auf.,
+                    Plötzlich bin ich aufgewacht.,
+                    Ich bin plötzlich aufgewacht.,
+                ]
+          - id: story-06
+            type: build
+            from: fr
+            prompt: Un jour, elle est revenue.
+            answer: Eines Tages kam sie zurück.
+            distractors: [kamen, Tag]
+          - {
+                id: story-07,
+                type: listen,
+                mode: type,
+                text: Endlich kam der Zug.,
+                translation: 'Enfin, le train est arrivé.',
+            }
+          - id: story-08
+            type: gap
+            text: Der Bus war ___, und wir mussten stehen.
+            translation: Le bus était plein et nous avons dû rester debout.
+            answers: [voll]
+          - id: story-09
+            type: choose
+            from: fr
+            prompt: Il est descendu du train.
+            choices: [Er stieg aus dem Zug aus., Er stieg in den Zug ein., Er stieg aus dem Bus aus.]
+            answer: Er stieg aus dem Zug aus.
+          - id: story-10
+            type: translate
+            from: fr
+            prompt: Je suis allé chercher ma sœur à la gare.
+            answers:
+                [
+                    'Ich holte meine Schwester [vom|am] Bahnhof ab.',
+                    'Ich habe meine Schwester [vom|am] Bahnhof abgeholt.',
+                ]
+          - id: story-11
+            type: translate
+            from: de
+            prompt: Das war Pech!
+            answers:
+                [
+                    Pas de chance !,
+                    C’était pas de chance !,
+                    Quelle malchance !,
+                    C’était de la malchance !,
+                    Ce n’était pas de chance !,
+                ]
+          - id: story-12
+            type: gap
+            text: Wir haben ___ gegessen.
+            translation: Nous venons de manger.
+            choices: [gerade, schnell]
+            answers: [gerade]
+          - {
+                id: story-13,
+                type: speak,
+                text: Eines Tages fuhr er nach Berlin und kam nie zurück.,
+                translation: 'Un jour, il est parti à Berlin et il n’est jamais revenu.',
+            }
+reading:
+    title: Tom und die Tasche
+    text: |
+        Letzten Freitag fuhr Tom mit dem Zug von Berlin nach Leipzig. Er wollte seine Freundin Mia besuchen. Der Zug war voll, und Tom fand erst nach zehn Minuten einen Platz. Er war sehr müde, denn er musste die ganze Woche viel arbeiten. Bald schlief er ein.
+        Als der Zug in Leipzig ankam, wachte Tom plötzlich auf. Schnell nahm er seine Jacke und stieg aus. Am Gleis wartete Mia schon.
+        "Hallo, Tom! Wo ist deine Tasche?", fragte sie.
+        Tom sah sie an. Seine Tasche! Sie war noch im Zug, und in der Tasche waren sein Handy, sein Geld und ein Geschenk für Mia. Tom lief zurück zum Gleis, aber der Zug fuhr gerade ab.
+        Mia und Tom gingen zur Information. Dort rief eine Frau bei der Bahn an. Dann mussten sie warten. Tom war sehr nervös, aber Mia sagte: "Das ist nicht so schlimm."
+        Nach einer Stunde kam endlich ein Anruf. Ein Mann fand die Tasche im Zug und brachte sie am nächsten Bahnhof zur Polizei.
+        Am Samstag fuhren Tom und Mia zusammen hin und holten die Tasche ab. Zum Glück war alles noch da: das Handy, das Geld und das Geschenk. Es war ein Buch über Leipzig. Mia lachte.
+        Und Tom? Er schläft nie wieder im Zug ein.
+test:
+    - id: stories-test-01
+      type: gap
+      text: Gestern ___ ich nicht kommen, ich war krank.
+      translation: Je n’ai pas pu venir hier, j’étais malade.
+      choices: [konnte, kann, konnten]
+      answers: [konnte]
+    - id: stories-test-02
+      type: choose
+      prompt: Wir warteten eine Stunde auf den Bus.
+      choices: [Nous avons attendu le bus une heure., Nous avons attendu le bus une minute., Nous attendons le bus.]
+      answer: Nous avons attendu le bus une heure.
+    - id: stories-test-03
+      type: translate
+      from: fr
+      prompt: Elle est rentrée à la maison.
+      answers: [Sie ging nach Hause., Sie ist nach Hause gegangen.]
+    - id: stories-test-04
+      type: gap
+      text: Plötzlich ___ ein Mann ins Café.
+      translation: Soudain, un homme est entré dans le café.
+      answers: [kam]
+    - id: stories-test-05
+      type: build
+      from: fr
+      prompt: Je ne le savais pas.
+      answer: Das wusste ich nicht.
+      answers: [Ich wusste das nicht.]
+      distractors: [weißt, kannte]
+    - id: stories-test-06
+      type: translate
+      from: de
+      prompt: Als Kind musste ich früh ins Bett gehen.
+      answers:
+          [
+              'Enfant, je devais me coucher tôt.',
+              'Enfant, je devais aller au lit tôt.',
+              'Quand j’étais enfant, je devais [me coucher|aller au lit|aller me coucher] tôt.',
+              'Enfant, je devais aller me coucher tôt.',
+              'Quand j’étais petit, je devais [me coucher|aller au lit|aller me coucher] tôt.',
+              'Quand j’étais petite, je devais [me coucher|aller au lit|aller me coucher] tôt.',
+          ]
+    - {
+          id: stories-test-07,
+          type: listen,
+          mode: type,
+          text: Er brachte mir ein Geschenk.,
+          translation: Il m’a apporté un cadeau.,
+      }
+    - id: stories-test-08
+      type: choose
+      from: fr
+      prompt: Tu connais mon frère ?
+      choices: ['Kennst du meinen Bruder?', 'Weißt du meinen Bruder?', 'Kennst du mein Bruder?']
+      answer: Kennst du meinen Bruder?
+    - id: stories-test-09
+      type: translate
+      from: fr
+      prompt: Heureusement, le train était à l’heure.
+      answers: [Zum Glück war der Zug pünktlich., Der Zug war zum Glück pünktlich.]
+    - id: stories-test-10
+      type: gap
+      text: Wir ___ den ganzen Abend Karten.
+      translation: Nous avons joué aux cartes toute la soirée.
+      choices: [spielten, spielte, spielen]
+      answers: [spielten]
