@@ -1,0 +1,885 @@
+id: reports
+title: Según fuentes informadas
+description: Contar lo que dicen otros con el Konjunktiv I, en presente, pasado y futuro, transmitir rumores con sollen y afirmaciones dudosas con wollen, citar las fuentes, y hablar de las noticias y las redes sociales.
+cefr: B2
+
+words:
+    - { text: wisse, gloss: sabe (en estilo indirecto), lemma: wissen }
+    - { text: Minister, gloss: 'der Minister: el ministro' }
+    - { text: Ministerin, gloss: 'die Ministerin: la ministra' }
+    - { text: Sprecher, gloss: 'der Sprecher: el portavoz; el locutor' }
+    - { text: Sprecherin, gloss: 'die Sprecherin: la portavoz; la locutora' }
+    - { text: Kontrolle, gloss: 'die Kontrolle: el control (unter Kontrolle: bajo control)' }
+    - { text: Gefahr, gloss: 'die Gefahr: el peligro' }
+    - { text: wisst, gloss: (ihr) sabéis, lemma: wissen }
+    - { text: wüssten, gloss: '(wir, sie, Sie) sabríamos; sabrían (Konjunktiv II)', lemma: wissen }
+
+    # Lesson she-said
+    - { text: Zeuge, gloss: 'der Zeuge: el testigo' }
+    - { text: Zeugin, gloss: 'die Zeugin: la testigo' }
+    - { text: beobachten, gloss: observar }
+    - { text: beobachtet, gloss: observado (beobachten), lemma: beobachten }
+    - { text: zurücktreten, gloss: dimitir }
+
+    # Lesson rumours
+    - { text: Gerücht, gloss: 'das Gerücht: el rumor' }
+    - { text: Gerüchte, gloss: rumores, lemma: Gerücht }
+    - { text: lügen, gloss: mentir }
+    - { text: gelogen, gloss: mentido (lügen), lemma: lügen }
+    - { text: Schauspieler, gloss: 'der Schauspieler: el actor' }
+    - { text: Dieb, gloss: 'der Dieb: el ladrón' }
+    - { text: geflohen, gloss: huido; escapado (fliehen), lemma: fliehen }
+    - { text: fliehen, gloss: huir; escaparse }
+    - { text: laut Polizei, gloss: según la policía }
+    - { text: laut einer Umfrage, gloss: según una encuesta }
+    - { text: laut einem Sprecher, gloss: según un portavoz }
+    - { text: laut Wetterbericht, gloss: según el parte meteorológico }
+    - { text: Umfrage, gloss: 'die Umfrage: la encuesta; el sondeo' }
+    - { text: Studie, gloss: 'die Studie: el estudio' }
+    - { text: Prozent, gloss: 'das Prozent: el por ciento' }
+    - { text: es heißt, gloss: se dice que; dicen que }
+    - { text: Quelle, gloss: 'die Quelle: la fuente' }
+    - { text: Mieten, gloss: alquileres, lemma: Miete }
+    - { text: Medien, gloss: 'die Medien: los medios de comunicación' }
+    - { text: sozialen, gloss: 'social (con terminación; die sozialen Medien: las redes sociales)', lemma: sozial }
+    - { text: sozial, gloss: social }
+    - { text: Beitrag, gloss: 'der Beitrag: la publicación; el artículo; la aportación' }
+    - { text: posten, gloss: publicar (en internet); colgar }
+    - { text: gepostet, gloss: publicado; colgado (posten), lemma: posten }
+    - { text: teilen, gloss: compartir; dividir }
+    - { text: Kommentar, gloss: 'der Kommentar: el comentario' }
+    - { text: Kommentare, gloss: comentarios, lemma: Kommentar }
+    - { text: Werbung, gloss: 'die Werbung: la publicidad; los anuncios' }
+    - { text: Schlagzeile, gloss: 'die Schlagzeile: el titular' }
+    - { text: Falschmeldung, gloss: 'die Falschmeldung: la noticia falsa; el bulo' }
+    - { text: Falschmeldungen, gloss: noticias falsas; bulos, lemma: Falschmeldung }
+    - { text: überprüfen, gloss: comprobar; verificar }
+    - { text: Video, gloss: 'das Video: el vídeo' }
+    - { text: Känguru, gloss: 'das Känguru: el canguro (el animal)' }
+    - { text: Stadtpark, gloss: 'der Stadtpark: el parque municipal' }
+    - { text: Aufregung, gloss: 'die Aufregung: el revuelo; la agitación' }
+    - { text: gesorgt, gloss: 'causado; provocado (sorgen für: causar; encargarse de)', lemma: sorgen }
+    - { text: hüpft, gloss: '(er, sie, es) salta; brinca', lemma: hüpfen }
+    - { text: Nutzer, gloss: 'der Nutzer: el usuario; los usuarios' }
+    - { text: hunderttausend, gloss: cien mil, number: 100000 }
+    - { text: gedreht, gloss: 'rodado; grabado; girado (drehen; ein Video drehen: grabar un vídeo)', lemma: drehen }
+    - { text: gesprungen, gloss: saltado (springen), lemma: springen }
+    - { text: springen, gloss: saltar }
+    - { text: Zirkus, gloss: 'der Zirkus: el circo' }
+    - { text: gehöre, gloss: pertenece (en estilo indirecto), lemma: gehören }
+    - { text: exotische, gloss: exótico (con terminación), lemma: exotisch }
+    - { text: exotisch, gloss: exótico }
+    - { text: halte, gloss: (ich) sostengo; tengo (animales); (en estilo indirecto) tiene, lemma: halten }
+    - { text: Hauptbahnhof, gloss: 'der Hauptbahnhof: la estación central' }
+    - { text: bewiesen, gloss: demostrado (beweisen), lemma: beweisen }
+    - { text: beweisen, gloss: demostrar; probar }
+    - { text: Sache, gloss: 'die Sache: la cosa; el asunto' }
+    - {
+          text: ernst,
+          gloss: 'serio; en serio (ernst nehmen: tomar en serio); der Ernst: la seriedad (das ist mein Ernst: lo digo en serio)',
+      }
+    - { text: Streifenwagen, gloss: 'der Streifenwagen: el coche patrulla' }
+    - { text: Beamten, gloss: agentes; funcionarios, lemma: Beamter }
+    - { text: Beamter, gloss: 'der Beamte, ein Beamter: el agente (de policía); el funcionario' }
+    - { text: jedoch, gloss: sin embargo }
+    - { text: Bürger, gloss: 'der Bürger: el ciudadano; los ciudadanos' }
+    - { text: Auflösung, gloss: 'die Auflösung: la solución (de un enigma); la explicación' }
+    - { text: Tierarzt, gloss: 'der Tierarzt: el veterinario' }
+    - { text: handle, gloss: '(en estilo indirecto) es handle sich um: se trata de', lemma: handeln }
+    - { text: handeln, gloss: 'actuar; es handelt sich um: se trata de' }
+    - { text: Hasen, gloss: liebres; liebre (der Hase en todos los casos menos el nominativo), lemma: Hase }
+    - { text: Hase, gloss: 'der Hase: la liebre' }
+    - { text: Wildhasen, gloss: liebres salvajes, lemma: Wildhase }
+    - { text: Wildhase, gloss: 'der Wildhase: la liebre salvaje' }
+    - { text: Dunkeln, gloss: 'im Dunkeln: a oscuras' }
+    - { text: Humor, gloss: 'der Humor: el humor (mit Humor nehmen: tomarse con humor)' }
+    - { text: wohl, gloss: seguramente; supongo; bien }
+    - { text: getäuscht, gloss: 'equivocado (sich täuschen: equivocarse)', lemma: täuschen }
+    - { text: täuschen, gloss: 'engañar; sich täuschen: equivocarse' }
+    - { text: Medienexpertin, gloss: 'die Medienexpertin: la experta en medios' }
+    - {
+          text: Fall,
+          gloss: 'der Fall: el caso; la caída (auf keinen Fall: de ninguna manera; der Fall der Mauer: la caída del Muro)',
+      }
+    - { text: verbreiten, gloss: difundir; propagar }
+    - { text: überraschender, gloss: más sorprendente, lemma: überraschend }
+    - { text: überraschend, gloss: sorprendente; por sorpresa }
+    - { text: behaupte, gloss: (ich) afirmo; (en estilo indirecto) afirma, lemma: behaupten }
+    - { text: Schaden, gloss: 'der Schaden: el daño (zu Schaden kommen: resultar herido)' }
+    - { text: Themen, gloss: temas, lemma: Thema }
+    - { text: Thema, gloss: 'das Thema: el tema' }
+    - { text: anrichten, gloss: 'causar (daños); Schaden anrichten: hacer daño' }
+    - { text: diesmal, gloss: esta vez }
+    - { text: gefilmt, gloss: grabado; filmado (filmen), lemma: filmen }
+    - { text: filmen, gloss: grabar; filmar }
+    - { text: seien, gloss: '(wir, sie, Sie) son; están (en estilo indirecto)', lemma: sein }
+
+    # Lesson she-says
+    - { text: gibst, gloss: (du) das, lemma: geben }
+    - { text: nennt, gloss: '(er, sie, es) llama; nombra', lemma: nennen }
+    - { text: steigt, gloss: '(er, sie, es) sube; aumenta', lemma: steigen }
+    - { text: Deutschen, gloss: alemanes (die Deutschen); alemán (con terminación), lemma: deutsch }
+    - { text: teilst, gloss: (du) compartes, lemma: teilen }
+    - { text: glaub, gloss: ¡cree! (a un amigo), lemma: glauben }
+    - { text: Foto, gloss: 'das Foto: la foto' }
+    - { text: unserem, gloss: nuestro (en dativo), lemma: unser }
+    - { text: sorgen, gloss: 'sorgen für: causar; encargarse de; cuidar de' }
+    - { text: hüpfen, gloss: saltar; brincar }
+    - { text: drehen, gloss: 'girar; rodar (una película, un vídeo)' }
+    - { text: halten, gloss: sostener; tener (animales); parar }
+    - { text: Dienstagabend, gloss: 'der Dienstagabend: el martes por la noche' }
+    - { text: wenigen, gloss: pocos (con terminación), lemma: wenig }
+    - { text: hieß, gloss: '(ich, er, sie, es) se llamaba (es hieß: se decía)', lemma: heißen }
+    - { text: anderer, gloss: otro (con terminación), lemma: andere }
+    - { text: Mittwochmorgen, gloss: 'der Mittwochmorgen: el miércoles por la mañana' }
+    - { text: meldete, gloss: '(ich, er, sie, es) informó; avisó (sich melden: se puso en contacto)', lemma: melden }
+    - { text: erklärte, gloss: '(ich, er, sie, es) explicó; declaró', lemma: erklären }
+    - { text: bestätigte, gloss: '(ich, er, sie, es) confirmó', lemma: bestätigen }
+    - { text: meint, gloss: '(er, sie, es) opina; dice; quiere decir', lemma: meinen }
+    - { text: falle, gloss: 'se suspende (en estilo indirecto: falle aus, de ausfallen)', lemma: fallen }
+
+    # Lesson according-to
+    - { text: nennen, gloss: llamar; nombrar }
+    - { text: fallen, gloss: caer }
+    - { text: teilt, gloss: '(er, sie, es) comparte', lemma: teilen }
+    - { text: bedankte, gloss: '(ich, er, sie, es) dio las gracias (sich bedanken)', lemma: bedanken }
+
+    # Lesson social-media
+    - { text: bedanken, gloss: 'sich bedanken: dar las gracias' }
+
+lessons:
+    - id: she-says
+      title: Dice que está enferma
+      tip: >-
+          El Konjunktiv I no tiene equivalente en español: sirve para contar lo que dice alguien sin
+          hacerse responsable de ello, y es típico de las noticias. Es la raíz del infinitivo más
+          -e, y se usa sobre todo con er, sie y es: er komme, sie habe, es gebe, er könne, sie
+          wisse. Sein es irregular: er sei, sie seien. Cuando el Konjunktiv I se confunde con el
+          presente, como en plural, lo sustituye el Konjunktiv II: Sie sagen, sie hätten keine Zeit.
+          Al hablar, se usa sobre todo el presente normal: Sie sagt, sie ist krank.
+      words: [gibst, seien, wisse, Minister, Ministerin, Sprecher, Sprecherin, Kontrolle, Gefahr, wisst, wüssten]
+      exercises:
+          - id: she-says-01
+            type: choose
+            prompt: Die Ministerin sagt, sie habe keine Zeit.
+            choices:
+                [
+                    La ministra dice que no tiene tiempo.,
+                    La ministra dice que tenía tiempo.,
+                    La ministra dice que le gustaría tener más tiempo.,
+                ]
+            answer: La ministra dice que no tiene tiempo.
+
+          - id: she-says-02
+            type: gap
+            text: Sie sagt, sie ___ krank.
+            translation: Dice que está enferma.
+            choices: [sei, seien, sein]
+            answers: [sei]
+
+          - id: she-says-03
+            type: gap
+            text: Tom sagt, es ___ morgen Schnee.
+            translation: Tom dice que mañana va a nevar.
+            choices: [gebe, geben, gibst]
+            answers: [gebe]
+
+          - id: she-says-04
+            type: match
+            pairs:
+                - [sei, 'es, está (indirecto)']
+                - [habe, tiene (indirecto)]
+                - [könne, puede (indirecto)]
+                - [gebe, hay (indirecto)]
+                - [wisse, sabe (indirecto)]
+
+          - id: she-says-05
+            type: translate
+            from: de
+            prompt: Die Firma erklärt, es gebe keine Probleme.
+            answers:
+                - La empresa [dice|afirma|explica|declara|asegura] que no hay [ningún problema|problemas].
+                - La empresa [dijo|afirmó|explicó|declaró|aseguró] que no había [ningún problema|problemas].
+                - Según la empresa, no hay [ningún problema|problemas].
+
+          - id: she-says-06
+            type: translate
+            from: es
+            prompt: Dice que vive en Viena. (en estilo indirecto)
+            answers: ['Er sagt, er wohne in Wien.', 'Er sagt, dass er in Wien wohne.']
+
+          - id: she-says-07
+            type: build
+            from: es
+            prompt: El portavoz dice que la situación está bajo control. (en estilo indirecto)
+            answer: Der Sprecher sagt, die Lage sei unter Kontrolle.
+            distractors: [ist, seien]
+
+          - id: she-says-08
+            type: listen
+            mode: type
+            text: Die Sprecherin sagte, es gebe keine Gefahr.
+            translation: La portavoz dijo que no había ningún peligro.
+
+          - id: she-says-09
+            type: gap
+            text: Meine Eltern sagen, sie ___ keine Zeit.
+            translation: Mis padres dicen que no tienen tiempo.
+            answers: [hätten]
+
+          - id: she-says-10
+            type: choose
+            from: es
+            prompt: Dice que sabe la respuesta. (en estilo indirecto)
+            choices:
+                ['Er sagt, er wisse die Antwort.', 'Er sagt, er wisst die Antwort.', 'Er sagt, er wüssten die Antwort.']
+            answer: Er sagt, er wisse die Antwort.
+
+          - id: she-says-11
+            type: translate
+            from: es
+            prompt: La policía dice que no hay ningún peligro.
+            answers:
+                [
+                    'Die Polizei sagt, es gebe keine Gefahr.',
+                    'Die Polizei sagt, dass es keine Gefahr gebe.',
+                    'Die Polizei sagt, es gibt keine Gefahr.',
+                    'Die Polizei sagt, dass es keine Gefahr gibt.',
+                ]
+
+          - id: she-says-12
+            type: speak
+            text: Sie sagt, sie komme morgen etwas später.
+            translation: Dice que mañana vendrá un poco más tarde.
+
+    - id: she-said
+      title: Dijo que no había visto nada
+      tip: >-
+          Para el pasado, el Konjunktiv I usa habe o sei con el participio: Er sagte, er habe nichts
+          gesehen, dijo que no había visto nada; Sie erzählte, sie sei in Wien gewesen. Para el
+          futuro usa werde: Der Minister sagte, er werde zurücktreten, dijo que dimitiría. Y aquí el
+          alemán es más fácil que el español: no hay concordancia de tiempos. Donde el español pasa
+          de dice que está a dijo que estaba, el alemán dice lo mismo tras er sagt y er sagte: er
+          sei krank.
+      words: [Zeuge, Zeugin, beobachten, beobachtet, zurücktreten]
+      exercises:
+          - id: she-said-01
+            type: choose
+            prompt: Er sagte, er habe nichts gesehen.
+            choices: [Dijo que no había visto nada., Dijo que no iba a mirar., Dice que no ve nada.]
+            answer: Dijo que no había visto nada.
+
+          - id: she-said-02
+            type: gap
+            text: Sie erzählte, sie ___ in Wien gewesen.
+            translation: Contó que había estado en Viena.
+            choices: [sei, habe, hätte]
+            answers: [sei]
+
+          - id: she-said-03
+            type: gap
+            text: Der Minister sagte, er ___ nächstes Jahr zurücktreten.
+            translation: El ministro dijo que dimitiría el año que viene.
+            choices: [werde, wurde, worden]
+            answers: [werde]
+
+          - id: she-said-04
+            type: match
+            pairs:
+                - [Zeuge, el testigo]
+                - [behaupten, afirmar]
+                - [beobachten, observar]
+                - [Minister, el ministro]
+                - [zurücktreten, dimitir]
+
+          - id: she-said-05
+            type: translate
+            from: de
+            prompt: Die Zeugin sagte, sie habe den Mann noch nie gesehen.
+            answers:
+                - La testigo [dijo|declaró|afirmó] que nunca había visto al hombre.
+                - La testigo [dijo|declaró|afirmó] que no había visto nunca al hombre.
+                - La testigo [dijo|declaró|afirmó] que no había visto al hombre [nunca|jamás|antes].
+                - La testigo [dijo|declaró|afirmó] que jamás había visto al hombre.
+
+          - id: she-said-06
+            type: translate
+            from: es
+            prompt: Dijo que había estado enfermo. (en estilo indirecto)
+            answers:
+                ['Er [sagte|hat gesagt], er sei krank gewesen.', 'Er [sagte|hat gesagt], dass er krank gewesen sei.']
+
+          - id: she-said-07
+            type: build
+            from: es
+            prompt: Dijo que ya había pagado. (en estilo indirecto)
+            answer: Sie sagte, sie habe schon bezahlt.
+            distractors: [hat, sei]
+
+          - id: she-said-08
+            type: listen
+            mode: type
+            text: Der Zeuge behauptet, er habe alles beobachtet.
+            translation: El testigo afirma que lo vio todo.
+
+          - id: she-said-09
+            type: gap
+            text: Sie sagte, sie ___ um acht nach Hause gekommen.
+            translation: Dijo que había llegado a casa a las ocho.
+            answers: [sei]
+
+          - id: she-said-10
+            type: choose
+            from: es
+            prompt: Dijo que volvería a llamar. (en estilo indirecto)
+            choices:
+                ['Er sagte, er werde zurückrufen.', 'Er sagte, er sei zurückrufen.', 'Er sagte, er habe zurückrufen.']
+            answer: Er sagte, er werde zurückrufen.
+
+          - id: she-said-11
+            type: translate
+            from: es
+            prompt: La alcaldesa dijo que no dimitiría.
+            answers:
+                - Die Bürgermeisterin [sagte|hat gesagt], sie [werde|würde] nicht zurücktreten.
+                - Die Bürgermeisterin [sagte|hat gesagt], dass sie nicht zurücktreten [werde|würde].
+
+          - id: she-said-12
+            type: speak
+            text: Er erzählte, er habe die ganze Nacht gearbeitet.
+            translation: Contó que había trabajado toda la noche.
+
+    - id: rumours
+      title: Dicen que es rico
+      tip: >-
+          Sollen puede transmitir lo que dice la gente: Er soll sehr reich sein, dicen que es muy
+          rico; Das Restaurant soll gut sein, se supone que el restaurante es bueno. Es como el
+          condicional de las noticias en español: Der Dieb soll durch das Fenster geflohen sein, el
+          ladrón habría huido por la ventana. Wollen da lo que alguien afirma de sí mismo y de lo
+          que dudas: Er will nichts gesehen haben, asegura no haber visto nada. Para el pasado, los
+          dos llevan un infinitivo pasado al final: soll gewesen sein, will gesehen haben.
+          Angeblich, supuestamente, dice lo mismo en una palabra.
+      words: [Gerücht, Gerüchte, lügen, gelogen, Schauspieler, Dieb, geflohen, fliehen]
+      exercises:
+          - id: rumours-01
+            type: choose
+            prompt: Das neue Restaurant soll sehr gut sein.
+            choices:
+                [
+                    Dicen que el nuevo restaurante es muy bueno.,
+                    El nuevo restaurante tiene que ser muy bueno.,
+                    El nuevo restaurante quiere ser muy bueno.,
+                ]
+            answer: Dicen que el nuevo restaurante es muy bueno.
+
+          - id: rumours-02
+            type: gap
+            text: Er ___ nichts gesehen haben, aber das glaube ich nicht.
+            translation: Asegura que no ha visto nada, pero yo no me lo creo.
+            choices: [will, soll, muss]
+            answers: [will]
+
+          - id: rumours-03
+            type: gap
+            text: Sie soll früher in Kanada gewohnt ___.
+            translation: Dicen que antes vivía en Canadá.
+            choices: [haben, sein, hat]
+            answers: [haben]
+
+          - id: rumours-04
+            type: match
+            pairs:
+                - [Gerücht, el rumor]
+                - [angeblich, supuestamente]
+                - [lügen, mentir]
+                - [Dieb, el ladrón]
+                - [reich, rico]
+
+          - id: rumours-05
+            type: translate
+            from: de
+            prompt: Der Schauspieler soll wieder geheiratet haben.
+            answers:
+                - '[Dicen que|Parece que|Al parecer,|Por lo visto,|Según dicen,|Supuestamente,] el actor se ha vuelto a casar.'
+                - '[Dicen que|Parece que|Al parecer,|Por lo visto,|Según dicen,|Supuestamente,] el actor se ha casado otra vez.'
+                - '[Dicen que|Parece que|Al parecer,|Por lo visto,|Según dicen,|Supuestamente,] el actor se ha casado de nuevo.'
+                - '[Dicen que|Parece que|Al parecer,|Por lo visto,|Según dicen,|Supuestamente,] el actor se volvió a casar.'
+                - El actor se habría vuelto a casar.
+
+          - id: rumours-06
+            type: translate
+            from: es
+            prompt: Dicen que es muy rico.
+            answers:
+                [
+                    'Er soll [sehr|ziemlich] reich sein.',
+                    'Man sagt, er [sei|ist] sehr reich.',
+                    'Es heißt, er [sei|ist] sehr reich.',
+                    Angeblich ist er sehr reich.,
+                    Er ist angeblich sehr reich.,
+                ]
+
+          - id: rumours-07
+            type: build
+            from: es
+            prompt: Supuestamente le ha tocado la lotería.
+            answer: Angeblich hat sie im Lotto gewonnen.
+            answers: [Sie hat angeblich im Lotto gewonnen.]
+            distractors: [soll, ist]
+
+          - id: rumours-08
+            type: listen
+            mode: type
+            text: Das ist doch nur ein Gerücht.
+            translation: No es más que un rumor.
+
+          - id: rumours-09
+            type: gap
+            text: Der Dieb soll durch das Fenster geflohen ___.
+            translation: El ladrón habría huido por la ventana.
+            answers: [sein]
+
+          - id: rumours-10
+            type: choose
+            from: es
+            prompt: Dice que estuvo en casa (pero yo lo dudo).
+            choices:
+                [Sie will zu Hause gewesen sein., Sie soll zu Hause gewesen sein., Sie will zu Hause gewesen haben.]
+            answer: Sie will zu Hause gewesen sein.
+
+          - id: rumours-11
+            type: translate
+            from: es
+            prompt: Dicen que la película es muy buena.
+            answers:
+                [
+                    Der Film soll sehr gut sein.,
+                    Angeblich ist der Film sehr gut.,
+                    Der Film ist angeblich sehr gut.,
+                    'Man sagt, der Film [sei|ist] sehr gut.',
+                    'Es heißt, der Film [sei|ist] sehr gut.',
+                ]
+
+          - id: rumours-12
+            type: speak
+            text: Es soll morgen regnen.
+            translation: Dicen que mañana va a llover.
+
+    - id: according-to
+      title: Según la policía
+      tip: >-
+          Laut, que como adjetivo significa fuerte o ruidoso, es también según: indica una fuente y
+          lleva dativo, a menudo sin artículo: laut Polizei, según la policía; laut Wetterbericht,
+          laut einer Umfrage. Es heißt, se dice que, transmite lo que dice la gente: Es heißt, die
+          Mieten steigen weiter. Wie … berichtet, como informa …, abre muchas noticias: Wie die
+          Zeitung berichtet, … Prozent es por ciento, sin artículo delante: sechzig Prozent der
+          Menschen, el sesenta por ciento de la gente.
+      words:
+          [
+              nennen,
+              Deutschen,
+              steigt,
+              nennt,
+              laut Polizei,
+              laut einer Umfrage,
+              laut einem Sprecher,
+              laut Wetterbericht,
+              Umfrage,
+              Studie,
+              Prozent,
+              es heißt,
+              Quelle,
+              Mieten,
+          ]
+      exercises:
+          - id: according-to-01
+            type: choose
+            prompt: Laut Polizei wurde niemand verletzt.
+            choices:
+                [
+                    'Según la policía, no hubo heridos.',
+                    'La policía hacía ruido, pero no hubo heridos.',
+                    La policía dice que hay un herido.,
+                ]
+            answer: Según la policía, no hubo heridos.
+
+          - id: according-to-02
+            type: gap
+            text: Laut ___ Umfrage lesen junge Leute kaum Zeitung.
+            translation: Según una encuesta, los jóvenes apenas leen el periódico.
+            choices: [einer, eine, einen]
+            answers: [einer]
+
+          - id: according-to-03
+            type: gap
+            text: Es ___, die Mieten steigen weiter.
+            translation: Se dice que los alquileres van a seguir subiendo.
+            choices: [heißt, sagt, nennt]
+            answers: [heißt]
+
+          - id: according-to-04
+            type: match
+            pairs:
+                - [Umfrage, la encuesta]
+                - [Studie, el estudio]
+                - [Quelle, la fuente]
+                - [Prozent, el por ciento]
+                - [Wetterbericht, el parte meteorológico]
+
+          - id: according-to-05
+            type: translate
+            from: de
+            prompt: Laut Wetterbericht soll es am Wochenende schneien.
+            answers:
+                - Según el [parte meteorológico|parte|pronóstico del tiempo|tiempo], el fin de semana va a nevar.
+                - Según el [parte meteorológico|parte|pronóstico del tiempo|tiempo], [va a nevar|nevará] el fin de semana.
+                - Según el [parte meteorológico|parte|pronóstico del tiempo|tiempo], el fin de semana nevará.
+                - El [parte meteorológico|pronóstico del tiempo] dice que el fin de semana va a nevar.
+
+          - id: according-to-06
+            type: translate
+            from: es
+            prompt: Según un estudio, el sesenta por ciento de la gente trabaja demasiado.
+            answers:
+                - Laut einer Studie arbeiten sechzig Prozent der Menschen zu viel.
+                - Laut einer Studie arbeiten sechzig Prozent der Leute zu viel.
+
+          - id: according-to-07
+            type: build
+            from: es
+            prompt: Como informa el periódico, los alquileres están subiendo.
+            answer: Wie die Zeitung berichtet, steigen die Mieten.
+            distractors: [laut, steigt]
+
+          - id: according-to-08
+            type: listen
+            mode: type
+            text: Laut einem Sprecher ist die Straße wieder frei.
+            translation: Según un portavoz, la carretera vuelve a estar abierta.
+
+          - id: according-to-09
+            type: gap
+            text: Was ist die ___ dieser Nachricht?
+            translation: ¿Cuál es la fuente de esta noticia?
+            answers: [Quelle]
+
+          - id: according-to-10
+            type: choose
+            from: es
+            prompt: según el parte meteorológico
+            choices: [laut Wetterbericht, laut den Wetterbericht, laut des Wetterbericht]
+            answer: laut Wetterbericht
+
+          - id: according-to-11
+            type: translate
+            from: es
+            prompt: Se dice que van a cerrar la estación.
+            answers:
+                [
+                    'Es heißt, der Bahnhof werde geschlossen.',
+                    'Es heißt, der Bahnhof wird geschlossen.',
+                    'Es heißt, dass der Bahnhof geschlossen wird.',
+                    'Es heißt, dass der Bahnhof geschlossen werde.',
+                ]
+
+          - id: according-to-12
+            type: speak
+            text: Laut einer Umfrage ist die Hälfte der Deutschen zufrieden.
+            translation: Según una encuesta, la mitad de los alemanes está satisfecha.
+
+    - id: social-media
+      title: No te creas todo lo que lees
+      tip: >-
+          Die Medien, los medios, es plural, igual que die sozialen Medien, las redes sociales. Se
+          publica (posten) o se comparte (teilen) un Beitrag, una publicación, y los demás escriben
+          Kommentare. Una Falschmeldung es una noticia falsa o un bulo; mucha gente también dice
+          Fake News. Überprüfen es comprobar: Überprüf die Quelle, bevor du etwas teilst!
+      words:
+          [
+              bedanken,
+              bedankte,
+              teilt,
+              fallen,
+              falle,
+              meint,
+              bestätigte,
+              erklärte,
+              meldete,
+              Mittwochmorgen,
+              anderer,
+              hieß,
+              wenigen,
+              Dienstagabend,
+              halten,
+              drehen,
+              hüpfen,
+              sorgen,
+              unserem,
+              Foto,
+              glaub,
+              teilst,
+              Medien,
+              sozialen,
+              sozial,
+              Beitrag,
+              posten,
+              gepostet,
+              teilen,
+              Kommentar,
+              Kommentare,
+              Werbung,
+              Schlagzeile,
+              Falschmeldung,
+              Falschmeldungen,
+              überprüfen,
+              Video,
+              Känguru,
+              Stadtpark,
+              Aufregung,
+              gesorgt,
+              hüpft,
+              Nutzer,
+              hunderttausend,
+              gedreht,
+              gesprungen,
+              springen,
+              Zirkus,
+              gehöre,
+              exotische,
+              exotisch,
+              halte,
+              Hauptbahnhof,
+              bewiesen,
+              beweisen,
+              Sache,
+              ernst,
+              Streifenwagen,
+              Beamten,
+              Beamter,
+              jedoch,
+              Bürger,
+              Auflösung,
+              Tierarzt,
+              handle,
+              handeln,
+              Hasen,
+              Hase,
+              Wildhasen,
+              Wildhase,
+              Dunkeln,
+              Humor,
+              wohl,
+              getäuscht,
+              täuschen,
+              Medienexpertin,
+              Fall,
+              verbreiten,
+              überraschender,
+              überraschend,
+              behaupte,
+              Schaden,
+              Themen,
+              Thema,
+              anrichten,
+              diesmal,
+              gefilmt,
+              filmen,
+          ]
+      exercises:
+          - id: social-media-01
+            type: choose
+            prompt: Ich habe das Video in den sozialen Medien gesehen.
+            choices:
+                [
+                    He visto el vídeo en las redes sociales.,
+                    He hecho el vídeo para las redes sociales.,
+                    He mandado el vídeo al periódico.,
+                ]
+            answer: He visto el vídeo en las redes sociales.
+
+          - id: social-media-02
+            type: match
+            pairs:
+                - [Beitrag, la publicación]
+                - [Kommentar, el comentario]
+                - [Werbung, la publicidad]
+                - [Schlagzeile, el titular]
+                - [Falschmeldung, la noticia falsa]
+
+          - id: social-media-03
+            type: gap
+            text: Du solltest die Quelle ___, bevor du etwas teilst.
+            translation: Deberías comprobar la fuente antes de compartir algo.
+            choices: [überprüfen, verbreiten, posten]
+            answers: [überprüfen]
+
+          - id: social-media-04
+            type: translate
+            from: de
+            prompt: Falschmeldungen verbreiten sich sehr schnell.
+            answers:
+                - Las noticias falsas se [difunden|propagan|extienden] muy [rápido|rápidamente|deprisa].
+                - Los bulos se [difunden|propagan|extienden] muy [rápido|rápidamente|deprisa].
+                - Las fake news se [difunden|propagan|extienden] muy [rápido|rápidamente|deprisa].
+
+          - id: social-media-05
+            type: translate
+            from: es
+            prompt: No te creas todo lo que lees en internet.
+            answers: ['Glaub nicht alles, was du im Internet liest.', 'Glaube nicht alles, was du im Internet liest.']
+
+          - id: social-media-06
+            type: build
+            from: es
+            prompt: Compartió la publicación con sus amigos.
+            answer: Sie hat den Beitrag mit ihren Freunden geteilt.
+            distractors: [ihrem, gepostet]
+
+          - id: social-media-07
+            type: listen
+            mode: type
+            text: Unter dem Video gibt es schon hundert Kommentare.
+            translation: El vídeo ya tiene cien comentarios.
+
+          - id: social-media-08
+            type: gap
+            text: Ich habe ein Foto von unserem Urlaub ___.
+            translation: He colgado una foto de nuestras vacaciones.
+            answers: [gepostet]
+
+          - id: social-media-09
+            type: choose
+            from: es
+            prompt: La policía se toma el asunto en serio.
+            choices:
+                [
+                    Die Polizei nimmt die Sache ernst.,
+                    Die Polizei nehmen die Sache ernst.,
+                    Die Polizei macht die Sache ernst.,
+                ]
+            answer: Die Polizei nimmt die Sache ernst.
+
+          - id: social-media-10
+            type: translate
+            from: es
+            prompt: Veo demasiada publicidad.
+            answers: [Ich sehe zu viel Werbung.]
+
+          - id: social-media-11
+            type: translate
+            from: de
+            prompt: Wer etwas behauptet, muss es auch beweisen.
+            answers:
+                [
+                    'Quien afirma algo [también |]tiene que demostrarlo.',
+                    'Quien afirma algo [también |]debe demostrarlo.',
+                    'El que afirma algo [también |]tiene que demostrarlo.',
+                    'Si afirmas algo, [también |]tienes que demostrarlo.',
+                    Quien afirma algo tiene que poder demostrarlo.,
+                ]
+
+          - id: social-media-12
+            type: speak
+            text: Das Video wurde mehr als tausend Mal geteilt.
+            translation: El vídeo se compartió más de mil veces.
+
+reading:
+    title: Das Känguru vom Stadtpark
+    text: |
+        Köln. Am Dienstagabend hat ein Video in den sozialen Medien für große Aufregung gesorgt. Darauf ist ein Tier zu sehen, das durch den Stadtpark hüpft. Viele Nutzer waren sicher: Das sei ein Känguru. In wenigen Stunden wurde das Video mehr als hunderttausend Mal geteilt.
+        Die Frau, die das Video gedreht hatte, sagte unserer Zeitung, sie sei mit ihrem Hund spazieren gegangen, als sie das Tier plötzlich gesehen habe. "Es war groß, braun und sehr schnell", erzählte sie. Sie habe zuerst an einen Hund gedacht, aber dann sei das Tier über eine Bank gesprungen.
+        Schnell gab es die ersten Gerüchte. Das Känguru soll aus einem Zirkus geflohen sein, hieß es in einem Beitrag. Ein anderer Nutzer schrieb, es gehöre einem Nachbarn, der seit Jahren exotische Tiere halte. Ein junger Mann will das Tier sogar vor dem Hauptbahnhof gesehen haben. Bewiesen wurde nichts davon.
+        Die Polizei nahm die Sache ernst. Laut einem Sprecher fuhren noch in der Nacht vier Streifenwagen in den Park. Die Beamten hätten jedoch nichts gefunden, sagte er. Man bitte die Bürger, ruhig zu bleiben und sich bei der Polizei zu melden, falls sie das Tier sehen. Auf keinen Fall solle man versuchen, es selbst zu fangen.
+        Am Mittwochmorgen kam dann die Auflösung. Ein Tierarzt aus der Nachbarschaft meldete sich bei der Polizei. Bei dem Tier handle es sich nicht um ein Känguru, sondern um einen Hasen, erklärte er. Wildhasen könnten ziemlich groß werden und bis zu siebzig Kilometer in der Stunde laufen. Im Dunkeln und auf einem kleinen Bildschirm sehe ein Hase manchmal ganz anders aus. Auch der Zoo bestätigte, dass in der Region kein Känguru vermisst werde.
+        Die Frau, die das Video gedreht hatte, nahm es mit Humor. "Ich habe mich wohl getäuscht", sagte sie. "Aber es war ein sehr großer Hase."
+        Eine Medienexpertin der Universität Köln meint, der Fall zeige, wie schnell sich Falschmeldungen verbreiten. Die meisten Menschen würden ein Video teilen, ohne zu überprüfen, woher es komme. "Je überraschender eine Nachricht ist, desto öfter wird sie geteilt", sagt sie. Man solle sich immer fragen, wer etwas behaupte und ob es eine zweite Quelle gebe. In diesem Fall sei niemand zu Schaden gekommen. Bei anderen Themen könnten Gerüchte aber großen Schaden anrichten.
+        Der Hase wurde übrigens am Donnerstag wieder im Park gesehen. Diesmal hat ihn niemand gefilmt.
+        Die Polizei bedankte sich bei dem Tierarzt. Ein Sprecher sagte, er sei froh, dass es kein Känguru gewesen sei, sonst hätten seine Kollegen wohl noch lange suchen müssen. Und die Frau will in Zukunft erst nachdenken, bevor sie ein Video teilt.
+
+test:
+    - id: reports-test-01
+      type: gap
+      text: Der Sprecher sagt, die Lage ___ unter Kontrolle.
+      translation: El portavoz dice que la situación está bajo control.
+      choices: [sei, seien, sein]
+      answers: [sei]
+
+    - id: reports-test-02
+      type: choose
+      prompt: Er soll sehr reich sein.
+      choices: [Dicen que es muy rico., Debería ser muy rico., Quiere ser muy rico.]
+      answer: Dicen que es muy rico.
+
+    - id: reports-test-03
+      type: translate
+      from: es
+      prompt: Según la policía, nadie resultó herido.
+      answers:
+          - Laut Polizei wurde [niemand|keiner] verletzt.
+          - Laut Polizei ist [niemand|keiner] verletzt worden.
+          - '[Niemand|Keiner] [wurde laut Polizei verletzt|ist laut Polizei verletzt worden].'
+
+    - id: reports-test-04
+      type: gap
+      text: Sie sagte, sie ___ nichts gesehen.
+      translation: Dijo que no había visto nada.
+      choices: [habe, sei, werde]
+      answers: [habe]
+
+    - id: reports-test-05
+      type: translate
+      from: de
+      prompt: Er will nichts davon gewusst haben.
+      answers:
+          - '[Dice|Afirma|Asegura] que no sabía nada [de eso|de ello|del asunto|].'
+          - '[Dice|Afirma|Asegura] no haber sabido nada [de eso|de ello|del asunto|].'
+          - '[Dice|Afirma|Asegura] que no había sabido nada [de eso|de ello|del asunto|].'
+
+    - id: reports-test-06
+      type: build
+      from: es
+      prompt: El ministro dijo que dimitiría. (en estilo indirecto)
+      answer: Der Minister sagte, er werde zurücktreten.
+      distractors: [wurde, sei]
+
+    - id: reports-test-07
+      type: listen
+      mode: type
+      text: Es heißt, das Konzert falle aus.
+      translation: Dicen que el concierto se suspende.
+
+    - id: reports-test-08
+      type: choose
+      from: es
+      prompt: Supuestamente está enfermo.
+      choices: [Angeblich ist er krank., Angeblich er ist krank., Er will krank.]
+      answer: Angeblich ist er krank.
+
+    - id: reports-test-09
+      type: gap
+      text: Laut ___ Studie schlafen viele Menschen zu wenig.
+      translation: Según un estudio, mucha gente duerme demasiado poco.
+      answers: [einer]
+
+    - id: reports-test-10
+      type: translate
+      from: es
+      prompt: No me creo todo lo que leo.
+      answers: ['Ich glaube nicht alles, was ich lese.']
+
+    - id: reports-test-11
+      type: translate
+      from: de
+      prompt: Die Kinder sagen, sie hätten keinen Hunger.
+      answers:
+          [
+              Los niños dicen que no tienen hambre.,
+              'Los niños [dijeron|decían] que no tenían hambre.',
+              Dicen los niños que no tienen hambre.,
+          ]
+
+    - id: reports-test-12
+      type: gap
+      text: Das Video wurde tausend Mal ___.
+      translation: El vídeo se compartió mil veces.
+      answers: [geteilt]
