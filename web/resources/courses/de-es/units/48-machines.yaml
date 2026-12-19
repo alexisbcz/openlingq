@@ -1,0 +1,959 @@
+id: machines
+title: ¿Puede decidir una máquina?
+description: Plantear la pregunta de un ensayo con inwieweit, oponer posturas con wohingegen y demgegenüber, sacar conclusiones con somit y mithin, destacar un punto con nicht zuletzt e insbesondere, hablar de inteligencia artificial, y leer un ensayo sobre si las máquinas deben tomar decisiones sobre las personas.
+cefr: C1
+
+words:
+    # Lesson the-question-arises
+    - { text: inwieweit, gloss: hasta qué punto; en qué medida }
+    - { text: berechtigt, gloss: justificado; con derecho a }
+    - { text: soweit, gloss: en la medida en que; por lo que }
+    - { text: erörtert, gloss: debatido; analizado (erörtern), lemma: erörtern }
+    - { text: erörtern, gloss: debatir; analizar a fondo }
+    - { text: Entscheidungen, gloss: decisiones, lemma: Entscheidung }
+    - { text: unterscheiden, gloss: distinguir; diferenciarse (sich unterscheiden) }
+    - { text: Ausgangspunkt, gloss: 'der Ausgangspunkt: el punto de partida' }
+    - { text: Überlegungen, gloss: reflexiones; consideraciones, lemma: Überlegung }
+    - { text: Überlegung, gloss: 'die Überlegung: la reflexión; la consideración' }
+    - { text: Essays, gloss: del ensayo; ensayos, lemma: Essay }
+    - { text: Essay, gloss: 'der Essay: el ensayo' }
+    - { text: Aufsatzes, gloss: del ensayo; de la redacción, lemma: Aufsatz }
+    - { text: Textes, gloss: del texto, lemma: Text }
+
+    # Lesson whereas
+    - { text: wohingegen, gloss: mientras que }
+    - { text: Gegensatz, gloss: 'der Gegensatz: el contraste; lo contrario (im Gegensatz zu: a diferencia de)' }
+    - { text: Mitleid, gloss: 'das Mitleid: la compasión; la lástima' }
+    - { text: Befürworter, gloss: 'der Befürworter: el partidario; los partidarios' }
+    - { text: Vorteile, gloss: ventajas, lemma: Vorteil }
+    - { text: demgegenüber, gloss: en cambio; por el contrario }
+    - { text: verweisen, gloss: remitir; señalar (verweisen auf) }
+    - { text: verweist, gloss: '(er, sie, es) remite; señala', lemma: verweisen }
+    - { text: urteilt, gloss: '(er, sie, es) juzga', lemma: urteilen }
+    - { text: urteilen, gloss: juzgar }
+    - { text: Richter, gloss: 'der Richter: el juez; los jueces' }
+    - { text: skeptisch, gloss: escéptico }
+
+    # Lesson hence
+    - { text: somit, gloss: así pues; por tanto }
+    - { text: demnach, gloss: según esto; por consiguiente }
+    - { text: getragen, gloss: llevado; soportado (tragen), lemma: tragen }
+    - { text: infolgedessen, gloss: en consecuencia; como consecuencia de ello }
+    - { text: neutral, gloss: neutral }
+    - { text: mithin, gloss: por tanto; por consiguiente (formal) }
+    - { text: überprüft, gloss: revisado; comprobado (überprüfen), lemma: überprüfen }
+    - { text: haftet, gloss: '(er, sie, es) responde; es responsable (haften)', lemma: haften }
+    - { text: haften, gloss: responder (de); ser responsable; pegarse }
+
+    # Lesson not-least
+    - { text: scheiterte, gloss: '(ich, er, sie, es) fracasó', lemma: scheitern }
+    - { text: zuletzt, gloss: 'por último; la última vez (nicht zuletzt: no en último lugar; entre otras cosas)' }
+    - { text: hierzu, gloss: al respecto; sobre esto }
+    - { text: insbesondere, gloss: en particular; especialmente }
+    - { text: fair, gloss: justo; equitativo }
+    - { text: ausmacht, gloss: '(er, sie, es) constituye; define; importa (ausmachen)', lemma: ausmachen }
+
+    # Lesson algorithms
+    - { text: nachvollziehbar, gloss: comprensible; que se puede seguir }
+    - { text: selbstfahrendes, gloss: autónomo (con terminación), lemma: selbstfahrend }
+    - { text: selbstfahrend, gloss: autónomo; sin conductor }
+    - { text: verursacht, gloss: '(er, sie, es) causa; causado (verursachen)', lemma: verursachen }
+    - { text: verursachen, gloss: causar; provocar }
+    - { text: hält, gloss: '(er, sie, es) sostiene; para; mantiene', lemma: halten }
+    - { text: heftet, gloss: '(er, sie, es) grapa; prende (heften)', lemma: heften }
+    - { text: heften, gloss: grapar; prender }
+    - { text: Vorurteile, gloss: prejuicios; sesgos, lemma: Vorurteil }
+    - { text: Vorurteil, gloss: 'das Vorurteil: el prejuicio; el sesgo' }
+    - { text: diskriminiert, gloss: '(er, sie, es) discrimina', lemma: diskriminieren }
+    - { text: diskriminieren, gloss: discriminar }
+    - { text: Datenschutz, gloss: 'der Datenschutz: la protección de datos; la privacidad' }
+    - { text: trainiert, gloss: entrenado (trainieren), lemma: trainieren }
+    - { text: verständlich, gloss: comprensible }
+    - { text: transparent, gloss: transparente }
+    - { text: trainieren, gloss: entrenar }
+    - { text: nachvollziehen, gloss: entender; seguir (un razonamiento) }
+    - { text: nachvollzogen, gloss: entendido; seguido (nachvollziehen), lemma: nachvollziehen }
+    - { text: schickt, gloss: '(er, sie, es) envía; manda', lemma: schicken }
+    - { text: erhält, gloss: '(er, sie, es) recibe', lemma: erhalten }
+    - { text: Absage, gloss: 'die Absage: el rechazo; la cancelación' }
+    - { text: aussortiert, gloss: descartado (aussortieren), lemma: aussortieren }
+    - { text: aussortieren, gloss: descartar; separar }
+    - { text: Science-Fiction, gloss: 'die Science-Fiction: la ciencia ficción' }
+    - { text: Bereichen, gloss: ámbitos; campos (en dativo), lemma: Bereich }
+    - { text: Algorithmen, gloss: algoritmos, lemma: Algorithmus }
+    - { text: angezeigt, gloss: mostrado; denunciado (anzeigen), lemma: anzeigen }
+    - { text: anzeigen, gloss: mostrar; indicar; denunciar (a la policía) }
+    - { text: vorzeitig, gloss: anticipado; antes de tiempo }
+    - { text: entlassen, gloss: puesto en libertad; despedido; poner en libertad; despedir }
+    - { text: künstlicher, gloss: artificial (con terminación), lemma: künstlich }
+    - { text: künstlich, gloss: artificial }
+    - { text: Effizienz, gloss: 'die Effizienz: la eficiencia' }
+    - { text: bearbeiten, gloss: tramitar; procesar; trabajar en }
+    - { text: bräuchte, gloss: '(ich, er, sie, es) necesitaría', lemma: brauchen }
+    - { text: schlechte, gloss: malo (con terminación), lemma: schlecht }
+    - { text: Laune, gloss: 'die Laune: el humor (schlechte Laune: mal humor)' }
+    - { text: Freitagabend, gloss: 'der Freitagabend: el viernes por la tarde; el viernes por la noche' }
+    - { text: trivial, gloss: trivial }
+    - { text: erfahrene, gloss: experimentado (con terminación), lemma: erfahren }
+    - { text: Tageszeit, gloss: 'die Tageszeit: la hora del día' }
+    - { text: Fälle, gloss: casos, lemma: Fall }
+    - { text: argumentieren, gloss: argumentar }
+    - { text: gerechter, gloss: más justo, lemma: gerecht }
+    - { text: schlicht, gloss: simplemente; sencillo }
+    - { text: Programme, gloss: programas, lemma: Programm }
+    - { text: Röntgenbildern, gloss: radiografías (en dativo), lemma: Röntgenbild }
+    - { text: Röntgenbild, gloss: 'das Röntgenbild: la radiografía' }
+    - { text: Fachärzte, gloss: especialistas, lemma: Facharzt }
+    - { text: Kauf, gloss: 'der Kauf: la compra (in Kauf nehmen: asumir, aceptar)' }
+    - { text: gravierender, gloss: grave (con terminación), lemma: gravierend }
+    - { text: gravierend, gloss: grave; serio }
+    - { text: eingestellt, gloss: contratado; ajustado; suspendido (einstellen), lemma: einstellen }
+    - { text: lediglich, gloss: únicamente; meramente }
+    - { text: unsichtbar, gloss: invisible }
+    - { text: schwerer, gloss: más pesado; más grave, lemma: schwer }
+    - { text: wiegt, gloss: '(er, sie, es) pesa (schwerer wiegen: pesar más, importar más)', lemma: wiegen }
+    - { text: wiegen, gloss: pesar }
+    - { text: objektiv, gloss: objetivo; objetivamente }
+    - { text: ungerechte, gloss: injusto (con terminación), lemma: ungerecht }
+    - { text: ungerecht, gloss: injusto }
+    - { text: mangelnde, gloss: insuficiente; falta de (con terminación), lemma: mangeln }
+    - { text: mangeln, gloss: 'faltar (es mangelt an: hay falta de)' }
+    - { text: Transparenz, gloss: 'die Transparenz: la transparencia' }
+    - { text: Systeme, gloss: sistemas, lemma: System }
+    - { text: komplex, gloss: complejo }
+    - { text: Entwickler, gloss: 'der Entwickler: el desarrollador; los desarrolladores' }
+    - { text: zustande, gloss: 'zustande kommen: producirse; llegar a darse' }
+    - { text: Betroffenen, gloss: la persona afectada; los afectados, lemma: Betroffene }
+    - { text: Betroffene, gloss: 'der/die Betroffene: el afectado; la afectada' }
+    - { text: Ärgernis, gloss: 'das Ärgernis: la molestia; el fastidio' }
+    - { text: Rechtsstaat, gloss: 'der Rechtsstaat: el Estado de derecho' }
+    - { text: vorzugehen, gloss: 'actuar; proceder (vorgehen, con zu)', lemma: vorgehen }
+    - { text: vorgehen, gloss: actuar; proceder; adelantar (un reloj) }
+    - { text: anfechten, gloss: impugnar; recurrir }
+    - { text: Rechenschaft, gloss: 'die Rechenschaft: las cuentas (zur Rechenschaft ziehen: pedir cuentas)' }
+    - { text: übersieht, gloss: '(er, sie, es) pasa por alto', lemma: übersehen }
+    - { text: Unrecht, gloss: 'das Unrecht: la injusticia (zu Unrecht: injustamente, sin razón)' }
+    - { text: verweigert, gloss: '(er, sie, es) niega; se niega a (verweigern)', lemma: verweigern }
+    - { text: verweigern, gloss: negar; negarse a }
+    - { text: Hersteller, gloss: 'der Hersteller: el fabricante' }
+    - { text: einsetzt, gloss: '(er, sie, es) utiliza; emplea (einsetzen)', lemma: einsetzen }
+    - { text: vertraut, gloss: confiado; familiar (vertrauen), lemma: vertrauen }
+    - { text: geklärt, gloss: aclarado; resuelto (klären), lemma: klären }
+    - { text: droht, gloss: '(er, sie, es) amenaza', lemma: drohen }
+    - { text: drohen, gloss: amenazar }
+    - { text: Situation, gloss: 'die Situation: la situación' }
+    - { text: Gesetzgeber, gloss: 'der Gesetzgeber: el legislador' }
+    - { text: Europäischen, gloss: europeo (con terminación), lemma: europäisch }
+    - { text: europäisch, gloss: europeo }
+    - { text: Union, gloss: 'die Union: la unión (die Europäische Union: la Unión Europea)' }
+    - { text: riskante, gloss: arriesgado (con terminación), lemma: riskant }
+    - { text: Anwendungen, gloss: aplicaciones; usos, lemma: Anwendung }
+    - { text: strengere, gloss: más estricto (con terminación), lemma: streng }
+    - { text: auszuwählen, gloss: 'seleccionar (auswählen, con zu)', lemma: auswählen }
+    - { text: ausreichen, gloss: bastar; ser suficiente }
+    - { text: Gesetze, gloss: leyes, lemma: Gesetz }
+    - { text: Bewerbungen, gloss: candidaturas; solicitudes de empleo, lemma: Bewerbung }
+    - { text: sortieren, gloss: clasificar; ordenar }
+    - { text: Europa, gloss: 'Europa: Europa' }
+    - { text: wägt, gloss: '(er, sie, es) pesa (abwägen: sopesar)', lemma: wägen }
+    - { text: wägen, gloss: 'pesar (abwägen: sopesar)' }
+    - { text: gegeneinander, gloss: unos contra otros; entre sí }
+    - { text: pauschal, gloss: en bloque; de forma general }
+    - { text: unterstützt, gloss: '(er, sie, es) apoya; ayuda', lemma: unterstützen }
+    - { text: menschliche, gloss: humano (con terminación), lemma: menschlich }
+    - { text: nachweislich, gloss: de forma demostrable; comprobadamente }
+    - { text: liefert, gloss: '(er, sie, es) entrega; proporciona', lemma: liefern }
+    - { text: berufliche, gloss: profesional; laboral (con terminación), lemma: beruflich }
+    - { text: Empfehlung, gloss: 'die Empfehlung: la recomendación' }
+    - { text: rechtfertigen, gloss: justificar }
+    - { text: Gesellschaft, gloss: 'die Gesellschaft: la sociedad; la empresa' }
+    - { text: schwierigsten, gloss: más difícil (con terminación), lemma: schwierig }
+    - { text: abgibt, gloss: '(er, sie, es) entrega; cede (abgeben)', lemma: abgeben }
+    - { text: womöglich, gloss: posiblemente; quizá }
+    - { text: Wichtigeres, gloss: algo más importante, lemma: wichtig }
+    - { text: Bereich, gloss: 'der Bereich: el ámbito; el campo' }
+    - { text: einstellen, gloss: contratar; ajustar; suspender }
+    - { text: einsetzen, gloss: 'utilizar; emplear (sich einsetzen für: luchar por)' }
+    - { text: vertrauen, gloss: confiar }
+    - { text: auswählen, gloss: elegir; seleccionar }
+    - { text: menschlich, gloss: humano }
+    - { text: beruflich, gloss: profesional; laboral; por trabajo }
+
+lessons:
+    - id: the-question-arises
+      title: Se plantea la pregunta
+      tip: >-
+          Una Erörterung, un ensayo argumentativo como los comentarios de texto del instituto,
+          empieza planteando su pregunta. Es stellt sich die Frage, ob … o inwieweit … es se plantea
+          la cuestión de si o de hasta qué punto: el verbo es sich stellen, no stehen. Inwieweit,
+          como inwiefern, pregunta hasta dónde algo es cierto. Im Folgenden soll erörtert werden, …,
+          a continuación se analizará, anuncia el plan, y dabei ist zwischen … und … zu
+          unterscheiden, hay que distinguir entre … y …, usa sein con zu y el infinitivo para
+          expresar una obligación impersonal. Ausgangspunkt, el punto de partida, y Gegenstand, el
+          objeto, nombran el tema del texto.
+      words:
+          [
+              inwieweit,
+              berechtigt,
+              soweit,
+              erörtert,
+              erörtern,
+              Entscheidungen,
+              unterscheiden,
+              Ausgangspunkt,
+              Überlegungen,
+              Überlegung,
+              Essays,
+              Essay,
+              Aufsatzes,
+              Textes,
+          ]
+      exercises:
+          - id: the-question-arises-01
+            type: choose
+            prompt: Es stellt sich die Frage, inwieweit Maschinen Verantwortung tragen können.
+            choices:
+                [
+                    Se plantea la cuestión de hasta qué punto las máquinas pueden asumir responsabilidad.,
+                    La cuestión es si las máquinas pueden llevar cargas pesadas.,
+                    Las máquinas plantean la cuestión de la responsabilidad.,
+                ]
+            answer: Se plantea la cuestión de hasta qué punto las máquinas pueden asumir responsabilidad.
+
+          - id: the-question-arises-02
+            type: gap
+            text: Es ___ sich die Frage, ob das gerecht ist.
+            translation: Se plantea la cuestión de si eso es justo.
+            choices: [stellt, steht, stellen]
+            answers: [stellt]
+
+          - id: the-question-arises-03
+            type: gap
+            text: ___ ist diese Kritik berechtigt?
+            translation: ¿Hasta qué punto está justificada esta crítica?
+            choices: [Inwieweit, Insoweit, Soweit]
+            answers: [Inwieweit]
+
+          - id: the-question-arises-04
+            type: translate
+            from: de
+            prompt: Im Folgenden soll erörtert werden, ob Computer bessere Entscheidungen treffen.
+            answers:
+                - A continuación se analizará si los ordenadores toman mejores decisiones.
+                - A continuación se [analizará|debatirá|discutirá|examinará|estudiará] si los ordenadores toman mejores decisiones.
+                - A continuación [vamos a analizar|analizaremos|vamos a debatir|debatiremos|voy a analizar|analizaré] si [los ordenadores|las computadoras] toman mejores decisiones.
+                - En lo que sigue se [analizará|debatirá|discutirá|examinará] si los ordenadores toman mejores decisiones.
+                - A continuación se [analizará|debatirá|discutirá] si [las computadoras|los ordenadores] toman mejores decisiones.
+                - A continuación se va a [analizar|debatir|discutir] si los ordenadores toman mejores decisiones.
+
+          - id: the-question-arises-05
+            type: translate
+            from: es
+            prompt: ¿Hasta qué punto es eso cierto?
+            answers:
+                ['Inwieweit stimmt das?', 'Inwiefern stimmt das?', 'Inwieweit ist das wahr?', 'Inwiefern ist das wahr?']
+
+          - id: the-question-arises-06
+            type: choose
+            from: es
+            prompt: Hay que distinguir entre datos y decisiones.
+            choices:
+                [
+                    Dabei ist zwischen Daten und Entscheidungen zu unterscheiden.,
+                    Dabei ist zwischen Daten und Entscheidungen unterscheiden.,
+                    Dabei ist zu zwischen Daten und Entscheidungen unterscheiden.,
+                ]
+            answer: Dabei ist zwischen Daten und Entscheidungen zu unterscheiden.
+
+          - id: the-question-arises-07
+            type: build
+            from: es
+            prompt: Se plantea la cuestión de si eso es justo.
+            answer: Es stellt sich die Frage, ob das gerecht ist.
+            distractors: [steht, dass]
+
+          - id: the-question-arises-08
+            type: listen
+            mode: type
+            text: Ausgangspunkt dieser Überlegungen ist ein Fall aus den Niederlanden.
+            translation: El punto de partida de estas reflexiones es un caso de los Países Bajos.
+
+          - id: the-question-arises-09
+            type: gap
+            text: Im ___ soll diese Frage genauer untersucht werden.
+            translation: A continuación se examinará esta cuestión con más detalle.
+            answers: [Folgenden]
+
+          - id: the-question-arises-10
+            type: translate
+            from: es
+            prompt: El objeto de este ensayo es la inteligencia artificial.
+            answers:
+                - Gegenstand dieses [Essays|Aufsatzes|Textes] ist die künstliche Intelligenz.
+                - Gegenstand dieses [Essays|Aufsatzes|Textes] ist künstliche Intelligenz.
+                - Der Gegenstand dieses [Essays|Aufsatzes|Textes] ist [die künstliche|künstliche] Intelligenz.
+
+          - id: the-question-arises-11
+            type: speak
+            text: Es stellt sich die Frage, wer am Ende die Verantwortung trägt.
+            translation: Se plantea la cuestión de quién asume al final la responsabilidad.
+
+    - id: whereas
+      title: Mientras que otros
+      tip: >-
+          Para oponer dos posturas en una misma frase, wohingegen y während, mientras que,
+          introducen una oración subordinada con el verbo al final: Manche sehen darin eine Chance,
+          wohingegen andere vor den Risiken warnen. Demgegenüber, en cambio, empieza una nueva
+          oración principal y va seguido directamente del verbo: Die Befürworter betonen die
+          Effizienz. Demgegenüber verweisen die Kritiker auf die Fehler. Im Gegensatz zu, a
+          diferencia de, rige dativo: im Gegensatz zu einem Menschen. Ojo: no se dice im Gegensatz
+          von, aunque el español use de.
+      words:
+          [
+              wohingegen,
+              Gegensatz,
+              Mitleid,
+              Befürworter,
+              Vorteile,
+              demgegenüber,
+              verweisen,
+              verweist,
+              urteilt,
+              urteilen,
+              Richter,
+              skeptisch,
+          ]
+      exercises:
+          - id: whereas-01
+            type: choose
+            prompt: Ein Mensch wird müde, wohingegen eine Maschine nie müde wird.
+            choices:
+                [
+                    'Una persona se cansa, mientras que una máquina nunca se cansa.',
+                    Una persona se cansa porque una máquina nunca se cansa.,
+                    Una persona se cansa cuando se cansa una máquina.,
+                ]
+            answer: Una persona se cansa, mientras que una máquina nunca se cansa.
+
+          - id: whereas-02
+            type: gap
+            text: Im Gegensatz ___ einem Menschen kennt ein Computer kein Mitleid.
+            translation: A diferencia de un ser humano, un ordenador no conoce la compasión.
+            choices: [zu, von, mit]
+            answers: [zu]
+
+          - id: whereas-03
+            type: gap
+            text: Die Befürworter betonen die Vorteile. ___ verweisen die Kritiker auf die Risiken.
+            translation: Los partidarios subrayan las ventajas. En cambio, los críticos señalan los riesgos.
+            choices: [Demgegenüber, Wohingegen, Während]
+            answers: [Demgegenüber]
+
+          - id: whereas-04
+            type: translate
+            from: de
+            prompt: Manche sehen darin eine Chance, während andere davor warnen.
+            answers:
+                - Algunos ven en ello una oportunidad, mientras que otros advierten de sus peligros.
+                - Algunos ven en ello una oportunidad, mientras que otros [advierten de sus peligros|advierten contra ello|alertan de ello|lo desaconsejan|advierten de ello].
+                - '[Algunos|Unos|Hay quienes] ven [en ello|en esto|ahí] una oportunidad, mientras que otros [advierten contra ello|advierten de ello|alertan de ello|advierten de sus peligros].'
+                - Algunos lo ven como una oportunidad, mientras que otros [advierten contra ello|advierten de ello|alertan de ello|advierten de sus peligros].
+                - Hay quien ve en ello una oportunidad, mientras que otros [advierten contra ello|advierten de ello|alertan de ello|advierten de sus peligros].
+
+          - id: whereas-05
+            type: translate
+            from: es
+            prompt: A diferencia de los seres humanos, las máquinas no se cansan.
+            answers:
+                [
+                    Im Gegensatz zu Menschen werden Maschinen nicht müde.,
+                    Im Gegensatz zum Menschen werden Maschinen nicht müde.,
+                    Anders als Menschen werden Maschinen nicht müde.,
+                ]
+
+          - id: whereas-06
+            type: choose
+            from: es
+            prompt: Ella quiere esperar, mientras que él quiere decidir ahora.
+            choices:
+                [
+                    'Sie will warten, wohingegen er jetzt entscheiden will.',
+                    'Sie will warten, wohingegen will er jetzt entscheiden.',
+                    'Sie will warten, wohingegen er will jetzt entscheiden.',
+                ]
+            answer: Sie will warten, wohingegen er jetzt entscheiden will.
+
+          - id: whereas-07
+            type: build
+            from: es
+            prompt: En cambio, los críticos señalan los riesgos.
+            answer: Demgegenüber verweisen die Kritiker auf die Risiken.
+            distractors: [verweist, Risiko]
+
+          - id: whereas-08
+            type: listen
+            mode: type
+            text: Ein Algorithmus urteilt schnell, wohingegen ein Richter Zeit braucht.
+            translation: Un algoritmo juzga rápido, mientras que un juez necesita tiempo.
+
+          - id: whereas-09
+            type: gap
+            text: Die Kritiker ___ auf die vielen Fehler.
+            translation: Los críticos señalan los muchos errores.
+            answers: [verweisen, hinweisen]
+
+          - id: whereas-10
+            type: translate
+            from: es
+            prompt: Los jóvenes son optimistas, mientras que los mayores son escépticos.
+            answers:
+                - Die Jungen sind optimistisch, [wohingegen|während] die Alten skeptisch sind.
+                - Die jungen Leute sind optimistisch, [wohingegen|während] die alten Leute skeptisch sind.
+                - Junge Menschen sind optimistisch, [wohingegen|während] ältere Menschen skeptisch sind.
+
+          - id: whereas-11
+            type: speak
+            text: Im Gegensatz zu einem Menschen kann ein Computer keine Verantwortung übernehmen.
+            translation: A diferencia de un ser humano, un ordenador no puede asumir responsabilidad.
+
+    - id: hence
+      title: Por tanto
+      tip: >-
+          Somit y mithin, así pues o por tanto, sacan una conclusión, y mithin es más formal, como
+          por consiguiente. Demnach significa según esto; infolgedessen, en consecuencia. A
+          diferencia del español, donde por tanto puede ir seguido del sujeto, en alemán estas
+          palabras ocupan la primera posición y el verbo va justo detrás: Somit ist die Frage
+          beantwortet, no Somit die Frage ist. También pueden ir dentro de la oración: Die Frage ist
+          somit beantwortet. Folglich, daher y deshalb funcionan igual.
+      words: [somit, demnach, getragen, infolgedessen, neutral, mithin, überprüft, haftet, haften]
+      exercises:
+          - id: hence-01
+            type: choose
+            prompt: Die Daten waren fehlerhaft. Somit war auch das Ergebnis falsch.
+            choices:
+                [
+                    'Los datos eran erróneos. Por tanto, el resultado también era incorrecto.',
+                    'Los datos eran erróneos, aunque el resultado era correcto.',
+                    'Los datos eran erróneos, así que se borraron.',
+                ]
+            answer: Los datos eran erróneos. Por tanto, el resultado también era incorrecto.
+
+          - id: hence-02
+            type: gap
+            text: Demnach ___ die Maschine keine Schuld.
+            translation: Según esto, la máquina no tiene la culpa.
+            choices: [trägt, tragen, getragen]
+            answers: [trägt]
+
+          - id: hence-03
+            type: gap
+            text: Die Frage ist ___ beantwortet.
+            translation: La cuestión queda así respondida.
+            choices: [somit, sodass, sowie]
+            answers: [somit]
+
+          - id: hence-04
+            type: translate
+            from: de
+            prompt: Infolgedessen verloren viele Menschen ihre Arbeit.
+            answers:
+                - En consecuencia, mucha gente perdió su trabajo.
+                - '[En consecuencia|Como consecuencia|Como resultado|Por consiguiente|Por ello], [mucha gente|muchas personas] [perdió|perdieron|perdían] su [trabajo|empleo].'
+                - '[En consecuencia|Como consecuencia|Por consiguiente], [mucha gente perdió|muchas personas perdieron] el [trabajo|empleo].'
+                - Como consecuencia de ello, [mucha gente perdió|muchas personas perdieron] su [trabajo|empleo].
+                - Por eso [mucha gente perdió|muchas personas perdieron] su [trabajo|empleo].
+
+          - id: hence-05
+            type: translate
+            from: es
+            prompt: Por tanto, la decisión no es neutral.
+            answers:
+                - Die Entscheidung ist [somit|mithin|folglich|also] nicht neutral.
+                - '[Somit|Mithin|Folglich] ist die Entscheidung nicht neutral.'
+
+          - id: hence-06
+            type: choose
+            from: es
+            prompt: Así pues, el problema está resuelto.
+            choices: [Somit ist das Problem gelöst., Somit das Problem ist gelöst., Somit gelöst ist das Problem.]
+            answer: Somit ist das Problem gelöst.
+
+          - id: hence-07
+            type: build
+            from: es
+            prompt: Según esto, hay que revisar la máquina.
+            answer: Demnach muss die Maschine überprüft werden.
+            distractors: [musste, geprüft]
+
+          - id: hence-08
+            type: listen
+            mode: type
+            text: Der Mensch trägt mithin die Verantwortung für die Maschine.
+            translation: Por tanto, el ser humano es responsable de la máquina.
+
+          - id: hence-09
+            type: gap
+            text: Es gab keine Kontrolle. ___ wurde der Fehler erst spät entdeckt.
+            translation: No hubo ningún control. En consecuencia, el error no se descubrió hasta tarde.
+            answers: [Infolgedessen, Folglich, Deshalb, Daher]
+
+          - id: hence-10
+            type: translate
+            from: es
+            prompt: Por tanto, el resultado está claro.
+            answers:
+                - Das Ergebnis ist [somit|mithin|folglich|also|daher|deshalb] klar.
+                - '[Somit|Mithin|Folglich|Daher|Deshalb] ist das Ergebnis klar.'
+
+          - id: hence-11
+            type: speak
+            text: Somit stellt sich die Frage, wer für den Fehler haftet.
+            translation: Por tanto, se plantea la cuestión de quién responde del error.
+
+    - id: not-least
+      title: Y no en último lugar
+      tip: >-
+          Algunas expresiones marcan el punto que más importa. Nicht zuletzt, no en último lugar o
+          en buena parte, introduce una razón que no hay que olvidar: nicht zuletzt wegen der
+          Kosten. Insbesondere, en particular, y vor allem, sobre todo, destacan un caso entre
+          muchos. Hinzu kommt, dass …, a esto se suma que, añade otro argumento. Gerade significa
+          precisamente, y ausgerechnet, justo o precisamente, añade sorpresa o fastidio:
+          Ausgerechnet die Maschine sollte gerecht sein?, ¿precisamente la máquina iba a ser justa?
+      words: [scheiterte, zuletzt, hierzu, insbesondere, fair, ausmacht]
+      exercises:
+          - id: not-least-01
+            type: choose
+            prompt: Das Projekt scheiterte nicht zuletzt an den Kosten.
+            choices:
+                [
+                    'El proyecto fracasó, en buena parte, por los costes.',
+                    El proyecto fracasó en el último momento por los costes.,
+                    El proyecto no fracasó por los costes.,
+                ]
+            answer: El proyecto fracasó, en buena parte, por los costes.
+
+          - id: not-least-02
+            type: gap
+            text: ___ kommt, dass niemand die Entscheidung erklären kann.
+            translation: A esto se suma que nadie puede explicar la decisión.
+            choices: [Hinzu, Dazu, Hierzu]
+            answers: [Hinzu]
+
+          - id: not-least-03
+            type: gap
+            text: Das gilt ___ für ältere Menschen.
+            translation: Eso se aplica en particular a las personas mayores.
+            choices: [insbesondere, insgesamt, inzwischen]
+            answers: [insbesondere]
+
+          - id: not-least-04
+            type: translate
+            from: de
+            prompt: Ausgerechnet heute ist der Computer kaputt.
+            answers:
+                - Justo hoy se ha estropeado el ordenador.
+                - '[Justo|Precisamente|Justamente] hoy [se ha estropeado|está estropeado|se ha roto|está roto|no funciona] el ordenador.'
+                - '[Justo|Precisamente|Justamente] hoy el ordenador [se ha estropeado|está estropeado|se ha roto|está roto|no funciona].'
+                - El ordenador [se ha estropeado|está estropeado|se ha roto|está roto] [justo|precisamente|justamente] hoy.
+                - Tenía que estropearse el ordenador justo hoy.
+                - '[Justo|Precisamente] hoy se [ha estropeado|ha roto] la computadora.'
+
+          - id: not-least-05
+            type: translate
+            from: es
+            prompt: Sobre todo, la decisión tiene que ser justa.
+            answers:
+                [
+                    Vor allem muss die Entscheidung gerecht sein.,
+                    Die Entscheidung muss vor allem gerecht sein.,
+                    Vor allem muss die Entscheidung fair sein.,
+                    Die Entscheidung muss vor allem fair sein.,
+                ]
+
+          - id: not-least-06
+            type: choose
+            from: es
+            prompt: A esto se suma que el sistema es caro.
+            choices:
+                [
+                    'Hinzu kommt, dass das System teuer ist.',
+                    'Hinzu kommt, dass das System ist teuer.',
+                    'Hinzu kommt, das System teuer ist.',
+                ]
+            answer: Hinzu kommt, dass das System teuer ist.
+
+          - id: not-least-07
+            type: build
+            from: es
+            prompt: Eso se aplica en particular a los niños.
+            answer: Das gilt insbesondere für Kinder.
+            answers: [Insbesondere für Kinder gilt das.]
+            distractors: [galt, Kind]
+
+          - id: not-least-08
+            type: listen
+            mode: type
+            text: Gerade bei schweren Entscheidungen brauchen wir Menschen.
+            translation: Precisamente en las decisiones difíciles necesitamos personas.
+
+          - id: not-least-09
+            type: gap
+            text: Wir haben uns nicht ___ wegen der Kosten dagegen entschieden.
+            translation: Nos decidimos en contra, en buena parte, por los costes.
+            answers: [zuletzt]
+
+          - id: not-least-10
+            type: translate
+            from: es
+            prompt: ¿Precisamente la máquina tiene que ser justa?
+            answers:
+                [
+                    'Ausgerechnet die Maschine soll gerecht sein?',
+                    'Ausgerechnet die Maschine soll fair sein?',
+                    'Ausgerechnet die Maschine sollte gerecht sein?',
+                ]
+
+          - id: not-least-11
+            type: speak
+            text: Nicht zuletzt geht es um die Frage, was uns als Menschen ausmacht.
+            translation: Por último, y no por ello menos importante, se trata de la cuestión de qué nos hace humanos.
+
+    - id: algorithms
+      title: Algoritmos y responsabilidad
+      tip: >-
+          El debate sobre la inteligencia artificial, künstliche Intelligenz o KI (la IA), tiene sus
+          propias palabras. Ein Algorithmus se entrena con Daten y puede tener Vorurteile, sesgos,
+          que lo llevan a diskriminieren, a discriminar. Una decisión debe ser nachvollziehbar,
+          comprensible, y transparent. Si algo sale mal, alguien debe haften, responder de ello, y
+          die Haftung, la responsabilidad legal, debe estar clara; la responsabilidad moral es die
+          Verantwortung. Der Datenschutz es la protección de datos. Ojo con Vorteil, ventaja, y
+          Vorurteil, prejuicio: se parecen mucho.
+      words:
+          [
+              nachvollziehbar,
+              selbstfahrendes,
+              selbstfahrend,
+              verursacht,
+              verursachen,
+              hält,
+              heftet,
+              heften,
+              Vorurteile,
+              Vorurteil,
+              diskriminiert,
+              diskriminieren,
+              Datenschutz,
+              trainiert,
+              verständlich,
+              transparent,
+              trainieren,
+              nachvollziehen,
+              nachvollzogen,
+              schickt,
+              erhält,
+              Absage,
+              aussortiert,
+              aussortieren,
+              Science-Fiction,
+              Bereichen,
+              Algorithmen,
+              angezeigt,
+              anzeigen,
+              vorzeitig,
+              entlassen,
+              künstlicher,
+              künstlich,
+              Effizienz,
+              bearbeiten,
+              bräuchte,
+              schlechte,
+              Laune,
+              Freitagabend,
+              trivial,
+              erfahrene,
+              Tageszeit,
+              Fälle,
+              argumentieren,
+              gerechter,
+              schlicht,
+              Programme,
+              Röntgenbildern,
+              Röntgenbild,
+              Fachärzte,
+              Kauf,
+              gravierender,
+              gravierend,
+              eingestellt,
+              lediglich,
+              unsichtbar,
+              schwerer,
+              wiegt,
+              wiegen,
+              objektiv,
+              ungerechte,
+              ungerecht,
+              mangelnde,
+              mangeln,
+              Transparenz,
+              Systeme,
+              komplex,
+              Entwickler,
+              zustande,
+              Betroffenen,
+              Betroffene,
+              Ärgernis,
+              Rechtsstaat,
+              vorzugehen,
+              vorgehen,
+              anfechten,
+              Rechenschaft,
+              übersieht,
+              Unrecht,
+              verweigert,
+              verweigern,
+              Hersteller,
+              einsetzt,
+              vertraut,
+              geklärt,
+              droht,
+              drohen,
+              Situation,
+              Gesetzgeber,
+              Europäischen,
+              europäisch,
+              Union,
+              riskante,
+              Anwendungen,
+              strengere,
+              auszuwählen,
+              ausreichen,
+              Gesetze,
+              Bewerbungen,
+              sortieren,
+              Europa,
+              wägt,
+              wägen,
+              gegeneinander,
+              pauschal,
+              unterstützt,
+              menschliche,
+              nachweislich,
+              liefert,
+              berufliche,
+              Empfehlung,
+              rechtfertigen,
+              Gesellschaft,
+              schwierigsten,
+              abgibt,
+              womöglich,
+              Wichtigeres,
+              Bereich,
+              einstellen,
+              einsetzen,
+              vertrauen,
+              auswählen,
+              menschlich,
+              beruflich,
+          ]
+      exercises:
+          - id: algorithms-01
+            type: choose
+            prompt: Die Entscheidung des Algorithmus war nicht nachvollziehbar.
+            choices:
+                [
+                    La decisión del algoritmo no se podía entender.,
+                    No se siguió la decisión del algoritmo.,
+                    El algoritmo decidió no seguirla.,
+                ]
+            answer: La decisión del algoritmo no se podía entender.
+
+          - id: algorithms-02
+            type: gap
+            text: Wer ___, wenn ein selbstfahrendes Auto einen Unfall verursacht?
+            translation: ¿Quién responde si un coche autónomo causa un accidente?
+            choices: [haftet, hält, heftet]
+            answers: [haftet]
+
+          - id: algorithms-03
+            type: gap
+            text: Wenn die Daten ___ enthalten, diskriminiert auch das Programm.
+            translation: Si los datos contienen sesgos, el programa también discrimina.
+            choices: [Vorurteile, Vorteile, Urteile]
+            answers: [Vorurteile]
+
+          - id: algorithms-04
+            type: match
+            pairs:
+                - [haften, responder de]
+                - [Vorurteil, el sesgo]
+                - [nachvollziehbar, comprensible]
+                - [Datenschutz, la protección de datos]
+                - [diskriminieren, discriminar]
+
+          - id: algorithms-05
+            type: translate
+            from: de
+            prompt: Künstliche Intelligenz kann Menschen bei Entscheidungen helfen.
+            answers:
+                - La inteligencia artificial puede ayudar a las personas a tomar decisiones.
+                - La inteligencia artificial puede ayudar a [las personas|los seres humanos|la gente] [a tomar decisiones|en sus decisiones|en las decisiones|con las decisiones|a decidir].
+                - La IA puede ayudar a [las personas|los seres humanos|la gente] [a tomar decisiones|en sus decisiones|en las decisiones|con las decisiones|a decidir].
+                - La inteligencia artificial puede ayudar al ser humano [a tomar decisiones|en sus decisiones|en las decisiones|a decidir].
+
+          - id: algorithms-06
+            type: translate
+            from: es
+            prompt: El programa se entrenó con datos antiguos.
+            answers: [Das Programm wurde mit alten Daten trainiert., Das Programm ist mit alten Daten trainiert worden.]
+
+          - id: algorithms-07
+            type: build
+            from: es
+            prompt: Una persona tiene que revisar la decisión.
+            answer: Ein Mensch muss die Entscheidung überprüfen.
+            answers: [Die Entscheidung muss ein Mensch überprüfen.]
+            distractors: [Menschen, überprüft]
+
+          - id: algorithms-08
+            type: listen
+            mode: type
+            text: Der Datenschutz spielt bei dieser Frage eine wichtige Rolle.
+            translation: La protección de datos desempeña un papel importante en esta cuestión.
+
+          - id: algorithms-09
+            type: gap
+            text: Die Entscheidung muss für alle ___ sein.
+            translation: La decisión tiene que ser comprensible para todos.
+            answers: [nachvollziehbar, verständlich, transparent]
+
+          - id: algorithms-10
+            type: translate
+            from: es
+            prompt: ¿Quién asume la responsabilidad?
+            answers: ['Wer trägt die Verantwortung?', 'Wer übernimmt die Verantwortung?']
+
+          - id: algorithms-11
+            type: speak
+            text: Ein Algorithmus ist nur so gerecht wie die Daten, mit denen er trainiert wurde.
+            translation: Un algoritmo solo es tan justo como los datos con los que se entrenó.
+
+reading:
+    title: Darf eine Maschine entscheiden?
+    text: |
+        Ein Bewerber schickt seine Unterlagen an ein großes Unternehmen und erhält zwei Tage später eine Absage. Gelesen hat seine Bewerbung kein Mensch: Ein Programm hat sie mit Tausenden anderen verglichen und aussortiert. Was vor zwanzig Jahren wie Science-Fiction klang, ist heute in vielen Bereichen Alltag. Algorithmen entscheiden mit, wer einen Kredit bekommt, welche Wohnung uns angezeigt wird und, in manchen Ländern, sogar, wer vorzeitig aus dem Gefängnis entlassen wird. Es stellt sich somit die Frage, inwieweit wir Maschinen Entscheidungen über Menschen überlassen dürfen. Im Folgenden sollen zunächst die Argumente der Befürworter, anschließend die der Kritiker erörtert werden.
+        Für den Einsatz von künstlicher Intelligenz spricht zunächst ihre Effizienz. Ein Programm kann in wenigen Sekunden Tausende von Fällen bearbeiten, wofür ein Mensch Wochen bräuchte. Es wird nicht müde, hat keine schlechte Laune und urteilt am Montagmorgen genauso wie am Freitagabend. Gerade dieser letzte Punkt ist keineswegs trivial. Studien legen nahe, dass auch erfahrene Richter oder Ärzte je nach Tageszeit, Hunger oder Stimmung unterschiedlich entscheiden. Ein Algorithmus hingegen behandelt gleiche Fälle gleich. Befürworter argumentieren daher, dass Maschinen in bestimmten Bereichen sogar gerechter sein könnten als Menschen.
+        Hinzu kommt, dass Maschinen in manchen Aufgaben schlicht besser sind. In der Medizin erkennen Programme auf Röntgenbildern bestimmte Krankheiten inzwischen mindestens so zuverlässig wie erfahrene Fachärzte. Wer sich in einem solchen Fall gegen die Technik entscheidet, nimmt mithin in Kauf, dass Krankheiten später erkannt werden, als es möglich wäre.
+        Demgegenüber verweisen die Kritiker auf eine Reihe gravierender Probleme. Das erste betrifft die Daten. Ein Algorithmus lernt aus der Vergangenheit, und die Vergangenheit ist nicht neutral. Hat ein Unternehmen jahrzehntelang vor allem Männer eingestellt, lernt ein Programm, das mit diesen Daten trainiert wurde, dass Männer die besseren Bewerber seien. Die Vorurteile der Menschen verschwinden folglich nicht, sie werden lediglich unsichtbar, und, was schwerer wiegt, sie erscheinen plötzlich objektiv. Wer sich bei einem Menschen über eine ungerechte Entscheidung beschweren kann, steht bei einer Maschine oft vor einer Wand.
+        Das zweite Problem ist die mangelnde Transparenz. Viele moderne Systeme sind so komplex, dass selbst ihre Entwickler nicht genau erklären können, wie eine bestimmte Entscheidung zustande gekommen ist. Für den Betroffenen ist das mehr als ein Ärgernis. In einem Rechtsstaat hat jeder Mensch das Recht zu erfahren, warum über ihn so und nicht anders entschieden wurde, und die Möglichkeit, dagegen vorzugehen. Eine Entscheidung, die niemand nachvollziehen kann, lässt sich auch nicht anfechten.
+        Nicht zuletzt stellt sich die Frage der Verantwortung. Wenn ein Arzt einen Fehler macht, kann man ihn zur Rechenschaft ziehen. Wer aber haftet, wenn ein Programm eine Krankheit übersieht oder einem Menschen zu Unrecht einen Kredit verweigert? Der Hersteller, der das System gebaut hat? Das Unternehmen, das es einsetzt? Oder der Mitarbeiter, der dem Ergebnis vertraut hat? Solange diese Frage nicht geklärt ist, droht eine Situation, in der am Ende niemand verantwortlich ist.
+        Der Gesetzgeber hat auf diese Probleme inzwischen reagiert. In der Europäischen Union gelten für besonders riskante Anwendungen strengere Regeln: Wer etwa Programme einsetzt, um Bewerber auszuwählen, muss erklären können, wie sie funktionieren, und dafür sorgen, dass ein Mensch die Ergebnisse überprüft. Ob solche Regeln in der Praxis ausreichen, bleibt allerdings abzuwarten. Die Technik entwickelt sich schneller, als Gesetze geschrieben werden können, und nicht jedes Unternehmen, das Bewerbungen sortieren lässt, sitzt in Europa.
+        Wägt man die Argumente gegeneinander ab, so zeigt sich, dass die Frage nicht pauschal beantwortet werden kann. Es ist zu unterscheiden zwischen Bereichen, in denen eine Maschine den Menschen unterstützt, und solchen, in denen sie ihn ersetzt. Ein Programm, das einem Arzt einen Hinweis auf eine mögliche Krankheit gibt, ist etwas grundlegend anderes als eines, das ohne menschliche Kontrolle darüber entscheidet, wer behandelt wird.
+        Meiner Ansicht nach sollte eine Maschine daher dort helfen dürfen, wo sie nachweislich bessere Ergebnisse liefert, die letzte Entscheidung über das Leben eines Menschen aber nie allein treffen. Insbesondere dort, wo es um Freiheit, Gesundheit oder die berufliche Zukunft geht, muss ein Mensch die Verantwortung tragen, und zwar einer, der die Empfehlung der Maschine auch ablehnen darf, ohne sich dafür rechtfertigen zu müssen. Denn eine Gesellschaft, die ihre schwierigsten Entscheidungen an Programme abgibt, gewinnt zwar an Effizienz, verliert aber womöglich etwas Wichtigeres: das Gefühl, dass hinter jeder Entscheidung jemand steht, den man ansprechen, überzeugen und notfalls auch zur Verantwortung ziehen kann.
+
+test:
+    - id: machines-test-01
+      type: gap
+      text: Es ___ sich die Frage, wer die Verantwortung trägt.
+      translation: Se plantea la cuestión de quién asume la responsabilidad.
+      choices: [stellt, steht, liegt]
+      answers: [stellt]
+
+    - id: machines-test-02
+      type: choose
+      prompt: Ein Mensch wird müde, wohingegen eine Maschine immer gleich arbeitet.
+      choices:
+          [
+              'Una persona se cansa, mientras que una máquina siempre trabaja igual.',
+              Una persona se cansa porque una máquina siempre trabaja igual.,
+              Tanto una persona como una máquina se cansan.,
+          ]
+      answer: Una persona se cansa, mientras que una máquina siempre trabaja igual.
+
+    - id: machines-test-03
+      type: translate
+      from: es
+      prompt: ¿Hasta qué punto es eso justo?
+      answers:
+          [
+              'Inwieweit ist das gerecht?',
+              'Inwiefern ist das gerecht?',
+              'Inwieweit ist das fair?',
+              'Inwiefern ist das fair?',
+          ]
+
+    - id: machines-test-04
+      type: gap
+      text: Die Frage ist ___ beantwortet.
+      translation: La cuestión queda así respondida.
+      choices: [somit, sowie, sodass]
+      answers: [somit]
+
+    - id: machines-test-05
+      type: translate
+      from: de
+      prompt: Das gilt insbesondere für Kinder.
+      answers:
+          - Eso se aplica en particular a los niños.
+          - '[Eso|Esto] [se aplica|vale|rige|es válido] [en particular|especialmente|sobre todo|particularmente] [para los niños|a los niños].'
+          - '[Eso|Esto] [se aplica|vale|es válido] [para los niños|a los niños] en particular.'
+          - '[Eso|Esto] es [especialmente|particularmente] cierto en el caso de los niños.'
+          - '[Eso|Esto] [afecta|concierne] [en particular|especialmente|sobre todo] a los niños.'
+
+    - id: machines-test-06
+      type: build
+      from: es
+      prompt: En cambio, los críticos señalan los riesgos.
+      answer: Demgegenüber verweisen die Kritiker auf die Risiken.
+      distractors: [Wohingegen, verweist]
+
+    - id: machines-test-07
+      type: listen
+      mode: type
+      text: Nicht zuletzt stellt sich die Frage der Verantwortung.
+      translation: Por último, y no por ello menos importante, se plantea la cuestión de la responsabilidad.
+
+    - id: machines-test-08
+      type: choose
+      from: es
+      prompt: A diferencia de un ser humano, un ordenador no se cansa.
+      choices:
+          [
+              Im Gegensatz zu einem Menschen wird ein Computer nicht müde.,
+              Im Gegensatz zu einen Menschen wird ein Computer nicht müde.,
+              Im Gegensatz von einem Menschen wird ein Computer nicht müde.,
+          ]
+      answer: Im Gegensatz zu einem Menschen wird ein Computer nicht müde.
+
+    - id: machines-test-09
+      type: gap
+      text: Wer ___, wenn das Programm einen Fehler macht?
+      translation: ¿Quién responde si el programa comete un error?
+      answers: [haftet]
+
+    - id: machines-test-10
+      type: translate
+      from: es
+      prompt: A esto se suma que la decisión no se puede entender.
+      answers:
+          - Hinzu kommt, dass die Entscheidung nicht nachvollziehbar ist.
+          - Hinzu kommt, dass man die Entscheidung nicht nachvollziehen kann.
+          - Hinzu kommt, dass die Entscheidung nicht [verstanden|nachvollzogen] werden kann.
+
+    - id: machines-test-11
+      type: translate
+      from: de
+      prompt: Die Daten enthalten oft Vorurteile.
+      answers:
+          - Los datos contienen a menudo sesgos.
+          - Los datos [contienen a menudo|a menudo contienen|contienen con frecuencia|con frecuencia contienen|suelen contener] [sesgos|prejuicios].
+          - Los datos contienen [sesgos|prejuicios] [a menudo|con frecuencia].
+          - '[A menudo|Con frecuencia] los datos contienen [sesgos|prejuicios].'
+          - Los datos están a menudo sesgados.
+          - Los datos están sesgados a menudo.
+
+    - id: machines-test-12
+      type: gap
+      text: Die Daten waren fehlerhaft. ___ war auch das Ergebnis falsch.
+      translation: Los datos eran erróneos. En consecuencia, el resultado también era incorrecto.
+      choices: [Infolgedessen, Wohingegen, Insbesondere]
+      answers: [Infolgedessen]
