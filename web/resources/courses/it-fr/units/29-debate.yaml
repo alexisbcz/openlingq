@@ -1,0 +1,908 @@
+id: debate
+title: Pour et contre
+description: 'Construire une argumentation avec des mots pour la cause, la conséquence, l’opposition et la condition, ordonner ses arguments, et prendre part à un débat sur le téléphone à l’école.'
+cefr: B2
+
+words:
+    # Lesson since-so
+    - { text: poiché, gloss: puisque ; comme (soutenu) }
+    - { text: dal momento che, gloss: étant donné que ; du moment que (soutenu) }
+    - { text: quindi, gloss: donc }
+    - { text: perciò, gloss: donc ; c’est pourquoi }
+    - { text: dunque, gloss: donc ; alors }
+    - { text: di conseguenza, gloss: par conséquent }
+    - { text: conseguenza, gloss: conséquence }
+    - { text: causa, gloss: 'cause ; procès (a causa di, à cause de)' }
+    - { text: a causa di, gloss: à cause de ; en raison de }
+    - { text: aumentati, gloss: augmentés (au masculin pluriel), lemma: aumentare }
+    - { text: aumentare, gloss: augmenter }
+    - { text: prezzi, gloss: prix (au pluriel), lemma: prezzo }
+    - { text: prezzo, gloss: prix }
+    - { text: sei qui, gloss: tu es là }
+    - { text: errore, gloss: erreur }
+    - { text: chiamalo, gloss: appelle-le, lemma: chiamare }
+
+    # Lesson even-though
+    - { text: nonostante, gloss: malgré ; bien que }
+    - { text: malgrado, gloss: malgré ; bien que }
+    - { text: tuttavia, gloss: toutefois ; cependant }
+    - { text: eppure, gloss: et pourtant }
+    - { text: comunque, gloss: de toute façon ; quand même ; cependant }
+    - { text: pur, gloss: 'bien que ; même (pur essendo, bien qu’étant)' }
+    - { text: nevichi, gloss: (qu’)il neige (congiuntivo), lemma: nevicare }
+    - { text: continuato, gloss: continué (participe de continuare), lemma: continuare }
+    - { text: vale, gloss: vaut, lemma: valere }
+    - { text: sforzi, gloss: efforts, lemma: sforzo }
+    - { text: sforzo, gloss: effort }
+    - { text: risultato, gloss: résultat }
+    - { text: risultati, gloss: résultats, lemma: risultato }
+    - { text: migliorare, gloss: améliorer ; s’améliorer }
+    - { text: migliorati, gloss: améliorés, lemma: migliorare }
+    - { text: continua, gloss: il continue ; elle continue, lemma: continuare }
+    - { text: ottima, gloss: excellente ; très bonne, lemma: ottimo }
+    - { text: ottimo, gloss: excellent ; très bon }
+
+    # Lesson as-long-as
+    - { text: a patto che, gloss: à condition que }
+    - { text: patto, gloss: pacte ; accord }
+    - { text: a condizione che, gloss: à condition que }
+    - { text: condizione, gloss: condition }
+    - { text: qualora, gloss: au cas où ; si jamais (soutenu) }
+    - { text: nel caso in cui, gloss: au cas où ; dans le cas où }
+    - { text: caso, gloss: 'cas ; hasard (per caso, par hasard)' }
+    - { text: affinché, gloss: afin que ; pour que }
+    - { text: in modo che, gloss: de sorte que ; pour que }
+    - { text: riporti, gloss: (que) tu rapportes (congiuntivo), lemma: riportare }
+    - { text: riportare, gloss: rapporter ; ramener }
+    - { text: capiscano, gloss: (qu’)ils comprennent (congiuntivo), lemma: capire }
+    - { text: problemi, gloss: problèmes, lemma: problema }
+    - { text: contattare, gloss: contacter }
+    - { text: contatti, gloss: (que) vous contactiez (congiuntivo de politesse) ; contacts, lemma: contattare }
+    - { text: ritardi, gloss: retards ; tu es en retard, lemma: ritardo }
+    - { text: puntuali, gloss: ponctuels ; à l’heure, lemma: puntuale }
+    - { text: puntuale, gloss: ponctuel ; à l’heure }
+    - { text: capiscono, gloss: ils comprennent, lemma: capire }
+    - { text: rispiego, gloss: je réexplique, lemma: rispiegare }
+    - { text: rispiegare, gloss: réexpliquer }
+    - { text: ve, gloss: 'vous (devant lo, la, li, le, ne : ve lo dico, je vous le dis)', lemma: vi }
+
+    # Lesson firstly
+    - { text: innanzitutto, gloss: tout d’abord ; avant tout }
+    - { text: in primo luogo, gloss: en premier lieu ; premièrement }
+    - { text: in secondo luogo, gloss: en second lieu ; deuxièmement }
+    - { text: luogo, gloss: lieu }
+    - { text: inoltre, gloss: en outre ; de plus }
+    - { text: per di più, gloss: qui plus est ; en plus }
+    - { text: infine, gloss: enfin ; pour finir }
+    - { text: in conclusione, gloss: en conclusion }
+    - { text: conclusione, gloss: conclusion }
+    - { text: da un lato, gloss: d’un côté ; d’une part }
+    - { text: "dall'altro", gloss: de l’autre (côté) ; d’autre part }
+    - { text: lato, gloss: côté }
+    - { text: "d'altra parte", gloss: d’autre part ; d’ailleurs ; après tout }
+    - { text: per esempio, gloss: par exemple }
+    - { text: esempio, gloss: exemple }
+    - { text: motivi, gloss: raisons ; motifs, lemma: motivo }
+    - { text: vantaggi, gloss: avantages, lemma: vantaggio }
+    - { text: svantaggi, gloss: inconvénients, lemma: svantaggio }
+    - { text: sicurezza, gloss: sécurité ; assurance }
+    - { text: economia, gloss: économie }
+
+    # Lesson phones
+    - { text: vietare, gloss: interdire }
+    - { text: vietati, gloss: interdits, lemma: vietare }
+    - { text: divieto, gloss: interdiction }
+    - { text: social, gloss: réseaux sociaux }
+    - { text: smartphone, gloss: smartphone }
+    - { text: schermo, gloss: écran }
+    - { text: dipendenza, gloss: dépendance ; addiction }
+    - { text: adolescenti, gloss: adolescents, lemma: adolescente }
+    - { text: adolescente, gloss: adolescent }
+    - { text: preside, gloss: chef d’établissement ; principal ; proviseur }
+    - { text: strumento, gloss: outil ; instrument }
+    - { text: distrazione, gloss: distraction }
+    - { text: distraggono, gloss: ils distraient ; ils déconcentrent, lemma: distrarre }
+    - { text: distrarre, gloss: distraire ; déconcentrer }
+    - { text: concentrazione, gloss: concentration }
+    - { text: ricerche, gloss: recherches, lemma: ricerca }
+    - { text: ricerca, gloss: recherche }
+    - { text: usarlo, gloss: l’utiliser, lemma: usare }
+    - { text: favorevole, gloss: favorable ; pour }
+    - { text: favorevoli, gloss: favorables ; pour, lemma: favorevole }
+    - { text: contrario, gloss: contre ; opposé ; contraire }
+    - { text: contraria, gloss: contre ; opposée (au féminin), lemma: contrario }
+    - { text: sondaggio, gloss: sondage }
+    - { text: intervallo, gloss: récréation ; entracte ; intervalle }
+    - { text: ragazzini, gloss: gamins ; jeunes ados, lemma: ragazzino }
+    - { text: ragazzino, gloss: gamin ; jeune garçon }
+    - { text: digitale, gloss: numérique }
+    - { text: regole, gloss: règles, lemma: regola }
+    - { text: regola, gloss: règle }
+    - { text: chiare, gloss: claires, lemma: chiaro }
+    - { text: chiaro, gloss: clair }
+    - { text: docenti, gloss: enseignants, lemma: docente }
+    - { text: docente, gloss: enseignant }
+    - { text: notifiche, gloss: notifications, lemma: notifica }
+    - { text: notifica, gloss: notification }
+    - { text: piccole, gloss: 'petites (fare le ore piccole, se coucher très tard)', lemma: piccolo }
+    - { text: armadietto, gloss: casier ; petit placard }
+    - { text: spenti, gloss: éteints, lemma: spegnere }
+    - { text: consegnare, gloss: remettre ; rendre ; livrer }
+    - { text: consegnano, gloss: ils remettent ; ils déposent, lemma: consegnare }
+    - { text: ritirano, gloss: ils récupèrent ; ils retirent, lemma: ritirare }
+    - { text: ritirare, gloss: récupérer ; retirer }
+    - { text: litigi, gloss: disputes, lemma: litigio }
+    - { text: litigio, gloss: dispute }
+    - { text: di nuovo, gloss: de nouveau ; à nouveau }
+    - { text: emergenza, gloss: urgence }
+    - { text: emergenze, gloss: urgences, lemma: emergenza }
+    - { text: numero fisso, gloss: numéro de téléphone fixe }
+    - { text: fisso, gloss: fixe }
+    - { text: segreteria, gloss: secrétariat ; répondeur }
+    - { text: insegnanti, gloss: enseignants ; professeurs, lemma: insegnante }
+    - { text: opinioni, gloss: opinions ; avis, lemma: opinione }
+    - { text: lettori, gloss: lecteurs, lemma: lettore }
+    - { text: lettore, gloss: lecteur }
+    - { text: scriveteci, gloss: écrivez-nous, lemma: scrivere }
+    - { text: continuamente, gloss: sans arrêt ; continuellement }
+    - { text: allo, gloss: au ; à la (a + lo), lemma: a }
+    - { text: sociali, gloss: sociaux, lemma: sociale }
+    - { text: sociale, gloss: social }
+    - { text: società, gloss: société }
+    - { text: tornano, gloss: ils reviennent ; ils retournent, lemma: tornare }
+    - { text: usiamo, gloss: nous utilisons, lemma: usare }
+    - { text: ore piccole, gloss: 'petites heures (fare le ore piccole, se coucher au petit matin)' }
+    - { text: farebbe, gloss: ferait, lemma: fare }
+    - { text: riporta, gloss: rapporte ; ramène, lemma: riportare }
+    - { text: utile, gloss: utile }
+    - { text: pericoloso, gloss: dangereux }
+    - { text: rispetto, gloss: je respecte ; respect, lemma: rispettare }
+    - { text: rispettare, gloss: respecter }
+    - { text: spiegarci, gloss: nous expliquer, lemma: spiegare }
+    - { text: pensano, gloss: ils pensent, lemma: pensare }
+    - { text: questione, gloss: question ; problème ; affaire }
+    - { text: riescono, gloss: ils arrivent (à) ; ils réussissent, lemma: riuscire }
+    - { text: seguire, gloss: suivre }
+    - { text: passano, gloss: ils passent, lemma: passare }
+    - { text: telefoni, gloss: téléphones, lemma: telefono }
+    - { text: voti, gloss: notes, lemma: voto }
+    - { text: "tutt'altro", gloss: tout autre }
+    - { text: parere, gloss: avis ; sembler }
+    - { text: preoccupazioni, gloss: inquiétudes ; préoccupations, lemma: preoccupazione }
+    - { text: preoccupazione, gloss: inquiétude ; préoccupation }
+    - { text: viviamo, gloss: nous vivons, lemma: vivere }
+    - { text: utilissimo, gloss: extrêmement utile, lemma: utile }
+    - { text: vietarlo, gloss: l’interdire, lemma: vietare }
+    - { text: insegna, gloss: enseigne ; apprend (à quelqu’un), lemma: insegnare }
+    - { text: escono, gloss: ils sortent, lemma: uscire }
+    - { text: imparassero, gloss: (qu’)ils apprennent (après un conditionnel), lemma: imparare }
+    - { text: aiuto, gloss: aide }
+    - { text: poter, gloss: pouvoir (devant un infinitif), lemma: potere }
+    - { text: totale, gloss: total }
+    - { text: comune, gloss: 'commun ; mairie (in comune, en commun)' }
+    - { text: recente, gloss: récent }
+    - { text: contrari, gloss: contre ; opposés (au pluriel), lemma: contrario }
+    - { text: pubblicheremo, gloss: nous publierons, lemma: pubblicare }
+    - { text: pubblicare, gloss: publier }
+    - { text: vostre, gloss: vos (au féminin), lemma: vostro }
+    - { text: vietarli, gloss: les interdire, lemma: vietare }
+    - { text: vostro, gloss: votre }
+
+lessons:
+    - id: since-so
+      title: Puisque tu es là
+      tip: >-
+          Siccome, dato che, visto che et poiché donnent tous une cause : « comme »,
+          « puisque », « vu que ». Siccome se place toujours en tête de phrase, exactement comme
+          « comme » : siccome piove, resto a casa. Dal momento che est plus soutenu. Pour la
+          conséquence, on dit quindi, perciò ou dunque, « donc », ou di conseguenza, « par
+          conséquent » : piove, quindi resto a casa. Ne confondez pas poiché, « puisque », avec
+          perché, « parce que » ou « pourquoi ».
+      words:
+          [
+              poiché,
+              dal momento che,
+              quindi,
+              perciò,
+              dunque,
+              di conseguenza,
+              conseguenza,
+              causa,
+              a causa di,
+              aumentati,
+              aumentare,
+              prezzi,
+              prezzo,
+              sei qui,
+              errore,
+              chiamalo,
+          ]
+      exercises:
+          - id: since-so-01
+            type: choose
+            prompt: 'Siccome sei qui, mi dai una mano?'
+            choices:
+                - 'Puisque tu es là, tu me donnes un coup de main ?'
+                - 'Quand tu es là, tu me donnes un coup de main.'
+                - 'Même si tu es là, tu ne m’aides pas.'
+            answer: 'Puisque tu es là, tu me donnes un coup de main ?'
+          - id: since-so-02
+            type: match
+            pairs:
+                - [quindi, donc]
+                - [poiché, puisque]
+                - [di conseguenza, par conséquent]
+                - [a causa di, à cause de]
+          - id: since-so-03
+            type: gap
+            text: "C'è sciopero dei treni, ___ vado in macchina."
+            translation: 'Il y a une grève des trains, donc j’y vais en voiture.'
+            choices: [quindi, siccome, poiché]
+            answers: [quindi]
+          - id: since-so-04
+            type: translate
+            from: it
+            prompt: 'Dato che i costi sono aumentati, abbiamo alzato i prezzi.'
+            answers:
+                - '[Comme|Puisque|Étant donné que|Vu que] les coûts ont augmenté, nous avons [augmenté|relevé] [les|nos] prix.'
+                - 'Nous avons [augmenté|relevé] [les|nos] prix parce que les coûts ont augmenté.'
+          - id: since-so-05
+            type: build
+            from: fr
+            prompt: Le musée est fermé à cause de la grève.
+            answer: Il museo è chiuso a causa dello sciopero.
+            distractors: [perché, dal]
+          - id: since-so-06
+            type: listen
+            mode: type
+            text: 'Visto che fa bel tempo, andiamo a piedi.'
+            translation: 'Vu qu’il fait beau, allons-y à pied.'
+          - id: since-so-07
+            type: translate
+            from: fr
+            prompt: 'Comme il était tard, nous avons pris un taxi.'
+            answers:
+                - 'Siccome era tardi, abbiamo preso un taxi.'
+                - 'Dato che era tardi, abbiamo preso un taxi.'
+                - 'Visto che era tardi, abbiamo preso un taxi.'
+                - 'Poiché era tardi, abbiamo preso un taxi.'
+          - id: since-so-08
+            type: gap
+            text: 'Penso, ___ sono.'
+            translation: 'Je pense, donc je suis.'
+            answers: [dunque, quindi]
+          - id: since-so-09
+            type: choose
+            from: fr
+            prompt: 'Comme tu le connais, appelle-le. (siccome se met en tête)'
+            choices:
+                - 'Siccome lo conosci, chiamalo.'
+                - 'Chiamalo, siccome lo conosci.'
+                - 'Lo conosci siccome, chiamalo.'
+            answer: 'Siccome lo conosci, chiamalo.'
+          - id: since-so-10
+            type: translate
+            from: fr
+            prompt: 'Je n’ai pas dormi, donc je suis fatigué.'
+            answers:
+                - 'Non ho dormito, quindi sono [stanco|stanca].'
+                - 'Non ho dormito, perciò sono [stanco|stanca].'
+                - 'Non ho dormito, per questo sono [stanco|stanca].'
+          - id: since-so-11
+            type: speak
+            text: 'Dal momento che nessuno risponde, scriverò al direttore.'
+            translation: 'Étant donné que personne ne répond, j’écrirai au directeur.'
+
+    - id: even-though
+      title: Et pourtant
+      tip: >-
+          Anche se, « même si », se construit avec l’indicatif : anche se piove, esco.
+          Nonostante et malgrado prennent le congiuntivo devant un verbe (nonostante piova,
+          « bien qu’il pleuve ») ou se placent directement devant un nom (nonostante la pioggia,
+          « malgré la pluie ») : en italien, le même mot sert de « malgré » et de « bien que ».
+          Tuttavia, « toutefois », eppure, « et pourtant », et comunque, « de toute façon, quand
+          même », marquent l’opposition. Faux ami : comunque ne veut jamais dire « comment ».
+          Pur et un gerundio est une façon écrite de dire « bien que » : pur essendo stanco, ha
+          continuato.
+      words:
+          [
+              nonostante,
+              malgrado,
+              tuttavia,
+              eppure,
+              comunque,
+              pur,
+              nevichi,
+              continuato,
+              vale,
+              sforzi,
+              sforzo,
+              risultato,
+              risultati,
+              migliorare,
+              migliorati,
+              continua,
+              ottima,
+              ottimo,
+          ]
+      exercises:
+          - id: even-though-01
+            type: choose
+            prompt: 'Nonostante la pioggia, siamo usciti.'
+            choices:
+                - 'Malgré la pluie, nous sommes sortis.'
+                - 'À cause de la pluie, nous sommes restés à la maison.'
+                - 'Quand la pluie s’est arrêtée, nous sommes sortis.'
+            answer: 'Malgré la pluie, nous sommes sortis.'
+          - id: even-though-02
+            type: match
+            pairs:
+                - [tuttavia, toutefois]
+                - [eppure, et pourtant]
+                - [comunque, de toute façon]
+                - [malgrado, malgré]
+          - id: even-though-03
+            type: gap
+            text: 'Nonostante ___ tardi, ha voluto finire il lavoro.'
+            translation: 'Bien qu’il soit tard, il a voulu finir le travail.'
+            choices: [fosse, era, sarebbe]
+            answers: [fosse]
+          - id: even-though-04
+            type: translate
+            from: it
+            prompt: 'Anche se è caro, ne vale la pena.'
+            answers:
+                - '[Même si|Bien que] c’est cher, ça vaut la peine.'
+                - 'Bien que ce soit cher, ça [vaut|en vaut] la peine.'
+                - 'Même si c’est cher, ça en vaut la peine.'
+                - 'Ça vaut la peine, même si c’est cher.'
+          - id: even-though-05
+            type: build
+            from: fr
+            prompt: 'Bien qu’il soit fatigué, il continue à travailler.'
+            answer: 'Pur essendo stanco, continua a lavorare.'
+            distractors: [essere, sia]
+          - id: even-though-06
+            type: listen
+            mode: pick
+            text: "Ho studiato tanto, eppure non ho passato l'esame."
+            translation: 'J’ai beaucoup étudié, et pourtant je n’ai pas réussi l’examen.'
+            choices:
+                - "Ho studiato tanto, eppure non ho passato l'esame."
+                - "Ho studiato tanto, quindi ho passato l'esame."
+                - "Non ho studiato, eppure ho passato l'esame."
+          - id: even-though-07
+            type: translate
+            from: fr
+            prompt: 'Bien qu’il neige, le train est à l’heure.'
+            answers:
+                - 'Nonostante nevichi, il treno è in orario.'
+                - 'Benché nevichi, il treno è in orario.'
+                - 'Sebbene nevichi, il treno è in orario.'
+                - 'Anche se nevica, il treno è in orario.'
+                - 'Malgrado nevichi, il treno è in orario.'
+          - id: even-though-08
+            type: gap
+            text: 'Non mi piace molto. ___, lo compro lo stesso.'
+            translation: 'Je ne l’aime pas beaucoup. Cela dit, je l’achète quand même.'
+            answers: [Comunque, Tuttavia]
+          - id: even-though-09
+            type: choose
+            from: fr
+            prompt: même s’il pleut
+            choices: [anche se piove, anche se piova, nonostante piove]
+            answer: anche se piove
+          - id: even-though-10
+            type: translate
+            from: fr
+            prompt: 'Malgré nos efforts, les résultats ne se sont pas améliorés.'
+            answers:
+                - 'Nonostante i nostri sforzi, i risultati non sono migliorati.'
+                - 'Malgrado i nostri sforzi, i risultati non sono migliorati.'
+                - 'Nonostante gli sforzi, i risultati non sono migliorati.'
+                - 'Malgrado gli sforzi, i risultati non sono migliorati.'
+          - id: even-though-11
+            type: speak
+            text: "È un'ottima idea. Tuttavia, costa troppo."
+            translation: 'C’est une excellente idée. Toutefois, ça coûte trop cher.'
+
+    - id: as-long-as
+      title: À condition que tu me le dises
+      tip: >-
+          La condition et le but se construisent avec le congiuntivo, comme en français : a
+          patto che et a condizione che, « à condition que » ; affinché et in modo che, « afin
+          que », « de sorte que ». Ti presto la macchina a patto che tu me la riporti domani.
+          Attention en revanche à qualora et nel caso in cui, « au cas où » : le français met le
+          conditionnel, l’italien le congiuntivo. Nel caso in cui piova, « au cas où il
+          pleuvrait ». Qualora est soutenu : on le trouve dans les lettres et les règlements.
+      words:
+          [
+              a patto che,
+              patto,
+              a condizione che,
+              condizione,
+              qualora,
+              nel caso in cui,
+              caso,
+              affinché,
+              in modo che,
+              riporti,
+              riportare,
+              capiscano,
+              problemi,
+              contattare,
+              contatti,
+              ritardi,
+              puntuali,
+              puntuale,
+              capiscono,
+              rispiego,
+              rispiegare,
+              ve,
+          ]
+      exercises:
+          - id: as-long-as-01
+            type: choose
+            prompt: Ti presto la macchina a patto che tu me la riporti domani.
+            choices:
+                - Je te prête la voiture à condition que tu me la rapportes demain.
+                - Je te prête la voiture parce que tu me la rapportes demain.
+                - Je t’ai prêté la voiture et tu me l’as rapportée le lendemain.
+            answer: Je te prête la voiture à condition que tu me la rapportes demain.
+          - id: as-long-as-02
+            type: match
+            pairs:
+                - [affinché, afin que]
+                - [qualora, si jamais]
+                - [a patto che, à condition que]
+                - [nel caso in cui, au cas où]
+          - id: as-long-as-03
+            type: gap
+            text: Parlo piano affinché tutti ___.
+            translation: Je parle lentement pour que tout le monde comprenne.
+            choices: [capiscano, capiscono, capire]
+            answers: [capiscano]
+          - id: as-long-as-04
+            type: translate
+            from: it
+            prompt: 'Qualora ci fossero problemi, ci contatti.'
+            answers:
+                - '[En cas de problème|En cas de problèmes], contactez-nous.'
+                - 'Si jamais il y avait des problèmes, contactez-nous.'
+                - '[Au cas où il y aurait|S’il y avait|S’il y a] des problèmes, contactez-nous.'
+                - '[Au cas où il y aurait|S’il y avait|S’il y a] un problème, contactez-nous.'
+                - 'Si jamais il y a [un problème|des problèmes], contactez-nous.'
+          - id: as-long-as-05
+            type: build
+            from: fr
+            prompt: Je viens à condition que tu viennes aussi.
+            answer: Vengo a condizione che venga anche tu.
+            distractors: [vieni, patto]
+          - id: as-long-as-06
+            type: listen
+            mode: type
+            text: 'Nel caso in cui piova, la festa sarà in casa.'
+            translation: 'Au cas où il pleuvrait, la fête aura lieu à l’intérieur.'
+          - id: as-long-as-07
+            type: translate
+            from: fr
+            prompt: 'Je te le réexplique, pour que tu comprennes.'
+            answers:
+                - 'Te lo spiego di nuovo, in modo che tu capisca.'
+                - 'Te lo spiego di nuovo, affinché tu capisca.'
+                - 'Te lo rispiego, in modo che tu capisca.'
+                - 'Te lo rispiego, affinché tu capisca.'
+          - id: as-long-as-08
+            type: gap
+            text: 'Puoi uscire, a patto che ___ a casa prima di mezzanotte.'
+            translation: 'Tu peux sortir, à condition que tu rentres avant minuit.'
+            answers: [torni, sia]
+          - id: as-long-as-09
+            type: choose
+            from: fr
+            prompt: pour qu’ils soient à l’heure
+            choices:
+                - in modo che siano puntuali
+                - in modo che sono puntuali
+                - affinché sono puntuali
+            answer: in modo che siano puntuali
+          - id: as-long-as-10
+            type: translate
+            from: fr
+            prompt: Appelle-moi au cas où il y aurait des retards.
+            answers:
+                - Chiamami nel caso in cui ci siano ritardi.
+                - Chiamami qualora ci siano ritardi.
+                - Chiamami se ci sono ritardi.
+          - id: as-long-as-11
+            type: speak
+            text: Ve lo dico affinché non facciate lo stesso errore.
+            translation: Je vous le dis pour que vous ne fassiez pas la même erreur.
+
+    - id: firstly
+      title: Tout d’abord
+      tip: >-
+          Pour ordonner ses arguments, on dit innanzitutto ou in primo luogo, « tout d’abord »,
+          « en premier lieu », puis inoltre ou per di più, « en outre », « de plus », et infine
+          ou in conclusione à la fin. Infine veut dire « enfin » au sens de « pour finir », pas
+          « enfin ! » soulagé, qui se dit finalmente. Da un lato… dall’altro, c’est « d’un côté…
+          de l’autre », et d’altra parte « d’autre part » ou « après tout ». Per esempio et ad
+          esempio veulent dire tous les deux « par exemple ».
+      words:
+          [
+              innanzitutto,
+              in primo luogo,
+              in secondo luogo,
+              luogo,
+              inoltre,
+              per di più,
+              infine,
+              in conclusione,
+              conclusione,
+              da un lato,
+              "dall'altro",
+              lato,
+              "d'altra parte",
+              per esempio,
+              esempio,
+              motivi,
+              vantaggi,
+              svantaggi,
+              sicurezza,
+              economia,
+          ]
+      exercises:
+          - id: firstly-01
+            type: choose
+            prompt: 'Innanzitutto, vorrei ringraziare tutti.'
+            choices:
+                - 'Tout d’abord, je voudrais remercier tout le monde.'
+                - 'Enfin, je voudrais remercier tout le monde.'
+                - 'Avant tout, je voudrais que tout le monde me remercie.'
+            answer: 'Tout d’abord, je voudrais remercier tout le monde.'
+          - id: firstly-02
+            type: match
+            pairs:
+                - [inoltre, en outre]
+                - [infine, enfin]
+                - [per esempio, par exemple]
+                - [in conclusione, en conclusion]
+          - id: firstly-03
+            type: gap
+            text: 'Da un lato è comodo, ___ è caro.'
+            translation: 'D’un côté c’est pratique, de l’autre c’est cher.'
+            choices: ["dall'altro", "d'altra parte", inoltre]
+            answers: ["dall'altro"]
+          - id: firstly-04
+            type: translate
+            from: it
+            prompt: 'In primo luogo costa poco, e inoltre inquina meno.'
+            answers:
+                - '[En premier lieu|Premièrement|Tout d’abord|D’abord], ça coûte peu, et [en outre|de plus|en plus|aussi] ça pollue moins.'
+                - '[En premier lieu|Premièrement|Tout d’abord|D’abord], ce n’est pas cher, et [en outre|de plus|en plus|aussi] ça pollue moins.'
+                - '[En premier lieu|Premièrement|Tout d’abord|D’abord], ça coûte peu, et [en outre|de plus|en plus] ça pollue moins.'
+          - id: firstly-05
+            type: build
+            from: fr
+            prompt: 'Il y a beaucoup de raisons, par exemple la sécurité.'
+            answer: 'Ci sono molti motivi, per esempio la sicurezza.'
+            distractors: [ad, sicuro]
+          - id: firstly-06
+            type: listen
+            mode: pick
+            text: "D'altra parte, non abbiamo altra scelta."
+            translation: 'Après tout, nous n’avons pas le choix.'
+            choices:
+                - "D'altra parte, non abbiamo altra scelta."
+                - 'Da un lato, non abbiamo altra scelta.'
+                - "D'altra parte, abbiamo un'altra scelta."
+          - id: firstly-07
+            type: translate
+            from: fr
+            prompt: 'Enfin, je voudrais parler de l’économie.'
+            answers:
+                - "Infine, vorrei parlare dell'economia."
+                - "In conclusione, vorrei parlare dell'economia."
+                - 'Infine, vorrei parlare di economia.'
+          - id: firstly-08
+            type: gap
+            text: 'È lontano, e per ___ piove.'
+            translation: 'C’est loin, et en plus il pleut.'
+            answers: [di più]
+          - id: firstly-09
+            type: choose
+            from: fr
+            prompt: d’un côté
+            choices: [da un lato, a un lato, di un lato]
+            answer: da un lato
+          - id: firstly-10
+            type: translate
+            from: fr
+            prompt: Il y a des avantages et des inconvénients.
+            answers:
+                - Ci sono vantaggi e svantaggi.
+                - Ci sono dei vantaggi e degli svantaggi.
+          - id: firstly-11
+            type: speak
+            text: 'In conclusione, credo che la proposta sia giusta.'
+            translation: 'En conclusion, je crois que la proposition est juste.'
+
+    - id: phones
+      title: Le téléphone en classe
+      tip: >-
+          Vietare veut dire « interdire » : è vietato fumare, « il est interdit de fumer ». Un
+          divieto est une interdiction. Les Italiens disent i social pour les réseaux sociaux,
+          et emploient des mots anglais comme smartphone et online, comme nous. Il cellulare,
+          c’est le portable. Dipendenza, c’est la dépendance ou l’addiction, et gli adolescenti
+          les adolescents. Un preside dirige une école, comme un principal ou un proviseur, et
+          l’intervallo est la récréation.
+      words:
+          [
+              vietare,
+              vietati,
+              divieto,
+              social,
+              smartphone,
+              schermo,
+              dipendenza,
+              adolescenti,
+              adolescente,
+              preside,
+              strumento,
+              distrazione,
+              distraggono,
+              distrarre,
+              concentrazione,
+              ricerche,
+              ricerca,
+              usarlo,
+              favorevole,
+              favorevoli,
+              contrario,
+              contraria,
+              sondaggio,
+              intervallo,
+              ragazzini,
+              ragazzino,
+              digitale,
+              regole,
+              regola,
+              chiare,
+              chiaro,
+              docenti,
+              docente,
+              notifiche,
+              notifica,
+              piccole,
+              armadietto,
+              spenti,
+              consegnare,
+              consegnano,
+              ritirano,
+              ritirare,
+              litigi,
+              litigio,
+              di nuovo,
+              emergenza,
+              emergenze,
+              numero fisso,
+              fisso,
+              segreteria,
+              insegnanti,
+              opinioni,
+              lettori,
+              lettore,
+              scriveteci,
+              continuamente,
+              allo,
+              sociali,
+              sociale,
+              società,
+              tornano,
+              usiamo,
+              ore piccole,
+              farebbe,
+              riporta,
+              utile,
+              pericoloso,
+              rispetto,
+              rispettare,
+              spiegarci,
+              pensano,
+              questione,
+              riescono,
+              seguire,
+              passano,
+              telefoni,
+              voti,
+              "tutt'altro",
+              parere,
+              preoccupazioni,
+              preoccupazione,
+              viviamo,
+              utilissimo,
+              vietarlo,
+              insegna,
+              escono,
+              imparassero,
+              aiuto,
+              poter,
+              totale,
+              comune,
+              recente,
+              contrari,
+              pubblicheremo,
+              pubblicare,
+              vostre,
+              vietarli,
+              vostro,
+          ]
+      exercises:
+          - id: phones-01
+            type: choose
+            prompt: In molte scuole i cellulari sono vietati.
+            choices:
+                - 'Dans beaucoup d’écoles, les portables sont interdits.'
+                - 'Dans beaucoup d’écoles, les portables sont autorisés.'
+                - Beaucoup d’écoles vendent des portables.
+            answer: 'Dans beaucoup d’écoles, les portables sont interdits.'
+          - id: phones-02
+            type: match
+            pairs:
+                - [divieto, interdiction]
+                - [schermo, écran]
+                - [adolescenti, adolescents]
+                - [dipendenza, dépendance]
+                - [preside, chef d’établissement]
+          - id: phones-03
+            type: gap
+            text: 'Sono ___ al divieto: secondo me è giusto.'
+            translation: 'Je suis pour l’interdiction : à mon avis, c’est juste.'
+            choices: [favorevole, contrario, responsabile]
+            answers: [favorevole]
+          - id: phones-04
+            type: translate
+            from: it
+            prompt: Le notifiche ci distraggono continuamente.
+            answers:
+                - 'Les notifications nous [distraient|déconcentrent|dérangent] [sans arrêt|sans cesse|continuellement|tout le temps|constamment].'
+          - id: phones-05
+            type: build
+            from: fr
+            prompt: 'Le smartphone est un outil, pas une distraction.'
+            answer: 'Lo smartphone è uno strumento, non una distrazione.'
+            distractors: [il, un]
+          - id: phones-06
+            type: listen
+            mode: type
+            text: I ragazzi devono imparare a usarlo in modo responsabile.
+            translation: Les jeunes doivent apprendre à l’utiliser de façon responsable.
+          - id: phones-07
+            type: translate
+            from: fr
+            prompt: Je suis contre l’interdiction des portables. (une femme parle)
+            answers:
+                - Sono contraria a vietare i cellulari.
+                - Sono contraria al divieto dei cellulari.
+                - Sono contraria a vietare gli smartphone.
+          - id: phones-08
+            type: gap
+            text: Molti adolescenti fanno le ore ___ davanti allo schermo.
+            translation: Beaucoup d’adolescents se couchent au petit matin devant leur écran.
+            answers: [piccole]
+          - id: phones-09
+            type: choose
+            from: fr
+            prompt: les réseaux sociaux
+            choices: [i social, i sociali, la società]
+            answer: i social
+          - id: phones-10
+            type: translate
+            from: fr
+            prompt: 'Pendant la récréation, les enfants recommencent à se parler.'
+            answers:
+                - "Durante l'intervallo, i ragazzi parlano di nuovo tra loro."
+                - "Durante l'intervallo, i bambini parlano di nuovo tra loro."
+                - "Durante l'intervallo, i ragazzi tornano a parlare tra loro."
+                - "Durante l'intervallo, i bambini tornano a parlare tra loro."
+          - id: phones-11
+            type: speak
+            text: 'Non credo che il problema sia lo strumento, ma come lo usiamo.'
+            translation: 'Je ne crois pas que le problème soit l’outil, mais la façon dont on s’en sert.'
+
+reading:
+    title: 'Cellulari a scuola: vietarli o no?'
+    text: |
+        Da settembre, in molte scuole italiane, gli studenti non possono più usare il cellulare in classe. Abbiamo chiesto a due lettori, una preside e un padre, di spiegarci che cosa ne pensano.
+        «Sono favorevole al divieto», scrive Anna Colombo, preside di una scuola media di Bologna. «In primo luogo, per una questione di concentrazione. Gli studenti non riescono a seguire una lezione di un'ora se ogni cinque minuti arriva una notifica. Inoltre, molti ragazzini passano la notte sui social e la mattina arrivano a scuola senza aver dormito. Nella nostra scuola, da due anni, i telefoni restano spenti in un armadietto: i ragazzi li consegnano all'entrata e li ritirano all'uscita. Il risultato? I voti sono migliorati, ci sono meno litigi e, durante l'intervallo, i ragazzi giocano e parlano di nuovo tra loro. D'altra parte, nessuno è isolato dal mondo: per le emergenze c'è sempre il numero fisso della segreteria. Qualcuno dice che il divieto è un ritorno al passato. Io credo, invece, che la scuola debba essere un luogo dove si impara anche a stare senza schermo.»
+        Di tutt'altro parere è Luca Moretti, padre di due figli di tredici e sedici anni. «Capisco le preoccupazioni degli insegnanti, ma sono contrario a vietare il telefono. Innanzitutto, viviamo in un mondo digitale, e lo smartphone, se usato bene, è uno strumento utilissimo: serve per fare ricerche, per tradurre, per studiare. Vietarlo non insegna niente; insegnare a usarlo, invece, sì. In secondo luogo, i ragazzi lo usano comunque, appena escono da scuola. Non sarebbe meglio che imparassero a usarlo in modo responsabile proprio in classe, con l'aiuto dei docenti? Per di più, molti genitori, come me, vogliono poter chiamare i figli in caso di bisogno. Da un lato capisco chi parla di dipendenza, e anch'io a casa cerco di mettere delle regole chiare: niente telefono a cena e dopo le dieci di sera. Dall'altro, temo che un divieto totale faccia sembrare il cellulare ancora più interessante.»
+        Due opinioni diverse, eppure con qualcosa in comune: tutti e due pensano che il problema non sia lo strumento, ma il modo in cui lo usiamo. Secondo un sondaggio recente, quasi sette genitori su dieci sono d'accordo con il divieto, purché ci sia un modo per contattare i figli in caso di emergenza. Gli studenti, naturalmente, la pensano in modo diverso.
+        E voi, cari lettori, siete favorevoli o contrari? Scriveteci: pubblicheremo le vostre opinioni nel prossimo numero.
+
+test:
+    - id: debate-test-01
+      type: choose
+      prompt: 'Pur essendo stanca, ha continuato a lavorare.'
+      choices:
+          - 'Bien qu’elle soit fatiguée, elle a continué à travailler.'
+          - 'Comme elle était fatiguée, elle a arrêté de travailler.'
+          - 'Étant fatiguée, elle n’a pas voulu travailler.'
+      answer: 'Bien qu’elle soit fatiguée, elle a continué à travailler.'
+    - id: debate-test-02
+      type: gap
+      text: 'Nonostante ___ freddo, siamo andati al mare.'
+      translation: 'Bien qu’il fasse froid, nous sommes allés à la mer.'
+      choices: [facesse, faceva, farebbe]
+      answers: [facesse]
+    - id: debate-test-03
+      type: translate
+      from: fr
+      prompt: 'Il pleut, donc je reste à la maison.'
+      answers:
+          - 'Piove, quindi resto a casa.'
+          - 'Piove, perciò resto a casa.'
+          - 'Piove, quindi rimango a casa.'
+          - 'Piove, perciò rimango a casa.'
+          - 'Piove, quindi sto a casa.'
+          - 'Piove, perciò sto a casa.'
+          - 'Piove, dunque resto a casa.'
+    - id: debate-test-04
+      type: translate
+      from: it
+      prompt: Te lo dico affinché tu lo sappia.
+      answers:
+          - Je te le dis pour que tu le saches.
+          - Je te le dis afin que tu le saches.
+          - Je te dis ça pour que tu le saches.
+    - id: debate-test-05
+      type: build
+      from: fr
+      prompt: Je te le prête à condition que tu me le rapportes.
+      answer: Te lo presto a patto che tu me lo riporti.
+      distractors: [riporta, se]
+    - id: debate-test-06
+      type: match
+      pairs:
+          - [eppure, et pourtant]
+          - [inoltre, en outre]
+          - [siccome, puisque ; comme]
+          - [vietare, interdire]
+    - id: debate-test-07
+      type: gap
+      text: "___ un lato è utile, dall'altro è pericoloso."
+      translation: 'D’un côté c’est utile, de l’autre c’est dangereux.'
+      answers: [Da]
+    - id: debate-test-08
+      type: translate
+      from: fr
+      prompt: 'Même si je ne suis pas d’accord, je respecte ton opinion.'
+      answers:
+          - "Anche se non sono d'accordo, rispetto la tua opinione."
+          - "Pur non essendo d'accordo, rispetto la tua opinione."
+    - id: debate-test-09
+      type: listen
+      mode: pick
+      text: 'Siccome era tardi, abbiamo chiamato un taxi.'
+      translation: 'Comme il était tard, nous avons appelé un taxi.'
+      choices:
+          - 'Siccome era tardi, abbiamo chiamato un taxi.'
+          - 'Anche se era tardi, abbiamo chiamato un taxi.'
+          - 'Siccome era presto, abbiamo chiamato un taxi.'
+    - id: debate-test-10
+      type: translate
+      from: it
+      prompt: Il museo è chiuso a causa dello sciopero.
+      answers:
+          - Le musée est fermé à cause de la grève.
+          - Le musée est fermé en raison de la grève.
+          - Le musée est fermé pour cause de grève.
+    - id: debate-test-11
+      type: choose
+      from: fr
+      prompt: au cas où il pleuvrait
+      choices: [nel caso in cui piova, nel caso in cui piove, in caso che piove]
+      answer: nel caso in cui piova
+    - id: debate-test-12
+      type: speak
+      text: 'In conclusione, sono favorevole, purché ci siano regole chiare.'
+      translation: 'En conclusion, je suis pour, à condition qu’il y ait des règles claires.'
