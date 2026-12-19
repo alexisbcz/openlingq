@@ -1,0 +1,671 @@
+id: food-and-drink
+title: 'Manger et boire'
+description: 'Dire ce qu’on mange et ce qu’on boit, commander au café ou à la taverne, et dire ce qu’on aime.'
+cefr: A1
+
+words:
+    # Lesson food
+    - { text: καφές, gloss: 'café' }
+    - { text: καφέ, gloss: 'café (après un verbe ou une préposition)', lemma: καφές }
+    - { text: κρασί, gloss: 'vin' }
+    - { text: χυμός, gloss: 'jus' }
+    - { text: χυμό, gloss: 'jus (après un verbe ou une préposition)', lemma: χυμός }
+    - { text: σαλάτα, gloss: 'salade' }
+    - { text: κρέας, gloss: 'viande' }
+    - { text: φρούτα, gloss: 'fruits' }
+    - { text: πορτοκάλι, gloss: 'orange (le fruit)' }
+    - { text: μήλο, gloss: 'pomme' }
+    - { text: γλυκό, gloss: 'dessert ; douceur ; sucré (avec les mots neutres, ou masculin après un verbe)' }
+    - { text: πρωινό, gloss: 'petit-déjeuner' }
+
+    # Lesson want
+    - { text: θέλω, gloss: 'je veux ; vouloir' }
+    - { text: θέλεις, gloss: 'tu veux', lemma: θέλω }
+    - { text: θέλει, gloss: 'il veut ; elle veut', lemma: θέλω }
+    - { text: θέλουμε, gloss: 'nous voulons', lemma: θέλω }
+    - { text: θέλετε, gloss: 'vous voulez', lemma: θέλω }
+    - { text: θέλουν, gloss: 'ils veulent ; elles veulent', lemma: θέλω }
+    - { text: πίνω, gloss: 'je bois ; boire' }
+    - { text: πίνεις, gloss: 'tu bois', lemma: πίνω }
+    - { text: πίνει, gloss: 'il boit ; elle boit', lemma: πίνω }
+    - { text: πίνουμε, gloss: 'nous buvons', lemma: πίνω }
+    - { text: πίνετε, gloss: 'vous buvez', lemma: πίνω }
+    - { text: πίνουν, gloss: 'ils boivent ; elles boivent', lemma: πίνω }
+
+    # Lesson eat
+    - { text: τρώω, gloss: 'je mange ; manger' }
+    - { text: τρως, gloss: 'tu manges', lemma: τρώω }
+    - { text: τρώει, gloss: 'il mange ; elle mange', lemma: τρώω }
+    - { text: τρώμε, gloss: 'nous mangeons', lemma: τρώω }
+    - { text: τρώτε, gloss: 'vous mangez', lemma: τρώω }
+    - { text: τρώνε, gloss: 'ils mangent ; elles mangent', lemma: τρώω }
+    - { text: μαγειρεύω, gloss: 'je cuisine ; cuisiner' }
+    - { text: μαγειρεύει, gloss: 'il cuisine ; elle cuisine', lemma: μαγειρεύω }
+    - { text: πρωί, gloss: 'matin' }
+    - { text: κάθε, gloss: 'chaque ; tous les' }
+    - { text: συνήθως, gloss: 'd’habitude ; en général' }
+    - { text: μέλι, gloss: 'miel' }
+
+    # Lesson order
+    - { text: θα ήθελα, gloss: 'je voudrais' }
+    - { text: θα, gloss: '(devant un verbe) marque du futur ou du conditionnel' }
+    - { text: ήθελα, gloss: 'je voulais (dans θα ήθελα : je voudrais)', lemma: θέλω }
+    - { text: τις, gloss: 'les (féminin pluriel, après un verbe ou une préposition) ; les (pronom)' }
+    - { text: λογαριασμό, gloss: 'addition (après un verbe ou une préposition)', lemma: λογαριασμός }
+    - { text: λογαριασμός, gloss: 'addition ; compte' }
+    - { text: κατάλογο, gloss: 'carte (du restaurant) (après un verbe ou une préposition)', lemma: κατάλογος }
+    - { text: κατάλογος, gloss: 'carte (du restaurant) ; liste ; catalogue' }
+    - { text: ελληνικό, gloss: 'grec (masculin après un verbe, ou neutre)', lemma: ελληνικός }
+    - { text: ελληνικός, gloss: 'grec (des choses)' }
+    - { text: σκέτο, gloss: 'nature ; sans sucre (masculin après un verbe, ou neutre)', lemma: σκέτος }
+    - { text: σκέτος, gloss: 'nature ; sans sucre (d’un café)' }
+    - { text: εφημερίδες, gloss: 'journaux', lemma: εφημερίδα }
+
+    # Lesson likes
+    - { text: μου αρέσει, gloss: 'j’aime ; ça me plaît (une chose)' }
+    - { text: μου αρέσουν, gloss: 'j’aime (plusieurs choses)' }
+    - { text: αρέσει, gloss: 'plaît (dans μου αρέσει : j’aime)', lemma: αρέσω }
+    - { text: αρέσουν, gloss: 'plaisent (dans μου αρέσουν : j’aime)', lemma: αρέσω }
+    - { text: αρέσω, gloss: 'je plais (μου αρέσει : ça me plaît)' }
+    - { text: καλή όρεξη, gloss: 'bon appétit' }
+    - { text: όρεξη, gloss: 'appétit' }
+    - { text: γεια μας, gloss: 'santé ! ; à la nôtre ! (mot à mot « notre santé »)' }
+    - { text: νόστιμο, gloss: 'bon ; délicieux (avec les mots neutres)', lemma: νόστιμος }
+    - { text: νόστιμος, gloss: 'bon ; délicieux' }
+    - { text: νόστιμη, gloss: 'bonne ; délicieuse (avec les mots féminins)', lemma: νόστιμος }
+    - { text: ελληνική, gloss: 'grecque (des choses)', lemma: ελληνικός }
+    - { text: πολλά, gloss: 'beaucoup ; beaucoup de (avec les mots neutres)' }
+
+lessons:
+    - id: food
+      title: 'À manger et à boire'
+      tip: >-
+          Le grec n’a pas d’article partitif : « du café », « de l’eau », « de la salade » se
+          disent simplement καφέ, νερό, σαλάτα. Les masculins en -ς perdent leur -ς comme
+          compléments, comme vous l’avez vu avec έναν φίλο : ο καφές, mais ένα νερό και έναν
+          καφέ, παρακαλώ. Τα φρούτα, « les fruits », est au pluriel, comme en français.
+      words: [καφές, καφέ, κρασί, χυμός, χυμό, σαλάτα, κρέας, φρούτα, πορτοκάλι, μήλο, γλυκό, πρωινό]
+      exercises:
+          - id: food-01
+            type: match
+            pairs:
+                - [καφές, 'café']
+                - [κρασί, 'vin']
+                - [χυμός, 'jus']
+                - [σαλάτα, 'salade']
+                - [κρέας, 'viande']
+
+          - id: food-02
+            type: choose
+            prompt: Ένα μήλο
+            choices: ['Une pomme', 'Une orange', 'Un dessert']
+            answer: 'Une pomme'
+
+          - id: food-03
+            type: choose
+            from: fr
+            prompt: 'un café'
+            choices: [ένας καφές, μια καφές, ένα καφές]
+            answer: ένας καφές
+
+          - id: food-04
+            type: listen
+            mode: pick
+            text: Ένα κρασί και ένα νερό.
+            translation: 'Un verre de vin et une eau.'
+            choices: [Ένα κρασί και ένα νερό., Ένα κρασί και μια μπύρα., Ένα κρασί και ένα ούζο.]
+
+          - id: food-05
+            type: gap
+            text: 'Ένα νερό και έναν ___, παρακαλώ.'
+            translation: 'Une eau et un café, s’il vous plaît.'
+            choices: [καφέ, καφές]
+            answers: [καφέ]
+
+          - id: food-06
+            type: translate
+            from: fr
+            prompt: 'une salade et un verre de vin'
+            answers: [μια σαλάτα και ένα κρασί]
+
+          - id: food-07
+            type: translate
+            prompt: 'Τυρί, ψωμί και φρούτα.'
+            answers: ['[Du |]fromage, [du |]pain et [des |]fruits.']
+
+          - id: food-08
+            type: build
+            from: fr
+            prompt: 'Un jus, s’il vous plaît.'
+            answer: 'Έναν χυμό, παρακαλώ.'
+            distractors: [ένας, χυμός]
+
+          - id: food-09
+            type: listen
+            mode: type
+            text: Ένα πορτοκάλι.
+            translation: 'Une orange.'
+
+          - id: food-10
+            type: choose
+            from: fr
+            prompt: 'le petit-déjeuner'
+            choices: [πρωινό, γλυκό, κρέας]
+            answer: πρωινό
+
+          - id: food-11
+            type: translate
+            prompt: Το γλυκό είναι πολύ ωραίο.
+            answers: ['[Le dessert|Le gâteau] est très bon.']
+
+          - id: food-12
+            type: speak
+            text: 'Έναν καφέ και ένα γλυκό, παρακαλώ.'
+            translation: 'Un café et un dessert, s’il vous plaît.'
+
+    - id: want
+      title: 'Je veux, je bois'
+      tip: >-
+          La plupart des verbes finissent en -ω et ont les terminaisons de έχω : θέλω, θέλεις,
+          θέλει, θέλουμε, θέλετε, θέλουν. Une question est la même phrase avec un point
+          d’interrogation, comme « Tu veux de l’eau ? » : θέλεις νερό;. Après θέλω et πίνω, le
+          masculin prend sa forme de complément : θέλω καφέ, « je veux du café ».
+      words: [θέλω, θέλεις, θέλει, θέλουμε, θέλετε, θέλουν, πίνω, πίνεις, πίνει, πίνουμε, πίνετε, πίνουν]
+      exercises:
+          - id: want-01
+            type: match
+            pairs:
+                - [θέλω, 'je veux']
+                - [θέλεις, 'tu veux']
+                - [πίνω, 'je bois']
+                - [πίνει, 'elle boit']
+                - [πίνουμε, 'nous buvons']
+
+          - id: want-02
+            type: gap
+            text: ___ καφέ;
+            translation: 'Tu veux du café ?'
+            choices: [Θέλεις, Θέλω, Θέλει]
+            answers: [Θέλεις]
+
+          - id: want-03
+            type: gap
+            text: Εμείς ___ κρασί.
+            translation: 'Nous buvons du vin.'
+            choices: [πίνουμε, πίνει, πίνεις]
+            answers: [πίνουμε]
+
+          - id: want-04
+            type: choose
+            prompt: Τι θέλετε;
+            choices: ['Qu’est-ce que vous voulez ?', 'Qu’est-ce que vous buvez ?', 'Qu’est-ce que c’est ?']
+            answer: 'Qu’est-ce que vous voulez ?'
+
+          - id: want-05
+            type: translate
+            prompt: 'Θέλω ένα νερό, παρακαλώ.'
+            answers:
+                [
+                    '[Je veux|Je voudrais] [une eau|de l’eau|une bouteille d’eau], s’il [vous|te] plaît.',
+                    '[Une eau|De l’eau], s’il vous plaît.',
+                ]
+
+          - id: want-06
+            type: translate
+            from: fr
+            prompt: 'Elle ne boit pas de café.'
+            answers: [Δεν πίνει καφέ.]
+
+          - id: want-07
+            type: listen
+            mode: pick
+            text: Τι πίνεις;
+            translation: 'Qu’est-ce que tu bois ?'
+            choices: [Τι πίνεις;, Τι θέλεις;, Τι πίνει;]
+
+          - id: want-08
+            type: build
+            from: fr
+            prompt: 'Les enfants veulent du jus.'
+            answer: Τα παιδιά θέλουν χυμό.
+            distractors: [θέλει, χυμός]
+
+          - id: want-09
+            type: translate
+            from: fr
+            prompt: 'Qu’est-ce que tu veux ?'
+            answers: [Τι θέλεις;, Εσύ τι θέλεις;]
+
+          - id: want-10
+            type: listen
+            mode: type
+            text: Δεν θέλουμε κρέας.
+            translation: 'Nous ne voulons pas de viande.'
+            answers: ['[Δεν|Δε] θέλουμε κρέας.']
+
+          - id: want-11
+            type: gap
+            text: Οι φίλοι μου ___ μπύρα.
+            translation: 'Mes amis boivent de la bière.'
+            choices: [πίνουν, πίνετε]
+            answers: [πίνουν]
+
+          - id: want-12
+            type: translate
+            prompt: Πίνεις κρασί;
+            answers: ['[Tu bois|Bois-tu|Est-ce que tu bois|Tu prends] du vin ?']
+
+          - id: want-13
+            type: choose
+            from: fr
+            prompt: 'Je veux une bière.'
+            choices: [Θέλω μια μπύρα., Θέλει μια μπύρα., Θέλεις μια μπύρα.]
+            answer: Θέλω μια μπύρα.
+
+          - id: want-14
+            type: speak
+            text: Θέλετε καφέ ή τσάι;
+            translation: 'Vous voulez du café ou du thé ?'
+
+    - id: eat
+      title: 'Manger'
+      tip: >-
+          Τρώω, « je mange », est irrégulier : τρώω, τρως, τρώει, τρώμε, τρώτε, τρώνε. Με veut
+          dire « avec » : ψωμί με τυρί, « du pain avec du fromage », là où le français dirait
+          souvent « au » : « du pain au miel », ψωμί με μέλι. Το πρωί, c’est « le matin », et
+          κάθε μέρα « tous les jours ».
+      words: [τρώω, τρως, τρώει, τρώμε, τρώτε, τρώνε, μαγειρεύω, μαγειρεύει, πρωί, κάθε, συνήθως, μέλι]
+      exercises:
+          - id: eat-01
+            type: match
+            pairs:
+                - [τρώω, 'je mange']
+                - [τρως, 'tu manges']
+                - [τρώμε, 'nous mangeons']
+                - [τρώνε, 'ils mangent']
+                - [μαγειρεύω, 'je cuisine']
+
+          - id: eat-02
+            type: gap
+            text: Τι ___ το πρωί;
+            translation: 'Qu’est-ce que tu manges le matin ?'
+            choices: [τρως, τρώω, τρώνε]
+            answers: [τρως]
+
+          - id: eat-03
+            type: gap
+            text: Ο παππούς ___ ψωμί με λάδι.
+            translation: 'Grand-père mange du pain à l’huile d’olive.'
+            choices: [τρώει, τρώμε]
+            answers: [τρώει]
+
+          - id: eat-04
+            type: choose
+            prompt: Δεν τρώω κρέας.
+            choices: ['Je ne mange pas de viande.', 'Je ne bois pas de vin.', 'Je ne veux pas de viande.']
+            answer: 'Je ne mange pas de viande.'
+
+          - id: eat-05
+            type: translate
+            prompt: Το πρωί πίνω καφέ και τρώω ψωμί με μέλι.
+            answers:
+                [
+                    'Le matin, je [bois|prends] [du|un] café et je mange du pain [avec du|au] miel.',
+                    'Je [bois|prends] [du|un] café et je mange du pain [avec du|au] miel le matin.',
+                ]
+
+          - id: eat-06
+            type: translate
+            from: fr
+            prompt: 'Nous mangeons du poisson tous les jours.'
+            answers: [Τρώμε ψάρι κάθε μέρα., Κάθε μέρα τρώμε ψάρι.]
+
+          - id: eat-07
+            type: listen
+            mode: pick
+            text: Η μαμά μου μαγειρεύει κάθε μέρα.
+            translation: 'Ma maman cuisine tous les jours.'
+            choices:
+                [Η μαμά μου μαγειρεύει κάθε μέρα., Η μαμά μου μαγειρεύει κάθε πρωί., Η γιαγιά μου μαγειρεύει κάθε μέρα.]
+
+          - id: eat-08
+            type: build
+            from: fr
+            prompt: 'D’habitude, je mange des fruits.'
+            answer: Συνήθως τρώω φρούτα.
+            answers: [Τρώω συνήθως φρούτα.]
+            distractors: [τρώει, μήλο]
+
+          - id: eat-09
+            type: listen
+            mode: type
+            text: Τι τρώτε;
+            translation: 'Qu’est-ce que vous mangez ?'
+
+          - id: eat-10
+            type: translate
+            prompt: Συνήθως τρώμε σαλάτα.
+            answers:
+                [
+                    '[D’habitude|En général|Généralement], [nous mangeons|on mange] [de la|une] salade.',
+                    '[Nous mangeons|On mange] [d’habitude|en général|généralement] [de la|une] salade.',
+                ]
+
+          - id: eat-11
+            type: translate
+            from: fr
+            prompt: 'Qu’est-ce qu’ils mangent ?'
+            answers: [Τι τρώνε;]
+
+          - id: eat-12
+            type: choose
+            from: fr
+            prompt: 'chaque matin'
+            choices: [κάθε πρωί, κάθε μέρα, το πρωί]
+            answer: κάθε πρωί
+
+          - id: eat-13
+            type: speak
+            text: Κάθε πρωί τρώω ψωμί με τυρί.
+            translation: 'Chaque matin, je mange du pain avec du fromage.'
+
+    - id: order
+      title: 'Au café'
+      tip: >-
+          Θα ήθελα, c’est exactement « je voudrais » : la façon polie de commander, θα ήθελα
+          έναν καφέ. Les formes de « le, la » comme compléments sont τον, την (ou τη) et το :
+          τον καφέ, τη σαλάτα, το κρασί, et au pluriel τους, τις et τα. Faux ami : ο
+          κατάλογος, c’est la carte du restaurant. Le café grec se boit σκέτος, sans sucre,
+          μέτριος, un peu sucré, ou γλυκός, sucré. À la fin, demandez τον λογαριασμό,
+          « l’addition ».
+      words:
+          [
+              θα ήθελα,
+              θα,
+              ήθελα,
+              τις,
+              λογαριασμό,
+              λογαριασμός,
+              κατάλογο,
+              κατάλογος,
+              ελληνικό,
+              ελληνικός,
+              σκέτο,
+              σκέτος,
+              εφημερίδες,
+          ]
+      exercises:
+          - id: order-01
+            type: choose
+            prompt: 'Θα ήθελα τον κατάλογο, παρακαλώ.'
+            choices:
+                [
+                    'Je voudrais la carte, s’il vous plaît.',
+                    'Je voudrais l’addition, s’il vous plaît.',
+                    'Je voudrais un café, s’il vous plaît.',
+                ]
+            answer: 'Je voudrais la carte, s’il vous plaît.'
+
+          - id: order-02
+            type: gap
+            text: 'Τον ___, παρακαλώ.'
+            translation: 'L’addition, s’il vous plaît.'
+            choices: [λογαριασμό, λογαριασμός]
+            answers: [λογαριασμό]
+
+          - id: order-03
+            type: gap
+            text: Θα ήθελα ___ σαλάτα.
+            translation: 'Je voudrais la salade.'
+            choices: [τη, τον, το]
+            answers: [τη]
+
+          - id: order-04
+            type: match
+            pairs:
+                - [θα ήθελα, 'je voudrais']
+                - [λογαριασμός, 'addition']
+                - [κατάλογος, 'carte']
+                - [σκέτος, 'sans sucre']
+                - [ελληνικός, 'grec']
+
+          - id: order-05
+            type: translate
+            from: fr
+            prompt: 'Je voudrais un café grec, s’il vous plaît.'
+            answers: ['Θα ήθελα έναν ελληνικό καφέ, παρακαλώ.', 'Έναν ελληνικό καφέ, παρακαλώ.']
+
+          - id: order-06
+            type: listen
+            mode: pick
+            text: 'Έναν ελληνικό σκέτο, παρακαλώ.'
+            translation: 'Un café grec sans sucre, s’il vous plaît.'
+            choices:
+                ['Έναν ελληνικό σκέτο, παρακαλώ.', 'Έναν ελληνικό γλυκό, παρακαλώ.', 'Έναν χυμό πορτοκάλι, παρακαλώ.']
+
+          - id: order-07
+            type: translate
+            prompt: Θέλετε τον καφέ σκέτο;
+            answers:
+                [
+                    '[Vous voulez|Voulez-vous|Vous désirez|Désirez-vous|Est-ce que vous voulez|Vous prenez] [le|votre] café sans sucre ?',
+                ]
+
+          - id: order-08
+            type: build
+            from: fr
+            prompt: 'Je voudrais l’addition.'
+            answer: Θα ήθελα τον λογαριασμό.
+            distractors: [το, λογαριασμός]
+
+          - id: order-09
+            type: listen
+            mode: type
+            text: 'Τον λογαριασμό, παρακαλώ.'
+            translation: 'L’addition, s’il vous plaît.'
+
+          - id: order-10
+            type: translate
+            from: fr
+            prompt: 'Vous avez les journaux ?'
+            answers: [Έχετε τις εφημερίδες;, Έχεις τις εφημερίδες;]
+
+          - id: order-11
+            type: choose
+            from: fr
+            prompt: 'Je voudrais le vin.'
+            choices: [Θα ήθελα το κρασί., Θα ήθελα τον κρασί., Θα ήθελα την κρασί.]
+            answer: Θα ήθελα το κρασί.
+
+          - id: order-12
+            type: speak
+            text: 'Θα ήθελα έναν καφέ και τον λογαριασμό, παρακαλώ.'
+            translation: 'Je voudrais un café et l’addition, s’il vous plaît.'
+
+    - id: likes
+      title: 'J’aime ça'
+      tip: >-
+          Le grec dit « il me plaît » plutôt que « j’aime », exactement comme « ça me
+          plaît » : μου αρέσει ο καφές, « j’aime le café ». La chose aimée est le sujet, donc
+          au pluriel le verbe passe au pluriel, comme « ils me plaisent » : μου αρέσουν τα
+          φρούτα. Σου, του, της, μας, σας et τους s’emploient de la même façon : της αρέσει το
+          κρασί. Avant le repas, on dit καλή όρεξη!, « bon appétit ! », et en trinquant, γεια
+          μας!, « santé ! ».
+      words:
+          [
+              μου αρέσει,
+              μου αρέσουν,
+              αρέσει,
+              αρέσουν,
+              αρέσω,
+              καλή όρεξη,
+              όρεξη,
+              γεια μας,
+              νόστιμο,
+              νόστιμος,
+              νόστιμη,
+              ελληνική,
+              πολλά,
+          ]
+      exercises:
+          - id: likes-01
+            type: choose
+            prompt: Μου αρέσει ο καφές.
+            choices: ['J’aime le café.', 'Je veux un café.', 'Je bois du café.']
+            answer: 'J’aime le café.'
+
+          - id: likes-02
+            type: gap
+            text: Μου ___ τα φρούτα.
+            translation: 'J’aime les fruits.'
+            choices: [αρέσουν, αρέσει]
+            answers: [αρέσουν]
+
+          - id: likes-03
+            type: gap
+            text: ___ αρέσει το κρασί;
+            translation: 'Tu aimes le vin ?'
+            choices: [Σου, Μου, Της]
+            answers: [Σου]
+
+          - id: likes-04
+            type: translate
+            prompt: Της αρέσει πολύ η Ελλάδα.
+            answers: ['Elle aime beaucoup la Grèce.', 'La Grèce lui plaît beaucoup.', 'Elle adore la Grèce.']
+
+          - id: likes-05
+            type: translate
+            from: fr
+            prompt: 'Je n’aime pas la viande.'
+            answers: ['[Δεν|Δε] μου αρέσει το κρέας.']
+
+          - id: likes-06
+            type: listen
+            mode: pick
+            text: 'Καλή όρεξη!'
+            translation: 'Bon appétit !'
+            choices: ['Καλή όρεξη!', 'Καληνύχτα!', 'Καλησπέρα!']
+
+          - id: likes-07
+            type: match
+            pairs:
+                - [καλή όρεξη, 'bon appétit']
+                - [γεια μας, 'santé']
+                - [νόστιμος, 'délicieux']
+                - [όρεξη, 'appétit']
+                - [πολλά, 'beaucoup']
+
+          - id: likes-08
+            type: build
+            from: fr
+            prompt: 'La salade est très bonne.'
+            answer: Η σαλάτα είναι πολύ νόστιμη.
+            distractors: [νόστιμο, νόστιμος]
+
+          - id: likes-09
+            type: translate
+            from: fr
+            prompt: 'Vous aimez le café grec ?'
+            answers: [Σας αρέσει ο ελληνικός καφές;]
+
+          - id: likes-10
+            type: listen
+            mode: type
+            text: Μας αρέσουν πολύ τα φρούτα.
+            translation: 'Nous aimons beaucoup les fruits.'
+
+          - id: likes-11
+            type: translate
+            prompt: Μου αρέσει η ελληνική κουζίνα.
+            answers: ['J’aime la cuisine grecque.', 'La cuisine grecque me plaît.']
+
+          - id: likes-12
+            type: speak
+            text: 'Γεια μας! Το κρασί είναι πολύ νόστιμο.'
+            translation: 'Santé ! Le vin est très bon.'
+
+# The unit's graded reading: only words the course has taught so far.
+reading:
+    title: 'Καλή όρεξη!'
+    text: |
+        Ο Τομ και η Σάρα είναι σε μια ταβέρνα.
+        Γιώργος: Καλησπέρα σας! Ορίστε ο κατάλογος. Τι θέλετε;
+        Σάρα: Θα ήθελα ένα κρασί, παρακαλώ.
+        Τομ: Κι εγώ. Και ένα μεγάλο νερό.
+        Γιώργος: Εντάξει. Και τι θέλετε από τον κατάλογο;
+        Σάρα: Μια σαλάτα, τζατζίκι και ψάρι. Δεν τρώω κρέας.
+        Τομ: Εγώ θέλω κρέας! Μου αρέσει πολύ.
+        Γιώργος: Ορίστε! Καλή όρεξη!
+        Σάρα: Ευχαριστώ! Γεια μας!
+        Τομ: Γεια μας!
+        Σάρα: Το ψάρι είναι πολύ νόστιμο. Σου αρέσει το κρέας;
+        Τομ: Ναι, πολύ! Και το ψωμί είναι πολύ ωραίο. Μου αρέσει πολύ η ελληνική κουζίνα.
+        Γιώργος: Θέλετε γλυκό ή καφέ;
+        Σάρα: Έναν ελληνικό σκέτο, παρακαλώ. Και τον λογαριασμό.
+        Τομ: Κι εγώ έναν ελληνικό, αλλά γλυκό.
+        Γιώργος: Εντάξει!
+
+# The unit test: new sentences from the whole unit.
+test:
+    - id: food-and-drink-test-01
+      type: choose
+      prompt: Τι πίνετε;
+      choices: ['Qu’est-ce que vous buvez ?', 'Qu’est-ce que vous mangez ?', 'Qu’est-ce que vous voulez ?']
+      answer: 'Qu’est-ce que vous buvez ?'
+
+    - id: food-and-drink-test-02
+      type: choose
+      from: fr
+      prompt: 'J’aime les livres.'
+      choices: [Μου αρέσουν τα βιβλία., Μου αρέσει τα βιβλία., Μου αρέσουν το βιβλίο.]
+      answer: Μου αρέσουν τα βιβλία.
+
+    - id: food-and-drink-test-03
+      type: gap
+      text: Ο Νίκος δεν ___ ψάρι.
+      translation: 'Nikos ne mange pas de poisson.'
+      choices: [τρώει, τρώω, τρως]
+      answers: [τρώει]
+
+    - id: food-and-drink-test-04
+      type: listen
+      mode: pick
+      text: Θα ήθελα έναν χυμό πορτοκάλι.
+      translation: 'Je voudrais un jus d’orange.'
+      choices: [Θα ήθελα έναν χυμό πορτοκάλι., Θα ήθελα έναν καφέ σκέτο., Θα ήθελα ένα μήλο.]
+
+    - id: food-and-drink-test-05
+      type: listen
+      mode: type
+      text: Συνήθως πίνουμε κρασί.
+      translation: 'D’habitude, nous buvons du vin.'
+
+    - id: food-and-drink-test-06
+      type: translate
+      prompt: Η γιαγιά μαγειρεύει κάθε μέρα.
+      answers:
+          ['[Mamie|Grand-mère|Ma grand-mère|La grand-mère] [cuisine|fait la cuisine] [tous les jours|chaque jour].']
+
+    - id: food-and-drink-test-07
+      type: translate
+      from: fr
+      prompt: 'Tu veux un café ?'
+      answers: [Θέλεις έναν καφέ;, Θέλεις καφέ;]
+
+    - id: food-and-drink-test-08
+      type: build
+      from: fr
+      prompt: 'Je n’aime pas le café.'
+      answer: Δεν μου αρέσει ο καφές.
+      distractors: [αρέσουν, τον]
+
+    - id: food-and-drink-test-09
+      type: translate
+      from: fr
+      prompt: 'L’addition, s’il vous plaît.'
+      answers: ['Τον λογαριασμό, παρακαλώ.', 'Το λογαριασμό, παρακαλώ.']
+
+    - id: food-and-drink-test-10
+      type: translate
+      prompt: Τρώτε κρέας;
+      answers: ['[Vous mangez|Mangez-vous|Est-ce que vous mangez] de la viande ?']
