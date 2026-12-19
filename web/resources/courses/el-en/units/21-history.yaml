@@ -1,0 +1,886 @@
+id: history
+title: 'Born, built, written'
+description: 'Tell a life story and the history of a place: γεννήθηκα, the passive in the present and the past, and the participles in -μένος.'
+cefr: B1
+
+words:
+    # Lesson life-story
+    - { text: γεννήθηκες, gloss: you were born (to a friend), lemma: γεννιέμαι }
+    - { text: γεννήθηκε, gloss: he was born; she was born, lemma: γεννιέμαι }
+    - { text: γεννήθηκαν, gloss: they were born, lemma: γεννιέμαι }
+    - { text: μεγαλώνω, gloss: I grow up; I grow }
+    - { text: μεγάλωσα, gloss: I grew up, lemma: μεγαλώνω }
+    - { text: μεγάλωσε, gloss: he grew up; she grew up, lemma: μεγαλώνω }
+    - { text: παντρεύομαι, gloss: I get married; I marry }
+    - { text: παντρεύτηκα, gloss: I got married, lemma: παντρεύομαι }
+    - { text: παντρεύτηκαν, gloss: they got married, lemma: παντρεύομαι }
+    - { text: πεθαίνω, gloss: I die }
+    - { text: πέθανε, gloss: he died; she died, lemma: πεθαίνω }
+    - { text: σπούδασα, gloss: I studied (at university), lemma: σπουδάζω }
+    - { text: σπούδασε, gloss: he studied; she studied (at university), lemma: σπουδάζω }
+    - { text: σύνταξη, gloss: 'pension; in βγαίνω στη σύνταξη: I retire' }
+    - { text: βγήκε, gloss: 'he went out; she came out; in βγήκε στη σύνταξη: he retired', lemma: βγαίνω }
+    - { text: ιατρική, gloss: medicine (the subject) }
+    - { text: παντρευτήκατε, gloss: 'you got married (polite, or to several people)', lemma: παντρεύομαι }
+    - { text: μεγαλώνουν, gloss: they grow up; they grow, lemma: μεγαλώνω }
+    - { text: γρήγορα, gloss: fast; quickly, lemma: γρήγορος }
+    - { text: παντρεμένοι, gloss: married (masculine plural), lemma: παντρεμένος }
+
+    # Lesson is-called
+    - { text: λέγεται, gloss: it is called; he is called, lemma: λέω }
+    - { text: πουλιέται, gloss: it is sold; it sells, lemma: πουλάω }
+    - { text: πουλιούνται, gloss: they are sold, lemma: πουλάω }
+    - { text: φτιάχνω, gloss: I make; I fix }
+    - { text: φτιάχνεται, gloss: it is made, lemma: φτιάχνω }
+    - { text: γράφεται, gloss: it is written; it is spelt, lemma: γράφω }
+    - { text: μιλιέται, gloss: it is spoken, lemma: μιλάω }
+    - { text: μιλιούνται, gloss: they are spoken, lemma: μιλάω }
+    - { text: χτίζω, gloss: I build }
+    - { text: χτίζεται, gloss: it is being built, lemma: χτίζω }
+    - { text: γιαούρτι, gloss: yoghurt; yogurt }
+    - { text: αγγούρι, gloss: cucumber }
+    - { text: στα ελληνικά, gloss: in Greek }
+    - { text: φτιάχνει, gloss: he makes; she fixes, lemma: φτιάχνω }
+    - { text: Κύπρο, gloss: Cyprus (after a verb or a preposition), lemma: Κύπρος }
+    - { text: Κύπρος, gloss: Cyprus }
+
+    # Lesson was-built
+    - { text: χτίστηκε, gloss: it was built, lemma: χτίζω }
+    - { text: χτίστηκαν, gloss: they were built, lemma: χτίζω }
+    - { text: γράφτηκε, gloss: it was written, lemma: γράφω }
+    - { text: γράφτηκαν, gloss: they were written, lemma: γράφω }
+    - { text: βρέθηκε, gloss: it was found, lemma: βρίσκω }
+    - { text: βρέθηκαν, gloss: they were found, lemma: βρίσκω }
+    - { text: καταστρέφω, gloss: I destroy }
+    - { text: καταστράφηκε, gloss: it was destroyed, lemma: καταστρέφω }
+    - { text: αιώνα, gloss: 'century (after a verb or a preposition; as a time: in the… century)', lemma: αιώνας }
+    - { text: αιώνας, gloss: century }
+    - { text: πέμπτο, gloss: 'fifth (with neuter words, or masculine after a verb)', lemma: πέμπτος }
+    - { text: πέμπτος, gloss: fifth }
+    - { text: ναός, gloss: temple; church }
+    - { text: αρχαίος, gloss: ancient }
+    - { text: αρχαία, gloss: 'ancient (with feminine words, or neuter plural ones)', lemma: αρχαίος }
+    - { text: αρχαίο, gloss: ancient (with neuter words), lemma: αρχαίος }
+    - { text: Αθηναίους, gloss: Athenians (after a verb or a preposition), lemma: Αθηναίος }
+    - { text: Αθηναίος, gloss: Athenian }
+    - { text: σεισμό, gloss: earthquake (after a verb or a preposition), lemma: σεισμός }
+    - { text: σεισμός, gloss: earthquake }
+    - { text: Παρθενώνας, gloss: Parthenon }
+    - { text: καταστρέφει, gloss: he destroys; it destroys, lemma: καταστρέφω }
+    - { text: καταστρέφεται, gloss: it is destroyed; it is being destroyed, lemma: καταστρέφω }
+    - { text: αυτά, gloss: these; those; they (neuter plural), lemma: αυτό }
+    - { text: γνωστό, gloss: well-known; famous (with neuter words), lemma: γνωστός }
+    - { text: γνωστός, gloss: well-known; famous }
+    - { text: μνημείο, gloss: monument }
+
+    # Lesson participles
+    - { text: γραμμένο, gloss: written (with neuter words), lemma: γραμμένος }
+    - { text: γραμμένος, gloss: written }
+    - { text: χτισμένο, gloss: built (with neuter words), lemma: χτισμένος }
+    - { text: χτισμένος, gloss: built }
+    - { text: φτιαγμένο, gloss: made (with neuter words), lemma: φτιαγμένος }
+    - { text: φτιαγμένος, gloss: made }
+    - { text: σπασμένο, gloss: broken (with neuter words), lemma: σπασμένος }
+    - { text: σπασμένος, gloss: broken }
+    - { text: χαμένος, gloss: lost }
+    - { text: χαμένη, gloss: lost (with feminine words), lemma: χαμένος }
+    - { text: κλεισμένο, gloss: booked; reserved (with neuter words), lemma: κλεισμένος }
+    - { text: κλεισμένος, gloss: booked; reserved }
+    - { text: βαμμένο, gloss: painted (with neuter words), lemma: βαμμένος }
+    - { text: βαμμένος, gloss: painted }
+    - { text: πέτρα, gloss: stone }
+    - { text: ξύλο, gloss: wood }
+    - { text: βαμμένη, gloss: painted (with feminine words), lemma: βαμμένος }
+    - { text: βαμμένες, gloss: painted (with feminine plural words), lemma: βαμμένος }
+    - { text: κλείνει, gloss: he closes; it closes, lemma: κλείνω }
+    - { text: σπάει, gloss: breaks; it is breaking, lemma: σπάω }
+    - { text: σπάω, gloss: I break }
+    - { text: σπάσει, gloss: 'broken (after έχω or είχα); it breaks (one time, after να or θα)', lemma: σπάω }
+    - { text: πέτρες, gloss: stones, lemma: πέτρα }
+    - { text: πέτρινο, gloss: made of stone (with neuter words), lemma: πέτρινος }
+    - { text: πέτρινος, gloss: made of stone; stone }
+    - { text: άσπρα, gloss: white (with neuter plural words), lemma: άσπρος }
+    - { text: πόρτες, gloss: doors, lemma: πόρτα }
+
+    # Lesson city-history
+    - { text: ιδρύθηκε, gloss: it was founded, lemma: ιδρύω }
+    - { text: ιδρύω, gloss: I found; I set up }
+    - { text: ονομάστηκε, gloss: it was named; he was named, lemma: ονομάζω }
+    - { text: ονομάζω, gloss: I name; I call }
+    - { text: ξαναχτίστηκε, gloss: it was rebuilt, lemma: ξαναχτίζω }
+    - { text: ξαναχτίζω, gloss: I rebuild }
+    - { text: Ρωμαίοι, gloss: Romans, lemma: Ρωμαίος }
+    - { text: Ρωμαίος, gloss: Roman }
+    - { text: Οθωμανοί, gloss: Ottomans, lemma: Οθωμανός }
+    - { text: Οθωμανός, gloss: Ottoman }
+    - { text: Οθωμανούς, gloss: Ottomans (after a verb or a preposition), lemma: Οθωμανός }
+    - { text: πήρε, gloss: he took; she got, lemma: παίρνω }
+    - { text: στους, gloss: in the; to the (with masculine plural words) }
+    - { text: μνημεία, gloss: monuments, lemma: μνημείο }
+    - { text: δρόμους, gloss: streets; roads (after a verb or a preposition), lemma: δρόμος }
+    - { text: βλέπει, gloss: he sees; she sees, lemma: βλέπω }
+    - { text: φρούτο, gloss: fruit; a piece of fruit }
+    - { text: αιώνες, gloss: centuries, lemma: αιώνας }
+    - { text: πύργος, gloss: tower }
+    - { text: λευκός, gloss: white }
+    - { text: σύμβολο, gloss: symbol }
+    - { text: ιστορίας, gloss: of history; of the story, lemma: ιστορία }
+    - { text: πολιτισμού, gloss: of culture; of civilisation, lemma: πολιτισμός }
+    - { text: πολιτισμός, gloss: culture; civilisation; civilization }
+    - { text: ελληνικού, gloss: 'Greek (in the genitive: of Greek…)', lemma: ελληνικός }
+    - { text: σύμβολα, gloss: symbols, lemma: σύμβολο }
+    - { text: πράσινη, gloss: green (with feminine words), lemma: πράσινος }
+    - { text: Βυζαντινοί, gloss: Byzantines, lemma: Βυζαντινός }
+    - { text: Βυζαντινός, gloss: Byzantine }
+    - { text: μαθητές, gloss: pupils, lemma: μαθητής }
+    - { text: Ρωμαίους, gloss: Romans (after a verb or a preposition), lemma: Ρωμαίος }
+    - { text: δέκατο, gloss: 'tenth (with neuter words, or masculine after a verb)', lemma: δέκατος }
+    - { text: δέκατος, gloss: tenth }
+    - { text: βασιλιά, gloss: king (after a verb or a preposition), lemma: βασιλιάς }
+    - { text: βασιλιάς, gloss: king }
+    - { text: σχεδόν, gloss: almost; nearly }
+    - { text: αυτούς, gloss: 'them; these (masculine, after a verb or a preposition)', lemma: αυτός }
+    - { text: κατέστρεψε, gloss: it destroyed; he destroyed, lemma: καταστρέφω }
+    - { text: χάθηκαν, gloss: they were lost; they disappeared, lemma: χάνομαι }
+    - { text: χάνομαι, gloss: I get lost; I disappear }
+    - { text: μεγάλους, gloss: 'big; wide (masculine plural, after a verb or a preposition)', lemma: μεγάλος }
+    - { text: μεγάλες, gloss: big; great (with feminine plural words), lemma: μεγάλος }
+    - { text: ίσιους, gloss: 'straight (masculine plural, after a verb or a preposition)', lemma: ίσιος }
+    - { text: πλατείες, gloss: squares, lemma: πλατεία }
+    - { text: εκκλησίες, gloss: churches, lemma: εκκλησία }
+    - {
+          text: γνωρίσετε,
+          gloss: 'you get to know (polite, or to several people; one time, after να or θα)',
+          lemma: γνωρίζω,
+      }
+    - { text: τέταρτο αιώνα, gloss: the fourth century; in the fourth century }
+    - { text: λίγους, gloss: 'few; a few (masculine, after a verb or a preposition)', lemma: λίγος }
+
+lessons:
+    - id: life-story
+      title: I was born in 1990
+      tip: >-
+          Some verbs in -ομαι make their past in -θηκα: γεννιέμαι, γεννήθηκα, "I was
+          born"; παντρεύομαι, παντρεύτηκα, "I got married". The endings are -θηκα,
+          -θηκες, -θηκε, -θήκαμε, -θήκατε, -θηκαν. A year takes το: γεννήθηκα το 1990,
+          "I was born in 1990". Μεγαλώνω is "I grow up" as well as "I grow": μεγάλωσα
+          στην Αθήνα.
+      words:
+          [
+              γεννήθηκες,
+              γεννήθηκε,
+              γεννήθηκαν,
+              μεγαλώνω,
+              μεγάλωσα,
+              μεγάλωσε,
+              παντρεύομαι,
+              παντρεύτηκα,
+              παντρεύτηκαν,
+              πεθαίνω,
+              πέθανε,
+              σπούδασα,
+              σπούδασε,
+              σύνταξη,
+              βγήκε,
+              ιατρική,
+              παντρευτήκατε,
+              μεγαλώνουν,
+              γρήγορα,
+              παντρεμένοι,
+          ]
+      exercises:
+          - id: life-story-01
+            type: match
+            pairs:
+                - [γεννήθηκα, I was born]
+                - [μεγάλωσα, I grew up]
+                - [παντρεύτηκα, I got married]
+                - [πέθανε, he died]
+                - [σπούδασα, I studied]
+
+          - id: life-story-02
+            type: choose
+            prompt: Γεννήθηκα στη Θεσσαλονίκη.
+            choices: [I was born in Thessaloniki., I live in Thessaloniki., I grew up in Thessaloniki.]
+            answer: I was born in Thessaloniki.
+
+          - id: life-story-03
+            type: gap
+            text: Πού ___;
+            translation: 'Where were you born? (to a friend)'
+            choices: [γεννήθηκες, γεννήθηκα, γεννήθηκε]
+            answers: [γεννήθηκες]
+
+          - id: life-story-04
+            type: gap
+            text: Οι γονείς μου ___ το 1980.
+            translation: My parents got married in 1980.
+            choices: [παντρεύτηκαν, παντρεύτηκα, παντρεμένοι]
+            answers: [παντρεύτηκαν]
+
+          - id: life-story-05
+            type: translate
+            prompt: Ο παππούς μου πέθανε πέρσι.
+            answers: [My grandfather died last year., My grandpa died last year.]
+
+          - id: life-story-06
+            type: translate
+            from: en
+            prompt: I grew up in a small village.
+            answers: [Μεγάλωσα σε ένα μικρό χωριό.]
+
+          - id: life-story-07
+            type: listen
+            mode: pick
+            text: Η Άννα σπούδασε ιατρική στην Αθήνα.
+            translation: Anna studied medicine in Athens.
+            choices:
+                [
+                    Η Άννα σπούδασε ιατρική στην Αθήνα.,
+                    Η Άννα σπούδασε ιστορία στην Αθήνα.,
+                    Η Άννα σπουδάζει ιατρική στην Αθήνα.,
+                ]
+
+          - id: life-story-08
+            type: build
+            from: en
+            prompt: My daughter was born in 2015.
+            answer: Η κόρη μου γεννήθηκε το 2015.
+            distractors: [γεννήθηκα, στο]
+
+          - id: life-story-09
+            type: listen
+            mode: type
+            text: Ο πατέρας μου βγήκε στη σύνταξη πέρσι.
+            translation: My father retired last year.
+            answers: ['Ο πατέρας μου βγήκε [στη|στην] σύνταξη πέρσι.']
+
+          - id: life-story-10
+            type: translate
+            from: en
+            prompt: 'When did you get married? (polite)'
+            answers: [Πότε παντρευτήκατε;]
+
+          - id: life-story-11
+            type: choose
+            from: en
+            prompt: they were born
+            choices: [γεννήθηκαν, γεννήθηκε, γεννιέμαι]
+            answer: γεννήθηκαν
+
+          - id: life-story-12
+            type: translate
+            prompt: Τα παιδιά μεγαλώνουν πολύ γρήγορα.
+            answers:
+                [
+                    'Children grow up very [fast|quickly].',
+                    '[The|] children grow up so [fast|quickly].',
+                    'Kids grow up very [fast|quickly].',
+                ]
+
+          - id: life-story-13
+            type: speak
+            text: 'Γεννήθηκα στην Αθήνα, αλλά μεγάλωσα στην Κρήτη.'
+            translation: 'I was born in Athens, but I grew up in Crete.'
+
+    - id: is-called
+      title: 'What is it called?'
+      tip: >-
+          The passive is the -ομαι form of an active verb: λέω, λέγεται, "it is
+          called"; πουλάω, πουλιέται, "it is sold"; φτιάχνω, φτιάχνεται, "it is made";
+          γράφω, γράφεται, "it is written" or "spelt"; μιλάω, μιλιέται, "it is
+          spoken". Πώς λέγεται αυτό στα ελληνικά; is "what is this called in Greek?".
+          Greek often uses it where English says "you" or "people": πώς γράφεται;,
+          "how do you spell it?".
+      words:
+          [
+              λέγεται,
+              πουλιέται,
+              πουλιούνται,
+              φτιάχνω,
+              φτιάχνεται,
+              γράφεται,
+              μιλιέται,
+              μιλιούνται,
+              χτίζω,
+              χτίζεται,
+              γιαούρτι,
+              αγγούρι,
+              στα ελληνικά,
+              φτιάχνει,
+              Κύπρο,
+              Κύπρος,
+          ]
+      exercises:
+          - id: is-called-01
+            type: match
+            pairs:
+                - [λέγεται, it is called]
+                - [πουλιέται, it is sold]
+                - [φτιάχνεται, it is made]
+                - [γράφεται, it is written]
+                - [μιλιέται, it is spoken]
+
+          - id: is-called-02
+            type: choose
+            prompt: Πώς λέγεται αυτό στα ελληνικά;
+            choices: ['What is this called in Greek?', 'How do you say "hello" in Greek?', 'Do you speak Greek?']
+            answer: 'What is this called in Greek?'
+
+          - id: is-called-03
+            type: gap
+            text: Πώς ___ το όνομά σας;
+            translation: 'How is your name spelt?'
+            choices: [γράφεται, γράφω, έγραφε]
+            answers: [γράφεται]
+
+          - id: is-called-04
+            type: gap
+            text: Τα εισιτήρια ___ στο περίπτερο.
+            translation: The tickets are sold at the kiosk.
+            choices: [πουλιούνται, πουλιέται, πουλάω]
+            answers: [πουλιούνται]
+
+          - id: is-called-05
+            type: translate
+            prompt: 'Το τζατζίκι φτιάχνεται με γιαούρτι, αγγούρι και σκόρδο.'
+            answers:
+                [
+                    'Tzatziki is made with [yoghurt|yogurt], cucumber and garlic.',
+                    'Tzatziki is made [from|of] [yoghurt|yogurt], cucumber and garlic.',
+                ]
+
+          - id: is-called-06
+            type: build
+            from: en
+            prompt: A new museum is being built in the centre.
+            answer: Ένα καινούργιο μουσείο χτίζεται στο κέντρο.
+            answers: [Στο κέντρο χτίζεται ένα καινούργιο μουσείο.]
+            distractors: [χτίζω, καινούργια]
+
+          - id: is-called-07
+            type: listen
+            mode: type
+            text: Πώς λέγεται η γάτα σας;
+            translation: 'What is your cat called?'
+
+          - id: is-called-08
+            type: translate
+            from: en
+            prompt: 'Where are newspapers sold?'
+            answers: [Πού πουλιούνται εφημερίδες;, Πού πουλιούνται οι εφημερίδες;]
+
+          - id: is-called-09
+            type: choose
+            from: en
+            prompt: it is made
+            choices: [φτιάχνεται, φτιάχνω, φτιάχνει]
+            answer: φτιάχνεται
+
+          - id: is-called-10
+            type: translate
+            prompt: Αυτό το κρασί πουλιέται μόνο στην Κρήτη.
+            answers: ['This wine is [only sold|sold only] in Crete.', This wine is only available in Crete.]
+
+          - id: is-called-11
+            type: speak
+            text: Τα ελληνικά μιλιούνται στην Ελλάδα και στην Κύπρο.
+            translation: Greek is spoken in Greece and in Cyprus.
+
+    - id: was-built
+      title: It was built in…
+      tip: >-
+          The passive past ends in -θηκα, often -τηκα or -φτηκα after the stem: χτίζω,
+          χτίστηκε, "it was built"; γράφω, γράφτηκε, "it was written"; βρίσκω,
+          βρέθηκε, "it was found"; καταστρέφω, καταστράφηκε, "it was destroyed".
+          History needs the third person: ο Παρθενώνας χτίστηκε τον πέμπτο αιώνα π.Χ.
+          "By" is από: χτίστηκε από τους Αθηναίους.
+      words:
+          [
+              χτίστηκε,
+              χτίστηκαν,
+              γράφτηκε,
+              γράφτηκαν,
+              βρέθηκε,
+              βρέθηκαν,
+              καταστρέφω,
+              καταστράφηκε,
+              αιώνα,
+              αιώνας,
+              πέμπτο,
+              πέμπτος,
+              ναός,
+              αρχαίος,
+              αρχαία,
+              αρχαίο,
+              Αθηναίους,
+              Αθηναίος,
+              σεισμό,
+              σεισμός,
+              Παρθενώνας,
+              καταστρέφει,
+              καταστρέφεται,
+              αυτά,
+              γνωστό,
+              γνωστός,
+              μνημείο,
+          ]
+      exercises:
+          - id: was-built-01
+            type: match
+            pairs:
+                - [χτίστηκε, it was built]
+                - [γράφτηκε, it was written]
+                - [βρέθηκε, it was found]
+                - [καταστράφηκε, it was destroyed]
+                - [αιώνας, century]
+
+          - id: was-built-02
+            type: choose
+            prompt: Ο Παρθενώνας χτίστηκε από τους Αθηναίους.
+            choices:
+                [
+                    The Parthenon was built by the Athenians.,
+                    The Athenians are building the Parthenon.,
+                    The Parthenon was destroyed by the Athenians.,
+                ]
+            answer: The Parthenon was built by the Athenians.
+
+          - id: was-built-03
+            type: gap
+            text: Το σπίτι ___ το 1920.
+            translation: The house was built in 1920.
+            choices: [χτίστηκε, χτίζεται, χτίζω]
+            answers: [χτίστηκε]
+
+          - id: was-built-04
+            type: gap
+            text: Το βιβλίο ___ στα αγγλικά.
+            translation: The book was written in English.
+            choices: [γράφτηκε, γράφεται, γράφτηκαν]
+            answers: [γράφτηκε]
+
+          - id: was-built-05
+            type: translate
+            prompt: Η εκκλησία καταστράφηκε από έναν σεισμό.
+            answers: [The church was destroyed by an earthquake., The church was destroyed in an earthquake.]
+
+          - id: was-built-06
+            type: translate
+            from: en
+            prompt: The keys were found in the garden.
+            answers: [Τα κλειδιά βρέθηκαν στον κήπο., Στον κήπο βρέθηκαν τα κλειδιά.]
+
+          - id: was-built-07
+            type: listen
+            mode: pick
+            text: Ο ναός χτίστηκε τον πέμπτο αιώνα.
+            translation: The temple was built in the fifth century.
+            choices:
+                [
+                    Ο ναός χτίστηκε τον πέμπτο αιώνα.,
+                    Ο ναός καταστράφηκε τον πέμπτο αιώνα.,
+                    Ο ναός χτίστηκε τον τρίτο αιώνα.,
+                ]
+
+          - id: was-built-08
+            type: build
+            from: en
+            prompt: The ancient theatre was found in 1950.
+            answer: Το αρχαίο θέατρο βρέθηκε το 1950.
+            distractors: [βρέθηκαν, αρχαία]
+
+          - id: was-built-09
+            type: listen
+            mode: type
+            text: Αυτά τα σπίτια χτίστηκαν πριν από εκατό χρόνια.
+            translation: These houses were built a hundred years ago.
+
+          - id: was-built-10
+            type: translate
+            from: en
+            prompt: 'When was the museum built?'
+            answers: [Πότε χτίστηκε το μουσείο;]
+
+          - id: was-built-11
+            type: choose
+            from: en
+            prompt: it was destroyed
+            choices: [καταστράφηκε, καταστρέφει, καταστρέφεται]
+            answer: καταστράφηκε
+
+          - id: was-built-12
+            type: translate
+            prompt: Το τραγούδι γράφτηκε για τη γιαγιά του.
+            answers: [The song was written for his grandmother., The song was written for his grandma.]
+
+          - id: was-built-13
+            type: speak
+            text: Η Ακρόπολη είναι το πιο γνωστό αρχαίο μνημείο της Ελλάδας.
+            translation: The Acropolis is the best-known ancient monument in Greece.
+
+    - id: participles
+      title: 'Written, broken, booked'
+      tip: >-
+          The participle in -μένος is an adjective, and agrees: ένα σπίτι χτισμένο από
+          πέτρα, "a house built of stone"; το βιβλίο είναι γραμμένο στα αγγλικά. Many
+          tell a state: σπασμένος, "broken", χαμένος, "lost", and κουρασμένος and
+          παντρεμένος, which you know. Κλειστό is "closed", but κλεισμένο is "booked":
+          το δωμάτιο είναι κλεισμένο.
+      words:
+          [
+              γραμμένο,
+              γραμμένος,
+              χτισμένο,
+              χτισμένος,
+              φτιαγμένο,
+              φτιαγμένος,
+              σπασμένο,
+              σπασμένος,
+              χαμένος,
+              χαμένη,
+              κλεισμένο,
+              κλεισμένος,
+              βαμμένο,
+              βαμμένος,
+              πέτρα,
+              ξύλο,
+              βαμμένη,
+              βαμμένες,
+              κλείνει,
+              σπάει,
+              σπάω,
+              σπάσει,
+              πέτρες,
+              πέτρινο,
+              πέτρινος,
+              άσπρα,
+              πόρτες,
+          ]
+      exercises:
+          - id: participles-01
+            type: match
+            pairs:
+                - [γραμμένο, written]
+                - [σπασμένο, broken]
+                - [χαμένος, lost]
+                - [κλεισμένο, booked]
+                - [πέτρα, stone]
+
+          - id: participles-02
+            type: choose
+            prompt: Το δωμάτιο είναι κλεισμένο.
+            choices: [The room is booked., The room is closed., The room is broken.]
+            answer: The room is booked.
+
+          - id: participles-03
+            type: gap
+            text: Το παράθυρο είναι ___.
+            translation: The window is broken.
+            choices: [σπασμένο, σπασμένος, σπάει]
+            answers: [σπασμένο]
+
+          - id: participles-04
+            type: gap
+            text: Ένα σπίτι χτισμένο από ___.
+            translation: A house built of stone.
+            choices: [πέτρα, πέτρες, πέτρινο]
+            answers: [πέτρα]
+
+          - id: participles-05
+            type: translate
+            prompt: Το βιβλίο είναι γραμμένο στα ελληνικά.
+            answers: [The book is written in Greek.]
+
+          - id: participles-06
+            type: translate
+            from: en
+            prompt: The table is made of wood.
+            answers: [Το τραπέζι είναι φτιαγμένο από ξύλο., Το τραπέζι είναι από ξύλο.]
+
+          - id: participles-07
+            type: listen
+            mode: pick
+            text: Η πόρτα είναι βαμμένη μπλε.
+            translation: The door is painted blue.
+            choices: [Η πόρτα είναι βαμμένη μπλε., Η πόρτα είναι βαμμένη άσπρη., Το παράθυρο είναι βαμμένο μπλε.]
+
+          - id: participles-08
+            type: build
+            from: en
+            prompt: The dog is lost.
+            answer: Ο σκύλος είναι χαμένος.
+            distractors: [χαμένη, χάνω]
+
+          - id: participles-09
+            type: listen
+            mode: type
+            text: Το τραπέζι είναι κλεισμένο για τις εννιά.
+            translation: The table is booked for nine.
+
+          - id: participles-10
+            type: translate
+            from: en
+            prompt: My phone is broken.
+            answers: [Το κινητό μου είναι σπασμένο., Το κινητό μου έχει σπάσει.]
+
+          - id: participles-11
+            type: choose
+            from: en
+            prompt: closed (a shop)
+            choices: [κλειστό, κλεισμένο, κλείστε]
+            answer: κλειστό
+
+          - id: participles-12
+            type: translate
+            prompt: 'Τα σπίτια της Νάξου είναι άσπρα, με πόρτες βαμμένες μπλε.'
+            answers:
+                [
+                    'The houses of Naxos are white, with doors painted blue.',
+                    'The houses on Naxos are white, with blue-painted doors.',
+                    'The houses [of|on|in] Naxos are white, with blue doors.',
+                ]
+
+          - id: participles-13
+            type: speak
+            text: Αυτό το γλυκό είναι φτιαγμένο με μέλι.
+            translation: This dessert is made with honey.
+
+    - id: city-history
+      title: "A city's history"
+      tip: >-
+          To tell the history of a place, Greek uses the passive past and the dates:
+          ιδρύθηκε, "it was founded"; ονομάστηκε, "it was named"; ξαναχτίστηκε, "it
+          was rebuilt", with ξανα-, "again", which goes before many verbs. Centuries
+          are ordinals: τον τέταρτο αιώνα, "in the fourth century". Thessaloniki was
+          founded in 315 BC and named after Alexander the Great's sister, Θεσσαλονίκη.
+      words:
+          [
+              ιδρύθηκε,
+              ιδρύω,
+              ονομάστηκε,
+              ονομάζω,
+              ξαναχτίστηκε,
+              ξαναχτίζω,
+              Ρωμαίοι,
+              Ρωμαίος,
+              Οθωμανοί,
+              Οθωμανός,
+              Οθωμανούς,
+              πήρε,
+              στους,
+              μνημεία,
+              δρόμους,
+              βλέπει,
+              φρούτο,
+              αιώνες,
+              πύργος,
+              λευκός,
+              σύμβολο,
+              ιστορίας,
+              πολιτισμού,
+              πολιτισμός,
+              ελληνικού,
+              σύμβολα,
+              πράσινη,
+              Βυζαντινοί,
+              Βυζαντινός,
+              μαθητές,
+              Ρωμαίους,
+              δέκατο,
+              δέκατος,
+              βασιλιά,
+              βασιλιάς,
+              σχεδόν,
+              αυτούς,
+              κατέστρεψε,
+              χάθηκαν,
+              χάνομαι,
+              μεγάλους,
+              μεγάλες,
+              ίσιους,
+              πλατείες,
+              εκκλησίες,
+              γνωρίσετε,
+              τέταρτο αιώνα,
+              λίγους,
+          ]
+      exercises:
+          - id: city-history-01
+            type: match
+            pairs:
+                - [ιδρύθηκε, it was founded]
+                - [ονομάστηκε, it was named]
+                - [ξαναχτίστηκε, it was rebuilt]
+                - [πύργος, tower]
+                - [σύμβολο, symbol]
+
+          - id: city-history-02
+            type: choose
+            prompt: Η πόλη ξαναχτίστηκε μετά τον σεισμό.
+            choices:
+                [
+                    The city was rebuilt after the earthquake.,
+                    The city was destroyed by the earthquake.,
+                    The city was founded after the earthquake.,
+                ]
+            answer: The city was rebuilt after the earthquake.
+
+          - id: city-history-03
+            type: gap
+            text: Ο Λευκός Πύργος είναι το ___ της Θεσσαλονίκης.
+            translation: The White Tower is the symbol of Thessaloniki.
+            choices: [σύμβολο, σύμβολα]
+            answers: [σύμβολο]
+
+          - id: city-history-04
+            type: gap
+            text: Το πανεπιστήμιο ___ το 1925.
+            translation: The university was founded in 1925.
+            choices: [ιδρύθηκε, ιδρύω, ονομάζω]
+            answers: [ιδρύθηκε]
+
+          - id: city-history-05
+            type: translate
+            prompt: Ο πύργος χτίστηκε από τους Οθωμανούς.
+            answers: [The tower was built by the Ottomans.]
+
+          - id: city-history-06
+            type: translate
+            from: en
+            prompt: The city was named after a woman.
+            answers: [Η πόλη πήρε το όνομά της από μια γυναίκα.]
+
+          - id: city-history-07
+            type: listen
+            mode: pick
+            text: Οι Ρωμαίοι έμειναν στην πόλη για πολλούς αιώνες.
+            translation: The Romans stayed in the city for many centuries.
+            choices:
+                [
+                    Οι Ρωμαίοι έμειναν στην πόλη για πολλούς αιώνες.,
+                    Οι Οθωμανοί έμειναν στην πόλη για πολλούς αιώνες.,
+                    Οι Ρωμαίοι έμειναν στην πόλη για λίγους αιώνες.,
+                ]
+
+          - id: city-history-08
+            type: build
+            from: en
+            prompt: The church was rebuilt in the fifth century.
+            answer: Η εκκλησία ξαναχτίστηκε τον πέμπτο αιώνα.
+            distractors: [χτίζω, αιώνας]
+
+          - id: city-history-09
+            type: listen
+            mode: type
+            text: Η Θεσσαλονίκη είναι μια πόλη με μεγάλη ιστορία.
+            translation: Thessaloniki is a city with a long history.
+
+          - id: city-history-10
+            type: translate
+            from: en
+            prompt: The Romans were here.
+            answers: [Οι Ρωμαίοι ήταν εδώ.]
+
+          - id: city-history-11
+            type: choose
+            from: en
+            prompt: a symbol of the city
+            choices: [ένα σύμβολο της πόλης, ένας σύμβολο της πόλης, ένα σύμβολο από πόλη]
+            answer: ένα σύμβολο της πόλης
+
+          - id: city-history-12
+            type: translate
+            prompt: Η Ακρόπολη είναι ένα σύμβολο του ελληνικού πολιτισμού.
+            answers: ['The Acropolis is a symbol of Greek [civilisation|civilization|culture].']
+
+          - id: city-history-13
+            type: speak
+            text: Ο Λευκός Πύργος χτίστηκε πριν από πολλούς αιώνες.
+            translation: The White Tower was built many centuries ago.
+
+# The unit's graded reading: only words the course has taught so far.
+reading:
+    title: Η πόλη μου
+    text: |
+        Γεια σας! Με λένε Νίκο. Γεννήθηκα στη Θεσσαλονίκη το 1990 και μεγάλωσα στην Άνω Πόλη, την παλιά γειτονιά της πόλης. Το σπίτι μας ήταν πέτρινο, με πόρτες βαμμένες μπλε, και χτίστηκε από τον παππού μου. Σπούδασα ιστορία στο Αριστοτέλειο Πανεπιστήμιο, το οποίο ιδρύθηκε το 1925. Τώρα είμαι δάσκαλος, και μου αρέσει να λέω στους μαθητές μου την ιστορία της πόλης μας.
+        Η Θεσσαλονίκη ιδρύθηκε το 315 πριν από τον Χριστό, από τον Κάσσανδρο, έναν βασιλιά της Μακεδονίας. Πήρε το όνομά της από τη γυναίκα του, τη Θεσσαλονίκη, η οποία ήταν αδερφή του Μεγάλου Αλεξάνδρου.
+        Οι Ρωμαίοι έμειναν εδώ πολλούς αιώνες. Από τους Ρωμαίους μας έμειναν πολλά μνημεία, όπως η Ροτόντα, η οποία χτίστηκε τον τέταρτο αιώνα. Μετά ήρθαν οι Βυζαντινοί, και χτίστηκαν οι μεγάλες εκκλησίες της πόλης. Τον δέκατο πέμπτο αιώνα ήρθαν οι Οθωμανοί, και έμειναν σχεδόν πεντακόσια χρόνια. Ο Λευκός Πύργος, το σύμβολο της πόλης, χτίστηκε από αυτούς.
+        Το 1917 μια μεγάλη φωτιά κατέστρεψε το κέντρο της πόλης. Τα παλιά σπίτια χάθηκαν, και το κέντρο ξαναχτίστηκε με μεγάλους, ίσιους δρόμους και πλατείες.
+        Σήμερα η Θεσσαλονίκη είναι η δεύτερη μεγαλύτερη πόλη της Ελλάδας. Είναι μια πόλη με πολλούς φοιτητές, καλό φαγητό και μια ωραία παραλία. Όποιος έρχεται εδώ, βλέπει σε κάθε δρόμο είκοσι τρεις αιώνες ιστορίας. Ελάτε να τη γνωρίσετε!
+
+# The unit test: new sentences from the whole unit.
+test:
+    - id: history-test-01
+      type: choose
+      prompt: Πού γεννήθηκες;
+      choices: ['Where were you born?', 'Where did you grow up?', 'Where do you live?']
+      answer: 'Where were you born?'
+
+    - id: history-test-02
+      type: choose
+      from: en
+      prompt: it was written
+      choices: [γράφτηκε, γράφεται, γράφτηκαν]
+      answer: γράφτηκε
+
+    - id: history-test-03
+      type: gap
+      text: 'Μεγάλωσα στην Κρήτη, αλλά ___ στην Αθήνα.'
+      translation: 'I grew up in Crete, but I was born in Athens.'
+      choices: [γεννήθηκα, γεννήθηκε, γεννιέμαι]
+      answers: [γεννήθηκα]
+
+    - id: history-test-04
+      type: gap
+      text: Αυτό το τραπέζι είναι ___ για δύο άτομα.
+      translation: This table is booked for two people.
+      choices: [κλεισμένο, κλειστό, κλείνει]
+      answers: [κλεισμένο]
+
+    - id: history-test-05
+      type: listen
+      mode: pick
+      text: Η εκκλησία χτίστηκε τον τέταρτο αιώνα.
+      translation: The church was built in the fourth century.
+      choices:
+          [
+              Η εκκλησία χτίστηκε τον τέταρτο αιώνα.,
+              Η εκκλησία καταστράφηκε τον τέταρτο αιώνα.,
+              Η εκκλησία χτίζεται τώρα.,
+          ]
+
+    - id: history-test-06
+      type: listen
+      mode: type
+      text: Πώς λέγεται αυτό το φρούτο στα ελληνικά;
+      translation: 'What is this fruit called in Greek?'
+
+    - id: history-test-07
+      type: translate
+      prompt: Οι γονείς μου παντρεύτηκαν στο χωριό.
+      answers:
+          [
+              My parents got married in the village.,
+              My parents married in the village.,
+              My parents were married in the village.,
+          ]
+
+    - id: history-test-08
+      type: translate
+      from: en
+      prompt: The door is painted green.
+      answers: [Η πόρτα είναι βαμμένη πράσινη.]
+
+    - id: history-test-09
+      type: build
+      from: en
+      prompt: The keys were found under the bed.
+      answer: Τα κλειδιά βρέθηκαν κάτω από το κρεβάτι.
+      distractors: [βρέθηκε, πάνω]
+
+    - id: history-test-10
+      type: translate
+      from: en
+      prompt: Tzatziki is made with yoghurt.
+      answers: [Το τζατζίκι φτιάχνεται με γιαούρτι.]
