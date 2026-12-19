@@ -1,0 +1,600 @@
+id: first-words
+title: Primeras palabras
+description: Saludar y despedirse, decir tu nombre, de dónde eres y dónde vives, y preguntar a alguien cómo está.
+cefr: A1
+
+# Every word or phrase the unit's exercises and reading use for the first
+# time, with its meaning. Each one is taught by exactly one lesson below.
+words:
+    # Lesson hello
+    - { text: hallo, gloss: hola }
+    - { text: guten Morgen, gloss: buenos días (por la mañana) }
+    - { text: guten Tag, gloss: buenos días; buenas tardes (de media mañana a la tarde) }
+    - { text: guten Abend, gloss: 'buenas tardes; buenas noches (al llegar, desde las seis o las siete)' }
+    - { text: gute Nacht, gloss: buenas noches (al despedirse para ir a dormir) }
+    - { text: guten, gloss: buen; buenos (en saludos con palabras der), lemma: gut }
+    - { text: gute, gloss: buena; buenas (con palabras die y plurales), lemma: gut }
+    - { text: Morgen, gloss: 'der Morgen: la mañana; morgen: mañana (el día siguiente)' }
+    - { text: Tag, gloss: 'der Tag: el día' }
+    - { text: Abend, gloss: 'der Abend: la tarde-noche (desde las seis o las siete)' }
+    - { text: Nacht, gloss: 'die Nacht: la noche' }
+    - { text: tschüss, gloss: chao; adiós (informal) }
+    - { text: tschüs, gloss: chao; adiós (informal; otra grafía de tschüss), lemma: tschüss }
+    - { text: auf Wiedersehen, gloss: adiós (cortés) }
+    - { text: auf, gloss: sobre; en; hacia arriba }
+    - { text: Wiedersehen, gloss: 'das Wiedersehen: el reencuentro' }
+    - { text: danke, gloss: gracias }
+    - { text: bitte, gloss: por favor; de nada; aquí tiene }
+
+    # Lesson names
+    - { text: ich, gloss: yo }
+    - { text: du, gloss: 'tú (a amigos, familia, niños)' }
+    - { text: Sie, gloss: 'usted; ustedes (trato formal)', case_sensitive: true }
+    - { text: heißen, gloss: 'llamarse; (wir, sie, Sie) se llaman' }
+    - { text: heiße, gloss: (ich) me llamo, lemma: heißen }
+    - { text: heißt, gloss: '(du) te llamas; (er, sie, es) se llama', lemma: heißen }
+    - { text: wie, gloss: cómo }
+    - { text: und, gloss: y }
+    - { text: freut mich, gloss: 'encantado; mucho gusto (literalmente, me alegra)' }
+    - { text: freut, gloss: alegra }
+    - { text: mich, gloss: me; a mí }
+
+    # Lesson from
+    - { text: woher, gloss: de dónde }
+    - { text: kommen, gloss: 'venir; (wir, sie, Sie) vienen' }
+    - { text: komme, gloss: (ich) vengo, lemma: kommen }
+    - { text: kommst, gloss: (du) vienes, lemma: kommen }
+    - { text: aus, gloss: de (un lugar); fuera de }
+    - { text: ja, gloss: sí }
+    - { text: nein, gloss: 'no' }
+    - { text: Herr, gloss: 'der Herr: señor' }
+    - { text: Frau, gloss: 'die Frau: señora; mujer; esposa' }
+
+    # Lesson live
+    - { text: wo, gloss: dónde }
+    - { text: wohnen, gloss: 'vivir (en un lugar); (wir, sie, Sie) viven' }
+    - { text: wohne, gloss: (ich) vivo, lemma: wohnen }
+    - { text: wohnst, gloss: (du) vives, lemma: wohnen }
+    - { text: in, gloss: en; dentro de }
+    - { text: auch, gloss: también }
+    - { text: aber, gloss: pero }
+    - { text: jetzt, gloss: ahora }
+    - { text: nicht, gloss: no (niega la frase) }
+
+    # Lesson how
+    - { text: wie geht's, gloss: '¿qué tal?; ¿cómo estás? (informal)' }
+    - { text: geht's, gloss: "va (en wie geht's: ¿qué tal?)", also: [gehts] }
+    - { text: wie geht es Ihnen, gloss: '¿cómo está usted?' }
+    - { text: geht, gloss: va, lemma: gehen }
+    - { text: gehen, gloss: ir; ir a pie }
+    - { text: es, gloss: ello; lo (neutro; sujeto de wie geht es) }
+    - { text: Ihnen, gloss: '(a) usted; ihnen: (a) ellos' }
+    - { text: dir, gloss: (a) ti; te }
+    - { text: mir, gloss: (a) mí; me }
+    - { text: gut, gloss: bien; bueno }
+    - { text: sehr, gloss: muy }
+    - { text: schlecht, gloss: mal; malo }
+    - { text: so, gloss: así; tan }
+    - { text: es geht, gloss: regular; así así }
+
+lessons:
+    - id: hello
+      title: Hola y adiós
+      tip: >-
+          En alemán, todos los sustantivos empiezan con mayúscula: der Morgen, der Tag, die Nacht.
+          Guten Morgen se dice hasta las diez más o menos, guten Tag durante el día y guten Abend
+          desde las seis o las siete. Ojo: gute Nacht no sirve para saludar como nuestro «buenas
+          noches»; solo se dice al irse a dormir. Tschüss es informal, y auf Wiedersehen, cortés.
+      words:
+          [
+              hallo,
+              guten Morgen,
+              guten Tag,
+              guten Abend,
+              gute Nacht,
+              guten,
+              gute,
+              Morgen,
+              Tag,
+              Abend,
+              Nacht,
+              tschüss,
+              tschüs,
+              auf Wiedersehen,
+              auf,
+              Wiedersehen,
+              danke,
+              bitte,
+          ]
+      exercises:
+          - id: hello-01
+            type: choose
+            prompt: Hallo!
+            choices: ['¡Hola!', '¡Gracias!', '¡Adiós!']
+            answer: ¡Hola!
+
+          - id: hello-02
+            type: choose
+            prompt: Danke.
+            choices: [Gracias., Por favor., Buenas noches.]
+            answer: Gracias.
+
+          - id: hello-03
+            type: match
+            pairs:
+                - [hallo, hola]
+                - [tschüss, chao]
+                - [danke, gracias]
+                - [gute Nacht, buenas noches]
+
+          - id: hello-04
+            type: listen
+            mode: pick
+            text: Guten Morgen!
+            translation: ¡Buenos días!
+            choices: ['Guten Morgen!', 'Guten Abend!', 'Gute Nacht!']
+
+          - id: hello-05
+            type: translate
+            from: de
+            prompt: Auf Wiedersehen!
+            answers: ['¡[Adiós|Hasta luego|Hasta la vista|Hasta pronto]!']
+
+          - id: hello-06
+            type: choose
+            from: es
+            prompt: ¡Buenas noches! (al llegar a una cena)
+            choices: ['Guten Abend!', 'Guten Morgen!', 'Gute Nacht!']
+            answer: Guten Abend!
+
+          - id: hello-07
+            type: gap
+            text: Guten ___!
+            translation: ¡Buenos días! (durante el día)
+            choices: [Tag, Nacht]
+            answers: [Tag]
+
+          - id: hello-08
+            type: build
+            from: es
+            prompt: Hola, buenos días.
+            answer: Hallo, guten Morgen.
+            distractors: [gute, Abend]
+
+          - id: hello-09
+            type: translate
+            from: es
+            prompt: ¡Gracias, adiós! (a un amigo)
+            answers: ['Danke, [tschüss|tschüs]!']
+
+          - id: hello-10
+            type: gap
+            text: ___ Nacht!
+            translation: ¡Buenas noches! (al irse a dormir)
+            choices: [Gute, Guten]
+            answers: [Gute]
+
+          - id: hello-11
+            type: speak
+            text: Hallo, guten Tag!
+            translation: ¡Hola, buenos días!
+
+    - id: names
+      title: ¿Cómo te llamas?
+      tip: >-
+          Como en español, hay dos tratamientos: du es el tú, para amigos, familia, niños y gente de
+          tu edad, y Sie, siempre con S mayúscula, es el usted. Pero Sie se usa mucho más: con
+          cualquier adulto que no conoces, en el trabajo y en las tiendas. El verbo cambia con la
+          persona: ich heiße, du heißt, Sie heißen. La ß suena como una s fuerte, y puedes escribir
+          ss en su lugar.
+      words: [ich, du, Sie, heißen, heiße, heißt, wie, und, freut mich, freut, mich]
+      exercises:
+          - id: names-01
+            type: choose
+            prompt: Wie heißt du?
+            choices: ['¿Cómo te llamas?', '¿Cómo estás?', '¿De dónde eres?']
+            answer: ¿Cómo te llamas?
+
+          - id: names-02
+            type: translate
+            from: de
+            prompt: Ich heiße Anna.
+            answers: ['[Me llamo|Yo me llamo|Soy|Yo soy] Anna.']
+
+          - id: names-03
+            type: build
+            from: es
+            prompt: Me llamo Lukas.
+            answer: Ich heiße Lukas.
+            distractors: [heißt, du]
+
+          - id: names-04
+            type: gap
+            text: Wie ___ du?
+            translation: ¿Cómo te llamas?
+            choices: [heißt, heiße, heißen]
+            answers: [heißt]
+
+          - id: names-05
+            type: match
+            pairs:
+                - [ich, yo]
+                - [du, tú]
+                - [und, y]
+                - [freut mich, mucho gusto]
+
+          - id: names-06
+            type: listen
+            mode: type
+            text: Wie heißen Sie?
+            translation: ¿Cómo se llama usted?
+
+          - id: names-07
+            type: translate
+            from: es
+            prompt: ¿Y tú cómo te llamas?
+            answers: ['Und wie heißt du?', 'Und du? Wie heißt du?']
+
+          - id: names-08
+            type: choose
+            from: es
+            prompt: ¿Cómo se llama usted?
+            choices: ['Wie heißen Sie?', 'Wie heißt du?', 'Wie heiße ich?']
+            answer: Wie heißen Sie?
+
+          - id: names-09
+            type: gap
+            text: Ich ___ Paul.
+            translation: Me llamo Paul.
+            answers: [heiße]
+
+          - id: names-10
+            type: translate
+            from: es
+            prompt: Mucho gusto.
+            answers: [Freut mich.]
+
+          - id: names-11
+            type: build
+            from: de
+            prompt: Hallo, ich heiße Lena. Und du?
+            answer: Hola, me llamo Lena. ¿Y tú?
+            distractors: [te, eres]
+
+          - id: names-12
+            type: speak
+            text: Hallo, ich heiße Jonas. Freut mich!
+            translation: Hola, me llamo Jonas. ¡Mucho gusto!
+
+    - id: from
+      title: ¿De dónde eres?
+      tip: >-
+          La mayoría de los verbos llevan las mismas terminaciones: ich komme, du kommst, Sie
+          kommen. A diferencia del español, el alemán no omite nunca el sujeto: «vengo de Austria»
+          es Ich komme aus Österreich, nunca solo Komme aus Österreich. Aus dice de dónde vienes.
+          Herr y Frau van delante del apellido, como señor y señora: Woher kommen Sie, Frau Weber?
+      words: [woher, kommen, komme, kommst, aus, ja, nein, Herr, Frau]
+      exercises:
+          - id: from-01
+            type: choose
+            prompt: Woher kommst du?
+            choices: ['¿De dónde eres?', '¿Dónde vives?', '¿Cómo te llamas?']
+            answer: ¿De dónde eres?
+
+          - id: from-02
+            type: match
+            pairs:
+                - [ja, sí]
+                - [nein, 'no']
+                - [woher, de dónde]
+                - [aus, de (un lugar)]
+
+          - id: from-03
+            type: gap
+            text: Ich ___ aus Deutschland.
+            translation: Soy de Alemania.
+            choices: [komme, kommst, kommen]
+            answers: [komme]
+
+          - id: from-04
+            type: translate
+            from: de
+            prompt: Ich komme aus Wien.
+            answers: ['[Soy|Yo soy|Vengo|Yo vengo] de [Viena|Wien].']
+
+          - id: from-05
+            type: build
+            from: es
+            prompt: ¿De dónde es usted, señor Müller?
+            answer: Woher kommen Sie, Herr Müller?
+            distractors: [kommst, Frau]
+
+          - id: from-06
+            type: listen
+            mode: pick
+            text: Ja, ich komme aus Berlin.
+            translation: Sí, soy de Berlín.
+            choices: ['Ja, ich komme aus Berlin.', 'Nein, ich komme aus Berlin.', 'Ja, ich komme aus Hamburg.']
+
+          - id: from-07
+            type: translate
+            from: es
+            prompt: ¿De dónde eres?
+            answers: ['Woher kommst du?']
+
+          - id: from-08
+            type: choose
+            from: es
+            prompt: ¿De dónde es usted, señora Schmidt?
+            choices:
+                ['Woher kommen Sie, Frau Schmidt?', 'Woher kommst du, Frau Schmidt?', 'Woher kommen Sie, Herr Schmidt?']
+            answer: Woher kommen Sie, Frau Schmidt?
+
+          - id: from-09
+            type: gap
+            text: Woher ___ du, Lena?
+            translation: ¿De dónde eres, Lena?
+            answers: [kommst]
+
+          - id: from-10
+            type: translate
+            from: de
+            prompt: Nein, ich komme aus Österreich.
+            answers: ['No, [soy|yo soy|vengo|yo vengo] de Austria.']
+
+          - id: from-11
+            type: speak
+            text: Ich komme aus England.
+            translation: Soy de Inglaterra.
+
+    - id: live
+      title: ¿Dónde vives?
+      tip: >-
+          Wohnen es «vivir» en un lugar, y lleva in: Ich wohne in Köln. Nicht niega la frase, pero
+          no va delante del verbo como nuestro «no», sino detrás: Ich wohne nicht in Köln. Auch,
+          «también», también va detrás del verbo: Ich wohne auch in Köln.
+      words: [wo, wohnen, wohne, wohnst, in, auch, aber, jetzt, nicht]
+      exercises:
+          - id: live-01
+            type: choose
+            prompt: Wo wohnst du?
+            choices: ['¿Dónde vives?', '¿De dónde eres?', '¿Cómo estás?']
+            answer: ¿Dónde vives?
+
+          - id: live-02
+            type: match
+            pairs:
+                - [wo, dónde]
+                - [auch, también]
+                - [aber, pero]
+                - [jetzt, ahora]
+                - [nicht, 'no']
+
+          - id: live-03
+            type: gap
+            text: Ich ___ in Hamburg.
+            translation: Vivo en Hamburgo.
+            choices: [wohne, wohnst]
+            answers: [wohne]
+
+          - id: live-04
+            type: translate
+            from: de
+            prompt: Ich wohne jetzt in München.
+            answers:
+                - '[Ahora vivo|Ahora yo vivo|Yo ahora vivo|Ahora estoy viviendo] en [Múnich|Munich|München].'
+                - '[Vivo|Yo vivo|Estoy viviendo] en [Múnich|Munich|München] ahora.'
+
+          - id: live-05
+            type: build
+            from: es
+            prompt: Soy de Italia, pero vivo en Berlín.
+            answer: Ich komme aus Italien, aber ich wohne in Berlin.
+            distractors: [wohnst, und]
+
+          - id: live-06
+            type: listen
+            mode: type
+            text: Wo wohnen Sie?
+            translation: ¿Dónde vive usted?
+
+          - id: live-07
+            type: translate
+            from: es
+            prompt: No vivo en Leipzig.
+            answers: [Ich wohne nicht in Leipzig.]
+
+          - id: live-08
+            type: choose
+            from: es
+            prompt: Yo también vivo en Zúrich.
+            choices: [Ich wohne auch in Zürich., Ich wohne nicht in Zürich., Ich komme auch aus Zürich.]
+            answer: Ich wohne auch in Zürich.
+
+          - id: live-09
+            type: gap
+            text: Wo ___ du jetzt?
+            translation: ¿Dónde vives ahora?
+            answers: [wohnst]
+
+          - id: live-10
+            type: translate
+            from: es
+            prompt: ¿Dónde vive usted, señora Weber?
+            answers: ['Wo wohnen Sie, Frau Weber?']
+
+          - id: live-11
+            type: speak
+            text: Ich wohne in Köln, aber ich komme aus Leipzig.
+            translation: Vivo en Colonia, pero soy de Leipzig.
+
+    - id: how
+      title: ¿Cómo estás?
+      tip: >-
+          A un amigo se le pregunta Wie geht's? o Wie geht es dir?, y a alguien a quien tratas de
+          Sie, Wie geht es Ihnen? La respuesta empieza por mir, «a mí», como en «me va bien»: Mir
+          geht es gut, o solo Gut, danke. Es geht significa «regular».
+      words: [wie geht's, geht's, wie geht es Ihnen, geht, gehen, es, Ihnen, dir, mir, gut, sehr, schlecht, so, es geht]
+      exercises:
+          - id: how-01
+            type: choose
+            prompt: Wie geht's?
+            choices: ['¿Qué tal?', '¿Cómo te llamas?', '¿Dónde vives?']
+            answer: ¿Qué tal?
+
+          - id: how-02
+            type: gap
+            text: Mir geht es sehr ___, danke.
+            translation: Estoy muy bien, gracias.
+            choices: [gut, schlecht]
+            answers: [gut]
+
+          - id: how-03
+            type: translate
+            from: de
+            prompt: Wie geht es dir?
+            answers: ['¿Cómo estás?', '¿Qué tal?', '¿Qué tal estás?', '¿Cómo te va?', '¿Qué tal te va?']
+
+          - id: how-04
+            type: match
+            pairs:
+                - [gut, bien]
+                - [schlecht, mal]
+                - [sehr, muy]
+                - [es geht, regular]
+
+          - id: how-05
+            type: build
+            from: es
+            prompt: Bien, gracias. ¿Y tú?
+            answer: Gut, danke. Und dir?
+            distractors: [Ihnen, mich]
+
+          - id: how-06
+            type: listen
+            mode: pick
+            text: Wie geht es Ihnen?
+            translation: ¿Cómo está usted?
+            choices: ['Wie geht es Ihnen?', 'Wie geht es dir?', 'Wie heißen Sie?']
+
+          - id: how-07
+            type: translate
+            from: es
+            prompt: ¿Cómo está usted, señor Becker?
+            answers: ['Wie geht es Ihnen, Herr Becker?']
+
+          - id: how-08
+            type: choose
+            from: es
+            prompt: No estoy muy bien.
+            choices: [Mir geht es nicht so gut., Mir geht es sehr gut., Ich heiße nicht so gut.]
+            answer: Mir geht es nicht so gut.
+
+          - id: how-09
+            type: gap
+            text: Gut, danke. Und ___, Frau Müller?
+            translation: Bien, gracias. ¿Y usted, señora Müller?
+            choices: [Ihnen, dir]
+            answers: [Ihnen]
+
+          - id: how-10
+            type: translate
+            from: de
+            prompt: Es geht.
+            answers: [Regular., Así así., Más o menos., Tirando., Ahí vamos.]
+
+          - id: how-11
+            type: translate
+            from: es
+            prompt: Yo también estoy bien.
+            answers: [Mir geht es auch gut., Mir geht's auch gut., Auch gut.]
+
+          - id: how-12
+            type: speak
+            text: Sehr gut, danke. Und Ihnen?
+            translation: Muy bien, gracias. ¿Y usted?
+
+# The unit's graded reading, opened in the reader once the lessons are done.
+# It uses only words the lessons taught, and the course's names.
+reading:
+    title: Guten Morgen, Anna!
+    text: |
+        Lukas: Guten Morgen! Ich heiße Lukas. Und wie heißt du?
+        Anna: Hallo, Lukas! Ich heiße Anna. Freut mich.
+        Lukas: Freut mich auch. Woher kommst du, Anna?
+        Anna: Ich komme aus Österreich, aus Salzburg. Und du?
+        Lukas: Ich komme aus Hamburg, aber ich wohne jetzt in Berlin. Wo wohnst du?
+        Anna: Ich wohne auch in Berlin.
+        Lukas: Wie geht's, Anna?
+        Anna: Gut, danke. Und dir?
+        Lukas: Es geht. Guten Tag, Frau Weber!
+        Frau Weber: Guten Tag! Wie geht es Ihnen?
+        Anna: Danke, sehr gut. Woher kommen Sie, Frau Weber?
+        Frau Weber: Ich komme aus Köln.
+        Anna: Auf Wiedersehen, Frau Weber! Tschüss, Lukas!
+        Lukas: Tschüss, Anna!
+
+test:
+    - id: first-words-test-01
+      type: choose
+      from: es
+      prompt: ¡Buenos días! (a las ocho de la mañana)
+      choices: ['Guten Morgen!', 'Gute Nacht!', 'Guten Abend!']
+      answer: Guten Morgen!
+
+    - id: first-words-test-02
+      type: translate
+      from: de
+      prompt: Wie heißen Sie?
+      answers: ['¿Cómo se llama [usted|]?', '¿Cómo se llaman [ustedes|]?']
+
+    - id: first-words-test-03
+      type: gap
+      text: Woher ___ Sie?
+      translation: ¿De dónde es usted?
+      choices: [kommen, kommst, komme]
+      answers: [kommen]
+
+    - id: first-words-test-04
+      type: build
+      from: es
+      prompt: Ahora vivo en Viena.
+      answer: Ich wohne jetzt in Wien.
+      distractors: [wohnst, aus]
+
+    - id: first-words-test-05
+      type: translate
+      from: es
+      prompt: Me llamo Emma y soy de Canadá.
+      answers: [Ich heiße Emma und ich komme aus Kanada., Ich heiße Emma und komme aus Kanada.]
+
+    - id: first-words-test-06
+      type: choose
+      prompt: Mir geht es nicht so gut.
+      choices: [No estoy muy bien., Estoy muy bien., No vivo aquí.]
+      answer: No estoy muy bien.
+
+    - id: first-words-test-07
+      type: gap
+      text: Wo ___ du?
+      translation: ¿Dónde vives?
+      answers: [wohnst]
+
+    - id: first-words-test-08
+      type: listen
+      mode: type
+      text: Auf Wiedersehen, Herr Schmidt!
+      translation: ¡Adiós, señor Schmidt!
+
+    - id: first-words-test-09
+      type: translate
+      from: de
+      prompt: Ich wohne nicht in Berlin.
+      answers: ['[No vivo|Yo no vivo|No estoy viviendo] en [Berlín|Berlin].']
+
+    - id: first-words-test-10
+      type: choose
+      from: es
+      prompt: ¿Cómo estás?
+      choices: ['Wie geht es dir?', 'Wie geht es Ihnen?', 'Wie heißt du?']
+      answer: Wie geht es dir?
