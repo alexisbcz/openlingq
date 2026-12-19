@@ -1,0 +1,618 @@
+id: food
+title: Manger et boire
+description: Commander au bar et au restaurant, dire ce que l’on mange et ce que l’on boit, et demander « du » pain ou « des » fruits.
+cefr: A1
+
+words:
+    # Lesson bar
+    - { text: caffè, gloss: café (un expresso) ; le café (le lieu) ; invariable au pluriel }
+    - { text: cappuccino, gloss: cappuccino }
+    - { text: cornetto, gloss: croissant }
+    - { text: tè, gloss: thé }
+    - { text: latte, gloss: lait }
+    - { text: zucchero, gloss: sucre }
+    - { text: bicchiere, gloss: verre (pour boire) }
+    - { text: d', gloss: de (di devant une voyelle) }
+    - { text: volere, gloss: vouloir }
+    - { text: vorrei, gloss: je voudrais, lemma: volere }
+    - { text: frizzante, gloss: gazeux ; pétillant }
+    - { text: naturale, gloss: plate (l’eau) ; naturel }
+    - { text: senza, gloss: sans }
+
+    # Lesson eat
+    - { text: pane, gloss: pain }
+    - { text: pasta, gloss: pâtes ; pâtisserie }
+    - { text: pizza, gloss: pizza }
+    - { text: pesce, gloss: poisson }
+    - { text: carne, gloss: viande }
+    - { text: verdura, gloss: légumes (singulier collectif) }
+    - { text: frutta, gloss: fruits (singulier collectif) }
+    - { text: formaggio, gloss: fromage }
+    - { text: insalata, gloss: salade }
+    - { text: mangiare, gloss: manger }
+    - { text: mangio, gloss: je mange, lemma: mangiare }
+    - { text: mangi, gloss: tu manges, lemma: mangiare }
+    - { text: mangia, gloss: il mange ; elle mange ; vous mangez (vouvoiement), lemma: mangiare }
+    - { text: mangiamo, gloss: nous mangeons, lemma: mangiare }
+    - { text: mangiano, gloss: ils mangent ; elles mangent, lemma: mangiare }
+    - { text: buono, gloss: bon }
+    - { text: buona, gloss: bonne, lemma: buono }
+    - { text: molta, gloss: beaucoup de (féminin), lemma: molto }
+
+    # Lesson drink
+    - { text: prendere, gloss: prendre }
+    - { text: prendo, gloss: je prends, lemma: prendere }
+    - { text: prendi, gloss: tu prends, lemma: prendere }
+    - { text: prende, gloss: il prend ; elle prend ; vous prenez (vouvoiement), lemma: prendere }
+    - { text: prendiamo, gloss: nous prenons, lemma: prendere }
+    - { text: prendete, gloss: vous prenez (à plusieurs), lemma: prendere }
+    - { text: prendono, gloss: ils prennent ; elles prennent, lemma: prendere }
+    - { text: bere, gloss: boire }
+    - { text: bevo, gloss: je bois, lemma: bere }
+    - { text: bevi, gloss: tu bois, lemma: bere }
+    - { text: beve, gloss: il boit ; elle boit ; vous buvez (vouvoiement), lemma: bere }
+    - { text: beviamo, gloss: nous buvons, lemma: bere }
+    - { text: vino, gloss: vin }
+    - { text: birra, gloss: bière }
+    - { text: birre, gloss: bières, lemma: birra }
+    - { text: succo, gloss: jus }
+    - { text: rosso, gloss: rouge }
+    - { text: bianco, gloss: blanc }
+    - { text: cosa, gloss: chose ; quoi }
+    - { text: che cosa, gloss: qu’est-ce que ; quoi }
+    - { text: me, gloss: moi (après une préposition) }
+    - { text: per me, gloss: pour moi }
+
+    # Lesson some
+    - { text: del, gloss: du ; de l’ (di + il) }
+    - { text: dello, gloss: du ; de l’ (di + lo) }
+    - { text: della, gloss: de la (di + la) }
+    - { text: dell', gloss: "de l’ (di + l')" }
+    - { text: dei, gloss: des (di + i) }
+    - { text: degli, gloss: des (di + gli) }
+    - { text: delle, gloss: des (di + le) }
+    - { text: comprare, gloss: acheter }
+    - { text: compro, gloss: j’achète, lemma: comprare }
+    - { text: compri, gloss: tu achètes, lemma: comprare }
+    - { text: compra, gloss: il achète ; elle achète ; vous achetez (vouvoiement), lemma: comprare }
+    - { text: compriamo, gloss: nous achetons, lemma: comprare }
+    - { text: uovo, gloss: œuf }
+    - { text: uova, gloss: œufs (pluriel féminin de uovo), lemma: uovo }
+    - { text: pomodoro, gloss: tomate }
+    - { text: pomodori, gloss: tomates, lemma: pomodoro }
+    - { text: mela, gloss: pomme }
+    - { text: mele, gloss: pommes, lemma: mela }
+    - { text: spinaci, gloss: épinards }
+
+    # Lesson restaurant
+    - { text: menù, gloss: carte (du restaurant) ; menu }
+    - { text: conto, gloss: addition ; compte }
+    - { text: cameriere, gloss: serveur }
+    - { text: cameriera, gloss: serveuse }
+    - { text: tavolo, gloss: table }
+    - { text: poi, gloss: puis ; ensuite }
+    - { text: da, gloss: 'de ; à (da bere, à boire) ; chez' }
+    - { text: da bere, gloss: à boire ; quelque chose à boire }
+    - { text: primo, gloss: 'premier ; le primo (pâtes, riz ou soupe)' }
+    - { text: secondo, gloss: deuxième ; le plat (viande ou poisson) }
+    - { text: dolce, gloss: dessert ; doux ; sucré }
+    - { text: buon appetito, gloss: bon appétit }
+    - { text: buon, gloss: bon (devant un nom masculin), lemma: buono }
+    - { text: appetito, gloss: appétit }
+
+lessons:
+    - id: bar
+      title: Au bar
+      tip: >-
+          Vorrei, « je voudrais », sert à demander poliment : Vorrei un caffè, per
+          favore. Un caffè est un expresso : inutile de demander un « espresso ». Les
+          mots terminés par une voyelle accentuée ne changent pas au pluriel : un
+          caffè, due caffè. Di devient d' devant une voyelle : un bicchiere d'acqua,
+          « un verre d’eau ».
+      words:
+          [caffè, cappuccino, cornetto, tè, latte, zucchero, bicchiere, d', volere, vorrei, frizzante, naturale, senza]
+      exercises:
+          - id: bar-01
+            type: choose
+            prompt: 'Vorrei un caffè, per favore.'
+            choices:
+                ['Je voudrais un café, s’il vous plaît.', 'J’ai un café, s’il vous plaît.', 'Un thé, s’il vous plaît.']
+            answer: 'Je voudrais un café, s’il vous plaît.'
+          - { id: bar-02, type: match, pairs: [[latte, lait], [zucchero, sucre], [cornetto, croissant], [tè, thé]] }
+          - id: bar-03
+            type: gap
+            text: 'Un bicchiere ___, per favore.'
+            translation: Un verre d’eau, s’il vous plaît.
+            answers: ["d'acqua"]
+          - {
+                id: bar-04,
+                type: translate,
+                from: it,
+                prompt: Un cappuccino senza zucchero.,
+                answers: [Un cappuccino sans sucre.],
+            }
+          - {
+                id: bar-05,
+                type: build,
+                from: fr,
+                prompt: Je voudrais un croissant.,
+                answer: Vorrei un cornetto.,
+                distractors: [una, ho],
+            }
+          - id: bar-06
+            type: listen
+            mode: pick
+            text: Due caffè, per favore.
+            translation: Deux cafés, s’il vous plaît.
+            choices: ['Due caffè, per favore.', 'Due tè, per favore.', 'Un caffè, per favore.']
+          - id: bar-07
+            type: translate
+            from: fr
+            prompt: Une eau gazeuse, s’il vous plaît.
+            answers:
+                [
+                    'Acqua frizzante, per favore.',
+                    "Un'acqua frizzante, per favore.",
+                    "Vorrei un'acqua frizzante, per favore.",
+                ]
+          - {
+                id: bar-08,
+                type: choose,
+                from: fr,
+                prompt: de l’eau plate,
+                choices: [acqua naturale, acqua frizzante, latte naturale],
+                answer: acqua naturale,
+            }
+          - id: bar-09
+            type: gap
+            text: 'Un tè con il ___, grazie.'
+            translation: Un thé au lait, merci.
+            choices: [latte, zucchero]
+            answers: [latte]
+          - id: bar-10
+            type: translate
+            from: fr
+            prompt: Excusez-moi, je voudrais un cappuccino et un croissant.
+            answers: ['Scusi, vorrei un cappuccino e un cornetto.']
+          - id: bar-11
+            type: speak
+            text: 'Buongiorno! Vorrei un cappuccino, per favore.'
+            translation: Bonjour ! Je voudrais un cappuccino, s’il vous plaît.
+
+    - id: eat
+      title: Qu’est-ce que tu manges ?
+      tip: >-
+          Mangiare est un verbe régulier en -are, mais mangi et mangiamo gardent un
+          seul i. Là où le français met toujours « du », « de la » ou « des »,
+          l’italien s’en passe souvent : Mangi pesce?, « tu manges du poisson ? ».
+          Pasta, « les pâtes », est un singulier, tout comme frutta et verdura, « les
+          fruits » et « les légumes ». Buono s’accorde : la pizza è buona.
+      words:
+          [
+              pane,
+              pasta,
+              pizza,
+              pesce,
+              carne,
+              verdura,
+              frutta,
+              formaggio,
+              insalata,
+              mangiare,
+              mangio,
+              mangi,
+              mangia,
+              mangiamo,
+              mangiano,
+              buono,
+              buona,
+              molta,
+          ]
+      exercises:
+          - id: eat-01
+            type: choose
+            prompt: Non mangio carne.
+            choices: [Je ne mange pas de viande., Je ne mange pas de poisson., Je mange de la viande.]
+            answer: Je ne mange pas de viande.
+          - { id: eat-02, type: match, pairs: [[pane, pain], [pesce, poisson], [formaggio, fromage], [frutta, fruits]] }
+          - id: eat-03
+            type: gap
+            text: La pizza è molto ___.
+            translation: La pizza est très bonne.
+            choices: [buona, buono]
+            answers: [buona]
+          - id: eat-04
+            type: translate
+            from: it
+            prompt: Mangiamo pasta e insalata.
+            answers: ['[Nous mangeons|On mange] des pâtes et [de la|une] salade.']
+          - {
+                id: eat-05,
+                type: build,
+                from: fr,
+                prompt: 'Tu manges du poisson ?',
+                answer: 'Mangi pesce?',
+                distractors: [mangia, carne],
+            }
+          - { id: eat-06, type: listen, mode: type, text: Il formaggio è buono., translation: Le fromage est bon. }
+          - id: eat-07
+            type: translate
+            from: fr
+            prompt: Mes enfants ne mangent pas de légumes.
+            answers: ['I miei figli non mangiano [la |]verdura.']
+          - id: eat-08
+            type: choose
+            from: fr
+            prompt: Le pain est bon.
+            choices: [Il pane è buono., Il pane è buona., La pane è buono.]
+            answer: Il pane è buono.
+          - {
+                id: eat-09,
+                type: gap,
+                text: Mia sorella non ___ carne.,
+                translation: Ma sœur ne mange pas de viande.,
+                answers: [mangia],
+            }
+          - id: eat-10
+            type: translate
+            from: it
+            prompt: 'Il pesce è buono, ma la carne no.'
+            answers: ['Le poisson est bon, mais [pas la viande|la viande, non|la viande n’est pas bonne].']
+          - { id: eat-11, type: speak, text: Mangio molta frutta., translation: Je mange beaucoup de fruits. }
+
+    - id: drink
+      title: Je prends un verre de vin
+      tip: >-
+          Les verbes en -ere se conjuguent en -o, -i, -e, -iamo, -ete, -ono : prendo,
+          prendi, prende, prendiamo, prendete, prendono. Comme en français, on
+          « prend » ce que l’on commande : prendo un caffè, « je prends un café ».
+          Bere, « boire », se construit sur bev- : bevo, bevi, beve, beviamo. Che cosa
+          prendi? demande à un ami ce qu’il prend.
+      words:
+          [
+              prendere,
+              prendo,
+              prendi,
+              prende,
+              prendiamo,
+              prendete,
+              prendono,
+              bere,
+              bevo,
+              bevi,
+              beve,
+              beviamo,
+              vino,
+              birra,
+              birre,
+              succo,
+              rosso,
+              bianco,
+              cosa,
+              che cosa,
+              me,
+              per me,
+          ]
+      exercises:
+          - id: drink-01
+            type: choose
+            prompt: 'Che cosa prendi?'
+            choices: ['Qu’est-ce que tu prends ?', 'Où vas-tu ?', 'Qu’est-ce que tu achètes ?']
+            answer: 'Qu’est-ce que tu prends ?'
+          - { id: drink-02, type: match, pairs: [[vino, vin], [birra, bière], [succo, jus], [rosso, rouge]] }
+          - id: drink-03
+            type: gap
+            text: 'Io ___ un tè. E tu?'
+            translation: Moi, je prends un thé. Et toi ?
+            choices: [prendo, prendi, prende]
+            answers: [prendo]
+          - { id: drink-04, type: translate, from: it, prompt: Non bevo vino., answers: [Je ne bois pas de vin.] }
+          - {
+                id: drink-05,
+                type: build,
+                from: fr,
+                prompt: Nous prenons deux bières.,
+                answer: Prendiamo due birre.,
+                distractors: [prendete, birra],
+            }
+          - id: drink-06
+            type: listen
+            mode: pick
+            text: Un bicchiere di vino bianco.
+            translation: Un verre de vin blanc.
+            choices: [Un bicchiere di vino bianco., Un bicchiere di vino rosso., Un bicchiere d'acqua.]
+          - id: drink-07
+            type: translate
+            from: fr
+            prompt: Qu’est-ce que vous prenez ? (à plusieurs)
+            answers: ['[Che cosa|Cosa|Che] prendete?', 'Voi [che cosa|cosa|che] prendete?']
+          - {
+                id: drink-08,
+                type: gap,
+                text: Luca ___ molto caffè.,
+                translation: Luca boit beaucoup de café.,
+                answers: [beve],
+            }
+          - id: drink-09
+            type: choose
+            from: fr
+            prompt: Tu bois du lait ?
+            choices: ['Bevi latte?', 'Beve latte?', 'Bevo latte?']
+            answer: 'Bevi latte?'
+          - {
+                id: drink-10,
+                type: translate,
+                from: fr,
+                prompt: Je voudrais un verre de vin rouge.,
+                answers: [Vorrei un bicchiere di vino rosso.],
+            }
+          - { id: drink-11, type: speak, text: 'Per me un succo, grazie.', translation: 'Pour moi, un jus, merci.' }
+
+    - id: some
+      title: Du pain, des pommes
+      tip: >-
+          Enfin une règle familière : di et l’article se contractent pour faire le
+          partitif, comme « du », « de la », « des » : del pane, della frutta,
+          dell'acqua, dei pomodori, delle mele, et dello, degli devant s + consonne
+          ou z : dello zucchero, degli spinaci. La forme suit l’article : il pane, del
+          pane ; le mele, delle mele. Uovo est masculin, mais son pluriel est
+          féminin : le uova.
+      words:
+          [
+              del,
+              dello,
+              della,
+              dell',
+              dei,
+              degli,
+              delle,
+              comprare,
+              compro,
+              compri,
+              compra,
+              compriamo,
+              uovo,
+              uova,
+              pomodoro,
+              pomodori,
+              mela,
+              mele,
+              spinaci,
+          ]
+      exercises:
+          - id: some-01
+            type: choose
+            prompt: Compro del pane.
+            choices: [J’achète du pain., Je mange du pain., J’achète du fromage.]
+            answer: J’achète du pain.
+          - id: some-02
+            type: match
+            pairs: [[uova, œufs], [pomodori, tomates], [mele, pommes], [spinaci, épinards]]
+          - id: some-03
+            type: gap
+            text: Vorrei ___ mele.
+            translation: Je voudrais des pommes.
+            choices: [delle, dei, della]
+            answers: [delle]
+          - id: some-04
+            type: gap
+            text: Compriamo ___ pomodori.
+            translation: Nous achetons des tomates.
+            choices: [dei, degli, delle]
+            answers: [dei]
+          - id: some-05
+            type: translate
+            from: it
+            prompt: Mia madre compra della frutta e delle uova.
+            answers: [Ma mère achète des fruits et des œufs.]
+          - {
+                id: some-06,
+                type: build,
+                from: fr,
+                prompt: Nous achetons des épinards.,
+                answer: Compriamo degli spinaci.,
+                distractors: [dei, compri],
+            }
+          - id: some-07
+            type: listen
+            mode: type
+            text: "Vorrei dell'acqua, per favore."
+            translation: Je voudrais de l’eau, s’il vous plaît.
+          - id: some-08
+            type: translate
+            from: fr
+            prompt: Tu achètes du fromage ?
+            answers: ['[Tu |]compri [del |]formaggio?']
+          - {
+                id: some-09,
+                type: choose,
+                from: fr,
+                prompt: du sucre,
+                choices: [dello zucchero, del zucchero, della zucchero],
+                answer: dello zucchero,
+            }
+          - {
+                id: some-10,
+                type: gap,
+                text: Marco ___ un uovo e una mela.,
+                translation: Marco achète un œuf et une pomme.,
+                answers: [compra],
+            }
+          - {
+                id: some-11,
+                type: speak,
+                text: Compro del pane e del formaggio.,
+                translation: J’achète du pain et du fromage.,
+            }
+
+    - id: restaurant
+      title: Au restaurant
+      tip: >-
+          Au restaurant, le serveur vous vouvoie : Che cosa prende? et Da bere?, « et
+          comme boisson ? ». On commande avec per me… ou vorrei…, et on demande
+          l’addition avec Il conto, per favore. Attention : il menù, c’est la carte
+          tout entière. Le primo est le plat de pâtes, de riz ou la soupe, le
+          secondo la viande ou le poisson.
+      words:
+          [
+              menù,
+              conto,
+              cameriere,
+              cameriera,
+              tavolo,
+              poi,
+              da,
+              da bere,
+              primo,
+              secondo,
+              dolce,
+              buon appetito,
+              buon,
+              appetito,
+          ]
+      exercises:
+          - id: restaurant-01
+            type: choose
+            prompt: 'Il conto, per favore.'
+            choices: ['L’addition, s’il vous plaît.', 'La carte, s’il vous plaît.', 'Une table, s’il vous plaît.']
+            answer: 'L’addition, s’il vous plaît.'
+          - {
+                id: restaurant-02,
+                type: match,
+                pairs: [[menù, carte], [conto, addition], [tavolo, table], [dolce, dessert]],
+            }
+          - id: restaurant-03
+            type: gap
+            text: 'Buonasera, signora. Che cosa ___?'
+            translation: Bonsoir, madame. Qu’est-ce que vous prenez ?
+            choices: [prende, prendi, prendo]
+            answers: [prende]
+          - id: restaurant-04
+            type: translate
+            from: it
+            prompt: 'Per me la pasta, e poi il pesce.'
+            answers:
+                [
+                    '[Pour moi|Je prends|Je voudrais|Moi, je prends] [les|des] pâtes, [et ensuite|et puis|puis|ensuite] [le|du] poisson.',
+                ]
+          - id: restaurant-05
+            type: build
+            from: fr
+            prompt: Une table pour deux, s’il vous plaît.
+            answer: 'Un tavolo per due, per favore.'
+            distractors: [tre, conto]
+          - id: restaurant-06
+            type: listen
+            mode: pick
+            text: E da bere?
+            translation: Et comme boisson ?
+            choices: ['E da bere?', 'E per me?', 'E poi?']
+          - id: restaurant-07
+            type: translate
+            from: fr
+            prompt: Excusez-moi, la carte, s’il vous plaît.
+            answers: ['Scusi, il menù, per favore.']
+          - {
+                id: restaurant-08,
+                type: choose,
+                from: fr,
+                prompt: 'Bon appétit !',
+                choices: [Buon appetito!, Buonanotte!, Buongiorno!],
+                answer: 'Buon appetito!',
+            }
+          - id: restaurant-09
+            type: gap
+            text: Per ___ prendo la carne.
+            translation: Comme plat, je prends la viande.
+            choices: [secondo, primo, dolce]
+            answers: [secondo]
+          - id: restaurant-10
+            type: translate
+            from: it
+            prompt: 'Il cameriere è molto simpatico.'
+            answers: ['Le serveur est très [sympathique|sympa|aimable|gentil].']
+          - {
+                id: restaurant-11,
+                type: speak,
+                text: 'Per me un dolce e un caffè.',
+                translation: 'Pour moi, un dessert et un café.',
+            }
+
+reading:
+    title: Un tavolo per due
+    text: |
+        Cameriere: Buonasera! Un tavolo per due?
+        Marco: Sì, grazie.
+        Cameriere: Ecco il menù. E da bere?
+        Giulia: Per me acqua naturale, per favore.
+        Marco: Io vorrei un bicchiere di vino rosso.
+        Cameriere: Certo. E che cosa prendete?
+        Giulia: Non mangio carne. Per primo prendo la pasta con gli spinaci.
+        Marco: Io prendo il pesce, e poi un'insalata.
+        Cameriere: Certo. Buon appetito!
+        Giulia: La pasta è molto buona! E il pesce?
+        Marco: Anche il pesce è molto buono.
+        Cameriere: Un dolce? Un caffè?
+        Giulia: Un caffè, per favore. Senza zucchero.
+        Marco: Per me un tè. E poi il conto, per favore.
+        Cameriere: Ecco il conto. Grazie, e arrivederci!
+
+test:
+    - id: food-test-01
+      type: choose
+      prompt: 'Che cosa bevi?'
+      choices: ['Qu’est-ce que tu bois ?', 'Qu’est-ce que tu manges ?', 'Qu’est-ce que tu achètes ?']
+      answer: 'Qu’est-ce que tu bois ?'
+    - id: food-test-02
+      type: gap
+      text: Vorrei ___ formaggio.
+      translation: Je voudrais du fromage.
+      choices: [del, della, dei]
+      answers: [del]
+    - id: food-test-03
+      type: translate
+      from: fr
+      prompt: Je prends une pizza, s’il vous plaît.
+      answers: ['[Prendo|Vorrei] una pizza, per favore.', 'Per me una pizza, per favore.']
+    - id: food-test-04
+      type: build
+      from: fr
+      prompt: Mon père boit beaucoup de café.
+      answer: Mio padre beve molto caffè.
+      distractors: [bevo, mia]
+    - id: food-test-05
+      type: listen
+      mode: pick
+      text: 'Il conto, per favore.'
+      translation: L’addition, s’il vous plaît.
+      choices: ['Il conto, per favore.', 'Il menù, per favore.', 'Il tavolo, per favore.']
+    - id: food-test-06
+      type: translate
+      from: it
+      prompt: Non mangiamo pesce.
+      answers: ['[Nous ne mangeons|On ne mange] pas de poisson.']
+    - {
+          id: food-test-07,
+          type: gap,
+          text: Loro ___ un cappuccino.,
+          translation: Ils prennent un cappuccino.,
+          answers: [prendono],
+      }
+    - id: food-test-08
+      type: choose
+      from: fr
+      prompt: un verre d’eau
+      choices: ["un bicchiere d'acqua", un bicchiere della acqua, un bicchiere di l'acqua]
+      answer: "un bicchiere d'acqua"
+    - {
+          id: food-test-09,
+          type: translate,
+          from: fr,
+          prompt: La salade est très bonne.,
+          answers: ["L'insalata è molto buona."],
+      }
+    - id: food-test-10
+      type: listen
+      mode: type
+      text: Compriamo delle mele e dei pomodori.
+      translation: Nous achetons des pommes et des tomates.
