@@ -1,0 +1,777 @@
+id: stories
+title: Telling a story
+description: Tell stories and read them, with the simple past of modal verbs, regular verbs and the common irregular ones.
+cefr: B1
+
+words:
+    # Lesson could
+    - { text: konnte, gloss: '(ich, er, sie, es) could; was able to', lemma: können }
+    - { text: konntest, gloss: (du) could, lemma: können }
+    - { text: konnten, gloss: '(wir, sie, Sie) could', lemma: können }
+    - { text: musste, gloss: '(ich, er, sie, es) had to', lemma: müssen }
+    - { text: musstest, gloss: (du) had to, lemma: müssen }
+    - { text: mussten, gloss: '(wir, sie, Sie) had to', lemma: müssen }
+    - { text: wollte, gloss: '(ich, er, sie, es) wanted (to)', lemma: wollen }
+    - { text: wolltest, gloss: (du) wanted (to), lemma: wollen }
+    - { text: wollten, gloss: '(wir, sie, Sie) wanted (to)', lemma: wollen }
+    - { text: durfte, gloss: '(ich, er, sie, es) was allowed to', lemma: dürfen }
+    - { text: durften, gloss: '(wir, sie, Sie) were allowed to', lemma: dürfen }
+    - { text: sollte, gloss: '(ich, er, sie, es) was supposed to; should', lemma: sollen }
+    - { text: solltest, gloss: (du) were supposed to; should, lemma: sollen }
+    - { text: doch, gloss: 'but; after all; yes (to a negative question); (adds force to a remark)' }
+
+    # Lesson told
+    - { text: machte, gloss: '(ich, er, sie, es) made; did', lemma: machen }
+    - { text: machten, gloss: '(wir, sie, Sie) made; did', lemma: machen }
+    - { text: sagte, gloss: '(ich, er, sie, es) said', lemma: sagen }
+    - { text: fragte, gloss: '(ich, er, sie, es) asked', lemma: fragen }
+    - { text: wohnte, gloss: '(ich, er, sie, es) lived', lemma: wohnen }
+    - { text: wohnten, gloss: '(wir, sie, Sie) lived', lemma: wohnen }
+    - { text: arbeitete, gloss: '(ich, er, sie, es) worked', lemma: arbeiten }
+    - { text: spielte, gloss: '(ich, er, sie, es) played', lemma: spielen }
+    - { text: spielten, gloss: '(wir, sie, Sie) played', lemma: spielen }
+    - { text: kaufte, gloss: '(ich, er, sie, es) bought', lemma: kaufen }
+    - { text: warten, gloss: 'to wait (warten auf: to wait for)' }
+    - { text: wartete, gloss: '(ich, er, sie, es) waited', lemma: warten }
+    - { text: warteten, gloss: '(wir, sie, Sie) waited', lemma: warten }
+    - { text: erzählte, gloss: '(ich, er, sie, es) told', lemma: erzählen }
+    - { text: lachen, gloss: to laugh }
+    - { text: lachte, gloss: '(ich, er, sie, es) laughed', lemma: lachen }
+
+    # Lesson came
+    - { text: ging, gloss: '(ich, er, sie, es) went', lemma: gehen }
+    - { text: gingen, gloss: '(wir, sie, Sie) went', lemma: gehen }
+    - { text: kam, gloss: '(ich, er, sie, es) came', lemma: kommen }
+    - { text: kamen, gloss: '(wir, sie, Sie) came', lemma: kommen }
+    - { text: sah, gloss: '(ich, er, sie, es) saw', lemma: sehen }
+    - { text: fuhr, gloss: '(ich, er, sie, es) went; drove', lemma: fahren }
+    - { text: fuhren, gloss: '(wir, sie, Sie) went; drove', lemma: fahren }
+    - { text: lief, gloss: '(ich, er, sie, es) ran; walked', lemma: laufen }
+    - { text: fand, gloss: '(ich, er, sie, es) found', lemma: finden }
+    - { text: nahm, gloss: '(ich, er, sie, es) took', lemma: nehmen }
+    - { text: gab, gloss: '(ich, er, sie, es) gave', lemma: geben }
+    - { text: es gab, gloss: there was; there were }
+    - { text: aß, gloss: '(ich, er, sie, es) ate', lemma: essen }
+    - { text: aßen, gloss: '(wir, sie, Sie) ate', lemma: essen }
+    - { text: tranken, gloss: '(wir, sie, Sie) drank', lemma: trinken }
+    - { text: las, gloss: '(ich, er, sie, es) read', lemma: lesen }
+    - { text: blieb, gloss: '(ich, er, sie, es) stayed', lemma: bleiben }
+
+    # Lesson knew
+    - { text: wissen, gloss: to know (a fact) }
+    - { text: weißt, gloss: (du) know, lemma: wissen }
+    - { text: wusste, gloss: '(ich, er, sie, es) knew', lemma: wissen }
+    - { text: denken, gloss: 'to think (denken an: to think of)' }
+    - { text: denke, gloss: (ich) think, lemma: denken }
+    - { text: dachte, gloss: '(ich, er, sie, es) thought', lemma: denken }
+    - { text: kennen, gloss: to know (a person or a place) }
+    - { text: kennst, gloss: (du) know, lemma: kennen }
+    - { text: kannte, gloss: '(ich, er, sie, es) knew', lemma: kennen }
+    - { text: bringen, gloss: to bring; to take (somewhere) }
+    - { text: brachte, gloss: '(ich, er, sie, es) brought; took', lemma: bringen }
+    - { text: schreiben, gloss: to write }
+    - { text: schrieb, gloss: '(ich, er, sie, es) wrote', lemma: schreiben }
+    - { text: Brief, gloss: 'der Brief: letter' }
+    - { text: schlief, gloss: '(ich, er, sie, es) slept', lemma: schlafen }
+    - { text: rief, gloss: '(ich, er, sie, es) called', lemma: rufen }
+    - { text: sitzen, gloss: to sit; to be sitting }
+    - { text: saß, gloss: '(ich, er, sie, es) sat; was sitting', lemma: sitzen }
+
+    # Lesson story
+    - { text: plötzlich, gloss: suddenly }
+    - { text: endlich, gloss: at last; finally }
+    - { text: schließlich, gloss: in the end; finally; after all }
+    - { text: eines Tages, gloss: one day }
+    - { text: Glück, gloss: 'das Glück: luck; happiness' }
+    - { text: zum Glück, gloss: luckily; fortunately }
+    - { text: Pech, gloss: 'das Pech: bad luck' }
+    - { text: denn, gloss: because; for (the verb stays second) }
+    - { text: voll, gloss: full }
+    - { text: schnell, gloss: fast; quick; quickly }
+    - { text: gerade, gloss: just (now); straight }
+    - { text: schlimm, gloss: bad; serious }
+    - { text: Geschenk, gloss: 'das Geschenk: present; gift' }
+    - { text: Tasche, gloss: 'die Tasche: bag; pocket' }
+    - { text: Polizei, gloss: 'die Polizei: police' }
+    - { text: Bahn, gloss: 'die Bahn: railway; train; tram' }
+    - { text: Anruf, gloss: 'der Anruf: (phone) call' }
+    - { text: Information, gloss: 'die Information: information; information desk' }
+    - { text: nervös, gloss: nervous }
+    - { text: da, gloss: there; here }
+    - { text: vom, gloss: from the; of the (von dem) }
+    - { text: abholen, gloss: to pick up; to collect }
+    - { text: holten, gloss: '(wir, sie, Sie) fetched; picked (up)', lemma: holen }
+    - { text: holte, gloss: '(ich, er, sie, es) fetched; picked (up)', lemma: holen }
+    - { text: holen, gloss: to fetch; to get }
+    - { text: abgeholt, gloss: picked up; collected (abholen), lemma: abholen }
+    - { text: steigen, gloss: to climb; to get (in or out) }
+    - { text: stieg, gloss: '(ich, er, sie, es) got (in or out); climbed', lemma: steigen }
+    - { text: aufwachen, gloss: to wake up }
+    - { text: wachte, gloss: '(ich, er, sie, es) woke (in wachte … auf)', lemma: aufwachen }
+    - { text: aufgewacht, gloss: woken up (aufwachen), lemma: aufwachen }
+    - { text: einschlafen, gloss: to fall asleep }
+    - { text: ankam, gloss: '(ich, er, sie, es) arrived', lemma: ankommen }
+    - { text: seine, gloss: his; its (with die words and plurals), lemma: sein }
+    - { text: ganze, gloss: whole (with die words), lemma: ganz }
+
+lessons:
+    - id: could
+      title: Could, had to, wanted to
+      tip: >-
+          In the past, modal verbs are almost always used in the simple past (the Präteritum),
+          not the Perfekt. They lose their umlaut and add -te: können, konnte; müssen, musste;
+          dürfen, durfte; wollen, wollte; sollen, sollte. Ich and er have the same form: ich
+          konnte, er konnte, du konntest, wir konnten.
+      words:
+          [
+              konnte,
+              konntest,
+              konnten,
+              musste,
+              musstest,
+              mussten,
+              wollte,
+              wolltest,
+              wollten,
+              durfte,
+              durften,
+              sollte,
+              solltest,
+              doch,
+          ]
+      exercises:
+          - id: could-01
+            type: choose
+            prompt: Ich konnte gestern nicht kommen.
+            choices: ["I couldn't come yesterday.", "I can't come tomorrow.", "I didn't want to come yesterday."]
+            answer: I couldn't come yesterday.
+
+          - id: could-02
+            type: match
+            pairs:
+                - [konnte, could]
+                - [musste, had to]
+                - [wollte, wanted to]
+                - [durfte, was allowed to]
+                - [sollte, was supposed to]
+
+          - id: could-03
+            type: gap
+            text: Als Kind ___ ich nicht fernsehen.
+            translation: As a child I wasn't allowed to watch TV.
+            choices: [durfte, darf, dürfen]
+            answers: [durfte]
+
+          - id: could-04
+            type: translate
+            from: en
+            prompt: We had to work a lot.
+            answers: [Wir mussten viel arbeiten.]
+
+          - id: could-05
+            type: translate
+            from: de
+            prompt: Warum konntest du nicht schlafen?
+            answers:
+                [
+                    "Why couldn't you sleep?",
+                    'Why could you not sleep?',
+                    "Why weren't you able to sleep?",
+                    'Why were you not able to sleep?',
+                ]
+
+          - id: could-06
+            type: build
+            from: en
+            prompt: She wanted to visit her grandma.
+            answer: Sie wollte ihre Oma besuchen.
+            distractors: [will, wolltest]
+
+          - id: could-07
+            type: listen
+            mode: type
+            text: Wir mussten den ganzen Tag arbeiten.
+            translation: We had to work all day.
+
+          - id: could-08
+            type: gap
+            text: Du ___ mich doch anrufen!
+            translation: You were supposed to call me!
+            answers: [solltest]
+
+          - id: could-09
+            type: choose
+            from: en
+            prompt: I wanted to go home.
+            choices: [Ich wollte nach Hause gehen., Ich will nach Hause gehen., Ich wollte zu Hause gehen.]
+            answer: Ich wollte nach Hause gehen.
+
+          - id: could-10
+            type: translate
+            from: en
+            prompt: I couldn't find my key.
+            answers: [Ich konnte meinen Schlüssel nicht finden.]
+
+          - id: could-11
+            type: gap
+            text: Die Kinder ___ im Garten spielen.
+            translation: The children were allowed to play in the garden.
+            choices: [durften, durfte, dürfen]
+            answers: [durften]
+
+          - id: could-12
+            type: speak
+            text: Leider konnte ich nicht mitkommen.
+            translation: Unfortunately I couldn't come along.
+
+    - id: told
+      title: Said, asked, waited
+      tip: >-
+          Stories and newspapers use the simple past, the Präteritum. Regular verbs add -te to
+          the stem, and -ten for wir and sie: machen, ich machte, wir machten. A stem ending in
+          -t or -d adds -ete: arbeiten, er arbeitete; warten, sie wartete. In conversation,
+          most verbs stay in the Perfekt.
+      words:
+          [
+              machte,
+              machten,
+              sagte,
+              fragte,
+              wohnte,
+              wohnten,
+              arbeitete,
+              spielte,
+              spielten,
+              kaufte,
+              warten,
+              wartete,
+              warteten,
+              erzählte,
+              lachen,
+              lachte,
+          ]
+      exercises:
+          - id: told-01
+            type: choose
+            prompt: Er sagte nichts.
+            choices: [He said nothing., He says nothing., He did nothing.]
+            answer: He said nothing.
+
+          - id: told-02
+            type: gap
+            text: Früher ___ wir in einem Dorf.
+            translation: We used to live in a village.
+            choices: [wohnten, wohnte, wohnen]
+            answers: [wohnten]
+
+          - id: told-03
+            type: match
+            pairs:
+                - [sagte, said]
+                - [fragte, asked]
+                - [kaufte, bought]
+                - [wartete, waited]
+                - [lachte, laughed]
+
+          - id: told-04
+            type: translate
+            from: de
+            prompt: Das Kind lachte und spielte im Garten.
+            answers: ['The child [laughed and played|was laughing and playing] in the garden.']
+
+          - id: told-05
+            type: build
+            from: en
+            prompt: We waited for the bus.
+            answer: Wir warteten auf den Bus.
+            distractors: [wartete, für]
+
+          - id: told-06
+            type: listen
+            mode: pick
+            text: Meine Mutter erzählte mir eine Geschichte.
+            translation: My mother told me a story.
+            choices:
+                [
+                    Meine Mutter erzählte mir eine Geschichte.,
+                    Meine Mutter erzählt mir eine Geschichte.,
+                    Mein Vater erzählte mir eine Geschichte.,
+                ]
+
+          - id: told-07
+            type: translate
+            from: en
+            prompt: He worked in a bank.
+            answers: ['Er arbeitete [in|bei] einer Bank.', 'Er hat [in|bei] einer Bank gearbeitet.']
+
+          - id: told-08
+            type: gap
+            text: Was ___ die Kinder am Wochenende?
+            translation: What did the children do at the weekend?
+            answers: [machten]
+
+          - id: told-09
+            type: choose
+            from: en
+            prompt: I asked my teacher.
+            choices: [Ich fragte meine Lehrerin., Ich fragte meiner Lehrerin., Ich sagte meine Lehrerin.]
+            answer: Ich fragte meine Lehrerin.
+
+          - id: told-10
+            type: translate
+            from: de
+            prompt: Wir spielten den ganzen Abend Karten.
+            answers:
+                - 'We played cards [all evening|the whole evening].'
+                - 'We were playing cards [all evening|the whole evening].'
+
+          - id: told-11
+            type: translate
+            from: en
+            prompt: She bought a jacket and a dress.
+            answers: [Sie kaufte eine Jacke und ein Kleid., Sie hat eine Jacke und ein Kleid gekauft.]
+
+          - id: told-12
+            type: speak
+            text: Wir warteten lange auf den Zug.
+            translation: We waited a long time for the train.
+
+    - id: came
+      title: Went, came, saw
+      tip: >-
+          Irregular verbs change their vowel in the simple past and take no ending for ich and
+          er: gehen, ich ging; kommen, er kam; sehen, sie sah; fahren, ich fuhr; finden, ich
+          fand. For wir and sie add -en: wir gingen, sie kamen. Es gab means there was or there
+          were.
+      words: [ging, gingen, kam, kamen, sah, fuhr, fuhren, lief, fand, nahm, gab, es gab, aß, aßen, tranken, las, blieb]
+      exercises:
+          - id: came-01
+            type: choose
+            prompt: Gestern ging ich ins Kino.
+            choices:
+                [Yesterday I went to the cinema., Tomorrow I'm going to the cinema., Yesterday I went to the museum.]
+            answer: Yesterday I went to the cinema.
+
+          - id: came-02
+            type: match
+            pairs:
+                - [ging, went]
+                - [kam, came]
+                - [sah, saw]
+                - [fand, found]
+                - [nahm, took]
+
+          - id: came-03
+            type: gap
+            text: Der Zug ___ um neun Uhr in Wien an.
+            translation: The train arrived in Vienna at nine.
+            choices: [kam, kamen, kommt]
+            answers: [kam]
+
+          - id: came-04
+            type: translate
+            from: de
+            prompt: Im Dorf gab es nur eine Schule.
+            answers:
+                [
+                    'There was only one school in the village.',
+                    'In the village there was only one school.',
+                    'The village only had one school.',
+                    'The village had only one school.',
+                ]
+
+          - id: came-05
+            type: build
+            from: en
+            prompt: We drove to the mountains.
+            answer: Wir fuhren in die Berge.
+            distractors: [fuhr, nach]
+
+          - id: came-06
+            type: listen
+            mode: type
+            text: Er nahm den Bus und fuhr nach Hause.
+            translation: He took the bus and went home.
+
+          - id: came-07
+            type: translate
+            from: en
+            prompt: She saw a film.
+            answers: [Sie sah einen Film., Sie hat einen Film gesehen.]
+
+          - id: came-08
+            type: gap
+            text: Ich ___ meinen Schlüssel unter dem Bett.
+            translation: I found my key under the bed.
+            answers: [fand]
+
+          - id: came-09
+            type: choose
+            from: en
+            prompt: They came late.
+            choices: [Sie kamen spät., Sie kam spät., Sie kommen spät.]
+            answer: Sie kamen spät.
+
+          - id: came-10
+            type: translate
+            from: de
+            prompt: Wir aßen Fisch und tranken Wein.
+            answers: ['We [ate|had] fish and drank wine.']
+
+          - id: came-11
+            type: gap
+            text: Am Abend ___ er ein Buch.
+            translation: In the evening he read a book.
+            choices: [las, liest, lesen]
+            answers: [las]
+
+          - id: came-12
+            type: translate
+            from: en
+            prompt: She stayed at home because she was ill.
+            answers:
+                - 'Sie blieb zu Hause, weil sie krank war.'
+                - 'Sie ist zu Hause geblieben, weil sie krank war.'
+
+          - id: came-13
+            type: speak
+            text: Wir gingen zusammen in den Park.
+            translation: We went to the park together.
+
+    - id: knew
+      title: Knew, thought, wrote
+      tip: >-
+          German has two verbs for to know: wissen for facts (Ich weiß, wo er wohnt) and kennen
+          for people and places (Ich kenne Tom). A few verbs mix both kinds of past: they change
+          their vowel and add -te: wissen, wusste; denken, dachte; kennen, kannte; bringen,
+          brachte.
+      words:
+          [
+              wissen,
+              weißt,
+              wusste,
+              denken,
+              denke,
+              dachte,
+              kennen,
+              kennst,
+              kannte,
+              bringen,
+              brachte,
+              schreiben,
+              schrieb,
+              Brief,
+              schlief,
+              rief,
+              sitzen,
+              saß,
+          ]
+      exercises:
+          - id: knew-01
+            type: choose
+            prompt: Ich wusste das nicht.
+            choices: ["I didn't know that.", "I don't know that.", "I didn't say that."]
+            answer: I didn't know that.
+
+          - id: knew-02
+            type: gap
+            text: ___ du, wo Tom wohnt?
+            translation: Do you know where Tom lives?
+            choices: [Weißt, Kennst]
+            answers: [Weißt]
+
+          - id: knew-03
+            type: gap
+            text: ___ du meine Schwester?
+            translation: Do you know my sister?
+            choices: [Kennst, Weißt]
+            answers: [Kennst]
+
+          - id: knew-04
+            type: match
+            pairs:
+                - [wusste, knew (a fact)]
+                - [kannte, knew (a person)]
+                - [dachte, thought]
+                - [brachte, brought]
+                - [schrieb, wrote]
+
+          - id: knew-05
+            type: translate
+            from: en
+            prompt: I didn't know him.
+            answers: [Ich kannte ihn nicht.]
+
+          - id: knew-06
+            type: translate
+            from: de
+            prompt: Sie schrieb ihrer Oma einen Brief.
+            answers:
+                [
+                    'She wrote her [grandma|granny|grandmother] a letter.',
+                    'She wrote a letter to her [grandma|granny|grandmother].',
+                ]
+
+          - id: knew-07
+            type: build
+            from: en
+            prompt: He brought me a coffee.
+            answer: Er brachte mir einen Kaffee.
+            distractors: [bringen, mich]
+
+          - id: knew-08
+            type: listen
+            mode: pick
+            text: Er saß lange im Café.
+            translation: He sat in the café for a long time.
+            choices: [Er saß lange im Café., Er war lange im Café., Er saß lange im Zug.]
+
+          - id: knew-09
+            type: gap
+            text: Das Kind ___ schon um acht Uhr.
+            translation: The child was already asleep at eight.
+            answers: [schlief]
+
+          - id: knew-10
+            type: choose
+            from: en
+            prompt: She called her mother.
+            choices: [Sie rief ihre Mutter an., Sie rief ihre Mutter., Sie ruft ihre Mutter an.]
+            answer: Sie rief ihre Mutter an.
+
+          - id: knew-11
+            type: translate
+            from: en
+            prompt: Do you know where the station is? (to a friend)
+            answers: ['Weißt du, wo der Bahnhof ist?']
+
+          - id: knew-12
+            type: translate
+            from: de
+            prompt: Ich denke oft an meine Kindheit.
+            answers: ['I often think [of|about] my childhood.']
+
+          - id: knew-13
+            type: speak
+            text: Ich kannte dort nur meine Kollegen.
+            translation: I only knew my colleagues there.
+
+    - id: story
+      title: And then…
+      tip: >-
+          A story moves on with words like plötzlich, suddenly, endlich, at last, eines Tages,
+          one day, and zum Glück, luckily. When one of them starts the sentence, the verb still
+          comes second: Plötzlich wachte er auf. Denn, because, keeps the verb in second place,
+          unlike weil: Ich blieb zu Hause, denn ich war krank.
+      words:
+          [
+              plötzlich,
+              endlich,
+              schließlich,
+              eines Tages,
+              Glück,
+              zum Glück,
+              Pech,
+              denn,
+              voll,
+              schnell,
+              gerade,
+              schlimm,
+              Geschenk,
+              Tasche,
+              Polizei,
+              Bahn,
+              Anruf,
+              Information,
+              nervös,
+              da,
+              vom,
+              abholen,
+              holten,
+              holte,
+              holen,
+              abgeholt,
+              steigen,
+              stieg,
+              aufwachen,
+              wachte,
+              aufgewacht,
+              einschlafen,
+              ankam,
+              seine,
+              ganze,
+          ]
+      exercises:
+          - id: story-01
+            type: choose
+            prompt: Plötzlich kam ein Mann ins Zimmer.
+            choices:
+                [Suddenly a man came into the room., Finally a man came into the room., A man often came into the room.]
+            answer: Suddenly a man came into the room.
+
+          - id: story-02
+            type: match
+            pairs:
+                - [plötzlich, suddenly]
+                - [endlich, at last]
+                - [zum Glück, luckily]
+                - [eines Tages, one day]
+                - [Pech, bad luck]
+
+          - id: story-03
+            type: gap
+            text: Ich blieb zu Hause, ___ ich war krank.
+            translation: I stayed at home because I was ill.
+            choices: [denn, weil]
+            answers: [denn]
+
+          - id: story-04
+            type: translate
+            from: de
+            prompt: Zum Glück war die Tasche noch da.
+            answers:
+                ['[Luckily|Fortunately] the bag was still there.', 'The bag was [luckily|fortunately] still there.']
+
+          - id: story-05
+            type: translate
+            from: en
+            prompt: Suddenly I woke up.
+            answers:
+                [
+                    'Plötzlich wachte ich auf.',
+                    'Ich wachte plötzlich auf.',
+                    'Plötzlich bin ich aufgewacht.',
+                    'Ich bin plötzlich aufgewacht.',
+                ]
+
+          - id: story-06
+            type: build
+            from: en
+            prompt: One day she came back.
+            answer: Eines Tages kam sie zurück.
+            distractors: [kamen, Tag]
+
+          - id: story-07
+            type: listen
+            mode: type
+            text: Endlich kam der Zug.
+            translation: At last the train came.
+
+          - id: story-08
+            type: gap
+            text: Der Bus war ___, und wir mussten stehen.
+            translation: The bus was full and we had to stand.
+            answers: [voll]
+
+          - id: story-09
+            type: choose
+            from: en
+            prompt: He got off the train.
+            choices: [Er stieg aus dem Zug aus., Er stieg in den Zug ein., Er stieg aus dem Bus aus.]
+            answer: Er stieg aus dem Zug aus.
+
+          - id: story-10
+            type: translate
+            from: en
+            prompt: I picked my sister up at the station.
+            answers:
+                [
+                    'Ich holte meine Schwester [vom|am] Bahnhof ab.',
+                    'Ich habe meine Schwester [vom|am] Bahnhof abgeholt.',
+                ]
+
+          - id: story-11
+            type: translate
+            from: de
+            prompt: Das war Pech!
+            answers: ['That was bad luck!', 'That was unlucky!']
+
+          - id: story-12
+            type: gap
+            text: Wir haben ___ gegessen.
+            translation: We've just eaten.
+            choices: [gerade, schnell]
+            answers: [gerade]
+
+          - id: story-13
+            type: speak
+            text: Eines Tages fuhr er nach Berlin und kam nie zurück.
+            translation: One day he went to Berlin and never came back.
+
+reading:
+    title: Tom und die Tasche
+    text: |
+        Letzten Freitag fuhr Tom mit dem Zug von Berlin nach Leipzig. Er wollte seine Freundin Mia besuchen. Der Zug war voll, und Tom fand erst nach zehn Minuten einen Platz. Er war sehr müde, denn er musste die ganze Woche viel arbeiten. Bald schlief er ein.
+        Als der Zug in Leipzig ankam, wachte Tom plötzlich auf. Schnell nahm er seine Jacke und stieg aus. Am Gleis wartete Mia schon.
+        "Hallo, Tom! Wo ist deine Tasche?", fragte sie.
+        Tom sah sie an. Seine Tasche! Sie war noch im Zug, und in der Tasche waren sein Handy, sein Geld und ein Geschenk für Mia. Tom lief zurück zum Gleis, aber der Zug fuhr gerade ab.
+        Mia und Tom gingen zur Information. Dort rief eine Frau bei der Bahn an. Dann mussten sie warten. Tom war sehr nervös, aber Mia sagte: "Das ist nicht so schlimm."
+        Nach einer Stunde kam endlich ein Anruf. Ein Mann fand die Tasche im Zug und brachte sie am nächsten Bahnhof zur Polizei.
+        Am Samstag fuhren Tom und Mia zusammen hin und holten die Tasche ab. Zum Glück war alles noch da: das Handy, das Geld und das Geschenk. Es war ein Buch über Leipzig. Mia lachte.
+        Und Tom? Er schläft nie wieder im Zug ein.
+
+test:
+    - id: stories-test-01
+      type: gap
+      text: Gestern ___ ich nicht kommen, ich war krank.
+      translation: I couldn't come yesterday, I was ill.
+      choices: [konnte, kann, konnten]
+      answers: [konnte]
+
+    - id: stories-test-02
+      type: choose
+      prompt: Wir warteten eine Stunde auf den Bus.
+      choices: [We waited an hour for the bus., We waited for the bus for a minute., We are waiting for the bus.]
+      answer: We waited an hour for the bus.
+
+    - id: stories-test-03
+      type: translate
+      from: en
+      prompt: She went home.
+      answers: [Sie ging nach Hause., Sie ist nach Hause gegangen.]
+
+    - id: stories-test-04
+      type: gap
+      text: Plötzlich ___ ein Mann ins Café.
+      translation: Suddenly a man came into the café.
+      answers: [kam]
+
+    - id: stories-test-05
+      type: build
+      from: en
+      prompt: I didn't know that.
+      answer: Das wusste ich nicht.
+      answers: [Ich wusste das nicht.]
+      distractors: [weißt, kannte]
+
+    - id: stories-test-06
+      type: translate
+      from: de
+      prompt: Als Kind musste ich früh ins Bett gehen.
+      answers: ['As a child I had to go to bed early.', 'When I was a child I had to go to bed early.']
+
+    - id: stories-test-07
+      type: listen
+      mode: type
+      text: Er brachte mir ein Geschenk.
+      translation: He brought me a present.
+
+    - id: stories-test-08
+      type: choose
+      from: en
+      prompt: Do you know my brother? (to a friend)
+      choices: ['Kennst du meinen Bruder?', 'Weißt du meinen Bruder?', 'Kennst du mein Bruder?']
+      answer: Kennst du meinen Bruder?
+
+    - id: stories-test-09
+      type: translate
+      from: en
+      prompt: Luckily the train was on time.
+      answers: ['Zum Glück war der Zug pünktlich.', 'Der Zug war zum Glück pünktlich.']
+
+    - id: stories-test-10
+      type: gap
+      text: Wir ___ den ganzen Abend Karten.
+      translation: We played cards all evening.
+      choices: [spielten, spielte, spielen]
+      answers: [spielten]
