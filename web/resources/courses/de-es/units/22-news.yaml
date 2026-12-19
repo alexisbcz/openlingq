@@ -1,0 +1,703 @@
+id: news
+title: ¿Qué han dicho?
+description: Hacer y contestar preguntas indirectas, contar lo que dicen otros, seguir las noticias y dejar un recado.
+cefr: B1
+
+words:
+    # Lesson whether
+    - { text: ob, gloss: si (en preguntas indirectas) }
+    - { text: frage, gloss: '(ich) pregunto (ich frage mich: me pregunto)', lemma: fragen }
+    - { text: Ahnung, gloss: 'die Ahnung: la idea (keine Ahnung: ni idea)' }
+    - { text: keine Ahnung, gloss: ni idea }
+    - { text: offen, gloss: abierto }
+    - { text: mitkommst, gloss: (du) vienes conmigo o con nosotros (ob du mitkommst), lemma: mitkommen }
+    - { text: kennt, gloss: '(er, sie, es) conoce', lemma: kennen }
+
+    # Lesson indirect-w
+    - { text: beschreiben, gloss: describir }
+    - { text: verraten, gloss: revelar; contar (un secreto); revelado }
+    - { text: egal, gloss: 'igual (es ist mir egal: me da igual)' }
+    - { text: abfährt, gloss: '(er, sie, es) sale (abfahren al final de una oración)', lemma: abfahren }
+    - { text: sag, gloss: ¡di! (a un amigo), lemma: sagen }
+
+    # Lesson reported
+    - { text: sei, gloss: '(er, sie, es) es; está (en estilo indirecto: er sagt, er sei krank)', lemma: sein }
+    - { text: könne, gloss: '(er, sie, es) puede (en estilo indirecto)', lemma: können }
+    - { text: müsse, gloss: '(er, sie, es) tiene que (en estilo indirecto)', lemma: müssen }
+    - { text: solle, gloss: '(er, sie, es) debe (en estilo indirecto)', lemma: sollen }
+    - { text: behaupten, gloss: afirmar }
+    - { text: behauptet, gloss: '(er, sie, es) afirma; afirmado', lemma: behaupten }
+    - { text: angeblich, gloss: supuestamente; al parecer }
+    - { text: Projekt, gloss: 'das Projekt: el proyecto' }
+    - { text: fertig, gloss: listo; terminado }
+    - { text: Zeitung, gloss: 'die Zeitung: el periódico' }
+    - { text: Nachrichten, gloss: 'die Nachrichten (plural): las noticias; los mensajes', lemma: Nachricht }
+    - { text: Artikel, gloss: 'der Artikel: el artículo' }
+    - { text: Sendung, gloss: 'die Sendung: el programa (de radio o televisión)' }
+    - { text: berichten, gloss: informar (de) }
+    - { text: berichtet, gloss: '(er, sie, es) informa; informado', lemma: berichten }
+    - { text: Journalistin, gloss: 'die Journalistin: la periodista' }
+    - { text: Journalist, gloss: 'der Journalist: el periodista' }
+    - { text: Radio, gloss: 'das Radio: la radio' }
+    - { text: Unfall, gloss: 'der Unfall: el accidente' }
+    - { text: Wetterbericht, gloss: 'der Wetterbericht: el parte meteorológico' }
+    - { text: Stadtfest, gloss: 'das Stadtfest: las fiestas de la ciudad' }
+    - { text: Fest, gloss: 'das Fest: la fiesta' }
+    - { text: Erfolg, gloss: 'der Erfolg: el éxito' }
+    - { text: Besucher, gloss: 'der Besucher: el visitante (die Besucher: los visitantes)' }
+    - { text: Bürgermeisterin, gloss: 'die Bürgermeisterin: la alcaldesa' }
+    - { text: mitgeholfen, gloss: ayudado; echado una mano (mithelfen), lemma: mithelfen }
+    - { text: mithelfen, gloss: ayudar; echar una mano }
+    - { text: allen, gloss: todos (en dativo), lemma: alle }
+    - { text: Bühne, gloss: 'die Bühne: el escenario' }
+    - { text: Bühnen, gloss: escenarios, lemma: Bühne }
+    - { text: Band, gloss: 'die Band: el grupo (de música)' }
+    - { text: Bands, gloss: grupos (de música), lemma: Band }
+    - { text: fragten, gloss: '(wir, sie, Sie) preguntamos; preguntaron', lemma: fragen }
+    - { text: sogar, gloss: incluso }
+    - { text: zufrieden, gloss: contento; satisfecho }
+    - { text: Anwohner, gloss: 'der Anwohner: el vecino (de la zona)' }
+    - { text: unserer, gloss: 'nuestra (en dativo, con palabras die)', lemma: unser }
+    - { text: Nächte, gloss: noches, lemma: Nacht }
+    - { text: andere, gloss: otro; otros }
+    - { text: beschweren, gloss: quejarse (sich beschweren über) }
+    - { text: beschwerten, gloss: '(wir, sie, Sie) nos quejamos; se quejaron', lemma: beschweren }
+    - { text: Probleme, gloss: problemas, lemma: Problem }
+    - { text: verletzt, gloss: herido }
+    - { text: Müll, gloss: 'der Müll: la basura' }
+    - { text: Straßen, gloss: calles; carreteras, lemma: Straße }
+    - { text: gegeben, gloss: 'dado (geben; es hat … gegeben: hubo)', lemma: geben }
+    - { text: Samstagabend, gloss: 'der Samstagabend: el sábado por la noche' }
+    - { text: stattfinden, gloss: tener lugar; celebrarse }
+    - { text: stattfindet, gloss: '(er, sie, es) tiene lugar; se celebra', lemma: stattfinden }
+
+    # Lesson messages
+    - { text: Nachricht, gloss: 'die Nachricht: el mensaje; la noticia' }
+    - { text: ausrichten, gloss: transmitir (un recado) }
+    - { text: Bescheid, gloss: 'der Bescheid: el aviso (Bescheid sagen: avisar)' }
+    - { text: Bescheid sagen, gloss: avisar }
+    - { text: hinterlassen, gloss: dejar (un mensaje); dejado }
+    - { text: erreichen, gloss: localizar (a alguien); alcanzar; llegar a }
+    - { text: ankommst, gloss: (du) llegas (al final de una oración), lemma: ankommen }
+    - { text: jedes, gloss: cada (palabras das) }
+    - { text: Stimmung, gloss: 'die Stimmung: el ambiente; el humor' }
+    - { text: meinte, gloss: '(ich, er, sie, es) dijo; opinaba; quería decir' }
+    - { text: Studentinnen, gloss: estudiantes (mujeres), lemma: Studentin }
+
+    # Lesson media
+    - { text: Theater, gloss: 'das Theater: el teatro' }
+    - { text: gegen, gloss: 'contra; hacia (gegen acht: hacia las ocho)' }
+
+lessons:
+    - id: whether
+      title: Me pregunto si…
+      tip: >-
+          El español tiene un solo si; el alemán, dos. En una pregunta indirecta de sí o no, si es
+          ob, y el verbo va al final: Kommt Tom heute? Weißt du, ob Tom heute kommt?, ¿sabes si
+          viene Tom hoy? El si de una condición (si llueve, me quedo) es wenn. Si puedes cambiar el
+          si por o no, es ob. Ich frage mich, ob … es me pregunto si ….
+      words: [ob, frage, Ahnung, keine Ahnung, offen, mitkommst, kennt]
+      exercises:
+          - id: whether-01
+            type: choose
+            prompt: Weißt du, ob Tom heute kommt?
+            choices: ['¿Sabes si Tom viene hoy?', '¿Sabes cuándo viene Tom hoy?', '¿Sabes que Tom viene hoy?']
+            answer: ¿Sabes si Tom viene hoy?
+
+          - id: whether-02
+            type: gap
+            text: Ich frage mich, ___ das stimmt.
+            translation: Me pregunto si es verdad.
+            choices: [ob, dass, wenn]
+            answers: [ob]
+
+          - id: whether-03
+            type: gap
+            text: Sie hat gefragt, ___ wir morgen Zeit haben.
+            translation: Preguntó si mañana tenemos tiempo.
+            choices: [ob, dass, wenn]
+            answers: [ob]
+
+          - id: whether-04
+            type: match
+            pairs:
+                - [ob, si (en preguntas)]
+                - [keine Ahnung, ni idea]
+                - [offen, abierto]
+                - [vielleicht, quizás]
+                - [sicher, seguro]
+
+          - id: whether-05
+            type: translate
+            from: es
+            prompt: No estoy seguro de si está en casa.
+            answers: ['Ich bin [mir |]nicht sicher, ob er zu Hause ist.']
+
+          - id: whether-06
+            type: translate
+            from: de
+            prompt: Kannst du mir sagen, ob der Laden offen ist?
+            answers:
+                - ¿[Me puedes decir|Puedes decirme|Me dices] si la tienda está abierta?
+
+          - id: whether-07
+            type: build
+            from: es
+            prompt: Te pregunto si vienes.
+            answer: Ich frage, ob du mitkommst.
+            distractors: [dass, wenn]
+
+          - id: whether-08
+            type: listen
+            mode: type
+            text: Ich habe keine Ahnung, ob das richtig ist.
+            translation: No tengo ni idea de si eso es correcto.
+
+          - id: whether-09
+            type: gap
+            text: Ich frage den Kellner, ___ es noch Kuchen gibt.
+            translation: Le pregunto al camarero si todavía queda tarta.
+            answers: [ob]
+
+          - id: whether-10
+            type: choose
+            from: es
+            prompt: ¿Sabes si el tren llega puntual?
+            choices:
+                [
+                    'Weißt du, ob der Zug pünktlich ist?',
+                    'Weißt du, ob der Zug ist pünktlich?',
+                    'Weißt du, dass der Zug pünktlich ist?',
+                ]
+            answer: Weißt du, ob der Zug pünktlich ist?
+
+          - id: whether-11
+            type: translate
+            from: es
+            prompt: Me preguntó si estaba cansada.
+            answers: ['Sie hat mich gefragt, ob ich müde [bin|war].', 'Sie fragte mich, ob ich müde [bin|war].']
+
+          - id: whether-12
+            type: speak
+            text: Ich frage mich, ob sie mich noch kennt.
+            translation: Me pregunto si todavía me conoce.
+
+    - id: indirect-w
+      title: ¿Puede decirme dónde…?
+      tip: >-
+          Una pregunta con partícula interrogativa la conserva, como en español (dime dónde está),
+          pero manda el verbo al final: Wo ist die Post? Können Sie mir sagen, wo die Post ist? Las
+          preguntas indirectas suenan más educadas, así que son útiles con desconocidos. Un verbo
+          separable se vuelve a unir al final: Wann fährt der Zug ab? Weißt du, wann der Zug
+          abfährt?
+      words: [beschreiben, verraten, egal, abfährt, sag]
+      exercises:
+          - id: indirect-w-01
+            type: choose
+            prompt: Können Sie mir sagen, wo die Post ist?
+            choices:
+                [
+                    '¿Puede decirme dónde está la oficina de correos?',
+                    '¿Puede decirme cuándo abre la oficina de correos?',
+                    '¿Puede llevarme a la oficina de correos?',
+                ]
+            answer: ¿Puede decirme dónde está la oficina de correos?
+
+          - id: indirect-w-02
+            type: gap
+            text: Weißt du, wann ___?
+            translation: ¿Sabes cuándo empieza la película?
+            choices: [der Film beginnt, beginnt der Film]
+            answers: [der Film beginnt]
+
+          - id: indirect-w-03
+            type: gap
+            text: Ich möchte wissen, ___ du so spät kommst.
+            translation: Me gustaría saber por qué llegas tan tarde.
+            choices: [warum, ob, dass]
+            answers: [warum]
+
+          - id: indirect-w-04
+            type: translate
+            from: es
+            prompt: ¿Podría decirme cuánto cuesta esto?
+            answers: ['[Können|Könnten] Sie mir sagen, [wie viel|was] das kostet?']
+
+          - id: indirect-w-05
+            type: translate
+            from: de
+            prompt: Er hat mir nicht verraten, wie alt er ist.
+            answers:
+                - '[Él |]no me [ha dicho|dijo|ha querido decir|quiso decir] cuántos años [tiene|tenía].'
+
+          - id: indirect-w-06
+            type: build
+            from: es
+            prompt: ¿Sabes dónde vive?
+            answer: Weißt du, wo sie wohnt?
+            distractors: [ob, wer]
+
+          - id: indirect-w-07
+            type: listen
+            mode: type
+            text: Können Sie mir den Weg zum Bahnhof beschreiben?
+            translation: ¿Puede explicarme cómo llegar a la estación?
+
+          - id: indirect-w-08
+            type: gap
+            text: Es ist mir egal, ___ er kommt oder nicht.
+            translation: Me da igual si viene o no.
+            answers: [ob]
+
+          - id: indirect-w-09
+            type: choose
+            from: es
+            prompt: Me gustaría saber cuándo sale el tren.
+            choices:
+                [
+                    'Ich möchte wissen, wann der Zug abfährt.',
+                    'Ich möchte wissen, wann fährt der Zug ab.',
+                    'Ich möchte wissen, ob der Zug abfährt.',
+                ]
+            answer: Ich möchte wissen, wann der Zug abfährt.
+
+          - id: indirect-w-10
+            type: translate
+            from: es
+            prompt: ¿Sabes quién es?
+            answers: ['Weißt du, wer das ist?']
+
+          - id: indirect-w-11
+            type: translate
+            from: de
+            prompt: Sag mir bitte, was du denkst.
+            answers:
+                [
+                    'Dime, por favor, qué [piensas|opinas].',
+                    'Por favor, dime qué [piensas|opinas].',
+                    'Dime qué [piensas|opinas], por favor.',
+                ]
+
+          - id: indirect-w-12
+            type: speak
+            text: Wissen Sie, wie lange das dauert?
+            translation: ¿Sabe cuánto tiempo tarda?
+
+    - id: reported
+      title: Dice que está enfermo
+      tip: >-
+          Al hablar, se cuenta lo que dice otro con dass o con una oración simple, y sin cambiar el
+          tiempo como hace el español (dijo que estaba): Er hat gesagt, er ist krank. Las noticias
+          usan el Konjunktiv I, que marca que son palabras de otro, un poco como el condicional
+          periodístico del español (estaría enfermo): Er sagt, er sei krank. Basta con reconocer sus
+          formas frecuentes: sei, es o está; habe, tiene; könne, puede; müsse, tiene que; werde, va
+          a. Y para decir que alguien te pide algo, sollen: Der Arzt sagt, ich soll viel trinken, me
+          dice que beba mucho.
+      words: [sei, könne, müsse, solle, behaupten, behauptet, angeblich, Projekt, fertig]
+      exercises:
+          - id: reported-01
+            type: choose
+            prompt: Er sagt, er sei krank.
+            choices: [Dice que está enfermo., Dijo que estaba cansado., Dice que nunca está enfermo.]
+            answer: Dice que está enfermo.
+
+          - id: reported-02
+            type: gap
+            text: Sie sagt, dass sie keine Zeit ___.
+            translation: Dice que no tiene tiempo.
+            choices: [hat, haben, habt]
+            answers: [hat]
+
+          - id: reported-03
+            type: match
+            pairs:
+                - [sei, es (estilo indirecto)]
+                - [könne, puede (estilo indirecto)]
+                - [müsse, tiene que (estilo indirecto)]
+                - [behaupten, afirmar]
+                - [angeblich, supuestamente]
+
+          - id: reported-04
+            type: translate
+            from: de
+            prompt: Der Chef sagt, das Projekt müsse bis Freitag fertig sein.
+            answers:
+                - El jefe dice que el proyecto [tiene que|debe|ha de] estar [terminado|listo|acabado] [para el|antes del|el] viernes.
+
+          - id: reported-05
+            type: translate
+            from: es
+            prompt: Dice que no puede venir.
+            answers:
+                [
+                    'Er sagt, dass er nicht kommen kann.',
+                    'Er sagt, er kann nicht kommen.',
+                    'Er sagt, er könne nicht kommen.',
+                ]
+
+          - id: reported-06
+            type: build
+            from: es
+            prompt: Afirma que estuvo en casa.
+            answer: Sie behauptet, sie sei zu Hause gewesen.
+            distractors: [hat, seid]
+
+          - id: reported-07
+            type: listen
+            mode: type
+            text: Er hat gesagt, dass er später kommt.
+            translation: Dijo que vendría más tarde.
+
+          - id: reported-08
+            type: gap
+            text: Der Arzt sagt, ich ___ viel Wasser trinken.
+            translation: El médico dice que beba mucha agua.
+            answers: [soll, solle]
+
+          - id: reported-09
+            type: choose
+            from: es
+            prompt: Ha dicho que viene mañana.
+            choices:
+                [
+                    'Sie hat gesagt, dass sie morgen kommt.',
+                    'Sie hat gesagt, ob sie morgen kommt.',
+                    'Sie hat gesagt, dass sie morgen kommen.',
+                ]
+            answer: Sie hat gesagt, dass sie morgen kommt.
+
+          - id: reported-10
+            type: translate
+            from: es
+            prompt: Mi hermano dice que no tiene dinero.
+            answers: ['Mein Bruder sagt, er [hat|habe] kein Geld.', 'Mein Bruder sagt, dass er kein Geld hat.']
+
+          - id: reported-11
+            type: translate
+            from: de
+            prompt: Angeblich ist er sehr reich.
+            answers:
+                - '[Supuestamente|Al parecer|Por lo visto|Dicen que|Se dice que] es muy rico.'
+                - Es muy rico, [supuestamente|al parecer|por lo visto].
+
+          - id: reported-12
+            type: speak
+            text: Sie sagt, das Wetter werde morgen besser.
+            translation: Dice que mañana hará mejor tiempo.
+
+    - id: media
+      title: En las noticias
+      tip: >-
+          Im Fernsehen, im Radio, in der Zeitung, im Internet: el alemán usa in para todos los
+          medios, como el en del español. Was kommt heute im Fernsehen? es qué echan o qué ponen hoy
+          en la tele. Die Nachrichten, las noticias, va en plural como en español, y sus verbos
+          también: Die Nachrichten beginnen um acht. Informar de algo es über etwas berichten: Im
+          Radio wurde über den Unfall berichtet.
+      words:
+          [
+              Theater,
+              gegen,
+              jedes,
+              Stimmung,
+              meinte,
+              Studentinnen,
+              Zeitung,
+              Nachrichten,
+              Artikel,
+              Sendung,
+              berichten,
+              berichtet,
+              Journalistin,
+              Journalist,
+              Radio,
+              Unfall,
+              Wetterbericht,
+              Stadtfest,
+              Fest,
+              Erfolg,
+              Besucher,
+              Bürgermeisterin,
+              mitgeholfen,
+              mithelfen,
+              allen,
+              Bühne,
+              Bühnen,
+              Band,
+              Bands,
+              fragten,
+              sogar,
+              zufrieden,
+              Anwohner,
+              unserer,
+              Nächte,
+              andere,
+              beschweren,
+              beschwerten,
+              Probleme,
+              verletzt,
+              Müll,
+              Straßen,
+              gegeben,
+              Samstagabend,
+              stattfinden,
+              stattfindet,
+          ]
+      exercises:
+          - id: media-01
+            type: choose
+            prompt: Hast du heute schon die Nachrichten gehört?
+            choices:
+                ['¿Has oído ya hoy las noticias?', '¿Has leído ya hoy el periódico?', '¿Has visto ya hoy la película?']
+            answer: ¿Has oído ya hoy las noticias?
+
+          - id: media-02
+            type: match
+            pairs:
+                - [Zeitung, el periódico]
+                - [Nachrichten, las noticias]
+                - [Artikel, el artículo]
+                - [Sendung, el programa]
+                - [Unfall, el accidente]
+
+          - id: media-03
+            type: gap
+            text: Im Radio wurde über den Unfall ___.
+            translation: En la radio informaron del accidente.
+            choices: [berichtet, berichten]
+            answers: [berichtet]
+
+          - id: media-04
+            type: translate
+            from: es
+            prompt: Leo el periódico todas las mañanas.
+            answers: [Ich lese jeden Morgen die Zeitung., Jeden Morgen lese ich die Zeitung.]
+
+          - id: media-05
+            type: translate
+            from: de
+            prompt: Im Fernsehen kommt heute ein interessanter Film.
+            answers:
+                - Hoy [echan|ponen|dan|hay] una película interesante en [la tele|la televisión].
+                - En [la tele|la televisión] [echan|ponen|dan|hay] hoy una película interesante.
+                - Hoy en [la tele|la televisión] [echan|ponen|dan|hay] una película interesante.
+
+          - id: media-06
+            type: build
+            from: es
+            prompt: El artículo lo escribió una periodista joven.
+            answer: Der Artikel wurde von einer jungen Journalistin geschrieben.
+            distractors: [wird, eine]
+
+          - id: media-07
+            type: listen
+            mode: type
+            text: Der Wetterbericht sagt, dass es morgen regnet.
+            translation: Según el parte meteorológico, mañana lloverá.
+
+          - id: media-08
+            type: gap
+            text: Was kommt heute Abend im ___?
+            translation: ¿Qué echan esta noche en la tele?
+            answers: [Fernsehen]
+
+          - id: media-09
+            type: choose
+            from: es
+            prompt: Lo leí en internet.
+            choices:
+                [Ich habe es im Internet gelesen., Ich habe es in Internet gelesen., Ich bin es im Internet gelesen.]
+            answer: Ich habe es im Internet gelesen.
+
+          - id: media-10
+            type: translate
+            from: es
+            prompt: ¿Te has enterado del accidente?
+            answers: ['Hast du [von dem|vom] Unfall gehört?']
+
+          - id: media-11
+            type: translate
+            from: de
+            prompt: Die Sendung beginnt um acht Uhr.
+            answers: ['[El programa|La emisión] [empieza|comienza] a las ocho.']
+
+          - id: media-12
+            type: speak
+            text: Ich höre jeden Morgen die Nachrichten im Radio.
+            translation: Todas las mañanas escucho las noticias en la radio.
+
+    - id: messages
+      title: ¿Quiere dejar un recado?
+      tip: >-
+          Por teléfono, Kann ich etwas ausrichten? es quiere dejar algún recado. Donde el español
+          dice dígale que me llame, con subjuntivo, el alemán usa sollen: Sagen Sie ihm bitte, er
+          soll mich zurückrufen. Bescheid sagen es avisar: Sag mir Bescheid, wenn du ankommst,
+          avísame cuando llegues. Y localizar a alguien es jemanden erreichen.
+      words: [Nachricht, ausrichten, Bescheid, Bescheid sagen, hinterlassen, erreichen, ankommst]
+      exercises:
+          - id: messages-01
+            type: choose
+            prompt: Kann ich etwas ausrichten?
+            choices: ['¿Quiere dejar algún recado?', '¿En qué puedo ayudarle?', '¿Puedo devolverle la llamada?']
+            answer: ¿Quiere dejar algún recado?
+
+          - id: messages-02
+            type: gap
+            text: Sag mir bitte ___, wenn du ankommst.
+            translation: Avísame cuando llegues, por favor.
+            choices: [Bescheid, Nachricht]
+            answers: [Bescheid]
+
+          - id: messages-03
+            type: match
+            pairs:
+                - [Nachricht, el mensaje]
+                - [ausrichten, transmitir (un recado)]
+                - [erreichen, localizar]
+                - [hinterlassen, dejar (un mensaje)]
+                - [Bescheid sagen, avisar]
+
+          - id: messages-04
+            type: translate
+            from: es
+            prompt: No consigo localizarlo.
+            answers: [Ich kann ihn nicht erreichen.]
+
+          - id: messages-05
+            type: translate
+            from: de
+            prompt: Ich habe dir eine Nachricht geschickt.
+            answers: ['Te [he mandado|he enviado|mandé|envié] un mensaje.']
+
+          - id: messages-06
+            type: build
+            from: es
+            prompt: Dígale, por favor, que me llame.
+            answer: Sagen Sie ihm bitte, er soll mich zurückrufen.
+            distractors: [mir, ihn]
+
+          - id: messages-07
+            type: listen
+            mode: type
+            text: Frau Weber ist gerade nicht da. Kann ich etwas ausrichten?
+            translation: La señora Weber no está en este momento. ¿Quiere dejar algún recado?
+
+          - id: messages-08
+            type: gap
+            text: Ich habe ihm eine Nachricht auf dem Handy ___.
+            translation: Le dejé un mensaje en el móvil.
+            answers: [hinterlassen]
+
+          - id: messages-09
+            type: choose
+            from: es
+            prompt: Dile, por favor, que llegaré tarde.
+            choices:
+                [
+                    'Sag ihr bitte, dass ich später komme.',
+                    'Sag sie bitte, dass ich später komme.',
+                    'Sag ihr bitte, ob ich später komme.',
+                ]
+            answer: Sag ihr bitte, dass ich später komme.
+
+          - id: messages-10
+            type: translate
+            from: es
+            prompt: ¿Me avisas?
+            answers: ['Kannst du mir Bescheid sagen?', 'Kannst du mir Bescheid geben?']
+
+          - id: messages-11
+            type: translate
+            from: de
+            prompt: Er will wissen, ob du heute Zeit hast.
+            answers:
+                - '[Él |]quiere saber si [tienes tiempo|estás libre|puedes] hoy.'
+                - '[Él |]quiere saber si hoy [tienes tiempo|estás libre|puedes].'
+
+          - id: messages-12
+            type: speak
+            text: Ich rufe später noch einmal an.
+            translation: Volveré a llamar más tarde.
+
+reading:
+    title: Stadtfest in Köln
+    text: |
+        Am Wochenende haben mehr als 200 000 Menschen das Stadtfest in Köln besucht. Das berichtet die Stadt.
+        Die Bürgermeisterin sagte am Sonntag, das Fest sei ein großer Erfolg gewesen. Sie habe noch nie so viele Besucher gesehen. "Ich danke allen, die mitgeholfen haben", sagte sie.
+        Auf drei Bühnen spielten Bands aus der ganzen Region. Für Kinder gab es Theater, Musik und Spiele im Park. Viele Besucher fragten, ob es das Fest auch nächstes Jahr gibt. Die Antwort der Stadt: Ja, und es soll sogar noch größer werden.
+        Nicht alle waren zufrieden. Ein Anwohner erzählte unserer Zeitung, er habe zwei Nächte nicht schlafen können, weil die Musik so laut gewesen sei. Andere beschwerten sich über den Müll in den Straßen.
+        Auch unsere Journalistin war auf dem Fest. Sie hat Besucher gefragt, wie ihnen das Fest gefällt. Eine Frau aus München sagte, sie komme jedes Jahr, weil die Stimmung so schön sei. Ein junger Mann meinte, das Essen sei leider zu teuer gewesen. Zwei Studentinnen wollten wissen, warum es keine Bands aus dem Ausland gebe.
+        Die Polizei berichtet, es habe keine großen Probleme gegeben. Nur am Samstagabend habe es einen kleinen Unfall gegeben: Ein Mann sei mit dem Fahrrad gegen ein Auto gefahren. Niemand wurde schwer verletzt.
+        Wann genau das Fest nächstes Jahr stattfindet, will die Stadt im Frühling sagen.
+
+test:
+    - id: news-test-01
+      type: gap
+      text: Weißt du, ___ sie verheiratet ist?
+      translation: ¿Sabes si está casada?
+      choices: [ob, wenn, dass]
+      answers: [ob]
+
+    - id: news-test-02
+      type: choose
+      prompt: Können Sie mir sagen, wann der Bus kommt?
+      choices:
+          [
+              '¿Puede decirme cuándo viene el autobús?',
+              '¿Puede decirme dónde está la parada?',
+              '¿Puede decirme si viene el autobús?',
+          ]
+      answer: ¿Puede decirme cuándo viene el autobús?
+
+    - id: news-test-03
+      type: translate
+      from: es
+      prompt: Me gustaría saber dónde vives.
+      answers: ['Ich möchte wissen, wo du wohnst.', 'Ich würde gern wissen, wo du wohnst.']
+
+    - id: news-test-04
+      type: gap
+      text: Er sagt, er ___ keine Zeit.
+      translation: Dice que no tiene tiempo.
+      answers: [habe, hat]
+
+    - id: news-test-05
+      type: translate
+      from: de
+      prompt: Was kommt heute im Fernsehen?
+      answers:
+          [
+              '¿Qué [echan|ponen|dan|hay] hoy en [la tele|la televisión]?',
+              '¿Qué [echan|ponen|dan|hay] en [la tele|la televisión] hoy?',
+          ]
+
+    - id: news-test-06
+      type: build
+      from: es
+      prompt: ¿Sabes cuándo sale el tren?
+      answer: Weißt du, wann der Zug abfährt?
+      distractors: [ob, fährt]
+
+    - id: news-test-07
+      type: listen
+      mode: type
+      text: Die Polizei sagt, niemand sei verletzt.
+      translation: La policía dice que no hay ningún herido.
+
+    - id: news-test-08
+      type: choose
+      from: es
+      prompt: ¿Quiere dejar algún recado?
+      choices: ['Kann ich etwas ausrichten?', 'Kann ich etwas erreichen?', 'Kann ich etwas berichten?']
+      answer: Kann ich etwas ausrichten?
+
+    - id: news-test-09
+      type: translate
+      from: es
+      prompt: ¡Avísame, por favor!
+      answers: [Sag mir bitte Bescheid!, Bitte sag mir Bescheid!, 'Sag mir Bescheid, bitte!']
+
+    - id: news-test-10
+      type: gap
+      text: Ich habe ihr eine ___ geschickt.
+      translation: Le mandé un mensaje.
+      answers: [Nachricht]
