@@ -1,0 +1,568 @@
+id: time
+title: L’heure et les dates
+description: Dire l’heure, nommer les jours et les mois, dire quand les choses ont lieu et à quelle fréquence.
+cefr: A1
+words:
+    - { text: Uhr, gloss: 'die Uhr : l’horloge; la montre; heure(s) (pour l’heure qu’il est)' }
+    - { text: wie spät, gloss: quelle heure (dans wie spät ist es) }
+    - { text: spät, gloss: tard; en retard }
+    - { text: früh, gloss: tôt }
+    - { text: halb, gloss: 'demi (halb vier : trois heures et demie)' }
+    - { text: Viertel, gloss: 'das Viertel : le quart' }
+    - { text: nach, gloss: '(pour l’heure) et; après; à, en (une ville, un pays)' }
+    - { text: vor, gloss: (pour l’heure) moins; avant; devant }
+    - { text: genau, gloss: exactement; pile }
+    - { text: schon, gloss: déjà }
+    - { text: um, gloss: à (avec une heure) }
+    - { text: wann, gloss: quand }
+    - { text: von, gloss: de; depuis }
+    - { text: bis, gloss: jusqu’à }
+    - { text: heute, gloss: aujourd’hui }
+    - { text: arbeiten, gloss: 'travailler; (wir) travaillons; (sie, Sie) travaillent, travaillez' }
+    - { text: arbeite, gloss: (ich) travaille, lemma: arbeiten }
+    - { text: arbeitest, gloss: (du) travailles, lemma: arbeiten }
+    - { text: arbeitet, gloss: '(er, sie, es) travaille; (ihr) travaillez', lemma: arbeiten }
+    - { text: beginnen, gloss: 'commencer; (wir) commençons; (sie, Sie) commencent, commencez' }
+    - { text: beginnt, gloss: '(er, sie, es) commence', lemma: beginnen }
+    - { text: Kurs, gloss: 'der Kurs : le cours' }
+    - { text: Film, gloss: 'der Film : le film' }
+    - { text: Montag, gloss: 'der Montag : lundi' }
+    - { text: Dienstag, gloss: 'der Dienstag : mardi' }
+    - { text: Mittwoch, gloss: 'der Mittwoch : mercredi' }
+    - { text: Donnerstag, gloss: 'der Donnerstag : jeudi' }
+    - { text: Freitag, gloss: 'der Freitag : vendredi' }
+    - { text: Samstag, gloss: 'der Samstag : samedi' }
+    - { text: Sonntag, gloss: 'der Sonntag : dimanche' }
+    - { text: Woche, gloss: 'die Woche : la semaine' }
+    - { text: Wochenende, gloss: 'das Wochenende : le week-end' }
+    - { text: Tage, gloss: jours, lemma: Tag }
+    - { text: am, gloss: '(avec un jour, une date) le; au, à la (an dem)' }
+    - { text: frei, gloss: 'libre (frei haben : avoir congé, ne pas travailler)' }
+    - { text: Zeit, gloss: 'die Zeit : le temps (Zeit haben : avoir le temps, être libre)' }
+    - { text: Januar, gloss: 'der Januar : janvier' }
+    - { text: Februar, gloss: 'der Februar : février' }
+    - { text: März, gloss: 'der März : mars' }
+    - { text: April, gloss: 'der April : avril' }
+    - { text: Mai, gloss: 'der Mai : mai' }
+    - { text: Juni, gloss: 'der Juni : juin' }
+    - { text: Juli, gloss: 'der Juli : juillet' }
+    - { text: August, gloss: 'der August : août' }
+    - { text: September, gloss: 'der September : septembre' }
+    - { text: Oktober, gloss: 'der Oktober : octobre' }
+    - { text: November, gloss: 'der November : novembre' }
+    - { text: Dezember, gloss: 'der Dezember : décembre' }
+    - { text: Monat, gloss: 'der Monat : le mois' }
+    - { text: Monate, gloss: mois (pluriel), lemma: Monat }
+    - { text: im, gloss: 'dans le (in dem); en (avec un mois, une saison)' }
+    - { text: Geburtstag, gloss: 'der Geburtstag : l’anniversaire' }
+    - { text: ersten, gloss: premier (dans am ersten) }
+    - { text: zweiten, gloss: 'deux (dans am zweiten : le deux)' }
+    - { text: dritten, gloss: 'trois (dans am dritten : le trois)' }
+    - { text: zehnten, gloss: 'dix (dans am zehnten : le dix)' }
+    - { text: zwanzigsten, gloss: 'vingt (dans am zwanzigsten : le vingt)' }
+    - { text: immer, gloss: toujours }
+    - { text: oft, gloss: souvent }
+    - { text: manchmal, gloss: parfois }
+    - { text: nie, gloss: jamais }
+    - { text: leider, gloss: malheureusement }
+    - { text: vielleicht, gloss: peut-être }
+    - { text: morgens, gloss: le matin; tous les matins }
+    - { text: abends, gloss: le soir; tous les soirs }
+    - { text: heute Abend, gloss: ce soir }
+    - { text: gehe, gloss: (ich) vais, lemma: gehen }
+    - { text: gehst, gloss: (du) vas, lemma: gehen }
+    - { text: ins, gloss: 'au, dans le (in das)' }
+    - { text: Kino, gloss: 'das Kino : le cinéma' }
+    - { text: Party, gloss: 'die Party : la fête; la soirée' }
+lessons:
+    - id: clock
+      title: Quelle heure est-il ?
+      tip: 'Attention au piège : halb regarde l’heure suivante. Halb vier, c’est « trois heures et demie », pas quatre heures et demie. Viertel nach drei, c’est trois heures et quart, Viertel vor vier quatre heures moins le quart, et zehn nach sechs six heures dix. Es ist drei Uhr : Uhr ne prend pas de pluriel.'
+      words: [Uhr, wie spät, spät, früh, halb, Viertel, nach, vor, genau, schon]
+      exercises:
+          - id: clock-01
+            type: choose
+            prompt: Wie spät ist es?
+            choices: ['Quelle heure est-il ?', 'Quel âge as-tu ?', 'Il est tard ?']
+            answer: Quelle heure est-il ?
+          - id: clock-02
+            type: translate
+            from: de
+            prompt: Es ist drei Uhr.
+            answers: ['Il est [trois heures|3 h|3 h 00].']
+          - id: clock-03
+            type: match
+            pairs:
+                - [halb vier, trois heures et demie]
+                - [Viertel nach drei, trois heures et quart]
+                - [Viertel vor vier, quatre heures moins le quart]
+                - [drei Uhr, trois heures]
+          - id: clock-04
+            type: gap
+            text: Es ist ___ acht.
+            translation: Il est sept heures et demie.
+            choices: [halb, Viertel]
+            answers: [halb]
+          - id: clock-05
+            type: listen
+            mode: pick
+            text: Es ist Viertel nach zehn.
+            translation: Il est dix heures et quart.
+            choices: [Es ist Viertel nach zehn., Es ist Viertel vor zehn., Es ist halb zehn.]
+          - id: clock-06
+            type: build
+            from: fr
+            prompt: Il est neuf heures moins le quart.
+            answer: Es ist Viertel vor neun.
+            distractors: [nach, halb]
+          - id: clock-07
+            type: translate
+            from: fr
+            prompt: Il est quatre heures et demie.
+            answers: [Es ist halb fünf., Es ist vier Uhr dreißig., Halb fünf.]
+          - id: clock-08
+            type: gap
+            text: Es ist schon ___.
+            translation: Il est déjà tard.
+            answers: [spät]
+          - id: clock-09
+            type: choose
+            from: fr
+            prompt: Il est midi pile.
+            choices: [Es ist genau zwölf Uhr., Es ist halb zwölf., Es ist schon zwölf Uhr.]
+            answer: Es ist genau zwölf Uhr.
+          - id: clock-10
+            type: translate
+            from: de
+            prompt: Es ist zehn nach sechs.
+            answers: ['Il est [six heures dix|6 h 10|dix-huit heures dix|18 h 10].']
+          - id: clock-11
+            type: translate
+            from: fr
+            prompt: Il est encore tôt.
+            answers: [Es ist noch früh.]
+          - {
+                id: clock-12,
+                type: speak,
+                text: Es ist halb neun. Es ist schon spät!,
+                translation: Il est huit heures et demie. Il est déjà tard !,
+            }
+    - id: when
+      title: Quand est-ce que ça commence ?
+      tip: 'Avec une heure, on dit um : um acht Uhr, « à huit heures ». Grande différence avec le français : dans une phrase déclarative, le verbe est toujours en deuxième position. Si on commence par l’heure ou par heute, le sujet passe après le verbe : Ich arbeite heute devient Heute arbeite ich, jamais Heute ich arbeite.'
+      words: [um, wann, von, bis, heute, arbeiten, arbeite, arbeitest, arbeitet, beginnen, beginnt, Kurs, Film]
+      exercises:
+          - id: when-01
+            type: choose
+            prompt: Wann beginnt der Kurs?
+            choices: ['Quand commence le cours ?', 'Où est le cours ?', 'Quand commence le film ?']
+            answer: Quand commence le cours ?
+          - id: when-02
+            type: gap
+            text: Der Film beginnt ___ acht Uhr.
+            translation: Le film commence à huit heures.
+            choices: [um, für]
+            answers: [um]
+          - id: when-03
+            type: translate
+            from: de
+            prompt: Heute arbeite ich bis fünf.
+            answers:
+                [
+                    'Aujourd’hui, je travaille jusqu’à [cinq heures|5 h|cinq|dix-sept heures|17 h].',
+                    'Je travaille jusqu’à [cinq heures|5 h|cinq|dix-sept heures|17 h] aujourd’hui.',
+                ]
+          - id: when-04
+            type: build
+            from: fr
+            prompt: Aujourd’hui, je travaille de neuf heures à cinq heures.
+            answer: Heute arbeite ich von neun bis fünf.
+            answers: [Ich arbeite heute von neun bis fünf.]
+            distractors: [arbeitest, um]
+          - id: when-05
+            type: match
+            pairs:
+                - [heute, aujourd’hui]
+                - [morgen, demain]
+                - [wann, quand]
+                - [bis, jusqu’à]
+                - [von, de]
+          - {
+                id: when-06,
+                type: listen,
+                mode: type,
+                text: Morgen arbeite ich nicht.,
+                translation: 'Demain, je ne travaille pas.',
+            }
+          - id: when-07
+            type: gap
+            text: Morgen ___ ich um acht Uhr.
+            translation: Demain, je travaille à huit heures.
+            choices: [arbeite, arbeitet, arbeitest]
+            answers: [arbeite]
+          - id: when-08
+            type: translate
+            from: fr
+            prompt: Tu travailles quand demain ?
+            answers: ['Wann arbeitest du morgen?']
+          - id: when-09
+            type: choose
+            from: fr
+            prompt: Demain, je travaille.
+            choices: [Morgen arbeite ich., Morgen ich arbeite., Ich morgen arbeite.]
+            answer: Morgen arbeite ich.
+          - id: when-10
+            type: gap
+            text: Er ___ heute von acht bis vier.
+            translation: Il travaille de huit heures à quatre heures aujourd’hui.
+            answers: [arbeitet]
+          - id: when-11
+            type: translate
+            from: de
+            prompt: Der Kurs beginnt um halb sieben.
+            answers:
+                ['Le cours commence à [six heures et demie|six heures trente|6 h 30|dix-huit heures trente|18 h 30].']
+          - id: when-12
+            type: translate
+            from: fr
+            prompt: Le film commence à neuf heures.
+            answers: ['Der Film beginnt um [neun|9][ Uhr|].']
+          - {
+                id: when-13,
+                type: speak,
+                text: Heute arbeite ich von acht bis vier.,
+                translation: 'Aujourd’hui, je travaille de huit heures à quatre heures.',
+            }
+    - id: days
+      title: Les jours de la semaine
+      tip: 'Les jours sont tous des mots en der, et on les emploie avec am : am Montag, « lundi », am Wochenende, « le week-end ». Le verbe reste en deuxième position : Am Samstag habe ich frei. Comme en français, on « a le temps » : Zeit haben veut dire être libre.'
+      words:
+          [Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag, Woche, Wochenende, Tage, am, frei, Zeit]
+      exercises:
+          - id: days-01
+            type: match
+            pairs:
+                - [Montag, lundi]
+                - [Dienstag, mardi]
+                - [Mittwoch, mercredi]
+                - [Donnerstag, jeudi]
+                - [Freitag, vendredi]
+          - id: days-02
+            type: match
+            pairs:
+                - [Samstag, samedi]
+                - [Sonntag, dimanche]
+                - [Woche, la semaine]
+                - [Wochenende, le week-end]
+                - [Zeit, le temps]
+          - id: days-03
+            type: gap
+            text: ___ Montag arbeite ich.
+            translation: Lundi, je travaille.
+            choices: [Am, Um]
+            answers: [Am]
+          - id: days-04
+            type: translate
+            from: de
+            prompt: Am Wochenende habe ich frei.
+            answers:
+                [
+                    'Le week-end, je [suis libre|ne travaille pas|suis en congé].',
+                    'Je [suis libre|ne travaille pas|suis en congé] le week-end.',
+                ]
+          - id: days-05
+            type: build
+            from: fr
+            prompt: Samedi, j’ai le temps.
+            answer: Am Samstag habe ich Zeit.
+            answers: [Ich habe am Samstag Zeit.]
+            distractors: [hat, um]
+          - id: days-06
+            type: listen
+            mode: pick
+            text: Hast du am Freitag Zeit?
+            translation: Tu es libre vendredi ?
+            choices: ['Hast du am Freitag Zeit?', 'Hast du am Donnerstag Zeit?', 'Hast du am Samstag Zeit?']
+          - id: days-07
+            type: choose
+            prompt: Heute ist Mittwoch.
+            choices: ['Aujourd’hui, c’est mercredi.', 'Aujourd’hui, c’est lundi.', 'Demain, c’est mercredi.']
+            answer: Aujourd’hui, c’est mercredi.
+          - id: days-08
+            type: translate
+            from: fr
+            prompt: Dimanche, je ne travaille pas.
+            answers: [Am Sonntag arbeite ich nicht., Ich arbeite am Sonntag nicht.]
+          - id: days-09
+            type: gap
+            text: Heute ist Dienstag. Morgen ist ___.
+            translation: Aujourd’hui, c’est mardi. Demain, c’est mercredi.
+            answers: [Mittwoch]
+          - id: days-10
+            type: choose
+            from: fr
+            prompt: Mardi, je ne travaille pas.
+            choices: [Am Dienstag habe ich frei., Am Dienstag ich habe frei., Um Dienstag habe ich frei.]
+            answer: Am Dienstag habe ich frei.
+          - id: days-11
+            type: translate
+            from: de
+            prompt: Die Woche hat sieben Tage.
+            answers: ['[La|Une] semaine a sept jours.', 'Il y a sept jours dans [la|une] semaine.']
+          - { id: days-12, type: speak, text: Am Wochenende habe ich Zeit., translation: 'Le week-end, j’ai le temps.' }
+    - id: months
+      title: Les mois et les anniversaires
+      tip: 'Les mois sont des mots en der et se disent avec im : im Mai, « en mai ». Pour une date, l’allemand emploie toujours un ordinal, là où le français dit « le deux mai » : am zweiten Mai, am zwanzigsten Juni. Il finit en -ten jusqu’à 19 et en -sten à partir de 20, et premier et troisième sont irréguliers : am ersten, am dritten. Pour l’anniversaire, on dit Ich habe im Mai Geburtstag, « j’ai mon anniversaire en mai ».'
+      words:
+          [
+              Januar,
+              Februar,
+              März,
+              April,
+              Mai,
+              Juni,
+              Juli,
+              August,
+              September,
+              Oktober,
+              November,
+              Dezember,
+              Monat,
+              Monate,
+              im,
+              Geburtstag,
+              ersten,
+              zweiten,
+              dritten,
+              zehnten,
+              zwanzigsten,
+          ]
+      exercises:
+          - id: months-01
+            type: match
+            pairs:
+                - [Januar, janvier]
+                - [März, mars]
+                - [Mai, mai]
+                - [Juli, juillet]
+                - [Oktober, octobre]
+          - id: months-02
+            type: choose
+            prompt: Wann hast du Geburtstag?
+            choices: ['C’est quand, ton anniversaire ?', 'Quel âge as-tu ?', 'Quand est-ce que tu es libre ?']
+            answer: C’est quand, ton anniversaire ?
+          - id: months-03
+            type: gap
+            text: Mein Geburtstag ist ___ Juni.
+            translation: Mon anniversaire est en juin.
+            choices: [im, am, um]
+            answers: [im]
+          - id: months-04
+            type: translate
+            from: de
+            prompt: Ich habe am ersten April Geburtstag.
+            answers:
+                [
+                    '[Mon anniversaire est|C’est mon anniversaire|J’ai mon anniversaire|Je fête mon anniversaire] le [premier|1er] avril.',
+                ]
+          - id: months-05
+            type: build
+            from: fr
+            prompt: Le cours commence le trois mai.
+            answer: Der Kurs beginnt am dritten Mai.
+            distractors: [im, ersten]
+          - {
+                id: months-06,
+                type: listen,
+                mode: type,
+                text: Im Dezember habe ich frei.,
+                translation: 'En décembre, je suis en congé.',
+            }
+          - id: months-07
+            type: match
+            pairs:
+                - [ersten, premier]
+                - [zweiten, deux (le deux)]
+                - [dritten, trois (le trois)]
+                - [zehnten, dix (le dix)]
+                - [zwanzigsten, vingt (le vingt)]
+          - id: months-08
+            type: translate
+            from: fr
+            prompt: En août, je ne travaille pas.
+            answers: [Im August arbeite ich nicht., Ich arbeite im August nicht.]
+          - id: months-09
+            type: gap
+            text: Ein Jahr hat zwölf ___.
+            translation: Une année a douze mois.
+            answers: [Monate]
+          - id: months-10
+            type: choose
+            from: fr
+            prompt: le vingt juillet
+            choices: [am zwanzigsten Juli, im zwanzigsten Juli, am zwanzig Juli]
+            answer: am zwanzigsten Juli
+          - id: months-11
+            type: translate
+            from: fr
+            prompt: Quand est votre anniversaire ? (poli)
+            answers: ['Wann haben Sie Geburtstag?', 'Wann ist Ihr Geburtstag?']
+          - {
+                id: months-12,
+                type: speak,
+                text: Ich habe im September Geburtstag.,
+                translation: Mon anniversaire est en septembre.,
+            }
+    - id: often
+      title: Toujours, souvent, jamais
+      tip: 'Immer, oft, manchmal et nie se placent en général après le verbe : Ich gehe oft ins Kino. Si l’un d’eux vient en tête, le verbe suit tout de suite : Manchmal gehe ich ins Kino. Nie suffit à la négation, sans nicht : Ich arbeite nie am Sonntag. Leider, « malheureusement », sert à dire non poliment.'
+      words:
+          [immer, oft, manchmal, nie, leider, vielleicht, morgens, abends, heute Abend, gehe, gehst, ins, Kino, Party]
+      exercises:
+          - id: often-01
+            type: choose
+            prompt: Ich gehe oft ins Kino.
+            choices: [Je vais souvent au cinéma., Je ne vais jamais au cinéma., Je vais parfois au cinéma.]
+            answer: Je vais souvent au cinéma.
+          - id: often-02
+            type: match
+            pairs:
+                - [immer, toujours]
+                - [oft, souvent]
+                - [manchmal, parfois]
+                - [nie, jamais]
+                - [leider, malheureusement]
+          - id: often-03
+            type: gap
+            text: Manchmal ___ ich ins Kino.
+            translation: Parfois, je vais au cinéma.
+            choices: [gehe, gehen, geht]
+            answers: [gehe]
+          - id: often-04
+            type: translate
+            from: de
+            prompt: Hast du heute Abend Zeit?
+            answers:
+                [
+                    'Tu es libre ce soir ?',
+                    'Tu as le temps ce soir ?',
+                    '[Est-ce que tu es libre|Es-tu libre|Est-ce que tu as le temps|As-tu le temps] ce soir ?',
+                ]
+          - id: often-05
+            type: translate
+            from: de
+            prompt: Leider nicht. Vielleicht am Samstag?
+            answers: ['[Malheureusement|Désolé], non. Peut-être samedi ?', 'Malheureusement pas. Peut-être samedi ?']
+          - id: often-06
+            type: build
+            from: fr
+            prompt: Le matin, je bois toujours du café.
+            answer: Morgens trinke ich immer Kaffee.
+            answers: [Ich trinke morgens immer Kaffee., Ich trinke immer morgens Kaffee.]
+            distractors: [trinkt, nie]
+          - id: often-07
+            type: listen
+            mode: pick
+            text: Gehst du heute Abend ins Kino?
+            translation: Tu vas au cinéma ce soir ?
+            choices:
+                ['Gehst du heute Abend ins Kino?', 'Gehst du morgen Abend ins Kino?', 'Gehen Sie heute Abend ins Kino?']
+          - id: often-08
+            type: translate
+            from: fr
+            prompt: Je ne travaille jamais le dimanche.
+            answers: [Ich arbeite nie am Sonntag., Am Sonntag arbeite ich nie., Ich arbeite am Sonntag nie.]
+          - id: often-09
+            type: gap
+            text: Wir ___ heute Abend ins Kino.
+            translation: Nous allons au cinéma ce soir.
+            answers: [gehen]
+          - id: often-10
+            type: choose
+            from: fr
+            prompt: Peut-être demain.
+            choices: [Vielleicht morgen., Leider morgen., Immer morgen.]
+            answer: Vielleicht morgen.
+          - id: often-11
+            type: translate
+            from: fr
+            prompt: Le soir, je vais souvent au cinéma.
+            answers: [Abends gehe ich oft ins Kino., Ich gehe abends oft ins Kino., Am Abend gehe ich oft ins Kino.]
+          - {
+                id: often-12,
+                type: speak,
+                text: Leider habe ich heute keine Zeit.,
+                translation: 'Malheureusement, je n’ai pas le temps aujourd’hui.',
+            }
+reading:
+    title: Eine Woche mit Sophie
+    text: |
+        Ich heiße Sophie und ich wohne in Wien. Am Montag, am Dienstag und am Mittwoch arbeite ich von acht bis vier.
+        Am Donnerstag arbeite ich bis halb eins. Abends um sieben Uhr beginnt mein Kurs.
+        Am Freitag gehe ich abends oft ins Kino, manchmal mit Lukas. Der Film beginnt um Viertel nach acht, aber Lukas kommt immer zu spät.
+        Am Wochenende habe ich frei. Am Samstag ist eine Party. Die Party beginnt um neun.
+        Am Sonntag habe ich Zeit für meine Familie. Mein Bruder hat am dritten Mai Geburtstag. Er ist zwanzig.
+        Und du? Wann arbeitest du? Wann hast du Zeit?
+test:
+    - id: time-test-01
+      type: gap
+      text: Es ist ___ drei.
+      translation: Il est deux heures et demie.
+      choices: [halb, Viertel, nach]
+      answers: [halb]
+    - id: time-test-02
+      type: translate
+      from: fr
+      prompt: Aujourd’hui, je travaille jusqu’à six heures.
+      answers:
+          [
+              Heute arbeite ich bis sechs.,
+              Ich arbeite heute bis sechs.,
+              Heute arbeite ich bis sechs Uhr.,
+              Ich arbeite heute bis sechs Uhr.,
+          ]
+    - id: time-test-03
+      type: choose
+      from: fr
+      prompt: Vendredi, je vais au cinéma.
+      choices: [Am Freitag gehe ich ins Kino., Am Freitag ich gehe ins Kino., Im Freitag gehe ich ins Kino.]
+      answer: Am Freitag gehe ich ins Kino.
+    - id: time-test-04
+      type: build
+      from: fr
+      prompt: Quand commence le film ?
+      answer: Wann beginnt der Film?
+      distractors: [beginnen, um]
+    - id: time-test-05
+      type: translate
+      from: de
+      prompt: Ich habe im Juli Geburtstag.
+      answers: [Mon anniversaire est en juillet., '[C’est|J’ai] mon anniversaire en juillet.']
+    - id: time-test-06
+      type: gap
+      text: Der Kurs beginnt ___ zehnten Oktober.
+      translation: Le cours commence le dix octobre.
+      choices: [am, im, um]
+      answers: [am]
+    - {
+          id: time-test-07,
+          type: listen,
+          mode: type,
+          text: Es ist Viertel vor elf.,
+          translation: Il est onze heures moins le quart.,
+      }
+    - id: time-test-08
+      type: translate
+      from: fr
+      prompt: Je n’ai jamais le temps.
+      answers: [Ich habe nie Zeit.]
+    - id: time-test-09
+      type: choose
+      prompt: Leider nicht.
+      choices: ['Malheureusement, non.', Peut-être pas., Jamais.]
+      answer: Malheureusement, non.
+    - id: time-test-10
+      type: gap
+      text: Am Samstag ___ ich frei.
+      translation: Samedi, je ne travaille pas.
+      answers: [habe]
