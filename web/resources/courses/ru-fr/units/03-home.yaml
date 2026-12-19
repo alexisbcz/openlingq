@@ -1,0 +1,498 @@
+id: home
+title: Les objets et la maison
+description: Nommer les objets d’un appartement, et apprendre les trois genres, « mon » et « ton », les adjectifs et le pluriel.
+cefr: A1
+words:
+    - { text: стол, gloss: table ; bureau }
+    - { text: стул, gloss: chaise }
+    - { text: телефо́н, gloss: téléphone }
+    - { text: кни́га, gloss: livre }
+    - { text: ко́мната, gloss: pièce ; chambre }
+    - { text: ку́хня, gloss: cuisine }
+    - { text: окно́, gloss: fenêtre }
+    - { text: кре́сло, gloss: fauteuil }
+    - { text: письмо́, gloss: lettre (qu’on envoie) }
+    - { text: оно́, gloss: il ; elle (une chose neutre) }
+    - { text: моё, gloss: mon ; ma (avec un mot neutre) }
+    - { text: твой, gloss: ton ; ta (à un ami ; avec un mot masculin) }
+    - { text: твоя́, gloss: ton ; ta (à un ami ; avec un mot féminin) }
+    - { text: твоё, gloss: ton ; ta (à un ami ; avec un mot neutre) }
+    - { text: ваш, gloss: votre (poli ou pluriel ; avec un mot masculin) }
+    - { text: ва́ша, gloss: votre (poli ou pluriel ; avec un mot féminin) }
+    - { text: ва́ше, gloss: votre (poli ou pluriel ; avec un mot neutre) }
+    - { text: его́, gloss: son ; sa ; ses (à lui) ; le (complément) }
+    - { text: её, gloss: son ; sa ; ses (à elle) ; la (complément) }
+    - { text: кварти́ра, gloss: appartement }
+    - { text: маши́на, gloss: voiture }
+    - { text: но́вый, gloss: nouveau ; neuf }
+    - { text: но́вая, gloss: nouvelle ; neuve (avec un mot féminin), lemma: но́вый }
+    - { text: но́вое, gloss: nouveau ; neuf (avec un mot neutre), lemma: но́вый }
+    - { text: ста́рый, gloss: vieux ; ancien }
+    - { text: ста́рая, gloss: vieille (avec un mot féminin), lemma: ста́рый }
+    - { text: ста́рое, gloss: vieux (avec un mot neutre), lemma: ста́рый }
+    - { text: большо́й, gloss: grand ; gros }
+    - { text: больша́я, gloss: grande (avec un mot féminin), lemma: большо́й }
+    - { text: большо́е, gloss: grand (avec un mot neutre), lemma: большо́й }
+    - { text: ма́ленький, gloss: petit }
+    - { text: ма́ленькая, gloss: petite (avec un mot féminin), lemma: ма́ленький }
+    - { text: ма́ленькое, gloss: petit (avec un mot neutre), lemma: ма́ленький }
+    - { text: хоро́ший, gloss: bon ; bien }
+    - { text: хоро́шая, gloss: bonne (avec un mot féminin), lemma: хоро́ший }
+    - { text: хоро́шее, gloss: bon (avec un mot neutre), lemma: хоро́ший }
+    - { text: краси́вый, gloss: beau ; joli }
+    - { text: краси́вая, gloss: belle ; jolie (avec un mot féminin), lemma: краси́вый }
+    - { text: у нас, gloss: nous avons ; chez nous }
+    - { text: нас, gloss: nous (complément) }
+    - { text: но, gloss: mais }
+    - { text: столы́, gloss: tables, lemma: стол }
+    - { text: кни́ги, gloss: livres, lemma: кни́га }
+    - { text: ко́мнаты, gloss: pièces ; chambres, lemma: ко́мната }
+    - { text: о́кна, gloss: fenêtres, lemma: окно́ }
+    - { text: телефо́ны, gloss: téléphones, lemma: телефо́н }
+    - { text: ключ, gloss: clé }
+    - { text: ключи́, gloss: clés, lemma: ключ }
+    - { text: мои́, gloss: mes (avec un mot pluriel), lemma: мой }
+    - { text: твои́, gloss: tes (à un ami ; avec un mot pluriel), lemma: твой }
+    - { text: но́вые, gloss: nouveaux ; neufs (avec un mot pluriel), lemma: но́вый }
+    - { text: ста́рые, gloss: vieux (avec un mot pluriel), lemma: ста́рый }
+    - { text: больши́е, gloss: grands (avec un mot pluriel), lemma: большо́й }
+    - { text: ма́ленькие, gloss: petits (avec un mot pluriel), lemma: ма́ленький }
+    - { text: ва́ши, gloss: vos (poli ou pluriel ; avec un mot pluriel), lemma: ваш }
+    - { text: на́ши, gloss: nos (avec un mot pluriel), lemma: наш }
+    - { text: наш, gloss: notre (avec un mot masculin) }
+    - { text: како́й, gloss: quel ; quel genre de (un mot masculin) }
+    - { text: кака́я, gloss: quelle ; quel genre de (un mot féminin), lemma: како́й }
+    - { text: како́е, gloss: quel ; quel genre de (un mot neutre), lemma: како́й }
+    - { text: каки́е, gloss: quels ; quelles (un mot pluriel), lemma: како́й }
+    - { text: здесь, gloss: ici }
+    - { text: на́ша, gloss: notre (avec un mot féminin), lemma: наш }
+    - { text: на́ше, gloss: notre (avec un mot neutre), lemma: наш }
+    - { text: спа́льня, gloss: chambre (à coucher) }
+    - { text: дива́н, gloss: canapé }
+    - { text: крова́ть, gloss: lit }
+    - { text: шкаф, gloss: armoire ; placard }
+lessons:
+    - id: gender
+      title: Masculin, féminin ou neutre
+      tip: 'Chaque nom russe est masculin, féminin ou neutre, et c’est sa terminaison qui l’indique en général. La plupart des noms terminés par une consonne sont masculins (стол), ceux en -а ou -я féminins (кни́га, ку́хня), ceux en -о ou -е neutres (окно́, мо́ре). Les mots en -ь peuvent être l’un ou l’autre : день est masculin, ночь féminin. Ne vous fiez pas au français : стол, « la table », est masculin, кни́га, « le livre », féminin, et окно́, « la fenêtre », neutre. Он, она́ et оно́ veulent tous dire « il » ou « elle » pour les choses.'
+      words: [стол, стул, телефо́н, кни́га, ко́мната, ку́хня, окно́, кре́сло, письмо́, оно́]
+      exercises:
+          - id: gender-01
+            type: match
+            pairs:
+                - [стол, table]
+                - [стул, chaise]
+                - [кни́га, livre]
+                - [окно́, fenêtre]
+                - [ку́хня, cuisine]
+          - id: gender-02
+            type: choose
+            prompt: Где кни́га? Вот она́.
+            choices: ['Où est le livre ? Le voici.', 'Où est la table ? La voici.', 'Où est ma sœur ? La voici.']
+            answer: Où est le livre ? Le voici.
+          - id: gender-03
+            type: gap
+            text: Где окно́? Вот ___.
+            translation: Où est la fenêtre ? La voilà.
+            choices: [оно́, он, она́]
+            answers: [оно́]
+          - id: gender-04
+            type: gap
+            text: Где телефо́н? Вот ___.
+            translation: Où est le téléphone ? Le voici.
+            choices: [он, она́, оно́]
+            answers: [он]
+          - id: gender-05
+            type: gap
+            text: Где ко́мната? Вот ___.
+            translation: Où est la pièce ? La voici.
+            choices: [она́, он, оно́]
+            answers: [она́]
+          - id: gender-06
+            type: listen
+            mode: pick
+            text: Э́то кре́сло.
+            translation: C’est un fauteuil.
+            choices: [Э́то кре́сло., Э́то кни́га., Э́то письмо́.]
+          - id: gender-07
+            type: translate
+            prompt: Где стул? Вот он.
+            answers:
+                ['Où est la chaise ? [La voici|La voilà|Elle est là|Elle est ici|Voici la chaise|Voilà la chaise].']
+          - id: gender-08
+            type: translate
+            from: fr
+            prompt: Voici la lettre.
+            answers: [Вот письмо́.]
+          - id: gender-09
+            type: build
+            from: fr
+            prompt: C’est la cuisine, et ça, c’est la pièce.
+            answer: Э́то ку́хня, а э́то ко́мната.
+            distractors: [она́, оно́]
+          - { id: gender-10, type: listen, mode: type, text: 'Где мой телефо́н?', translation: 'Où est mon téléphone ?' }
+          - id: gender-11
+            type: choose
+            from: fr
+            prompt: La fenêtre
+            choices: [окно́, стол, кни́га]
+            answer: окно́
+          - { id: gender-12, type: speak, text: Вот стол и стул., translation: Voici une table et une chaise. }
+    - id: whose
+      title: Mon, ton, son
+      tip: 'Мой, твой et ваш changent de terminaison avec le genre de ce qui est possédé, comme « mon » et « ma » : мой стол, моя́ кни́га, моё окно́. Твой est le « ton » qu’on dit à un ami, ваш le « votre » poli ou pluriel. Mais « son » et « sa » fonctionnent autrement : le russe regarde le possesseur, pas l’objet. Его́ veut dire « son », « sa » ou « ses » à lui, её « son », « sa » ou « ses » à elle, et ils ne changent jamais : его́ маши́на, « sa voiture » (à lui), её дом, « sa maison » (à elle). Dans его́, le г se prononce в : « iéVO ».'
+      words: [моё, твой, твоя́, твоё, ваш, ва́ша, ва́ше, его́, её, кварти́ра, маши́на]
+      exercises:
+          - id: whose-01
+            type: match
+            pairs:
+                - [кварти́ра, appartement]
+                - [маши́на, voiture]
+                - [его́, 'son, sa (à lui)']
+                - [её, 'son, sa (à elle)']
+          - id: whose-02
+            type: gap
+            text: Э́то ___ письмо́.
+            translation: C’est ma lettre.
+            choices: [моё, мой, моя́]
+            answers: [моё]
+          - id: whose-03
+            type: gap
+            text: Где ___ кни́га?
+            translation: Où est ton livre ?
+            choices: [твоя́, твой, твоё]
+            answers: [твоя́]
+          - id: whose-04
+            type: gap
+            text: Э́то ___ маши́на?
+            translation: C’est votre voiture ?
+            answers: [ва́ша]
+          - id: whose-05
+            type: choose
+            from: fr
+            prompt: Votre appartement
+            choices: [ва́ша кварти́ра, ваш кварти́ра, ва́ше кварти́ра]
+            answer: ва́ша кварти́ра
+          - id: whose-06
+            type: translate
+            prompt: Э́то его́ кварти́ра, а э́то её маши́на.
+            answers: ['[C’est|Voici] son appartement[ à lui|], et [c’est|voici|voilà|ça, c’est] sa voiture[ à elle|].']
+          - id: whose-07
+            type: build
+            from: fr
+            prompt: Où est votre téléphone ?
+            answer: Где ваш телефо́н?
+            distractors: [ва́ша, твой]
+          - id: whose-08
+            type: translate
+            from: fr
+            prompt: C’est ton fauteuil ?
+            answers: ['Э́то твоё кре́сло?']
+          - id: whose-09
+            type: listen
+            mode: pick
+            text: Э́то твой стул?
+            translation: C’est ta chaise ?
+            choices: ['Э́то твой стул?', 'Э́то твоя́ кни́га?', 'Э́то твоё письмо́?']
+          - { id: whose-10, type: listen, mode: type, text: Её муж до́ма., translation: Son mari est à la maison. }
+          - id: whose-11
+            type: translate
+            prompt: Ва́ше окно́ там.
+            answers: ['Votre fenêtre est [là-bas|là].']
+          - { id: whose-12, type: speak, text: Э́то моя́ кварти́ра., translation: C’est mon appartement. }
+    - id: adjectives
+      title: Grand et petit
+      tip: 'Comme en français, les adjectifs s’accordent avec leur nom, mais avec le genre russe : но́вый дом, но́вая кварти́ра, но́вое окно́, alors qu’on dit « une nouvelle maison » et « un nouvel appartement ». La terminaison du masculin est -ый, ou -ой quand elle est accentuée (большо́й), ou -ий après к, г, х, ж, ш, щ et ч (ма́ленький, хоро́ший). L’adjectif se place avant le nom. Et il n’y a pas de verbe « être » au présent : Дом большо́й veut dire « la maison est grande ».'
+      words:
+          [
+              но́вый,
+              но́вая,
+              но́вое,
+              ста́рый,
+              ста́рая,
+              ста́рое,
+              большо́й,
+              больша́я,
+              большо́е,
+              ма́ленький,
+              ма́ленькая,
+              ма́ленькое,
+              хоро́ший,
+              хоро́шая,
+              хоро́шее,
+              краси́вый,
+              краси́вая,
+              у нас,
+              нас,
+              но,
+          ]
+      exercises:
+          - id: adjectives-01
+            type: match
+            pairs:
+                - [но́вый, nouveau]
+                - [ста́рый, vieux]
+                - [большо́й, grand]
+                - [ма́ленький, petit]
+                - [краси́вый, beau]
+          - id: adjectives-02
+            type: gap
+            text: Э́то ___ кварти́ра.
+            translation: C’est un nouvel appartement.
+            choices: [но́вая, но́вый, но́вое]
+            answers: [но́вая]
+          - id: adjectives-03
+            type: gap
+            text: У нас ма́ленькое ___.
+            translation: Nous avons une petite fenêtre.
+            choices: [окно́, ку́хня, стол]
+            answers: [окно́]
+          - id: adjectives-04
+            type: gap
+            text: Мой дом ___.
+            translation: Ma maison est grande.
+            choices: [большо́й, больша́я, большо́е]
+            answers: [большо́й]
+          - id: adjectives-05
+            type: choose
+            prompt: Ста́рое кре́сло
+            choices: [un vieux fauteuil, un nouveau fauteuil, une vieille chaise]
+            answer: un vieux fauteuil
+          - id: adjectives-06
+            type: translate
+            prompt: Ку́хня ма́ленькая, но хоро́шая.
+            answers: ['La cuisine est petite, mais [bien|agréable|sympa|pas mal|jolie|bonne].']
+          - id: adjectives-07
+            type: build
+            from: fr
+            prompt: Ma voiture est vieille.
+            answer: Моя́ маши́на ста́рая.
+            distractors: [мой, ста́рый]
+          - id: adjectives-08
+            type: translate
+            from: fr
+            prompt: La pièce est belle.
+            answers: [Ко́мната краси́вая.]
+          - id: adjectives-09
+            type: listen
+            mode: pick
+            text: Э́то хоро́шая кни́га.
+            translation: C’est un bon livre.
+            choices: [Э́то хоро́шая кни́га., Э́то хоро́ший стол., Э́то хоро́шее кре́сло.]
+          - {
+                id: adjectives-10,
+                type: listen,
+                mode: type,
+                text: Э́то большо́е окно́.,
+                translation: C’est une grande fenêtre.,
+            }
+          - id: adjectives-11
+            type: translate
+            prompt: Мой телефо́н ста́рый, а твой но́вый.
+            answers: ['Mon téléphone est [vieux|ancien], [et|mais|alors que|tandis que] le tien est [nouveau|neuf].']
+          - { id: adjectives-12, type: speak, text: Краси́вая у́лица!, translation: Quelle belle rue ! }
+    - id: plurals
+      title: Deux et plus
+      tip: 'La plupart des noms masculins et féminins forment leur pluriel en -ы : стол, столы́ ; ко́мната, ко́мнаты. Après к, г, х, ж, ш, щ et ч, on écrit -и : кни́га, кни́ги. Les noms neutres prennent -а : окно́, о́кна. Contrairement au -s du français, cette terminaison se prononce, et l’accent tonique se déplace souvent. Au pluriel, les adjectifs se terminent en -ые ou -ие pour tous les genres, et мой devient мои́.'
+      words:
+          [
+              столы́,
+              кни́ги,
+              ко́мнаты,
+              о́кна,
+              телефо́ны,
+              ключ,
+              ключи́,
+              мои́,
+              твои́,
+              но́вые,
+              ста́рые,
+              больши́е,
+              ма́ленькие,
+              ва́ши,
+              на́ши,
+              наш,
+          ]
+      exercises:
+          - id: plurals-01
+            type: match
+            pairs:
+                - [ключ, clé]
+                - [ключи́, clés]
+                - [кни́ги, livres]
+                - [о́кна, fenêtres]
+          - id: plurals-02
+            type: gap
+            text: Где мои́ ___?
+            translation: Où sont mes clés ?
+            choices: [ключи́, ключ]
+            answers: [ключи́]
+          - id: plurals-03
+            type: gap
+            text: Э́то ___ кни́ги.
+            translation: Ce sont mes livres.
+            choices: [мои́, мой, моя́]
+            answers: [мои́]
+          - id: plurals-04
+            type: choose
+            prompt: Больши́е о́кна
+            choices: [de grandes fenêtres, une grande fenêtre, de petites fenêtres]
+            answer: de grandes fenêtres
+          - id: plurals-05
+            type: choose
+            from: fr
+            prompt: De nouveaux téléphones
+            choices: [но́вые телефо́ны, но́вый телефо́н, но́вые столы́]
+            answer: но́вые телефо́ны
+          - id: plurals-06
+            type: translate
+            prompt: Ко́мнаты ма́ленькие.
+            answers: ['Les [pièces|chambres] sont petites.']
+          - id: plurals-07
+            type: translate
+            from: fr
+            prompt: Où sont tes clés ?
+            answers: ['Где твои́ ключи́?']
+          - id: plurals-08
+            type: build
+            from: fr
+            prompt: Ce sont de vieux livres.
+            answer: Э́то ста́рые кни́ги.
+            distractors: [ста́рая, кни́га]
+          - id: plurals-09
+            type: listen
+            mode: pick
+            text: Вот ва́ши ключи́.
+            translation: Voici vos clés.
+            choices: [Вот ва́ши ключи́., Вот ваш ключ., Вот на́ши ключи́.]
+          - { id: plurals-10, type: listen, mode: type, text: Столы́ но́вые., translation: Les tables sont neuves. }
+          - id: plurals-11
+            type: translate
+            prompt: Мои́ ключи́ до́ма.
+            answers: ['Mes clés sont [à la maison|chez moi].']
+          - { id: plurals-12, type: speak, text: 'Где мои́ ключи́?', translation: 'Où sont mes clés ?' }
+    - id: flat
+      title: Mon appartement
+      tip: 'Како́й demande « quel ? » ou « quel genre de ? » et s’accorde comme un adjectif, à la manière de « quel » et « quelle » : како́й дом?, кака́я ку́хня?, како́е окно́?, каки́е ко́мнаты? Il sert aussi à s’exclamer : Како́й краси́вый дива́н!, « quel beau canapé ! ». Здесь et там veulent dire « ici » et « là-bas ».'
+      words: [како́й, кака́я, како́е, каки́е, здесь, на́ша, на́ше, спа́льня, дива́н, крова́ть, шкаф]
+      exercises:
+          - id: flat-01
+            type: match
+            pairs:
+                - [спа́льня, chambre]
+                - [дива́н, canapé]
+                - [крова́ть, lit]
+                - [шкаф, armoire]
+                - [здесь, ici]
+          - id: flat-02
+            type: gap
+            text: ___ у вас кварти́ра?
+            translation: Comment est votre appartement ?
+            choices: [Кака́я, Како́й, Како́е]
+            answers: [Кака́я]
+          - id: flat-03
+            type: gap
+            text: Здесь на́ша ___.
+            translation: Ici, c’est notre chambre.
+            choices: [спа́льня, дива́н, шкаф]
+            answers: [спа́льня]
+          - id: flat-04
+            type: choose
+            prompt: Како́й краси́вый дива́н!
+            choices: [Quel beau canapé !, 'Quel canapé est neuf ?', 'Où est le canapé ?']
+            answer: Quel beau canapé !
+          - id: flat-05
+            type: translate
+            prompt: Здесь ку́хня, а там спа́льня.
+            answers:
+                [
+                    '[Ici, c’est|Voici] la cuisine, et [là-bas, c’est|là, c’est|voilà] la chambre.',
+                    'La cuisine est ici, et la chambre est [là-bas|là].',
+                ]
+          - id: flat-06
+            type: translate
+            from: fr
+            prompt: Notre appartement est petit mais beau.
+            answers: ['На́ша кварти́ра ма́ленькая, но краси́вая.']
+          - id: flat-07
+            type: build
+            from: fr
+            prompt: Quels livres sont à vous ?
+            answer: Каки́е кни́ги ва́ши?
+            distractors: [кака́я, ваш]
+          - id: flat-08
+            type: listen
+            mode: pick
+            text: Кака́я больша́я крова́ть!
+            translation: Quel grand lit !
+            choices: [Кака́я больша́я крова́ть!, Како́й большо́й шкаф!, Како́е большо́е окно́!]
+          - { id: flat-09, type: listen, mode: type, text: На́ше окно́ здесь., translation: Notre fenêtre est ici. }
+          - id: flat-10
+            type: translate
+            prompt: Шкаф ста́рый, а крова́ть но́вая.
+            answers: ['[L’armoire est vieille|Le placard est vieux], [et|mais] le lit est [neuf|nouveau].']
+          - id: flat-11
+            type: choose
+            from: fr
+            prompt: Ici
+            choices: [здесь, там, где]
+            answer: здесь
+          - { id: flat-12, type: speak, text: 'Како́й у вас дом?', translation: 'Comment est votre maison ?' }
+reading:
+    title: На́ша кварти́ра
+    text: |
+        Здра́вствуйте! Меня́ зову́т Ле́на. Э́то на́ша кварти́ра.
+        Она́ не больша́я, но краси́вая.
+        Вот ку́хня. Ку́хня ма́ленькая, но здесь большо́е окно́.
+        Вот стол и стул.
+        А э́то ко́мната. Здесь дива́н, кре́сло и телефо́н. Кре́сло ста́рое, а дива́н но́вый.
+        Там моя́ спа́льня. Вот крова́ть и шкаф. Шкаф большо́й и о́чень ста́рый.
+        Э́то мой кот. Он то́же здесь. Он ма́ленький и о́чень краси́вый!
+        Где мои́ ключи́? А, вот они́!
+        Кака́я у вас кварти́ра? Больша́я? Но́вая?
+test:
+    - id: home-test-01
+      type: choose
+      prompt: Кре́сло
+      choices: [fauteuil, chaise, armoire]
+      answer: fauteuil
+    - id: home-test-02
+      type: choose
+      from: fr
+      prompt: Son téléphone (à elle)
+      choices: [её телефо́н, его́ телефо́н, мой телефо́н]
+      answer: её телефо́н
+    - id: home-test-03
+      type: gap
+      text: Где ___ маши́на?
+      translation: Où est notre voiture ?
+      choices: [на́ша, наш, на́ше]
+      answers: [на́ша]
+    - id: home-test-04
+      type: listen
+      mode: pick
+      text: Ва́ша ко́мната здесь.
+      translation: Votre chambre est ici.
+      choices: [Ва́ша ко́мната здесь., Ва́ше окно́ здесь., Ваш стол здесь.]
+    - id: home-test-05
+      type: translate
+      prompt: Его́ кварти́ра больша́я и но́вая.
+      answers: ['Son appartement est grand et [neuf|nouveau].']
+    - id: home-test-06
+      type: build
+      from: fr
+      prompt: Voici mes nouveaux livres.
+      answer: Вот мои́ но́вые кни́ги.
+      distractors: [моя́, но́вая]
+    - id: home-test-07
+      type: translate
+      from: fr
+      prompt: Où est la chambre à coucher ?
+      answers: ['Где спа́льня?']
+    - { id: home-test-08, type: listen, mode: type, text: Каки́е о́кна больши́е!, translation: Quelles grandes fenêtres ! }
+    - id: home-test-09
+      type: gap
+      text: Э́то ста́рое ___.
+      translation: C’est un vieux fauteuil.
+      choices: [кре́сло, стул, крова́ть]
+      answers: [кре́сло]
