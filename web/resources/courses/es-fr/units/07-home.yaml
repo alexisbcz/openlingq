@@ -1,0 +1,683 @@
+id: home
+title: La maison
+description: Décrire son logement et ses pièces, dire où sont les choses, et choisir entre ser et estar.
+cefr: A1
+
+words:
+    # Lesson rooms
+    - { text: hay, gloss: il y a }
+    - { text: apartamento, gloss: appartement }
+    - { text: piso, gloss: étage ; appartement (en Espagne) }
+    - { text: departamento, gloss: appartement (au Mexique et en Argentine) ; service }
+    - { text: habitación, gloss: chambre ; pièce }
+    - { text: habitaciones, gloss: chambres ; pièces, lemma: habitación }
+    - { text: cocina, gloss: cuisine }
+    - { text: baño, gloss: salle de bains ; toilettes }
+    - { text: baños, gloss: salles de bains, lemma: baño }
+    - { text: salón, gloss: salon ; séjour }
+    - { text: jardín, gloss: jardin }
+    - { text: ventana, gloss: fenêtre }
+    - { text: ventanas, gloss: fenêtres, lemma: ventana }
+
+    # Lesson furniture
+    - { text: mesa, gloss: table }
+    - { text: silla, gloss: chaise }
+    - { text: sillas, gloss: chaises, lemma: silla }
+    - { text: cama, gloss: lit }
+    - { text: sofá, gloss: canapé }
+    - { text: armario, gloss: armoire ; placard }
+    - { text: llave, gloss: clé }
+    - { text: llaves, gloss: clés, lemma: llave }
+    - { text: libros, gloss: livres, lemma: libro }
+    - { text: están, gloss: ils sont ; elles sont ; vous êtes (ustedes), lemma: estar }
+
+    # Lesson where-exactly
+    - { text: al lado de, gloss: à côté de }
+    - { text: lado, gloss: côté }
+    - { text: cerca de, gloss: près de }
+    - { text: cerca, gloss: près }
+    - { text: lejos de, gloss: loin de }
+    - { text: lejos, gloss: loin }
+    - { text: encima de, gloss: sur ; au-dessus de }
+    - { text: encima, gloss: dessus }
+    - { text: debajo de, gloss: sous }
+    - { text: debajo, gloss: dessous }
+    - { text: delante de, gloss: devant }
+    - { text: delante, gloss: devant }
+    - { text: detrás de, gloss: derrière }
+    - { text: detrás, gloss: derrière }
+    - { text: entre, gloss: entre ; parmi }
+    - { text: del, gloss: du (de + el) }
+    - { text: al, gloss: au (a + el) }
+
+    # Lesson describe
+    - { text: grande, gloss: grand }
+    - { text: grandes, gloss: grands ; grandes, lemma: grande }
+    - { text: bonito, gloss: joli ; beau }
+    - { text: bonita, gloss: jolie ; belle, lemma: bonito }
+    - { text: nuevo, gloss: nouveau ; neuf }
+    - { text: nueva, gloss: nouvelle ; neuve, lemma: nuevo }
+    - { text: nuevas, gloss: nouvelles ; neuves, lemma: nuevo }
+    - { text: nuevos, gloss: nouveaux ; neufs, lemma: nuevo }
+    - { text: viejo, gloss: vieux }
+    - { text: vieja, gloss: vieille, lemma: viejo }
+    - { text: cómodo, gloss: confortable ; à l’aise }
+    - { text: cómoda, gloss: confortable (avec un nom féminin) ; commode (le meuble), lemma: cómodo }
+    - { text: tranquilo, gloss: calme ; tranquille }
+    - { text: tranquila, gloss: calme ; tranquille (avec un nom féminin), lemma: tranquilo }
+    - { text: tenemos, gloss: nous avons, lemma: tener }
+
+    # Lesson ser-estar
+    - { text: limpio, gloss: propre }
+    - { text: limpia, gloss: propre (avec un nom féminin), lemma: limpio }
+    - { text: sucio, gloss: sale }
+    - { text: sucia, gloss: sale (avec un nom féminin), lemma: sucio }
+    - { text: abierto, gloss: ouvert }
+    - { text: abierta, gloss: ouverte, lemma: abierto }
+    - { text: cerrado, gloss: fermé }
+    - { text: cerrada, gloss: fermée, lemma: cerrado }
+    - { text: calle, gloss: rue }
+    - { text: barrio, gloss: quartier }
+    - { text: centro, gloss: centre ; centre-ville }
+    - { text: vecino, gloss: voisin }
+    - { text: vecina, gloss: voisine, lemma: vecino }
+    - { text: vecinos, gloss: voisins, lemma: vecino }
+    - { text: vecinas, gloss: voisines, lemma: vecino }
+
+lessons:
+    - id: rooms
+      title: Mon appartement
+      tip: >-
+          Hay, c’est « il y a », pour une chose comme pour plusieurs : hay una cocina, hay dos baños.
+          Attention au faux ami : una habitación est une chambre ou une pièce, pas une habitation. Ce cours dit
+          apartamento, compris partout ; l’Espagne dit aussi piso, le Mexique et l’Argentine departamento. Les
+          trois sont acceptés.
+      words:
+          [
+              hay,
+              apartamento,
+              piso,
+              departamento,
+              habitación,
+              habitaciones,
+              cocina,
+              baño,
+              baños,
+              salón,
+              jardín,
+              ventana,
+              ventanas,
+          ]
+      exercises:
+          - id: rooms-01
+            type: choose
+            prompt: Hay dos habitaciones.
+            choices: [Il y a deux chambres., Il y a une chambre., J’ai deux chambres.]
+            answer: Il y a deux chambres.
+
+          - id: rooms-02
+            type: match
+            pairs:
+                - [cocina, cuisine]
+                - [baño, salle de bains]
+                - [salón, salon]
+                - [jardín, jardin]
+                - [ventana, fenêtre]
+
+          - id: rooms-03
+            type: gap
+            text: En mi apartamento ___ una cocina pequeña.
+            translation: Dans mon appartement, il y a une petite cuisine.
+            choices: [hay, es, está]
+            answers: [hay]
+
+          - id: rooms-04
+            type: translate
+            from: es
+            prompt: Mi casa tiene un jardín.
+            answers: ['Ma maison a un jardin.', 'Chez moi, il y a un jardin.']
+
+          - id: rooms-05
+            type: build
+            from: fr
+            prompt: Il y a deux salles de bains dans l’appartement.
+            answer: Hay dos baños en el apartamento.
+            answers: [En el apartamento hay dos baños.]
+            distractors: [son, baño]
+
+          - id: rooms-06
+            type: listen
+            mode: pick
+            text: ¿Cuántas habitaciones hay?
+            translation: Combien de chambres y a-t-il ?
+            choices: ['¿Cuántas habitaciones hay?', '¿Cuántos baños hay?', '¿Cuántas ventanas hay?']
+
+          - id: rooms-07
+            type: translate
+            from: fr
+            prompt: Il y a un jardin ?
+            answers: ['¿Hay [un |]jardín?']
+
+          - id: rooms-08
+            type: choose
+            from: fr
+            prompt: J’habite dans un appartement.
+            choices: [Vivo en un apartamento., Vivo en una apartamento., Vivo en un jardín.]
+            answer: Vivo en un apartamento.
+
+          - id: rooms-09
+            type: translate
+            from: fr
+            prompt: Mon appartement a trois chambres.
+            answers: ['Mi [apartamento|piso|departamento] tiene tres habitaciones.']
+
+          - id: rooms-10
+            type: gap
+            text: La cocina tiene dos ___.
+            translation: La cuisine a deux fenêtres.
+            answers: [ventanas]
+
+          - id: rooms-11
+            type: translate
+            from: es
+            prompt: No hay salón.
+            answers: ['Il n’y a pas de salon.']
+
+          - id: rooms-12
+            type: speak
+            text: En mi casa hay una cocina, un baño y dos habitaciones.
+            translation: Dans ma maison, il y a une cuisine, une salle de bains et deux chambres.
+
+    - id: furniture
+      title: Où sont les clés ?
+      tip: >-
+          Pour dire où se trouve quelque chose, on emploie estar : el libro está en la mesa, « le livre est
+          sur la table ». Pour dire qu’il y a quelque chose quelque part, c’est hay : hay un libro en la
+          mesa. Estar va donc avec el et la, hay avec un, una ou un nombre. Notez que en sert aussi pour
+          « sur » : en la mesa.
+      words: [mesa, silla, sillas, cama, sofá, armario, llave, llaves, libros, están]
+      exercises:
+          - id: furniture-01
+            type: choose
+            prompt: ¿Dónde están las llaves?
+            choices: ['Où sont les clés ?', 'Où est la clé ?', 'Il y a des clés ?']
+            answer: Où sont les clés ?
+
+          - id: furniture-02
+            type: match
+            pairs:
+                - [mesa, table]
+                - [silla, chaise]
+                - [cama, lit]
+                - [sofá, canapé]
+                - [armario, armoire]
+
+          - id: furniture-03
+            type: gap
+            text: El libro ___ en la mesa.
+            translation: Le livre est sur la table.
+            choices: [está, hay, es]
+            answers: [está]
+
+          - id: furniture-04
+            type: gap
+            text: ___ un gato en el sofá.
+            translation: Il y a un chat sur le canapé.
+            choices: [Hay, Está]
+            answers: [Hay]
+
+          - id: furniture-05
+            type: translate
+            from: es
+            prompt: Las llaves están en la cocina.
+            answers: ['Les [clés|clefs] sont dans la cuisine.']
+
+          - id: furniture-06
+            type: build
+            from: fr
+            prompt: Il y a quatre chaises dans la cuisine.
+            answer: Hay cuatro sillas en la cocina.
+            answers: [En la cocina hay cuatro sillas.]
+            distractors: [están, silla]
+
+          - id: furniture-07
+            type: listen
+            mode: type
+            text: Mi teléfono está en la cama.
+            translation: Mon téléphone est sur le lit.
+
+          - id: furniture-08
+            type: translate
+            from: fr
+            prompt: Où est le canapé ?
+            answers: ['¿Dónde está el sofá?']
+
+          - id: furniture-09
+            type: choose
+            from: fr
+            prompt: Mes livres sont dans l’armoire.
+            choices: [Mis libros están en el armario., Mis libros hay en el armario., Mis libros son en el armario.]
+            answer: Mis libros están en el armario.
+
+          - id: furniture-10
+            type: translate
+            from: fr
+            prompt: Il y a un lit et une table.
+            answers: [Hay una cama y una mesa.]
+
+          - id: furniture-11
+            type: translate
+            from: es
+            prompt: ¿Hay sillas en el jardín?
+            answers: ['[Il y a|Est-ce qu’il y a|Y a-t-il] des chaises dans le jardin ?']
+
+          - id: furniture-12
+            type: speak
+            text: Las llaves están en la mesa.
+            translation: Les clés sont sur la table.
+
+    - id: where-exactly
+      title: À côté du canapé
+      tip: >-
+          Comme en français, de et a se contractent avec el : de + el = del, a + el = al, comme « du » et
+          « au » : al lado del sofá, « à côté du canapé ». Mais seulement avec el : la, los et las ne se
+          contractent jamais. Al lado de los libros, « à côté des livres ». Et le genre change parfois d’une
+          langue à l’autre : al lado de la cama, « à côté du lit ».
+      words:
+          [
+              al lado de,
+              lado,
+              cerca de,
+              cerca,
+              lejos de,
+              lejos,
+              encima de,
+              encima,
+              debajo de,
+              debajo,
+              delante de,
+              delante,
+              detrás de,
+              detrás,
+              entre,
+              del,
+              al,
+          ]
+      exercises:
+          - id: where-exactly-01
+            type: choose
+            prompt: El gato está debajo de la mesa.
+            choices: [Le chat est sous la table., Le chat est sur la table., Le chat est à côté de la table.]
+            answer: Le chat est sous la table.
+
+          - id: where-exactly-02
+            type: match
+            pairs:
+                - [cerca de, près de]
+                - [lejos de, loin de]
+                - [al lado de, à côté de]
+                - [debajo de, sous]
+                - [detrás de, derrière]
+                - [delante de, devant]
+
+          - id: where-exactly-03
+            type: gap
+            text: La silla está al lado ___ sofá.
+            translation: La chaise est à côté du canapé.
+            choices: [del, de el, de la]
+            answers: [del]
+
+          - id: where-exactly-04
+            type: translate
+            from: es
+            prompt: Vivo cerca de la universidad.
+            answers: ['[J’habite|Je vis] près de l’université.']
+
+          - id: where-exactly-05
+            type: build
+            from: fr
+            prompt: Le jardin est derrière la maison.
+            answer: El jardín está detrás de la casa.
+            distractors: [delante, del]
+
+          - id: where-exactly-06
+            type: listen
+            mode: pick
+            text: El baño está entre la cocina y el salón.
+            translation: La salle de bains est entre la cuisine et le salon.
+            choices:
+                [
+                    El baño está entre la cocina y el salón.,
+                    El baño está entre la cocina y la habitación.,
+                    El baño está al lado de la cocina.,
+                ]
+
+          - id: where-exactly-07
+            type: translate
+            from: fr
+            prompt: Mon école est loin de chez moi.
+            answers: ['Mi escuela está lejos de mi casa.']
+
+          - id: where-exactly-08
+            type: choose
+            from: fr
+            prompt: à côté du lit
+            choices: [al lado de la cama, al lado del cama, a lado de la cama]
+            answer: al lado de la cama
+
+          - id: where-exactly-09
+            type: gap
+            text: Mi libro está encima ___ la cama.
+            translation: Mon livre est sur le lit.
+            answers: [de]
+
+          - id: where-exactly-10
+            type: translate
+            from: fr
+            prompt: La table est devant le canapé.
+            answers: [La mesa está delante del sofá.]
+
+          - id: where-exactly-11
+            type: translate
+            from: es
+            prompt: ¿Está lejos?
+            answers: ['[C’est loin|Est-ce que c’est loin|Il est loin|Elle est loin] ?']
+
+          - id: where-exactly-12
+            type: speak
+            text: Mi casa está cerca de la escuela.
+            translation: Ma maison est près de l’école.
+
+    - id: describe
+      title: Un grand canapé confortable
+      tip: >-
+          En français, grand, petit, beau, nouveau et vieux se placent avant le nom ; en espagnol, presque
+          tous les adjectifs vont après : una casa grande, « une grande maison » ; un sofá nuevo, « un
+          nouveau canapé ». Ils s’accordent comme en français : dos habitaciones grandes. Ceux qui finissent
+          par -e, comme grande, sont les mêmes au masculin et au féminin.
+      words:
+          [
+              grande,
+              grandes,
+              bonito,
+              bonita,
+              nuevo,
+              nueva,
+              nuevas,
+              nuevos,
+              viejo,
+              vieja,
+              cómodo,
+              cómoda,
+              tranquilo,
+              tranquila,
+              tenemos,
+          ]
+      exercises:
+          - id: describe-01
+            type: choose
+            prompt: una casa bonita
+            choices: [une jolie maison, une grande maison, une maison neuve]
+            answer: une jolie maison
+
+          - id: describe-02
+            type: match
+            pairs:
+                - [grande, grand]
+                - [nuevo, neuf]
+                - [viejo, vieux]
+                - [cómodo, confortable]
+                - [tranquilo, calme]
+
+          - id: describe-03
+            type: gap
+            text: Tengo una cama ___.
+            translation: J’ai un lit neuf.
+            choices: [nueva, nuevo]
+            answers: [nueva]
+
+          - id: describe-04
+            type: gap
+            text: Las habitaciones son ___.
+            translation: Les chambres sont grandes.
+            choices: [grandes, grande]
+            answers: [grandes]
+
+          - id: describe-05
+            type: translate
+            from: es
+            prompt: Mi apartamento es pequeño, pero muy bonito.
+            answers: ['Mon appartement est petit, mais très [joli|beau|mignon|sympa].']
+
+          - id: describe-06
+            type: build
+            from: fr
+            prompt: Nous avons un vieux canapé.
+            answer: Tenemos un sofá viejo.
+            distractors: [vieja, una]
+
+          - id: describe-07
+            type: listen
+            mode: type
+            text: La cocina es grande y nueva.
+            translation: La cuisine est grande et neuve.
+
+          - id: describe-08
+            type: translate
+            from: fr
+            prompt: Le lit est très confortable.
+            answers: [La cama es muy cómoda.]
+
+          - id: describe-09
+            type: choose
+            from: fr
+            prompt: un grand jardin
+            choices: [un jardín grande, un grande jardín, una jardín grande]
+            answer: un jardín grande
+
+          - id: describe-10
+            type: translate
+            from: fr
+            prompt: Ma maison est vieille, mais confortable.
+            answers: ['Mi casa es vieja, pero cómoda.']
+
+          - id: describe-11
+            type: translate
+            from: es
+            prompt: Es una ciudad tranquila.
+            answers: ['C’est une ville [calme|tranquille|paisible].']
+
+          - id: describe-12
+            type: speak
+            text: Tenemos una casa nueva con un jardín grande.
+            translation: Nous avons une maison neuve avec un grand jardin.
+
+    - id: ser-estar
+      title: Propre, ouvert, au centre
+      tip: >-
+          Revoici ser et estar. Ser dit comment est une chose, ce qui la caractérise : la cocina es pequeña.
+          Estar dit comment elle est en ce moment, ou où elle se trouve : la cocina está sucia, la casa está
+          en el centro. Un petit test : si l’on peut ajouter « en ce moment » ou demander « où ? », c’est
+          estar.
+      words:
+          [
+              limpio,
+              limpia,
+              sucio,
+              sucia,
+              abierto,
+              abierta,
+              cerrado,
+              cerrada,
+              calle,
+              barrio,
+              centro,
+              vecino,
+              vecina,
+              vecinos,
+              vecinas,
+          ]
+      exercises:
+          - id: ser-estar-01
+            type: choose
+            prompt: La ventana está abierta.
+            choices: [La fenêtre est ouverte., La fenêtre est fermée., La fenêtre est neuve.]
+            answer: La fenêtre est ouverte.
+
+          - id: ser-estar-02
+            type: match
+            pairs:
+                - [limpio, propre]
+                - [sucio, sale]
+                - [abierto, ouvert]
+                - [cerrado, fermé]
+                - [calle, rue]
+
+          - id: ser-estar-03
+            type: gap
+            text: La cocina ___ muy sucia.
+            translation: La cuisine est très sale.
+            choices: [está, es]
+            answers: [está]
+
+          - id: ser-estar-04
+            type: gap
+            text: Mi casa ___ grande.
+            translation: Ma maison est grande.
+            choices: [es, está]
+            answers: [es]
+
+          - id: ser-estar-05
+            type: translate
+            from: es
+            prompt: La tienda está cerrada los domingos.
+            answers: ['Le magasin est fermé le dimanche.', 'La boutique est fermée le dimanche.']
+
+          - id: ser-estar-06
+            type: build
+            from: fr
+            prompt: Mon appartement est dans le centre.
+            answer: Mi apartamento está en el centro.
+            distractors: [es, del]
+
+          - id: ser-estar-07
+            type: listen
+            mode: pick
+            text: Mis vecinos son de Colombia.
+            translation: Mes voisins sont de Colombie.
+            choices: [Mis vecinos son de Colombia., Mis vecinas son de Colombia., Mi vecino es de Colombia.]
+
+          - id: ser-estar-08
+            type: translate
+            from: fr
+            prompt: La salle de bains est propre.
+            answers: [El baño está limpio.]
+
+          - id: ser-estar-09
+            type: translate
+            from: fr
+            prompt: J’habite dans une rue calme.
+            answers: ['[Yo |]vivo en una calle tranquila.']
+
+          - id: ser-estar-10
+            type: choose
+            from: fr
+            prompt: Le restaurant est ouvert ?
+            choices: ['¿Está abierto el restaurante?', '¿Es abierto el restaurante?', '¿Está abierta el restaurante?']
+            answer: ¿Está abierto el restaurante?
+
+          - id: ser-estar-11
+            type: gap
+            text: La ventana está ___.
+            translation: La fenêtre est fermée.
+            answers: [cerrada]
+
+          - id: ser-estar-12
+            type: translate
+            from: es
+            prompt: Mi vecina es profesora y vive al lado.
+            answers: ['Ma voisine est [professeure|professeur|prof|enseignante] et [elle |][habite|vit] à côté.']
+
+          - id: ser-estar-13
+            type: speak
+            text: El apartamento es bonito, pero está sucio.
+            translation: L’appartement est joli, mais il est sale.
+
+reading:
+    title: Mi apartamento nuevo
+    text: |
+        Hola, Laura:
+        ¡Tengo un apartamento nuevo! Está en el centro de Barcelona, en una calle muy tranquila.
+        El apartamento no es muy grande, pero es bonito y cómodo. Hay un salón, una cocina, un baño y dos habitaciones. El salón tiene dos ventanas grandes.
+        En mi habitación hay una cama, una mesa y una silla. El armario está al lado de la ventana.
+        La cocina es pequeña y vieja, pero está muy limpia.
+        Mis vecinos son de Perú. Tienen dos hijos y un perro. ¡El perro siempre está debajo de su mesa!
+        El apartamento está cerca de mi trabajo. ¡Estoy muy bien aquí!
+        ¿Y tu casa? ¿Cómo es?
+        Isabel
+
+test:
+    - id: home-test-01
+      type: choose
+      prompt: El sofá está al lado de la ventana.
+      choices: [Le canapé est à côté de la fenêtre., Le canapé est sous la fenêtre., Le canapé est loin de la fenêtre.]
+      answer: Le canapé est à côté de la fenêtre.
+
+    - id: home-test-02
+      type: gap
+      text: En la cocina ___ una mesa y cuatro sillas.
+      translation: Dans la cuisine, il y a une table et quatre chaises.
+      choices: [hay, está, están]
+      answers: [hay]
+
+    - id: home-test-03
+      type: translate
+      from: fr
+      prompt: Les clés sont sur la table.
+      answers: ['Las llaves están [en|encima de] la mesa.']
+
+    - id: home-test-04
+      type: translate
+      from: es
+      prompt: Vivo en una casa vieja con un jardín pequeño.
+      answers: ['[J’habite|Je vis] dans une vieille maison avec un petit jardin.']
+
+    - id: home-test-05
+      type: build
+      from: fr
+      prompt: La salle de bains est à côté de la cuisine.
+      answer: El baño está al lado de la cocina.
+      distractors: [es, del]
+
+    - id: home-test-06
+      type: listen
+      mode: type
+      text: La tienda está cerrada.
+      translation: Le magasin est fermé.
+
+    - id: home-test-07
+      type: choose
+      from: fr
+      prompt: deux chaises neuves
+      choices: [dos sillas nuevas, dos sillas nuevos, dos nueva sillas]
+      answer: dos sillas nuevas
+
+    - id: home-test-08
+      type: gap
+      text: El restaurante está cerca ___ hospital.
+      translation: Le restaurant est près de l’hôpital.
+      choices: [del, de la, de el]
+      answers: [del]
+
+    - id: home-test-09
+      type: translate
+      from: fr
+      prompt: Combien de chambres y a-t-il ?
+      answers: ['¿Cuántas habitaciones hay?']
+
+    - id: home-test-10
+      type: translate
+      from: es
+      prompt: Mi barrio es tranquilo y está lejos del centro.
+      answers:
+          - 'Mon quartier est [calme|tranquille] et [il |][est|se trouve] loin du [centre|centre-ville].'
