@@ -1,0 +1,911 @@
+id: what-if
+title: 'Que ferais-tu ?'
+description: 'Demander poliment, donner des conseils et imaginer avec le conditionnel, et dire ce que vous feriez si les choses étaient différentes.'
+cefr: B1
+
+words:
+    # Lesson would-like
+    - { text: gustaría, gloss: 'plairait (me gustaría : j’aimerais)', lemma: gustar }
+    - { text: gustarían, gloss: plairaient (devant un pluriel), lemma: gustar }
+    - { text: me gustaría, gloss: j’aimerais ; je voudrais }
+    - { text: encantaría, gloss: 'enchanterait (me encantaría : j’adorerais)', lemma: encantar }
+    - { text: preferiría, gloss: je préférerais, lemma: preferir }
+    - { text: piano, gloss: piano }
+    - { text: actor, gloss: acteur }
+    - { text: actriz, gloss: actrice }
+    - { text: isla, gloss: île }
+    - { text: dar la vuelta al mundo, gloss: faire le tour du monde }
+    - { text: estudiar en el extranjero, gloss: étudier à l’étranger }
+    - { text: gustó, gloss: 'a plu (me gustó : ça m’a plu)', lemma: gustar }
+    - { text: quisiera, gloss: je voudrais (très poli), lemma: querer }
+    - { text: unas, gloss: des ; quelques (au féminin), lemma: unos }
+    - { text: quedarme, gloss: rester (moi-même), lemma: quedarse }
+
+    # Lesson could-you
+    - { text: podría, gloss: je pourrais ; il pourrait ; pourriez-vous (usted), lemma: poder }
+    - { text: podrías, gloss: tu pourrais ; pourrais-tu, lemma: poder }
+    - { text: podríamos, gloss: nous pourrions, lemma: poder }
+    - { text: importar, gloss: importer ; avoir de l’importance ; déranger }
+    - { text: importaría, gloss: 'dérangerait (¿te importaría… ? : ça te dérangerait de… ?)', lemma: importar }
+    - { text: sería, gloss: je serais ; ce serait, lemma: ser }
+    - { text: ayudarme, gloss: m’aider, lemma: ayudar }
+    - { text: repetir, gloss: répéter }
+    - { text: despacio, gloss: lentement }
+    - { text: bajar, gloss: descendre ; baisser }
+    - { text: volumen, gloss: volume ; son }
+    - { text: cambiar de habitación, gloss: changer de chambre }
+    - { text: decirme, gloss: me dire, lemma: decir }
+    - { text: estaría, gloss: 'je serais ; ce serait (où, comment)', lemma: estar }
+    - { text: perdone, gloss: excusez-moi ; pardon (usted), lemma: perdonar }
+    - { text: perdonar, gloss: pardonner ; excuser }
+    - { text: importa, gloss: 'ça importe (¿te importa… ? : ça te dérange de… ?)', lemma: importar }
+    - { text: importó, gloss: ça a compté, lemma: importar }
+    - { text: repetirlo, gloss: le répéter, lemma: repetir }
+    - { text: podríais, gloss: 'vous pourriez (à plusieurs, en Espagne)', lemma: poder }
+
+    # Lesson would
+    - { text: viviría, gloss: je vivrais ; j’habiterais, lemma: vivir }
+    - { text: viajaría, gloss: je voyagerais, lemma: viajar }
+    - { text: viajarías, gloss: tu voyagerais, lemma: viajar }
+    - { text: compraría, gloss: j’achèterais, lemma: comprar }
+    - { text: trabajaría, gloss: je travaillerais, lemma: trabajar }
+    - { text: iría, gloss: j’irais, lemma: ir }
+    - { text: dejaría, gloss: je laisserais ; j’arrêterais (dejaría de), lemma: dejar }
+    - { text: tendría, gloss: j’aurais ; il aurait, lemma: tener }
+    - { text: haría, gloss: je ferais, lemma: hacer }
+    - { text: harías, gloss: tu ferais, lemma: hacer }
+    - { text: diría, gloss: je dirais, lemma: decir }
+    - { text: saldría, gloss: je sortirais ; je partirais, lemma: salir }
+    - { text: vendría, gloss: il viendrait ; je viendrais, lemma: venir }
+    - { text: sabría, gloss: je saurais, lemma: saber }
+    - { text: habría, gloss: il y aurait, lemma: haber }
+    - { text: daría, gloss: je donnerais, lemma: dar }
+    - { text: lotería, gloss: loterie ; loto }
+    - { text: millón, gloss: million }
+    - { text: millones, gloss: millions, lemma: millón }
+    - { text: mitad, gloss: moitié }
+    - { text: jefe, gloss: patron ; chef }
+
+    # Lesson should
+    - { text: yo que tú, gloss: à ta place }
+    - { text: yo en tu lugar, gloss: à ta place }
+    - { text: lugar, gloss: lieu ; endroit ; place }
+    - { text: deberías, gloss: tu devrais, lemma: deber }
+    - { text: debería, gloss: je devrais ; il devrait ; vous devriez (usted), lemma: deber }
+    - { text: tendrías, gloss: 'tu aurais (tendrías que : tu devrais)', lemma: tener }
+    - { text: hablaría, gloss: je parlerais, lemma: hablar }
+    - { text: buscaría, gloss: je chercherais, lemma: buscar }
+    - { text: llamaría, gloss: j’appellerais, lemma: llamar }
+    - { text: esperaría, gloss: j’attendrais, lemma: esperar }
+    - { text: aceptar, gloss: accepter }
+    - { text: aceptaría, gloss: j’accepterais, lemma: aceptar }
+    - { text: oferta, gloss: offre }
+    - { text: hablarías, gloss: tu parlerais, lemma: hablar }
+    - { text: esperaré, gloss: j’attendrai, lemma: esperar }
+    - { text: llamarías, gloss: tu appellerais, lemma: llamar }
+
+    # Lesson if-i-had
+    - { text: tuviera, gloss: si j’avais ; s’il avait (si tuviera), lemma: tener }
+    - { text: tuvieras, gloss: si tu avais (si tuvieras), lemma: tener }
+    - { text: fuera, gloss: si j’étais ; s’il était (si fuera) ; dehors, lemma: ser }
+    - { text: fueras, gloss: si tu étais (si fueras) ; que tu ailles (que fueras), lemma: ser }
+    - { text: pudiera, gloss: si je pouvais ; s’il pouvait (si pudiera), lemma: poder }
+    - { text: viviera, gloss: si je vivais ; s’il vivait (si viviera), lemma: vivir }
+    - { text: ganara, gloss: si je gagnais ; s’il gagnait (si ganara), lemma: ganar }
+    - { text: ganaras, gloss: si tu gagnais (si ganaras), lemma: ganar }
+    - { text: hablara, gloss: si je parlais ; s’il parlait (si hablara), lemma: hablar }
+    - { text: supiera, gloss: si je savais ; s’il savait (si supiera), lemma: saber }
+    - { text: estuviera, gloss: 'si j’étais ; si c’était (si estuviera, d’estar)', lemma: estar }
+    - { text: hubiera, gloss: s’il y avait (si hubiera), lemma: haber }
+    - { text: si yo fuera tú, gloss: si j’étais toi }
+    - { text: resto, gloss: reste }
+    - { text: ahorrar, gloss: économiser ; épargner }
+    - { text: ahorraría, gloss: j’économiserais, lemma: ahorrar }
+    - { text: casa de campo, gloss: maison de campagne }
+    - { text: animal, gloss: animal }
+    - { text: animales, gloss: animaux, lemma: animal }
+    - { text: cosas así, gloss: des choses comme ça }
+    - { text: aprendería, gloss: j’apprendrais, lemma: aprender }
+    - { text: japonés, gloss: japonais }
+    - { text: ganaré, gloss: je gagnerai, lemma: ganar }
+    - { text: gano, gloss: je gagne, lemma: ganar }
+    - { text: ganas, gloss: 'tu gagnes ; envie (tener ganas : avoir envie)', lemma: ganar }
+    - { text: abriría, gloss: j’ouvrirais, lemma: abrir }
+    - { text: aburriría, gloss: je m’ennuierais (me aburriría), lemma: aburrirse }
+    - { text: ahorrarías, gloss: tu économiserais, lemma: ahorrar }
+    - { text: ayudaría, gloss: j’aiderais, lemma: ayudar }
+    - { text: gastar, gloss: dépenser }
+    - { text: gastarías, gloss: tu dépenserais, lemma: gastar }
+    - { text: jubilaría, gloss: je prendrais ma retraite (me jubilaría), lemma: jubilarse }
+    - { text: organización, gloss: organisation }
+    - { text: preferirías, gloss: tu préférerais, lemma: preferir }
+    - { text: pregunta, gloss: question ; il demande, lemma: preguntar }
+    - { text: quedara, gloss: s’il me restait (si me quedara dinero), lemma: quedar }
+    - { text: quedar, gloss: rester (il me reste) ; se retrouver ; donner rendez-vous }
+    - { text: querido, gloss: voulu ; cher (une personne), lemma: querer }
+    - { text: respuestas, gloss: réponses, lemma: respuesta }
+    - { text: seguiría, gloss: je continuerais, lemma: seguir }
+    - { text: sinceramente, gloss: sincèrement ; franchement }
+    - { text: taxista, gloss: chauffeur de taxi }
+    - { text: terminaría, gloss: je finirais, lemma: terminar }
+    - { text: rico, gloss: riche ; délicieux }
+
+lessons:
+    - id: would-like
+      title: J’aimerais…
+      tip: >-
+          Me gustaría, c’est « j’aimerais » ou « je voudrais » : me gustaría un café. Il se construit comme
+          gustar, « plaire » : c’est la chose désirée qui est le sujet, et le verbe s’accorde avec elle. Me
+          gustarían unas vacaciones, mot à mot « des vacances me plairaient ». Me encantaría, c’est
+          « j’adorerais », et preferiría, « je préférerais ». Pour commander très poliment, quisiera, « je
+          voudrais », marche aussi.
+      words:
+          [
+              gustaría,
+              gustarían,
+              me gustaría,
+              encantaría,
+              preferiría,
+              piano,
+              actor,
+              actriz,
+              isla,
+              dar la vuelta al mundo,
+              estudiar en el extranjero,
+              gustó,
+              quisiera,
+              unas,
+              quedarme,
+          ]
+      exercises:
+          - id: would-like-01
+            type: choose
+            prompt: Me gustaría aprender a tocar el piano.
+            choices:
+                - J’aimerais apprendre à jouer du piano.
+                - J’aime jouer du piano.
+                - J’ai appris à jouer du piano.
+            answer: J’aimerais apprendre à jouer du piano.
+
+          - id: would-like-02
+            type: match
+            pairs:
+                - [me gustaría, j’aimerais]
+                - [me encantaría, j’adorerais]
+                - [preferiría, je préférerais]
+                - [isla, île]
+                - [actriz, actrice]
+
+          - id: would-like-03
+            type: gap
+            text: '¿Te ___ venir conmigo al cine?'
+            translation: 'Ça te dirait de venir au cinéma avec moi ?'
+            choices: [gustaría, gusta, gustó]
+            answers: [gustaría]
+
+          - id: would-like-04
+            type: translate
+            from: es
+            prompt: A mi hermana le gustaría ser actriz.
+            answers:
+                - Ma sœur aimerait être actrice.
+                - Ma sœur voudrait être actrice.
+                - Ma sœur aimerait devenir actrice.
+                - Ma sœur voudrait devenir actrice.
+
+          - id: would-like-05
+            type: build
+            from: fr
+            prompt: Nous aimerions faire le tour du monde.
+            answer: Nos gustaría dar la vuelta al mundo.
+            distractors: [gusta, nosotros]
+
+          - id: would-like-06
+            type: listen
+            mode: type
+            text: Me encantaría vivir en una isla.
+            translation: J’adorerais vivre sur une île.
+
+          - id: would-like-07
+            type: translate
+            from: fr
+            prompt: 'Je voudrais un café, s’il vous plaît.'
+            answers:
+                - 'Me gustaría un café, por favor.'
+                - 'Quería un café, por favor.'
+                - 'Quisiera un café, por favor.'
+
+          - id: would-like-08
+            type: choose
+            from: fr
+            prompt: J’aimerais bien des vacances.
+            choices:
+                - Me gustarían unas vacaciones.
+                - Me gustaría unas vacaciones.
+                - Me gustan unas vacaciones.
+            answer: Me gustarían unas vacaciones.
+
+          - id: would-like-09
+            type: translate
+            from: es
+            prompt: Preferiría quedarme en casa esta noche.
+            answers:
+                - Je préférerais rester à la maison ce soir.
+                - 'Ce soir, je préférerais rester à la maison.'
+                - Je préférerais rester chez moi ce soir.
+
+          - id: would-like-10
+            type: gap
+            text: A mis padres les ___ visitar México.
+            translation: Mes parents adoreraient visiter le Mexique.
+            answers: [encantaría]
+
+          - id: would-like-11
+            type: translate
+            from: fr
+            prompt: 'Ça te plairait d’étudier à l’étranger ?'
+            answers: ['¿Te gustaría estudiar en el extranjero?']
+
+          - id: would-like-12
+            type: translate
+            from: es
+            prompt: Me gustaría hablar español como tú.
+            answers:
+                - J’aimerais parler espagnol comme toi.
+                - Je voudrais parler espagnol comme toi.
+                - J’aimerais parler l’espagnol comme toi.
+
+          - id: would-like-13
+            type: speak
+            text: Algún día me gustaría dar la vuelta al mundo.
+            translation: 'Un jour, j’aimerais faire le tour du monde.'
+
+    - id: could-you
+      title: 'Pourrais-tu m’aider ?'
+      tip: >-
+          Comme en français, le conditionnel rend une demande polie : ¿Podrías ayudarme?, « pourrais-tu
+          m’aider ? », est plus doux que ¿Puedes ayudarme?, et ¿Podría…? s’adresse à usted. Faux ami :
+          importar veut surtout dire « avoir de l’importance » et « déranger ». ¿Te importaría cerrar la
+          ventana?, c’est « ça te dérangerait de fermer la fenêtre ? ». Notez l’infinitif, sans de.
+      words:
+          [
+              podría,
+              podrías,
+              podríamos,
+              importar,
+              importaría,
+              sería,
+              ayudarme,
+              repetir,
+              despacio,
+              bajar,
+              volumen,
+              cambiar de habitación,
+              decirme,
+              estaría,
+              perdone,
+              perdonar,
+              importa,
+              importó,
+              repetirlo,
+              podríais,
+          ]
+      exercises:
+          - id: could-you-01
+            type: choose
+            prompt: '¿Podrías ayudarme con la maleta?'
+            choices:
+                - 'Tu pourrais m’aider avec la valise ?'
+                - 'Je peux t’aider avec la valise ?'
+                - 'Tu m’as aidé avec la valise ?'
+            answer: 'Tu pourrais m’aider avec la valise ?'
+
+          - id: could-you-02
+            type: match
+            pairs:
+                - [podría, je pourrais]
+                - [repetir, répéter]
+                - [despacio, lentement]
+                - [bajar, baisser]
+                - [volumen, volume]
+
+          - id: could-you-03
+            type: gap
+            text: '¿Le ___ hablar más despacio, por favor?'
+            translation: 'Ça vous dérangerait de parler plus lentement, s’il vous plaît ?'
+            choices: [importaría, importa, importó]
+            answers: [importaría]
+
+          - id: could-you-04
+            type: translate
+            from: es
+            prompt: '¿Podría decirme dónde está la estación?'
+            answers:
+                - 'Pourriez-vous me dire où est la gare ?'
+                - 'Vous pourriez me dire où est la gare ?'
+                - 'Pourriez-vous me dire où se trouve la gare ?'
+                - 'Vous pourriez me dire où se trouve la gare ?'
+
+          - id: could-you-05
+            type: build
+            from: fr
+            prompt: 'Ça te dérangerait de baisser le son ?'
+            answer: '¿Te importaría bajar el volumen?'
+            distractors: [importa, subir]
+
+          - id: could-you-06
+            type: listen
+            mode: pick
+            text: '¿Sería posible cambiar de habitación?'
+            translation: 'Ce serait possible de changer de chambre ?'
+            choices:
+                - '¿Sería posible cambiar de habitación?'
+                - '¿Es posible cambiar de habitación?'
+                - '¿Sería posible cambiar de hotel?'
+
+          - id: could-you-07
+            type: translate
+            from: fr
+            prompt: 'Pourriez-vous répéter, s’il vous plaît ? (à une personne que vous vouvoyez)'
+            answers:
+                - '¿Podría repetir, por favor?'
+                - '¿Podría repetirlo, por favor?'
+                - '¿Lo podría repetir, por favor?'
+
+          - id: could-you-08
+            type: choose
+            from: fr
+            prompt: Nous pourrions aller à la plage.
+            choices:
+                - Podríamos ir a la playa.
+                - Podemos ir a la playa ayer.
+                - Podríais ir a la playa.
+            answer: Podríamos ir a la playa.
+
+          - id: could-you-09
+            type: translate
+            from: es
+            prompt: '¿Te importaría cerrar la ventana?'
+            answers:
+                - 'Ça te dérangerait de fermer la fenêtre ?'
+                - 'Tu pourrais fermer la fenêtre ?'
+
+          - id: could-you-10
+            type: gap
+            text: '¿___ ayudarme, por favor?'
+            translation: 'Tu pourrais m’aider, s’il te plaît ?'
+            answers: [Podrías]
+
+          - id: could-you-11
+            type: translate
+            from: fr
+            prompt: Ce serait génial.
+            answers: [Sería genial., Estaría genial.]
+
+          - id: could-you-12
+            type: translate
+            from: es
+            prompt: 'Perdone, ¿podría hablar un poco más despacio?'
+            answers:
+                - '[Excusez-moi|Pardon], [pourriez-vous|vous pourriez] parler un peu plus lentement ?'
+                - '[Excusez-moi|Pardon], [pourriez-vous|vous pourriez] parler un peu moins vite ?'
+
+          - id: could-you-13
+            type: speak
+            text: 'Disculpe, ¿podría ayudarme? No encuentro mi habitación.'
+            translation: 'Excusez-moi, pourriez-vous m’aider ? Je ne trouve pas ma chambre.'
+
+    - id: would
+      title: Je vivrais au bord de la mer
+      tip: >-
+          Le conditionnel espagnol se forme sur l’infinitif, avec les terminaisons de l’imparfait des verbes
+          en -er : -ía, -ías, -ía, -íamos, -ían. C’est la même logique qu’en français, où « je vivrais »
+          combine le futur et l’imparfait : viviría, viajarías. Les verbes irréguliers au futur le sont aussi
+          au conditionnel : tendría, haría, podría, saldría, vendría, diría. Il dit ce qui se passerait : con
+          más dinero, viajaría más.
+      words:
+          [
+              viviría,
+              viajaría,
+              viajarías,
+              compraría,
+              trabajaría,
+              iría,
+              dejaría,
+              tendría,
+              haría,
+              harías,
+              diría,
+              saldría,
+              vendría,
+              sabría,
+              habría,
+              daría,
+              lotería,
+              millón,
+              millones,
+              mitad,
+              jefe,
+          ]
+      exercises:
+          - id: would-01
+            type: choose
+            prompt: 'Con más dinero, viajaría mucho más.'
+            choices:
+                - 'Avec plus d’argent, je voyagerais beaucoup plus.'
+                - 'Avec plus d’argent, j’ai beaucoup plus voyagé.'
+                - 'Avec plus d’argent, je voyagerai beaucoup plus.'
+            answer: 'Avec plus d’argent, je voyagerais beaucoup plus.'
+
+          - id: would-02
+            type: match
+            pairs:
+                - [viviría, je vivrais]
+                - [tendría, j’aurais]
+                - [haría, je ferais]
+                - [iría, j’irais]
+                - [lotería, loterie]
+
+          - id: would-03
+            type: gap
+            text: Yo nunca ___ en una ciudad tan grande.
+            translation: Je ne vivrais jamais dans une ville aussi grande.
+            choices: [viviría, viviré, vivía]
+            answers: [viviría]
+
+          - id: would-04
+            type: translate
+            from: es
+            prompt: '¿Qué harías con un millón de euros?'
+            answers:
+                - 'Qu’est-ce que tu ferais avec un million d’euros ?'
+                - 'Que ferais-tu avec un million d’euros ?'
+                - 'Tu ferais quoi avec un million d’euros ?'
+
+          - id: would-05
+            type: build
+            from: fr
+            prompt: J’achèterais une maison près de la mer.
+            answer: Compraría una casa cerca del mar.
+            distractors: [compré, compro]
+
+          - id: would-06
+            type: listen
+            mode: type
+            text: Mi padre dejaría de trabajar.
+            translation: Mon père arrêterait de travailler.
+
+          - id: would-07
+            type: translate
+            from: fr
+            prompt: J’aurais plus de temps pour ma famille.
+            answers: ['[Yo |]tendría más tiempo para mi familia.']
+
+          - id: would-08
+            type: choose
+            from: fr
+            prompt: Il y aurait beaucoup de monde.
+            choices: [Habría mucha gente., Habrá mucha gente., Había mucha gente.]
+            answer: Habría mucha gente.
+
+          - id: would-09
+            type: translate
+            from: es
+            prompt: Yo no le diría nada a tu jefe.
+            answers:
+                - 'Moi, je ne dirais rien à ton [patron|chef].'
+                - 'Je ne dirais rien à ton [patron|chef].'
+
+          - id: would-10
+            type: gap
+            text: 'Con un coche, ___ más los fines de semana.'
+            translation: 'Avec une voiture, je sortirais plus le week-end.'
+            answers: [saldría]
+
+          - id: would-11
+            type: translate
+            from: fr
+            prompt: 'Tu voyagerais seule ?'
+            answers: ['¿[Tú |]viajarías sola?']
+
+          - id: would-12
+            type: translate
+            from: es
+            prompt: Le daría la mitad del dinero a mi familia.
+            answers: [Je donnerais la moitié de l’argent à ma famille.]
+
+          - id: would-13
+            type: speak
+            text: Yo viviría en un pueblo pequeño y trabajaría en casa.
+            translation: 'Moi, je vivrais dans un petit village et je travaillerais à la maison.'
+
+    - id: should
+      title: À ta place
+      tip: >-
+          Pour conseiller avec tact, deberías, « tu devrais », et tendrías que, « il faudrait que tu »,
+          s’emploient comme en français. Mais « à ta place » se dit le plus souvent yo que tú, mot à mot « moi
+          que toi », ou yo en tu lugar, suivi du conditionnel : yo que tú, hablaría con ella, « à ta place, je
+          lui parlerais ». Attention : debes de exprime une supposition, pas un conseil.
+      words:
+          [
+              yo que tú,
+              yo en tu lugar,
+              lugar,
+              deberías,
+              debería,
+              tendrías,
+              hablaría,
+              buscaría,
+              llamaría,
+              esperaría,
+              aceptar,
+              aceptaría,
+              oferta,
+              hablarías,
+              esperaré,
+              llamarías,
+          ]
+      exercises:
+          - id: should-01
+            type: choose
+            prompt: 'Yo que tú, buscaría otro trabajo.'
+            choices:
+                - 'À ta place, je chercherais un autre travail.'
+                - 'Je cherche un autre travail, comme toi.'
+                - Tu devrais chercher mon travail.
+            answer: 'À ta place, je chercherais un autre travail.'
+
+          - id: should-02
+            type: match
+            pairs:
+                - [yo que tú, à ta place]
+                - [deberías, tu devrais]
+                - [lugar, endroit]
+                - [oferta, offre]
+                - [aceptar, accepter]
+
+          - id: should-03
+            type: gap
+            text: Estás muy cansado. ___ descansar más.
+            translation: Tu es très fatigué. Tu devrais te reposer davantage.
+            choices: [Deberías, Debería, Debes de]
+            answers: [Deberías]
+
+          - id: should-04
+            type: translate
+            from: es
+            prompt: 'Yo en tu lugar, aceptaría la oferta.'
+            answers:
+                - 'À ta place, j’accepterais l’offre.'
+                - 'Moi, à ta place, j’accepterais l’offre.'
+                - 'Si j’étais toi, j’accepterais l’offre.'
+
+          - id: should-05
+            type: build
+            from: fr
+            prompt: Il faudrait que tu parles à tes parents.
+            answer: Tendrías que hablar con tus padres.
+            distractors: [tienes, hablarías]
+
+          - id: should-06
+            type: listen
+            mode: pick
+            text: 'Yo que tú, la llamaría hoy.'
+            translation: 'À ta place, je l’appellerais aujourd’hui.'
+            choices:
+                - 'Yo que tú, la llamaría hoy.'
+                - 'Yo que tú, la llamaré hoy.'
+                - 'Yo que tú, lo llamaría hoy.'
+
+          - id: should-07
+            type: translate
+            from: fr
+            prompt: Tu devrais dormir plus.
+            answers: [Deberías dormir más., Tendrías que dormir más.]
+
+          - id: should-08
+            type: choose
+            from: fr
+            prompt: 'À ta place, j’attendrais.'
+            choices:
+                - 'Yo que tú, esperaría.'
+                - 'Yo que tú, esperaré.'
+                - 'Yo que tú, espero.'
+            answer: 'Yo que tú, esperaría.'
+
+          - id: should-09
+            type: translate
+            from: es
+            prompt: '¿Qué debería hacer? No sé qué decir.'
+            answers:
+                - 'Qu’est-ce que je devrais faire ? Je ne sais pas quoi dire.'
+                - 'Que devrais-je faire ? Je ne sais pas quoi dire.'
+                - 'Qu’est-ce que je devrais faire ? Je ne sais pas ce que je dois dire.'
+
+          - id: should-10
+            type: gap
+            text: 'Yo en tu ___, hablaría con el profesor.'
+            translation: 'À ta place, je parlerais au professeur.'
+            answers: [lugar]
+
+          - id: should-11
+            type: translate
+            from: fr
+            prompt: 'À ta place, je ne l’accepterais pas.'
+            answers:
+                - 'Yo que tú, no lo aceptaría.'
+                - 'Yo en tu lugar, no lo aceptaría.'
+                - 'Yo que tú, no la aceptaría.'
+                - 'Yo en tu lugar, no la aceptaría.'
+
+          - id: should-12
+            type: translate
+            from: es
+            prompt: Usted debería ir al médico.
+            answers:
+                - Vous devriez aller chez le médecin.
+                - Vous devriez voir un médecin.
+                - Vous devriez consulter un médecin.
+
+          - id: should-13
+            type: speak
+            text: 'Yo en tu lugar, hablaría con ella mañana.'
+            translation: 'À ta place, je lui parlerais demain.'
+
+    - id: if-i-had
+      title: Si j’avais plus de temps
+      tip: >-
+          Voici le grand piège pour un francophone. Après un si d’hypothèse, le français met l’imparfait (« si
+          j’avais de l’argent »), l’espagnol le subjonctif imparfait : si tuviera dinero, viajaría. Ne dites
+          ni si tenía ni si tendría, de même qu’on ne dit pas « si j’aurais ». Ce subjonctif se forme sur la
+          forme ellos du pretérito : tuvieron donne tuviera, fueron fuera, hablaron hablara. Si yo fuera tú,
+          c’est « si j’étais toi ».
+      words:
+          [
+              tuviera,
+              tuvieras,
+              fuera,
+              fueras,
+              pudiera,
+              viviera,
+              ganara,
+              ganaras,
+              hablara,
+              supiera,
+              estuviera,
+              hubiera,
+              si yo fuera tú,
+              resto,
+              ahorrar,
+              ahorraría,
+              casa de campo,
+              animal,
+              animales,
+              cosas así,
+              aprendería,
+              japonés,
+              ganaré,
+              gano,
+              ganas,
+              abriría,
+              aburriría,
+              ahorrarías,
+              ayudaría,
+              gastar,
+              gastarías,
+              jubilaría,
+              organización,
+              preferirías,
+              pregunta,
+              quedara,
+              quedar,
+              querido,
+              respuestas,
+              seguiría,
+              sinceramente,
+              taxista,
+              terminaría,
+              rico,
+          ]
+      exercises:
+          - id: if-i-had-01
+            type: choose
+            prompt: 'Si tuviera más tiempo, aprendería japonés.'
+            choices:
+                - 'Si j’avais plus de temps, j’apprendrais le japonais.'
+                - 'Si j’ai plus de temps, j’apprendrai le japonais.'
+                - 'Quand j’avais plus de temps, j’ai appris le japonais.'
+            answer: 'Si j’avais plus de temps, j’apprendrais le japonais.'
+
+          - id: if-i-had-02
+            type: match
+            pairs:
+                - [tuviera, si j’avais]
+                - [fuera, si j’étais]
+                - [pudiera, si je pouvais]
+                - [mitad, moitié]
+                - [ahorrar, économiser]
+
+          - id: if-i-had-03
+            type: gap
+            text: 'Si ___ la lotería, me compraría una casa de campo.'
+            translation: 'Si je gagnais au loto, je m’achèterais une maison de campagne.'
+            choices: [ganara, gano, ganaré]
+            answers: [ganara]
+
+          - id: if-i-had-04
+            type: translate
+            from: es
+            prompt: 'Si hablara mejor inglés, trabajaría en Londres.'
+            answers:
+                - 'Si je parlais mieux anglais, je travaillerais à Londres.'
+                - 'Si je parlais mieux l’anglais, je travaillerais à Londres.'
+
+          - id: if-i-had-05
+            type: build
+            from: fr
+            prompt: 'Qu’est-ce que tu ferais si tu gagnais au loto ?'
+            answer: '¿Qué harías si ganaras la lotería?'
+            answers: ['Si ganaras la lotería, ¿qué harías?']
+            distractors: [ganas, harás]
+
+          - id: if-i-had-06
+            type: listen
+            mode: type
+            text: 'Si yo fuera tú, no iría.'
+            translation: 'Si j’étais toi, je n’irais pas.'
+
+          - id: if-i-had-07
+            type: translate
+            from: fr
+            prompt: 'Si je vivais à la campagne, j’aurais des animaux.'
+            answers:
+                - 'Si viviera en el campo, tendría animales.'
+                - Tendría animales si viviera en el campo.
+
+          - id: if-i-had-08
+            type: choose
+            from: fr
+            prompt: 'Si je connaissais la réponse, je te la dirais.'
+            choices:
+                - 'Si supiera la respuesta, te la diría.'
+                - 'Si sabría la respuesta, te la diría.'
+                - 'Si sé la respuesta, te la diría.'
+            answer: 'Si supiera la respuesta, te la diría.'
+
+          - id: if-i-had-09
+            type: translate
+            from: es
+            prompt: 'Si hubiera menos tráfico, iría en bicicleta.'
+            answers:
+                - 'S’il y avait moins de circulation, j’irais à vélo.'
+                - 'S’il y avait moins de circulation, j’irais en vélo.'
+                - 'S’il y avait moins de circulation, je prendrais le vélo.'
+
+          - id: if-i-had-10
+            type: gap
+            text: 'Si ___ dinero, ¿adónde viajarías?'
+            translation: 'Si tu avais de l’argent, où est-ce que tu voyagerais ?'
+            answers: [tuvieras]
+
+          - id: if-i-had-11
+            type: translate
+            from: fr
+            prompt: 'Si je pouvais, j’économiserais la moitié et je donnerais le reste à ma famille.'
+            answers:
+                - 'Si pudiera, ahorraría la mitad y le daría el resto a mi familia.'
+                - 'Si pudiera, ahorraría la mitad y daría el resto a mi familia.'
+
+          - id: if-i-had-12
+            type: translate
+            from: es
+            prompt: 'Si estuviera en tu lugar, no haría cosas así.'
+            answers:
+                - 'Si j’étais à ta place, je ne ferais pas des choses comme ça.'
+                - 'Si j’étais toi, je ne ferais pas des choses comme ça.'
+                - 'À ta place, je ne ferais pas des choses comme ça.'
+                - 'Si j’étais à ta place, je ne ferais pas ce genre de choses.'
+
+          - id: if-i-had-13
+            type: speak
+            text: 'Si ganara la lotería, daría la vuelta al mundo.'
+            translation: 'Si je gagnais au loto, je ferais le tour du monde.'
+
+reading:
+    title: '¿Qué harías si ganaras la lotería?'
+    text: |
+        Esta semana hemos salido a la calle con una pregunta: ¿qué harías si ganaras la lotería? Estas son algunas de las respuestas.
+        Diego, 20 años, estudiante: «Si tuviera un millón de euros, primero ayudaría a mi familia. Les compraría un piso nuevo a mis padres, porque el nuestro es muy pequeño. Después, me gustaría dar la vuelta al mundo con mis amigos».
+        Valeria, 22 años, de Buenos Aires: «Yo no dejaría de estudiar. Terminaría la carrera y después abriría una escuela de idiomas en mi barrio. Si me quedara dinero, viajaría a Japón: siempre he querido ir».
+        La señora García, 64 años, profesora: «¿Yo? Me jubilaría mañana mismo. Me iría a vivir a una casa de campo con animales y un jardín grande. Y le daría la mitad del dinero a una organización que ayuda a los niños».
+        Sofía, 28 años, enfermera: «Yo seguiría en mi trabajo, pero trabajaría menos horas. Y si pudiera, viviría cerca del mar con mi perro».
+        Andrés, 35 años, taxista: «Sinceramente, no sé qué haría. Creo que seguiría trabajando, porque me gusta mi trabajo y me aburriría en casa. Pero me compraría un coche eléctrico y tendría más tiempo para mi hija».
+        Y tú, ¿qué harías? ¿Lo gastarías todo o lo ahorrarías? ¿Te gustaría cambiar de vida o preferirías seguir como estás?
+
+test:
+    - id: what-if-test-01
+      type: choose
+      prompt: '¿Te gustaría venir a cenar el sábado?'
+      choices:
+          - 'Ça te dirait de venir dîner samedi ?'
+          - 'Ça t’a plu de venir dîner samedi ?'
+          - 'Tu aimes dîner le samedi ?'
+      answer: 'Ça te dirait de venir dîner samedi ?'
+
+    - id: what-if-test-02
+      type: gap
+      text: 'Si ___ más tiempo, haría más deporte.'
+      translation: 'Si j’avais plus de temps, je ferais plus de sport.'
+      choices: [tuviera, tengo, tendría]
+      answers: [tuviera]
+
+    - id: what-if-test-03
+      type: translate
+      from: fr
+      prompt: 'Pourriez-vous m’aider, s’il vous plaît ? (à une personne que vous vouvoyez)'
+      answers: ['¿Podría ayudarme, por favor?', '¿Me podría ayudar, por favor?']
+
+    - id: what-if-test-04
+      type: translate
+      from: es
+      prompt: 'Yo que tú, no lo compraría.'
+      answers:
+          - 'À ta place, je ne l’achèterais pas.'
+          - 'Moi, à ta place, je ne l’achèterais pas.'
+          - 'Si j’étais toi, je ne l’achèterais pas.'
+
+    - id: what-if-test-05
+      type: build
+      from: fr
+      prompt: Tu devrais appeler ta grand-mère.
+      answer: Deberías llamar a tu abuela.
+      distractors: [debes, llamarías]
+
+    - id: what-if-test-06
+      type: listen
+      mode: type
+      text: Me encantaría vivir cerca del mar.
+      translation: J’adorerais vivre près de la mer.
+
+    - id: what-if-test-07
+      type: choose
+      from: fr
+      prompt: 'Si j’étais riche, je voyagerais beaucoup.'
+      choices:
+          - 'Si fuera rico, viajaría mucho.'
+          - 'Si sería rico, viajaría mucho.'
+          - 'Si soy rico, viajaría mucho.'
+      answer: 'Si fuera rico, viajaría mucho.'
+
+    - id: what-if-test-08
+      type: gap
+      text: 'Con más dinero, ___ una casa más grande.'
+      translation: 'Avec plus d’argent, j’achèterais une maison plus grande.'
+      answers: [compraría]
+
+    - id: what-if-test-09
+      type: translate
+      from: fr
+      prompt: 'Ça te dérangerait de fermer la porte ?'
+      answers: ['¿Te importaría cerrar la puerta?']
+
+    - id: what-if-test-10
+      type: translate
+      from: es
+      prompt: 'Si pudiera, viviría en una isla.'
+      answers:
+          - 'Si je pouvais, je vivrais sur une île.'
+          - 'Si je pouvais, j’habiterais sur une île.'
+
+    - id: what-if-test-11
+      type: match
+      pairs:
+          - [sería, ce serait]
+          - [haría, je ferais]
+          - [podríamos, nous pourrions]
+          - [tendría, j’aurais]
+
+    - id: what-if-test-12
+      type: speak
+      text: 'Si yo fuera tú, aceptaría la oferta.'
+      translation: 'Si j’étais toi, j’accepterais l’offre.'
