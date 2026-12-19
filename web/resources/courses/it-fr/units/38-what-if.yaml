@@ -1,0 +1,931 @@
+id: what-if
+title: Au cas où
+description: 'Faire des hypothèses et poser des conditions avec ammesso che, supponiamo che, casomai, se dovesse et a meno che non, employer le gérondif pour une condition, et suivre un couple qui quitte la ville pour transformer une vieille ferme en entreprise.'
+cefr: C1
+
+words:
+    # Lesson supposing
+    - { text: ammesso che, gloss: à supposer que ; en admettant que }
+    - { text: supponiamo che, gloss: supposons que }
+    - { text: mettiamo che, gloss: mettons que ; admettons que }
+    - { text: posto che, gloss: étant donné que ; à supposer que }
+    - { text: prestito, gloss: prêt ; emprunt }
+    - { text: dia, gloss: donne (congiuntivo de dare), lemma: dare }
+    - { text: diano, gloss: donnent (congiuntivo de dare), lemma: dare }
+    - { text: funzioni, gloss: marche ; fonctionne (congiuntivo), lemma: funzionare }
+    - { text: permettercelo, gloss: nous le permettre ; en avoir les moyens, lemma: permettersi }
+    - { text: faremmo, gloss: nous ferions, lemma: fare }
+    - { text: otteniamo, gloss: nous obtenons, lemma: ottenere }
+    - { text: inizieremo, gloss: nous commencerons, lemma: iniziare }
+    - { text: compreremo, gloss: nous achèterons, lemma: comprare }
+    - { text: apriremo, gloss: nous ouvrirons, lemma: aprire }
+    - { text: funzionerà, gloss: marchera ; fonctionnera, lemma: funzionare }
+    - { text: cambia, gloss: change, lemma: cambiare }
+    - { text: permettersi, gloss: se permettre ; avoir les moyens }
+    - { text: conceda, gloss: accorde (congiuntivo), lemma: concedere }
+    - { text: concedere, gloss: accorder ; concéder }
+
+    # Lesson just-in-case
+    - { text: casomai, gloss: au cas où ; si jamais ; au besoin }
+    - { text: caso mai, gloss: au cas où ; si jamais }
+    - { text: nel caso che, gloss: au cas où }
+    - { text: per ogni evenienza, gloss: à tout hasard ; au cas où }
+    - { text: evenienza, gloss: éventualité }
+    - { text: piovesse, gloss: pleuvait (congiuntivo), lemma: piovere }
+    - { text: servisse, gloss: serait utile ; aurait besoin (congiuntivo de servire), lemma: servire }
+    - { text: ci fosse, gloss: il y avait (congiuntivo) }
+    - { text: eventualmente, gloss: éventuellement ; le cas échéant }
+    - { text: lascio, gloss: je laisse, lemma: lasciare }
+    - { text: servirebbe, gloss: serait utile ; faudrait, lemma: servire }
+    - { text: servissi, gloss: 'servais (congiuntivo de servire, je ou tu)', lemma: servire }
+
+    # Lesson should-it
+    - { text: dovesse, gloss: 'devait (congiuntivo de dovere ; se dovesse, s’il devait)', lemma: dovere }
+    - { text: dovessi, gloss: 'devais (congiuntivo de dovere, je ou tu)', lemma: dovere }
+    - { text: dovessero, gloss: 'devaient (congiuntivo de dovere, ils)', lemma: dovere }
+    - { text: dovessimo, gloss: 'devions (congiuntivo de dovere, nous)', lemma: dovere }
+    - { text: avvisami, gloss: préviens-moi, lemma: avvisare }
+    - { text: esserci, gloss: y avoir ; être là }
+    - { text: compreremmo, gloss: nous achèterions, lemma: comprare }
+    - { text: arrivasse, gloss: arrivait (congiuntivo), lemma: arrivare }
+    - { text: preghiamo, gloss: 'nous prions (La preghiamo di, nous vous prions de)', lemma: pregare }
+    - { text: contattarci, gloss: nous contacter, lemma: contattare }
+    - { text: scrivermi, gloss: m’écrire, lemma: scrivere }
+    - { text: cancellato, gloss: annulé ; effacé, lemma: cancellare }
+    - { text: cancellare, gloss: annuler ; effacer }
+    - { text: volo, gloss: vol }
+    - { text: diritto, gloss: droit ; tout droit }
+    - { text: salisse, gloss: montait (congiuntivo), lemma: salire }
+    - { text: aumentasse, gloss: augmentait (congiuntivo), lemma: aumentare }
+    - { text: mancasse, gloss: manquait (congiuntivo), lemma: mancare }
+    - { text: mancassero, gloss: manquaient (congiuntivo), lemma: mancare }
+    - { text: respinta, gloss: rejetée ; refusée, lemma: respingere }
+    - { text: respingere, gloss: rejeter ; refuser }
+    - { text: accettata, gloss: acceptée, lemma: accettare }
+
+    # Lesson unless
+    - { text: salvo, gloss: sauf ; sain et sauf }
+    - { text: salvo imprevisti, gloss: sauf imprévu }
+    - { text: imprevisti, gloss: imprévus, lemma: imprevisto }
+    - { text: imprevisto, gloss: imprévu }
+    - { text: accorgesse, gloss: s’apercevait (congiuntivo de accorgersi), lemma: accorgersi }
+    - { text: accorgeva, gloss: s’apercevait, lemma: accorgersi }
+    - { text: preferisca, gloss: préfère (congiuntivo), lemma: preferire }
+    - { text: preferirai, gloss: tu préféreras, lemma: preferire }
+    - { text: mostri, gloss: montre (congiuntivo), lemma: mostrare }
+    - { text: faccia vedere, gloss: montre ; fasse voir (congiuntivo de far vedere) }
+    - { text: faccia leggere, gloss: fasse lire (congiuntivo de far leggere) }
+    - { text: salutasse, gloss: disait au revoir ; saluait (congiuntivo), lemma: salutare }
+    - { text: ne sappia, gloss: en sache (congiuntivo) }
+    - { text: accorga, gloss: s’aperçoive (congiuntivo de accorgersi), lemma: accorgersi }
+    - { text: firmo, gloss: je signe, lemma: firmare }
+
+    # Lesson the-plan
+    - { text: volendo, gloss: si on veut ; au besoin, lemma: volere }
+    - { text: potendo, gloss: si je pouvais ; si on peut, lemma: potere }
+    - { text: investimento, gloss: investissement }
+    - { text: ricavi, gloss: recettes ; chiffre d’affaires, lemma: ricavo }
+    - { text: ricavo, gloss: recette ; produit }
+    - { text: bando, gloss: appel à candidatures ; appel d’offres }
+    - { text: investendo, gloss: en investissant, lemma: investire }
+    - { text: investito, gloss: investi, lemma: investire }
+    - { text: guadagnato, gloss: gagné, lemma: guadagnare }
+    - { text: fondi, gloss: fonds, lemma: fondo }
+    - { text: europei, gloss: européens, lemma: europeo }
+    - { text: europeo, gloss: européen }
+    - { text: lascerei, gloss: je quitterais ; je laisserais, lemma: lasciare }
+    - { text: trasformare, gloss: transformer }
+    - { text: casale, gloss: ferme ; mas }
+    - { text: agriturismo, gloss: gîte à la ferme ; agritourisme }
+    - { text: guadagnare, gloss: gagner }
+    - { text: partecipato, gloss: participé ; répondu (à un appel), lemma: partecipare }
+    - { text: aumentano, gloss: augmentent, lemma: aumentare }
+    - { text: lavorassi, gloss: je travaillais (congiuntivo), lemma: lavorare }
+    - { text: cambierei, gloss: je changerais, lemma: cambiare }
+    - { text: rifateli, gloss: refaites-les, lemma: rifare }
+    - { text: pubblicità, gloss: publicité }
+    - { text: architetti, gloss: architectes, lemma: architetto }
+    - { text: "bell'appartamento", gloss: bel appartement, lemma: bello }
+    - { text: circondato, gloss: entouré, lemma: circondare }
+    - { text: circondare, gloss: entourer }
+    - { text: dagli, gloss: par les ; des (au masculin pluriel), lemma: da }
+    - { text: ulivi, gloss: oliviers, lemma: ulivo }
+    - { text: ulivo, gloss: olivier }
+    - { text: distrutto, gloss: détruit ; en ruine, lemma: distruggere }
+    - { text: distruggere, gloss: détruire }
+    - { text: crollato, gloss: effondré, lemma: crollare }
+    - { text: crollare, gloss: s’effondrer }
+    - { text: punti, gloss: points ; endroits, lemma: punto }
+    - { text: vetri, gloss: vitres ; verres, lemma: vetro }
+    - { text: cancello, gloss: portail ; grille }
+    - { text: comprassimo, gloss: nous achetions (congiuntivo), lemma: comprare }
+    - { text: "dell'orto", gloss: du potager, lemma: orto }
+    - { text: orto, gloss: potager }
+    - { text: credevamo, gloss: nous croyions, lemma: credere }
+    - { text: riusciva, gloss: arrivait ; réussissait, lemma: riuscire }
+    - { text: costava, gloss: coûtait, lemma: costare }
+    - { text: ristrutturarlo, gloss: le rénover ; le restaurer, lemma: ristrutturare }
+    - { text: triplo, gloss: triple }
+    - { text: concedesse, gloss: accordait (congiuntivo), lemma: concedere }
+    - { text: restituirlo, gloss: le rembourser ; le rendre, lemma: restituire }
+    - { text: certezza, gloss: certitude }
+    - { text: architetta, gloss: architecte (une femme), lemma: architetto }
+    - { text: disegnato, gloss: dessiné ; conçu, lemma: disegnare }
+    - { text: disegnare, gloss: dessiner ; concevoir }
+    - { text: numeri, gloss: chiffres ; nombres, lemma: numero }
+    - { text: ottimista, gloss: optimiste }
+    - { text: scriverne, gloss: en écrire une, lemma: scrivere }
+    - { text: pessimista, gloss: pessimiste }
+    - { text: paghiamo, gloss: nous payons, lemma: pagare }
+    - { text: rate, gloss: mensualités ; échéances, lemma: rata }
+    - { text: rata, gloss: mensualité ; échéance }
+    - { text: durino, gloss: 'durent (congiuntivo, au pluriel)', lemma: durare }
+    - { text: gentilissimo, gloss: très aimable, lemma: gentile }
+    - { text: genere, gloss: genre ; sorte }
+    - { text: del genere, gloss: de ce genre }
+    - { text: rischioso, gloss: risqué }
+    - { text: avessimo, gloss: nous avions (congiuntivo), lemma: avere }
+    - { text: garanzie, gloss: garanties, lemma: garanzia }
+    - { text: sentiti, gloss: 'sentis (ci siamo sentiti, nous nous sommes sentis)', lemma: sentirsi }
+    - { text: stupidi, gloss: bêtes ; stupides, lemma: stupido }
+    - { text: stupido, gloss: bête ; stupide }
+    - { text: agricoltori, gloss: agriculteurs, lemma: agricoltore }
+    - { text: agricoltore, gloss: agriculteur }
+    - { text: partecipando, gloss: en participant ; en répondant (à un appel), lemma: partecipare }
+    - { text: contributo, gloss: contribution ; subvention }
+    - { text: certe, gloss: certaines, lemma: certo }
+    - { text: coltivare, gloss: cultiver }
+    - { text: materiali, gloss: matériaux, lemma: materiale }
+    - { text: materiale, gloss: matériau ; matériel }
+    - { text: tradizionali, gloss: traditionnels, lemma: tradizionale }
+    - { text: tradizionale, gloss: traditionnel }
+    - { text: moduli, gloss: formulaires, lemma: modulo }
+    - { text: mancato, gloss: manqué, lemma: mancare }
+    - { text: avvertiti, gloss: prévenus ; avertis, lemma: avvertire }
+    - { text: avvertire, gloss: prévenir ; avertir ; ressentir }
+    - {
+          text: licenziati,
+          gloss: 'démissionné (ci siamo licenziati, nous avons démissionné) ; licenciés',
+          lemma: licenziarsi,
+      }
+    - { text: licenziarsi, gloss: démissionner }
+    - { text: salutati, gloss: salués ; dit au revoir, lemma: salutare }
+    - { text: partissimo, gloss: nous partions (congiuntivo), lemma: partire }
+    - { text: andassero, gloss: 'allaient (congiuntivo, au pluriel)', lemma: andare }
+    - { text: dovergliela, gloss: 'devoir la lui (dovergliela chiedere, devoir la lui demander)', lemma: dovere }
+    - { text: roulotte, gloss: caravane }
+    - { text: fango, gloss: boue }
+    - { text: chiesti, gloss: 'demandé (ci siamo chiesti, nous nous sommes demandé)', lemma: chiedersi }
+    - { text: chiedersi, gloss: se demander }
+    - {
+          text: "ce l'avesse fatto fare",
+          gloss: 'nous l’avait fait faire (chi ce l’ha fatto fare, qu’est-ce qui nous a pris)',
+      }
+    - { text: moltissimo, gloss: énormément }
+    - { text: potare, gloss: tailler (des arbres) }
+    - { text: muratori, gloss: maçons, lemma: muratore }
+    - { text: funghi, gloss: champignons, lemma: fungo }
+    - { text: fungo, gloss: champignon }
+    - { text: arrabbiarci, gloss: nous mettre en colère ; nous énerver, lemma: arrabbiarsi }
+    - { text: camion, gloss: camion }
+    - { text: mattoni, gloss: briques, lemma: mattone }
+    - { text: mattone, gloss: brique }
+    - { text: arrivava, gloss: arrivait, lemma: arrivare }
+    - { text: coperti, gloss: couverts (au restaurant) ; couverts, lemma: coperto }
+    - { text: previsto, gloss: prévu, lemma: prevedere }
+    - { text: del previsto, gloss: que prévu }
+    - { text: tedeschi, gloss: Allemands ; allemands, lemma: tedesco }
+    - { text: olandesi, gloss: Néerlandais ; néerlandais, lemma: olandese }
+    - { text: olandese, gloss: néerlandais ; hollandais }
+    - { text: matrimoni, gloss: mariages, lemma: matrimonio }
+    - { text: ritiri, gloss: séminaires ; retraites, lemma: ritiro }
+    - { text: ritiro, gloss: retraite ; séminaire ; retrait }
+    - { text: affittare, gloss: louer }
+    - { text: arricchiremo, gloss: nous nous enrichirons (ci arricchiremo), lemma: arricchirsi }
+    - { text: arricchirsi, gloss: s’enrichir }
+    - { text: apro, gloss: j’ouvre, lemma: aprire }
+    - { text: nebbia, gloss: brouillard ; brume }
+    - { text: valle, gloss: vallée }
+    - { text: disastro, gloss: catastrophe ; désastre }
+    - { text: provateci, gloss: essayez ; tentez le coup (à plusieurs personnes), lemma: provarci }
+    - { text: partecipare, gloss: participer ; répondre (à un appel) }
+    - { text: prevedere, gloss: prévoir }
+    - { text: speravamo, gloss: nous espérions, lemma: sperare }
+    - { text: cuoco, gloss: cuisinier ; chef }
+    - { text: seguendo, gloss: en suivant, lemma: seguire }
+    - { text: suocera, gloss: belle-mère }
+    - { text: accorti, gloss: 'aperçus (se ne sono accorti, ils s’en sont aperçus)', lemma: accorgersi }
+    - { text: gentili, gloss: gentils ; aimables, lemma: gentile }
+    - { text: dirlo, gloss: le dire, lemma: dire }
+
+lessons:
+    - id: supposing
+      title: À supposer que la banque dise oui
+      tip: >-
+          Ammesso che, supponiamo che, mettiamo che et posto che posent une hypothèse pour
+          raisonner, et prennent le congiuntivo, comme « à supposer que » et « admettons que » :
+          ammesso che la banca ci dia il prestito, apriremo a maggio, « à supposer que la banque
+          nous accorde le prêt, nous ouvrirons en mai ». Supponiamo che et mettiamo che, c’est
+          « supposons que, mettons que » : mettiamo che arrivi tardi, che cosa facciamo ? Pour
+          un cas peu probable, imparfait du congiuntivo et conditionnel : mettiamo che tu avessi
+          un milione di euro…
+      words:
+          [
+              ammesso che,
+              supponiamo che,
+              mettiamo che,
+              posto che,
+              prestito,
+              dia,
+              diano,
+              funzioni,
+              permettercelo,
+              faremmo,
+              otteniamo,
+              inizieremo,
+              compreremo,
+              apriremo,
+              funzionerà,
+              cambia,
+              permettersi,
+              conceda,
+              concedere,
+          ]
+      exercises:
+          - id: supposing-01
+            type: choose
+            prompt: 'Ammesso che la banca ci dia il prestito, apriremo a maggio.'
+            choices:
+                - 'À supposer que la banque nous accorde le prêt, nous ouvrirons en mai.'
+                - 'La banque nous a accordé le prêt, alors nous avons ouvert en mai.'
+                - 'Si la banque ne nous accorde pas le prêt, nous ouvrirons en mai.'
+            answer: 'À supposer que la banque nous accorde le prêt, nous ouvrirons en mai.'
+          - id: supposing-02
+            type: match
+            pairs:
+                - [prestito, prêt]
+                - [ammesso che, à supposer que]
+                - [supponiamo che, supposons que]
+                - [ipotesi, hypothèse]
+          - id: supposing-03
+            type: gap
+            text: 'Supponiamo che il progetto non ___: che cosa facciamo?'
+            translation: 'Supposons que le projet ne marche pas : qu’est-ce qu’on fait ?'
+            choices: [funzioni, funziona, funzionerà]
+            answers: [funzioni]
+          - id: supposing-04
+            type: translate
+            from: it
+            prompt: 'Ammesso che tu abbia ragione, non possiamo permettercelo.'
+            answers:
+                - '[À supposer que|Admettons que|En admettant que|Supposons que] tu aies raison, [nous ne pouvons pas nous le permettre|on ne peut pas se le permettre|nous n’en avons pas les moyens|on n’en a pas les moyens].'
+                - 'Même si tu as raison, [nous ne pouvons pas nous le permettre|on ne peut pas se le permettre|nous n’en avons pas les moyens|on n’en a pas les moyens].'
+          - id: supposing-05
+            type: build
+            from: fr
+            prompt: 'Mettons qu’il arrive en retard : qu’est-ce qu’on fait ?'
+            answer: 'Mettiamo che arrivi tardi: che cosa facciamo?'
+            distractors: [arriva, faremmo]
+          - id: supposing-06
+            type: listen
+            mode: type
+            text: 'Posto che il prezzo sia giusto, compreremo la casa.'
+            translation: 'À supposer que le prix soit correct, nous achèterons la maison.'
+          - id: supposing-07
+            type: translate
+            from: fr
+            prompt: Supposons que personne ne vienne.
+            answers:
+                - '[Supponiamo|Mettiamo] che non venga nessuno.'
+                - '[Supponiamo|Mettiamo] che nessuno venga.'
+          - id: supposing-08
+            type: gap
+            text: 'Ammesso che ___ vero, non cambia niente.'
+            translation: 'À supposer que ce soit vrai, ça ne change rien.'
+            answers: [sia]
+          - id: supposing-09
+            type: choose
+            from: fr
+            prompt: à supposer que tu sois d’accord
+            choices:
+                - "ammesso che tu sia d'accordo"
+                - "ammesso che tu sei d'accordo"
+                - "ammesso che tu sarai d'accordo"
+            answer: "ammesso che tu sia d'accordo"
+          - id: supposing-10
+            type: translate
+            from: fr
+            prompt: 'À supposer que nous obtenions le prêt, nous commencerons au printemps.'
+            answers:
+                - 'Ammesso che [ci diano|otteniamo] il prestito, [cominceremo|inizieremo] in primavera.'
+                - '[Cominceremo|Inizieremo] in primavera, ammesso che [ci diano|otteniamo] il prestito.'
+          - id: supposing-11
+            type: speak
+            text: 'Mettiamo che tu avessi un milione di euro: che cosa ne faresti?'
+            translation: 'Mettons que tu aies un million d’euros : qu’est-ce que tu en ferais ?'
+
+    - id: just-in-case
+      title: Au cas où tu aurais besoin de quelque chose
+      tip: >-
+          Casomai (ou caso mai) et nel caso che veulent dire « au cas où, si jamais », et
+          prennent le congiuntivo, souvent à l’imparfait, là où le français met le conditionnel
+          après « au cas où » : casomai piovesse, prendi l’ombrello, « au cas où il pleuvrait,
+          prends le parapluie ». À l’oral, casomai seul veut aussi dire « le cas échéant, au
+          besoin » : casomai ti chiamo io. Per ogni evenienza, c’est « au cas où, à tout
+          hasard » : porta un maglione, per ogni evenienza.
+      words:
+          [
+              casomai,
+              caso mai,
+              nel caso che,
+              per ogni evenienza,
+              evenienza,
+              piovesse,
+              servisse,
+              ci fosse,
+              eventualmente,
+              lascio,
+              servirebbe,
+              servissi,
+          ]
+      exercises:
+          - id: just-in-case-01
+            type: choose
+            prompt: 'Casomai avessi bisogno, chiamami.'
+            choices:
+                - 'Au cas où tu aurais besoin de quelque chose, appelle-moi.'
+                - Appelle-moi quand tu rentres.
+                - 'J’ai besoin de toi, alors appelle-moi.'
+            answer: 'Au cas où tu aurais besoin de quelque chose, appelle-moi.'
+          - id: just-in-case-02
+            type: match
+            pairs:
+                - [casomai, au cas où ; si jamais]
+                - [evenienza, éventualité]
+                - [ombrello, parapluie]
+                - [maglione, pull]
+          - id: just-in-case-03
+            type: gap
+            text: 'Prendi le chiavi, nel caso che io non ___ a casa.'
+            translation: 'Prends les clés, au cas où je ne serais pas à la maison.'
+            choices: [sia, sono, sarò]
+            answers: [sia]
+          - id: just-in-case-04
+            type: translate
+            from: it
+            prompt: 'Porta un maglione, per ogni evenienza.'
+            answers:
+                - '[Prends|Emporte|Apporte] un [pull|pull-over|chandail], [au cas où|à tout hasard|on ne sait jamais].'
+          - id: just-in-case-05
+            type: build
+            from: fr
+            prompt: 'Au cas où il pleuvrait, prends le parapluie.'
+            answer: "Casomai piovesse, prendi l'ombrello."
+            distractors: [pioverà, prenda]
+          - id: just-in-case-06
+            type: listen
+            mode: pick
+            text: 'Ti lascio il mio numero, casomai ti servisse qualcosa.'
+            translation: 'Je te laisse mon numéro, au cas où tu aurais besoin de quelque chose.'
+            choices:
+                - 'Ti lascio il mio numero, casomai ti servisse qualcosa.'
+                - 'Ti lascio il mio nome, casomai ti servisse qualcosa.'
+                - 'Ti lascio il mio numero, così mi chiami domani.'
+          - id: just-in-case-07
+            type: translate
+            from: fr
+            prompt: Appelle-moi au cas où il y aurait un problème.
+            answers:
+                - 'Chiamami casomai ci [fosse|sia] un problema.'
+                - 'Chiamami nel caso [che|in cui] ci [sia|fosse] un problema.'
+          - id: just-in-case-08
+            type: gap
+            text: 'Ho comprato due bottiglie, ___ venisse anche Luca.'
+            translation: 'J’ai acheté deux bouteilles, au cas où Luca viendrait aussi.'
+            answers: [casomai, caso mai, nel caso che]
+          - id: just-in-case-09
+            type: choose
+            from: fr
+            prompt: à tout hasard
+            choices: [per ogni evenienza, per ogni eventualmente, in ogni caso]
+            answer: per ogni evenienza
+          - id: just-in-case-10
+            type: translate
+            from: fr
+            prompt: 'Le cas échéant, c’est moi qui t’appelle demain.'
+            answers: ['Casomai ti chiamo [io |]domani.', 'Casomai domani ti chiamo[ io|].']
+          - id: just-in-case-11
+            type: speak
+            text: 'Nel caso in cui non ci fosse posto, potremmo dormire in macchina.'
+            translation: 'Au cas où il n’y aurait pas de place, nous pourrions dormir dans la voiture.'
+
+    - id: should-it
+      title: S’il devait pleuvoir
+      tip: >-
+          Se + l’imparfait du congiuntivo de dovere + un infinitif rend une condition future
+          moins probable, comme « s’il devait… » ou « si jamais… » : se dovesse piovere, la cena
+          si farà dentro, « s’il devait pleuvoir, le dîner aura lieu à l’intérieur ». L’autre
+          moitié peut être au futur, au présent ou à l’impératif : se dovessi avere bisogno,
+          chiamami. À l’écrit soutenu, qualora + congiuntivo dit la même chose, comme « au cas
+          où ».
+      words:
+          [
+              dovesse,
+              dovessi,
+              dovessero,
+              dovessimo,
+              avvisami,
+              esserci,
+              compreremmo,
+              arrivasse,
+              preghiamo,
+              contattarci,
+              scrivermi,
+              cancellato,
+              cancellare,
+              volo,
+              diritto,
+              salisse,
+              aumentasse,
+              mancasse,
+              mancassero,
+              respinta,
+              respingere,
+              accettata,
+          ]
+      exercises:
+          - id: should-it-01
+            type: choose
+            prompt: 'Se dovesse piovere, la cena si farà dentro.'
+            choices:
+                - 'S’il devait pleuvoir, le dîner aura lieu à l’intérieur.'
+                - 'Il va forcément pleuvoir, donc le dîner est à l’intérieur.'
+                - 'S’il avait plu, le dîner aurait eu lieu à l’intérieur.'
+            answer: 'S’il devait pleuvoir, le dîner aura lieu à l’intérieur.'
+          - id: should-it-02
+            type: match
+            pairs:
+                - [qualora, au cas où (soutenu)]
+                - [dentro, dedans ; à l’intérieur]
+                - [fuori, dehors ; à l’extérieur]
+                - [rimborso, remboursement]
+          - id: should-it-03
+            type: gap
+            text: 'Se ___ arrivare in ritardo, avvisami.'
+            translation: 'Si jamais tu devais être en retard, préviens-moi.'
+            choices: [dovessi, dovresti, devi]
+            answers: [dovessi]
+          - id: should-it-04
+            type: translate
+            from: it
+            prompt: 'Qualora il volo fosse cancellato, avrà diritto a un rimborso.'
+            answers:
+                - '[Si le vol devait être|Si jamais le vol était|Si le vol était|Au cas où le vol serait|Si le vol est] annulé, vous [aurez droit à un remboursement|serez remboursé|serez remboursée].'
+          - id: should-it-05
+            type: build
+            from: fr
+            prompt: 'Si jamais tu devais changer d’avis, écris-moi.'
+            answer: 'Se dovessi cambiare idea, scrivimi.'
+            distractors: [dovresti, scrivermi]
+          - id: should-it-06
+            type: listen
+            mode: type
+            text: 'Se dovessero esserci problemi, chiamate questo numero.'
+            translation: 'S’il devait y avoir des problèmes, appelez ce numéro.'
+          - id: should-it-07
+            type: translate
+            from: fr
+            prompt: 'Si le prix devait augmenter, nous achèterions moins.'
+            answers:
+                - 'Se il prezzo dovesse [salire|aumentare], compreremmo [di |]meno.'
+                - 'Se il prezzo [salisse|aumentasse], compreremmo [di |]meno.'
+          - id: should-it-08
+            type: gap
+            text: '___ il pacco non arrivasse entro venerdì, La preghiamo di contattarci.'
+            translation: 'Au cas où le colis n’arriverait pas d’ici vendredi, nous vous prions de nous contacter.'
+            answers: [qualora, se]
+          - id: should-it-09
+            type: choose
+            from: fr
+            prompt: s’il devait neiger
+            choices: [se dovesse nevicare, se dovrebbe nevicare, se deve nevicare]
+            answer: se dovesse nevicare
+          - id: should-it-10
+            type: translate
+            from: fr
+            prompt: 'Si jamais tu as besoin d’aide, appelle-moi.'
+            answers:
+                - 'Se dovessi avere bisogno di aiuto, chiamami.'
+                - '[Se|Qualora|Casomai] avessi bisogno di aiuto, chiamami.'
+          - id: should-it-11
+            type: speak
+            text: 'Se dovesse andare male, avremo comunque imparato qualcosa.'
+            translation: 'Si ça devait mal se passer, nous aurons quand même appris quelque chose.'
+
+    - id: unless
+      title: À moins qu’il ne pleuve
+      tip: >-
+          A meno che non + congiuntivo, c’est « à moins que… ne » : comme le « ne » français, le
+          non n’ajoute aucune négation. Partiamo domani, a meno che non piova, « nous partons
+          demain, à moins qu’il ne pleuve ». Senza che + congiuntivo, c’est « sans que » : è
+          uscito senza che nessuno se ne accorgesse, « il est sorti sans que personne s’en
+          aperçoive ». Salvo et tranne che disent « sauf, à moins que » sur un ton plus
+          soutenu : salvo imprevisti, « sauf imprévu ».
+      words:
+          [
+              salvo,
+              salvo imprevisti,
+              imprevisti,
+              imprevisto,
+              accorgesse,
+              accorgeva,
+              preferisca,
+              preferirai,
+              mostri,
+              faccia vedere,
+              faccia leggere,
+              salutasse,
+              ne sappia,
+              accorga,
+              firmo,
+          ]
+      exercises:
+          - id: unless-01
+            type: choose
+            prompt: 'Partiamo domani, a meno che non piova.'
+            choices:
+                - 'Nous partons demain, à moins qu’il ne pleuve.'
+                - 'Nous partons demain, même s’il pleut.'
+                - 'Nous partons demain, parce qu’il ne pleut pas.'
+            answer: 'Nous partons demain, à moins qu’il ne pleuve.'
+          - id: unless-02
+            type: match
+            pairs:
+                - [a meno che, à moins que]
+                - [senza che, sans que]
+                - [imprevisto, imprévu]
+                - [accorgersi, s’apercevoir ; se rendre compte]
+          - id: unless-03
+            type: gap
+            text: "Vengo anch'io, a meno che tu non ___ stare da sola."
+            translation: 'Je viens aussi, à moins que tu ne préfères rester seule.'
+            choices: [preferisca, preferisci, preferirai]
+            answers: [preferisca]
+          - id: unless-04
+            type: translate
+            from: it
+            prompt: È uscito senza che nessuno se ne accorgesse.
+            answers:
+                - 'Il est [sorti|parti] sans que personne [s’en aperçoive|ne s’en aperçoive|s’en rende compte|ne s’en rende compte|le remarque|ne le remarque].'
+          - id: unless-05
+            type: build
+            from: fr
+            prompt: 'Nous ne pouvons pas ouvrir, à moins que la banque ne nous aide.'
+            answer: 'Non possiamo aprire, a meno che la banca non ci aiuti.'
+            distractors: [aiuta, possa]
+          - id: unless-06
+            type: listen
+            mode: pick
+            text: 'Ci vediamo alle otto, salvo imprevisti.'
+            translation: 'On se voit à huit heures, sauf imprévu.'
+            choices:
+                - 'Ci vediamo alle otto, salvo imprevisti.'
+                - 'Ci vediamo alle sette, salvo imprevisti.'
+                - 'Ci vediamo alle otto, senza imprevisti.'
+          - id: unless-07
+            type: translate
+            from: fr
+            prompt: Je le ferai sans que tu le saches.
+            answers:
+                - 'Lo [farò|faccio] senza che tu lo sappia.'
+                - 'Lo [farò|faccio] senza che tu ne sappia niente.'
+          - id: unless-08
+            type: gap
+            text: 'Non firmo niente, a meno che non mi ___ il contratto.'
+            translation: 'Je ne signe rien, à moins que tu ne me montres le contrat.'
+            answers: [mostri, faccia vedere, faccia leggere]
+          - id: unless-09
+            type: choose
+            from: fr
+            prompt: à moins que tu ne sois fatigué
+            choices:
+                - a meno che tu non sia stanco
+                - a meno che tu non sei stanco
+                - a meno che tu non saresti stanco
+            answer: a meno che tu non sia stanco
+          - id: unless-10
+            type: translate
+            from: fr
+            prompt: Ils sont partis sans que personne leur dise au revoir.
+            answers: ['[Sono partiti|Se ne sono andati] senza che nessuno li salutasse.']
+          - id: unless-11
+            type: speak
+            text: Ce ne andremo senza che se ne accorga nessuno.
+            translation: Nous partirons sans que personne s’en aperçoive.
+
+    - id: the-plan
+      title: Le plan d’affaires
+      tip: >-
+          Un gérondif peut tenir lieu de condition : volendo, si può fare, « si on veut, c’est
+          faisable » ; potendo, partirei domani, « si je pouvais, je partirais demain » ; avendo
+          i soldi, comprerei casa. Pour un plan d’affaires il faut un prestito ou un mutuo (un
+          prêt, un prêt immobilier), un investimento, i costi, i ricavi (le chiffre d’affaires),
+          un bando (un appel à candidatures, pour des fonds ou un marché) et ristrutturare
+          (rénover).
+      words:
+          [
+              volendo,
+              potendo,
+              investimento,
+              ricavi,
+              ricavo,
+              bando,
+              investendo,
+              investito,
+              guadagnato,
+              fondi,
+              europei,
+              europeo,
+              lascerei,
+              trasformare,
+              casale,
+              agriturismo,
+              guadagnare,
+              partecipato,
+              aumentano,
+              lavorassi,
+              cambierei,
+              rifateli,
+              pubblicità,
+              architetti,
+              "bell'appartamento",
+              circondato,
+              circondare,
+              dagli,
+              ulivi,
+              ulivo,
+              distrutto,
+              distruggere,
+              crollato,
+              crollare,
+              punti,
+              vetri,
+              cancello,
+              comprassimo,
+              "dell'orto",
+              orto,
+              credevamo,
+              riusciva,
+              costava,
+              ristrutturarlo,
+              triplo,
+              concedesse,
+              restituirlo,
+              certezza,
+              architetta,
+              disegnato,
+              disegnare,
+              numeri,
+              ottimista,
+              scriverne,
+              pessimista,
+              paghiamo,
+              rate,
+              rata,
+              durino,
+              gentilissimo,
+              genere,
+              del genere,
+              rischioso,
+              avessimo,
+              garanzie,
+              sentiti,
+              stupidi,
+              stupido,
+              agricoltori,
+              agricoltore,
+              partecipando,
+              contributo,
+              certe,
+              coltivare,
+              materiali,
+              materiale,
+              tradizionali,
+              tradizionale,
+              moduli,
+              mancato,
+              avvertiti,
+              avvertire,
+              licenziati,
+              licenziarsi,
+              salutati,
+              partissimo,
+              andassero,
+              dovergliela,
+              roulotte,
+              fango,
+              chiesti,
+              chiedersi,
+              "ce l'avesse fatto fare",
+              moltissimo,
+              potare,
+              muratori,
+              funghi,
+              fungo,
+              arrabbiarci,
+              camion,
+              mattoni,
+              mattone,
+              arrivava,
+              coperti,
+              previsto,
+              del previsto,
+              tedeschi,
+              olandesi,
+              olandese,
+              matrimoni,
+              ritiri,
+              ritiro,
+              affittare,
+              arricchiremo,
+              arricchirsi,
+              apro,
+              nebbia,
+              valle,
+              disastro,
+              provateci,
+              partecipare,
+              prevedere,
+              speravamo,
+              cuoco,
+              seguendo,
+              suocera,
+              accorti,
+              gentili,
+              dirlo,
+          ]
+      exercises:
+          - id: the-plan-01
+            type: choose
+            prompt: 'Volendo, si potrebbe aprire già a giugno.'
+            choices:
+                - 'Si on voulait, on pourrait ouvrir dès juin.'
+                - Nous aimerions ouvrir en juin.
+                - 'Nous voulions ouvrir en juin, mais nous n’avons pas pu.'
+            answer: 'Si on voulait, on pourrait ouvrir dès juin.'
+          - id: the-plan-02
+            type: match
+            pairs:
+                - [investimento, investissement]
+                - [costi, coûts]
+                - [ricavi, recettes ; chiffre d’affaires]
+                - [bando, appel à candidatures]
+                - [ristrutturare, rénover]
+          - id: the-plan-03
+            type: gap
+            text: '___ più tempo, studierei il cinese.'
+            translation: 'Si j’avais plus de temps, j’étudierais le chinois.'
+            choices: [Avendo, Avuto, Avere]
+            answers: [Avendo]
+          - id: the-plan-04
+            type: translate
+            from: it
+            prompt: 'Potendo, lascerei Milano domani.'
+            answers:
+                - '[Si je pouvais|Si je le pouvais|Si j’en avais la possibilité|Si c’était possible], je [quitterais Milan|partirais de Milan] [dès |]demain.'
+          - id: the-plan-05
+            type: build
+            from: fr
+            prompt: 'En investissant bien, on peut gagner beaucoup.'
+            answer: 'Investendo bene, si può guadagnare molto.'
+            distractors: [investito, guadagnato]
+          - id: the-plan-06
+            type: listen
+            mode: type
+            text: Abbiamo partecipato a un bando per i fondi europei.
+            translation: Nous avons répondu à un appel à projets pour les fonds européens.
+          - id: the-plan-07
+            type: translate
+            from: fr
+            prompt: Nous devons rénover toute la maison.
+            answers: ["[Dobbiamo|Bisogna] ristrutturare [tutta la|l'intera] casa."]
+          - id: the-plan-08
+            type: gap
+            text: 'I ___ sono alti, ma i ricavi aumentano.'
+            translation: 'Les coûts sont élevés, mais les recettes augmentent.'
+            answers: [costi]
+          - id: the-plan-09
+            type: choose
+            from: fr
+            prompt: un prêt de la banque
+            choices:
+                - un prestito della banca
+                - un prezzo della banca
+                - un presto della banca
+            answer: un prestito della banca
+          - id: the-plan-10
+            type: translate
+            from: fr
+            prompt: 'Si je travaillais moins, je vivrais mieux.'
+            answers:
+                - 'Lavorando meno, vivrei meglio.'
+                - 'Se lavorassi meno, vivrei meglio.'
+                - 'Vivrei meglio [lavorando meno|se lavorassi meno].'
+          - id: the-plan-11
+            type: speak
+            text: 'Volendo, possiamo trasformare il casale in un agriturismo.'
+            translation: 'Si on veut, on peut transformer la ferme en gîte rural.'
+
+reading:
+    title: Il casale
+    text: |
+        di Matteo
+        Due anni fa, se qualcuno ci avesse detto che avremmo lasciato Milano per andare a vivere in campagna, ci saremmo messi a ridere. Io lavoravo in un'agenzia di pubblicità, Chiara in uno studio di architetti. Avevamo un bell'appartamento in affitto, uno stipendio sicuro e pochissimo tempo per noi. Poi, un'estate, durante una vacanza nelle Marche, abbiamo visto un vecchio casale in vendita, in cima a una collina, circondato dagli ulivi. Era mezzo distrutto: il tetto era crollato in due punti e le finestre non avevano più i vetri. Chiara si è fermata davanti al cancello e ha detto soltanto: «E se…?»
+        Quella sera, a cena, abbiamo cominciato a giocare. «Mettiamo che lo comprassimo», ha detto lei. «Che cosa ne faremmo?» Un agriturismo, naturalmente: sei camere, un ristorante con i prodotti dell'orto, magari qualche corso di cucina per gli stranieri. Era solo un gioco, almeno così credevamo. Ma, una volta tornati a Milano, nessuno dei due riusciva a pensare ad altro.
+        Abbiamo passato l'inverno a fare i conti. Il casale costava poco, proprio perché era in quelle condizioni; il problema era tutto il resto. Ristrutturarlo sarebbe costato almeno il triplo del prezzo d'acquisto. Ammesso che la banca ci concedesse un mutuo, avremmo dovuto restituirlo in vent'anni, senza la certezza di guadagnare abbastanza. Chiara, che come architetta conosce bene i cantieri, ha disegnato il progetto; io, che di numeri capisco qualcosa, ho preparato il piano economico. Ci siamo dati una regola: per ogni ipotesi ottimista, scriverne anche una pessimista. Supponiamo che i turisti arrivino solo d'estate: come paghiamo le rate d'inverno? Supponiamo che i lavori durino un anno in più: dove viviamo, intanto?
+        La prima risposta della banca è stata un no. Il direttore, gentilissimo, ci ha spiegato che un progetto del genere era troppo rischioso, a meno che non avessimo altre garanzie. Ci siamo sentiti stupidi e, per qualche settimana, abbiamo pensato di lasciar perdere. Poi un'amica di Chiara ci ha parlato di un bando della regione per giovani agricoltori, con fondi europei. Partecipando, avremmo potuto ottenere un contributo per una parte dei lavori, ma solo a certe condizioni: coltivare davvero la terra, assumere almeno una persona del posto, usare materiali tradizionali. Abbiamo passato tre mesi a compilare moduli. Qualora fosse mancato un solo documento, ci avevano avvertiti, la domanda sarebbe stata respinta. Non ne mancava nessuno.
+        Abbiamo vinto il bando a marzo, e a quel punto anche la banca ha cambiato idea. Ci siamo licenziati tutti e due a giugno, e i colleghi ci hanno salutati come se partissimo per la guerra. «Casomai le cose andassero male», mi ha detto il mio capo, «qui una scrivania per te c'è sempre.» L'ho ringraziato, e spero di non dovergliela chiedere mai.
+        I lavori sono durati quattordici mesi invece di otto. Abbiamo vissuto in una roulotte accanto al cantiere, d'estate con il caldo e d'inverno con il fango. Più di una volta ci siamo chiesti chi ce l'avesse fatto fare. Ma abbiamo anche imparato moltissimo: a potare gli ulivi, a parlare con i muratori, a riconoscere i funghi, a non arrabbiarci quando un camion di mattoni arrivava con una settimana di ritardo.
+        Non tutto, però, è andato come speravamo. Il primo cuoco che abbiamo assunto se n'è andato dopo tre settimane, e per un mese ho cucinato io, seguendo al telefono i consigli di mia suocera. I clienti, per fortuna, non se ne sono accorti; o, se se ne sono accorti, sono stati così gentili da non dirlo.
+        Oggi il casale ha sei camere, un ristorante di venti coperti e un orto che ci dà quasi tutta la verdura. Abbiamo aperto ad aprile, e la prima estate è andata meglio del previsto: quasi sempre pieno, soprattutto di tedeschi e di olandesi. L'inverno sarà la vera prova. Se dovessimo avere pochi clienti, abbiamo già qualche alternativa: corsi di cucina, matrimoni, ritiri per le aziende. Volendo, potremmo anche affittare le camere agli studenti dell'università, che si trova a mezz'ora da qui.
+        Non so se ci arricchiremo; anzi, ne dubito. Ma la mattina, quando apro la finestra e vedo la nebbia che sale dalla valle, penso che, a meno che non succeda un disastro, non tornerei indietro per nessuna ragione al mondo. E se qualcuno di voi, leggendo, sta pensando «E se…?», vi do un solo consiglio: fate i conti, poi rifateli. E poi, magari, provateci.
+
+test:
+    - id: what-if-test-01
+      type: choose
+      prompt: 'Ammesso che tu abbia ragione, che cosa facciamo?'
+      choices:
+          - 'À supposer que tu aies raison, qu’est-ce qu’on fait ?'
+          - 'Tu as raison, alors qu’est-ce qu’on fait ?'
+          - 'Si tu avais eu raison, qu’est-ce qu’on aurait fait ?'
+      answer: 'À supposer que tu aies raison, qu’est-ce qu’on fait ?'
+    - id: what-if-test-02
+      type: gap
+      text: 'Casomai ___ bisogno, chiamami.'
+      translation: 'Au cas où tu aurais besoin, appelle-moi.'
+      choices: [avessi, hai avuto, avrai]
+      answers: [avessi]
+    - id: what-if-test-03
+      type: translate
+      from: fr
+      prompt: 'À moins qu’il ne pleuve, nous mangerons dehors.'
+      answers:
+          - "A meno che non piova, [mangeremo|mangiamo] [fuori|all'aperto]."
+          - "[Mangeremo|Mangiamo] [fuori|all'aperto], a meno che non piova."
+    - id: what-if-test-04
+      type: translate
+      from: it
+      prompt: 'Se dovesse cambiare idea, mi faccia sapere.'
+      answers:
+          - '[Si vous deviez|Si jamais vous deviez] changer d’avis, [faites-le-moi savoir|prévenez-moi|tenez-moi au courant|dites-le-moi].'
+          - '[Si vous changez|Si jamais vous changez|Au cas où vous changeriez] d’avis, [faites-le-moi savoir|prévenez-moi|tenez-moi au courant|dites-le-moi].'
+    - id: what-if-test-05
+      type: build
+      from: fr
+      prompt: Il est parti sans que personne s’en aperçoive.
+      answer: È partito senza che nessuno se ne accorgesse.
+      distractors: [accorgeva, qualcuno]
+    - id: what-if-test-06
+      type: match
+      pairs:
+          - [casomai, au cas où ; si jamais]
+          - [a meno che, à moins que]
+          - [prestito, prêt]
+          - [ristrutturare, rénover]
+    - id: what-if-test-07
+      type: gap
+      text: Supponiamo che la banca non ci ___ il prestito.
+      translation: Supposons que la banque ne nous accorde pas le prêt.
+      answers: [dia, conceda]
+    - id: what-if-test-08
+      type: translate
+      from: fr
+      prompt: 'Si j’en avais la possibilité, je changerais de travail.'
+      answers: ['Potendo, cambierei lavoro.', 'Se potessi, cambierei lavoro.']
+    - id: what-if-test-09
+      type: listen
+      mode: pick
+      text: 'Qualora mancasse un documento, la domanda sarebbe respinta.'
+      translation: 'Au cas où il manquerait un document, la demande serait rejetée.'
+      choices:
+          - 'Qualora mancasse un documento, la domanda sarebbe respinta.'
+          - 'Qualora mancassero due documenti, la domanda sarebbe respinta.'
+          - 'Qualora mancasse un documento, la domanda sarebbe accettata.'
+    - id: what-if-test-10
+      type: translate
+      from: it
+      prompt: 'Volendo, potremmo aprire già a maggio.'
+      answers:
+          - '[Si on voulait|Si on le voulait], on pourrait ouvrir [dès mai|dès le mois de mai|déjà en mai|en mai].'
+          - '[Si nous voulions|Si nous le voulions], nous pourrions ouvrir [dès mai|dès le mois de mai|déjà en mai|en mai].'
+          - On pourrait ouvrir dès mai si on voulait.
+    - id: what-if-test-11
+      type: choose
+      from: fr
+      prompt: au cas où tu en aurais besoin
+      choices: [casomai ti servisse, casomai ti servirebbe, casomai servissi]
+      answer: casomai ti servisse
+    - id: what-if-test-12
+      type: speak
+      text: 'Fate i conti, poi rifateli.'
+      translation: 'Faites vos calculs, puis refaites-les.'
