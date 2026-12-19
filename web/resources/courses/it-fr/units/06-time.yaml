@@ -1,0 +1,607 @@
+id: time
+title: L’heure et la date
+description: Dire l’heure, dire quand on ouvre et quand on ferme, nommer les jours et les mois, et donner une date.
+cefr: A1
+
+words:
+    # Lesson clock
+    - { text: che ore sono, gloss: 'quelle heure est-il ?' }
+    - { text: ora, gloss: heure ; maintenant }
+    - { text: ore, gloss: heures, lemma: ora }
+    - { text: mezzogiorno, gloss: midi }
+    - { text: mezzanotte, gloss: minuit }
+    - { text: mezza, gloss: 'demie (e mezza, et demie)' }
+    - { text: quarto, gloss: quart }
+    - { text: meno, gloss: moins }
+    - { text: minuto, gloss: minute }
+    - { text: minuti, gloss: minutes, lemma: minuto }
+    - { text: quarantacinque, gloss: quarante-cinq, number: 45 }
+
+    # Lesson when
+    - { text: a che ora, gloss: 'à quelle heure ?' }
+    - { text: alle, gloss: 'à (a + le ; alle tre, à trois heures)' }
+    - { text: all', gloss: "à (a + l' ; all'una, à une heure)" }
+    - { text: dalle, gloss: 'de ; à partir de (da + le ; dalle nove, dès neuf heures)' }
+    - { text: aprire, gloss: ouvrir }
+    - { text: apre, gloss: il ouvre ; elle ouvre, lemma: aprire }
+    - { text: aprono, gloss: ils ouvrent ; elles ouvrent, lemma: aprire }
+    - { text: chiudere, gloss: fermer }
+    - { text: chiude, gloss: il ferme ; elle ferme, lemma: chiudere }
+    - { text: chiudono, gloss: ils ferment ; elles ferment, lemma: chiudere }
+    - { text: mattina, gloss: matin ; matinée }
+    - { text: pomeriggio, gloss: après-midi }
+    - { text: sera, gloss: soir ; soirée }
+    - { text: notte, gloss: nuit }
+    - { text: negozi, gloss: magasins, lemma: negozio }
+    - { text: aperto, gloss: ouvert }
+    - { text: aperta, gloss: ouverte, lemma: aperto }
+
+    # Lesson days
+    - { text: lunedì, gloss: lundi }
+    - { text: martedì, gloss: mardi }
+    - { text: mercoledì, gloss: mercredi }
+    - { text: giovedì, gloss: jeudi }
+    - { text: venerdì, gloss: vendredi }
+    - { text: sabato, gloss: samedi }
+    - { text: domenica, gloss: dimanche }
+    - { text: oggi, gloss: aujourd’hui }
+    - { text: domani, gloss: demain }
+    - { text: giorno, gloss: jour ; journée }
+    - { text: giorni, gloss: jours, lemma: giorno }
+    - { text: settimana, gloss: semaine }
+    - { text: fine settimana, gloss: week-end }
+    - { text: fine, gloss: fin }
+
+    # Lesson dates
+    - { text: gennaio, gloss: janvier }
+    - { text: febbraio, gloss: février }
+    - { text: marzo, gloss: mars }
+    - { text: aprile, gloss: avril }
+    - { text: maggio, gloss: mai }
+    - { text: giugno, gloss: juin }
+    - { text: luglio, gloss: juillet }
+    - { text: agosto, gloss: août }
+    - { text: settembre, gloss: septembre }
+    - { text: ottobre, gloss: octobre }
+    - { text: novembre, gloss: novembre }
+    - { text: dicembre, gloss: décembre }
+    - { text: mese, gloss: mois }
+    - { text: quando, gloss: quand }
+    - { text: compleanno, gloss: anniversaire (de naissance) }
+
+    # Lesson leave
+    - { text: partire, gloss: partir }
+    - { text: parto, gloss: je pars, lemma: partire }
+    - { text: parti, gloss: tu pars, lemma: partire }
+    - { text: parte, gloss: il part ; elle part ; vous partez (vouvoiement) ; la partie, lemma: partire }
+    - { text: partiamo, gloss: nous partons, lemma: partire }
+    - { text: partono, gloss: ils partent ; elles partent, lemma: partire }
+    - { text: dormire, gloss: dormir }
+    - { text: dormo, gloss: je dors, lemma: dormire }
+    - { text: dormi, gloss: tu dors, lemma: dormire }
+    - { text: dorme, gloss: il dort ; elle dort ; vous dormez (vouvoiement), lemma: dormire }
+    - { text: finire, gloss: finir ; terminer }
+    - { text: finisco, gloss: je finis, lemma: finire }
+    - { text: finisci, gloss: tu finis, lemma: finire }
+    - { text: finisce, gloss: il finit ; elle finit ; vous finissez (vouvoiement), lemma: finire }
+    - { text: finiamo, gloss: nous finissons, lemma: finire }
+    - { text: finiscono, gloss: ils finissent ; elles finissent, lemma: finire }
+    - { text: treno, gloss: train }
+    - { text: lezione, gloss: cours ; leçon }
+    - { text: lezioni, gloss: cours ; leçons, lemma: lezione }
+    - { text: tardi, gloss: tard }
+    - { text: treni, gloss: trains, lemma: treno }
+    - { text: arrivare, gloss: arriver }
+    - { text: arriva, gloss: il arrive ; elle arrive ; vous arrivez (vouvoiement), lemma: arrivare }
+    - { text: tutta, gloss: toute, lemma: tutto }
+
+lessons:
+    - id: clock
+      title: Quelle heure est-il ?
+      tip: >-
+          Che ore sono?, « quelle heure est-il ? », se répond par sono le et l’heure,
+          au pluriel puisque ore est sous-entendu : sono le tre, « il est trois
+          heures ». Une heure, midi et minuit prennent è : è l'una, è mezzogiorno, è
+          mezzanotte. Comme en français, on ajoute les minutes avec e et on les
+          retire avec meno : le sei e mezza, le otto meno un quarto (un quarto, et non
+          « le quart »).
+      words: [che ore sono, ora, ore, mezzogiorno, mezzanotte, mezza, quarto, meno, minuto, minuti, quarantacinque]
+      exercises:
+          - id: clock-01
+            type: choose
+            prompt: Sono le tre.
+            choices: [Il est trois heures., Il est une heure., Il est trois heures et demie.]
+            answer: Il est trois heures.
+          - id: clock-02
+            type: match
+            pairs: [[mezzogiorno, midi], [mezzanotte, minuit], [quarto, quart], [minuti, minutes]]
+          - {
+                id: clock-03,
+                type: gap,
+                text: ___ l'una.,
+                translation: Il est une heure.,
+                choices: [È, Sono],
+                answers: [È],
+            }
+          - id: clock-04
+            type: translate
+            from: it
+            prompt: Sono le sei e mezza.
+            answers: ['Il est six heures [et demie|trente].']
+          - id: clock-05
+            type: build
+            from: fr
+            prompt: Il est dix heures et quart.
+            answer: Sono le dieci e un quarto.
+            distractors: [meno, è]
+          - id: clock-06
+            type: listen
+            mode: pick
+            text: Sono le otto meno dieci.
+            translation: Il est huit heures moins dix.
+            choices: [Sono le otto meno dieci., Sono le otto e dieci., Sono le dieci meno otto.]
+          - id: clock-07
+            type: translate
+            from: fr
+            prompt: Excusez-moi, quelle heure est-il ?
+            answers: ['Scusi, che ore sono?', 'Scusi, che ora è?']
+          - {
+                id: clock-08,
+                type: choose,
+                from: fr,
+                prompt: Il est midi.,
+                choices: [È mezzogiorno., Sono mezzogiorno., È mezzanotte.],
+                answer: È mezzogiorno.,
+            }
+          - id: clock-09
+            type: gap
+            text: "Un'ora ha sessanta ___."
+            translation: Il y a soixante minutes dans une heure.
+            choices: [minuti, ore]
+            answers: [minuti]
+          - id: clock-10
+            type: translate
+            from: fr
+            prompt: Il est cinq heures moins le quart.
+            answers: ['Sono le cinque meno un quarto.', 'Sono le quattro e quarantacinque.']
+          - id: clock-11
+            type: speak
+            text: 'Che ore sono? Sono le due e mezza.'
+            translation: Quelle heure est-il ? Il est deux heures et demie.
+
+    - id: when
+      title: À quelle heure ?
+      tip: >-
+          A che ora?, c’est « à quelle heure ? ». « À » devant une heure se dit alle, a
+          soudé à le : alle nove ; mais all'una et a mezzogiorno. « De… à… » se dit
+          dalle… alle… : dalle nove alle cinque. Pour le moment de la journée : di
+          mattina, del pomeriggio, di sera, di notte : alle otto di sera, « à huit
+          heures du soir ». À l’oral, les Italiens comptent plutôt les heures de 1 à
+          12.
+      words:
+          [
+              a che ora,
+              alle,
+              all',
+              dalle,
+              aprire,
+              apre,
+              aprono,
+              chiudere,
+              chiude,
+              chiudono,
+              mattina,
+              pomeriggio,
+              sera,
+              notte,
+              negozi,
+              aperto,
+              aperta,
+          ]
+      exercises:
+          - id: when-01
+            type: choose
+            prompt: 'A che ora apre la banca?'
+            choices: ['À quelle heure ouvre la banque ?', 'À quelle heure ferme la banque ?', 'Où est la banque ?']
+            answer: 'À quelle heure ouvre la banque ?'
+          - id: when-02
+            type: match
+            pairs: [[mattina, matin], [pomeriggio, après-midi], [sera, soir], [notte, nuit]]
+          - id: when-03
+            type: gap
+            text: Il negozio apre ___ nove.
+            translation: Le magasin ouvre à neuf heures.
+            choices: [alle, a, le]
+            answers: [alle]
+          - {
+                id: when-04,
+                type: gap,
+                text: 'La scuola chiude ___.',
+                translation: L’école ferme à une heure.,
+                answers: ["all'una"],
+            }
+          - id: when-05
+            type: translate
+            from: it
+            prompt: La banca è aperta dalle otto alle due.
+            answers: ['La banque est ouverte de huit [heures |]à [deux|quatorze] heures.']
+          - id: when-06
+            type: build
+            from: fr
+            prompt: Les magasins ferment à sept heures du soir.
+            answer: I negozi chiudono alle sette di sera.
+            distractors: [chiude, del]
+          - id: when-07
+            type: listen
+            mode: type
+            text: Il negozio apre alle quattro del pomeriggio.
+            translation: Le magasin ouvre à quatre heures de l’après-midi.
+          - id: when-08
+            type: translate
+            from: fr
+            prompt: À quelle heure ouvre l’école ?
+            answers: ['A che ora apre la scuola?', 'La scuola a che ora apre?']
+          - {
+                id: when-09,
+                type: choose,
+                from: fr,
+                prompt: à midi,
+                choices: [a mezzogiorno, alle mezzogiorno, all'mezzogiorno],
+                answer: a mezzogiorno,
+            }
+          - id: when-10
+            type: translate
+            from: it
+            prompt: Lavoro dalle nove alle cinque.
+            answers: ['Je travaille de neuf [heures |]à [cinq|dix-sept] heures.']
+          - {
+                id: when-11,
+                type: speak,
+                text: Il negozio apre alle dieci di mattina.,
+                translation: Le magasin ouvre à dix heures du matin.,
+            }
+
+    - id: days
+      title: Les jours de la semaine
+      tip: >-
+          Rien de nouveau ici : comme en français, les jours s’écrivent avec une
+          minuscule, lunedì seul veut dire « lundi » (ce lundi-ci) et il lunedì « le
+          lundi » (tous les lundis). Ils sont masculins, sauf domenica. Les jours en
+          -dì sont accentués sur la fin et ne changent pas au pluriel.
+      words:
+          [
+              lunedì,
+              martedì,
+              mercoledì,
+              giovedì,
+              venerdì,
+              sabato,
+              domenica,
+              oggi,
+              domani,
+              giorno,
+              giorni,
+              settimana,
+              fine settimana,
+              fine,
+          ]
+      exercises:
+          - id: days-01
+            type: choose
+            prompt: Oggi è lunedì.
+            choices: ['Aujourd’hui, c’est lundi.', 'Demain, c’est lundi.', 'Aujourd’hui, c’est dimanche.']
+            answer: 'Aujourd’hui, c’est lundi.'
+          - id: days-02
+            type: match
+            pairs: [[martedì, mardi], [giovedì, jeudi], [sabato, samedi], [domenica, dimanche]]
+          - id: days-03
+            type: gap
+            text: 'Oggi è venerdì, e domani è ___.'
+            translation: 'Aujourd’hui, c’est vendredi, et demain, c’est samedi.'
+            choices: [sabato, giovedì, domenica]
+            answers: [sabato]
+          - id: days-04
+            type: translate
+            from: it
+            prompt: Il sabato non lavoro.
+            answers: ['Le samedi, je ne travaille pas.', 'Je ne travaille pas le samedi.']
+          - id: days-05
+            type: build
+            from: fr
+            prompt: Demain, c’est mercredi.
+            answer: Domani è mercoledì.
+            distractors: [oggi, martedì]
+          - id: days-06
+            type: listen
+            mode: pick
+            text: Il fine settimana non lavoro.
+            translation: Le week-end, je ne travaille pas.
+            choices: [Il fine settimana non lavoro., Il fine settimana lavoro molto., La settimana non lavoro.]
+          - id: days-07
+            type: translate
+            from: fr
+            prompt: Quel jour sommes-nous aujourd’hui ?
+            answers: ['Che giorno è oggi?', 'Oggi che giorno è?']
+          - {
+                id: days-08,
+                type: choose,
+                from: fr,
+                prompt: le dimanche,
+                choices: [la domenica, il domenica, le domenica],
+                answer: la domenica,
+            }
+          - {
+                id: days-09,
+                type: gap,
+                text: Una settimana ha sette ___.,
+                translation: Il y a sept jours dans une semaine.,
+                answers: [giorni],
+            }
+          - {
+                id: days-10,
+                type: translate,
+                from: fr,
+                prompt: L’école ouvre lundi.,
+                answers: ['La scuola apre lunedì.'],
+            }
+          - id: days-11
+            type: speak
+            text: 'Lunedì, martedì, mercoledì, giovedì, venerdì.'
+            translation: 'Lundi, mardi, mercredi, jeudi, vendredi.'
+
+    - id: dates
+      title: Les mois et les dates
+      tip: >-
+          Les dates se disent comme en français, avec il et le nombre : il tre
+          maggio, « le trois mai » ; il primo gennaio, « le premier janvier ». Les
+          mois prennent une minuscule, et « en mai » se dit a maggio ou in maggio.
+          Faux ami : compleanno est l’anniversaire de naissance ; anniversario ne se
+          dit que d’un événement, comme un mariage.
+      words:
+          [
+              gennaio,
+              febbraio,
+              marzo,
+              aprile,
+              maggio,
+              giugno,
+              luglio,
+              agosto,
+              settembre,
+              ottobre,
+              novembre,
+              dicembre,
+              mese,
+              quando,
+              compleanno,
+          ]
+      exercises:
+          - id: dates-01
+            type: choose
+            prompt: 'Il mio compleanno è il tre maggio.'
+            choices:
+                [Mon anniversaire est le trois mai., Mon anniversaire est le trois mars., Mon anniversaire est en mai.]
+            answer: Mon anniversaire est le trois mai.
+          - id: dates-02
+            type: match
+            pairs: [[gennaio, janvier], [aprile, avril], [luglio, juillet], [ottobre, octobre]]
+          - id: dates-03
+            type: gap
+            text: Oggi è il ___ settembre.
+            translation: Aujourd’hui, c’est le premier septembre.
+            choices: [primo, uno]
+            answers: [primo]
+          - id: dates-04
+            type: translate
+            from: fr
+            prompt: Quand est ton anniversaire ?
+            answers: ['Quando è il tuo compleanno?', 'Il tuo compleanno quando è?']
+          - id: dates-05
+            type: build
+            from: fr
+            prompt: Mon anniversaire est en juin.
+            answer: Il mio compleanno è a giugno.
+            answers: [A giugno è il mio compleanno.]
+            distractors: [luglio, mia]
+          - id: dates-06
+            type: listen
+            mode: type
+            text: Oggi è il venti novembre.
+            translation: Aujourd’hui, c’est le vingt novembre.
+          - {
+                id: dates-07,
+                type: translate,
+                from: it,
+                prompt: Agosto è un mese molto caldo.,
+                answers: [Août est un mois très chaud.],
+            }
+          - id: dates-08
+            type: choose
+            from: fr
+            prompt: le cinq décembre
+            choices: [il cinque dicembre, la cinque dicembre, i cinque dicembre]
+            answer: il cinque dicembre
+          - id: dates-09
+            type: gap
+            text: 'Gennaio, ___, marzo, aprile.'
+            translation: 'Janvier, février, mars, avril.'
+            answers: [febbraio]
+          - {
+                id: dates-10,
+                type: translate,
+                from: fr,
+                prompt: 'Aujourd’hui, c’est le deux juin.',
+                answers: ['Oggi è il due giugno.'],
+            }
+          - {
+                id: dates-11,
+                type: speak,
+                text: 'Il mio compleanno è il primo agosto.',
+                translation: 'Mon anniversaire, c’est le premier août.',
+            }
+
+    - id: leave
+      title: Le train part à huit heures
+      tip: >-
+          Les verbes en -ire se conjuguent en -o, -i, -e, -iamo, -ite, -ono : parto,
+          parti, parte, partiamo, partite, partono. Beaucoup, comme finire, ajoutent
+          -isc- partout sauf à noi et voi : finisco, finisci, finisce, finiamo,
+          finite, finiscono. C’est l’inverse du français, où le -iss- n’apparaît
+          qu’au pluriel : nous finissons. Partire per, c’est « partir pour » : parto
+          per Roma.
+      words:
+          [
+              partire,
+              parto,
+              parti,
+              parte,
+              partiamo,
+              partono,
+              dormire,
+              dormo,
+              dormi,
+              dorme,
+              finire,
+              finisco,
+              finisci,
+              finisce,
+              finiamo,
+              finiscono,
+              treno,
+              treni,
+              lezione,
+              lezioni,
+              tardi,
+              arrivare,
+              arriva,
+              tutta,
+          ]
+      exercises:
+          - id: leave-01
+            type: choose
+            prompt: Il treno parte alle otto.
+            choices: [Le train part à huit heures., Le train arrive à huit heures., Le train part à onze heures.]
+            answer: Le train part à huit heures.
+          - id: leave-02
+            type: match
+            pairs: [[partire, partir], [dormire, dormir], [finire, finir], [tardi, tard]]
+          - id: leave-03
+            type: gap
+            text: La lezione ___ alle cinque.
+            translation: Le cours finit à cinq heures.
+            choices: [finisce, finisco, finiscono]
+            answers: [finisce]
+          - id: leave-04
+            type: translate
+            from: it
+            prompt: Domani parto per Roma.
+            answers: ['Demain, je pars [pour|à] Rome.', 'Je pars [pour|à] Rome demain.']
+          - id: leave-05
+            type: build
+            from: fr
+            prompt: Tu dors combien d’heures ?
+            answer: 'Quante ore dormi?'
+            distractors: [quanti, dorme]
+          - id: leave-06
+            type: listen
+            mode: pick
+            text: Le lezioni finiscono tardi.
+            translation: Les cours finissent tard.
+            choices: [Le lezioni finiscono tardi., La lezione finisce tardi., Le lezioni finiscono presto.]
+          - id: leave-07
+            type: translate
+            from: fr
+            prompt: Je finis de travailler à six heures.
+            answers: [Finisco di lavorare alle sei., Finisco il lavoro alle sei., Io finisco di lavorare alle sei.]
+          - {
+                id: leave-08,
+                type: gap,
+                text: Noi ___ lunedì mattina.,
+                translation: Nous partons lundi matin.,
+                answers: [partiamo],
+            }
+          - id: leave-09
+            type: choose
+            from: fr
+            prompt: Mon grand-père dort beaucoup.
+            choices: [Mio nonno dorme molto., Mio nonno dormo molto., Mio nonno dormi molto.]
+            answer: Mio nonno dorme molto.
+          - id: leave-10
+            type: translate
+            from: fr
+            prompt: À quelle heure partent les trains ?
+            answers: ['A che ora partono i treni?', 'I treni a che ora partono?']
+          - id: leave-11
+            type: speak
+            text: Il treno per Milano parte alle nove e un quarto.
+            translation: Le train pour Milan part à neuf heures et quart.
+
+reading:
+    title: La settimana di Elena
+    text: |
+        Elena è insegnante a Torino. Lavora da lunedì a venerdì.
+        La scuola apre alle sette e mezza e chiude alle quattro del pomeriggio. Le lezioni di Elena sono dalle otto all'una.
+        Il lunedì e il giovedì Elena finisce tardi: ha una lezione di inglese alle sei di sera.
+        Il sabato non lavora e dorme molto.
+        Oggi è venerdì, il ventidue marzo. Domani Elena parte per Milano. Il treno parte alle nove e un quarto.
+        A Milano abita sua sorella Anna. Sabato è il compleanno di Anna!
+        Domenica sera Elena parte da Milano alle otto. Il treno arriva a Torino tardi, a mezzanotte.
+        E lunedì? Lunedì mattina Elena è a scuola alle otto, come tutta la settimana.
+
+test:
+    - {
+          id: time-test-01,
+          type: choose,
+          prompt: È mezzanotte.,
+          choices: [Il est minuit., Il est midi., Il est tard.],
+          answer: Il est minuit.,
+      }
+    - id: time-test-02
+      type: gap
+      text: Sono le cinque e ___.
+      translation: Il est cinq heures et demie.
+      choices: [mezza, meno]
+      answers: [mezza]
+    - id: time-test-03
+      type: translate
+      from: fr
+      prompt: À quelle heure part le train ?
+      answers: ['A che ora parte il treno?', 'Il treno a che ora parte?']
+    - id: time-test-04
+      type: build
+      from: fr
+      prompt: La banque ferme à une heure.
+      answer: "La banca chiude all'una."
+      distractors: [alle, apre]
+    - id: time-test-05
+      type: translate
+      from: it
+      prompt: Il venerdì finisco presto.
+      answers: ['Le vendredi, je [finis|termine] tôt.', 'Je [finis|termine] tôt le vendredi.']
+    - id: time-test-06
+      type: listen
+      mode: pick
+      text: Il primo maggio.
+      translation: Le premier mai.
+      choices: [Il primo maggio., Il primo marzo., Il due maggio.]
+    - id: time-test-07
+      type: gap
+      text: Oggi è domenica e domani è ___.
+      translation: 'Aujourd’hui, c’est dimanche, et demain, c’est lundi.'
+      answers: [lunedì]
+    - id: time-test-08
+      type: choose
+      from: fr
+      prompt: Je finis à quatre heures.
+      choices: [Finisco alle quattro., Finisce alle quattro., Finisco a quattro.]
+      answer: Finisco alle quattro.
+    - id: time-test-09
+      type: translate
+      from: fr
+      prompt: Mon anniversaire, c’est le premier janvier.
+      answers: [Il mio compleanno è il primo gennaio.]
+    - id: time-test-10
+      type: listen
+      mode: type
+      text: 'Domani parto alle sette di mattina.'
+      translation: Demain, je pars à sept heures du matin.
