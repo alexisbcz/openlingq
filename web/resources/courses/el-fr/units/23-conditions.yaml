@@ -1,0 +1,818 @@
+id: conditions
+title: 'Si je gagnais au loto'
+description: 'Parler de conditions, de possibilités et de souhaits : αν avec le présent et le futur, θα avec l’imparfait pour le conditionnel, l’irréel du présent et du passé, et μακάρι.'
+cefr: B1
+
+words:
+    # Lesson if-real
+    - { text: πεινάω, gloss: 'j’ai faim' }
+    - { text: πεινάς, gloss: 'tu as faim', lemma: πεινάω }
+    - { text: διψάω, gloss: 'j’ai soif' }
+    - { text: διψάς, gloss: 'tu as soif', lemma: διψάω }
+    - { text: κρυώνω, gloss: 'j’ai froid' }
+    - { text: κρυώνεις, gloss: 'tu as froid', lemma: κρυώνω }
+    - { text: ζεσταίνομαι, gloss: 'j’ai chaud' }
+    - { text: πεινάτε, gloss: 'vous avez faim', lemma: πεινάω }
+
+    # Lesson if-will
+    - { text: φτάσεις, gloss: 'tu arrives (une fois, après να, θα, αν ou όταν)', lemma: φτάνω }
+    - { text: προλαβαίνω, gloss: 'j’ai le temps ; j’arrive à temps ; j’attrape (un bus, un train)' }
+    - {
+          text: προλάβουμε,
+          gloss: 'nous arrivons à temps ; nous attrapons (une fois, après να, θα ou αν)',
+          lemma: προλαβαίνω,
+      }
+    - { text: προλάβω, gloss: 'arriver à temps ; attraper (une fois, après να, θα ou αν)', lemma: προλαβαίνω }
+    - { text: χάσεις, gloss: 'tu perds ; tu rates (une fois, après να, θα ou αν)', lemma: χάνω }
+    - { text: φτάνεις, gloss: 'tu arrives', lemma: φτάνω }
+    - { text: έφτασες, gloss: 'tu es arrivé ; tu es arrivée', lemma: φτάνω }
+    - { text: τελειώσουμε, gloss: 'nous finissons (une fois, après να, θα ou αν)', lemma: τελειώνω }
+    - { text: χρειάζεσαι, gloss: 'tu as besoin', lemma: χρειάζομαι }
+    - { text: τελειώνουμε, gloss: 'nous finissons', lemma: τελειώνω }
+
+    # Lesson would
+    - { text: αγόραζα, gloss: 'j’achèterais (après θα) ; j’achetais', lemma: αγοράζω }
+    - { text: ταξίδευα, gloss: 'je voyagerais (après θα) ; je voyageais', lemma: ταξιδεύω }
+    - { text: μπορούσες, gloss: 'tu pouvais ; dans θα μπορούσες : tu pourrais', lemma: μπορώ }
+    - { text: μπορούσατε, gloss: 'vous pouviez ; dans θα μπορούσατε : vous pourriez', lemma: μπορώ }
+    - { text: ήθελες, gloss: 'tu voulais ; dans θα ήθελες : tu voudrais', lemma: θέλω }
+    - { text: θα ήταν, gloss: 'ce serait ; il serait' }
+    - { text: μιλήσετε, gloss: 'vous parlez (une fois, après να ou θα)', lemma: μιλάω }
+    - { text: θέση, gloss: 'place ; siège ; poste ; dans στη θέση σου : à ta place' }
+    - { text: μπόρεσες, gloss: 'tu as pu ; tu as réussi', lemma: μπορώ }
+    - { text: φύγαμε, gloss: 'nous sommes partis', lemma: φεύγω }
+
+    # Lesson if-unreal
+    - { text: κερδίζω, gloss: 'je gagne' }
+    - { text: κέρδιζα, gloss: 'je gagnais (après αν) ; je gagnais (souvent)', lemma: κερδίζω }
+    - { text: λαχείο, gloss: 'loterie ; loto' }
+    - { text: έλεγα, gloss: 'je dirais (après θα) ; je disais', lemma: λέω }
+    - { text: ζούσα, gloss: 'je vivrais (après θα) ; je vivais', lemma: ζω }
+    - { text: ζούσαμε, gloss: 'nous vivrions (après θα) ; nous vivions', lemma: ζω }
+    - { text: πλούσιος, gloss: 'riche' }
+    - { text: εκατομμύριο, gloss: 'million' }
+    - { text: εκατομμύρια, gloss: 'millions', lemma: εκατομμύριο }
+    - { text: σταματούσα, gloss: 'j’arrêterais (après θα) ; j’arrêtais', lemma: σταματάω }
+    - { text: κερδίσω, gloss: 'gagner (une fois, après να, θα ou αν)', lemma: κερδίζω }
+    - { text: πλούσια, gloss: 'riche (une femme)', lemma: πλούσιος }
+    - { text: μάθαινα, gloss: 'j’apprendrais (après θα) ; j’apprenais', lemma: μαθαίνω }
+    - { text: ιταλικά, gloss: 'italien (la langue)' }
+    - { text: κέρδιζες, gloss: 'tu gagnais (après αν)', lemma: κερδίζω }
+    - { text: έδινα, gloss: 'je donnerais (après θα) ; je donnais', lemma: δίνω }
+    - { text: μισά, gloss: 'moitié (avec les mots neutres au pluriel)', lemma: μισός }
+
+    # Lesson if-only
+    - { text: μακάρι, gloss: 'pourvu que ; si seulement ; j’espère' }
+    - { text: κρίμα, gloss: 'dommage' }
+    - { text: τι κρίμα, gloss: 'quel dommage' }
+    - {
+          text: προλάβει,
+          gloss: 'arrivé à temps ; attrapé (après έχω ou είχα) ; il arrive à temps (une fois, après να ou θα)',
+          lemma: προλαβαίνω,
+      }
+    - { text: ρωτήσει, gloss: 'demandé (après έχω ou είχα) ; il demande (une fois, après να ou θα)', lemma: ρωτάω }
+    - { text: νωρίτερα, gloss: 'plus tôt' }
+    - { text: ρωτήσεις, gloss: 'tu demandes (une fois, après να, θα ou αν)', lemma: ρωτάω }
+    - { text: κλείσετε, gloss: 'vous fermez (une fois, après να ou θα)', lemma: κλείνω }
+    - { text: ανοίξετε, gloss: 'vous ouvrez (une fois, après να ou θα)', lemma: ανοίγω }
+    - { text: έκαναν, gloss: 'ils faisaient ; dans θα έκαναν : ils feraient', lemma: κάνω }
+    - { text: κέρδιζαν, gloss: 'ils gagnaient (après αν)', lemma: κερδίζω }
+    - { text: έφτιαχνα, gloss: 'je ferais ; je réparerais (après θα) ; je faisais', lemma: φτιάχνω }
+    - { text: ψάρεμα, gloss: 'pêche' }
+    - { text: τόσα, gloss: 'tant de ; tellement (avec les mots neutres au pluriel)', lemma: τόσος }
+    - { text: τόσος, gloss: 'si grand ; tant de' }
+    - { text: Ιαπωνία, gloss: 'Japon' }
+    - { text: εγγόνια, gloss: 'petits-enfants', lemma: εγγόνι }
+    - { text: εγγόνι, gloss: 'petit-enfant' }
+    - { text: ηλικία, gloss: 'âge' }
+    - { text: τρέλες, gloss: 'folies', lemma: τρέλα }
+    - { text: τρέλα, gloss: 'folie' }
+    - { text: τύχη, gloss: 'chance ; sort' }
+    - { text: έχτιζα, gloss: 'je construirais (après θα) ; je construisais', lemma: χτίζω }
+    - { text: πλούσιοι, gloss: 'riches (au masculin pluriel)', lemma: πλούσιος }
+    - { text: κερδίζατε, gloss: 'vous gagniez (après αν)', lemma: κερδίζω }
+    - { text: αλλάζατε, gloss: 'vous changeriez (après θα) ; vous changiez', lemma: αλλάζω }
+    - { text: αλλάζω, gloss: 'je change' }
+    - { text: βρεγμένος, gloss: 'mouillé' }
+
+lessons:
+    - id: if-real
+      title: 'Si tu as faim'
+      tip: >-
+          Pour une condition réelle, αν se construit avec un verbe ordinaire, comme « si » :
+          αν βρέχει, μένουμε σπίτι, « s’il pleut, on reste à la maison » ; αν θέλεις, έλα μαζί
+          μας. « Avoir faim » et « avoir soif » sont des verbes en grec, qui se conjuguent
+          comme μιλάω : πεινάω, « j’ai faim », διψάω, « j’ai soif ». Κρυώνω veut dire « j’ai
+          froid » et ζεσταίνομαι « j’ai chaud », pour une personne ; κάνει κρύο se dit du
+          temps qu’il fait.
+      words: [πεινάω, πεινάς, διψάω, διψάς, κρυώνω, κρυώνεις, ζεσταίνομαι, πεινάτε]
+      exercises:
+          - id: if-real-01
+            type: match
+            pairs:
+                - [πεινάω, 'j’ai faim']
+                - [διψάω, 'j’ai soif']
+                - [κρυώνω, 'j’ai froid']
+                - [ζεσταίνομαι, 'j’ai chaud']
+                - [αν, 'si']
+
+          - id: if-real-02
+            type: choose
+            prompt: 'Αν πεινάς, φάε κάτι.'
+            choices:
+                [
+                    'Si tu as faim, mange quelque chose.',
+                    'Quand tu as faim, tu manges.',
+                    'Si tu as soif, bois quelque chose.',
+                ]
+            answer: 'Si tu as faim, mange quelque chose.'
+
+          - id: if-real-03
+            type: gap
+            text: '___ βρέχει, μένουμε σπίτι.'
+            translation: 'S’il pleut, nous restons à la maison.'
+            choices: [Αν, Ότι, Να]
+            answers: [Αν]
+
+          - id: if-real-04
+            type: gap
+            text: 'Αν ___, κλείσε το παράθυρο.'
+            translation: 'Si tu as froid, ferme la fenêtre.'
+            choices: [κρυώνεις, κρυώνω, κάνει κρύο]
+            answers: [κρυώνεις]
+
+          - id: if-real-05
+            type: translate
+            prompt: 'Αν έχεις χρόνο, έλα να φάμε μαζί.'
+            answers:
+                [
+                    'Si tu as le temps, viens manger avec nous.',
+                    'Si tu as du temps, viens manger avec nous.',
+                    'Si tu as le temps, viens qu’on mange ensemble.',
+                    'Si tu as le temps, viens, on mange ensemble.',
+                ]
+
+          - id: if-real-06
+            type: translate
+            from: fr
+            prompt: 'Si tu as soif, il y a de l’eau dans le frigo.'
+            answers: ['Αν διψάς, έχει νερό στο ψυγείο.', 'Αν διψάς, υπάρχει νερό στο ψυγείο.']
+
+          - id: if-real-07
+            type: listen
+            mode: pick
+            text: 'Αν θέλετε, μπορούμε να πάμε με τα πόδια.'
+            translation: 'Si vous voulez, nous pouvons y aller à pied.'
+            choices:
+                [
+                    'Αν θέλετε, μπορούμε να πάμε με τα πόδια.',
+                    'Αν θέλετε, μπορούμε να πάμε με το μετρό.',
+                    'Αν θέλεις, μπορούμε να πάμε με τα πόδια.',
+                ]
+
+          - id: if-real-08
+            type: build
+            from: fr
+            prompt: 'J’ai très chaud.'
+            answer: Ζεσταίνομαι πολύ.
+            distractors: [ζέστη, κάνει]
+
+          - id: if-real-09
+            type: listen
+            mode: type
+            text: 'Αν δεν σου αρέσει, μην το φας.'
+            translation: 'Si tu n’aimes pas ça, ne le mange pas.'
+            answers: ['Αν [δεν|δε] σου αρέσει, μην το φας.']
+
+          - id: if-real-10
+            type: translate
+            from: fr
+            prompt: 'Tu as faim ?'
+            answers: [Πεινάς;]
+
+          - id: if-real-11
+            type: choose
+            from: fr
+            prompt: 'J’ai froid.'
+            choices: [Κρυώνω., Κάνει κρύο., Είμαι κρύο.]
+            answer: Κρυώνω.
+
+          - id: if-real-12
+            type: translate
+            prompt: 'Αν ο Νίκος δεν είναι σπίτι, του αφήνω ένα μήνυμα.'
+            answers:
+                [
+                    'Si Nikos n’est pas à la maison, je lui laisse un message.',
+                    'Si Nikos n’est pas chez lui, je lui laisse un message.',
+                    'Si Nikos n’est pas là, je lui laisse un message.',
+                ]
+
+          - id: if-real-13
+            type: speak
+            text: 'Αν πεινάτε, ξέρω μια πολύ καλή ταβέρνα.'
+            translation: 'Si vous avez faim, je connais une très bonne taverne.'
+
+    - id: if-will
+      title: 'Si tu viens, je te montrerai'
+      tip: >-
+          Pour un événement futur, αν ne prend jamais θα, de même que « si » ne prend pas de
+          futur : αν έρθεις, θα σου δείξω την πόλη, « si tu viens, je te montrerai la ville ».
+          Mais attention, όταν non plus : là où le français met le futur après « quand », le
+          grec met la forme courte, sans θα : όταν φτάσεις, πάρε με τηλέφωνο, « quand tu
+          arriveras, appelle-moi ». L’autre partie de la phrase a θα ou un impératif.
+          Προλαβαίνω veut dire « avoir le temps, arriver à temps » : αν φύγουμε τώρα, θα
+          προλάβουμε το τρένο, « si on part maintenant, on aura le train ».
+      words: [φτάσεις, προλαβαίνω, προλάβουμε, προλάβω, χάσεις, φτάνεις, έφτασες, τελειώσουμε, χρειάζεσαι, τελειώνουμε]
+      exercises:
+          - id: if-will-01
+            type: match
+            pairs:
+                - [αν έρθεις, 'si tu viens']
+                - [όταν φτάσεις, 'quand tu arriveras']
+                - [προλαβαίνω, 'j’arrive à temps']
+                - [θα σου δείξω, 'je te montrerai']
+                - [αν χάσεις, 'si tu rates']
+
+          - id: if-will-02
+            type: choose
+            prompt: 'Αν έρθεις, θα σου δείξω την πόλη.'
+            choices:
+                [
+                    'Si tu viens, je te montrerai la ville.',
+                    'Si tu venais, je te montrerais la ville.',
+                    'Quand tu es venu, je t’ai montré la ville.',
+                ]
+            answer: 'Si tu viens, je te montrerai la ville.'
+
+          - id: if-will-03
+            type: gap
+            text: 'Όταν ___, πάρε με τηλέφωνο.'
+            translation: 'Quand tu arriveras, appelle-moi.'
+            choices: [φτάσεις, φτάνεις, θα φτάσεις]
+            answers: [φτάσεις]
+
+          - id: if-will-04
+            type: gap
+            text: 'Αν φύγουμε τώρα, θα ___ το τρένο.'
+            translation: 'Si nous partons maintenant, nous aurons le train.'
+            choices: [προλάβουμε, προλαβαίνω, χάσεις]
+            answers: [προλάβουμε]
+
+          - id: if-will-05
+            type: translate
+            prompt: 'Αν δεις τον Νίκο, πες του να με πάρει τηλέφωνο.'
+            answers:
+                [
+                    'Si tu vois Nikos, dis-lui de m’appeler.',
+                    'Si tu vois Nikos, dis-lui de me téléphoner.',
+                    'Si tu croises Nikos, dis-lui de m’appeler.',
+                ]
+
+          - id: if-will-06
+            type: translate
+            from: fr
+            prompt: 'Si tu as besoin de quelque chose, dis-le-moi.'
+            answers: ['Αν χρειαστείς κάτι, πες μου.', 'Αν χρειάζεσαι κάτι, πες μου.']
+
+          - id: if-will-07
+            type: listen
+            mode: pick
+            text: 'Αν χάσεις το λεωφορείο, πάρε ταξί.'
+            translation: 'Si tu rates le bus, prends un taxi.'
+            choices:
+                [
+                    'Αν χάσεις το λεωφορείο, πάρε ταξί.',
+                    'Αν χάσεις το πλοίο, πάρε ταξί.',
+                    'Αν χάσεις το λεωφορείο, έλα με τα πόδια.',
+                ]
+
+          - id: if-will-08
+            type: build
+            from: fr
+            prompt: 'Quand nous aurons fini, nous irons prendre un café.'
+            answer: 'Όταν τελειώσουμε, θα πάμε για καφέ.'
+            answers: [Θα πάμε για καφέ όταν τελειώσουμε.]
+            distractors: [τελειώνουμε, πάω]
+
+          - id: if-will-09
+            type: listen
+            mode: type
+            text: 'Αν βρέξει, δεν θα πάμε στην παραλία.'
+            translation: 'S’il pleut, nous n’irons pas à la plage.'
+            answers: ['Αν βρέξει, [δεν|δε] θα πάμε στην παραλία.']
+
+          - id: if-will-10
+            type: translate
+            from: fr
+            prompt: 'Si je trouve tes clés, je t’appellerai.'
+            answers: ['Αν βρω τα κλειδιά σου, θα σε πάρω τηλέφωνο.', 'Αν βρω τα κλειδιά σου, θα σου τηλεφωνήσω.']
+
+          - id: if-will-11
+            type: choose
+            from: fr
+            prompt: 'quand tu arriveras'
+            choices: [όταν φτάσεις, όταν θα φτάσεις, όταν έφτασες]
+            answer: όταν φτάσεις
+
+          - id: if-will-12
+            type: translate
+            prompt: Δεν ξέρω αν θα προλάβω.
+            answers:
+                [
+                    'Je ne sais pas si j’arriverai à temps.',
+                    'Je ne sais pas si je vais arriver à temps.',
+                    'Je ne sais pas si j’aurai le temps.',
+                    'Je sais pas si j’arriverai à temps.',
+                    'Je ne sais pas si je vais y arriver à temps.',
+                ]
+
+          - id: if-will-13
+            type: speak
+            text: 'Αν τελειώσεις νωρίς, έλα να πάμε σινεμά.'
+            translation: 'Si tu finis tôt, viens, on va au cinéma.'
+
+    - id: would
+      title: 'J’achèterais'
+      tip: >-
+          Notre conditionnel se dit θα avec l’imparfait. Il ressemble d’ailleurs au nôtre, qui
+          a lui aussi les terminaisons de l’imparfait : θα ήθελα, « je voudrais », que vous
+          connaissez ; θα αγόραζα, « j’achèterais » ; θα μπορούσες, « tu pourrais » ; θα ήταν
+          ωραία, « ce serait bien ». C’est aussi la façon polie de demander : θα μπορούσατε να
+          με βοηθήσετε;, « pourriez-vous m’aider ? ». Θα έπρεπε, « je devrais », est la même
+          forme.
+      words: [αγόραζα, ταξίδευα, μπορούσες, μπορούσατε, ήθελες, θα ήταν, μιλήσετε, θέση, μπόρεσες, φύγαμε]
+      exercises:
+          - id: would-01
+            type: match
+            pairs:
+                - [θα αγόραζα, 'j’achèterais']
+                - [θα ταξίδευα, 'je voyagerais']
+                - [θα μπορούσες, 'tu pourrais']
+                - [θα ήταν, 'ce serait']
+                - [θα ήθελα, 'je voudrais']
+
+          - id: would-02
+            type: choose
+            prompt: Θα ήταν ωραία να μείνουμε κι άλλο.
+            choices:
+                [
+                    'Ce serait bien de rester encore un peu.',
+                    'C’était bien de rester encore un peu.',
+                    'Ce sera bien de rester encore un peu.',
+                ]
+            answer: 'Ce serait bien de rester encore un peu.'
+
+          - id: would-03
+            type: gap
+            text: Θα ___ να με βοηθήσετε;
+            translation: 'Pourriez-vous m’aider ?'
+            choices: [μπορούσατε, μπορείτε να, μπορούσα]
+            answers: [μπορούσατε]
+
+          - id: would-04
+            type: gap
+            text: 'Θα ___ ένα μεγαλύτερο σπίτι, αλλά είναι ακριβό.'
+            translation: 'J’achèterais une maison plus grande, mais c’est cher.'
+            choices: [αγόραζα, αγοράσω, αγόρασα]
+            answers: [αγόραζα]
+
+          - id: would-05
+            type: translate
+            prompt: Θα ήθελες να έρθεις μαζί μας;
+            answers:
+                [
+                    'Tu voudrais venir avec nous ?',
+                    'Voudrais-tu venir avec nous ?',
+                    'Tu aimerais venir avec nous ?',
+                    'Aimerais-tu venir avec nous ?',
+                    'Ça te dirait de venir avec nous ?',
+                ]
+
+          - id: would-06
+            type: translate
+            from: fr
+            prompt: 'Je voyagerais plus.'
+            answers: [Θα ταξίδευα περισσότερο.]
+
+          - id: would-07
+            type: listen
+            mode: pick
+            text: Θα μπορούσες να μου δώσεις το αλάτι;
+            translation: 'Tu pourrais me passer le sel ?'
+            choices:
+                [
+                    Θα μπορούσες να μου δώσεις το αλάτι;,
+                    Μπορείς να μου δώσεις το αλάτι;,
+                    Θα μπορούσες να μου δώσεις το πιπέρι;,
+                ]
+
+          - id: would-08
+            type: build
+            from: fr
+            prompt: 'Ce serait mieux de partir maintenant.'
+            answer: Θα ήταν καλύτερα να φύγουμε τώρα.
+            distractors: [είναι, φύγαμε]
+
+          - id: would-09
+            type: listen
+            mode: type
+            text: Εγώ στη θέση σου θα έμενα σπίτι.
+            translation: 'À ta place, je resterais à la maison.'
+            answers: ['Εγώ [στη|στην] θέση σου θα έμενα σπίτι.']
+
+          - id: would-10
+            type: translate
+            from: fr
+            prompt: 'Pourriez-vous parler plus lentement ?'
+            answers:
+                [Θα μπορούσατε να μιλάτε πιο αργά;, Θα μπορούσατε να μιλήσετε πιο αργά;, Μπορείτε να μιλάτε πιο αργά;]
+
+          - id: would-11
+            type: choose
+            from: fr
+            prompt: 'tu pourrais'
+            choices: [θα μπορούσες, θα μπορείς, μπόρεσες]
+            answer: θα μπορούσες
+
+          - id: would-12
+            type: translate
+            prompt: 'Θα πήγαινα, αλλά δεν έχω χρόνο.'
+            answers:
+                [
+                    'J’irais, mais je n’ai pas le temps.',
+                    'J’irais bien, mais je n’ai pas le temps.',
+                    'J’irais, mais j’ai pas le temps.',
+                ]
+
+          - id: would-13
+            type: speak
+            text: Θα ήθελα πολύ να ζήσω στην Ελλάδα.
+            translation: 'J’aimerais beaucoup vivre en Grèce.'
+
+    - id: if-unreal
+      title: 'Si j’avais de l’argent'
+      tip: >-
+          Ici, le grec fonctionne exactement comme le français, « si » + imparfait, puis
+          conditionnel : αν είχα λεφτά, θα αγόραζα ένα σπίτι στην Κρήτη, « si j’avais de
+          l’argent, j’achèterais une maison en Crète ». La phrase grecque a l’imparfait dans
+          les deux parties : αν + imparfait, θα + imparfait. Αν ήμουν εσύ veut dire « si
+          j’étais toi » ; αν ήξερα, θα σου έλεγα, « si je savais, je te le dirais ». La même
+          phrase peut aussi parler du passé : c’est le contexte qui le dit.
+      words:
+          [
+              κερδίζω,
+              κέρδιζα,
+              λαχείο,
+              έλεγα,
+              ζούσα,
+              ζούσαμε,
+              πλούσιος,
+              εκατομμύριο,
+              εκατομμύρια,
+              σταματούσα,
+              κερδίσω,
+              πλούσια,
+              μάθαινα,
+              ιταλικά,
+              κέρδιζες,
+              έδινα,
+              μισά,
+          ]
+      exercises:
+          - id: if-unreal-01
+            type: match
+            pairs:
+                - [λαχείο, 'loto']
+                - [κερδίζω, 'je gagne']
+                - [πλούσιος, 'riche']
+                - [εκατομμύριο, 'million']
+                - [αν ήμουν εσύ, 'si j’étais toi']
+
+          - id: if-unreal-02
+            type: choose
+            prompt: 'Αν είχα λεφτά, θα αγόραζα ένα σπίτι στην Κρήτη.'
+            choices:
+                [
+                    'Si j’avais de l’argent, j’achèterais une maison en Crète.',
+                    'Si j’ai de l’argent, j’achèterai une maison en Crète.',
+                    'J’avais de l’argent et j’ai acheté une maison en Crète.',
+                ]
+            answer: 'Si j’avais de l’argent, j’achèterais une maison en Crète.'
+
+          - id: if-unreal-03
+            type: gap
+            text: 'Αν ___ το λαχείο, θα σταματούσα να δουλεύω.'
+            translation: 'Si je gagnais au loto, j’arrêterais de travailler.'
+            choices: [κέρδιζα, κερδίσω, κερδίζω]
+            answers: [κέρδιζα]
+
+          - id: if-unreal-04
+            type: gap
+            text: 'Αν ήξερα, θα σου ___.'
+            translation: 'Si je savais, je te le dirais.'
+            choices: [έλεγα, πω, είπα]
+            answers: [έλεγα]
+
+          - id: if-unreal-05
+            type: translate
+            prompt: 'Αν ήμουν εσύ, δεν θα το αγόραζα.'
+            answers:
+                [
+                    'Si j’étais toi, je ne l’achèterais pas.',
+                    'À ta place, je ne l’achèterais pas.',
+                    'Si j’étais toi, je l’achèterais pas.',
+                    'À ta place, je l’achèterais pas.',
+                ]
+
+          - id: if-unreal-06
+            type: translate
+            from: fr
+            prompt: 'Si j’étais riche, je voyagerais dans le monde entier.'
+            answers:
+                ['Αν ήμουν πλούσιος, θα ταξίδευα σε όλο τον κόσμο.', 'Αν ήμουν πλούσια, θα ταξίδευα σε όλο τον κόσμο.']
+
+          - id: if-unreal-07
+            type: listen
+            mode: pick
+            text: 'Αν ζούσαμε στο χωριό, θα είχαμε κήπο.'
+            translation: 'Si nous vivions au village, nous aurions un jardin.'
+            choices:
+                [
+                    'Αν ζούσαμε στο χωριό, θα είχαμε κήπο.',
+                    'Αν ζούσαμε στην πόλη, θα είχαμε κήπο.',
+                    'Αν ζούσαμε στο χωριό, θα είχαμε σκύλο.',
+                ]
+
+          - id: if-unreal-08
+            type: build
+            from: fr
+            prompt: 'Si j’avais le temps, j’apprendrais l’italien.'
+            answer: 'Αν είχα χρόνο, θα μάθαινα ιταλικά.'
+            distractors: [μάθω, έχω]
+
+          - id: if-unreal-09
+            type: listen
+            mode: type
+            text: Τι θα έκανες αν κέρδιζες ένα εκατομμύριο;
+            translation: 'Que ferais-tu si tu gagnais un million ?'
+
+          - id: if-unreal-10
+            type: translate
+            from: fr
+            prompt: 'Si j’habitais à Athènes, j’irais au théâtre toutes les semaines.'
+            answers:
+                [
+                    'Αν ζούσα στην Αθήνα, θα πήγαινα στο θέατρο κάθε εβδομάδα.',
+                    'Αν έμενα στην Αθήνα, θα πήγαινα στο θέατρο κάθε εβδομάδα.',
+                ]
+
+          - id: if-unreal-11
+            type: choose
+            from: fr
+            prompt: 'si j’étais toi'
+            choices: [αν ήμουν εσύ, αν είμαι εσύ, αν ήσουν εγώ]
+            answer: αν ήμουν εσύ
+
+          - id: if-unreal-12
+            type: translate
+            prompt: 'Αν δεν έβρεχε, θα πηγαίναμε για μπάνιο.'
+            answers:
+                [
+                    'S’il ne pleuvait pas, nous irions nous baigner.',
+                    'S’il ne pleuvait pas, on irait se baigner.',
+                    'S’il ne pleuvait pas, [nous irions|on irait] nager.',
+                    'S’il ne pleuvait pas, [nous irions|on irait] à la plage.',
+                    'S’il pleuvait pas, on irait se baigner.',
+                ]
+
+          - id: if-unreal-13
+            type: speak
+            text: 'Αν είχα ένα εκατομμύριο, θα έδινα τα μισά στην οικογένειά μου.'
+            translation: 'Si j’avais un million, j’en donnerais la moitié à ma famille.'
+
+    - id: if-only
+      title: 'Si seulement…'
+      tip: >-
+          Pour le passé, les deux parties prennent le plus-que-parfait, comme « si j’avais su,
+          je serais venu » : αν είχα ξυπνήσει νωρίς, θα είχα προλάβει το λεωφορείο, « si je
+          m’étais réveillé tôt, j’aurais eu le bus ». Θα + plus-que-parfait, c’est notre
+          conditionnel passé. Μακάρι να veut dire « pourvu que » ou « j’espère que » : μακάρι
+          να έρθει, « pourvu qu’il vienne » ; avec l’imparfait, il souhaite ce qui n’est pas :
+          μακάρι να ήσουν εδώ, « si seulement tu étais là ». Τι κρίμα! veut dire « quel
+          dommage ! ».
+      words:
+          [
+              μακάρι,
+              κρίμα,
+              τι κρίμα,
+              προλάβει,
+              ρωτήσει,
+              νωρίτερα,
+              ρωτήσεις,
+              κλείσετε,
+              ανοίξετε,
+              έκαναν,
+              κέρδιζαν,
+              έφτιαχνα,
+              ψάρεμα,
+              τόσα,
+              τόσος,
+              Ιαπωνία,
+              εγγόνια,
+              εγγόνι,
+              ηλικία,
+              τρέλες,
+              τρέλα,
+              τύχη,
+              έχτιζα,
+              πλούσιοι,
+              κερδίζατε,
+              αλλάζατε,
+              αλλάζω,
+              βρεγμένος,
+          ]
+      exercises:
+          - id: if-only-01
+            type: match
+            pairs:
+                - [μακάρι, 'pourvu que']
+                - [τι κρίμα, 'quel dommage']
+                - [θα είχα έρθει, 'je serais venu']
+                - [αν είχα ξέρει, 'si j’avais su']
+                - [προλαβαίνω, 'j’arrive à temps']
+
+          - id: if-only-02
+            type: choose
+            prompt: Μακάρι να ήσουν εδώ.
+            choices: ['Si seulement tu étais là.', 'J’espère que tu seras là.', 'Tu étais là.']
+            answer: 'Si seulement tu étais là.'
+
+          - id: if-only-03
+            type: gap
+            text: 'Αν είχα ξυπνήσει νωρίς, θα είχα ___ το λεωφορείο.'
+            translation: 'Si je m’étais réveillé tôt, j’aurais eu le bus.'
+            choices: [προλάβει, προλάβω, προλαβαίνω]
+            answers: [προλάβει]
+
+          - id: if-only-04
+            type: gap
+            text: '___ να έρθει αύριο!'
+            translation: 'Pourvu qu’il vienne demain !'
+            choices: [Μακάρι, Κρίμα, Αν]
+            answers: [Μακάρι]
+
+          - id: if-only-05
+            type: translate
+            prompt: 'Αν το είχα ξέρει, θα είχα έρθει νωρίτερα.'
+            answers:
+                [
+                    'Si j’avais su, je serais venu plus tôt.',
+                    'Si j’avais su, je serais venue plus tôt.',
+                    'Si je l’avais su, je serais [venu|venue] plus tôt.',
+                    'Si j’avais su, je serais [arrivé|arrivée] plus tôt.',
+                ]
+
+          - id: if-only-06
+            type: translate
+            from: fr
+            prompt: 'Quel dommage !'
+            answers: ['Τι κρίμα!', 'Κρίμα!']
+
+          - id: if-only-07
+            type: listen
+            mode: pick
+            text: 'Αν με είχες ρωτήσει, θα σου είχα πει.'
+            translation: 'Si tu me l’avais demandé, je te l’aurais dit.'
+            choices:
+                [
+                    'Αν με είχες ρωτήσει, θα σου είχα πει.',
+                    'Αν με ρωτήσεις, θα σου πω.',
+                    'Αν με είχες ρωτήσει, θα σε είχα βοηθήσει.',
+                ]
+
+          - id: if-only-08
+            type: build
+            from: fr
+            prompt: 'Si seulement j’avais plus de temps.'
+            answer: Μακάρι να είχα περισσότερο χρόνο.
+            distractors: [έχω, κρίμα]
+
+          - id: if-only-09
+            type: listen
+            mode: type
+            text: Κρίμα που δεν ήρθες στο πάρτι.
+            translation: 'Dommage que tu ne sois pas venu à la fête.'
+
+          - id: if-only-10
+            type: translate
+            from: fr
+            prompt: 'Si nous étions partis plus tôt, nous n’aurions pas raté le bateau.'
+            answers: ['Αν είχαμε φύγει νωρίτερα, [δεν|δε] θα είχαμε χάσει το πλοίο.']
+
+          - id: if-only-11
+            type: choose
+            from: fr
+            prompt: 'Pourvu qu’il ne pleuve pas.'
+            choices: [Μακάρι να μη βρέξει., Κρίμα που δεν βρέχει., Αν δεν βρέξει.]
+            answer: Μακάρι να μη βρέξει.
+
+          - id: if-only-12
+            type: translate
+            prompt: Μακάρι να μιλούσα ελληνικά σαν τη Σάρα.
+            answers:
+                [
+                    'Si seulement je parlais grec comme Sarah.',
+                    'Si seulement je pouvais parler grec comme Sarah.',
+                    'J’aimerais parler grec comme Sarah.',
+                    'J’aimerais tellement parler grec comme Sarah.',
+                    'Ah, si je parlais grec comme Sarah !',
+                ]
+
+          - id: if-only-13
+            type: speak
+            text: 'Αν είχα πάρει ομπρέλα, δεν θα ήμουν τώρα βρεγμένος.'
+            translation: 'Si j’avais pris un parapluie, je ne serais pas mouillé maintenant.'
+
+# The unit's graded reading: only words the course has taught so far.
+reading:
+    title: Αν κέρδιζα το λαχείο…
+    text: |
+        Το περιοδικό της Σοφίας ρώτησε πέντε ανθρώπους τι θα έκαναν αν κέρδιζαν ένα εκατομμύριο ευρώ στο λαχείο.
+        Κώστας, 40 χρονών: «Δεν θα σταματούσα να δουλεύω, γιατί μου αρέσει η δουλειά μου στο χωριό. Θα έφτιαχνα όμως το σπίτι της γιαγιάς μου και θα αγόραζα ένα μικρό καΐκι για να πηγαίνω για ψάρεμα.»
+        Ελένη, 35 χρονών: «Αν είχα τόσα λεφτά, θα ταξίδευα σε όλο τον κόσμο. Πρώτα θα πήγαινα στην Ιαπωνία. Μακάρι να ήταν αλήθεια!»
+        Τομ, 32 χρονών: «Αν κέρδιζα, θα αγόραζα ένα διαμέρισμα στην Πλάκα και θα έμενα στην Ελλάδα για πάντα. Βέβαια, αν είχα μάθει ελληνικά πιο νωρίς, θα είχα έρθει εδώ πριν από δέκα χρόνια!»
+        Η κυρία Μαρία, 78 χρονών: «Εγώ; Θα έδινα τα λεφτά στα εγγόνια μου. Τι να τα κάνω εγώ στην ηλικία μου; Αν ήμουν νέα, ίσως θα έκανα τρέλες, αλλά τώρα θέλω μόνο να είναι καλά η οικογένειά μου.»
+        Δημήτρης, 45 χρονών: «Δεν παίζω ποτέ λαχείο. Αν έπαιζα, ίσως θα κέρδιζα, αλλά δεν πιστεύω στην τύχη. Αν όμως κέρδιζα, θα έχτιζα ένα καινούργιο σχολείο στο χωριό του πατέρα μου, το οποίο έκλεισε πριν από πέντε χρόνια, γιατί δεν είχε πια παιδιά.»
+        Και εσείς; Τι θα κάνατε αν ήσασταν πλούσιοι; Αν κερδίζατε, θα αλλάζατε τη ζωή σας; Γράψτε μας!
+
+# The unit test: new sentences from the whole unit.
+test:
+    - id: conditions-test-01
+      type: choose
+      prompt: 'Αν έρθεις αύριο, θα σου δείξω τις φωτογραφίες.'
+      choices:
+          [
+              'Si tu viens demain, je te montrerai les photos.',
+              'Si tu venais demain, je te montrerais les photos.',
+              'Quand tu es venu, je t’ai montré les photos.',
+          ]
+      answer: 'Si tu viens demain, je te montrerai les photos.'
+
+    - id: conditions-test-02
+      type: choose
+      from: fr
+      prompt: 'Je voudrais…'
+      choices: [Θα ήθελα…, Θέλω…, Θα θέλω…]
+      answer: Θα ήθελα…
+
+    - id: conditions-test-03
+      type: gap
+      text: 'Αν ___ λεφτά, θα αγόραζα αυτοκίνητο.'
+      translation: 'Si j’avais de l’argent, j’achèterais une voiture.'
+      choices: [είχα, έχω, έχεις]
+      answers: [είχα]
+
+    - id: conditions-test-04
+      type: gap
+      text: 'Όταν ___ στην Αθήνα, τηλεφώνησέ μου.'
+      translation: 'Quand tu arriveras à Athènes, appelle-moi.'
+      choices: [φτάσεις, φτάνεις, έφτασες]
+      answers: [φτάσεις]
+
+    - id: conditions-test-05
+      type: listen
+      mode: pick
+      text: Θα μπορούσατε να κλείσετε την πόρτα;
+      translation: 'Pourriez-vous fermer la porte ?'
+      choices:
+          [Θα μπορούσατε να κλείσετε την πόρτα;, Θα μπορούσατε να ανοίξετε την πόρτα;, Μπορείτε να κλείσετε την πόρτα;]
+
+    - id: conditions-test-06
+      type: listen
+      mode: type
+      text: Μακάρι να είχαμε περισσότερο χρόνο.
+      translation: 'Si seulement nous avions plus de temps.'
+
+    - id: conditions-test-07
+      type: translate
+      prompt: 'Αν πεινάς, έχει ψωμί και τυρί.'
+      answers: ['Si tu as faim, il y a du pain et du fromage.']
+
+    - id: conditions-test-08
+      type: translate
+      from: fr
+      prompt: 'Si j’étais toi, je resterais.'
+      answers: ['Αν ήμουν εσύ, θα έμενα.', 'Αν ήμουν [στη|στην] θέση σου, θα έμενα.', '[Στη|Στην] θέση σου θα έμενα.']
+
+    - id: conditions-test-09
+      type: build
+      from: fr
+      prompt: 'Si je l’avais su, je te l’aurais dit.'
+      answer: 'Αν το είχα ξέρει, θα σου το είχα πει.'
+      distractors: [ήξερα, πω]
+
+    - id: conditions-test-10
+      type: translate
+      from: fr
+      prompt: 'J’ai soif.'
+      answers: [Διψάω., Διψάω πολύ.]
