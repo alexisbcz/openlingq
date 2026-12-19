@@ -1,0 +1,779 @@
+id: stories
+title: Contar una historia
+description: Contar y leer historias, con el pretérito de los verbos modales, de los verbos regulares y de los irregulares más comunes.
+cefr: B1
+
+words:
+    # Lesson could
+    - { text: konnte, gloss: '(ich, er, sie, es) pude; pudo; podía', lemma: können }
+    - { text: konntest, gloss: (du) pudiste; podías, lemma: können }
+    - { text: konnten, gloss: '(wir, sie, Sie) pudimos; pudieron; podíamos', lemma: können }
+    - { text: musste, gloss: '(ich, er, sie, es) tuve que; tuvo que; tenía que', lemma: müssen }
+    - { text: musstest, gloss: (du) tuviste que; tenías que, lemma: müssen }
+    - { text: mussten, gloss: '(wir, sie, Sie) tuvimos que; tuvieron que; teníamos que', lemma: müssen }
+    - { text: wollte, gloss: '(ich, er, sie, es) quise; quiso; quería', lemma: wollen }
+    - { text: wolltest, gloss: (du) quisiste; querías, lemma: wollen }
+    - { text: wollten, gloss: '(wir, sie, Sie) quisimos; quisieron; queríamos', lemma: wollen }
+    - { text: durfte, gloss: '(ich, er, sie, es) tenía permiso para; me dejaban', lemma: dürfen }
+    - { text: durften, gloss: '(wir, sie, Sie) teníamos permiso para; nos dejaban', lemma: dürfen }
+    - { text: sollte, gloss: '(ich, er, sie, es) tenía que; debía; se suponía que', lemma: sollen }
+    - { text: solltest, gloss: (du) tenías que; debías, lemma: sollen }
+    - { text: doch, gloss: pero; al fin y al cabo; sí (a una pregunta negativa); (refuerza lo que se dice) }
+
+    # Lesson told
+    - { text: machte, gloss: '(ich, er, sie, es) hice; hizo; hacía', lemma: machen }
+    - { text: machten, gloss: '(wir, sie, Sie) hicimos; hicieron; hacíamos', lemma: machen }
+    - { text: sagte, gloss: '(ich, er, sie, es) dije; dijo; decía', lemma: sagen }
+    - { text: fragte, gloss: '(ich, er, sie, es) pregunté; preguntó', lemma: fragen }
+    - { text: wohnte, gloss: '(ich, er, sie, es) vivía; viví; vivió', lemma: wohnen }
+    - { text: wohnten, gloss: '(wir, sie, Sie) vivíamos; vivían', lemma: wohnen }
+    - { text: arbeitete, gloss: '(ich, er, sie, es) trabajaba; trabajé; trabajó', lemma: arbeiten }
+    - { text: spielte, gloss: '(ich, er, sie, es) jugaba; jugó; tocaba', lemma: spielen }
+    - { text: spielten, gloss: '(wir, sie, Sie) jugábamos; jugamos; jugaron', lemma: spielen }
+    - { text: kaufte, gloss: '(ich, er, sie, es) compré; compró', lemma: kaufen }
+    - { text: warten, gloss: 'esperar (warten auf: esperar a, esperar algo)' }
+    - { text: wartete, gloss: '(ich, er, sie, es) esperé; esperó; esperaba', lemma: warten }
+    - { text: warteten, gloss: '(wir, sie, Sie) esperamos; esperaron; esperábamos', lemma: warten }
+    - { text: erzählte, gloss: '(ich, er, sie, es) conté; contó; contaba', lemma: erzählen }
+    - { text: lachen, gloss: reír; reírse }
+    - { text: lachte, gloss: '(ich, er, sie, es) me reí; se rio; reía', lemma: lachen }
+
+    # Lesson came
+    - { text: ging, gloss: '(ich, er, sie, es) fui; fue; iba', lemma: gehen }
+    - { text: gingen, gloss: '(wir, sie, Sie) fuimos; fueron; íbamos', lemma: gehen }
+    - { text: kam, gloss: '(ich, er, sie, es) vine; vino; llegó', lemma: kommen }
+    - { text: kamen, gloss: '(wir, sie, Sie) vinimos; vinieron; llegaron', lemma: kommen }
+    - { text: sah, gloss: '(ich, er, sie, es) vi; vio; veía', lemma: sehen }
+    - { text: fuhr, gloss: '(ich, er, sie, es) fui; fue; conduje; condujo (en vehículo)', lemma: fahren }
+    - { text: fuhren, gloss: '(wir, sie, Sie) fuimos; fueron (en vehículo)', lemma: fahren }
+    - { text: lief, gloss: '(ich, er, sie, es) corrí; corrió; caminó', lemma: laufen }
+    - { text: fand, gloss: '(ich, er, sie, es) encontré; encontró', lemma: finden }
+    - { text: nahm, gloss: '(ich, er, sie, es) tomé; tomó; cogió', lemma: nehmen }
+    - { text: gab, gloss: '(ich, er, sie, es) di; dio', lemma: geben }
+    - { text: es gab, gloss: había; hubo }
+    - { text: aß, gloss: '(ich, er, sie, es) comí; comió; comía', lemma: essen }
+    - { text: aßen, gloss: '(wir, sie, Sie) comimos; comieron', lemma: essen }
+    - { text: tranken, gloss: '(wir, sie, Sie) bebimos; bebieron', lemma: trinken }
+    - { text: las, gloss: '(ich, er, sie, es) leí; leyó; leía', lemma: lesen }
+    - { text: blieb, gloss: '(ich, er, sie, es) me quedé; se quedó', lemma: bleiben }
+
+    # Lesson knew
+    - { text: wissen, gloss: saber (un hecho) }
+    - { text: weißt, gloss: (du) sabes, lemma: wissen }
+    - { text: wusste, gloss: '(ich, er, sie, es) sabía; supo', lemma: wissen }
+    - { text: denken, gloss: 'pensar (denken an: pensar en)' }
+    - { text: denke, gloss: (ich) pienso, lemma: denken }
+    - { text: dachte, gloss: '(ich, er, sie, es) pensé; pensó; pensaba', lemma: denken }
+    - { text: kennen, gloss: conocer (a una persona o un lugar) }
+    - { text: kennst, gloss: (du) conoces, lemma: kennen }
+    - { text: kannte, gloss: '(ich, er, sie, es) conocía', lemma: kennen }
+    - { text: bringen, gloss: traer; llevar (a un sitio) }
+    - { text: brachte, gloss: '(ich, er, sie, es) traje; trajo; llevó', lemma: bringen }
+    - { text: schreiben, gloss: escribir }
+    - { text: schrieb, gloss: '(ich, er, sie, es) escribí; escribió', lemma: schreiben }
+    - { text: Brief, gloss: 'der Brief: la carta' }
+    - { text: schlief, gloss: '(ich, er, sie, es) dormí; durmió; dormía', lemma: schlafen }
+    - { text: rief, gloss: '(ich, er, sie, es) llamé; llamó', lemma: rufen }
+    - { text: sitzen, gloss: estar sentado }
+    - { text: saß, gloss: '(ich, er, sie, es) estaba sentado; me senté', lemma: sitzen }
+
+    # Lesson story
+    - { text: plötzlich, gloss: de repente }
+    - { text: endlich, gloss: por fin }
+    - { text: schließlich, gloss: al final; finalmente; al fin y al cabo }
+    - { text: eines Tages, gloss: un día }
+    - { text: Glück, gloss: 'das Glück: la suerte; la felicidad' }
+    - { text: zum Glück, gloss: por suerte; afortunadamente }
+    - { text: Pech, gloss: 'das Pech: la mala suerte' }
+    - { text: denn, gloss: porque; pues (el verbo sigue en segundo lugar) }
+    - { text: voll, gloss: lleno }
+    - { text: schnell, gloss: rápido; rápidamente; deprisa }
+    - { text: gerade, gloss: 'ahora mismo; justo; recto (gerade gegessen: acabar de comer)' }
+    - { text: schlimm, gloss: grave; malo }
+    - { text: Geschenk, gloss: 'das Geschenk: el regalo' }
+    - { text: Tasche, gloss: 'die Tasche: el bolso; la bolsa; el bolsillo' }
+    - { text: Polizei, gloss: 'die Polizei: la policía' }
+    - { text: Bahn, gloss: 'die Bahn: el ferrocarril; el tren; el tranvía' }
+    - { text: Anruf, gloss: 'der Anruf: la llamada' }
+    - { text: Information, gloss: 'die Information: la información; el mostrador de información' }
+    - { text: nervös, gloss: nervioso }
+    - { text: da, gloss: ahí; allí; aquí }
+    - { text: vom, gloss: del; desde el (von dem) }
+    - { text: abholen, gloss: recoger; ir a buscar (a alguien) }
+    - { text: holten, gloss: '(wir, sie, Sie) fuimos a buscar; trajimos', lemma: holen }
+    - { text: holte, gloss: '(ich, er, sie, es) fui a buscar; fue a buscar; trajo', lemma: holen }
+    - { text: holen, gloss: ir a buscar; traer }
+    - { text: abgeholt, gloss: recogido (abholen), lemma: abholen }
+    - { text: steigen, gloss: 'subir; trepar (einsteigen: subirse; aussteigen: bajarse)' }
+    - { text: stieg, gloss: '(ich, er, sie, es) subí; subió; bajó (con ein-, aus-)', lemma: steigen }
+    - { text: aufwachen, gloss: despertarse }
+    - { text: wachte, gloss: '(ich, er, sie, es) me desperté; se despertó (en wachte … auf)', lemma: aufwachen }
+    - { text: aufgewacht, gloss: despertado (aufwachen), lemma: aufwachen }
+    - { text: einschlafen, gloss: dormirse; quedarse dormido }
+    - { text: ankam, gloss: '(ich, er, sie, es) llegué; llegó', lemma: ankommen }
+    - { text: seine, gloss: su; sus (de él) (con palabras die y en plural), lemma: sein }
+    - { text: ganze, gloss: entera; todo (con palabras die), lemma: ganz }
+
+lessons:
+    - id: could
+      title: Podía, tenía que, quería
+      tip: >-
+          El alemán no distingue entre pude y podía: su pretérito, el Präteritum, vale por los dos.
+          Los verbos modales se usan en pasado casi siempre en Präteritum, no en Perfekt. Pierden la
+          diéresis y añaden -te: können, konnte; müssen, musste; dürfen, durfte; wollen, wollte;
+          sollen, sollte. Ich y er tienen la misma forma: ich konnte, er konnte, du konntest, wir
+          konnten.
+      words:
+          [
+              konnte,
+              konntest,
+              konnten,
+              musste,
+              musstest,
+              mussten,
+              wollte,
+              wolltest,
+              wollten,
+              durfte,
+              durften,
+              sollte,
+              solltest,
+              doch,
+          ]
+      exercises:
+          - id: could-01
+            type: choose
+            prompt: Ich konnte gestern nicht kommen.
+            choices: [No pude venir ayer., No puedo venir mañana., No quise venir ayer.]
+            answer: No pude venir ayer.
+
+          - id: could-02
+            type: match
+            pairs:
+                - [konnte, podía]
+                - [musste, tenía que]
+                - [wollte, quería]
+                - [durfte, tenía permiso]
+                - [sollte, debía]
+
+          - id: could-03
+            type: gap
+            text: Als Kind ___ ich nicht fernsehen.
+            translation: De niño no me dejaban ver la tele.
+            choices: [durfte, darf, dürfen]
+            answers: [durfte]
+
+          - id: could-04
+            type: translate
+            from: es
+            prompt: Tuvimos que trabajar mucho.
+            answers: [Wir mussten viel arbeiten.]
+
+          - id: could-05
+            type: translate
+            from: de
+            prompt: Warum konntest du nicht schlafen?
+            answers: ['¿Por qué no [pudiste|podías|has podido] dormir?']
+
+          - id: could-06
+            type: build
+            from: es
+            prompt: Ella quería visitar a su abuela.
+            answer: Sie wollte ihre Oma besuchen.
+            distractors: [will, wolltest]
+
+          - id: could-07
+            type: listen
+            mode: type
+            text: Wir mussten den ganzen Tag arbeiten.
+            translation: Tuvimos que trabajar todo el día.
+
+          - id: could-08
+            type: gap
+            text: Du ___ mich doch anrufen!
+            translation: ¡Pero si tenías que llamarme!
+            answers: [solltest]
+
+          - id: could-09
+            type: choose
+            from: es
+            prompt: Quería irme a casa.
+            choices: [Ich wollte nach Hause gehen., Ich will nach Hause gehen., Ich wollte zu Hause gehen.]
+            answer: Ich wollte nach Hause gehen.
+
+          - id: could-10
+            type: translate
+            from: es
+            prompt: No pude encontrar mi llave.
+            answers: [Ich konnte meinen Schlüssel nicht finden.]
+
+          - id: could-11
+            type: gap
+            text: Die Kinder ___ im Garten spielen.
+            translation: Los niños podían jugar en el jardín.
+            choices: [durften, durfte, dürfen]
+            answers: [durften]
+
+          - id: could-12
+            type: speak
+            text: Leider konnte ich nicht mitkommen.
+            translation: Por desgracia, no pude ir.
+
+    - id: told
+      title: Dijo, preguntó, esperó
+      tip: >-
+          Ojo: el Perfekt y el Präteritum no se reparten como he comido y comí. Los dos cuentan lo
+          mismo; la diferencia es de registro. Los relatos y los periódicos usan el Präteritum, y la
+          conversación, el Perfekt para casi todos los verbos. Los regulares añaden -te a la raíz, y
+          -ten para wir y sie: machen, ich machte, wir machten. Una raíz en -t o -d añade -ete:
+          arbeiten, er arbeitete; warten, sie wartete. Warten auf es esperar algo, y fragen pide
+          acusativo, aunque digamos le pregunté: Ich fragte meine Lehrerin.
+      words:
+          [
+              machte,
+              machten,
+              sagte,
+              fragte,
+              wohnte,
+              wohnten,
+              arbeitete,
+              spielte,
+              spielten,
+              kaufte,
+              warten,
+              wartete,
+              warteten,
+              erzählte,
+              lachen,
+              lachte,
+          ]
+      exercises:
+          - id: told-01
+            type: choose
+            prompt: Er sagte nichts.
+            choices: [No dijo nada., No dice nada., No hizo nada.]
+            answer: No dijo nada.
+
+          - id: told-02
+            type: gap
+            text: Früher ___ wir in einem Dorf.
+            translation: Antes vivíamos en un pueblo.
+            choices: [wohnten, wohnte, wohnen]
+            answers: [wohnten]
+
+          - id: told-03
+            type: match
+            pairs:
+                - [sagte, dijo]
+                - [fragte, preguntó]
+                - [kaufte, compró]
+                - [wartete, esperó]
+                - [lachte, se rio]
+
+          - id: told-04
+            type: translate
+            from: de
+            prompt: Das Kind lachte und spielte im Garten.
+            answers:
+                - '[El niño|La niña] [reía|se reía|rio|se rio|estaba riendo] y [jugaba|jugó|estaba jugando] en el jardín.'
+
+          - id: told-05
+            type: build
+            from: es
+            prompt: Esperamos el autobús.
+            answer: Wir warteten auf den Bus.
+            distractors: [wartete, für]
+
+          - id: told-06
+            type: listen
+            mode: pick
+            text: Meine Mutter erzählte mir eine Geschichte.
+            translation: Mi madre me contó una historia.
+            choices:
+                [
+                    Meine Mutter erzählte mir eine Geschichte.,
+                    Meine Mutter erzählt mir eine Geschichte.,
+                    Mein Vater erzählte mir eine Geschichte.,
+                ]
+
+          - id: told-07
+            type: translate
+            from: es
+            prompt: Él trabajaba en un banco.
+            answers: ['Er arbeitete [in|bei] einer Bank.', 'Er hat [in|bei] einer Bank gearbeitet.']
+
+          - id: told-08
+            type: gap
+            text: Was ___ die Kinder am Wochenende?
+            translation: ¿Qué hicieron los niños el fin de semana?
+            answers: [machten]
+
+          - id: told-09
+            type: choose
+            from: es
+            prompt: Le pregunté a mi profesora.
+            choices: [Ich fragte meine Lehrerin., Ich fragte meiner Lehrerin., Ich sagte meine Lehrerin.]
+            answer: Ich fragte meine Lehrerin.
+
+          - id: told-10
+            type: translate
+            from: de
+            prompt: Wir spielten den ganzen Abend Karten.
+            answers:
+                - '[Jugamos|Estuvimos jugando|Jugábamos] [a las cartas|a cartas|cartas] toda la [noche|tarde].'
+                - Toda la [noche|tarde] [jugamos|estuvimos jugando|jugábamos] [a las cartas|a cartas|cartas].
+
+          - id: told-11
+            type: translate
+            from: es
+            prompt: Ella compró una chaqueta y un vestido.
+            answers: [Sie kaufte eine Jacke und ein Kleid., Sie hat eine Jacke und ein Kleid gekauft.]
+
+          - id: told-12
+            type: speak
+            text: Wir warteten lange auf den Zug.
+            translation: Esperamos mucho tiempo el tren.
+
+    - id: came
+      title: Fue, vino, vio
+      tip: >-
+          Los verbos irregulares cambian de vocal en el Präteritum y no llevan terminación con ich y
+          er: gehen, ich ging; kommen, er kam; sehen, sie sah; fahren, ich fuhr; finden, ich fand.
+          Para wir y sie se añade -en: wir gingen, sie kamen. Como en español, hay que aprenderlos
+          uno a uno, igual que fui, vino o hizo. Es gab es había o hubo.
+      words: [ging, gingen, kam, kamen, sah, fuhr, fuhren, lief, fand, nahm, gab, es gab, aß, aßen, tranken, las, blieb]
+      exercises:
+          - id: came-01
+            type: choose
+            prompt: Gestern ging ich ins Kino.
+            choices: [Ayer fui al cine., Mañana voy al cine., Ayer fui al museo.]
+            answer: Ayer fui al cine.
+
+          - id: came-02
+            type: match
+            pairs:
+                - [ging, fue]
+                - [kam, vino]
+                - [sah, vio]
+                - [fand, encontró]
+                - [nahm, tomó]
+
+          - id: came-03
+            type: gap
+            text: Der Zug ___ um neun Uhr in Wien an.
+            translation: El tren llegó a Viena a las nueve.
+            choices: [kam, kamen, kommt]
+            answers: [kam]
+
+          - id: came-04
+            type: translate
+            from: de
+            prompt: Im Dorf gab es nur eine Schule.
+            answers:
+                [
+                    'En el pueblo [solo|sólo] había una escuela.',
+                    'En el pueblo había [solo|sólo] una escuela.',
+                    '[Solo|Sólo] había una escuela en el pueblo.',
+                    'El pueblo [solo|sólo] tenía una escuela.',
+                ]
+
+          - id: came-05
+            type: build
+            from: es
+            prompt: Fuimos a la montaña.
+            answer: Wir fuhren in die Berge.
+            distractors: [fuhr, nach]
+
+          - id: came-06
+            type: listen
+            mode: type
+            text: Er nahm den Bus und fuhr nach Hause.
+            translation: Tomó el autobús y se fue a casa.
+
+          - id: came-07
+            type: translate
+            from: es
+            prompt: Ella vio una película.
+            answers: [Sie sah einen Film., Sie hat einen Film gesehen.]
+
+          - id: came-08
+            type: gap
+            text: Ich ___ meinen Schlüssel unter dem Bett.
+            translation: Encontré mi llave debajo de la cama.
+            answers: [fand]
+
+          - id: came-09
+            type: choose
+            from: es
+            prompt: Ellos llegaron tarde.
+            choices: [Sie kamen spät., Sie kam spät., Sie kommen spät.]
+            answer: Sie kamen spät.
+
+          - id: came-10
+            type: translate
+            from: de
+            prompt: Wir aßen Fisch und tranken Wein.
+            answers:
+                - '[Comimos|Comíamos] pescado y [bebimos|tomamos|bebíamos|tomábamos] vino.'
+
+          - id: came-11
+            type: gap
+            text: Am Abend ___ er ein Buch.
+            translation: Por la noche leyó un libro.
+            choices: [las, liest, lesen]
+            answers: [las]
+
+          - id: came-12
+            type: translate
+            from: es
+            prompt: Ella se quedó en casa porque estaba enferma.
+            answers: ['Sie blieb zu Hause, weil sie krank war.', 'Sie ist zu Hause geblieben, weil sie krank war.']
+
+          - id: came-13
+            type: speak
+            text: Wir gingen zusammen in den Park.
+            translation: Fuimos juntos al parque.
+
+    - id: knew
+      title: Sabía, pensaba, escribió
+      tip: >-
+          Aquí el alemán es como el español: wissen es saber, para los hechos (Ich weiß, wo er
+          wohnt), y kennen es conocer, para personas y lugares (Ich kenne Tom). Pensar en es denken
+          an: Ich denke an dich. Algunos verbos mezclan los dos tipos de pasado: cambian de vocal y
+          añaden -te: wissen, wusste; denken, dachte; kennen, kannte; bringen, brachte.
+      words:
+          [
+              wissen,
+              weißt,
+              wusste,
+              denken,
+              denke,
+              dachte,
+              kennen,
+              kennst,
+              kannte,
+              bringen,
+              brachte,
+              schreiben,
+              schrieb,
+              Brief,
+              schlief,
+              rief,
+              sitzen,
+              saß,
+          ]
+      exercises:
+          - id: knew-01
+            type: choose
+            prompt: Ich wusste das nicht.
+            choices: [No lo sabía., No lo sé., No lo dije.]
+            answer: No lo sabía.
+
+          - id: knew-02
+            type: gap
+            text: ___ du, wo Tom wohnt?
+            translation: ¿Sabes dónde vive Tom?
+            choices: [Weißt, Kennst]
+            answers: [Weißt]
+
+          - id: knew-03
+            type: gap
+            text: ___ du meine Schwester?
+            translation: ¿Conoces a mi hermana?
+            choices: [Kennst, Weißt]
+            answers: [Kennst]
+
+          - id: knew-04
+            type: match
+            pairs:
+                - [wusste, sabía]
+                - [kannte, conocía]
+                - [dachte, pensó]
+                - [brachte, trajo]
+                - [schrieb, escribió]
+
+          - id: knew-05
+            type: translate
+            from: es
+            prompt: No lo conocía.
+            answers: [Ich kannte ihn nicht.]
+
+          - id: knew-06
+            type: translate
+            from: de
+            prompt: Sie schrieb ihrer Oma einen Brief.
+            answers: ['[Ella |][le |]escribió una carta a su abuela.', '[Ella |]le escribió a su abuela una carta.']
+
+          - id: knew-07
+            type: build
+            from: es
+            prompt: Me trajo un café.
+            answer: Er brachte mir einen Kaffee.
+            distractors: [bringen, mich]
+
+          - id: knew-08
+            type: listen
+            mode: pick
+            text: Er saß lange im Café.
+            translation: Estuvo mucho tiempo sentado en la cafetería.
+            choices: [Er saß lange im Café., Er war lange im Café., Er saß lange im Zug.]
+
+          - id: knew-09
+            type: gap
+            text: Das Kind ___ schon um acht Uhr.
+            translation: A las ocho el niño ya dormía.
+            answers: [schlief]
+
+          - id: knew-10
+            type: choose
+            from: es
+            prompt: Ella llamó a su madre.
+            choices: [Sie rief ihre Mutter an., Sie rief ihre Mutter., Sie ruft ihre Mutter an.]
+            answer: Sie rief ihre Mutter an.
+
+          - id: knew-11
+            type: translate
+            from: es
+            prompt: ¿Sabes dónde está la estación?
+            answers: ['Weißt du, wo der Bahnhof ist?']
+
+          - id: knew-12
+            type: translate
+            from: de
+            prompt: Ich denke oft an meine Kindheit.
+            answers:
+                - '[A menudo|Muchas veces|Con frecuencia] pienso en mi [infancia|niñez].'
+                - Pienso [a menudo|mucho|muchas veces|con frecuencia] en mi [infancia|niñez].
+
+          - id: knew-13
+            type: speak
+            text: Ich kannte dort nur meine Kollegen.
+            translation: Allí solo conocía a mis compañeros.
+
+    - id: story
+      title: Y entonces…
+      tip: >-
+          Un relato avanza con palabras como plötzlich, de repente, endlich, por fin, eines Tages,
+          un día, y zum Glück, por suerte. Cuando una de ellas abre la frase, el verbo sigue en
+          segundo lugar: Plötzlich wachte er auf, de repente se despertó. Denn, porque o pues, deja
+          el verbo en segundo lugar, a diferencia de weil: Ich blieb zu Hause, denn ich war krank. Y
+          gerade con un participio es acabar de: Wir haben gerade gegessen, acabamos de comer.
+      words:
+          [
+              plötzlich,
+              endlich,
+              schließlich,
+              eines Tages,
+              Glück,
+              zum Glück,
+              Pech,
+              denn,
+              voll,
+              schnell,
+              gerade,
+              schlimm,
+              Geschenk,
+              Tasche,
+              Polizei,
+              Bahn,
+              Anruf,
+              Information,
+              nervös,
+              da,
+              vom,
+              abholen,
+              holten,
+              holte,
+              holen,
+              abgeholt,
+              steigen,
+              stieg,
+              aufwachen,
+              wachte,
+              aufgewacht,
+              einschlafen,
+              ankam,
+              seine,
+              ganze,
+          ]
+      exercises:
+          - id: story-01
+            type: choose
+            prompt: Plötzlich kam ein Mann ins Zimmer.
+            choices:
+                [
+                    De repente un hombre entró en la habitación.,
+                    Por fin un hombre entró en la habitación.,
+                    Un hombre entraba a menudo en la habitación.,
+                ]
+            answer: De repente un hombre entró en la habitación.
+
+          - id: story-02
+            type: match
+            pairs:
+                - [plötzlich, de repente]
+                - [endlich, por fin]
+                - [zum Glück, por suerte]
+                - [eines Tages, un día]
+                - [Pech, la mala suerte]
+
+          - id: story-03
+            type: gap
+            text: Ich blieb zu Hause, ___ ich war krank.
+            translation: Me quedé en casa porque estaba enfermo.
+            choices: [denn, weil]
+            answers: [denn]
+
+          - id: story-04
+            type: translate
+            from: de
+            prompt: Zum Glück war die Tasche noch da.
+            answers:
+                - '[Por suerte|Afortunadamente|Menos mal que] [el bolso|la bolsa] [seguía|todavía estaba|aún estaba] [allí|ahí].'
+                - '[El bolso|La bolsa] [seguía|todavía estaba|aún estaba] [allí|ahí], por suerte.'
+
+          - id: story-05
+            type: translate
+            from: es
+            prompt: De repente me desperté.
+            answers:
+                [
+                    Plötzlich wachte ich auf.,
+                    Ich wachte plötzlich auf.,
+                    Plötzlich bin ich aufgewacht.,
+                    Ich bin plötzlich aufgewacht.,
+                ]
+
+          - id: story-06
+            type: build
+            from: es
+            prompt: Un día volvió.
+            answer: Eines Tages kam sie zurück.
+            distractors: [kamen, Tag]
+
+          - id: story-07
+            type: listen
+            mode: type
+            text: Endlich kam der Zug.
+            translation: Por fin llegó el tren.
+
+          - id: story-08
+            type: gap
+            text: Der Bus war ___, und wir mussten stehen.
+            translation: El autobús iba lleno y tuvimos que ir de pie.
+            answers: [voll]
+
+          - id: story-09
+            type: choose
+            from: es
+            prompt: Se bajó del tren.
+            choices: [Er stieg aus dem Zug aus., Er stieg in den Zug ein., Er stieg aus dem Bus aus.]
+            answer: Er stieg aus dem Zug aus.
+
+          - id: story-10
+            type: translate
+            from: es
+            prompt: Recogí a mi hermana en la estación.
+            answers:
+                [
+                    'Ich holte meine Schwester [vom|am] Bahnhof ab.',
+                    'Ich habe meine Schwester [vom|am] Bahnhof abgeholt.',
+                ]
+
+          - id: story-11
+            type: translate
+            from: de
+            prompt: Das war Pech!
+            answers: [¡Qué mala suerte!, '¡[Eso |]fue mala suerte!', ¡Mala suerte!]
+
+          - id: story-12
+            type: gap
+            text: Wir haben ___ gegessen.
+            translation: Acabamos de comer.
+            choices: [gerade, schnell]
+            answers: [gerade]
+
+          - id: story-13
+            type: speak
+            text: Eines Tages fuhr er nach Berlin und kam nie zurück.
+            translation: Un día se fue a Berlín y nunca volvió.
+
+reading:
+    title: Tom und die Tasche
+    text: |
+        Letzten Freitag fuhr Tom mit dem Zug von Berlin nach Leipzig. Er wollte seine Freundin Mia besuchen. Der Zug war voll, und Tom fand erst nach zehn Minuten einen Platz. Er war sehr müde, denn er musste die ganze Woche viel arbeiten. Bald schlief er ein.
+        Als der Zug in Leipzig ankam, wachte Tom plötzlich auf. Schnell nahm er seine Jacke und stieg aus. Am Gleis wartete Mia schon.
+        "Hallo, Tom! Wo ist deine Tasche?", fragte sie.
+        Tom sah sie an. Seine Tasche! Sie war noch im Zug, und in der Tasche waren sein Handy, sein Geld und ein Geschenk für Mia. Tom lief zurück zum Gleis, aber der Zug fuhr gerade ab.
+        Mia und Tom gingen zur Information. Dort rief eine Frau bei der Bahn an. Dann mussten sie warten. Tom war sehr nervös, aber Mia sagte: "Das ist nicht so schlimm."
+        Nach einer Stunde kam endlich ein Anruf. Ein Mann fand die Tasche im Zug und brachte sie am nächsten Bahnhof zur Polizei.
+        Am Samstag fuhren Tom und Mia zusammen hin und holten die Tasche ab. Zum Glück war alles noch da: das Handy, das Geld und das Geschenk. Es war ein Buch über Leipzig. Mia lachte.
+        Und Tom? Er schläft nie wieder im Zug ein.
+
+test:
+    - id: stories-test-01
+      type: gap
+      text: Gestern ___ ich nicht kommen, ich war krank.
+      translation: Ayer no pude venir, estaba enfermo.
+      choices: [konnte, kann, konnten]
+      answers: [konnte]
+
+    - id: stories-test-02
+      type: choose
+      prompt: Wir warteten eine Stunde auf den Bus.
+      choices: [Esperamos el autobús una hora., Esperamos el autobús un minuto., Estamos esperando el autobús.]
+      answer: Esperamos el autobús una hora.
+
+    - id: stories-test-03
+      type: translate
+      from: es
+      prompt: Ella se fue a casa.
+      answers: [Sie ging nach Hause., Sie ist nach Hause gegangen.]
+
+    - id: stories-test-04
+      type: gap
+      text: Plötzlich ___ ein Mann ins Café.
+      translation: De repente un hombre entró en la cafetería.
+      answers: [kam]
+
+    - id: stories-test-05
+      type: build
+      from: es
+      prompt: No lo sabía.
+      answer: Das wusste ich nicht.
+      answers: [Ich wusste das nicht.]
+      distractors: [weißt, kannte]
+
+    - id: stories-test-06
+      type: translate
+      from: de
+      prompt: Als Kind musste ich früh ins Bett gehen.
+      answers:
+          - '[De niño|De niña|De pequeño|De pequeña|Cuando era niño|Cuando era niña|Cuando era pequeño|Cuando era pequeña] tenía que [irme a la cama|ir a la cama|acostarme] [pronto|temprano].'
+          - '[De niño|De niña|De pequeño|De pequeña|Cuando era niño|Cuando era niña|Cuando era pequeño|Cuando era pequeña] tenía que irme [pronto|temprano] a la cama.'
+
+    - id: stories-test-07
+      type: listen
+      mode: type
+      text: Er brachte mir ein Geschenk.
+      translation: Me trajo un regalo.
+
+    - id: stories-test-08
+      type: choose
+      from: es
+      prompt: ¿Conoces a mi hermano?
+      choices: ['Kennst du meinen Bruder?', 'Weißt du meinen Bruder?', 'Kennst du mein Bruder?']
+      answer: Kennst du meinen Bruder?
+
+    - id: stories-test-09
+      type: translate
+      from: es
+      prompt: Por suerte, el tren llegó puntual.
+      answers: [Zum Glück war der Zug pünktlich., Der Zug war zum Glück pünktlich.]
+
+    - id: stories-test-10
+      type: gap
+      text: Wir ___ den ganzen Abend Karten.
+      translation: Jugamos a las cartas toda la noche.
+      choices: [spielten, spielte, spielen]
+      answers: [spielten]
