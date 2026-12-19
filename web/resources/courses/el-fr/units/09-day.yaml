@@ -1,0 +1,686 @@
+id: my-day
+title: 'Ma journée, mon travail'
+description: 'Dire l’heure et les jours, raconter sa journée, employer les verbes en -ομαι, et parler du travail et des études.'
+cefr: A1–A2
+
+words:
+    # Lesson time
+    - { text: τι ώρα είναι, gloss: 'quelle heure est-il ?' }
+    - { text: μισή, gloss: 'demie (avec les mots féminins) ; et demie (dans και μισή)' }
+    - { text: τέταρτο, gloss: 'quart (d’heure)' }
+    - { text: παρά, gloss: 'moins (pour l’heure : παρά τέταρτο, moins le quart)' }
+    - { text: στις, gloss: 'à (une heure) ; aux, dans les (féminin pluriel)' }
+    - { text: μεσημέρι, gloss: 'midi ; le milieu de la journée' }
+    - { text: ακριβώς, gloss: 'exactement ; pile (pour l’heure)' }
+    - { text: ραντεβού, gloss: 'rendez-vous' }
+
+    # Lesson days
+    - { text: Δευτέρα, gloss: 'lundi' }
+    - { text: Τρίτη, gloss: 'mardi' }
+    - { text: Τετάρτη, gloss: 'mercredi' }
+    - { text: Πέμπτη, gloss: 'jeudi' }
+    - { text: Παρασκευή, gloss: 'vendredi' }
+    - { text: Σάββατο, gloss: 'samedi' }
+    - { text: Κυριακή, gloss: 'dimanche' }
+    - { text: σήμερα, gloss: 'aujourd’hui' }
+    - { text: εβδομάδα, gloss: 'semaine' }
+    - { text: Σαββατοκύριακο, gloss: 'week-end' }
+    - { text: τι μέρα, gloss: 'quel jour' }
+
+    # Lesson routine
+    - { text: ξυπνάω, gloss: 'je me réveille ; se réveiller' }
+    - { text: ξυπνάς, gloss: 'tu te réveilles', lemma: ξυπνάω }
+    - { text: ξυπνάει, gloss: 'il se réveille ; elle se réveille', lemma: ξυπνάω }
+    - { text: ξυπνάμε, gloss: 'nous nous réveillons', lemma: ξυπνάω }
+    - { text: γυρίζω, gloss: 'je rentre ; je reviens ; je retourne' }
+    - { text: γυρίζει, gloss: 'il rentre ; elle rentre', lemma: γυρίζω }
+    - { text: νωρίς, gloss: 'tôt' }
+    - { text: αργά, gloss: 'tard ; lentement' }
+    - { text: πάντα, gloss: 'toujours' }
+    - { text: συχνά, gloss: 'souvent' }
+    - { text: μεσημεριανό, gloss: 'déjeuner (le repas de midi)' }
+    - { text: βραδινό, gloss: 'dîner' }
+    - { text: τρώμε μεσημεριανό, gloss: 'nous déjeunons' }
+
+    # Lesson come-and-sit
+    - { text: έρχομαι, gloss: 'je viens ; j’arrive ; venir' }
+    - { text: έρχεσαι, gloss: 'tu viens', lemma: έρχομαι }
+    - { text: έρχεται, gloss: 'il vient ; elle vient', lemma: έρχομαι }
+    - { text: ερχόμαστε, gloss: 'nous venons', lemma: έρχομαι }
+    - { text: έρχεστε, gloss: 'vous venez', lemma: έρχομαι }
+    - { text: έρχονται, gloss: 'ils viennent ; elles viennent', lemma: έρχομαι }
+    - { text: κάθομαι, gloss: 'je m’assieds ; je suis assis ; je reste ; j’habite' }
+    - { text: κάθεται, gloss: 'il s’assied ; elle est assise ; il reste', lemma: κάθομαι }
+    - { text: σηκώνομαι, gloss: 'je me lève' }
+    - { text: κοιμάμαι, gloss: 'je dors ; je me couche ; dormir' }
+    - { text: κοιμάται, gloss: 'il dort ; elle dort', lemma: κοιμάμαι }
+    - { text: έλα, gloss: 'viens ! (en tutoyant)', lemma: έρχομαι }
+    - { text: κάθεσαι, gloss: 'tu t’assieds ; tu habites (en tutoyant)', lemma: κάθομαι }
+    - { text: μωρό, gloss: 'bébé' }
+
+    # Lesson work-and-study
+    - { text: τι δουλειά κάνεις, gloss: 'qu’est-ce que tu fais dans la vie ?' }
+    - { text: δουλεύω, gloss: 'je travaille ; travailler' }
+    - { text: δουλεύεις, gloss: 'tu travailles', lemma: δουλεύω }
+    - { text: δουλεύει, gloss: 'il travaille ; elle travaille', lemma: δουλεύω }
+    - { text: σπουδάζω, gloss: 'je fais des études ; étudier (à l’université)' }
+    - { text: σπουδάζει, gloss: 'il fait des études ; elle étudie', lemma: σπουδάζω }
+    - { text: διαβάζω, gloss: 'je lis ; je révise (pour l’école)' }
+    - { text: διαβάζει, gloss: 'il lit ; elle lit ; il révise', lemma: διαβάζω }
+    - { text: γιατρός, gloss: 'médecin ; docteur' }
+    - { text: δάσκαλος, gloss: 'instituteur ; professeur des écoles' }
+    - { text: δασκάλα, gloss: 'institutrice ; professeure des écoles' }
+    - { text: φοιτητής, gloss: 'étudiant' }
+    - { text: φοιτήτρια, gloss: 'étudiante' }
+    - { text: γραφείο, gloss: 'bureau' }
+    - { text: πανεπιστήμιο, gloss: 'université' }
+    - { text: σχολείο, gloss: 'école' }
+
+lessons:
+    - id: time
+      title: 'Quelle heure est-il ?'
+      tip: >-
+          Bonne nouvelle : le grec dit l’heure presque comme le français. Τι ώρα είναι;,
+          « quelle heure est-il ? ». Les heures sont au féminin, parce que ώρα, « heure »,
+          l’est, comme en français : είναι μία, δύο, τρεις, τέσσερις. « Et demie » se dit και
+          μισή, « et quart » και τέταρτο, et « moins le quart » παρά τέταρτο : είναι τρεις
+          παρά τέταρτο. « À » telle heure se dit στις : στις οχτώ, mais στη μία, « à une
+          heure ».
+      words: [τι ώρα είναι, μισή, τέταρτο, παρά, στις, μεσημέρι, ακριβώς, ραντεβού]
+      exercises:
+          - id: time-01
+            type: choose
+            prompt: Τι ώρα είναι;
+            choices: ['Quelle heure est-il ?', 'Quel âge as-tu ?', 'C’est combien ?']
+            answer: 'Quelle heure est-il ?'
+
+          - id: time-02
+            type: gap
+            text: Είναι δύο και ___.
+            translation: 'Il est deux heures et demie.'
+            choices: [μισή, τέταρτο, ακριβώς]
+            answers: [μισή]
+
+          - id: time-03
+            type: gap
+            text: Είναι οχτώ ___ τέταρτο.
+            translation: 'Il est huit heures moins le quart.'
+            choices: [παρά, και]
+            answers: [παρά]
+
+          - id: time-04
+            type: listen
+            mode: pick
+            text: Είναι τρεις και τέταρτο.
+            translation: 'Il est trois heures et quart.'
+            choices: [Είναι τρεις και τέταρτο., Είναι τρεις παρά τέταρτο., Είναι τρεις και μισή.]
+
+          - id: time-05
+            type: translate
+            prompt: Είναι μία ακριβώς.
+            answers: ['Il est une heure [pile|juste|précise].', 'Il est exactement une heure.']
+
+          - id: time-06
+            type: translate
+            from: fr
+            prompt: 'Il est dix heures et demie.'
+            answers: [Είναι δέκα και μισή., Η ώρα είναι δέκα και μισή.]
+
+          - id: time-07
+            type: match
+            pairs:
+                - [μισή, 'demie']
+                - [τέταρτο, 'quart']
+                - [μεσημέρι, 'midi']
+                - [ακριβώς, 'exactement']
+                - [ραντεβού, 'rendez-vous']
+
+          - id: time-08
+            type: build
+            from: fr
+            prompt: 'J’ai un rendez-vous à quatre heures.'
+            answer: Έχω ραντεβού στις τέσσερις.
+            distractors: [τέσσερα, στη]
+
+          - id: time-09
+            type: listen
+            mode: type
+            text: Στις εννιά και μισή.
+            translation: 'À neuf heures et demie.'
+            answers: [Στις εννέα και μισή.]
+
+          - id: time-10
+            type: translate
+            from: fr
+            prompt: 'à une heure'
+            answers: ['[στη|στην] μία', '[στη|στην] μία η ώρα']
+
+          - id: time-11
+            type: choose
+            from: fr
+            prompt: 'à midi'
+            choices: [το μεσημέρι, στις μεσημέρι, το βράδυ]
+            answer: το μεσημέρι
+
+          - id: time-12
+            type: translate
+            prompt: Έχουμε ραντεβού στις δώδεκα.
+            answers: ['[Nous avons|On a] [un |]rendez-vous à [midi|douze heures].']
+
+          - id: time-13
+            type: speak
+            text: 'Συγγνώμη, τι ώρα είναι;'
+            translation: 'Excusez-moi, quelle heure est-il ?'
+
+    - id: days
+      title: 'Les jours de la semaine'
+      tip: >-
+          Les jours sont Δευτέρα, Τρίτη, Τετάρτη, Πέμπτη, Παρασκευή, Σάββατο et Κυριακή. La
+          plupart veulent dire « deuxième », « troisième », « quatrième » et « cinquième »
+          jour, en comptant depuis le dimanche. Κυριακή, « le jour du Seigneur », a la même
+          origine que « dimanche », et Σάββατο la même que « samedi ». « Lundi » se dit τη
+          Δευτέρα, avec l’article de complément, pour une fois comme pour une habitude : την
+          Κυριακή, το Σάββατο. Σήμερα veut dire « aujourd’hui ».
+      words: [Δευτέρα, Τρίτη, Τετάρτη, Πέμπτη, Παρασκευή, Σάββατο, Κυριακή, σήμερα, εβδομάδα, Σαββατοκύριακο, τι μέρα]
+      exercises:
+          - id: days-01
+            type: match
+            pairs:
+                - [Δευτέρα, 'lundi']
+                - [Τρίτη, 'mardi']
+                - [Τετάρτη, 'mercredi']
+                - [Πέμπτη, 'jeudi']
+                - [Παρασκευή, 'vendredi']
+
+          - id: days-02
+            type: choose
+            prompt: Σάββατο
+            choices: ['Samedi', 'Dimanche', 'Vendredi']
+            answer: 'Samedi'
+
+          - id: days-03
+            type: choose
+            from: fr
+            prompt: 'Dimanche'
+            choices: [Κυριακή, Παρασκευή, Πέμπτη]
+            answer: Κυριακή
+
+          - id: days-04
+            type: gap
+            text: Σήμερα είναι ___.
+            translation: 'Aujourd’hui, c’est mercredi.'
+            choices: [Τετάρτη, Τρίτη]
+            answers: [Τετάρτη]
+
+          - id: days-05
+            type: translate
+            prompt: Τι μέρα είναι σήμερα;
+            answers:
+                [
+                    '[Quel jour sommes-nous|Quel jour est-on|Quel jour est-ce|C’est quel jour|On est quel jour|Nous sommes quel jour] aujourd’hui ?',
+                    'Aujourd’hui, [on est|c’est|nous sommes] quel jour ?',
+                ]
+
+          - id: days-06
+            type: translate
+            from: fr
+            prompt: 'Le magasin est fermé le dimanche.'
+            answers: [Το μαγαζί είναι κλειστό την Κυριακή., Την Κυριακή το μαγαζί είναι κλειστό.]
+
+          - id: days-07
+            type: listen
+            mode: pick
+            text: Τη Δευτέρα πάω στην Αθήνα.
+            translation: 'Lundi, je vais à Athènes.'
+            choices: [Τη Δευτέρα πάω στην Αθήνα., Την Τρίτη πάω στην Αθήνα., Τη Δευτέρα πάει στην Αθήνα.]
+
+          - id: days-08
+            type: build
+            from: fr
+            prompt: 'Nous avons un rendez-vous vendredi.'
+            answer: Έχουμε ραντεβού την Παρασκευή.
+            distractors: [τη, Πέμπτη]
+
+          - id: days-09
+            type: listen
+            mode: type
+            text: 'Καλή εβδομάδα!'
+            translation: 'Bonne semaine !'
+
+          - id: days-10
+            type: translate
+            prompt: Το Σαββατοκύριακο πάμε στη θάλασσα.
+            answers:
+                [
+                    '[Le|Ce] [week-end|weekend], [nous allons|on va] à la mer.',
+                    '[Nous allons|On va] à la mer [le|ce] [week-end|weekend].',
+                ]
+
+          - id: days-11
+            type: choose
+            from: fr
+            prompt: 'samedi'
+            choices: [το Σάββατο, τη Σάββατο, ο Σάββατο]
+            answer: το Σάββατο
+
+          - id: days-12
+            type: speak
+            text: 'Καλό Σαββατοκύριακο!'
+            translation: 'Bon week-end !'
+
+    - id: routine
+      title: 'Tous les jours'
+      tip: >-
+          Ξυπνάω, « je me réveille », se conjugue comme μιλάω, mais sans pronom réfléchi : là
+          où le français dit « je me réveille », le grec dit simplement ξυπνάω. Les mots de
+          temps comme πάντα, « toujours », συχνά, « souvent », et νωρίς, « tôt », se placent
+          en général avant le verbe ou à la fin : πάντα ξυπνάω νωρίς. Les Grecs déjeunent
+          souvent tard, vers trois heures, et dînent après neuf heures.
+      words:
+          [
+              ξυπνάω,
+              ξυπνάς,
+              ξυπνάει,
+              ξυπνάμε,
+              γυρίζω,
+              γυρίζει,
+              νωρίς,
+              αργά,
+              πάντα,
+              συχνά,
+              μεσημεριανό,
+              βραδινό,
+              τρώμε μεσημεριανό,
+          ]
+      exercises:
+          - id: routine-01
+            type: match
+            pairs:
+                - [ξυπνάω, 'je me réveille']
+                - [γυρίζω, 'je rentre']
+                - [νωρίς, 'tôt']
+                - [αργά, 'tard']
+                - [πάντα, 'toujours']
+
+          - id: routine-02
+            type: gap
+            text: Τι ώρα ___;
+            translation: 'Tu te réveilles à quelle heure ?'
+            choices: [ξυπνάς, ξυπνάει, ξυπνάω]
+            answers: [ξυπνάς]
+
+          - id: routine-03
+            type: choose
+            prompt: Γυρίζει σπίτι αργά.
+            choices: ['Il rentre tard à la maison.', 'Il se réveille tard.', 'Il sort tard.']
+            answer: 'Il rentre tard à la maison.'
+
+          - id: routine-04
+            type: translate
+            prompt: Πάντα ξυπνάω νωρίς.
+            answers: ['Je me [réveille|lève] toujours tôt.']
+
+          - id: routine-05
+            type: translate
+            from: fr
+            prompt: 'Nous déjeunons souvent à trois heures.'
+            answers: [Συχνά τρώμε μεσημεριανό στις τρεις., Τρώμε συχνά μεσημεριανό στις τρεις.]
+
+          - id: routine-06
+            type: listen
+            mode: pick
+            text: Το βραδινό είναι στις εννιά.
+            translation: 'Le dîner est à neuf heures.'
+            choices: [Το βραδινό είναι στις εννιά., Το μεσημεριανό είναι στις εννιά., Το βραδινό είναι στις έντεκα.]
+
+          - id: routine-07
+            type: build
+            from: fr
+            prompt: 'Mon père rentre à la maison à huit heures.'
+            answer: Ο πατέρας μου γυρίζει σπίτι στις οχτώ.
+            distractors: [γυρίζω, στο]
+
+          - id: routine-08
+            type: listen
+            mode: type
+            text: Ξυπνάει πολύ αργά.
+            translation: 'Elle se réveille très tard.'
+
+          - id: routine-09
+            type: translate
+            from: fr
+            prompt: 'Je ne prends jamais de petit-déjeuner.'
+            answers: [Δεν τρώω ποτέ πρωινό., Ποτέ δεν τρώω πρωινό.]
+
+          - id: routine-10
+            type: choose
+            from: fr
+            prompt: 'souvent'
+            choices: [συχνά, σήμερα, πάντα]
+            answer: συχνά
+
+          - id: routine-11
+            type: translate
+            prompt: Το Σάββατο ξυπνάμε αργά.
+            answers:
+                [
+                    '[Le samedi|Samedi], [nous nous réveillons|on se réveille|nous nous levons|on se lève] tard.',
+                    '[Nous nous réveillons|On se réveille|Nous nous levons|On se lève] tard le samedi.',
+                ]
+
+          - id: routine-12
+            type: speak
+            text: Κάθε μέρα ξυπνάω στις εφτά.
+            translation: 'Tous les jours, je me réveille à sept heures.'
+
+    - id: come-and-sit
+      title: 'Les verbes en -ομαι'
+      tip: >-
+          Certains verbes finissent en -ομαι : έρχομαι, « je viens », έρχεσαι, έρχεται,
+          ερχόμαστε, έρχεστε, έρχονται. Beaucoup correspondent à des verbes pronominaux
+          français : σηκώνομαι, « je me lève », κάθομαι, « je m’assieds », se conjuguent de la
+          même façon. Mais pas tous : έρχομαι, « je viens », n’a rien de pronominal. Κοιμάμαι,
+          « je dors », leur ressemble mais s’accentue autrement : κοιμάμαι, κοιμάσαι,
+          κοιμάται.
+      words:
+          [
+              έρχομαι,
+              έρχεσαι,
+              έρχεται,
+              ερχόμαστε,
+              έρχεστε,
+              έρχονται,
+              κάθομαι,
+              κάθεται,
+              σηκώνομαι,
+              κοιμάμαι,
+              κοιμάται,
+              έλα,
+              κάθεσαι,
+              μωρό,
+          ]
+      exercises:
+          - id: come-and-sit-01
+            type: match
+            pairs:
+                - [έρχομαι, 'je viens']
+                - [κάθομαι, 'je m’assieds']
+                - [σηκώνομαι, 'je me lève']
+                - [κοιμάμαι, 'je dors']
+                - [έλα, 'viens !']
+
+          - id: come-and-sit-02
+            type: gap
+            text: Πότε ___;
+            translation: 'Tu viens quand ?'
+            choices: [έρχεσαι, έρχεται, έρχομαι]
+            answers: [έρχεσαι]
+
+          - id: come-and-sit-03
+            type: gap
+            text: Οι φίλοι μας ___ το Σάββατο.
+            translation: 'Nos amis viennent samedi.'
+            choices: [έρχονται, ερχόμαστε, έρχεστε]
+            answers: [έρχονται]
+
+          - id: come-and-sit-04
+            type: choose
+            prompt: Σηκώνομαι στις εφτά.
+            choices: ['Je me lève à sept heures.', 'Je me couche à sept heures.', 'Je rentre à sept heures.']
+            answer: 'Je me lève à sept heures.'
+
+          - id: come-and-sit-05
+            type: translate
+            prompt: Η γιαγιά κάθεται στο μπαλκόνι.
+            answers:
+                [
+                    '[Grand-mère|Mamie|Ma grand-mère] est assise sur le balcon.',
+                    '[Grand-mère|Mamie|Ma grand-mère] [s’assied|s’assoit] sur le balcon.',
+                ]
+
+          - id: come-and-sit-06
+            type: translate
+            from: fr
+            prompt: 'J’arrive !'
+            answers: ['Έρχομαι!']
+
+          - id: come-and-sit-07
+            type: listen
+            mode: pick
+            text: Το μωρό κοιμάται.
+            translation: 'Le bébé dort.'
+            choices: [Το μωρό κοιμάται., Το παιδί κοιμάται., Ο παππούς κοιμάται.]
+
+          - id: come-and-sit-08
+            type: build
+            from: fr
+            prompt: 'Nous venons de l’aéroport.'
+            answer: Ερχόμαστε από το αεροδρόμιο.
+            distractors: [έρχονται, στο]
+
+          - id: come-and-sit-09
+            type: translate
+            from: fr
+            prompt: 'Viens ici !'
+            answers: ['Έλα εδώ!']
+
+          - id: come-and-sit-10
+            type: listen
+            mode: type
+            text: Έρχεστε αύριο;
+            translation: 'Vous venez demain ?'
+
+          - id: come-and-sit-11
+            type: translate
+            prompt: Κοιμάμαι πάντα νωρίς.
+            answers:
+                ['Je me couche toujours tôt.', 'Je vais toujours [au lit|me coucher] tôt.', 'Je m’endors toujours tôt.']
+
+          - id: come-and-sit-12
+            type: choose
+            from: fr
+            prompt: 'Où t’assieds-tu ?'
+            choices: [Πού κάθεσαι;, Πού κάθεται;, Πού κάθομαι;]
+            answer: Πού κάθεσαι;
+
+          - id: come-and-sit-13
+            type: speak
+            text: 'Έλα, η γιαγιά κάθεται στον κήπο.'
+            translation: 'Viens, grand-mère est assise dans le jardin.'
+
+    - id: work-and-study
+      title: 'Le travail et les études'
+      tip: >-
+          Τι δουλειά κάνεις; demande le métier de quelqu’un. Comme en français, on dit είμαι
+          γιατρός, « je suis médecin », sans article. Beaucoup de métiers ont une forme pour
+          un homme et une pour une femme : δάσκαλος, δασκάλα ; φοιτητής, φοιτήτρια. Γιατρός se
+          dit ο γιατρός ou η γιατρός, comme « le » ou « la médecin ». Σπουδάζω veut dire
+          « faire des études » à l’université, et διαβάζω « lire » ou « réviser » pour
+          l’école.
+      words:
+          [
+              τι δουλειά κάνεις,
+              δουλεύω,
+              δουλεύεις,
+              δουλεύει,
+              σπουδάζω,
+              σπουδάζει,
+              διαβάζω,
+              διαβάζει,
+              γιατρός,
+              δάσκαλος,
+              δασκάλα,
+              φοιτητής,
+              φοιτήτρια,
+              γραφείο,
+              πανεπιστήμιο,
+              σχολείο,
+          ]
+      exercises:
+          - id: work-and-study-01
+            type: match
+            pairs:
+                - [γιατρός, 'médecin']
+                - [δασκάλα, 'institutrice']
+                - [φοιτήτρια, 'étudiante']
+                - [γραφείο, 'bureau']
+                - [σχολείο, 'école']
+
+          - id: work-and-study-02
+            type: choose
+            prompt: Τι δουλειά κάνεις;
+            choices: ['Qu’est-ce que tu fais dans la vie ?', 'Où travailles-tu ?', 'Qu’est-ce que tu fais ?']
+            answer: 'Qu’est-ce que tu fais dans la vie ?'
+
+          - id: work-and-study-03
+            type: gap
+            text: Η Σοφία ___ στο πανεπιστήμιο.
+            translation: 'Sofia fait ses études à l’université.'
+            choices: [σπουδάζει, σπουδάζω]
+            answers: [σπουδάζει]
+
+          - id: work-and-study-04
+            type: gap
+            text: Ο αδερφός μου είναι ___.
+            translation: 'Mon frère est instituteur.'
+            choices: [δάσκαλος, δασκάλα]
+            answers: [δάσκαλος]
+
+          - id: work-and-study-05
+            type: translate
+            prompt: Δουλεύω σε ένα γραφείο στο κέντρο.
+            answers:
+                ['Je travaille dans un bureau [dans le centre|au centre-ville|en centre-ville|dans le centre-ville].']
+
+          - id: work-and-study-06
+            type: translate
+            from: fr
+            prompt: 'Ma mère est médecin.'
+            answers: [Η μητέρα μου είναι γιατρός.]
+
+          - id: work-and-study-07
+            type: listen
+            mode: pick
+            text: Είμαι φοιτήτρια στην Αθήνα.
+            translation: 'Je suis étudiante à Athènes.'
+            choices: [Είμαι φοιτήτρια στην Αθήνα., Είμαι φοιτητής στην Αθήνα., Είμαι δασκάλα στην Αθήνα.]
+
+          - id: work-and-study-08
+            type: build
+            from: fr
+            prompt: 'Où travailles-tu ?'
+            answer: Πού δουλεύεις;
+            distractors: [δουλεύει, δουλεύω]
+
+          - id: work-and-study-09
+            type: listen
+            mode: type
+            text: Τα παιδιά είναι στο σχολείο.
+            translation: 'Les enfants sont à l’école.'
+
+          - id: work-and-study-10
+            type: translate
+            prompt: Διαβάζω ένα βιβλίο.
+            answers: ['Je lis un livre.']
+
+          - id: work-and-study-11
+            type: gap
+            text: Ο γιος μου ___ πολύ.
+            translation: 'Mon fils lit beaucoup.'
+            choices: [διαβάζει, διαβάζω]
+            answers: [διαβάζει]
+
+          - id: work-and-study-12
+            type: translate
+            from: fr
+            prompt: 'Il travaille aussi le samedi.'
+            answers: [Δουλεύει και το Σάββατο., Και το Σάββατο δουλεύει.]
+
+          - id: work-and-study-13
+            type: choose
+            from: fr
+            prompt: 'une étudiante'
+            choices: [μια φοιτήτρια, ένας φοιτητής, μια φοιτητής]
+            answer: μια φοιτήτρια
+
+          - id: work-and-study-14
+            type: speak
+            text: Είμαι δάσκαλος και δουλεύω σε ένα σχολείο.
+            translation: 'Je suis instituteur et je travaille dans une école.'
+
+# The unit's graded reading: only words the course has taught so far.
+reading:
+    title: Η μέρα του Δημήτρη
+    text: |
+        Ο Δημήτρης είναι δάσκαλος. Μένει στη Θεσσαλονίκη με τη γυναίκα του, την Άννα, και τα δύο παιδιά τους.
+        Κάθε μέρα ξυπνάει στις έξι και μισή. Πίνει έναν ελληνικό καφέ και τρώει ψωμί με μέλι. Στις εφτά και τέταρτο παίρνει το λεωφορείο για το σχολείο.
+        Η Άννα είναι γιατρός. Δουλεύει κοντά στο κέντρο της πόλης. Το σχολείο των παιδιών είναι πολύ κοντά, και τα παιδιά πάνε με τα πόδια.
+        Ο Δημήτρης γυρίζει σπίτι στις τρεις. Τρώνε μεσημεριανό στις τρεις και μισή. Μετά ο Δημήτρης κάθεται στο μπαλκόνι και διαβάζει.
+        Το βράδυ τρώνε βραδινό στις εννιά. Ο Δημήτρης κοιμάται στις έντεκα, αλλά η Άννα κοιμάται πάντα αργά.
+        Το Σαββατοκύριακο ο Δημήτρης δεν δουλεύει. Ξυπνάει αργά, και την Κυριακή έρχεται η γιαγιά.
+
+# The unit test: new sentences from the whole unit.
+test:
+    - id: my-day-test-01
+      type: choose
+      prompt: Τι ώρα έρχεσαι;
+      choices: ['Tu viens à quelle heure ?', 'Tu te réveilles à quelle heure ?', 'Quelle heure est-il ?']
+      answer: 'Tu viens à quelle heure ?'
+
+    - id: my-day-test-02
+      type: choose
+      from: fr
+      prompt: 'jeudi'
+      choices: [την Πέμπτη, τον Πέμπτη, στην Πέμπτη]
+      answer: την Πέμπτη
+
+    - id: my-day-test-03
+      type: gap
+      text: Είναι εννιά ___ μισή.
+      translation: 'Il est neuf heures et demie.'
+      choices: [και, παρά]
+      answers: [και]
+
+    - id: my-day-test-04
+      type: listen
+      mode: pick
+      text: Ο γιατρός έρχεται στις δέκα.
+      translation: 'Le médecin vient à dix heures.'
+      choices: [Ο γιατρός έρχεται στις δέκα., Ο γιατρός έρχεται στις δώδεκα., Ο δάσκαλος έρχεται στις δέκα.]
+
+    - id: my-day-test-05
+      type: listen
+      mode: type
+      text: Σηκώνομαι πάντα νωρίς.
+      translation: 'Je me lève toujours tôt.'
+
+    - id: my-day-test-06
+      type: translate
+      prompt: Η Ελένη σπουδάζει στο πανεπιστήμιο της Αθήνας.
+      answers: ['Eleni [fait ses études|étudie] à l’université d’Athènes.']
+
+    - id: my-day-test-07
+      type: translate
+      from: fr
+      prompt: 'Aujourd’hui, c’est mardi.'
+      answers: [Σήμερα είναι Τρίτη.]
+
+    - id: my-day-test-08
+      type: build
+      from: fr
+      prompt: 'Mon fils est étudiant.'
+      answer: Ο γιος μου είναι φοιτητής.
+      distractors: [φοιτήτρια, σου]
+
+    - id: my-day-test-09
+      type: translate
+      from: fr
+      prompt: 'Qu’est-ce que tu fais dans la vie ?'
+      answers: [Τι δουλειά κάνεις;]
+
+    - id: my-day-test-10
+      type: gap
+      text: Ο Νίκος ___ στο γραφείο κάθε μέρα.
+      translation: 'Nikos travaille au bureau tous les jours.'
+      choices: [δουλεύει, δουλεύεις, δουλεύω]
+      answers: [δουλεύει]
