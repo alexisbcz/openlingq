@@ -1,0 +1,945 @@
+id: complaints
+title: Complaints and formal letters
+description: Give reasons and limits in formal German with aufgrund, innerhalb and bezüglich, say what happens without or instead of something with ohne dass and statt dass, set conditions with sofern and es sei denn, and write a complaint that gets results.
+cefr: B2
+
+words:
+    # Lesson due-to
+    - { text: aufgrund, gloss: due to; because of (with the genitive) }
+    - { text: infolge, gloss: as a result of; following (with the genitive) }
+    - { text: Bauarbeiten, gloss: building work; roadworks, lemma: Bauarbeit }
+    - { text: Bauarbeit, gloss: 'die Bauarbeit: building work' }
+    - { text: Glatteis, gloss: 'das Glatteis: black ice; icy roads' }
+    - { text: Glatteises, gloss: of the black ice, lemma: Glatteis }
+    - { text: technischen, gloss: technical (with an ending), lemma: technisch }
+    - { text: technisch, gloss: technical }
+    - { text: Grundes, gloss: of the reason, lemma: Grund }
+
+    # Lesson within
+    - { text: außerhalb, gloss: outside; outside of (with the genitive) }
+    - { text: bezüglich, gloss: regarding; concerning (with the genitive) }
+    - { text: Öffnungszeiten, gloss: opening hours, lemma: Öffnungszeit }
+    - { text: Öffnungszeit, gloss: 'die Öffnungszeit: opening time' }
+    - { text: erhalten, gloss: received; to receive }
+    - { text: Werktagen, gloss: working days (in the dative), lemma: Werktag }
+    - { text: Werktag, gloss: 'der Werktag: working day; weekday' }
+    - { text: Stadtgebiets, gloss: of the city area, lemma: Stadtgebiet }
+    - { text: Stadtgebiet, gloss: 'das Stadtgebiet: city area; town limits' }
+
+    # Lesson without-that
+    - { text: ohne dass, gloss: without (… doing; with a new subject) }
+    - { text: statt dass, gloss: instead of (… doing; with a new subject) }
+    - { text: anstatt, gloss: instead of }
+
+    # Lesson unless
+    - { text: sofern, gloss: provided that; as long as }
+    - { text: vorausgesetzt, gloss: 'provided (vorausgesetzt, dass …: provided that …)' }
+    - { text: es sei denn, gloss: unless }
+    - { text: Ausnahme, gloss: 'die Ausnahme: exception' }
+    - { text: Ware, gloss: 'die Ware: goods; product; item' }
+    - { text: unbenutzt, gloss: unused }
+    - { text: umtauschen, gloss: to exchange (goods) }
+
+    # Lesson complaint
+    - { text: Beschwerde, gloss: 'die Beschwerde: complaint' }
+    - { text: Reklamation, gloss: 'die Reklamation: complaint (about faulty goods)' }
+    - { text: reklamieren, gloss: to complain about; to return as faulty }
+    - { text: beschädigt, gloss: damaged }
+    - { text: Ersatz, gloss: 'der Ersatz: replacement; compensation' }
+    - { text: Rückerstattung, gloss: 'die Rückerstattung: refund' }
+    - { text: Kaufpreises, gloss: of the purchase price, lemma: Kaufpreis }
+    - { text: Kaufpreis, gloss: 'der Kaufpreis: purchase price' }
+    - { text: Frist, gloss: 'die Frist: deadline; time limit' }
+    - { text: Kundenservice, gloss: 'der Kundenservice: customer service' }
+    - { text: Kundennummer, gloss: 'die Kundennummer: customer number' }
+
+    # Reading
+    - { text: Bestellnummer, gloss: 'die Bestellnummer: order number' }
+    - { text: Sehr geehrte Damen und Herren, gloss: Dear Sir or Madam }
+    - { text: Esstisch, gloss: 'der Esstisch: dining table' }
+    - { text: Eiche, gloss: 'die Eiche: oak' }
+    - { text: Liefertermin, gloss: 'der Liefertermin: delivery date' }
+    - { text: Kalenderwoche, gloss: 'die Kalenderwoche: calendar week; week (number)' }
+    - { text: freigenommen, gloss: taken off (work) (sich freinehmen), lemma: freinehmen }
+    - { text: freinehmen, gloss: 'sich freinehmen: to take time off' }
+    - { text: Spedition, gloss: 'die Spedition: delivery company; haulier' }
+    - { text: verschoben, gloss: postponed; moved (verschieben), lemma: verschieben }
+    - {
+          text: Gründen,
+          gloss: 'reasons (in the dative; aus … Gründen: for … reasons)',
+          lemma: Grund,
+          case_sensitive: true,
+      }
+    - { text: organisatorischen, gloss: organisational (with an ending), lemma: organisatorisch }
+    - { text: organisatorisch, gloss: organisational }
+    - { text: Fahrer, gloss: 'der Fahrer: driver; drivers' }
+    - { text: Kratzer, gloss: 'der Kratzer: scratch; scratches' }
+    - { text: Tischplatte, gloss: 'die Tischplatte: table top' }
+    - { text: abgebrochen, gloss: broken off (abbrechen), lemma: abbrechen }
+    - { text: abbrechen, gloss: to break off }
+    - { text: Fotos, gloss: photos, lemma: Foto }
+    - { text: Verpackung, gloss: 'die Verpackung: packaging' }
+    - { text: unbeschädigt, gloss: undamaged }
+    - { text: Transport, gloss: 'der Transport: transport' }
+    - { text: Ärger, gloss: 'der Ärger: trouble; annoyance' }
+    - { text: Urlaubstage, gloss: days of holiday; days off, lemma: Urlaubstag }
+    - { text: Urlaubstag, gloss: 'der Urlaubstag: day of holiday; day off' }
+    - { text: ordnungsgemäßen, gloss: proper; in good order (with an ending), lemma: ordnungsgemäß }
+    - { text: ordnungsgemäß, gloss: proper; properly; in good order }
+    - { text: ausschließlich, gloss: exclusively; only }
+    - { text: Abholung, gloss: 'die Abholung: collection; pick-up' }
+    - { text: angemessen, gloss: appropriate; reasonable }
+    - { text: Entschädigung, gloss: 'die Entschädigung: compensation' }
+    - { text: entstandenen, gloss: incurred (with an ending; entstehen), lemma: entstehen }
+    - { text: Unannehmlichkeiten, gloss: inconvenience; trouble, lemma: Unannehmlichkeit }
+    - { text: Unannehmlichkeit, gloss: 'die Unannehmlichkeit: inconvenience' }
+    - { text: bedauerlicherweise, gloss: regrettably; unfortunately }
+    - { text: Verbraucherzentrale, gloss: 'die Verbraucherzentrale: consumer advice centre' }
+    - { text: wenden, gloss: 'sich wenden an: to turn to; to contact' }
+    - { text: Hoffmann, gloss: Hoffmann (a surname) }
+
+    - { text: Grund, gloss: 'der Grund: reason (aus diesem Grund: for this reason)' }
+    - { text: fällt, gloss: '(er, sie, es) falls (fällt aus: is cancelled)', lemma: fallen }
+    - { text: Unfälle, gloss: accidents, lemma: Unfall }
+    - { text: Flüge, gloss: flights, lemma: Flug }
+    - { text: Lieferung, gloss: 'die Lieferung: delivery' }
+    - { text: Bestellung, gloss: 'die Bestellung: order' }
+    - { text: per, gloss: 'by (per E-Mail: by email)' }
+    - { text: Folgendes, gloss: the following }
+    - { text: mitteilen, gloss: to tell; to inform }
+    - { text: Innenstadt, gloss: 'die Innenstadt: town centre; city centre' }
+    - { text: Zentrums, gloss: of the centre, lemma: Zentrum }
+    - { text: Stadtmitte, gloss: 'die Stadtmitte: town centre' }
+    - { text: Werktage, gloss: working days, lemma: Werktag }
+    - { text: verlassen, gloss: to leave (a place); left }
+    - { text: beschwerst, gloss: (du) complain (sich beschweren), lemma: beschweren }
+    - { text: verabschieden, gloss: 'sich verabschieden: to say goodbye' }
+    - { text: nahmen, gloss: '(wir, sie, Sie) took', lemma: nehmen }
+    - { text: mochtest, gloss: (du) liked, lemma: mögen }
+    - { text: Quittung, gloss: 'die Quittung: receipt' }
+    - { text: Ausnahmen, gloss: exceptions, lemma: Ausnahme }
+    - {
+          text: dazwischenkommt,
+          gloss: '(er, sie, es) comes up; gets in the way (dazwischenkommen)',
+          lemma: dazwischenkommen,
+      }
+    - { text: dazwischenkommen, gloss: to come up; to get in the way }
+    - { text: Kaufpreisen, gloss: purchase prices (in the dative), lemma: Kaufpreis }
+    - { text: Service, gloss: 'der Service: service' }
+    - { text: Fernseher, gloss: 'der Fernseher: television; TV set' }
+    - { text: einreichen, gloss: to submit; to hand in; to file }
+    - { text: Stühlen, gloss: chairs (in the dative), lemma: Stuhl }
+    - { text: zehnte, gloss: tenth, number: 10 }
+    - { text: genannt, gloss: named; given (nennen), lemma: nennen }
+    - { text: mehreren, gloss: several (with an ending), lemma: mehrere }
+    - { text: mehrere, gloss: several }
+    - { text: Punkten, gloss: points (in the dative), lemma: Punkt }
+    - { text: zunächst, gloss: first; first of all; at first }
+    - { text: rechtzeitig, gloss: in time; in good time }
+    - { text: extra, gloss: specially; extra }
+    - { text: erhielt, gloss: '(ich, er, sie, es) received', lemma: erhalten }
+    - { text: Nachmittag, gloss: 'der Nachmittag: afternoon' }
+    - { text: verschiebe, gloss: 'is postponed (in reported speech; sich verschieben)', lemma: verschieben }
+    - { text: vergeblich, gloss: in vain }
+    - { text: erfuhr, gloss: '(ich, er, sie, es) found out; learned', lemma: erfahren }
+    - { text: auf meinen Anruf hin, gloss: after I called; in response to my call }
+    - { text: Auspacken, gloss: 'das Auspacken: unpacking' }
+    - { text: festgestellt, gloss: found; noticed; established (feststellen), lemma: feststellen }
+    - { text: feststellen, gloss: to find; to notice; to establish }
+    - { text: tiefe, gloss: deep (with an ending), lemma: tief }
+    - { text: tief, gloss: deep }
+    - { text: Schäden, gloss: damage; damages, lemma: Schaden }
+    - { text: Internetseite, gloss: 'die Internetseite: website' }
+    - { text: versprechen, gloss: 'to promise; (wir, sie, Sie) promise' }
+    - { text: bisher, gloss: so far; until now }
+    - { text: daher, gloss: therefore; so }
+    - { text: ordnungsgemäßem, gloss: proper; in good order (with an ending), lemma: ordnungsgemäß }
+    - { text: Zustand, gloss: 'der Zustand: condition; state' }
+    - { text: beschädigten, gloss: damaged (with an ending), lemma: beschädigt }
+    - { text: mitgenommen, gloss: taken away; taken along (mitnehmen), lemma: mitnehmen }
+    - { text: in der Lage, gloss: 'able (in der Lage sein: to be able to)' }
+    - { text: erwarte, gloss: (ich) expect, lemma: erwarten }
+    - { text: vollständige, gloss: full; complete (with an ending), lemma: vollständig }
+    - { text: sowie, gloss: as well as; and }
+    - { text: auf Ihre Kosten, gloss: at your expense }
+    - { text: angemessene, gloss: appropriate; reasonable (with an ending), lemma: angemessen }
+    - { text: gerechtfertigt, gloss: 'justified (für gerechtfertigt halten: to consider justified)' }
+    - { text: schriftliche, gloss: written (with an ending), lemma: schriftlich }
+    - { text: erfahren, gloss: to find out; to learn; to experience }
+    - { text: mitnehmen, gloss: to take along; to take away }
+    - { text: erwarten, gloss: to expect }
+lessons:
+    - id: due-to
+      title: Due to building work
+      tip: >-
+          Formal German gives reasons with prepositions that take the genitive. Aufgrund, due to, is
+          the most common: aufgrund des Wetters, aufgrund einer technischen Störung. Infolge, as a
+          result of, is for consequences: infolge des Glatteises. Dank, thanks to, is for good
+          causes and takes the genitive or the dative: dank deiner Hilfe. In speech, wegen does the
+          job of all three.
+      words:
+          [
+              Flüge,
+              Unfälle,
+              fällt,
+              Grund,
+              aufgrund,
+              infolge,
+              Bauarbeiten,
+              Bauarbeit,
+              Glatteis,
+              Glatteises,
+              technischen,
+              technisch,
+              Grundes,
+          ]
+      exercises:
+          - id: due-to-01
+            type: choose
+            prompt: Aufgrund von Bauarbeiten ist die Straße gesperrt.
+            choices:
+                [
+                    'The road is closed due to building work.',
+                    'The road is closed in spite of building work.',
+                    'The building work is closed for the road.',
+                ]
+            answer: The road is closed due to building work.
+
+          - id: due-to-02
+            type: gap
+            text: Aufgrund ___ technischen Störung fällt der Zug aus.
+            translation: Due to a technical fault, the train is cancelled.
+            choices: [einer, eine, einem]
+            answers: [einer]
+
+          - id: due-to-03
+            type: gap
+            text: ___ deiner Hilfe habe ich die Prüfung bestanden.
+            translation: Thanks to your help I passed the exam.
+            choices: [Dank, Trotz, Infolge]
+            answers: [Dank]
+
+          - id: due-to-04
+            type: match
+            pairs:
+                - [aufgrund, due to]
+                - [infolge, as a result of]
+                - [dank, thanks to]
+                - [trotz, in spite of]
+                - [Glatteis, black ice]
+
+          - id: due-to-05
+            type: translate
+            from: de
+            prompt: Infolge des Glatteises gab es viele Unfälle.
+            answers:
+                [
+                    'As a result of the [black ice|icy roads], there were many accidents.',
+                    'There were many accidents as a result of the [black ice|icy roads].',
+                    'Because of the [black ice|icy roads], there were many accidents.',
+                    'There were many accidents because of the [black ice|icy roads].',
+                ]
+
+          - id: due-to-06
+            type: translate
+            from: en
+            prompt: Due to the weather, the concert has been cancelled.
+            answers:
+                [
+                    'Aufgrund des Wetters wurde das Konzert abgesagt.',
+                    'Aufgrund des Wetters ist das Konzert abgesagt worden.',
+                    'Wegen des Wetters wurde das Konzert abgesagt.',
+                    'Wegen des Wetters ist das Konzert abgesagt worden.',
+                    'Das Konzert wurde aufgrund des Wetters abgesagt.',
+                    'Das Konzert ist aufgrund des Wetters abgesagt worden.',
+                ]
+
+          - id: due-to-07
+            type: build
+            from: en
+            prompt: Due to the strike, many flights are cancelled.
+            answer: Aufgrund des Streiks fallen viele Flüge aus.
+            distractors: [dem, fällt]
+
+          - id: due-to-08
+            type: listen
+            mode: type
+            text: Aufgrund einer Störung hat der Zug zwanzig Minuten Verspätung.
+            translation: Due to a fault, the train is twenty minutes late.
+
+          - id: due-to-09
+            type: gap
+            text: Aufgrund des schlechten ___ bleiben wir zu Hause.
+            translation: Because of the bad weather, we're staying at home.
+            answers: [Wetters]
+
+          - id: due-to-10
+            type: choose
+            from: en
+            prompt: For this reason, the shop is closed today. (formal)
+            choices:
+                [
+                    Aufgrund dieses Grundes ist das Geschäft heute geschlossen.,
+                    Aus diesem Grund ist das Geschäft heute geschlossen.,
+                    Wegen diesem Grund ist das Geschäft heute geschlossen.,
+                ]
+            answer: Aus diesem Grund ist das Geschäft heute geschlossen.
+
+          - id: due-to-11
+            type: speak
+            text: Dank der neuen Technik geht alles viel schneller.
+            translation: Thanks to the new technology, everything is much faster.
+
+    - id: within
+      title: Within 14 days
+      tip: >-
+          Innerhalb, within, and außerhalb, outside, take the genitive: innerhalb einer Woche,
+          außerhalb der Öffnungszeiten. With a number and no article, use von: innerhalb von 14
+          Tagen. Bezüglich, regarding, is the language of letters and emails: bezüglich Ihrer
+          Anfrage. In speech, people say wegen or zu: Ich rufe wegen Ihrer Anfrage an.
+      words:
+          [
+              Werktage,
+              Stadtmitte,
+              Zentrums,
+              Innenstadt,
+              mitteilen,
+              Folgendes,
+              per,
+              Bestellung,
+              Lieferung,
+              außerhalb,
+              bezüglich,
+              Öffnungszeiten,
+              Öffnungszeit,
+              erhalten,
+              Werktagen,
+              Werktag,
+              Stadtgebiets,
+              Stadtgebiet,
+          ]
+      exercises:
+          - id: within-01
+            type: choose
+            prompt: Sie erhalten Ihr Geld innerhalb von 14 Tagen zurück.
+            choices:
+                [
+                    "You'll get your money back within 14 days.",
+                    "You'll get your money back after 14 days.",
+                    'You have 14 days to pay the money.',
+                ]
+            answer: You'll get your money back within 14 days.
+
+          - id: within-02
+            type: gap
+            text: Außerhalb ___ Öffnungszeiten erreichen Sie uns per E-Mail.
+            translation: Outside opening hours you can reach us by email.
+            choices: [der, die, den]
+            answers: [der]
+
+          - id: within-03
+            type: gap
+            text: Bitte zahlen Sie die Rechnung innerhalb ___ zehn Tagen.
+            translation: Please pay the invoice within ten days.
+            choices: [von, des, mit]
+            answers: [von]
+
+          - id: within-04
+            type: translate
+            from: de
+            prompt: Bezüglich Ihrer Anfrage kann ich Ihnen Folgendes mitteilen.
+            answers:
+                [
+                    '[Regarding|Concerning|With regard to] your [enquiry|inquiry|request], I can tell you the following.',
+                    'In [reply|response] to your [enquiry|inquiry|request], I can tell you the following.',
+                ]
+
+          - id: within-05
+            type: translate
+            from: en
+            prompt: The shop is outside the city centre.
+            answers:
+                [
+                    'Das Geschäft liegt außerhalb [der Innenstadt|des Zentrums|der Stadtmitte].',
+                    'Das Geschäft ist außerhalb [der Innenstadt|des Zentrums|der Stadtmitte].',
+                    'Der Laden [liegt|ist] außerhalb [der Innenstadt|des Zentrums|der Stadtmitte].',
+                ]
+
+          - id: within-06
+            type: build
+            from: en
+            prompt: We will answer within three working days.
+            answer: Wir antworten innerhalb von drei Werktagen.
+            distractors: [der, Werktage]
+
+          - id: within-07
+            type: listen
+            mode: type
+            text: Innerhalb des Stadtgebiets ist die Lieferung kostenlos.
+            translation: Delivery is free within the city.
+
+          - id: within-08
+            type: gap
+            text: Ich schreibe Ihnen ___ meiner Bestellung vom 3. März.
+            translation: I'm writing to you regarding my order of 3 March.
+            answers: [bezüglich, wegen]
+
+          - id: within-09
+            type: choose
+            from: en
+            prompt: Within a week
+            choices: [innerhalb einer Woche, innerhalb eine Woche, innerhalb von einer Wochen]
+            answer: innerhalb einer Woche
+
+          - id: within-10
+            type: translate
+            from: en
+            prompt: I haven't received the invoice yet.
+            answers:
+                [
+                    'Ich habe die Rechnung noch nicht erhalten.',
+                    'Ich habe die Rechnung noch nicht bekommen.',
+                    'Die Rechnung habe ich noch nicht [erhalten|bekommen].',
+                ]
+
+          - id: within-11
+            type: speak
+            text: Außerhalb der Öffnungszeiten ist niemand im Büro.
+            translation: There's nobody in the office outside opening hours.
+
+    - id: without-that
+      title: Without anyone noticing
+      tip: >-
+          Ohne zu and statt zu need the same subject in both parts: Er ging, ohne zu fragen. When
+          the subjects differ, use ohne dass and statt dass, with the verb at the end: Er ging, ohne
+          dass es jemand bemerkte, without anyone noticing. Statt dass du dich beschwerst, könntest
+          du helfen. Anstatt is a longer form of statt, and means the same.
+      words: [nahmen, verabschieden, beschwerst, verlassen, ohne dass, statt dass, anstatt]
+      exercises:
+          - id: without-that-01
+            type: choose
+            prompt: Er hat das Büro verlassen, ohne dass es jemand bemerkt hat.
+            choices:
+                [
+                    'He left the office without anyone noticing.',
+                    'He left the office without noticing anyone.',
+                    'Nobody left the office without him noticing.',
+                ]
+            answer: He left the office without anyone noticing.
+
+          - id: without-that-02
+            type: gap
+            text: Sie hat das Geld genommen, ohne ___ fragen.
+            translation: She took the money without asking.
+            choices: [zu, dass, um]
+            answers: [zu]
+
+          - id: without-that-03
+            type: gap
+            text: Wir haben gewartet, ohne ___ jemand gekommen ist.
+            translation: We waited without anyone coming.
+            choices: [dass, zu, ob]
+            answers: [dass]
+
+          - id: without-that-04
+            type: translate
+            from: de
+            prompt: Statt dass du dich beschwerst, könntest du helfen.
+            answers:
+                [
+                    'Instead of complaining, you could help.',
+                    'Rather than complaining, you could help.',
+                    'You could help instead of complaining.',
+                    'You could help rather than complaining.',
+                ]
+
+          - id: without-that-05
+            type: translate
+            from: en
+            prompt: He went without saying goodbye.
+            answers:
+                [
+                    'Er ist gegangen, ohne sich zu verabschieden.',
+                    'Er ging, ohne sich zu verabschieden.',
+                    'Er ist gegangen, ohne Tschüss zu sagen.',
+                    'Er ging, ohne Tschüss zu sagen.',
+                ]
+
+          - id: without-that-06
+            type: build
+            from: en
+            prompt: The parcel was sent without me being told.
+            answer: Das Paket wurde geschickt, ohne dass man mir Bescheid gesagt hat.
+            distractors: [zu, mich]
+
+          - id: without-that-07
+            type: listen
+            mode: type
+            text: Anstatt anzurufen, hat er eine E-Mail geschrieben.
+            translation: Instead of phoning, he wrote an email.
+
+          - id: without-that-08
+            type: gap
+            text: Statt ___ er hilft, sitzt er auf dem Sofa.
+            translation: Instead of helping, he's sitting on the sofa.
+            answers: [dass]
+
+          - id: without-that-09
+            type: choose
+            from: en
+            prompt: She left without us seeing her.
+            choices:
+                [
+                    'Sie ist gegangen, ohne dass wir sie gesehen haben.',
+                    'Sie ist gegangen, ohne uns zu sehen.',
+                    'Sie ist gegangen, ohne dass wir sie gesehen.',
+                ]
+            answer: Sie ist gegangen, ohne dass wir sie gesehen haben.
+
+          - id: without-that-10
+            type: translate
+            from: en
+            prompt: Instead of waiting, we took a taxi.
+            answers:
+                [
+                    '[Statt|Anstatt] zu warten, haben wir ein Taxi genommen.',
+                    'Wir haben ein Taxi genommen, [statt|anstatt] zu warten.',
+                    '[Statt|Anstatt] zu warten, nahmen wir ein Taxi.',
+                ]
+
+          - id: without-that-11
+            type: speak
+            text: Das Paket kam, ohne dass jemand zu Hause war.
+            translation: The parcel came without anyone being at home.
+
+    - id: unless
+      title: Unless…
+      tip: >-
+          Falls, if, in case, you know. Sofern, provided that, as long as, is more formal: Sie können
+          die Ware umtauschen, sofern sie unbenutzt ist. Vorausgesetzt, dass … means the same:
+          vorausgesetzt, dass Sie die Quittung haben. Es sei denn, unless, starts a main clause, so
+          the verb comes second: Wir kommen, es sei denn, es regnet.
+      words:
+          [
+              dazwischenkommen,
+              dazwischenkommt,
+              Ausnahmen,
+              Quittung,
+              mochtest,
+              sofern,
+              vorausgesetzt,
+              es sei denn,
+              Ausnahme,
+              Ware,
+              unbenutzt,
+              umtauschen,
+          ]
+      exercises:
+          - id: unless-01
+            type: choose
+            prompt: Wir kommen morgen, es sei denn, es regnet.
+            choices:
+                [
+                    "We'll come tomorrow unless it rains.",
+                    "We'll come tomorrow because it's raining.",
+                    "We'll come tomorrow only if it rains.",
+                ]
+            answer: We'll come tomorrow unless it rains.
+
+          - id: unless-02
+            type: gap
+            text: Sie können die Ware umtauschen, ___ sie unbenutzt ist.
+            translation: You can exchange the item provided it's unused.
+            choices: [sofern, ohne dass, es sei denn]
+            answers: [sofern]
+
+          - id: unless-03
+            type: gap
+            text: Ich helfe dir gern, es sei denn, du ___ lieber allein arbeiten.
+            translation: I'm happy to help you, unless you'd rather work alone.
+            choices: [möchtest, möchten, mochtest]
+            answers: [möchtest]
+
+          - id: unless-04
+            type: match
+            pairs:
+                - [sofern, provided that]
+                - [es sei denn, unless]
+                - [falls, in case]
+                - [Ausnahme, exception]
+                - [umtauschen, to exchange]
+
+          - id: unless-05
+            type: translate
+            from: de
+            prompt: Sie bekommen Ihr Geld zurück, vorausgesetzt, dass Sie die Quittung haben.
+            answers:
+                [
+                    "You'll get your money back, provided [that |]you have the receipt.",
+                    "You'll get your money back as long as you have the receipt.",
+                    'You get your money back, provided [that |]you have the receipt.',
+                    'You get your money back as long as you have the receipt.',
+                ]
+
+          - id: unless-06
+            type: translate
+            from: en
+            prompt: We'll start at eight unless someone is late.
+            answers:
+                [
+                    'Wir fangen um acht an, es sei denn, jemand kommt zu spät.',
+                    'Wir beginnen um acht, es sei denn, jemand kommt zu spät.',
+                    'Wir fangen um acht [Uhr |]an, es sei denn, jemand ist zu spät.',
+                    'Wir fangen um acht Uhr an, es sei denn, jemand kommt zu spät.',
+                    'Wir beginnen um acht Uhr, es sei denn, jemand kommt zu spät.',
+                ]
+
+          - id: unless-07
+            type: build
+            from: en
+            prompt: There are no exceptions, unless the boss agrees.
+            answer: Es gibt keine Ausnahmen, es sei denn, die Chefin ist einverstanden.
+            distractors: [sind, ob]
+
+          - id: unless-08
+            type: listen
+            mode: type
+            text: Falls Sie Fragen haben, rufen Sie uns an.
+            translation: If you have any questions, give us a call.
+
+          - id: unless-09
+            type: gap
+            text: ___ nichts dazwischenkommt, sind wir um sechs da.
+            translation: Provided nothing comes up, we'll be there at six.
+            choices: [Sofern, Es sei denn, Ohne dass]
+            answers: [Sofern]
+
+          - id: unless-10
+            type: choose
+            from: en
+            prompt: I'll go by bike unless it's too cold.
+            choices:
+                [
+                    'Ich fahre mit dem Rad, es sei denn, es ist zu kalt.',
+                    'Ich fahre mit dem Rad, es sei denn, es zu kalt ist.',
+                    'Ich fahre mit dem Rad, sofern es zu kalt ist.',
+                ]
+            answer: Ich fahre mit dem Rad, es sei denn, es ist zu kalt.
+
+          - id: unless-11
+            type: speak
+            text: Sofern die Ware unbenutzt ist, können Sie sie umtauschen.
+            translation: As long as the item is unused, you can exchange it.
+
+    - id: complaint
+      title: A letter of complaint
+      tip: >-
+          A complaint letter starts with Sehr geehrte Damen und Herren, and ends with Mit
+          freundlichen Grüßen, both without an exclamation mark. Say what happened, then what you
+          want: einen Ersatz, a replacement, or eine Rückerstattung des Kaufpreises, a refund. Set a
+          Frist, a deadline: Ich bitte Sie, mir bis zum 15. Mai zu antworten. A Reklamation is a
+          complaint about faulty goods; a Beschwerde can be about anything.
+      words:
+          [
+              erwarten,
+              mitnehmen,
+              erfahren,
+              schriftliche,
+              gerechtfertigt,
+              angemessene,
+              auf Ihre Kosten,
+              sowie,
+              vollständige,
+              erwarte,
+              in der Lage,
+              mitgenommen,
+              beschädigten,
+              Zustand,
+              ordnungsgemäßem,
+              daher,
+              bisher,
+              versprechen,
+              Internetseite,
+              Schäden,
+              tief,
+              tiefe,
+              feststellen,
+              festgestellt,
+              Auspacken,
+              auf meinen Anruf hin,
+              erfuhr,
+              vergeblich,
+              verschiebe,
+              Nachmittag,
+              erhielt,
+              extra,
+              rechtzeitig,
+              zunächst,
+              Punkten,
+              mehrere,
+              mehreren,
+              genannt,
+              zehnte,
+              Stühlen,
+              einreichen,
+              Fernseher,
+              Service,
+              Kaufpreisen,
+              Beschwerde,
+              Reklamation,
+              reklamieren,
+              beschädigt,
+              Ersatz,
+              Rückerstattung,
+              Kaufpreises,
+              Kaufpreis,
+              Frist,
+              Kundenservice,
+              Kundennummer,
+              Bestellnummer,
+              Sehr geehrte Damen und Herren,
+              Esstisch,
+              Eiche,
+              Liefertermin,
+              Kalenderwoche,
+              freigenommen,
+              freinehmen,
+              Spedition,
+              verschoben,
+              Gründen,
+              organisatorischen,
+              organisatorisch,
+              Fahrer,
+              Kratzer,
+              Tischplatte,
+              abgebrochen,
+              abbrechen,
+              Fotos,
+              Verpackung,
+              unbeschädigt,
+              Transport,
+              Ärger,
+              Urlaubstage,
+              Urlaubstag,
+              ordnungsgemäßen,
+              ordnungsgemäß,
+              ausschließlich,
+              Abholung,
+              angemessen,
+              Entschädigung,
+              entstandenen,
+              Unannehmlichkeiten,
+              Unannehmlichkeit,
+              bedauerlicherweise,
+              Verbraucherzentrale,
+              wenden,
+              Hoffmann,
+          ]
+      exercises:
+          - id: complaint-01
+            type: choose
+            prompt: Die Lieferung ist leider beschädigt angekommen.
+            choices:
+                [
+                    'Unfortunately, the delivery arrived damaged.',
+                    'Unfortunately, the delivery has not arrived.',
+                    'Unfortunately, the delivery arrived late.',
+                ]
+            answer: Unfortunately, the delivery arrived damaged.
+
+          - id: complaint-02
+            type: match
+            pairs:
+                - [Beschwerde, complaint]
+                - [Lieferung, delivery]
+                - [Ersatz, replacement]
+                - [Rückerstattung, refund]
+                - [Frist, deadline]
+
+          - id: complaint-03
+            type: gap
+            text: Ich bitte um Rückerstattung des ___.
+            translation: I request a refund of the purchase price.
+            choices: [Kaufpreises, Kaufpreis, Kaufpreisen]
+            answers: [Kaufpreises]
+
+          - id: complaint-04
+            type: translate
+            from: de
+            prompt: Ich möchte mich über Ihren Kundenservice beschweren.
+            answers:
+                [
+                    "I'd like to complain about your customer service.",
+                    'I would like to make a complaint about your customer service.',
+                    'I want to complain about your customer service.',
+                ]
+
+          - id: complaint-05
+            type: translate
+            from: en
+            prompt: My order still hasn't arrived.
+            answers:
+                [
+                    'Meine Bestellung ist immer noch nicht angekommen.',
+                    'Meine Bestellung ist noch [immer |]nicht angekommen.',
+                    'Meine Bestellung ist [immer |]noch nicht da.',
+                ]
+
+          - id: complaint-06
+            type: build
+            from: en
+            prompt: Please send me a replacement within a week.
+            answer: Bitte schicken Sie mir innerhalb einer Woche einen Ersatz.
+            answers: [Bitte schicken Sie mir einen Ersatz innerhalb einer Woche.]
+            distractors: [von, eine]
+
+          - id: complaint-07
+            type: listen
+            mode: type
+            text: Ich bin von Ihrem Service sehr enttäuscht.
+            translation: I'm very disappointed with your service.
+
+          - id: complaint-08
+            type: gap
+            text: Ich möchte den Fernseher ___, er funktioniert nicht.
+            translation: I'd like to return the television as faulty, it doesn't work.
+            answers: [reklamieren, zurückgeben, umtauschen]
+
+          - id: complaint-09
+            type: choose
+            from: en
+            prompt: Yours faithfully (at the end of a formal letter)
+            choices: [Mit freundlichen Grüßen, Liebe Grüße, Alles Liebe]
+            answer: Mit freundlichen Grüßen
+
+          - id: complaint-10
+            type: translate
+            from: en
+            prompt: Please reply by 15 May.
+            answers:
+                [
+                    'Bitte antworten Sie mir bis zum 15. Mai.',
+                    'Bitte antworten Sie bis zum 15. Mai.',
+                    'Ich bitte Sie, mir bis zum 15. Mai zu antworten.',
+                    'Bitte antworten Sie [mir |]bis 15. Mai.',
+                ]
+
+          - id: complaint-11
+            type: speak
+            text: Sehr geehrte Damen und Herren, ich schreibe Ihnen bezüglich meiner Bestellung.
+            translation: Dear Sir or Madam, I'm writing to you regarding my order.
+
+reading:
+    title: Beschwerde über eine Lieferung
+    text: |
+        Mia Hoffmann
+        Leipzig, 12. März
+        Beschwerde über die Lieferung meiner Bestellung (Bestellnummer 48213)
+        Sehr geehrte Damen und Herren,
+        am 2. Februar habe ich bei Ihnen einen Esstisch aus Eiche mit vier Stühlen bestellt und den Kaufpreis von 1.240 Euro sofort bezahlt. Als Liefertermin wurde mir die zehnte Kalenderwoche genannt.
+        Leider bin ich mit der Lieferung in mehreren Punkten nicht zufrieden. Zunächst wurde der Termin zweimal verschoben, ohne dass mir jemand rechtzeitig Bescheid gegeben hat. Für den ersten Termin hatte ich mir extra einen Tag freigenommen. Statt der Lieferung erhielt ich am Nachmittag eine kurze E-Mail, dass sich der Termin aus organisatorischen Gründen verschiebe. Beim zweiten Mal habe ich vergeblich bis abends gewartet. Erst auf meinen Anruf hin erfuhr ich, dass der Fahrer aufgrund einer Panne nicht kommen konnte.
+        Am 9. März wurde der Tisch schließlich geliefert. Beim Auspacken habe ich jedoch festgestellt, dass die Tischplatte mehrere tiefe Kratzer hat und an einem der Stühle ein Bein abgebrochen ist. Fotos der Schäden finden Sie im Anhang. Die Verpackung war übrigens unbeschädigt, die Schäden dürften also schon vor dem Transport entstanden sein.
+        Ich bin von Ihrem Service sehr enttäuscht. Auf Ihrer Internetseite versprechen Sie Ihren Kunden "Möbel ohne Ärger". Bisher hat mich diese Bestellung jedoch zwei Urlaubstage und viele Nerven gekostet.
+        Ich bitte Sie daher, mir innerhalb von vierzehn Tagen einen neuen Tisch und einen neuen Stuhl in ordnungsgemäßem Zustand zu liefern, und zwar ausschließlich an einem Termin, den wir vorher gemeinsam vereinbart haben. Die beschädigten Möbel können bei der Lieferung mitgenommen werden. Sofern Sie dazu nicht in der Lage sind, erwarte ich die vollständige Rückerstattung des Kaufpreises sowie die Abholung der Möbel auf Ihre Kosten. Außerdem halte ich eine angemessene Entschädigung für die entstandenen Unannehmlichkeiten für gerechtfertigt.
+        Ich bitte um eine schriftliche Rückmeldung bis zum 26. März. Sollte ich bis dahin keine Antwort erhalten, werde ich mich bedauerlicherweise an die Verbraucherzentrale wenden müssen.
+        Mit freundlichen Grüßen
+        Mia Hoffmann
+
+test:
+    - id: complaints-test-01
+      type: gap
+      text: Aufgrund ___ Streiks fallen viele Züge aus.
+      translation: Due to the strike, many trains are cancelled.
+      choices: [des, dem, den]
+      answers: [des]
+
+    - id: complaints-test-02
+      type: choose
+      prompt: Wir kommen, es sei denn, es regnet.
+      choices: ["We'll come unless it rains.", "We'll come because it's raining.", "We'll come if it rains."]
+      answer: We'll come unless it rains.
+
+    - id: complaints-test-03
+      type: translate
+      from: en
+      prompt: Within a week
+      answers: ['Innerhalb einer Woche', 'Innerhalb von einer Woche']
+
+    - id: complaints-test-04
+      type: gap
+      text: Er ist gegangen, ohne ___ es jemand bemerkt hat.
+      translation: He left without anyone noticing.
+      choices: [dass, zu, ob]
+      answers: [dass]
+
+    - id: complaints-test-05
+      type: translate
+      from: de
+      prompt: Ich bitte um Rückerstattung des Kaufpreises.
+      answers:
+          [
+              'I [request|ask for|would like] a refund of the purchase price.',
+              'Please refund the purchase price.',
+              'I would ask you to refund the purchase price.',
+          ]
+
+    - id: complaints-test-06
+      type: build
+      from: en
+      prompt: Outside opening hours, please write an email.
+      answer: Außerhalb der Öffnungszeiten schreiben Sie bitte eine E-Mail.
+      distractors: [die, innerhalb]
+
+    - id: complaints-test-07
+      type: listen
+      mode: type
+      text: Die Lieferung ist beschädigt angekommen.
+      translation: The delivery arrived damaged.
+
+    - id: complaints-test-08
+      type: choose
+      from: en
+      prompt: You can exchange the item provided it's unused.
+      choices:
+          [
+              'Sie können die Ware umtauschen, sofern sie unbenutzt ist.',
+              'Sie können die Ware umtauschen, es sei denn, sie ist unbenutzt.',
+              'Sie können die Ware umtauschen, ohne dass sie unbenutzt ist.',
+          ]
+      answer: Sie können die Ware umtauschen, sofern sie unbenutzt ist.
+
+    - id: complaints-test-09
+      type: gap
+      text: ___ deiner Hilfe haben wir es geschafft.
+      translation: Thanks to your help, we made it.
+      answers: [Dank]
+
+    - id: complaints-test-10
+      type: translate
+      from: en
+      prompt: I'd like to make a complaint.
+      answers:
+          [
+              'Ich möchte mich beschweren.',
+              'Ich möchte eine Beschwerde einreichen.',
+              'Ich würde mich gern beschweren.',
+              'Ich möchte etwas reklamieren.',
+          ]
+
+    - id: complaints-test-11
+      type: translate
+      from: de
+      prompt: Bezüglich Ihrer Anfrage melde ich mich morgen.
+      answers:
+          [
+              "[Regarding|Concerning|With regard to] your [enquiry|inquiry|request], I'll get back to you tomorrow.",
+              "I'll get back to you tomorrow [regarding|concerning|about] your [enquiry|inquiry|request].",
+              "[Regarding|Concerning|With regard to] your [enquiry|inquiry|request], I'll be in touch tomorrow.",
+              "I'll be in touch tomorrow [regarding|concerning|about] your [enquiry|inquiry|request].",
+          ]
+
+    - id: complaints-test-12
+      type: gap
+      text: Statt ___ du dich beschwerst, könntest du helfen.
+      translation: Instead of complaining, you could help.
+      answers: [dass]
