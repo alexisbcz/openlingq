@@ -7,8 +7,9 @@ Los cursos guiados enseñan un idioma a quien todavía no sabe leerlo, para que 
 
 ## Alcance
 
-- **Niveles.** De principiante absoluto a un A2, más o menos. Más allá, el lector y sus textos reales enseñan mejor que los ejercicios.
-- **Desde el inglés.** Cada curso tiene un idioma de partida (`from`); por ahora solo el inglés. Ni el formato ni el motor dependen de ello.
+- **Niveles.** De principiante absoluto a C1, en cuatro tramos de unas 12 unidades: A1–A2, B1, B2 y C1. Las primeras unidades dan a quien aprende las palabras para empezar a leer; las siguientes añaden lo que el lector solo enseña despacio: los tiempos y modos que faltan, el registro, las expresiones y lecturas más largas con preguntas.
+- **Desde el inglés, el francés o el español.** Cada curso tiene un idioma de partida (`from`), uno de los idiomas de la interfaz, para que quien aprende trabaje en el suyo. Cada par es un curso propio (`it-en`, `it-fr`, `it-es`), escrito para ese hablante en vez de traducido sobre la marcha: qué respuestas son naturales, qué puntos piden un consejo y qué palabras son falsos amigos depende del idioma de quien aprende, no solo de sus palabras. El motor compara las respuestas en cada uno de los tres con sus propias reglas.
+- **El catálogo** muestra primero los cursos que se enseñan desde el idioma de la interfaz, y pliega los demás bajo un título propio: un curso desde otro idioma que el propio rara vez es el que se busca, pero sigue a un toque.
 - **Cada palabra es una palabra del vocabulario.** Una palabra que enseña una lección se convierte en un término del vocabulario de quien aprende, con la glosa del curso como significado, y entra en los [repasos espaciados](/docs/review). El curso y el lector comparten un solo vocabulario.
 - **Cada unidad termina con una lectura.** Un texto graduado corto, que se abre como una lección normal de la biblioteca. El validador comprueba que solo usa palabras ya enseñadas.
 
@@ -18,6 +19,7 @@ Un curso es una lista de **unidades**. Una unidad tiene un tema, un glosario, de
 
 - **Las lecciones se abren en orden.** La primera lección sin hacer está abierta; las siguientes, bloqueadas. El orden es el de quien escribe el curso, y el validador comprueba que ningún ejercicio usa una palabra antes de que su lección la enseñe: jugar desordenado haría ver palabras nunca enseñadas.
 - **Las lecciones hechas siguen abiertas** para practicar otra vez.
+- **Los niveles son secciones.** El camino agrupa las unidades por su `cefr` bajo un encabezado por nivel, con su progreso. Un nivel con todas sus lecciones hechas empieza plegado, así que un curso de 48 unidades se abre en lo que sigue. La API da a cada unidad su `level` y su `level_title` (el nombre habitual del nivel en el idioma de la interfaz, o el del curso, como en latín), así que la web y las aplicaciones las agrupan igual.
 - **El test de unidad permite saltar adelante.** Está abierto en cualquier momento para una unidad sin completar. Saca 12 ejercicios de las lecciones de la unidad (o usa su propia lista `test:`), sin emparejar ni hablar. Un 80 % de aciertos a la primera completa la unidad y todas las lecciones anteriores, y marca sus palabras como Conocidas, porque quien aprende ha demostrado que las sabe.
 - **Los errores vuelven una vez.** En una lección, un ejercicio fallado al primer intento vuelve al final. La puntuación solo cuenta las primeras respuestas. Las palabras de los ejercicios fallados quedan para repasar enseguida.
 
@@ -46,7 +48,8 @@ Las respuestas se comprueban en el **servidor**, con un solo motor (`web/guided`
 Una respuesta se compara con cada respuesta aceptada del ejercicio, después de normalizar ambas:
 
 - Las letras se comparan en minúscula, y se ignoran la puntuación y los espacios de más.
-- En **inglés**, las contracciones valen por su forma larga: *I'm* es *I am*, *don't* es *do not*.
+- En **inglés**, las contracciones valen por su forma larga: *I'm* es *I am*, *don't* es *do not*. Solo en inglés: la regla es del idioma, no del motor.
+- En **francés**, del lado de quien aprende, una elisión se corta en su apóstrofo (*l’eau* es *l eau*), así que el apóstrofo puede ser recto, curvo o un espacio, y *œ* y *æ* coinciden con *oe* y *ae*. En **español**, ¿ y ¡ son puntuación como cualquier otra, y en los dos idiomas también lo son las « » y los espacios de no separación.
 - En **ruso y ucraniano**, se ignoran las marcas de acento (U+0301), y los apóstrofos que el ucraniano escribe dentro de palabras como *м'ясо* coinciden, rectos (') o curvos (’ o ʼ). En ruso, *е* coincide con *ё*.
 - En **alemán**, *ä*, *ö*, *ü* y *ß* coinciden con *ae*, *oe*, *ue* y *ss*, como se escriben en teclados que no las tienen. *a*, *o*, *u* sin más valen con una nota sobre los acentos.
 - En **latín**, se ignoran los macrones y las breves (*rosa* es *rosā*), *i* coincide con *j* y *u* con *v*, ya que las ediciones los escriben de una forma u otra (*Iulia* es *Julia*, *uinum* es *vīnum*). Dos opciones que solo se distinguen por un macrón no se pueden diferenciar, así que un curso no las ofrece.
@@ -63,7 +66,7 @@ Después, si ninguna respuesta coincide exactamente:
 
 Una respuesta aceptada con nota es un *casi*: cuenta como correcta, y el reproductor muestra la respuesta tal como está escrita para que se vea el despiste.
 
-Antes de comparar, las otras grafías que una entrada del glosario enumera en `also` cuentan como la principal (*gerne* es *gern*), y las palabras numerales marcadas con `number`, y los números ingleses, cuentan como sus cifras (*drei* es *3*, *twenty-two* es *22*). Las mayúsculas nunca cuentan en las respuestas: las entradas que las distinguen (*Sie*, *sie*) solo separan entradas del glosario. Las palabras escritas en mayúsculas griegas, que pierden sus tildes, se encuentran en el glosario sin ellas (*ΤΑΞΙ* es *ταξί*).
+Antes de comparar, las otras grafías que una entrada del glosario enumera en `also` cuentan como la principal (*gerne* es *gern*), y las palabras numerales marcadas con `number`, y todos los números del idioma desde el que se enseña el curso, cuentan como sus cifras (*drei* es *3*; *twenty-two*, *vingt-deux* y *veintidós* son *22*; *soixante et onze* es *71*). Solos, los artículos que también significan *uno* (*un*, *une*, *uno*, *una*) siguen siendo palabras. Las mayúsculas nunca cuentan en las respuestas: las entradas que las distinguen (*Sie*, *sie*) solo separan entradas del glosario. Las palabras escritas en mayúsculas griegas, que pierden sus tildes, se encuentran en el glosario sin ellas (*ΤΑΞΙ* es *ταξί*).
 
 ## Notas por idioma
 

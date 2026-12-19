@@ -27,10 +27,15 @@ Le nom du dossier est l’identifiant du cours (la langue enseignée, puis la la
 ```yaml
 id: es-en
 language: es          # the language taught: a code from web/support/languages
-from: en              # the language it is taught from: en for now
+from: en              # the language it is taught from: en, fr or es
 title: Spanish        # in the source language
 description: From your first hola to everyday conversations. For complete beginners, up to A2.
 cefr: A1–A2
+
+# Optional: names for the level sections of the path, where the usual ones
+# (Beginner, Elementary…) don't fit. See Levels.
+# levels:
+#     B2: Adapted classical texts
 
 # People and places: the validator doesn't ask for their gloss, and they don't
 # go into the learner's vocabulary.
@@ -87,11 +92,31 @@ test: []
 | --- | --- |
 | `id` | En minuscules, sans espaces ni barres obliques, unique dans le cours. La progression est gardée par identifiant : n’en renommez pas, et ne réutilisez pas un ancien identifiant pour un nouveau contenu. |
 | `title`, `description` | Affichés sur le parcours, dans la langue source. |
-| `cefr` | `A1`, `A2`… |
+| `cefr` | Le niveau de l’unité : `A1`, `A2`, `B1`, `B2` ou `C1`, ou deux niveaux joints par un tiret demi-cadratin (`A1–A2`) pour une unité entre les deux. Voir [Les niveaux](#les-niveaux). |
 | `words` | Le glossaire de l’unité : chaque mot et expression que l’unité utilise pour la première fois. |
 | `lessons` | Trois à six leçons, dans l’ordre d’apprentissage. |
 | `reading` | Un texte de 60 à 250 mots qui n’utilise que des mots déjà enseignés. Chaque ligne devient un paragraphe dans le lecteur. |
 | `test` | Facultatif : les exercices du test d’unité, au moins 8. Sans lui, le test tire 12 exercices des leçons. |
+
+### Les niveaux
+
+Un cours va de A1 jusqu’à C1. Le parcours montre ses unités en une section par niveau, sous un en-tête avec le nom du niveau et sa progression, et un niveau dont toutes les leçons sont faites s’ouvre replié. La section d’une unité est son `cefr`, ou le premier niveau d’une fourchette (`A1–A2` est en A1), donc :
+
+- donnez un `cefr` à chaque unité (le validateur avertit quand il manque), et rangez les unités par niveau : une unité A2 après une unité B1 est un avertissement, puisqu’elle ouvrirait une seconde section A2 ;
+- donnez au `cefr` du cours la fourchette que couvrent ses unités (`A1–C1`) : une unité en dehors est un avertissement ;
+- écrivez une fourchette avec un tiret demi-cadratin (`–`), pas un trait d’union.
+
+Les en-têtes utilisent les noms habituels des niveaux dans la langue de l’interface : A1 Débutant, A2 Élémentaire, B1 Intermédiaire, B2 Intermédiaire avancé, C1 Avancé. Un cours qui a besoin d’autres noms les donne dans `levels`, dans `course.yaml`, dans sa langue source, et les traduit dans ses fichiers `i18n`, sous `levels` aussi :
+
+```yaml
+# la-en/course.yaml
+levels:
+    B1: Simple prose
+    B2: Adapted classical texts
+    C1: Caesar, Cicero, Ovid and Virgil
+```
+
+C’est ce que fait le **latin**. Il n’a pas d’usage du CECRL : ses unités prennent les codes A1 à C1 comme des paliers de lecture de difficulté croissante (une prose écrite pour les apprenants, puis des textes classiques adaptés, puis de vrais textes), et `levels` dit ce qu’est chaque palier. On ne peut nommer qu’un niveau auquel se trouve une unité.
 
 ### Le glossaire
 
@@ -155,7 +180,8 @@ Les majuscules, la ponctuation, les espaces en trop, les accents toniques et les
 
 Quelques tolérances de plus, et les champs qui les désactivent là où elles laisseraient passer une erreur :
 
-- **Les nombres.** Partout où une réponse contient un mot de nombre marqué avec `number`, ou un nombre anglais, les chiffres sont acceptés aussi (voir les [options du glossaire](#options-du-glossaire)).
+- **Les nombres.** Partout où une réponse contient un mot de nombre marqué avec `number`, ou un nombre dans la langue depuis laquelle le cours est enseigné (anglais, français ou espagnol), les chiffres sont acceptés aussi (voir les [options du glossaire](#options-du-glossaire)).
+- **Les réponses en français et en espagnol**, dans un cours enseigné depuis ces langues, ont leurs propres règles : voir [Cours enseignés depuis le français ou l’espagnol](#cours-enseignés-depuis-le-français-ou-l-espagnol).
 - **`reject`** liste des mots ou des réponses faux qui passeraient sinon pour une faute de frappe ou un accent oublié, parce que ce ne sont pas des mots du cours : `reject: [larga]` rend *El vestido es larga* faux, au lieu d’une faute de frappe pour *largo*. Les éléments peuvent être des mots seuls, reconnus partout où la réponse en diffère, ou des réponses entières, et acceptent les motifs `[a|b]`. Il s’applique aux réponses tapées : `translate`, `gap` sans choix et `listen` en `mode: type`.
 - **`strict_accents: true`** sur un exercice fait compter chaque accent : *e* pour *è* est faux. Utilisez-le pour les paires minimales ; ailleurs, un accent oublié reste presque juste.
 - **Les élisions italiennes** gardent leur apostrophe : *un'*, *l'*, *po'* sont des mots à part entière, donc *un'* et *un* peuvent être tous deux des choix ou des tuiles. Une réponse qui oublie l’apostrophe passe avec une note d’orthographe, comme un σ grec tapé à la place d’un ς final.
@@ -252,9 +278,34 @@ L’apprenant lit `text` à voix haute. `answers` peut ajouter d’autres phrase
   translation: Hello, good afternoon.
 ```
 
+## Cours enseignés depuis le français ou l’espagnol
+
+Un cours est enseigné depuis l’anglais, le français ou l’espagnol (`from: en`, `fr` ou `es`), et son identifiant le dit : `it-fr` est l’italien pour les francophones, `it-es` l’italien pour les hispanophones. Le validateur avertit quand l’identifiant n’est pas `<langue>-<from>`. Il n’y a pas de cours d’espagnol pour les hispanophones. Chacun est un cours à part entière, pas une traduction posée sur un autre : ses fichiers sont écrits en français ou en espagnol partout où l’apprenant lit ou tape sa propre langue.
+
+**Ce qui change, et ce qui ne change pas.** La langue enseignée reste telle quelle : ses phrases et ses lectures, le `text` des exercices gap, listen et speak, ses choix et ses tuiles. Tout ce qui est du côté de l’apprenant est écrit pour lui : les titres et descriptions du cours, des unités et des leçons, les astuces, les gloses, les consignes et les réponses dans sa langue, `translation`, et le second élément de chaque paire de `match`. Quand vous adaptez un cours écrit depuis l’anglais, n’en traduisez rien mot à mot :
+
+- **Les réponses sont ce que taperait un francophone ou un hispanophone.** Listez toutes les façons naturelles de le dire : *Quel âge as-tu ?*, *Tu as quel âge ?*, *Quel âge est-ce que tu as ?* ; *¿Cuántos años tienes?*, *¿Qué edad tienes?*. `[a|b]` garde la liste courte : `"[J’ai|Moi, j’ai] vingt ans."`. L’espagnol omet le pronom sujet (*Tengo hambre*) : listez aussi la forme avec, là où elle est naturelle (*Yo tengo hambre*). Le français et l’espagnol distinguent *tu* et *vous*, *tú* et *usted* : acceptez les deux quand la consigne ne dit pas lequel, et dites-le dans la consigne quand cela compte.
+- **Les astuces sont écrites pour ce locuteur.** Un point facile depuis le français ou l’espagnol demande une ligne, pas un paragraphe (les articles et le genre, le subjonctif, les deux passés) ; un point plus difficile en demande davantage. Prévenez des faux amis : l’espagnol *embarazada* veut dire enceinte, pas *embarrassée* ; l’italien *burro* est le beurre, l’espagnol *burro* un âne ; l’italien *salire* veut dire monter, pas *salir* (sortir). Gardez les exemples de l’astuce dans la langue enseignée exactement tels quels.
+- **Les gloses** sont dans la langue de l’apprenant, courtes, avec le sens qui s’applique : *tu (à un ami)*, *usted (formal)*.
+- **Les notes culturelles** sont pour cet apprenant : ce qu’un francophone ou un hispanophone sait déjà, comme l’euro ou le vouvoiement, n’a pas besoin d’être expliqué.
+
+**Comment les réponses en français et en espagnol sont comparées.** Du côté de l’apprenant, en plus des majuscules, de la ponctuation et des espaces :
+
+- **Français** : l’apostrophe d’une élision peut être droite ou courbe, ou tapée comme une espace (*l’eau*, *l'eau* et *l eau* sont identiques, *leau* est une faute de frappe) ; *œ* et *æ* peuvent être tapés *oe* et *ae* ; les « », les espaces insécables et les traits d’union de *est-ce que* ou *vingt-deux* ne comptent pas.
+- **Espagnol** : ¿ et ¡ ne comptent pas, donc *Cómo estás* vaut *¿Cómo estás?*.
+- **Les accents** sont presque justes dans les deux, comme dans les langues enseignées : *age* pour *âge*, *como* pour *cómo*, *nino* pour *niño* passent avec une note. `strict_accents` ne s’applique qu’à la langue enseignée.
+- **Les nombres** peuvent être tapés en chiffres : *22* pour *vingt-deux* ou *veintidós*, *71* pour *soixante et onze*, *1234* pour *mille deux cent trente-quatre*, *2500* pour *dos mil quinientos*, et *70*, *80* et *90* pour les *septante*, *huitante*, *octante* et *nonante* de Belgique et de Suisse. Seuls, *un*, *une*, *uno* et *una* sont des articles, pas des nombres : *un chat* n’est pas *1 chat*.
+- Les contractions anglaises ne sont développées qu’en anglais.
+
+**Typographie.** Le validateur vérifie le côté de l’apprenant d’un cours enseigné depuis le français ou l’espagnol comme il vérifie les traductions. En français : une espace insécable (U+00A0, ou la fine U+202F) avant `:`, `;`, `?` et `!` et à l’intérieur des « », et des guillemets plutôt que des guillemets droits, dans les titres, descriptions, astuces, consignes, réponses, choix, paires et traductions. En espagnol : ¿ et ¡ en tête de chaque question et exclamation d’un titre, d’une consigne, d’une réponse, d’un choix, d’une paire ou d’une traduction. Chaque écart est un avertissement. Les réponses sont reconnues quelles que soient les espaces que tape l’apprenant.
+
+**Traductions.** Un cours depuis le français a `i18n/en.yaml` et `i18n/es.yaml`, un cours depuis l’espagnol `i18n/en.yaml` et `i18n/fr.yaml` (voir [Traductions](#traductions)).
+
+**Le catalogue** montre d’abord les cours enseignés depuis la langue de l’interface de l’apprenant, et replie les autres sous un titre à part.
+
 ## Traductions
 
-Les exercices d’un cours sont écrits dans sa langue source, et le restent. Ce qui les entoure, la description du cours, les titres et descriptions de ses unités, les titres de ses leçons et leurs astuces, s’affiche dans la langue de l’interface de l’apprenant quand le cours a une traduction pour elle. Chaque traduction est un fichier `i18n/<locale>.yaml`, pour chaque langue de l’interface sauf la langue source (`fr` et `es` pour un cours depuis l’anglais), rangé par identifiant d’unité et de leçon :
+Les exercices d’un cours sont écrits dans sa langue source, et le restent. Ce qui les entoure, la description du cours, les titres et descriptions de ses unités, les titres de ses leçons et leurs astuces, s’affiche dans la langue de l’interface de l’apprenant quand le cours a une traduction pour elle. Chaque traduction est un fichier `i18n/<locale>.yaml`, pour chaque langue de l’interface sauf la langue source (`fr` et `es` pour un cours depuis l’anglais, `en` et `es` pour un cours depuis le français, `en` et `fr` pour un cours depuis l’espagnol), rangé par identifiant d’unité et de leçon :
 
 ```yaml
 # web/resources/courses/es-en/i18n/fr.yaml
@@ -273,7 +324,8 @@ units:
 - Omettez `title` quand le cours porte le nom de sa langue (`Spanish`) : l’application affiche alors le nom de la langue dans la langue de l’interface (*Espagnol*, *Español*). Donnez-le pour tout autre titre.
 - Traduisez une astuce en entier, et gardez ses exemples dans la langue enseignée tels quels.
 - En français, mettez une espace insécable (U+00A0) avant `:` et à l’intérieur des « », et une espace fine insécable (U+202F) avant `;`, `?` et `!`. En espagnol, ouvrez les questions et les exclamations par ¿ et ¡.
-- Quand le texte anglais change, changez aussi les traductions : l’import compare tous les fichiers du cours, traductions comprises.
+- Un cours qui nomme ses niveaux les traduit sous `levels`.
+- Quand le texte du cours lui-même change, changez aussi les traductions : l’import compare tous les fichiers du cours, traductions comprises.
 
 Le validateur avertit d’un fichier, d’une unité, d’une leçon ou d’un champ manquants, et des espaces ordinaires de la typographie française ; il échoue sur une unité ou une leçon inconnue, une astuce pour une leçon qui n’en a pas, un texte vide, un fichier pour la langue du cours lui-même ou pour une langue que l’interface n’a pas. Les applications et l’API reçoivent ces textes dans la langue de l’en-tête `Accept-Language`.
 
@@ -301,7 +353,9 @@ En plus de la structure, elle vérifie que :
 - chaque identifiant est unique, chaque mot de leçon est dans le glossaire, et chaque mot du glossaire est enseigné par une leçon ;
 - chaque mot affiché a une glose et est enseigné avant d’être utilisé ;
 - chaque exercice a une bonne réponse, et le moteur accepte toutes ses propres réponses ;
-- un exercice à choix accepte exactement un de ses choix, et les motifs `[a|b]` sont bien formés.
+- un exercice à choix accepte exactement un de ses choix, et les motifs `[a|b]` sont bien formés ;
+- chaque unité a un niveau, les unités suivent leurs niveaux, et la fourchette du cours les couvre ;
+- le côté de l’apprenant d’un cours enseigné depuis le français ou l’espagnol respecte sa typographie.
 
 La suite de tests la lance sur les cours fournis (`go test ./guided/`) : un cours cassé fait échouer la CI.
 

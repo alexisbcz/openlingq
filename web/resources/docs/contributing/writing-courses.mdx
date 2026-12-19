@@ -27,10 +27,15 @@ The folder name is the course's id, and must equal its `id` field. Unit files ca
 ```yaml
 id: es-en
 language: es          # the language taught: a code from web/support/languages
-from: en              # the language it is taught from: en for now
+from: en              # the language it is taught from: en, fr or es
 title: Spanish        # in the source language
 description: From your first hola to everyday conversations. For complete beginners, up to A2.
 cefr: A1–A2
+
+# Optional: names for the level sections of the path, where the usual ones
+# (Beginner, Elementary…) don't fit. See Levels.
+# levels:
+#     B2: Adapted classical texts
 
 # People and places: the validator doesn't ask for their gloss, and they don't
 # go into the learner's vocabulary.
@@ -85,11 +90,31 @@ test: []
 | --- | --- |
 | `id` | Lowercase, no spaces or slashes, unique in the course. Progress is kept by id: don't rename one, and don't reuse an old id for new content. |
 | `title`, `description` | Shown on the path, in the source language. |
-| `cefr` | `A1`, `A2`… |
+| `cefr` | The unit's level: `A1`, `A2`, `B1`, `B2` or `C1`, or two levels joined by an en dash (`A1–A2`) for a unit between them. See [Levels](#levels). |
 | `words` | The unit's glossary: every word and phrase the unit uses for the first time. |
 | `lessons` | Three to six lessons, in teaching order. |
 | `reading` | A text of 60 to 250 words using only words taught so far. Each line becomes a paragraph in the reader. |
 | `test` | Optional exercises for the unit test, at least 8. |
+
+### Levels
+
+A course runs from A1 up to C1. The path shows its units in one section per level, under a header with the level's name and progress, and a level whose lessons are all done starts folded. A unit's section is its `cefr`, or the first level of a range (`A1–A2` is in A1), so:
+
+- give every unit a `cefr` (the validator warns when one has none), and order the units by level: a unit at A2 after one at B1 is a warning, since it would open a second A2 section;
+- give the course's `cefr` the range its units cover (`A1–C1`): a unit outside it is a warning;
+- write a range with an en dash (`–`), not a hyphen.
+
+The headers use the levels' usual names in the interface language: A1 Beginner, A2 Elementary, B1 Intermediate, B2 Upper intermediate, C1 Advanced. A course that needs other names gives them in `levels` in `course.yaml`, in its source language, and translates them in its `i18n` files, under `levels` too:
+
+```yaml
+# la-en/course.yaml
+levels:
+    B1: Simple prose
+    B2: Adapted classical texts
+    C1: Caesar, Cicero, Ovid and Virgil
+```
+
+That is what **Latin** does. It has no CEFR use, so its units take the codes A1 to C1 as bands of reading of growing difficulty (prose written for learners, then adapted classical texts, then real ones), and `levels` says what each band is. A name may only be given to a level some unit is at.
 
 ### The glossary
 
@@ -153,7 +178,8 @@ Case, punctuation, extra spaces, stress marks and English contractions are alrea
 
 A few more tolerances, and the fields that turn them off where they would let a mistake through:
 
-- **Numbers.** Wherever an answer has a number word marked with `number`, or an English number, digits are accepted too (see [glossary options](#glossary-options)).
+- **Numbers.** Wherever an answer has a number word marked with `number`, or a number in the language the course is taught from (English, French or Spanish), digits are accepted too (see [glossary options](#glossary-options)).
+- **French and Spanish answers**, in a course taught from them, have rules of their own: see [Courses taught from French or Spanish](#courses-taught-from-french-or-spanish).
 - **`reject`** lists wrong words or answers that would otherwise pass as a typo or a missing accent, because they are not words of the course: `reject: [larga]` makes *El vestido es larga* wrong rather than a typo of *largo*. Entries may be single words, matched wherever the answer differs by them, or whole answers, and take `[a|b]` patterns. It applies to typed answers: `translate`, `gap` without choices and `listen` with `mode: type`.
 - **`strict_accents: true`** on an exercise makes every accent count in it: *e* for *è* is wrong. Use it for minimal pairs; elsewhere a missing accent stays a near miss.
 - **Italian elisions** keep their apostrophe: *un'*, *l'*, *po'* are words of their own, so *un'* and *un* can both be choices or tiles. An answer that leaves the apostrophe out passes with a spelling note, as does Greek σ typed for a final ς.
@@ -250,9 +276,34 @@ The learner reads `text` aloud. `answers` may add other right sentences.
   translation: Hello, good afternoon.
 ```
 
+## Courses taught from French or Spanish
+
+A course is taught from English, French or Spanish (`from: en`, `fr` or `es`), and its id says which: `it-fr` is Italian for French speakers, `it-es` Italian for Spanish speakers. The validator warns when the id isn't `<language>-<from>`. There is no Spanish course for Spanish speakers. Each is a course of its own, not a translation laid over another: its files are written in French or Spanish wherever the learner reads or types their own language.
+
+**What changes, and what doesn't.** The language taught stays as it is: its sentences and readings, the `text` of gap, listen and speak exercises, its choices and tiles. Everything on the learner's side is written for the learner: the course's, units' and lessons' titles and descriptions, the tips, the glosses, the prompts and answers in their language, `translation`, and the second item of each `match` pair. When you adapt a course written from English, translate none of it word for word:
+
+- **Answers are what a French or Spanish speaker would type.** List every natural way of saying it: *Quel âge as-tu ?*, *Tu as quel âge ?*, *Quel âge est-ce que tu as ?*; *¿Cuántos años tienes?*, *¿Qué edad tienes?*. `[a|b]` keeps the list short: `"[J’ai|Moi, j’ai] vingt ans."`. Spanish leaves the subject pronoun out (*Tengo hambre*): list the form with it too where it is natural (*Yo tengo hambre*). French and Spanish tell *tu* from *vous* and *tú* from *usted*: accept both where the prompt doesn't say which, and say which in the prompt where it matters.
+- **Tips are written for that speaker.** A point that is easy from French or Spanish needs a line, not a paragraph (articles and gender, the subjunctive, the two past tenses); one that is harder needs more. Warn about false friends: Spanish *embarazada* is pregnant, not *embarrassée*; Italian *burro* is butter, Spanish *burro* a donkey; Italian *salire* is to go up, not *salir* (to go out). Keep the tip's examples in the language taught exactly as they are.
+- **Glosses** are in the learner's language, short, with the meaning that applies: *tu (à un ami)*, *usted (formal)*.
+- **Cultural notes** are for that learner: what a French or Spanish speaker already knows, such as the euro or a formal "you", needs no explaining.
+
+**How French and Spanish answers are matched.** On the learner's side, besides case, punctuation and spaces:
+
+- **French**: the apostrophe of an elision may be straight or curly, or typed as a space (*l’eau*, *l'eau* and *l eau* are the same, *leau* is a typo); *œ* and *æ* may be typed *oe* and *ae*; « », no-break spaces and the hyphens of *est-ce que* or *vingt-deux* don't count.
+- **Spanish**: ¿ and ¡ don't count, so *Cómo estás* is *¿Cómo estás?*.
+- **Accents** are near misses in both, as in the languages taught: *age* for *âge*, *como* for *cómo*, *nino* for *niño* pass with a note. `strict_accents` applies to the language taught only.
+- **Numbers** may be typed in digits: *22* for *vingt-deux* or *veintidós*, *71* for *soixante et onze*, *1234* for *mille deux cent trente-quatre*, *2500* for *dos mil quinientos*, and *70*, *80* and *90* for the Belgian and Swiss *septante*, *huitante*, *octante* and *nonante*. On their own, *un*, *une*, *uno* and *una* are articles, not numbers: *un chat* is not *1 chat*.
+- English contractions are expanded in English only.
+
+**Typography.** The validator checks the learner's side of a course taught from French or Spanish as it checks translations. French: a no-break space (U+00A0, or the narrow U+202F) before `:`, `;`, `?` and `!` and inside « », and guillemets rather than straight quotes, in titles, descriptions, tips, prompts, answers, choices, pairs and translations. Spanish: ¿ and ¡ opening every question and exclamation of a title, prompt, answer, choice, pair or translation. Each slip is a warning. Answers match whatever spaces the learner types.
+
+**Translations.** A course from French has `i18n/en.yaml` and `i18n/es.yaml`, one from Spanish `i18n/en.yaml` and `i18n/fr.yaml` (see [Translations](#translations)).
+
+**The catalogue** lists first the courses taught from the learner's interface language, and folds the others under a heading of their own.
+
 ## Translations
 
-The exercises of a course are written in its source language, and stay so. What is around them, the course's description, the titles and descriptions of its units, the titles of its lessons and their tips, is shown in the learner's interface language when the course has a translation for it. Each translation is a file `i18n/<locale>.yaml`, for every interface language but the source language (`fr` and `es` for a course from English), keyed by unit and lesson id:
+The exercises of a course are written in its source language, and stay so. What is around them, the course's description, the titles and descriptions of its units, the titles of its lessons and their tips, is shown in the learner's interface language when the course has a translation for it. Each translation is a file `i18n/<locale>.yaml`, for every interface language but the source language (`fr` and `es` for a course from English, `en` and `es` for one from French, `en` and `fr` for one from Spanish), keyed by unit and lesson id:
 
 ```yaml
 # web/resources/courses/es-en/i18n/fr.yaml
@@ -271,7 +322,8 @@ units:
 - Leave out `title` when the course is named after its language (`Spanish`): the app then shows the language's name in the interface language (*Espagnol*, *Español*). Give it for any other title.
 - Translate a tip in full, and keep its examples in the language taught exactly as they are.
 - In French, put a no-break space (U+00A0) before `:` and inside « », and a narrow one (U+202F) before `;`, `?` and `!`. In Spanish, open questions and exclamations with ¿ and ¡.
-- When the English text changes, change the translations too: the import compares every file of the course, translations included.
+- A course that names its levels translates them under `levels`.
+- When the course's own text changes, change the translations too: the import compares every file of the course, translations included.
 
 The validator warns about a missing file, unit, lesson or field, and about plain spaces in French typography; it fails on an unknown unit or lesson, a tip for a lesson that has none, a blank text, a file for the course's own language or for a language the interface doesn't have. The apps and the API get these texts in the language of the `Accept-Language` header.
 
@@ -299,7 +351,9 @@ Besides the structure, it checks that:
 - every id is unique, every lesson word is in the glossary, and every glossary word is taught by one lesson;
 - every word on screen has a gloss and is taught before it is used;
 - every exercise has a right answer, and the engine accepts all of its own answers;
-- a choice exercise accepts exactly one of its choices, and `[a|b]` patterns are well formed.
+- a choice exercise accepts exactly one of its choices, and `[a|b]` patterns are well formed;
+- every unit has a level, the units follow their levels, and the course's range covers them;
+- the learner's side of a course taught from French or Spanish follows its typography.
 
 The test suite runs it on the shipped courses (`go test ./guided/`), so a broken course fails CI.
 

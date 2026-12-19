@@ -7,8 +7,9 @@ Guided courses teach a language to people who can't read it yet, so they can rea
 
 ## Scope
 
-- **Levels.** From complete beginner to about A2. Past A2 the reader, with real texts, teaches better than exercises do.
-- **Taught from English.** Every course has a source language (`from`); English is the only one for now. The format and the engine are not tied to it.
+- **Levels.** From complete beginner to C1, in four bands of about 12 units: A1–A2, B1, B2 and C1. The early units give a learner the words to start reading; the later ones add what the reader alone teaches slowly: the remaining tenses and moods, register, idioms, and longer readings with questions.
+- **Taught from English, French or Spanish.** Every course has a source language (`from`), one of the interface languages, so a learner works in their own. Each pair is a course of its own (`it-en`, `it-fr`, `it-es`), written for that speaker rather than translated on the fly: which answers are natural, which points need a tip and which words are false friends depend on the learner's language, not only on its words. The engine matches answers in each of the three with its own rules.
+- **The catalogue** lists first the courses taught from the interface language, then folds the others under their own heading: a course taught from another language than one's own is rarely the one wanted, but it stays one tap away.
 - **Every word is a vocabulary word.** A word a lesson teaches becomes a term in the learner's vocabulary, with the course's gloss as its meaning, and goes into the [spaced repetition reviews](/docs/review). The course and the reader share one vocabulary.
 - **Every unit ends with a reading.** A short graded text, which opens as an ordinary lesson in the library. The validator makes sure it only uses words the course has taught.
 
@@ -18,6 +19,7 @@ A course is a list of **units**. A unit has a theme, a glossary, three to six **
 
 - **Lessons open in order.** The first lesson not done is open; those after it are locked. The order is the course author's teaching order, and the validator checks that no exercise uses a word before its lesson teaches it, so playing out of order would mean seeing words never taught.
 - **Done lessons stay open** to practise again.
+- **Levels are sections.** The path groups the units by their `cefr` under one header per level, with its progress. A level whose lessons are all done starts folded, so a course of 48 units opens on what's next. The API gives each unit its `level` and `level_title` (the level's usual name in the interface language, or the course's own, as Latin has), so the web and the apps group them alike.
 - **A unit test skips ahead.** It is open at any time for a unit not yet complete. It draws 12 exercises from the unit's lessons (or uses the unit's own `test:` list), without matching and speaking. 80% right on the first try completes the unit and every lesson before it, and marks their words Known, since the learner has shown they know them.
 - **Mistakes come back once.** In a lesson, an exercise answered wrong on the first try comes back at the end. The score counts first answers only. The words of missed exercises are due for review straight away.
 
@@ -46,7 +48,8 @@ Answers are checked on the **server**, by one engine (`web/guided`), for the web
 An answer is compared with every accepted answer of the exercise after normalising both:
 
 - Letters are compared in lower case, and punctuation and extra spaces are ignored.
-- **English** contractions count as their long form: *I'm* is *I am*, *don't* is *do not*.
+- **English** contractions count as their long form: *I'm* is *I am*, *don't* is *do not*. Only in English: the rule is the language's, not the engine's.
+- **French**, on the learner's side, splits an elision at its apostrophe (*l’eau* is *l eau*), so the apostrophe may be straight, curly or a space, and *œ* and *æ* match *oe* and *ae*. In **Spanish**, ¿ and ¡ are punctuation like any other, and in both, « » and no-break spaces are.
 - **Russian and Ukrainian** stress marks (U+0301) are ignored, and the apostrophes Ukrainian writes inside words like *м'ясо* match whether they are straight (') or curly (’ or ʼ). In Russian, *е* matches *ё*.
 - **German** *ä*, *ö*, *ü* and *ß* match *ae*, *oe*, *ue* and *ss*, as people type them on keyboards without them. Plain *a*, *o*, *u* pass with an accent note.
 - **Latin** macrons and breves are ignored (*rosa* is *rosā*), *i* matches *j* and *u* matches *v*, as editions write them either way (*Iulia* is *Julia*, *uinum* is *vīnum*). A choice that differs from another only by a macron can't be told apart, so courses don't offer one.
@@ -63,7 +66,7 @@ Then, if no answer matched exactly:
 
 A pass with a note is a *near miss*: it counts as right, and the player shows the answer as written so the learner can see the slip.
 
-Before comparing, other spellings a glossary entry lists in `also` count as the main one (*gerne* is *gern*), and number words marked with `number`, and English numbers, count as their digits (*drei* is *3*, *twenty-two* is *22*). Case never counts in answers: case-sensitive entries (*Sie*, *sie*) only tell glossary entries apart. Words written in Greek capitals, which drop their accents, are found in the glossary without them (*ΤΑΞΙ* is *ταξί*).
+Before comparing, other spellings a glossary entry lists in `also` count as the main one (*gerne* is *gern*), and number words marked with `number`, and every number in the language the course is taught from, count as their digits (*drei* is *3*; *twenty-two*, *vingt-deux* and *veintidós* are *22*; *soixante et onze* is *71*). On their own, the articles that are also *one* (*un*, *une*, *uno*, *una*) stay words. Case never counts in answers: case-sensitive entries (*Sie*, *sie*) only tell glossary entries apart. Words written in Greek capitals, which drop their accents, are found in the glossary without them (*ΤΑΞΙ* is *ταξί*).
 
 ## Language notes
 

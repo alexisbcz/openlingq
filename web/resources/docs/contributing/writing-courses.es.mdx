@@ -27,10 +27,15 @@ El nombre de la carpeta es el id del curso (el idioma que enseña y después el 
 ```yaml
 id: es-en
 language: es          # the language taught: a code from web/support/languages
-from: en              # the language it is taught from: en for now
+from: en              # the language it is taught from: en, fr or es
 title: Spanish        # in the source language
 description: From your first hola to everyday conversations. For complete beginners, up to A2.
 cefr: A1–A2
+
+# Optional: names for the level sections of the path, where the usual ones
+# (Beginner, Elementary…) don't fit. See Levels.
+# levels:
+#     B2: Adapted classical texts
 
 # People and places: the validator doesn't ask for their gloss, and they don't
 # go into the learner's vocabulary.
@@ -87,11 +92,31 @@ test: []
 | --- | --- |
 | `id` | En minúsculas, sin espacios ni barras, único en el curso. El progreso se guarda por id: no los cambies, y no reutilices un id antiguo para contenido nuevo. |
 | `title`, `description` | Se muestran en el camino, en el idioma de partida. |
-| `cefr` | `A1`, `A2`… |
+| `cefr` | El nivel de la unidad: `A1`, `A2`, `B1`, `B2` o `C1`, o dos niveles unidos por una raya corta (`A1–A2`) para una unidad entre ambos. Ver [Los niveles](#los-niveles). |
 | `words` | El glosario de la unidad: cada palabra y expresión que la unidad usa por primera vez. |
 | `lessons` | De tres a seis lecciones, en el orden de enseñanza. |
 | `reading` | Un texto de 60 a 250 palabras que solo usa palabras ya enseñadas. Cada línea se convierte en un párrafo en el lector. |
 | `test` | Opcional: los ejercicios del test de unidad, al menos 8. Sin él, el test saca 12 ejercicios de las lecciones. |
+
+### Los niveles
+
+Un curso va de A1 hasta C1. El camino muestra sus unidades en una sección por nivel, bajo un encabezado con el nombre del nivel y su progreso, y un nivel cuyas lecciones están todas hechas empieza plegado. La sección de una unidad es su `cefr`, o el primer nivel de un intervalo (`A1–A2` está en A1), así que:
+
+- da un `cefr` a cada unidad (el validador avisa cuando falta), y ordena las unidades por nivel: una unidad A2 después de una B1 es un aviso, porque abriría una segunda sección A2;
+- da al `cefr` del curso el intervalo que cubren sus unidades (`A1–C1`): una unidad fuera de él es un aviso;
+- escribe un intervalo con una raya corta (`–`), no con un guion.
+
+Los encabezados usan los nombres habituales de los niveles en el idioma de la interfaz: A1 Principiante, A2 Elemental, B1 Intermedio, B2 Intermedio alto, C1 Avanzado. Un curso que necesita otros nombres los da en `levels`, en `course.yaml`, en su idioma de origen, y los traduce en sus archivos `i18n`, también bajo `levels`:
+
+```yaml
+# la-en/course.yaml
+levels:
+    B1: Simple prose
+    B2: Adapted classical texts
+    C1: Caesar, Cicero, Ovid and Virgil
+```
+
+Es lo que hace el **latín**. No tiene uso del MCER: sus unidades toman los códigos A1 a C1 como tramos de lectura de dificultad creciente (prosa escrita para alumnos, luego textos clásicos adaptados, luego textos reales), y `levels` dice qué es cada tramo. Solo se puede nombrar un nivel en el que esté alguna unidad.
 
 ### El glosario
 
@@ -155,7 +180,8 @@ Las mayúsculas, la puntuación, los espacios de más, las marcas de acento y la
 
 Algunas tolerancias más, y los campos que las desactivan donde dejarían pasar un error:
 
-- **Los números.** Donde una respuesta tiene una palabra numeral marcada con `number`, o un número inglés, también se aceptan cifras (ver las [opciones del glosario](#opciones-del-glosario)).
+- **Los números.** Donde una respuesta tiene una palabra numeral marcada con `number`, o un número en el idioma desde el que se enseña el curso (inglés, francés o español), también se aceptan cifras (ver las [opciones del glosario](#opciones-del-glosario)).
+- **Las respuestas en francés y en español**, en un curso que se enseña desde ellos, tienen sus propias reglas: ver [Cursos desde el francés o el español](#cursos-desde-el-francés-o-el-español).
 - **`reject`** enumera palabras o respuestas incorrectas que, si no, pasarían por una errata o una tilde olvidada, porque no son palabras del curso: `reject: [larga]` hace que *El vestido es larga* sea incorrecto, en vez de una errata de *largo*. Los elementos pueden ser palabras sueltas, reconocidas dondequiera que la respuesta difiera en ellas, o respuestas enteras, y admiten patrones `[a|b]`. Se aplica a las respuestas escritas: `translate`, `gap` sin opciones y `listen` con `mode: type`.
 - **`strict_accents: true`** en un ejercicio hace que cuente cada tilde: *e* por *è* es incorrecto. Úsalo para pares mínimos; en el resto, una tilde olvidada sigue siendo casi correcta.
 - **Las elisiones italianas** conservan su apóstrofo: *un'*, *l'*, *po'* son palabras propias, así que *un'* y *un* pueden ser ambas opciones o fichas. Una respuesta que omite el apóstrofo pasa con una nota de ortografía, igual que una σ griega escrita en lugar de una ς final.
@@ -252,9 +278,34 @@ Quien aprende lee `text` en voz alta. `answers` puede añadir otras frases corre
   translation: Hello, good afternoon.
 ```
 
+## Cursos desde el francés o el español
+
+Un curso se enseña desde el inglés, el francés o el español (`from: en`, `fr` o `es`), y su id lo dice: `it-fr` es italiano para francófonos, `it-es` italiano para hispanohablantes. El validador avisa cuando el id no es `<idioma>-<from>`. No hay curso de español para hispanohablantes. Cada uno es un curso propio, no una traducción puesta encima de otro: sus archivos están escritos en francés o en español dondequiera que el alumno lee o escribe su propio idioma.
+
+**Qué cambia y qué no.** El idioma que se enseña se queda como está: sus frases y lecturas, el `text` de los ejercicios gap, listen y speak, sus opciones y fichas. Todo lo que está del lado del alumno se escribe para él: los títulos y descripciones del curso, de las unidades y de las lecciones, los consejos, las glosas, los enunciados y las respuestas en su idioma, `translation` y el segundo elemento de cada par de `match`. Al adaptar un curso escrito desde el inglés, no traduzcas nada palabra por palabra:
+
+- **Las respuestas son lo que escribiría un francófono o un hispanohablante.** Enumera todas las formas naturales de decirlo: *Quel âge as-tu ?*, *Tu as quel âge ?*, *Quel âge est-ce que tu as ?*; *¿Cuántos años tienes?*, *¿Qué edad tienes?*. `[a|b]` mantiene la lista corta: `"[Tengo|Yo tengo] veinte años."`. El español omite el pronombre sujeto (*Tengo hambre*): enumera también la forma con él donde sea natural (*Yo tengo hambre*). El francés y el español distinguen *tu* de *vous* y *tú* de *usted*: acepta los dos cuando el enunciado no dice cuál, y dilo en el enunciado cuando importe.
+- **Los consejos se escriben para ese hablante.** Un punto fácil desde el francés o el español pide una línea, no un párrafo (los artículos y el género, el subjuntivo, los dos pasados); uno más difícil pide más. Avisa de los falsos amigos: el español *embarazada* no es el francés *embarrassée*; el italiano *burro* es mantequilla, no un burro; el italiano *salire* es subir, no *salir*. Deja los ejemplos del consejo en el idioma que se enseña exactamente como están.
+- **Las glosas** están en el idioma del alumno, cortas, con el sentido que corresponde: *tú (a un amigo)*, *vous (formal)*.
+- **Las notas culturales** son para ese alumno: lo que un francófono o un hispanohablante ya sabe, como el euro o el trato de usted, no necesita explicación.
+
+**Cómo se comparan las respuestas en francés y en español.** Del lado del alumno, además de las mayúsculas, la puntuación y los espacios:
+
+- **Francés**: el apóstrofo de una elisión puede ser recto o curvo, o escribirse como un espacio (*l’eau*, *l'eau* y *l eau* son iguales, *leau* es una errata); *œ* y *æ* pueden escribirse *oe* y *ae*; las « », los espacios de no separación y los guiones de *est-ce que* o *vingt-deux* no cuentan.
+- **Español**: ¿ y ¡ no cuentan, así que *Cómo estás* vale por *¿Cómo estás?*.
+- **Las tildes** son casi correctas en los dos, como en los idiomas que se enseñan: *age* por *âge*, *como* por *cómo*, *nino* por *niño* pasan con una nota. `strict_accents` solo se aplica al idioma que se enseña.
+- **Los números** pueden escribirse en cifras: *22* por *vingt-deux* o *veintidós*, *71* por *soixante et onze*, *1234* por *mille deux cent trente-quatre*, *2500* por *dos mil quinientos*, y *70*, *80* y *90* por los *septante*, *huitante*, *octante* y *nonante* de Bélgica y Suiza. Solos, *un*, *une*, *uno* y *una* son artículos, no números: *un perro* no es *1 perro*.
+- Las contracciones inglesas solo se desarrollan en inglés.
+
+**Tipografía.** El validador comprueba el lado del alumno de un curso desde el francés o el español como comprueba las traducciones. En francés: un espacio de no separación (U+00A0, o el estrecho U+202F) antes de `:`, `;`, `?` y `!` y dentro de « », y comillas latinas en vez de comillas rectas, en títulos, descripciones, consejos, enunciados, respuestas, opciones, pares y traducciones. En español: ¿ y ¡ abriendo cada pregunta y exclamación de un título, un enunciado, una respuesta, una opción, un par o una traducción. Cada descuido es un aviso. Las respuestas se reconocen con cualquier espacio que escriba el alumno.
+
+**Traducciones.** Un curso desde el francés tiene `i18n/en.yaml` e `i18n/es.yaml`; uno desde el español, `i18n/en.yaml` e `i18n/fr.yaml` (ver [Traducciones](#traducciones)).
+
+**El catálogo** muestra primero los cursos que se enseñan desde el idioma de la interfaz del alumno, y pliega los demás bajo un título propio.
+
 ## Traducciones
 
-Los ejercicios de un curso están escritos en su idioma de origen, y así se quedan. Lo que los rodea, la descripción del curso, los títulos y descripciones de sus unidades, los títulos de sus lecciones y sus consejos, se muestra en el idioma de la interfaz del alumno cuando el curso tiene una traducción para él. Cada traducción es un archivo `i18n/<locale>.yaml`, para cada idioma de la interfaz salvo el de origen (`fr` y `es` para un curso desde el inglés), ordenado por id de unidad y de lección:
+Los ejercicios de un curso están escritos en su idioma de origen, y así se quedan. Lo que los rodea, la descripción del curso, los títulos y descripciones de sus unidades, los títulos de sus lecciones y sus consejos, se muestra en el idioma de la interfaz del alumno cuando el curso tiene una traducción para él. Cada traducción es un archivo `i18n/<locale>.yaml`, para cada idioma de la interfaz salvo el de origen (`fr` y `es` para un curso desde el inglés, `en` y `es` para uno desde el francés, `en` y `fr` para uno desde el español), ordenado por id de unidad y de lección:
 
 ```yaml
 # web/resources/courses/es-en/i18n/fr.yaml
@@ -273,7 +324,8 @@ units:
 - Omite `title` cuando el curso lleva el nombre de su idioma (`Spanish`): la aplicación muestra entonces el nombre del idioma en el idioma de la interfaz (*Espagnol*, *Español*). Ponlo para cualquier otro título.
 - Traduce un consejo entero, y deja sus ejemplos en el idioma que se enseña tal como están.
 - En francés, pon un espacio de no separación (U+00A0) antes de `:` y dentro de « », y uno estrecho (U+202F) antes de `;`, `?` y `!`. En español, abre las preguntas y las exclamaciones con ¿ y ¡.
-- Cuando cambie el texto en inglés, cambia también las traducciones: la importación compara todos los archivos del curso, traducciones incluidas.
+- Un curso que nombra sus niveles los traduce bajo `levels`.
+- Cuando cambie el texto del propio curso, cambia también las traducciones: la importación compara todos los archivos del curso, traducciones incluidas.
 
 El validador avisa de un archivo, una unidad, una lección o un campo que faltan, y de los espacios normales en la tipografía francesa; falla con una unidad o una lección desconocida, un consejo para una lección que no lo tiene, un texto vacío, un archivo para el propio idioma del curso o para un idioma que la interfaz no tiene. Las aplicaciones y la API reciben estos textos en el idioma de la cabecera `Accept-Language`.
 
@@ -301,7 +353,9 @@ Además de la estructura, comprueba que:
 - cada id es único, cada palabra de una lección está en el glosario y cada palabra del glosario la enseña una lección;
 - cada palabra en pantalla tiene glosa y se enseña antes de usarse;
 - cada ejercicio tiene una respuesta correcta, y el motor acepta todas sus propias respuestas;
-- un ejercicio de opciones acepta exactamente una de ellas, y los patrones `[a|b]` están bien formados.
+- un ejercicio de opciones acepta exactamente una de ellas, y los patrones `[a|b]` están bien formados;
+- cada unidad tiene un nivel, las unidades siguen sus niveles y el intervalo del curso las cubre;
+- el lado del alumno de un curso desde el francés o el español respeta su tipografía.
 
 La batería de tests lo ejecuta sobre los cursos incluidos (`go test ./guided/`), así que un curso roto hace fallar la CI.
 

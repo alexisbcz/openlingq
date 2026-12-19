@@ -7,8 +7,9 @@ Les cours guidés apprennent une langue à qui ne sait pas encore la lire, pour 
 
 ## Périmètre
 
-- **Niveaux.** Du grand débutant au niveau A2 environ. Au-delà, le lecteur et ses vrais textes enseignent mieux que des exercices.
-- **Enseigné depuis l’anglais.** Chaque cours a une langue source (`from`) ; l’anglais est la seule pour l’instant. Le format et le moteur n’en dépendent pas.
+- **Niveaux.** Du grand débutant jusqu’à C1, en quatre paliers d’environ 12 unités : A1–A2, B1, B2 et C1. Les premières unités donnent à l’apprenant les mots pour commencer à lire ; les suivantes ajoutent ce que le lecteur seul enseigne lentement : les temps et les modes restants, le registre, les expressions, et des lectures plus longues avec des questions.
+- **Enseigné depuis l’anglais, le français ou l’espagnol.** Chaque cours a une langue source (`from`), l’une des langues de l’interface, pour que l’apprenant travaille dans la sienne. Chaque paire est un cours à part entière (`it-en`, `it-fr`, `it-es`), écrit pour ce locuteur plutôt que traduit à la volée : les réponses naturelles, les points qui demandent une astuce et les faux amis dépendent de la langue de l’apprenant, pas seulement de ses mots. Le moteur compare les réponses dans chacune des trois avec ses propres règles.
+- **Le catalogue** montre d’abord les cours enseignés depuis la langue de l’interface, puis replie les autres sous un titre à part : un cours enseigné depuis une autre langue que la sienne est rarement celui qu’on cherche, mais il reste à portée de main.
 - **Chaque mot est un mot de vocabulaire.** Un mot qu’une leçon enseigne devient un terme du vocabulaire de l’apprenant, avec la glose du cours comme sens, et entre dans les [révisions espacées](/docs/review). Le cours et le lecteur partagent un seul vocabulaire.
 - **Chaque unité se termine par une lecture.** Un court texte gradué, qui s’ouvre comme une leçon ordinaire de la bibliothèque. Le validateur vérifie qu’il n’utilise que des mots déjà enseignés.
 
@@ -18,6 +19,7 @@ Un cours est une liste d’**unités**. Une unité a un thème, un glossaire, tr
 
 - **Les leçons s’ouvrent dans l’ordre.** La première leçon non terminée est ouverte ; les suivantes sont verrouillées. L’ordre est celui de l’auteur, et le validateur vérifie qu’aucun exercice n’utilise un mot avant que sa leçon ne l’enseigne : jouer dans le désordre ferait voir des mots jamais enseignés.
 - **Les leçons terminées restent ouvertes** pour s’entraîner à nouveau.
+- **Les niveaux sont des sections.** Le parcours regroupe les unités par leur `cefr` sous un en-tête par niveau, avec sa progression. Un niveau dont toutes les leçons sont faites s’ouvre replié : un cours de 48 unités s’ouvre ainsi sur la suite. L’API donne à chaque unité son `level` et son `level_title` (le nom habituel du niveau dans la langue de l’interface, ou celui du cours, comme pour le latin) : le web et les apps les regroupent de la même façon.
 - **Le test d’unité permet d’avancer.** Il est ouvert à tout moment pour une unité pas encore terminée. Il tire 12 exercices des leçons de l’unité (ou utilise sa propre liste `test:`), sans associations ni prononciation. 80 % de bonnes réponses du premier coup terminent l’unité et toutes les leçons précédentes, et marquent leurs mots comme Connus, puisque l’apprenant a montré qu’il les connaît.
 - **Les erreurs reviennent une fois.** Dans une leçon, un exercice raté au premier essai revient à la fin. Le score ne compte que les premières réponses. Les mots des exercices ratés sont à réviser tout de suite.
 
@@ -46,7 +48,8 @@ Les réponses sont vérifiées sur le **serveur**, par un seul moteur (`web/guid
 Une réponse est comparée à chaque réponse acceptée de l’exercice, après avoir normalisé les deux :
 
 - Les lettres sont comparées en minuscules, et la ponctuation et les espaces en trop sont ignorés.
-- En **anglais**, les contractions valent leur forme longue : *I'm* vaut *I am*, *don't* vaut *do not*.
+- En **anglais**, les contractions valent leur forme longue : *I'm* vaut *I am*, *don't* vaut *do not*. En anglais seulement : la règle est celle de la langue, pas du moteur.
+- En **français**, du côté de l’apprenant, une élision est coupée à son apostrophe (*l’eau* vaut *l eau*) : l’apostrophe peut être droite, courbe ou une espace, et *œ* et *æ* correspondent à *oe* et *ae*. En **espagnol**, ¿ et ¡ sont une ponctuation comme une autre, et dans les deux langues, les « » et les espaces insécables aussi.
 - En **russe et ukrainien**, les accents toniques (U+0301) sont ignorés, et les apostrophes que l’ukrainien écrit dans des mots comme *м'ясо* correspondent, droites (') ou courbes (’ ou ʼ). En russe, *е* correspond à *ё*.
 - En **allemand**, *ä*, *ö*, *ü* et *ß* correspondent à *ae*, *oe*, *ue* et *ss*, comme on les tape sur un clavier qui ne les a pas. *a*, *o*, *u* tout courts passent avec une remarque sur les accents.
 - En **latin**, les macrons et les brèves sont ignorés (*rosa* vaut *rosā*), *i* correspond à *j* et *u* à *v*, puisque les éditions les écrivent d’une façon ou de l’autre (*Iulia* vaut *Julia*, *uinum* vaut *vīnum*). Deux choix qui ne diffèrent que par un macron ne se distinguent pas : un cours n’en propose pas.
@@ -63,7 +66,7 @@ Puis, si aucune réponse ne correspond exactement :
 
 Une réponse acceptée avec une remarque est un *presque juste* : elle compte comme juste, et le lecteur d’exercices montre la réponse telle qu’écrite pour que l’apprenant voie son erreur.
 
-Avant la comparaison, les autres graphies qu’une entrée du glossaire liste dans `also` comptent comme la principale (*gerne* vaut *gern*), et les mots de nombre marqués avec `number`, ainsi que les nombres anglais, comptent comme leurs chiffres (*drei* vaut *3*, *twenty-two* vaut *22*). La casse ne compte jamais dans les réponses : les entrées sensibles à la casse (*Sie*, *sie*) ne servent qu’à distinguer les entrées du glossaire. Les mots écrits en capitales grecques, qui perdent leurs accents, sont trouvés dans le glossaire sans eux (*ΤΑΞΙ* est *ταξί*).
+Avant la comparaison, les autres graphies qu’une entrée du glossaire liste dans `also` comptent comme la principale (*gerne* vaut *gern*), et les mots de nombre marqués avec `number`, ainsi que tous les nombres de la langue depuis laquelle le cours est enseigné, comptent comme leurs chiffres (*drei* vaut *3* ; *twenty-two*, *vingt-deux* et *veintidós* valent *22* ; *soixante et onze* vaut *71*). Seuls, les articles qui veulent aussi dire *un* (*un*, *une*, *uno*, *una*) restent des mots. La casse ne compte jamais dans les réponses : les entrées sensibles à la casse (*Sie*, *sie*) ne servent qu’à distinguer les entrées du glossaire. Les mots écrits en capitales grecques, qui perdent leurs accents, sont trouvés dans le glossaire sans eux (*ΤΑΞΙ* est *ταξί*).
 
 ## Notes par langue
 
