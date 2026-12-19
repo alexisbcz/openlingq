@@ -1,0 +1,651 @@
+id: people-and-things
+title: 'Les gens et les choses'
+description: 'Masculin, féminin et neutre : dire « le » et « un », décrire les gens et les choses, faire des pluriels et dire à qui elles sont.'
+cefr: A1
+
+words:
+    # Lesson genders
+    - { text: άντρας, gloss: 'homme ; mari' }
+    - { text: φίλη, gloss: 'amie' }
+    - { text: βιβλίο, gloss: 'livre' }
+    - { text: πόρτα, gloss: 'porte' }
+    - { text: πόλη, gloss: 'ville' }
+    - { text: σκύλος, gloss: 'chien' }
+    - { text: γάτα, gloss: 'chat ; chatte' }
+    - { text: δωμάτιο, gloss: 'chambre ; pièce' }
+    - { text: τραπέζι, gloss: 'table' }
+    - { text: καρέκλα, gloss: 'chaise' }
+
+    # Lesson a-and-an
+    - { text: ένας, gloss: 'un ; un (le nombre) (avec les mots masculins)' }
+    - { text: κλειδί, gloss: 'clé' }
+    - { text: κινητό, gloss: 'portable (le téléphone)' }
+    - { text: υπολογιστής, gloss: 'ordinateur' }
+    - { text: εφημερίδα, gloss: 'journal' }
+    - { text: στυλό, gloss: 'stylo' }
+    - { text: ομπρέλα, gloss: 'parapluie' }
+    - { text: αυτό είναι, gloss: 'c’est ; voici ; voilà' }
+
+    # Lesson adjectives
+    - { text: καλός, gloss: 'bon ; gentil' }
+    - { text: καλή, gloss: 'bonne ; gentille (avec les mots féminins)', lemma: καλός }
+    - { text: μεγάλος, gloss: 'grand ; gros ; âgé (d’une personne)' }
+    - { text: μεγάλη, gloss: 'grande (avec les mots féminins)', lemma: μεγάλος }
+    - { text: μεγάλο, gloss: 'grand (avec les mots neutres)', lemma: μεγάλος }
+    - { text: μικρός, gloss: 'petit ; jeune' }
+    - { text: μικρή, gloss: 'petite (avec les mots féminins)', lemma: μικρός }
+    - { text: ωραίος, gloss: 'beau ; joli ; bon' }
+    - { text: ωραία, gloss: 'belle ; jolie (avec les mots féminins ; avec les neutres au pluriel)', lemma: ωραίος }
+    - { text: ωραίο, gloss: 'beau ; joli (avec les mots neutres)', lemma: ωραίος }
+    - { text: παλιό, gloss: 'vieux ; ancien (des choses ; avec les mots neutres)', lemma: παλιός }
+    - { text: παλιός, gloss: 'vieux ; ancien (des choses)' }
+    - { text: καινούργιο, gloss: 'nouveau ; neuf (avec les mots neutres)', lemma: καινούργιος, also: [καινούριο] }
+    - { text: καινούργιος, gloss: 'nouveau ; neuf', also: [καινούριος] }
+
+    # Lesson plurals
+    - { text: οι, gloss: 'les (avec les mots masculins et féminins au pluriel)' }
+    - { text: φίλοι, gloss: 'amis', lemma: φίλος }
+    - { text: άντρες, gloss: 'hommes', lemma: άντρας }
+    - { text: γυναίκες, gloss: 'femmes', lemma: γυναίκα }
+    - { text: παιδιά, gloss: 'enfants ; les amis, les gars (pour interpeller un groupe)', lemma: παιδί }
+    - { text: σπίτια, gloss: 'maisons', lemma: σπίτι }
+    - { text: βιβλία, gloss: 'livres', lemma: βιβλίο }
+    - { text: γάτες, gloss: 'chats', lemma: γάτα }
+    - { text: σκύλοι, gloss: 'chiens', lemma: σκύλος }
+    - { text: δύο, gloss: 'deux', number: 2 }
+    - { text: μεγάλα, gloss: 'grands (avec les mots neutres au pluriel)', lemma: μεγάλος }
+    - { text: μικρά, gloss: 'petits (avec les mots neutres au pluriel)', lemma: μικρός }
+    - { text: μεγάλοι, gloss: 'grands (avec les mots masculins au pluriel)', lemma: μεγάλος }
+    - { text: μικρές, gloss: 'petites (avec les mots féminins au pluriel)', lemma: μικρός }
+    - { text: μικροί, gloss: 'petits (avec les mots masculins au pluriel)', lemma: μικρός }
+
+    # Lesson whose
+    - { text: μου, gloss: 'mon, ma, mes ; me, moi' }
+    - { text: του, gloss: 'son, sa, ses (à lui) ; lui, le ; du (masculin et neutre)' }
+    - { text: της, gloss: 'son, sa, ses (à elle) ; lui, la ; de la (féminin)' }
+    - { text: μας, gloss: 'notre, nos ; nous' }
+    - { text: τους, gloss: 'leur, leurs ; les (masculin) ; les (masculin pluriel, après un verbe)' }
+    - { text: όνομά, gloss: 'nom (όνομα, avec un second tonos devant μου, σου, του…)', lemma: όνομα }
+
+lessons:
+    - id: genders
+      title: 'Trois genres'
+      tip: >-
+          Là où le français a deux genres, le grec en a trois : masculin, féminin et neutre.
+          La fin du nom le montre en général. Les masculins finissent en -ος, -ας ou -ης et
+          prennent ο : ο φίλος, ο άντρας. Les féminins finissent en -α ou -η et prennent η : η
+          πόρτα, η πόλη. Les neutres finissent en -ο, -ι ou -μα et prennent το : το βιβλίο, το
+          σπίτι, το όνομα. Ne vous fiez pas au français : το τραπέζι, « la table », est
+          neutre, comme το βιβλίο, « le livre ». Apprenez chaque nom avec son article :
+          quelques féminins finissent en -ος, comme η έξοδος et η είσοδος.
+      words: [άντρας, φίλη, βιβλίο, πόρτα, πόλη, σκύλος, γάτα, δωμάτιο, τραπέζι, καρέκλα]
+      exercises:
+          - id: genders-01
+            type: match
+            pairs:
+                - [βιβλίο, 'livre']
+                - [πόρτα, 'porte']
+                - [πόλη, 'ville']
+                - [σκύλος, 'chien']
+                - [γάτα, 'chat']
+
+          - id: genders-02
+            type: gap
+            text: ___ βιβλίο
+            translation: 'le livre'
+            choices: [το, ο, η]
+            answers: [το]
+
+          - id: genders-03
+            type: gap
+            text: ___ πόρτα
+            translation: 'la porte'
+            choices: [η, ο, το]
+            answers: [η]
+
+          - id: genders-04
+            type: gap
+            text: ___ σκύλος
+            translation: 'le chien'
+            choices: [ο, η, το]
+            answers: [ο]
+
+          - id: genders-05
+            type: choose
+            prompt: Ο άντρας
+            choices: ['L’homme', 'La femme', 'L’enfant']
+            answer: 'L’homme'
+
+          - id: genders-06
+            type: choose
+            from: fr
+            prompt: 'La chaise'
+            choices: [Η καρέκλα, Ο καρέκλα, Το καρέκλα]
+            answer: Η καρέκλα
+
+          - id: genders-07
+            type: listen
+            mode: pick
+            text: Το τραπέζι είναι εδώ.
+            translation: 'La table est ici.'
+            choices: [Το τραπέζι είναι εδώ., Η καρέκλα είναι εδώ., Το δωμάτιο είναι εδώ.]
+
+          - id: genders-08
+            type: translate
+            prompt: Η γάτα είναι εκεί.
+            answers: ['Le chat est là.', 'Le chat est là-bas.']
+
+          - id: genders-09
+            type: translate
+            from: fr
+            prompt: 'Où est le chien ?'
+            answers: [Πού είναι ο σκύλος;]
+
+          - id: genders-10
+            type: build
+            from: fr
+            prompt: 'La chambre est là-bas.'
+            answer: Το δωμάτιο είναι εκεί.
+            distractors: [η, ο]
+
+          - id: genders-11
+            type: listen
+            mode: type
+            text: Ο άντρας είναι εκεί.
+            translation: 'L’homme est là-bas.'
+
+          - id: genders-12
+            type: translate
+            from: fr
+            prompt: 'la ville'
+            answers: [η πόλη]
+
+          - id: genders-13
+            type: speak
+            text: Πού είναι η πόρτα;
+            translation: 'Où est la porte ?'
+
+    - id: a-and-an
+      title: 'Un, une'
+      tip: >-
+          L’article indéfini a lui aussi trois formes : ένας avec les masculins, μια avec les
+          féminins et ένα avec les neutres : ένας σκύλος, μια γάτα, ένα κλειδί. Ce sont aussi
+          les nombres « un » et « une ». Αυτό είναι…, c’est « c’est… » ou « voici… » pour
+          n’importe quoi : αυτό είναι ένας υπολογιστής.
+      words: [ένας, κλειδί, κινητό, υπολογιστής, εφημερίδα, στυλό, ομπρέλα, αυτό είναι]
+      exercises:
+          - id: a-and-an-01
+            type: match
+            pairs:
+                - [κλειδί, 'clé']
+                - [κινητό, 'portable']
+                - [υπολογιστής, 'ordinateur']
+                - [εφημερίδα, 'journal']
+                - [στυλό, 'stylo']
+
+          - id: a-and-an-02
+            type: gap
+            text: Αυτό είναι ___ υπολογιστής.
+            translation: 'C’est un ordinateur.'
+            choices: [ένας, μια, ένα]
+            answers: [ένας]
+
+          - id: a-and-an-03
+            type: gap
+            text: Αυτό είναι ___ ομπρέλα.
+            translation: 'C’est un parapluie.'
+            choices: [μια, ένας, ένα]
+            answers: [μια]
+
+          - id: a-and-an-04
+            type: choose
+            prompt: Αυτό είναι ένα κλειδί.
+            choices: ['C’est une clé.', 'C’est un stylo.', 'C’est un livre.']
+            answer: 'C’est une clé.'
+
+          - id: a-and-an-05
+            type: translate
+            prompt: Τι είναι αυτό; Είναι ένα κινητό.
+            answers:
+                [
+                    'Qu’est-ce que c’est ? C’est un [portable|téléphone portable|téléphone|mobile|smartphone].',
+                    'C’est quoi[, ça|] ? C’est un [portable|téléphone portable|téléphone|mobile|smartphone].',
+                ]
+
+          - id: a-and-an-06
+            type: choose
+            from: fr
+            prompt: 'un chien'
+            choices: [ένας σκύλος, μια σκύλος, ένα σκύλος]
+            answer: ένας σκύλος
+
+          - id: a-and-an-07
+            type: listen
+            mode: pick
+            text: Αυτό είναι μια εφημερίδα.
+            translation: 'C’est un journal.'
+            choices: [Αυτό είναι μια εφημερίδα., Αυτό είναι μια ομπρέλα., Αυτό είναι ένα στυλό.]
+
+          - id: a-and-an-08
+            type: build
+            from: fr
+            prompt: 'C’est un stylo et un livre.'
+            answer: Αυτό είναι ένα στυλό και ένα βιβλίο.
+            distractors: [ένας, μια]
+
+          - id: a-and-an-09
+            type: translate
+            from: fr
+            prompt: 'un homme et une femme'
+            answers: [ένας άντρας και μια γυναίκα]
+
+          - id: a-and-an-10
+            type: listen
+            mode: type
+            text: Ένας υπολογιστής.
+            translation: 'Un ordinateur.'
+
+          - id: a-and-an-11
+            type: translate
+            prompt: Πού είναι το κλειδί;
+            answers: ['Où est la [clé|clef] ?', 'La [clé|clef] est où ?']
+
+          - id: a-and-an-12
+            type: speak
+            text: Αυτό είναι ένα κινητό.
+            translation: 'C’est un portable.'
+
+    - id: adjectives
+      title: 'Grand et petit'
+      tip: >-
+          Comme en français, l’adjectif s’accorde avec son nom, mais en trois genres : -ος
+          avec un masculin, -η ou -α avec un féminin, -ο avec un neutre. Ο σκύλος είναι
+          μικρός, η γάτα είναι μικρή, το σπίτι είναι μικρό. Après une voyelle, le féminin est
+          en -α : ωραίος, ωραία, ωραίο. Placé devant le nom, l’adjectif s’accorde aussi : ένα
+          μικρό δωμάτιο, comme « une petite chambre ». Le dictionnaire donne la forme du
+          masculin. Μεγάλος, « grand », se dit aussi d’une personne âgée, et παλιός,
+          « vieux », seulement des choses.
+      words:
+          [
+              καλός,
+              καλή,
+              μεγάλος,
+              μεγάλη,
+              μεγάλο,
+              μικρός,
+              μικρή,
+              ωραίος,
+              ωραία,
+              ωραίο,
+              παλιό,
+              παλιός,
+              καινούργιο,
+              καινούργιος,
+          ]
+      exercises:
+          - id: adjectives-01
+            type: match
+            pairs:
+                - [μεγάλος, 'grand']
+                - [μικρός, 'petit']
+                - [ωραίος, 'beau']
+                - [καλός, 'bon']
+                - [παλιός, 'vieux']
+
+          - id: adjectives-02
+            type: gap
+            text: Η πόλη είναι ___.
+            translation: 'La ville est grande.'
+            choices: [μεγάλη, μεγάλος, μεγάλο]
+            answers: [μεγάλη]
+
+          - id: adjectives-03
+            type: gap
+            text: Ο σκύλος είναι ___.
+            translation: 'Le chien est petit.'
+            choices: [μικρός, μικρή, μικρό]
+            answers: [μικρός]
+
+          - id: adjectives-04
+            type: gap
+            text: Το βιβλίο είναι ___.
+            translation: 'Le livre est beau.'
+            choices: [ωραίο, ωραία, ωραίος]
+            answers: [ωραίο]
+
+          - id: adjectives-05
+            type: choose
+            prompt: Το κινητό είναι καινούργιο.
+            choices: ['Le portable est neuf.', 'Le portable est vieux.', 'Le portable est petit.']
+            answer: 'Le portable est neuf.'
+
+          - id: adjectives-06
+            type: translate
+            prompt: Η Αθήνα είναι μια μεγάλη πόλη.
+            answers: ['Athènes est une grande ville.']
+
+          - id: adjectives-07
+            type: translate
+            from: fr
+            prompt: 'La maison est vieille mais belle.'
+            answers: [Το σπίτι είναι παλιό αλλά ωραίο.]
+
+          - id: adjectives-08
+            type: listen
+            mode: pick
+            text: Η γάτα είναι πολύ ωραία.
+            translation: 'Le chat est très beau.'
+            choices: [Η γάτα είναι πολύ ωραία., Η γάτα είναι πολύ μικρή., Η γάτα είναι πολύ καλή.]
+
+          - id: adjectives-09
+            type: build
+            from: fr
+            prompt: 'Une petite chambre.'
+            answer: Ένα μικρό δωμάτιο.
+            distractors: [μικρή, μικρός]
+
+          - id: adjectives-10
+            type: choose
+            from: fr
+            prompt: 'une bonne amie'
+            choices: [μια καλή φίλη, μια καλός φίλη, μια καλό φίλη]
+            answer: μια καλή φίλη
+
+          - id: adjectives-11
+            type: translate
+            prompt: Ο Νίκος είναι καλός φίλος.
+            answers: ['Nikos est un bon [ami|copain].']
+
+          - id: adjectives-12
+            type: listen
+            mode: type
+            text: Ένα μεγάλο τραπέζι.
+            translation: 'Une grande table.'
+
+          - id: adjectives-13
+            type: speak
+            text: Η Ελλάδα είναι πολύ ωραία.
+            translation: 'La Grèce est très belle.'
+
+    - id: plurals
+      title: 'Plus d’un'
+      tip: >-
+          Au pluriel, ο et η deviennent οι, et το devient τα. Le grec ne se contente pas d’un
+          s muet : on entend toute la terminaison changer. Le masculin -ος devient -οι (οι
+          φίλοι) et -ας devient -ες (οι άντρες). Le féminin -α ou -η devient -ες (οι γάτες).
+          Le neutre -ο devient -α, et -ι devient -ια (τα βιβλία, τα σπίτια). Les adjectifs
+          suivent : μικροί, μικρές, μικρά. Δύο, « deux », ne change jamais.
+      words:
+          [
+              οι,
+              φίλοι,
+              άντρες,
+              γυναίκες,
+              παιδιά,
+              σπίτια,
+              βιβλία,
+              γάτες,
+              σκύλοι,
+              δύο,
+              μεγάλα,
+              μικρά,
+              μεγάλοι,
+              μικρές,
+              μικροί,
+          ]
+      exercises:
+          - id: plurals-01
+            type: gap
+            text: ___ γάτες
+            translation: 'les chats'
+            choices: [οι, τα, η]
+            answers: [οι]
+
+          - id: plurals-02
+            type: gap
+            text: ___ βιβλία
+            translation: 'les livres'
+            choices: [τα, οι, το]
+            answers: [τα]
+
+          - id: plurals-03
+            type: match
+            pairs:
+                - [φίλοι, 'amis']
+                - [άντρες, 'hommes']
+                - [γυναίκες, 'femmes']
+                - [παιδιά, 'enfants']
+                - [σπίτια, 'maisons']
+
+          - id: plurals-04
+            type: choose
+            prompt: Δύο σκύλοι
+            choices: ['Deux chiens', 'Deux chats', 'Deux enfants']
+            answer: 'Deux chiens'
+
+          - id: plurals-05
+            type: translate
+            prompt: Τα παιδιά είναι εδώ.
+            answers: ['Les enfants sont [ici|là].']
+
+          - id: plurals-06
+            type: translate
+            from: fr
+            prompt: 'Les maisons sont grandes.'
+            answers: [Τα σπίτια είναι μεγάλα.]
+
+          - id: plurals-07
+            type: listen
+            mode: pick
+            text: Οι γάτες είναι μικρές.
+            translation: 'Les chats sont petits.'
+            choices: [Οι γάτες είναι μικρές., Οι σκύλοι είναι μικροί., Τα παιδιά είναι μικρά.]
+
+          - id: plurals-08
+            type: build
+            from: fr
+            prompt: 'Deux grands chiens.'
+            answer: Δύο μεγάλοι σκύλοι.
+            distractors: [μεγάλα, μεγάλη]
+
+          - id: plurals-09
+            type: gap
+            text: Οι άντρες είναι ___.
+            translation: 'Les hommes sont grands.'
+            choices: [μεγάλοι, μεγάλα, μεγάλος]
+            answers: [μεγάλοι]
+
+          - id: plurals-10
+            type: listen
+            mode: type
+            text: Οι φίλοι είναι εκεί.
+            translation: 'Les amis sont là-bas.'
+
+          - id: plurals-11
+            type: translate
+            prompt: Δύο άντρες και δύο γυναίκες.
+            answers: ['Deux hommes et deux femmes.']
+
+          - id: plurals-12
+            type: choose
+            from: fr
+            prompt: 'Les enfants sont petits.'
+            choices: [Τα παιδιά είναι μικρά., Τα παιδιά είναι μικρές., Οι παιδιά είναι μικρά.]
+            answer: Τα παιδιά είναι μικρά.
+
+          - id: plurals-13
+            type: speak
+            text: Οι φίλοι είναι εδώ.
+            translation: 'Les amis sont ici.'
+
+    - id: whose
+      title: 'Mon, ton, son'
+      tip: >-
+          Le possessif se place après le nom, qui garde son article : ο φίλος μου, mot à mot
+          « l’ami de moi », c’est « mon ami » ; το σπίτι σου, « ta maison ». Il ne s’accorde
+          pas avec la chose possédée comme mon, ma, mes : μου sert pour tout. En revanche, il
+          dit à qui elle est : η γάτα του, c’est le chat d’un homme, η γάτα της, celui d’une
+          femme, là où le français dit « son chat » dans les deux cas. Notre se dit μας, votre
+          σας et leur τους. Un mot accentué sur l’antépénultième prend un second tonos devant
+          eux : το όνομά μου, « mon nom ».
+      words: [μου, του, της, μας, τους, όνομά]
+      exercises:
+          - id: whose-01
+            type: match
+            pairs:
+                - [μου, 'mon']
+                - [σου, 'ton (en tutoyant)']
+                - [του, 'son (à lui)']
+                - [της, 'son (à elle)']
+                - [μας, 'notre']
+
+          - id: whose-02
+            type: gap
+            text: Ο φίλος ___ είναι από την Κρήτη.
+            translation: 'Mon ami vient de Crète.'
+            choices: [μου, μας]
+            answers: [μου]
+
+          - id: whose-03
+            type: choose
+            prompt: Το σπίτι της είναι μεγάλο.
+            choices: ['Sa maison à elle est grande.', 'Sa maison à lui est grande.', 'Ma maison est grande.']
+            answer: 'Sa maison à elle est grande.'
+
+          - id: whose-04
+            type: translate
+            prompt: Η γυναίκα του είναι Ελληνίδα.
+            answers: ['Sa femme est [grecque|une Grecque].']
+
+          - id: whose-05
+            type: translate
+            from: fr
+            prompt: 'Mon prénom est Maria.'
+            answers: [Το όνομά μου είναι Μαρία., Με λένε Μαρία.]
+
+          - id: whose-06
+            type: listen
+            mode: pick
+            text: Πού είναι το κλειδί μου;
+            translation: 'Où est ma clé ?'
+            choices: [Πού είναι το κλειδί μου;, Πού είναι το κλειδί σου;, Πού είναι το κινητό μου;]
+
+          - id: whose-07
+            type: build
+            from: fr
+            prompt: 'Notre maison est petite.'
+            answer: Το σπίτι μας είναι μικρό.
+            distractors: [μου, μικρή]
+
+          - id: whose-08
+            type: gap
+            text: Αυτή είναι η γάτα ___.
+            translation: 'C’est leur chat.'
+            choices: [τους, του]
+            answers: [τους]
+
+          - id: whose-09
+            type: translate
+            from: fr
+            prompt: 'C’est ton parapluie ?'
+            answers: [Αυτή είναι η ομπρέλα σου;, Είναι η ομπρέλα σου;]
+
+          - id: whose-10
+            type: choose
+            from: fr
+            prompt: 'mes amis'
+            choices: [οι φίλοι μου, οι φίλοι σου, ο φίλος μου]
+            answer: οι φίλοι μου
+
+          - id: whose-11
+            type: listen
+            mode: type
+            text: Το όνομά σας;
+            translation: 'Votre nom ?'
+
+          - id: whose-12
+            type: translate
+            prompt: Ο σκύλος μας είναι πολύ καλός.
+            answers: ['Notre chien est très [gentil|bon|sage].']
+
+          - id: whose-13
+            type: speak
+            text: Αυτός είναι ο φίλος μου ο Νίκος.
+            translation: 'Voici mon ami Nikos.'
+
+# The unit's graded reading: only words the course has taught so far.
+reading:
+    title: Το σπίτι μου
+    text: |
+        Γεια σας! Με λένε Άννα και είμαι από τη Θεσσαλονίκη.
+        Αυτό είναι το σπίτι μου. Είναι παλιό και μικρό, αλλά πολύ ωραίο.
+        Η κουζίνα είναι μικρή. Το τραπέζι είναι μεγάλο, και εκεί είναι τα βιβλία μου.
+        Αυτός είναι ο άντρας μου, ο Νίκος. Είναι από την Κρήτη. Είναι πολύ καλός άντρας!
+        Αυτή είναι η γάτα μας, η Ζωή. Είναι μικρή αλλά πολύ ωραία.
+        Και ο σκύλος μας; Ο σκύλος μας είναι μεγάλος και πολύ καλός. Πού είναι τώρα; Δεν ξέρω!
+
+# The unit test: new sentences from the whole unit.
+test:
+    - id: people-and-things-test-01
+      type: choose
+      prompt: Η ομπρέλα σου
+      choices: ['Ton parapluie', 'Mon parapluie', 'Son parapluie (à elle)']
+      answer: 'Ton parapluie'
+
+    - id: people-and-things-test-02
+      type: choose
+      from: fr
+      prompt: 'une grande ville'
+      choices: [μια μεγάλη πόλη, μια μεγάλος πόλη, ένα μεγάλο πόλη]
+      answer: μια μεγάλη πόλη
+
+    - id: people-and-things-test-03
+      type: gap
+      text: Ο υπολογιστής μου είναι ___.
+      translation: 'Mon ordinateur est neuf.'
+      choices: [καινούργιος, καινούργιο]
+      answers: [καινούργιος]
+
+    - id: people-and-things-test-04
+      type: listen
+      mode: pick
+      text: Οι φίλοι της είναι εδώ.
+      translation: 'Ses amis à elle sont ici.'
+      choices: [Οι φίλοι της είναι εδώ., Οι φίλοι του είναι εδώ., Οι φίλοι μας είναι εδώ.]
+
+    - id: people-and-things-test-05
+      type: translate
+      prompt: Το κινητό του είναι παλιό.
+      answers: ['Son [portable|téléphone portable|téléphone|mobile|smartphone] est [vieux|ancien].']
+
+    - id: people-and-things-test-06
+      type: translate
+      from: fr
+      prompt: 'Le chat et le chien sont ici.'
+      answers: [Η γάτα και ο σκύλος είναι εδώ., Ο σκύλος και η γάτα είναι εδώ.]
+
+    - id: people-and-things-test-07
+      type: build
+      from: fr
+      prompt: 'Deux livres et un journal.'
+      answer: Δύο βιβλία και μια εφημερίδα.
+      distractors: [βιβλίο, ένα]
+
+    - id: people-and-things-test-08
+      type: listen
+      mode: type
+      text: Το σπίτι της είναι μεγάλο.
+      translation: 'Sa maison à elle est grande.'
+
+    - id: people-and-things-test-09
+      type: translate
+      from: fr
+      prompt: 'Nos enfants'
+      answers: [Τα παιδιά μας]
+
+    - id: people-and-things-test-10
+      type: gap
+      text: ___ καρέκλα είναι μικρή.
+      translation: 'La chaise est petite.'
+      choices: [Η, Το, Ο]
+      answers: [Η]
