@@ -1,0 +1,936 @@
+id: news
+title: In the news
+description: Read and tell the local news, talk about history and buildings, and say what is done, what was done and by whom, with the impersonal se and the passive.
+cefr: B1
+
+words:
+    # Lesson se-habla
+    - { text: se habla, gloss: is spoken; people speak }
+    - { text: se vende, gloss: for sale; is sold }
+    - { text: se venden, gloss: are sold; for sale (with plural things) }
+    - { text: se alquila, gloss: for rent; to let }
+    - { text: se necesita, gloss: is needed; wanted (in an advert) }
+    - { text: se puede, gloss: you can; one can; it is allowed }
+    - { text: se prohíbe, gloss: is forbidden; no (on a sign) }
+    - { text: prohibido, gloss: forbidden; not allowed }
+    - { text: aparcar, gloss: to park }
+    - { text: cerca de aquí, gloss: near here }
+    - { text: vende, gloss: he sells; it sells; is sold (se vende), lemma: vender }
+    - { text: vender, gloss: to sell }
+    - { text: venden, gloss: they sell; are sold (se venden), lemma: vender }
+    - { text: vendo, gloss: I sell, lemma: vender }
+
+    # Lesson local-news
+    - { text: noticia, gloss: piece of news; news item }
+    - { text: noticias, gloss: news, lemma: noticia }
+    - { text: periodista, gloss: journalist }
+    - { text: ayuntamiento, gloss: town hall; city council }
+    - { text: alcalde, gloss: mayor }
+    - { text: alcaldesa, gloss: mayor (a woman), lemma: alcalde }
+    - { text: accidente, gloss: accident }
+    - { text: incendio, gloss: fire (a blaze) }
+    - { text: herido, gloss: injured; hurt }
+    - { text: heridos, gloss: injured (people); the injured, lemma: herido }
+    - { text: policía, gloss: police; police officer }
+    - { text: según, gloss: according to }
+    - { text: ocurrir, gloss: to happen }
+    - { text: ocurrió, gloss: it happened, lemma: ocurrir }
+    - { text: hubo, gloss: there was; there were (it happened), lemma: haber }
+    - { text: leído, gloss: read (has leído is have you read), lemma: leer }
+    - { text: empezaba, gloss: it was starting; he was starting, lemma: empezar }
+    - { text: vacía, gloss: empty (with feminine words), lemma: vacío }
+    - { text: oscura, gloss: dark (with feminine words), lemma: oscuro }
+    - { text: heridas, gloss: injured (with feminine plural words), lemma: herido }
+    - { text: resultaron, gloss: turned out; ended up (resultaron heridos is were injured), lemma: resultar }
+    - { text: resultar, gloss: to turn out; to end up }
+
+    # Lesson was-built
+    - { text: fue construido, gloss: was built }
+    - { text: fue construida, gloss: was built (with feminine words) }
+    - { text: fueron construidos, gloss: were built }
+    - { text: construido, gloss: built, lemma: construir }
+    - { text: construida, gloss: built (with feminine words), lemma: construir }
+    - { text: pintado, gloss: painted, lemma: pintar }
+    - { text: pintar, gloss: to paint }
+    - { text: escrita, gloss: written (with feminine words), lemma: escribir }
+    - { text: descubierto, gloss: discovered, lemma: descubrir }
+    - { text: descubrir, gloss: to discover }
+    - { text: inaugurado, gloss: opened (officially), lemma: inaugurar }
+    - { text: inaugurada, gloss: opened (officially; with feminine words), lemma: inaugurar }
+    - { text: inaugurar, gloss: to open officially }
+    - { text: puente, gloss: bridge }
+    - { text: iglesia, gloss: church }
+    - { text: castillo, gloss: castle }
+    - { text: siglo, gloss: century }
+    - { text: arquitecto, gloss: architect }
+    - { text: pintor, gloss: painter }
+    - { text: reina, gloss: queen }
+    - { text: inauguraron, gloss: they opened (officially), lemma: inaugurar }
+    - { text: inauguró, gloss: opened (officially; se inauguró is was opened), lemma: inaugurar }
+    - { text: primeros, gloss: first (with masculine plural words), lemma: primero }
+    - { text: construidas, gloss: built (with feminine plural words), lemma: construir }
+    - { text: cuadro, gloss: painting; picture }
+    - { text: casas, gloss: houses; homes, lemma: casa }
+
+    # Lesson history
+    - { text: antiguo, gloss: old; ancient; former }
+    - { text: antigua, gloss: old; ancient; former (with feminine words), lemma: antiguo }
+    - { text: medieval, gloss: medieval }
+    - { text: romano, gloss: Roman }
+    - { text: romanos, gloss: Romans; Roman (with plural words), lemma: romano }
+    - { text: guerra, gloss: war }
+    - { text: rey, gloss: king }
+    - { text: destruido, gloss: destroyed, lemma: destruir }
+    - { text: destruir, gloss: to destroy }
+    - { text: fundado, gloss: founded, lemma: fundar }
+    - { text: fundada, gloss: founded (with feminine words), lemma: fundar }
+    - { text: fundar, gloss: to found }
+    - { text: hace siglos, gloss: centuries ago }
+    - { text: destruida, gloss: destroyed (with feminine words), lemma: destruir }
+    - { text: reconstruida, gloss: rebuilt (with feminine words), lemma: reconstruir }
+    - { text: reconstruir, gloss: to rebuild }
+    - { text: construyeron, gloss: they built, lemma: construir }
+    - { text: existe, gloss: it exists; there is, lemma: existir }
+    - { text: existir, gloss: to exist }
+    - { text: parte, gloss: part }
+    - { text: cuatrocientos, gloss: four hundred }
+    - { text: antiguos, gloss: old; ancient (with masculine plural words), lemma: antiguo }
+    - { text: durante, gloss: during; for (a time) }
+
+    # Lesson is-closed
+    - { text: rota, gloss: broken (with feminine words), lemma: romper }
+    - { text: terminada, gloss: finished (with feminine words), lemma: terminar }
+    - { text: hecha, gloss: done; made (with feminine words), lemma: hacer }
+    - { text: en obras, gloss: under construction; being repaired }
+    - { text: obras, gloss: building work; roadworks; works, lemma: obra }
+    - { text: obra, gloss: work (of art); play; building site }
+    - { text: reabrir, gloss: to reopen }
+    - { text: reabrirá, gloss: it will reopen, lemma: reabrir }
+    - { text: arreglado, gloss: fixed; repaired, lemma: arreglar }
+    - { text: arreglada, gloss: fixed; repaired (with feminine words), lemma: arreglar }
+    - { text: sentado, gloss: sitting; seated, lemma: sentar }
+    - { text: sentada, gloss: sitting; seated (of a woman), lemma: sentar }
+    - { text: dormida, gloss: asleep (of a woman), lemma: dormir }
+    - { text: cerradas, gloss: closed (with feminine plural words), lemma: cerrar }
+    - { text: cerrados, gloss: closed (with masculine plural words), lemma: cerrar }
+    - { text: ascensor, gloss: lift; elevator }
+    - { text: terminadas, gloss: finished (with feminine plural words), lemma: terminar }
+    - { text: dormidos, gloss: asleep (with plural words), lemma: dormir }
+    - { text: sentar, gloss: to sit (someone); to suit }
+    - { text: anunció, gloss: announced; he announced, lemma: anunciar }
+    - { text: anunciar, gloss: to announce }
+    - { text: cerró, gloss: closed; he closed, lemma: cerrar }
+    - { text: contentos, gloss: happy; pleased (with plural words), lemma: contento }
+    - { text: cruzaba, gloss: he used to cross; he was crossing, lemma: cruzar }
+    - { text: cruzarlo, gloss: to cross it, lemma: cruzar }
+    - { text: descubrieron, gloss: they discovered; they found out, lemma: descubrir }
+    - { text: explicó, gloss: explained; he explained, lemma: explicar }
+    - { text: fuertes, gloss: strong; heavy (with plural words), lemma: fuerte }
+    - { text: lluvias, gloss: rains; rainfall, lemma: lluvia }
+    - { text: lluvia, gloss: rain }
+    - { text: nietos, gloss: grandchildren; grandsons, lemma: nieto }
+    - { text: nieto, gloss: grandson; grandchild }
+    - { text: organizará, gloss: will organise; will be organised (se organizará), lemma: organizar }
+    - { text: a partir de, gloss: from (a time) on; starting }
+    - { text: peligro, gloss: danger }
+    - { text: podrá, gloss: will be able to; can (se podrá is it will be possible), lemma: poder }
+    - { text: reapertura, gloss: reopening }
+    - { text: región, gloss: region }
+    - { text: técnicos, gloss: technicians; engineers; experts, lemma: técnico }
+    - { text: técnico, gloss: technician; technical }
+    - { text: tendrán, gloss: they will have (tendrán que is they will have to), lemma: tener }
+    - { text: usado, gloss: used, lemma: usar }
+    - { text: contento, gloss: happy; pleased }
+    - { text: partir, gloss: to leave; to cut (a partir de is from… on) }
+
+lessons:
+    - id: se-habla
+      title: Spanish is spoken here
+      tip: >-
+          Se with a verb in the third person says what is done, without saying who does it: aquí se habla
+          inglés, "English is spoken here". The verb agrees with the thing: se vende piso, se venden pisos. On
+          signs and in adverts you'll see se alquila, se necesita and se prohíbe.
+      words:
+          [
+              se habla,
+              se vende,
+              se venden,
+              se alquila,
+              se necesita,
+              se puede,
+              se prohíbe,
+              prohibido,
+              aparcar,
+              cerca de aquí,
+              vende,
+              vender,
+              venden,
+              vendo,
+          ]
+      exercises:
+          - id: se-habla-01
+            type: choose
+            prompt: En esta tienda se habla inglés.
+            choices:
+                [English is spoken in this shop., They spoke English in this shop., This shop speaks to the English.]
+            answer: English is spoken in this shop.
+
+          - id: se-habla-02
+            type: match
+            pairs:
+                - [se vende, for sale]
+                - [se alquila, for rent]
+                - [prohibido, forbidden]
+                - [fumar, to smoke]
+                - [aparcar, to park]
+
+          - id: se-habla-03
+            type: gap
+            text: Se ___ pisos en el centro.
+            translation: Flats for sale in the centre.
+            choices: [venden, vende, vendo]
+            answers: [venden]
+
+          - id: se-habla-04
+            type: translate
+            from: es
+            prompt: ¿Se puede aparcar aquí?
+            answers:
+                ['Can [I|we|you|one] park here?', 'Is it [OK|okay|allowed] to park here?', 'Is parking allowed here?']
+
+          - id: se-habla-05
+            type: build
+            from: en
+            prompt: Waiter wanted.
+            answer: Se necesita camarero.
+            distractors: [necesitan, camareros]
+
+          - id: se-habla-06
+            type: listen
+            mode: type
+            text: Se prohíbe fumar en el restaurante.
+            translation: Smoking is not allowed in the restaurant.
+
+          - id: se-habla-07
+            type: translate
+            from: en
+            prompt: Spanish and Catalan are spoken in Barcelona.
+            answers:
+                [
+                    'En Barcelona se hablan español y catalán.',
+                    'En Barcelona se habla español y catalán.',
+                    'Se hablan español y catalán en Barcelona.',
+                    'Se habla español y catalán en Barcelona.',
+                ]
+
+          - id: se-habla-08
+            type: choose
+            from: en
+            prompt: The museum is closed on Mondays.
+            choices:
+                [El museo está cerrado los lunes., El museo es cerrado los lunes., El museo está cerrada los lunes.]
+            answer: El museo está cerrado los lunes.
+
+          - id: se-habla-09
+            type: translate
+            from: es
+            prompt: ¿Dónde se puede comer bien cerca de aquí?
+            answers:
+                [
+                    'Where can [you|one|we|I] eat well near here?',
+                    'Where can [you|one|we|I] get a good meal near here?',
+                    'Where can [you|one|we|I] eat well around here?',
+                ]
+
+          - id: se-habla-10
+            type: gap
+            text: Prohibido ___ sin billete.
+            translation: No entry without a ticket.
+            answers: [entrar]
+
+          - id: se-habla-11
+            type: translate
+            from: en
+            prompt: Room to let.
+            answers: ['Se alquila habitación.', 'Se alquila una habitación.']
+
+          - id: se-habla-12
+            type: translate
+            from: es
+            prompt: En España se cena muy tarde.
+            answers:
+                [
+                    'In Spain people have dinner very late.',
+                    'In Spain [people|they|you] eat dinner very late.',
+                    'In Spain dinner is very late.',
+                    'People have dinner very late in Spain.',
+                ]
+
+          - id: se-habla-13
+            type: speak
+            text: Perdone, ¿se puede entrar con el perro?
+            translation: Excuse me, can I come in with the dog?
+
+    - id: local-news
+      title: The local news
+      tip: >-
+          News stories tell what happened in the preterite and set the scene in the imperfect: anoche hubo un
+          incendio en una casa que estaba vacía. Según, "according to", gives the source: según la policía,
+          según los vecinos.
+      words:
+          [
+              noticia,
+              noticias,
+              periodista,
+              ayuntamiento,
+              alcalde,
+              alcaldesa,
+              accidente,
+              incendio,
+              herido,
+              heridos,
+              policía,
+              según,
+              ocurrir,
+              ocurrió,
+              hubo,
+              leído,
+              empezaba,
+              vacía,
+              oscura,
+              heridas,
+              resultaron,
+              resultar,
+          ]
+      exercises:
+          - id: local-news-01
+            type: choose
+            prompt: Anoche hubo un incendio en el centro.
+            choices:
+                [
+                    There was a fire in the centre last night.,
+                    There will be a fire in the centre tonight.,
+                    The fire in the centre was put out last night.,
+                ]
+            answer: There was a fire in the centre last night.
+
+          - id: local-news-02
+            type: match
+            pairs:
+                - [noticia, piece of news]
+                - [periódico, newspaper]
+                - [ayuntamiento, town hall]
+                - [alcalde, mayor]
+                - [incendio, fire]
+
+          - id: local-news-03
+            type: gap
+            text: ___ la policía, el accidente ocurrió a las ocho.
+            translation: According to the police, the accident happened at eight.
+            choices: [Según, Por, Para]
+            answers: [Según]
+
+          - id: local-news-04
+            type: translate
+            from: es
+            prompt: No hubo heridos en el accidente.
+            answers:
+                [
+                    'There were no injuries in the accident.',
+                    'Nobody was hurt in the accident.',
+                    'Nobody was injured in the accident.',
+                    'No one was [hurt|injured] in the accident.',
+                    "There weren't any injuries in the accident.",
+                ]
+
+          - id: local-news-05
+            type: build
+            from: en
+            prompt: The mayor spoke with the neighbours.
+            answer: El alcalde habló con los vecinos.
+            distractors: [hablaba, alcaldesa]
+
+          - id: local-news-06
+            type: listen
+            mode: pick
+            text: ¿Has leído la noticia en el periódico?
+            translation: Have you read the news in the newspaper?
+            choices:
+                [
+                    '¿Has leído la noticia en el periódico?',
+                    '¿Has visto la noticia en la tele?',
+                    '¿Has leído las noticias en el periódico?',
+                ]
+
+          - id: local-news-07
+            type: translate
+            from: en
+            prompt: What happened last night?
+            answers: ['¿Qué pasó anoche?', '¿Qué ocurrió anoche?']
+
+          - id: local-news-08
+            type: choose
+            from: en
+            prompt: The house was empty when the fire started.
+            choices:
+                [
+                    La casa estaba vacía cuando empezó el incendio.,
+                    La casa estuvo vacía cuando empezaba el incendio.,
+                    La casa era vacía cuando empezó el incendio.,
+                ]
+            answer: La casa estaba vacía cuando empezó el incendio.
+
+          - id: local-news-09
+            type: translate
+            from: es
+            prompt: Según los vecinos, la calle estaba muy oscura.
+            answers: ['According to the [neighbours|neighbors|residents], the street was very dark.']
+
+          - id: local-news-10
+            type: gap
+            text: Dos personas resultaron ___ en el accidente.
+            translation: Two people were injured in the accident.
+            answers: [heridas]
+
+          - id: local-news-11
+            type: translate
+            from: en
+            prompt: My sister is a journalist and works for a newspaper.
+            answers:
+                [
+                    'Mi hermana es periodista y trabaja para un periódico.',
+                    'Mi hermana es periodista y trabaja en un periódico.',
+                ]
+
+          - id: local-news-12
+            type: translate
+            from: es
+            prompt: La policía llegó diez minutos después.
+            answers: ['The police arrived ten minutes [later|after].', 'The police came ten minutes [later|after].']
+
+          - id: local-news-13
+            type: speak
+            text: Según el periódico, no hubo heridos en el incendio.
+            translation: According to the newspaper, nobody was hurt in the fire.
+
+    - id: was-built
+      title: It was built in 1920
+      tip: >-
+          The passive is ser with a past participle, which agrees like an adjective: el puente fue construido,
+          la iglesia fue construida. Por says who did it: fue pintado por Goya. It belongs to written Spanish;
+          in speech, the se form or an active sentence is more usual.
+      words:
+          [
+              fue construido,
+              fue construida,
+              fueron construidos,
+              construido,
+              construida,
+              pintado,
+              pintar,
+              escrita,
+              descubierto,
+              descubrir,
+              inaugurado,
+              inaugurada,
+              inaugurar,
+              puente,
+              iglesia,
+              castillo,
+              siglo,
+              arquitecto,
+              pintor,
+              reina,
+              inauguraron,
+              inauguró,
+              primeros,
+              construidas,
+              cuadro,
+              casas,
+          ]
+      exercises:
+          - id: was-built-01
+            type: choose
+            prompt: El puente fue construido en 1920.
+            choices:
+                [The bridge was built in 1920., The bridge is being built in 1920., They will build the bridge in 1920.]
+            answer: The bridge was built in 1920.
+
+          - id: was-built-02
+            type: match
+            pairs:
+                - [puente, bridge]
+                - [iglesia, church]
+                - [castillo, castle]
+                - [siglo, century]
+                - [pintor, painter]
+
+          - id: was-built-03
+            type: gap
+            text: La iglesia fue ___ en el siglo doce.
+            translation: The church was built in the twelfth century.
+            choices: [construida, construido, construidas]
+            answers: [construida]
+
+          - id: was-built-04
+            type: translate
+            from: es
+            prompt: Este cuadro fue pintado por un pintor de Sevilla.
+            answers:
+                [
+                    'This painting was painted by a painter from Seville.',
+                    'This picture was painted by a painter from Seville.',
+                    'This painting was painted by a painter from Sevilla.',
+                    'This picture was painted by a painter from Sevilla.',
+                ]
+
+          - id: was-built-05
+            type: build
+            from: en
+            prompt: The museum was opened by the queen.
+            answer: El museo fue inaugurado por la reina.
+            distractors: [inaugurada, para]
+
+          - id: was-built-06
+            type: listen
+            mode: type
+            text: El libro fue escrito por una mujer.
+            translation: The book was written by a woman.
+
+          - id: was-built-07
+            type: translate
+            from: en
+            prompt: The castle was built in the fourteenth century.
+            answers: ['El castillo fue construido en el siglo catorce.']
+
+          - id: was-built-08
+            type: choose
+            from: en
+            prompt: The houses were built by an architect from Madrid.
+            choices:
+                [
+                    Las casas fueron construidas por un arquitecto de Madrid.,
+                    Las casas fueron construidos por un arquitecto de Madrid.,
+                    Las casas fue construida por un arquitecto de Madrid.,
+                ]
+            answer: Las casas fueron construidas por un arquitecto de Madrid.
+
+          - id: was-built-09
+            type: translate
+            from: es
+            prompt: La carta fue escrita en 1950.
+            answers: ['The letter was written in 1950.']
+
+          - id: was-built-10
+            type: gap
+            text: El cuadro fue ___ por unos niños en 1990.
+            translation: The painting was discovered by some children in 1990.
+            answers: [descubierto]
+
+          - id: was-built-11
+            type: translate
+            from: en
+            prompt: The new bridge was opened last year.
+            answers:
+                [
+                    'El puente nuevo fue inaugurado el año pasado.',
+                    'El nuevo puente fue inaugurado el año pasado.',
+                    'Inauguraron el puente nuevo el año pasado.',
+                    'Inauguraron el nuevo puente el año pasado.',
+                    'Se inauguró el puente nuevo el año pasado.',
+                    'Se inauguró el nuevo puente el año pasado.',
+                ]
+
+          - id: was-built-12
+            type: translate
+            from: es
+            prompt: Los primeros cines fueron construidos hace más de cien años.
+            answers:
+                [
+                    'The first cinemas were built more than [a|one] hundred years ago.',
+                    'The first cinemas were built over [a|one] hundred years ago.',
+                ]
+
+          - id: was-built-13
+            type: speak
+            text: Esta iglesia fue construida en el siglo quince.
+            translation: This church was built in the fifteenth century.
+
+    - id: history
+      title: A town with a history
+      tip: >-
+          Spanish reads centuries as cardinal numbers after siglo: el siglo quince, el siglo veinte (written
+          siglo XV, siglo XX). Years are read as whole numbers: 1492 is mil cuatrocientos noventa y dos, 2010 is
+          dos mil diez. Hace with a time is "ago": hace siglos, hace mil años.
+      words:
+          [
+              antiguo,
+              antigua,
+              medieval,
+              romano,
+              romanos,
+              guerra,
+              rey,
+              destruido,
+              destruir,
+              fundado,
+              fundada,
+              fundar,
+              hace siglos,
+              destruida,
+              reconstruida,
+              reconstruir,
+              construyeron,
+              existe,
+              existir,
+              parte,
+              cuatrocientos,
+              antiguos,
+              durante,
+          ]
+      exercises:
+          - id: history-01
+            type: choose
+            prompt: La ciudad fue fundada por los romanos.
+            choices:
+                [The city was founded by the Romans., The Romans found the city., The city was destroyed by the Romans.]
+            answer: The city was founded by the Romans.
+
+          - id: history-02
+            type: match
+            pairs:
+                - [historia, history]
+                - [guerra, war]
+                - [rey, king]
+                - [reina, queen]
+                - [antiguo, old]
+
+          - id: history-03
+            type: gap
+            text: El puente antiguo fue ___ en la guerra.
+            translation: The old bridge was destroyed in the war.
+            choices: [destruido, destruida, destruir]
+            answers: [destruido]
+
+          - id: history-04
+            type: translate
+            from: es
+            prompt: Mi pueblo tiene una historia muy interesante.
+            answers: ['My [village|town] has a very interesting history.']
+
+          - id: history-05
+            type: build
+            from: en
+            prompt: The castle was built centuries ago.
+            answer: El castillo fue construido hace siglos.
+            distractors: [construida, desde]
+
+          - id: history-06
+            type: listen
+            mode: type
+            text: En el centro hay una iglesia medieval.
+            translation: In the centre there's a medieval church.
+
+          - id: history-07
+            type: translate
+            from: en
+            prompt: The old town hall was a king's house.
+            answers:
+                [
+                    'El antiguo ayuntamiento era la casa de un rey.',
+                    'El ayuntamiento antiguo era la casa de un rey.',
+                    'El antiguo ayuntamiento fue la casa de un rey.',
+                    'El ayuntamiento antiguo fue la casa de un rey.',
+                ]
+
+          - id: history-08
+            type: choose
+            from: en
+            prompt: the old part of the city
+            choices: [la parte antigua de la ciudad, la parte antiguo de la ciudad, la antigua parte del ciudad]
+            answer: la parte antigua de la ciudad
+
+          - id: history-09
+            type: translate
+            from: es
+            prompt: La ciudad fue fundada hace más de dos mil años.
+            answers:
+                [
+                    'The city was founded more than two thousand years ago.',
+                    'The city was founded over two thousand years ago.',
+                ]
+
+          - id: history-10
+            type: gap
+            text: Colón llegó a América en ___ cuatrocientos noventa y dos.
+            translation: Columbus reached America in 1492.
+            answers: [mil]
+
+          - id: history-11
+            type: translate
+            from: en
+            prompt: The church was destroyed and built again.
+            answers:
+                [
+                    'La iglesia fue destruida y construida otra vez.',
+                    'La iglesia fue destruida y construida de nuevo.',
+                    'La iglesia fue destruida y reconstruida.',
+                ]
+
+          - id: history-12
+            type: translate
+            from: es
+            prompt: Los romanos construyeron un puente que todavía existe.
+            answers:
+                [
+                    'The Romans built a bridge that still exists.',
+                    'The Romans built a bridge [that|which] is still there.',
+                    'The Romans built a bridge [that|which] still stands.',
+                ]
+
+          - id: history-13
+            type: speak
+            text: Este castillo medieval fue la casa de un rey.
+            translation: This medieval castle was a king's house.
+
+    - id: is-closed
+      title: The bridge is closed
+      tip: >-
+          Ser with a participle tells an action (fue cerrado, "it was closed by someone"); estar with a
+          participle tells the state that follows (está cerrado, "it is closed"). The participle agrees in both:
+          la puerta está abierta, las tiendas están cerradas.
+      words:
+          [
+              rota,
+              terminada,
+              hecha,
+              en obras,
+              obras,
+              obra,
+              reabrir,
+              reabrirá,
+              arreglado,
+              arreglada,
+              sentado,
+              sentada,
+              dormida,
+              cerradas,
+              cerrados,
+              ascensor,
+              terminadas,
+              dormidos,
+              sentar,
+              anunció,
+              anunciar,
+              cerró,
+              contentos,
+              cruzaba,
+              cruzarlo,
+              descubrieron,
+              explicó,
+              fuertes,
+              lluvias,
+              lluvia,
+              nietos,
+              nieto,
+              organizará,
+              a partir de,
+              peligro,
+              podrá,
+              reapertura,
+              región,
+              técnicos,
+              técnico,
+              tendrán,
+              usado,
+              contento,
+              partir,
+          ]
+      exercises:
+          - id: is-closed-01
+            type: choose
+            prompt: La farmacia está abierta hasta las diez.
+            choices: [The chemist's is open until ten., The chemist's opens at ten., The chemist's was opened at ten.]
+            answer: The chemist's is open until ten.
+
+          - id: is-closed-02
+            type: match
+            pairs:
+                - [abierto, open]
+                - [roto, broken]
+                - [terminado, finished]
+                - [en obras, under construction]
+                - [dormido, asleep]
+
+          - id: is-closed-03
+            type: gap
+            text: La ventana está ___. Hace frío.
+            translation: The window is open. It's cold.
+            choices: [abierta, abierto, abrir]
+            answers: [abierta]
+
+          - id: is-closed-04
+            type: translate
+            from: es
+            prompt: El puente está en obras y reabrirá en mayo.
+            answers:
+                [
+                    'The bridge is [under construction|being repaired|closed for works|closed for repairs] and will reopen in May.',
+                ]
+
+          - id: is-closed-05
+            type: build
+            from: en
+            prompt: The shops are closed on Sundays.
+            answer: Las tiendas están cerradas los domingos.
+            distractors: [son, cerrados]
+
+          - id: is-closed-06
+            type: listen
+            mode: pick
+            text: El ascensor está roto otra vez.
+            translation: The lift is broken again.
+            choices:
+                [
+                    'El ascensor está roto otra vez.',
+                    'El ascensor está abierto otra vez.',
+                    'La puerta está rota otra vez.',
+                ]
+
+          - id: is-closed-07
+            type: translate
+            from: en
+            prompt: The work is finished.
+            answers: ['El trabajo está terminado.', 'La obra está terminada.', 'Las obras están terminadas.']
+
+          - id: is-closed-08
+            type: choose
+            from: en
+            prompt: My grandmother is sitting in the garden.
+            choices:
+                [
+                    Mi abuela está sentada en el jardín.,
+                    Mi abuela es sentada en el jardín.,
+                    Mi abuela está sentado en el jardín.,
+                ]
+            answer: Mi abuela está sentada en el jardín.
+
+          - id: is-closed-09
+            type: translate
+            from: es
+            prompt: Los niños ya están dormidos.
+            answers: ['The children are already asleep.', 'The [kids|children] are asleep [now|already].']
+
+          - id: is-closed-10
+            type: gap
+            text: La cena ya está ___. ¡A la mesa!
+            translation: Dinner's ready. Come and sit down!
+            answers: [hecha]
+
+          - id: is-closed-11
+            type: translate
+            from: en
+            prompt: The car is fixed.
+            answers: ['El coche está arreglado.', 'El coche ya está arreglado.']
+
+          - id: is-closed-12
+            type: translate
+            from: es
+            prompt: ¿Está abierto el museo hoy?
+            answers: ['Is the museum open today?']
+
+          - id: is-closed-13
+            type: speak
+            text: Lo siento, la tienda ya está cerrada.
+            translation: I'm sorry, the shop is already closed.
+
+reading:
+    title: El puente viejo vuelve a abrir
+    text: |
+        Después de dos años en obras, el puente viejo de Valdelobos reabrirá el próximo lunes. Así lo anunció ayer la alcaldesa en el ayuntamiento.
+        El puente fue construido por los romanos hace casi dos mil años y es uno de los más antiguos de la región. En el siglo dieciséis, una parte fue destruida durante una guerra y fue construida otra vez. Desde entonces, se ha usado todos los días: por él pasaban los vecinos, los animales y, más tarde, los coches.
+        Hace dos años, después de unas lluvias muy fuertes, los técnicos descubrieron que el puente estaba en peligro. El ayuntamiento lo cerró y empezaron las obras. «Ha sido un trabajo largo y difícil», explicó la alcaldesa, «pero ahora el puente está arreglado y es más seguro que nunca».
+        A partir del lunes, solo se podrá cruzar a pie o en bicicleta. Los coches tendrán que usar el puente nuevo, que fue inaugurado en 2015.
+        Los vecinos están contentos. «Para nosotros, este puente es parte de nuestra historia», dice Antonio, de 82 años, que cruzaba el puente para ir a la escuela. «Me alegro mucho de que mis nietos también puedan cruzarlo».
+        Para celebrar la reapertura, el lunes se organizará una fiesta con música en la plaza.
+
+test:
+    - id: news-test-01
+      type: choose
+      prompt: Se alquila piso con terraza.
+      choices: [Flat with terrace for rent., Flat with terrace for sale., We are looking for a flat with a terrace.]
+      answer: Flat with terrace for rent.
+
+    - id: news-test-02
+      type: gap
+      text: El museo fue ___ por el rey en 1920.
+      translation: The museum was opened by the king in 1920.
+      choices: [inaugurado, inaugurada, inaugurar]
+      answers: [inaugurado]
+
+    - id: news-test-03
+      type: translate
+      from: en
+      prompt: The door is open.
+      answers: ['La puerta está abierta.']
+
+    - id: news-test-04
+      type: translate
+      from: es
+      prompt: Según el periódico, el incendio ocurrió anoche.
+      answers:
+          [
+              'According to the [newspaper|paper], the fire happened last night.',
+              'According to the [newspaper|paper], the fire [started|broke out|was] last night.',
+          ]
+
+    - id: news-test-05
+      type: build
+      from: en
+      prompt: The church was built in the twelfth century.
+      answer: La iglesia fue construida en el siglo doce.
+      distractors: [construido, está]
+
+    - id: news-test-06
+      type: listen
+      mode: type
+      text: Aquí se habla español e inglés.
+      translation: Spanish and English are spoken here.
+
+    - id: news-test-07
+      type: choose
+      from: en
+      prompt: The shops are closed.
+      choices: [Las tiendas están cerradas., Las tiendas son cerradas., Las tiendas están cerrados.]
+      answer: Las tiendas están cerradas.
+
+    - id: news-test-08
+      type: gap
+      text: Prohibido ___ en el hospital.
+      translation: No smoking in the hospital.
+      answers: [fumar]
+
+    - id: news-test-09
+      type: translate
+      from: en
+      prompt: The bridge was destroyed in the war.
+      answers: ['El puente fue destruido en la guerra.', 'El puente fue destruido durante la guerra.']
+
+    - id: news-test-10
+      type: translate
+      from: es
+      prompt: La ciudad fue fundada por los romanos.
+      answers: ['The city was founded by the Romans.', 'The town was founded by the Romans.']
+
+    - id: news-test-11
+      type: match
+      pairs:
+          - [noticia, piece of news]
+          - [puente, bridge]
+          - [roto, broken]
+          - [siglo, century]
+
+    - id: news-test-12
+      type: speak
+      text: El castillo está cerrado porque está en obras.
+      translation: The castle is closed because it's under construction.
