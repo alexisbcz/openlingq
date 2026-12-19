@@ -1,0 +1,1378 @@
+id: medicine
+title: 'La médecine et la santé'
+description: 'Décrire des symptômes avec précision, former les noms des maladies et des spécialistes à partir des racines grecques, s’orienter dans le système de santé, lire une notice de médicament et suivre l’article d’une médecin sur les antibiotiques.'
+cefr: C1
+
+words:
+    # Lesson symptoms
+    - { text: συμπτώματα, gloss: 'symptômes', lemma: σύμπτωμα }
+    - { text: σύμπτωμα, gloss: 'symptôme' }
+    - { text: βήχας, gloss: 'toux' }
+    - { text: βήχα, gloss: 'toux (après un verbe ou une préposition)', lemma: βήχας }
+    - { text: ζάλη, gloss: 'vertige ; étourdissement' }
+    - { text: ναυτία, gloss: 'nausée' }
+    - { text: δύσπνοια, gloss: 'essoufflement ; difficulté à respirer' }
+    - { text: οξύς, gloss: 'aigu' }
+    - { text: αμβλύς, gloss: 'sourd (d’une douleur)' }
+    - { text: εξετάσεις αίματος, gloss: 'prise de sang ; analyses de sang' }
+    - { text: αίματος, gloss: 'du sang', lemma: αίμα }
+    - { text: αίμα, gloss: 'sang' }
+    - { text: ακτινογραφία, gloss: 'radio ; radiographie' }
+    - { text: πίεση, gloss: 'tension (artérielle) ; pression' }
+    - { text: διάγνωση, gloss: 'diagnostic' }
+    - { text: πόνο, gloss: 'douleur (après un verbe ou une préposition)', lemma: πόνος }
+    - { text: οξύ, gloss: 'aigu (après un verbe ou une préposition, ou avec les mots neutres)', lemma: οξύς }
+    - { text: μέτρησε, gloss: 'il a mesuré ; elle a mesuré', lemma: μετράω }
+    - { text: πίεσή, gloss: 'tension (devant μου, σας)', lemma: πίεση }
+    - { text: έδειχνε, gloss: 'il indiquait ; il montrait', lemma: δείχνω }
+    - { text: ακτινογραφίες, gloss: 'radios', lemma: ακτινογραφία }
+    - { text: αντιβιοτικό, gloss: 'antibiotique' }
+    - { text: γύρω, gloss: 'autour ; environ' }
+    - { text: πόνος, gloss: 'douleur' }
+    - { text: υψηλή, gloss: 'élevée (avec les mots féminins)', lemma: υψηλός }
+
+    # Lesson roots
+    - { text: ωτίτιδα, gloss: 'otite' }
+    - { text: γαστρίτιδα, gloss: 'gastrite' }
+    - { text: αμυγδαλίτιδα, gloss: 'angine (des amygdales)' }
+    - { text: αρθρίτιδα, gloss: 'arthrite' }
+    - { text: καρδιολόγος, gloss: 'cardiologue' }
+    - { text: καρδιολόγο, gloss: 'cardiologue (après un verbe ou une préposition)', lemma: καρδιολόγος }
+    - { text: δερματολόγος, gloss: 'dermatologue' }
+    - { text: δερματολόγο, gloss: 'dermatologue (après un verbe ou une préposition)', lemma: δερματολόγος }
+    - { text: οφθαλμίατρος, gloss: 'ophtalmologue' }
+    - { text: οφθαλμίατρο, gloss: 'ophtalmologue (après un verbe ou une préposition)', lemma: οφθαλμίατρος }
+    - { text: ορθοπεδικός, gloss: 'chirurgien orthopédiste' }
+    - { text: ορθοπεδικό, gloss: 'orthopédiste (après un verbe ou une préposition)', lemma: ορθοπεδικός }
+    - { text: παθολόγος, gloss: 'médecin généraliste ; interniste' }
+    - { text: παθολόγο, gloss: 'généraliste ; interniste (après un verbe ou une préposition)', lemma: παθολόγος }
+    - { text: καρδιοπάθεια, gloss: 'maladie cardiaque ; cardiopathie' }
+    - { text: συμπάθεια, gloss: 'sympathie ; affection' }
+    - { text: δέρμα, gloss: 'peau ; cuir' }
+    - { text: γόνατα, gloss: 'genoux', lemma: γόνατο }
+    - { text: γόνατο, gloss: 'genou' }
+    - { text: γόνατό, gloss: 'genou (devant μου, του)', lemma: γόνατο }
+    - { text: συχνή, gloss: 'fréquente ; courante', lemma: συχνός }
+    - { text: συχνός, gloss: 'fréquent ; courant' }
+    - { text: διατροφή, gloss: 'alimentation ; régime' }
+    - { text: ξηρό, gloss: 'sec (avec les mots neutres)', lemma: ξηρός }
+    - { text: ξηρός, gloss: 'sec' }
+    - { text: στεγνό, gloss: 'sec (avec les mots neutres)', lemma: στεγνός }
+    - { text: στεγνός, gloss: 'sec' }
+    - { text: πηγαίνεις, gloss: 'tu vas ; on va', lemma: πηγαίνω }
+
+    # Lesson health-system
+    - { text: Εθνικό Σύστημα Υγείας, gloss: 'le Système national de santé (de la Grèce)' }
+    - { text: κέντρο υγείας, gloss: 'centre de santé' }
+    - { text: κέντρα υγείας, gloss: 'centres de santé', lemma: κέντρο υγείας }
+    - { text: προσωπικός γιατρός, gloss: 'médecin traitant' }
+    - {
+          text: προσωπικό γιατρό,
+          gloss: 'médecin traitant (après un verbe ou une préposition)',
+          lemma: προσωπικός γιατρός,
+      }
+    - { text: επείγοντα, gloss: 'les urgences ; urgents (avec les mots neutres au pluriel)' }
+    - { text: ασθενοφόρο, gloss: 'ambulance' }
+    - { text: λίστες αναμονής, gloss: 'listes d’attente' }
+    - { text: λίστα αναμονής, gloss: 'liste d’attente' }
+    - { text: αναμονή, gloss: 'attente' }
+    - { text: αναμονής, gloss: 'd’attente', lemma: αναμονή }
+    - { text: ιδιωτικά, gloss: 'dans le privé ; privés (avec les mots neutres au pluriel)', lemma: ιδιωτικός }
+    - { text: φακελάκι, gloss: 'petite enveloppe (un dessous-de-table donné au médecin)' }
+    - { text: δημόσια, gloss: 'publics (avec les mots neutres au pluriel) ; publiquement', lemma: δημόσιος }
+    - { text: δημόσιος, gloss: 'public' }
+    - { text: δημόσιο νοσοκομείο, gloss: 'hôpital public' }
+    - { text: ασφάλιση, gloss: 'assurance ; couverture sociale' }
+    - { text: ασφαλισμένος, gloss: 'assuré' }
+    - { text: χειρουργείο, gloss: 'opération ; bloc opératoire' }
+    - { text: καλέσαμε, gloss: 'nous avons appelé', lemma: καλώ }
+    - { text: επείγον, gloss: 'urgent (avec les mots neutres)' }
+    - { text: διάλεξα, gloss: 'j’ai choisi', lemma: διαλέγω }
+    - { text: επέλεξα, gloss: 'j’ai choisi ; j’ai sélectionné', lemma: επιλέγω }
+    - { text: ασφαλισμένη, gloss: 'assurée', lemma: ασφαλισμένος }
+    - { text: εξαφανιστεί, gloss: 'disparu (avec έχει ; une fois, après να ou θα)', lemma: εξαφανίζομαι }
+    - { text: εντελώς, gloss: 'complètement ; tout à fait' }
+    - { text: καλέστε, gloss: 'appelez (à plusieurs, ou en vouvoyant)', lemma: καλώ }
+    - { text: φώναξε, gloss: 'appelle ; crie (à un ami) ; il a crié', lemma: φωνάζω }
+    - { text: κάλεσε, gloss: 'appelle (à un ami) ; il a appelé', lemma: καλώ }
+    - { text: φωνάξτε, gloss: 'appelez ; criez (à plusieurs, ou en vouvoyant)', lemma: φωνάζω }
+    - { text: ασθενοφόρα, gloss: 'ambulances', lemma: ασθενοφόρο }
+    - { text: νοσοκομείου, gloss: 'de l’hôpital', lemma: νοσοκομείο }
+    - { text: λίστα, gloss: 'liste' }
+    - { text: γιατρούς, gloss: 'médecins (après un verbe ou une préposition)', lemma: γιατρός }
+    - { text: φωνάζω, gloss: 'je crie ; j’appelle' }
+
+    # Lesson leaflet
+    - { text: φύλλο οδηγιών, gloss: 'notice (d’un médicament)' }
+    - { text: λαμβάνεται, gloss: 'il se prend ; il est pris (soutenu)', lemma: λαμβάνομαι }
+    - { text: λαμβάνομαι, gloss: 'je suis pris ; je suis reçu (soutenu)' }
+    - { text: χορηγείται, gloss: 'il est administré ; il est donné', lemma: χορηγούμαι }
+    - { text: χορηγούμαι, gloss: 'je suis administré' }
+    - { text: φυλάσσεται, gloss: 'il se conserve ; il est gardé', lemma: φυλάσσομαι }
+    - { text: φυλάσσομαι, gloss: 'je suis conservé ; je suis gardé' }
+    - { text: συνιστάται, gloss: 'il est recommandé', lemma: συνιστώμαι }
+    - { text: συνιστώμαι, gloss: 'je suis recommandé' }
+    - { text: συνιστώ, gloss: 'je recommande ; je conseille' }
+    - { text: κύηση, gloss: 'grossesse (soutenu)' }
+    - { text: δοσολογία, gloss: 'posologie' }
+    - { text: παρενέργειες, gloss: 'effets indésirables ; effets secondaires', lemma: παρενέργεια }
+    - { text: παρενέργεια, gloss: 'effet indésirable' }
+    - { text: αντενδείξεις, gloss: 'contre-indications', lemma: αντένδειξη }
+    - { text: αντένδειξη, gloss: 'contre-indication' }
+    - { text: με άδειο στομάχι, gloss: 'à jeun ; l’estomac vide' }
+    - { text: φαρμακοποιός, gloss: 'pharmacien ; pharmacienne' }
+    - { text: φαρμακοποιό, gloss: 'pharmacien (après un verbe ou une préposition)', lemma: φαρμακοποιός }
+    - { text: χάπι, gloss: 'comprimé ; cachet' }
+    - { text: χάπια, gloss: 'comprimés ; cachets', lemma: χάπι }
+    - { text: πάρετε, gloss: 'prendre (vous ; une fois, après να ou πριν)', lemma: παίρνω }
+    - { text: πονοκέφαλος, gloss: 'mal de tête' }
+    - { text: δοσολογίας, gloss: 'de la posologie', lemma: δοσολογία }
+    - { text: σταματήστε, gloss: 'arrêtez (à plusieurs, ou en vouvoyant)', lemma: σταματάω }
+    - { text: ενημερώστε, gloss: 'informez ; prévenez (à plusieurs, ou en vouvoyant)', lemma: ενημερώνω }
+    - { text: σιρόπι, gloss: 'sirop' }
+    - { text: εξήγησε, gloss: 'il a expliqué ; elle a expliqué', lemma: εξηγώ }
+    - { text: στόμα, gloss: 'bouche' }
+    - { text: λαμβάνονται, gloss: 'ils se prennent (soutenu)', lemma: λαμβάνομαι }
+    - { text: συνιστούν, gloss: 'ils recommandent', lemma: συνιστώ }
+    - { text: συχνές, gloss: 'fréquentes (avec les mots féminins au pluriel)', lemma: συχνός }
+    - { text: βαθμών, gloss: 'de degrés', lemma: βαθμός }
+    - { text: δυο, gloss: 'deux (autre graphie de δύο)', lemma: δύο }
+
+    # Lesson antibiotics
+    - { text: αντιβιοτικά, gloss: 'antibiotiques', lemma: αντιβιοτικό }
+    - { text: αντιβιοτικών, gloss: 'des antibiotiques', lemma: αντιβιοτικό }
+    - { text: βακτήρια, gloss: 'bactéries', lemma: βακτήριο }
+    - { text: βακτήριο, gloss: 'bactérie' }
+    - { text: ιοί, gloss: 'virus (au pluriel)', lemma: ιός }
+    - { text: ιός, gloss: 'virus' }
+    - { text: ιούς, gloss: 'virus (au pluriel, après un verbe ou une préposition)', lemma: ιός }
+    - { text: κρυολόγημα, gloss: 'rhume' }
+    - { text: γρίπη, gloss: 'grippe' }
+    - { text: μικροβιακή αντοχή, gloss: 'antibiorésistance ; résistance aux antimicrobiens' }
+    - { text: αντοχή, gloss: 'résistance ; endurance' }
+    - { text: ανθεκτικά, gloss: 'résistants (avec les mots neutres au pluriel)', lemma: ανθεκτικός }
+    - { text: ανθεκτικός, gloss: 'résistant ; solide' }
+    - { text: λοίμωξη, gloss: 'infection' }
+    - { text: λοιμώξεις, gloss: 'infections', lemma: λοίμωξη }
+    - { text: αυτοθεραπεία, gloss: 'automédication' }
+    - { text: ολοκληρώνω, gloss: 'je termine ; je mène à bien' }
+    - {
+          text: ολοκληρώσετε,
+          gloss: 'terminer ; aller jusqu’au bout de (vous ; une fois, après να ou θα)',
+          lemma: ολοκληρώνω,
+      }
+    - { text: μικρόβια, gloss: 'microbes', lemma: μικρόβιο }
+    - { text: μικρόβιο, gloss: 'microbe' }
+    - { text: προκαλείται, gloss: 'il est causé ; il est provoqué', lemma: προκαλούμαι }
+    - { text: προκαλούμαι, gloss: 'je suis provoqué' }
+    - { text: ανθεκτική, gloss: 'résistante (avec les mots féminins)', lemma: ανθεκτικός }
+    - { text: νιώθετε, gloss: 'vous vous sentez ; vous ressentez', lemma: νιώθω }
+    - { text: επικίνδυνη, gloss: 'dangereuse', lemma: επικίνδυνος }
+    - { text: απειλές, gloss: 'menaces', lemma: απειλή }
+    - { text: απειλή, gloss: 'menace' }
+    - { text: σκοτώνουν, gloss: 'ils tuent', lemma: σκοτώνω }
+    - { text: σκοτώνω, gloss: 'je tue' }
+    - { text: θεραπευτούν, gloss: 'être soignés ; guérir (ils ; après να)', lemma: θεραπεύομαι }
+    - { text: θεραπεύομαι, gloss: 'je suis soigné ; je guéris' }
+    - { text: καραμέλες, gloss: 'bonbons', lemma: καραμέλα }
+    - { text: καραμέλα, gloss: 'bonbon' }
+    - { text: πλένετε, gloss: 'lavez (à plusieurs, ou en vouvoyant) ; vous lavez', lemma: πλένω }
+    - { text: πλύνε, gloss: 'lave (à un ami)', lemma: πλένω }
+    - { text: αποφύγετε, gloss: 'éviter (vous ; après να)', lemma: αποφεύγω }
+    - { text: αποφύγεις, gloss: 'éviter (tu ; après να)', lemma: αποφεύγω }
+    - { text: αποφεύγετε, gloss: 'vous évitez', lemma: αποφεύγω }
+    - { text: ιό, gloss: 'virus (après un verbe ou une préposition)', lemma: ιός }
+    - { text: αποφεύγω, gloss: 'j’évite' }
+    - { text: παραπεμπτικό, gloss: 'bon d’examen ; lettre d’orientation (d’un médecin)' }
+    - { text: παραπεμπτικά, gloss: 'bons d’examen ; lettres d’orientation', lemma: παραπεμπτικό }
+    - { text: συνταγές, gloss: 'ordonnances ; recettes', lemma: συνταγή }
+    - { text: βοηθάνε, gloss: 'ils aident', lemma: βοηθάω }
+    - { text: ζητούσε, gloss: 'elle demandait ; il réclamait', lemma: ζητάω }
+    - { text: ενός φαρμακείου, gloss: 'd’une pharmacie', lemma: φαρμακείο }
+    - { text: εξηγούσε, gloss: 'elle expliquait', lemma: εξηγώ }
+    - { text: παιδίατρος, gloss: 'pédiatre' }
+    - { text: ευγενικά, gloss: 'poliment ; gentiment' }
+    - { text: πονόλαιμο, gloss: 'mal de gorge (après un verbe ou une préposition)', lemma: πονόλαιμος }
+    - { text: πονόλαιμος, gloss: 'mal de gorge' }
+    - { text: ίωση, gloss: 'virose ; infection virale' }
+    - { text: ιώσεις, gloss: 'viroses ; infections virales', lemma: ίωση }
+    - { text: δίνουν, gloss: 'ils donnent', lemma: δίνω }
+    - { text: διάφορες, gloss: 'diverses ; différentes (avec les mots féminins au pluriel)', lemma: διάφορος }
+    - { text: διάφορος, gloss: 'divers ; différent' }
+    - { text: παραλλαγές, gloss: 'variantes', lemma: παραλλαγή }
+    - { text: παραλλαγή, gloss: 'variante' }
+    - { text: αμελής, gloss: 'négligent' }
+    - { text: ανεύθυνη, gloss: 'irresponsable (avec les mots féminins)', lemma: ανεύθυνος }
+    - { text: ανεύθυνος, gloss: 'irresponsable' }
+    - { text: δυνατό, gloss: 'fort (avec les mots neutres) ; possible', lemma: δυνατός }
+    - { text: δυνατή, gloss: 'forte ; grave (avec les mots féminins)', lemma: δυνατός }
+    - { text: αρρώστια, gloss: 'maladie' }
+    - { text: μικροοργανισμούς, gloss: 'micro-organismes (après un verbe ou une préposition)', lemma: μικροοργανισμός }
+    - { text: μικροοργανισμός, gloss: 'micro-organisme' }
+    - { text: προκαλέσουν, gloss: 'causer ; provoquer (ils ; une fois, après να ou θα)', lemma: προκαλώ }
+    - { text: ουρολοίμωξη, gloss: 'infection urinaire' }
+    - { text: πνευμονία, gloss: 'pneumonie' }
+    - { text: προκαλούν, gloss: 'ils provoquent ; ils causent', lemma: προκαλώ }
+    - { text: λαιμού, gloss: 'de la gorge', lemma: λαιμός }
+    - { text: απολύτως, gloss: 'absolument' }
+    - { text: είτε, gloss: 'soit ; que (είτε… είτε : que… ou que)' }
+    - { text: διάρροια, gloss: 'diarrhée' }
+    - { text: κοιλιά, gloss: 'ventre' }
+    - { text: αλλεργία, gloss: 'allergie' }
+    - { text: σταματάμε, gloss: 'nous arrêtons', lemma: σταματάω }
+    - { text: νιώθουμε, gloss: 'nous nous sentons', lemma: νιώθω }
+    - { text: δίνουμε, gloss: 'nous donnons', lemma: δίνω }
+    - { text: μάθουν, gloss: 'apprendre (ils ; une fois, après να ou θα)', lemma: μαθαίνω }
+    - { text: αντιστέκονται, gloss: 'ils résistent', lemma: αντιστέκομαι }
+    - { text: αντιστέκομαι, gloss: 'je résiste' }
+    - { text: αδύναμα, gloss: 'faibles (avec les mots neutres au pluriel)', lemma: αδύναμος }
+    - { text: πεθαίνουν, gloss: 'ils meurent', lemma: πεθαίνω }
+    - { text: επιζούν, gloss: 'ils survivent', lemma: επιζώ }
+    - { text: επιζώ, gloss: 'je survis' }
+    - { text: πολλαπλασιάζονται, gloss: 'ils se multiplient', lemma: πολλαπλασιάζομαι }
+    - { text: πολλαπλασιάζομαι, gloss: 'je me multiplie' }
+    - { text: δημιουργούνται, gloss: 'ils se créent ; ils apparaissent', lemma: δημιουργούμαι }
+    - { text: δημιουργούμαι, gloss: 'je suis créé' }
+    - { text: ονομάζουμε, gloss: 'nous appelons ; nous nommons', lemma: ονομάζω }
+    - { text: παγκόσμιος, gloss: 'mondial' }
+    - { text: θεωρεί, gloss: 'il considère ; il estime', lemma: θεωρώ }
+    - { text: ανθρωπότητα, gloss: 'humanité' }
+    - { text: θλιβερά, gloss: 'tristes ; lamentables (avec les mots neutres au pluriel)', lemma: θλιβερός }
+    - { text: θλιβερός, gloss: 'triste ; lamentable' }
+    - { text: πρωτεία, gloss: 'premières places ; records (en sport, ou dans le pire)' }
+    - { text: ανά, gloss: 'par' }
+    - { text: κάτοικο, gloss: 'habitant (après un verbe ou une préposition)', lemma: κάτοικος }
+    - { text: υψηλότερα, gloss: 'plus élevés (avec les mots neutres au pluriel)', lemma: υψηλός }
+    - { text: ποσοστά, gloss: 'taux ; pourcentages', lemma: ποσοστό }
+    - { text: λοιμώξεων, gloss: 'des infections', lemma: λοίμωξη }
+    - { text: εντατικής θεραπείας, gloss: 'de soins intensifs (μονάδα εντατικής θεραπείας : service de réanimation)' }
+    - { text: αποδειχτεί, gloss: 'se révéler (une fois, après να ou θα)', lemma: αποδεικνύομαι }
+    - { text: αποδεικνύομαι, gloss: 'je me révèle ; je m’avère' }
+    - { text: θανατηφόρα, gloss: 'mortelle (avec les mots féminins)', lemma: θανατηφόρος }
+    - { text: θανατηφόρος, gloss: 'mortel' }
+    - { text: πλέον, gloss: 'désormais ; ne… plus (avec δεν)' }
+    - { text: προσφέρουμε, gloss: 'offrir (nous ; une fois, après να ou θα)', lemma: προσφέρω }
+    - { text: αυτές, gloss: 'celles-ci ; elles (avec les mots féminins)', lemma: αυτός }
+    - { text: περίσσεψε, gloss: 'il est resté ; il était en trop', lemma: περισσεύω }
+    - { text: περισσεύω, gloss: 'je suis en trop ; il reste' }
+    - { text: περίσσεψαν, gloss: 'ils sont restés ; ils étaient en trop', lemma: περισσεύω }
+    - { text: προηγούμενη, gloss: 'précédente', lemma: προηγούμενος }
+    - { text: γονιός, gloss: 'parent' }
+    - { text: ιατρείο, gloss: 'cabinet médical' }
+    - { text: εξαντλημένος, gloss: 'épuisé' }
+    - { text: γράψεις, gloss: 'écrire (tu ; une fois, après να ou θα ; aussi : on écrit)', lemma: γράφω }
+    - { text: εξηγήσεις, gloss: 'expliquer (tu ; une fois, après να ou θα)', lemma: εξηγώ }
+    - { text: ριζωμένη, gloss: 'enracinée', lemma: ριζωμένος }
+    - { text: ριζωμένος, gloss: 'enraciné' }
+    - { text: κουλτούρα, gloss: 'culture' }
+    - { text: αλλάζουν, gloss: 'ils changent', lemma: αλλάζω }
+    - { text: ηλεκτρονική, gloss: 'électronique (avec les mots féminins)', lemma: ηλεκτρονικός }
+    - { text: ηλεκτρονικός, gloss: 'électronique' }
+    - { text: συνταγογράφηση, gloss: 'prescription' }
+    - { text: μειωθεί, gloss: 'baissé (avec έχει ; une fois, après να ou θα)', lemma: μειώνομαι }
+    - { text: εφαρμόζουν, gloss: 'ils appliquent', lemma: εφαρμόζω }
+    - { text: εφαρμόζω, gloss: 'j’applique' }
+    - { text: αυστηρότερα, gloss: 'plus stricts (avec les mots neutres au pluriel)', lemma: αυστηρός }
+    - { text: πρωτόκολλα, gloss: 'protocoles', lemma: πρωτόκολλο }
+    - { text: πρωτόκολλο, gloss: 'protocole' }
+    - { text: εκπαιδεύονται, gloss: 'ils sont formés', lemma: εκπαιδεύομαι }
+    - { text: εκπαιδεύομαι, gloss: 'je suis formé ; je me forme' }
+    - { text: συνταγογραφούν, gloss: 'ils prescrivent', lemma: συνταγογραφώ }
+    - { text: συνταγογραφώ, gloss: 'je prescris' }
+    - { text: αρκετή, gloss: 'suffisante (avec les mots féminins)', lemma: αρκετός }
+    - { text: αλλάξουμε, gloss: 'changer (nous ; une fois, après να, θα ou αν)', lemma: αλλάζω }
+    - { text: απλά, gloss: 'simples (avec les mots neutres au pluriel) ; simplement', lemma: απλός }
+    - { text: παίρνετε, gloss: 'vous prenez ; (να παίρνετε) prenez', lemma: παίρνω }
+    - { text: κακό, gloss: 'mauvais (avec les mots neutres) ; mal (για καλό και για κακό : au cas où)', lemma: κακός }
+    - { text: ολοκληρώνετε, gloss: 'vous terminez ; (να ολοκληρώνετε) terminez', lemma: ολοκληρώνω }
+    - { text: δίνετε, gloss: 'vous donnez ; (να μη δίνετε) ne donnez pas', lemma: δίνω }
+    - { text: συνεχίσουμε, gloss: 'continuer (nous ; une fois, après να, θα ou αν)', lemma: συνεχίζω }
+    - { text: χρησιμοποιούμε, gloss: 'nous utilisons', lemma: χρησιμοποιώ }
+    - { text: ζήσουν, gloss: 'vivre (ils ; une fois, après να ou θα)', lemma: ζω }
+    - { text: δρ, gloss: 'Dr (titre)' }
+    - { text: αόρατο, gloss: 'invisible (avec les mots neutres)', lemma: αόρατος }
+    - { text: αόρατος, gloss: 'invisible' }
+    - { text: πληγή, gloss: 'plaie ; blessure ; fléau' }
+    - { text: σκοτώσει, gloss: 'tuer (une fois, après να ou θα)', lemma: σκοτώνω }
+    - { text: αθώοι, gloss: 'innocents (au masculin pluriel)', lemma: αθώος }
+
+lessons:
+    - id: symptoms
+      title: 'Symptômes et examens'
+      tip: >-
+          Un médecin voudra des mots précis. Τα συμπτώματα, ce sont « les symptômes » : ο
+          πυρετός, « la fièvre », ο βήχας, « la toux », η ζάλη, « le vertige », η ναυτία, « la
+          nausée », η δύσπνοια, « l’essoufflement ». Ο πόνος peut être οξύς, « aigu », ou
+          αμβλύς, « sourd », et il peut être συνεχής, « continu », ou aller et venir. Le
+          médecin demande des εξετάσεις, « des examens » : εξετάσεις αίματος, « une prise de
+          sang », μια ακτινογραφία, « une radio », et il mesure η πίεση, « la tension ».
+          Viennent ensuite η διάγνωση, « le diagnostic », et η συνταγή, « l’ordonnance », le
+          même mot que pour une recette de cuisine.
+      words:
+          [
+              συμπτώματα,
+              σύμπτωμα,
+              βήχας,
+              βήχα,
+              ζάλη,
+              ναυτία,
+              δύσπνοια,
+              οξύς,
+              αμβλύς,
+              εξετάσεις αίματος,
+              αίματος,
+              αίμα,
+              ακτινογραφία,
+              πίεση,
+              διάγνωση,
+              πόνο,
+              οξύ,
+              μέτρησε,
+              πίεσή,
+              έδειχνε,
+              ακτινογραφίες,
+              αντιβιοτικό,
+              γύρω,
+              πόνος,
+              υψηλή,
+          ]
+      exercises:
+          - id: symptoms-01
+            type: match
+            pairs:
+                - [πυρετός, 'fièvre']
+                - [βήχας, 'toux']
+                - [ζάλη, 'vertige']
+                - [διάγνωση, 'diagnostic']
+                - [συνταγή, 'ordonnance']
+
+          - id: symptoms-02
+            type: choose
+            prompt: 'Έχω έναν οξύ πόνο εδώ, στο στομάχι.'
+            choices:
+                [
+                    'J’ai une douleur aiguë ici, à l’estomac.',
+                    'J’avais mal à l’estomac hier.',
+                    'Mon estomac va bien, mais j’ai des vertiges.',
+                ]
+            answer: 'J’ai une douleur aiguë ici, à l’estomac.'
+
+          - id: symptoms-03
+            type: gap
+            text: Ο γιατρός μού έγραψε ___ για αντιβιοτικό.
+            translation: 'Le médecin m’a fait une ordonnance pour un antibiotique.'
+            choices: [συνταγή, διάγνωση, εξέταση]
+            answers: [συνταγή]
+
+          - id: symptoms-04
+            type: gap
+            text: 'Έχει ___ τρεις μέρες, γύρω στους τριάντα οχτώ.'
+            translation: 'Il a de la fièvre depuis trois jours, autour de trente-huit.'
+            choices: [πυρετό, πυρετός, βήχας]
+            answers: [πυρετό]
+
+          - id: symptoms-05
+            type: translate
+            prompt: 'Ο πόνος δεν είναι συνεχής, έρχεται και φεύγει.'
+            answers:
+                [
+                    'La douleur n’est pas continue, elle va et vient.',
+                    'La douleur n’est pas [continue|constante|permanente], elle va et vient.',
+                ]
+
+          - id: symptoms-06
+            type: translate
+            from: fr
+            prompt: 'Je dois faire une prise de sang.'
+            answers: [Χρειάζομαι εξετάσεις αίματος., Πρέπει να κάνω εξετάσεις αίματος.]
+
+          - id: symptoms-07
+            type: translate
+            from: fr
+            prompt: 'Le médecin a pris ma tension.'
+            answers:
+                [Ο γιατρός μού μέτρησε την πίεση., Ο γιατρός μέτρησε την πίεσή μου., Η γιατρός μού μέτρησε την πίεση.]
+
+          - id: symptoms-08
+            type: listen
+            mode: pick
+            text: 'Τα συμπτώματα είναι πυρετός, βήχας και δύσπνοια.'
+            translation: 'Les symptômes sont de la fièvre, de la toux et un essoufflement.'
+            choices:
+                [
+                    'Τα συμπτώματα είναι πυρετός, βήχας και δύσπνοια.',
+                    Τα συμπτώματα είναι ζάλη και ναυτία.,
+                    Δεν υπάρχουν συμπτώματα.,
+                ]
+
+          - id: symptoms-09
+            type: build
+            from: fr
+            prompt: 'La radio n’a rien montré.'
+            answer: Η ακτινογραφία δεν έδειξε τίποτα.
+            distractors: [ακτινογραφίες, έδειχνε]
+
+          - id: symptoms-10
+            type: listen
+            mode: type
+            text: 'Το πρωί, όταν σηκώνομαι, νιώθω ζάλη και ναυτία.'
+            translation: 'Le matin, quand je me lève, j’ai des vertiges et la nausée.'
+
+          - id: symptoms-11
+            type: choose
+            from: fr
+            prompt: 'diagnostic'
+            choices: [διάγνωση, συνταγή, σύμπτωμα]
+            answer: διάγνωση
+
+          - id: symptoms-12
+            type: translate
+            prompt: Ο βήχας μου κρατάει πάνω από τρεις εβδομάδες.
+            answers:
+                [
+                    'Ma toux dure depuis plus de trois semaines.',
+                    'Je tousse depuis plus de trois semaines.',
+                    'Ça fait plus de trois semaines que je tousse.',
+                    'J’ai de la toux depuis plus de trois semaines.',
+                ]
+
+          - id: symptoms-13
+            type: gap
+            text: Η ___ μου είναι λίγο υψηλή σήμερα.
+            translation: 'Ma tension est un peu élevée aujourd’hui.'
+            answers: [πίεση]
+
+          - id: symptoms-14
+            type: translate
+            from: fr
+            prompt: 'C’est une douleur sourde.'
+            answers: [Είναι ένας αμβλύς πόνος., Είναι αμβλύς πόνος.]
+
+          - id: symptoms-15
+            type: speak
+            text: Πόσο καιρό έχετε αυτά τα συμπτώματα;
+            translation: 'Depuis combien de temps avez-vous ces symptômes ?'
+
+    - id: roots
+      title: 'Des mots faits de racines grecques'
+      tip: >-
+          La médecine parle grec, et le français aussi, alors la plupart de ces mots vous sont
+          déjà familiers. -ίτιδα, c’est notre « -ite », l’inflammation : η ωτίτιδα,
+          « l’otite », η γαστρίτιδα, η αμυγδαλίτιδα, « l’angine » (des amygdales), η
+          αρθρίτιδα. -λόγος désigne le spécialiste : ο καρδιολόγος, ο δερματολόγος, ο
+          οφθαλμίατρος, « l’ophtalmologue », et ο ορθοπεδικός. Attention au faux ami : ο
+          παθολόγος n’est pas un pathologiste, mais « le médecin généraliste » ou
+          « l’interniste ». -πάθεια est une maladie ou un sentiment : η καρδιοπάθεια, « la
+          cardiopathie », mais aussi η συμπάθεια, « la sympathie ». Les mots de tous les jours
+          sont souvent les mêmes racines en grec simple : η καρδιά, το αυτί, το μάτι, το
+          δέρμα, « la peau ».
+      words:
+          [
+              ωτίτιδα,
+              γαστρίτιδα,
+              αμυγδαλίτιδα,
+              αρθρίτιδα,
+              καρδιολόγος,
+              καρδιολόγο,
+              δερματολόγος,
+              δερματολόγο,
+              οφθαλμίατρος,
+              οφθαλμίατρο,
+              ορθοπεδικός,
+              ορθοπεδικό,
+              παθολόγος,
+              παθολόγο,
+              καρδιοπάθεια,
+              συμπάθεια,
+              δέρμα,
+              γόνατα,
+              γόνατο,
+              γόνατό,
+              συχνή,
+              συχνός,
+              διατροφή,
+              ξηρό,
+              ξηρός,
+              στεγνό,
+              στεγνός,
+              πηγαίνεις,
+          ]
+      exercises:
+          - id: roots-01
+            type: match
+            pairs:
+                - [ωτίτιδα, 'otite']
+                - [καρδιολόγος, 'cardiologue']
+                - [δερματολόγος, 'dermatologue']
+                - [παθολόγος, 'généraliste']
+                - [αρθρίτιδα, 'arthrite']
+
+          - id: roots-02
+            type: choose
+            prompt: Ο μικρός έχει ωτίτιδα και τον πονάνε τα αυτιά του.
+            choices:
+                [
+                    'Le petit a une otite et il a mal aux oreilles.',
+                    'Le petit a mal à la gorge et de la fièvre.',
+                    'Les oreilles du petit vont bien maintenant.',
+                ]
+            answer: 'Le petit a une otite et il a mal aux oreilles.'
+
+          - id: roots-03
+            type: gap
+            text: Για το δέρμα πηγαίνεις στον ___.
+            translation: 'Pour la peau, on va chez le dermatologue.'
+            choices: [δερματολόγο, δερματολόγος, καρδιολόγο]
+            answers: [δερματολόγο]
+
+          - id: roots-04
+            type: gap
+            text: Η γιαγιά μου έχει ___ στα γόνατα.
+            translation: 'Ma grand-mère a de l’arthrite aux genoux.'
+            choices: [αρθρίτιδα, γαστρίτιδα, ωτίτιδα]
+            answers: [αρθρίτιδα]
+
+          - id: roots-05
+            type: translate
+            prompt: Ο παθολόγος με έστειλε σε καρδιολόγο.
+            answers:
+                [
+                    'Le généraliste m’a envoyé chez un cardiologue.',
+                    'Le [généraliste|médecin|médecin traitant|interniste] m’a [envoyé|envoyée|adressé|adressée] [chez|à] un cardiologue.',
+                ]
+
+          - id: roots-06
+            type: translate
+            from: fr
+            prompt: 'J’ai rendez-vous chez l’ophtalmologue.'
+            answers:
+                [Έχω ραντεβού με τον οφθαλμίατρο., Έχω ραντεβού στον οφθαλμίατρο., Έχω ραντεβού με την οφθαλμίατρο.]
+
+          - id: roots-07
+            type: translate
+            from: fr
+            prompt: 'Les maladies cardiaques sont fréquentes chez les personnes âgées.'
+            answers:
+                [
+                    Η καρδιοπάθεια είναι συχνή στους ηλικιωμένους.,
+                    Η καρδιοπάθεια είναι συχνή στους μεγαλύτερους ανθρώπους.,
+                ]
+
+          - id: roots-08
+            type: listen
+            mode: pick
+            text: Η αμυγδαλίτιδα είναι συχνή στα μικρά παιδιά.
+            translation: 'L’angine est fréquente chez les jeunes enfants.'
+            choices:
+                [
+                    Η αμυγδαλίτιδα είναι συχνή στα μικρά παιδιά.,
+                    Η αρθρίτιδα είναι συχνή στα μικρά παιδιά.,
+                    Η αμυγδαλίτιδα δεν είναι συχνή στα παιδιά.,
+                ]
+
+          - id: roots-09
+            type: build
+            from: fr
+            prompt: 'Je suis allé chez l’orthopédiste pour mon genou.'
+            answer: Πήγα στον ορθοπεδικό για το γόνατό μου.
+            distractors: [ορθοπεδικός, γόνατα]
+
+          - id: roots-10
+            type: listen
+            mode: type
+            text: Η γαστρίτιδα θέλει υπομονή και σωστή διατροφή.
+            translation: 'La gastrite demande de la patience et une bonne alimentation.'
+
+          - id: roots-11
+            type: choose
+            from: fr
+            prompt: 'oreille'
+            choices: [αυτί, μάτι, δέρμα]
+            answer: αυτί
+
+          - id: roots-12
+            type: translate
+            prompt: Νιώθω μεγάλη συμπάθεια για τον καινούργιο μας γιατρό.
+            answers:
+                [
+                    'J’ai beaucoup de sympathie pour notre nouveau médecin.',
+                    '[J’ai beaucoup de sympathie|J’éprouve beaucoup de sympathie|J’ai une grande sympathie] pour notre nouveau médecin.',
+                    '[J’aime beaucoup|J’apprécie beaucoup] notre nouveau médecin.',
+                    'Notre nouveau médecin m’est très sympathique.',
+                ]
+
+          - id: roots-13
+            type: gap
+            text: Ο ___ λέει ότι η καρδιά μου είναι μια χαρά.
+            translation: 'Le cardiologue dit que mon cœur va très bien.'
+            answers: [καρδιολόγος]
+
+          - id: roots-14
+            type: translate
+            from: fr
+            prompt: 'J’ai la peau très sèche.'
+            answers: [Το δέρμα μου είναι πολύ ξηρό., Το δέρμα μου είναι πολύ στεγνό.]
+
+          - id: roots-15
+            type: speak
+            text: Το αυτί μου με πονάει από χθες.
+            translation: 'J’ai mal à l’oreille depuis hier.'
+
+    - id: health-system
+      title: 'Le système de santé'
+      tip: >-
+          La Grèce a το Εθνικό Σύστημα Υγείας, un service national de santé, avec des hôpitaux
+          publics et, dans les petites villes, τα κέντρα υγείας, « les centres de santé ».
+          Depuis 2022, chacun peut choisir ο προσωπικός γιατρός, « un médecin traitant ». En
+          cas d’urgence, on va à τα επείγοντα, « les urgences », ou on appelle le 166 pour une
+          ambulance, το ασθενοφόρο, l’équivalent de notre 15. Les listes d’attente, οι λίστες
+          αναμονής, sont longues, et beaucoup consultent aussi ιδιωτικά, « dans le privé ». Το
+          φακελάκι, « la petite enveloppe », c’est le dessous-de-table que certains patients
+          donnaient autrefois aux médecins des hôpitaux publics : illégal, et un sujet
+          sensible.
+      words:
+          [
+              Εθνικό Σύστημα Υγείας,
+              κέντρο υγείας,
+              κέντρα υγείας,
+              προσωπικός γιατρός,
+              προσωπικό γιατρό,
+              επείγοντα,
+              ασθενοφόρο,
+              λίστες αναμονής,
+              λίστα αναμονής,
+              αναμονή,
+              αναμονής,
+              ιδιωτικά,
+              φακελάκι,
+              δημόσια,
+              δημόσιος,
+              δημόσιο νοσοκομείο,
+              ασφάλιση,
+              ασφαλισμένος,
+              χειρουργείο,
+              καλέσαμε,
+              επείγον,
+              διάλεξα,
+              επέλεξα,
+              ασφαλισμένη,
+              εξαφανιστεί,
+              εντελώς,
+              καλέστε,
+              φώναξε,
+              κάλεσε,
+              φωνάξτε,
+              ασθενοφόρα,
+              νοσοκομείου,
+              λίστα,
+              γιατρούς,
+              φωνάζω,
+          ]
+      exercises:
+          - id: health-system-01
+            type: match
+            pairs:
+                - [ασθενοφόρο, 'ambulance']
+                - [επείγοντα, 'urgences']
+                - [αναμονή, 'attente']
+                - [ασφάλιση, 'assurance']
+                - [φακελάκι, 'dessous-de-table au médecin']
+
+          - id: health-system-02
+            type: choose
+            prompt: Η λίστα αναμονής για το χειρουργείο είναι έξι μήνες.
+            choices:
+                [
+                    'La liste d’attente pour l’opération est de six mois.',
+                    'L’opération va durer six heures.',
+                    'Il faut attendre six mois avant de voir un médecin.',
+                ]
+            answer: 'La liste d’attente pour l’opération est de six mois.'
+
+          - id: health-system-03
+            type: gap
+            text: Καλέσαμε ___ και τον πήγαν στα επείγοντα.
+            translation: 'Nous avons appelé une ambulance et ils l’ont emmené aux urgences.'
+            choices: [ασθενοφόρο, ασθενοφόρα, νοσοκομείο]
+            answers: [ασθενοφόρο]
+
+          - id: health-system-04
+            type: gap
+            text: 'Μετά τις έντεκα το βράδυ, πήγαμε στα ___ του νοσοκομείου.'
+            translation: 'Après onze heures du soir, nous sommes allés aux urgences de l’hôpital.'
+            choices: [επείγοντα, επείγον, κέντρα υγείας]
+            answers: [επείγοντα]
+
+          - id: health-system-05
+            type: translate
+            prompt: Στο χωριό μας υπάρχει μόνο ένα κέντρο υγείας.
+            answers:
+                [
+                    'Dans notre village, il n’y a qu’un centre de santé.',
+                    'Dans notre village, il [n’y a qu’un|y a seulement un|y a qu’un|n’y a qu’un seul] centre de santé.',
+                    'Il n’y a qu’un [seul |]centre de santé dans notre village.',
+                ]
+
+          - id: health-system-06
+            type: translate
+            from: fr
+            prompt: 'J’ai choisi un médecin traitant.'
+            answers: [Διάλεξα προσωπικό γιατρό., Επέλεξα προσωπικό γιατρό., Διάλεξα έναν προσωπικό γιατρό.]
+
+          - id: health-system-07
+            type: translate
+            from: fr
+            prompt: 'Êtes-vous assuré ?'
+            answers: [Είστε ασφαλισμένος;, Είστε ασφαλισμένη;, Είσαι ασφαλισμένος;, Είσαι ασφαλισμένη;]
+
+          - id: health-system-08
+            type: listen
+            mode: pick
+            text: Στα δημόσια νοσοκομεία οι γιατροί δουλεύουν πολλές ώρες.
+            translation: 'Dans les hôpitaux publics, les médecins font de longues journées.'
+            choices:
+                [
+                    Στα δημόσια νοσοκομεία οι γιατροί δουλεύουν πολλές ώρες.,
+                    Στα δημόσια νοσοκομεία οι γιατροί δουλεύουν λίγες ώρες.,
+                    Στα ιδιωτικά νοσοκομεία δεν δουλεύουν γιατροί.,
+                ]
+
+          - id: health-system-09
+            type: build
+            from: fr
+            prompt: 'Les listes d’attente sont longues.'
+            answer: Οι λίστες αναμονής είναι μεγάλες.
+            distractors: [λίστα, μεγάλη]
+
+          - id: health-system-10
+            type: listen
+            mode: type
+            text: 'Πολλοί πηγαίνουν σε γιατρό ιδιωτικά, γιατί δεν θέλουν να περιμένουν.'
+            translation: 'Beaucoup de gens consultent dans le privé, parce qu’ils ne veulent pas attendre.'
+            answers: ['Πολλοί πηγαίνουν σε γιατρό ιδιωτικά, γιατί [δεν|δε] θέλουν να περιμένουν.']
+
+          - id: health-system-11
+            type: choose
+            from: fr
+            prompt: 'assurance'
+            choices: [ασφάλιση, αναμονή, ασθενοφόρο]
+            answer: ασφάλιση
+
+          - id: health-system-12
+            type: translate
+            prompt: 'Το φακελάκι είναι παράνομο, αλλά δεν έχει εξαφανιστεί εντελώς.'
+            answers:
+                [
+                    'La petite enveloppe est illégale, mais elle n’a pas complètement disparu.',
+                    '[La petite enveloppe|Le dessous-de-table|L’enveloppe] est [illégale|illégal|interdite|interdit], mais [elle|il] n’a pas [complètement|totalement|entièrement|tout à fait] disparu.',
+                ]
+
+          - id: health-system-13
+            type: gap
+            text: Χωρίς ___ πληρώνεις τα πάντα μόνος σου.
+            translation: 'Sans assurance, on paie tout de sa poche.'
+            answers: [ασφάλιση]
+
+          - id: health-system-14
+            type: translate
+            from: fr
+            prompt: 'Appelez une ambulance !'
+            answers: ['Καλέστε ασθενοφόρο!', 'Φώναξε ασθενοφόρο!', 'Κάλεσε ασθενοφόρο!', 'Φωνάξτε ασθενοφόρο!']
+
+          - id: health-system-15
+            type: speak
+            text: Το Εθνικό Σύστημα Υγείας χρειάζεται περισσότερους γιατρούς.
+            translation: 'Le Système national de santé a besoin de plus de médecins.'
+
+    - id: leaflet
+      title: 'La notice'
+      tip: >-
+          La notice d’un médicament, το φύλλο οδηγιών, parle au passif impersonnel et avec
+          να : λαμβάνεται από το στόμα, « par voie orale » ; χορηγείται σε ενήλικες,
+          « administré aux adultes » ; να φυλάσσεται μακριά από τα παιδιά, « tenir hors de
+          portée des enfants » ; δεν συνιστάται κατά την κύηση, « déconseillé pendant la
+          grossesse ». Η δοσολογία, c’est « la posologie », οι παρενέργειες « les effets
+          indésirables », οι αντενδείξεις « les contre-indications ». Μετά το φαγητό, « après
+          le repas », et με άδειο στομάχι, « à jeun », disent quand le prendre. En cas de
+          doute, demandez à ο φαρμακοποιός, « le pharmacien ».
+      words:
+          [
+              φύλλο οδηγιών,
+              λαμβάνεται,
+              λαμβάνομαι,
+              χορηγείται,
+              χορηγούμαι,
+              φυλάσσεται,
+              φυλάσσομαι,
+              συνιστάται,
+              συνιστώμαι,
+              συνιστώ,
+              κύηση,
+              δοσολογία,
+              παρενέργειες,
+              παρενέργεια,
+              αντενδείξεις,
+              αντένδειξη,
+              με άδειο στομάχι,
+              φαρμακοποιός,
+              φαρμακοποιό,
+              χάπι,
+              χάπια,
+              πάρετε,
+              πονοκέφαλος,
+              δοσολογίας,
+              σταματήστε,
+              ενημερώστε,
+              σιρόπι,
+              εξήγησε,
+              στόμα,
+              λαμβάνονται,
+              συνιστούν,
+              συχνές,
+              βαθμών,
+              δυο,
+          ]
+      exercises:
+          - id: leaflet-01
+            type: match
+            pairs:
+                - [δοσολογία, 'posologie']
+                - [παρενέργειες, 'effets indésirables']
+                - [φαρμακοποιός, 'pharmacien']
+                - [κύηση, 'grossesse']
+                - [χάπι, 'comprimé']
+
+          - id: leaflet-02
+            type: choose
+            prompt: Να φυλάσσεται μακριά από τα παιδιά.
+            choices:
+                [
+                    'Tenir hors de portée des enfants.',
+                    'À ne donner qu’aux enfants.',
+                    'Les enfants doivent le garder sur eux.',
+                ]
+            answer: 'Tenir hors de portée des enfants.'
+
+          - id: leaflet-03
+            type: gap
+            text: 'Το φάρμακο ___ από το στόμα, μετά το φαγητό.'
+            translation: 'Le médicament se prend par voie orale, après le repas.'
+            choices: [λαμβάνεται, λαμβάνω, λαμβάνονται]
+            answers: [λαμβάνεται]
+
+          - id: leaflet-04
+            type: gap
+            text: Δεν ___ κατά την κύηση.
+            translation: 'Déconseillé pendant la grossesse.'
+            choices: [συνιστάται, συνιστώ, συνιστούν]
+            answers: [συνιστάται]
+
+          - id: leaflet-05
+            type: translate
+            prompt: 'Πάρτε ένα χάπι κάθε οκτώ ώρες, με άδειο στομάχι.'
+            answers:
+                [
+                    'Prenez un comprimé toutes les huit heures, à jeun.',
+                    'Prenez un [comprimé|cachet] toutes les huit heures, [à jeun|l’estomac vide].',
+                    '[Prendre|Prends] un [comprimé|cachet] toutes les huit heures, [à jeun|l’estomac vide].',
+                ]
+
+          - id: leaflet-06
+            type: translate
+            from: fr
+            prompt: 'Lisez la notice avant de prendre le médicament.'
+            answers:
+                [Διαβάστε το φύλλο οδηγιών πριν πάρετε το φάρμακο., Διάβασε το φύλλο οδηγιών πριν πάρεις το φάρμακο.]
+
+          - id: leaflet-07
+            type: translate
+            from: fr
+            prompt: 'Demandez au pharmacien.'
+            answers:
+                [
+                    Ρωτήστε τον φαρμακοποιό.,
+                    Ρώτα τον φαρμακοποιό.,
+                    'Ρωτήστε [τη|την] φαρμακοποιό.',
+                    'Ρώτα [τη|την] φαρμακοποιό.',
+                ]
+
+          - id: leaflet-08
+            type: listen
+            mode: pick
+            text: Οι πιο συχνές παρενέργειες είναι ο πονοκέφαλος και η ναυτία.
+            translation: 'Les effets indésirables les plus fréquents sont les maux de tête et les nausées.'
+            choices:
+                [
+                    Οι πιο συχνές παρενέργειες είναι ο πονοκέφαλος και η ναυτία.,
+                    Οι πιο συχνές παρενέργειες είναι ο πυρετός και ο βήχας.,
+                    Το φάρμακο δεν έχει καμία παρενέργεια.,
+                ]
+
+          - id: leaflet-09
+            type: build
+            from: fr
+            prompt: 'La posologie est écrite sur la boîte.'
+            answer: Η δοσολογία γράφεται στο κουτί.
+            distractors: [δοσολογίας, γράφουν]
+
+          - id: leaflet-10
+            type: listen
+            mode: type
+            text: Το φάρμακο χορηγείται μόνο σε ενήλικες και σε παιδιά άνω των δώδεκα ετών.
+            translation: 'Le médicament est réservé aux adultes et aux enfants de plus de douze ans.'
+
+          - id: leaflet-11
+            type: choose
+            from: fr
+            prompt: 'contre-indications'
+            choices: [αντενδείξεις, παρενέργειες, συμπτώματα]
+            answer: αντενδείξεις
+
+          - id: leaflet-12
+            type: translate
+            prompt: 'Αν παρουσιαστούν παρενέργειες, σταματήστε τη θεραπεία και ενημερώστε τον γιατρό σας.'
+            answers:
+                [
+                    'Si des effets indésirables apparaissent, arrêtez le traitement et prévenez votre médecin.',
+                    '[Si des effets indésirables apparaissent|Si des effets indésirables surviennent|En cas d’effets indésirables|Si des effets secondaires apparaissent|En cas d’effets secondaires], arrêtez le traitement et [prévenez|informez|consultez] votre médecin.',
+                ]
+
+          - id: leaflet-13
+            type: gap
+            text: Το σιρόπι ___ σε θερμοκρασία κάτω των είκοσι πέντε βαθμών.
+            translation: 'Le sirop se conserve à une température inférieure à vingt-cinq degrés.'
+            answers: [φυλάσσεται]
+
+          - id: leaflet-14
+            type: translate
+            from: fr
+            prompt: 'Je prends deux comprimés par jour.'
+            answers: [Παίρνω δύο χάπια την ημέρα., 'Παίρνω δύο χάπια [τη|την] μέρα.', Παίρνω δυο χάπια την ημέρα.]
+
+          - id: leaflet-15
+            type: speak
+            text: Ο φαρμακοποιός μού εξήγησε τη δοσολογία.
+            translation: 'Le pharmacien m’a expliqué la posologie.'
+
+    - id: antibiotics
+      title: 'Les antibiotiques'
+      tip: >-
+          Τα αντιβιοτικά combattent τα βακτήρια, « les bactéries », pas οι ιοί, « les
+          virus » : ils n’aident donc pas contre un rhume, το κρυολόγημα, ni contre la grippe,
+          η γρίπη. « Les antibiotiques, c’est pas automatique », disait une campagne
+          française, et c’est vrai en Grèce aussi. Trop utilisés, ils créent η μικροβιακή
+          αντοχή, « l’antibiorésistance » : les bactéries deviennent ανθεκτικά,
+          « résistantes », et une banale λοίμωξη, « infection », devient difficile à soigner.
+          La Grèce est depuis longtemps parmi les pays d’Europe qui consomment le plus
+          d’antibiotiques. Η αυτοθεραπεία, « l’automédication », fait partie du problème.
+          Ολοκληρώνω τη θεραπεία, « aller jusqu’au bout du traitement », c’est ce que demande
+          le médecin.
+      words:
+          [
+              αντιβιοτικά,
+              αντιβιοτικών,
+              βακτήρια,
+              βακτήριο,
+              ιοί,
+              ιός,
+              ιούς,
+              κρυολόγημα,
+              γρίπη,
+              μικροβιακή αντοχή,
+              αντοχή,
+              ανθεκτικά,
+              ανθεκτικός,
+              λοίμωξη,
+              λοιμώξεις,
+              αυτοθεραπεία,
+              ολοκληρώνω,
+              ολοκληρώσετε,
+              μικρόβια,
+              μικρόβιο,
+              προκαλείται,
+              προκαλούμαι,
+              ανθεκτική,
+              νιώθετε,
+              επικίνδυνη,
+              απειλές,
+              απειλή,
+              σκοτώνουν,
+              σκοτώνω,
+              θεραπευτούν,
+              θεραπεύομαι,
+              καραμέλες,
+              καραμέλα,
+              πλένετε,
+              πλύνε,
+              αποφύγετε,
+              αποφύγεις,
+              αποφεύγετε,
+              ιό,
+              αποφεύγω,
+              παραπεμπτικό,
+              παραπεμπτικά,
+              συνταγές,
+              βοηθάνε,
+              ζητούσε,
+              ενός φαρμακείου,
+              εξηγούσε,
+              παιδίατρος,
+              ευγενικά,
+              πονόλαιμο,
+              πονόλαιμος,
+              ίωση,
+              ιώσεις,
+              δίνουν,
+              διάφορες,
+              διάφορος,
+              παραλλαγές,
+              παραλλαγή,
+              αμελής,
+              ανεύθυνη,
+              ανεύθυνος,
+              δυνατό,
+              δυνατή,
+              αρρώστια,
+              μικροοργανισμούς,
+              μικροοργανισμός,
+              προκαλέσουν,
+              ουρολοίμωξη,
+              πνευμονία,
+              προκαλούν,
+              λαιμού,
+              απολύτως,
+              είτε,
+              διάρροια,
+              κοιλιά,
+              αλλεργία,
+              σταματάμε,
+              νιώθουμε,
+              δίνουμε,
+              μάθουν,
+              αντιστέκονται,
+              αντιστέκομαι,
+              αδύναμα,
+              πεθαίνουν,
+              επιζούν,
+              επιζώ,
+              πολλαπλασιάζονται,
+              πολλαπλασιάζομαι,
+              δημιουργούνται,
+              δημιουργούμαι,
+              ονομάζουμε,
+              παγκόσμιος,
+              θεωρεί,
+              ανθρωπότητα,
+              θλιβερά,
+              θλιβερός,
+              πρωτεία,
+              ανά,
+              κάτοικο,
+              υψηλότερα,
+              ποσοστά,
+              λοιμώξεων,
+              εντατικής θεραπείας,
+              αποδειχτεί,
+              αποδεικνύομαι,
+              θανατηφόρα,
+              θανατηφόρος,
+              πλέον,
+              προσφέρουμε,
+              αυτές,
+              περίσσεψε,
+              περισσεύω,
+              περίσσεψαν,
+              προηγούμενη,
+              γονιός,
+              ιατρείο,
+              εξαντλημένος,
+              γράψεις,
+              εξηγήσεις,
+              ριζωμένη,
+              ριζωμένος,
+              κουλτούρα,
+              αλλάζουν,
+              ηλεκτρονική,
+              ηλεκτρονικός,
+              συνταγογράφηση,
+              μειωθεί,
+              εφαρμόζουν,
+              εφαρμόζω,
+              αυστηρότερα,
+              πρωτόκολλα,
+              πρωτόκολλο,
+              εκπαιδεύονται,
+              εκπαιδεύομαι,
+              συνταγογραφούν,
+              συνταγογραφώ,
+              αρκετή,
+              αλλάξουμε,
+              απλά,
+              παίρνετε,
+              κακό,
+              ολοκληρώνετε,
+              δίνετε,
+              συνεχίσουμε,
+              χρησιμοποιούμε,
+              ζήσουν,
+              δρ,
+              αόρατο,
+              αόρατος,
+              πληγή,
+              σκοτώσει,
+              αθώοι,
+          ]
+      exercises:
+          - id: antibiotics-01
+            type: match
+            pairs:
+                - [αντιβιοτικά, 'antibiotiques']
+                - [βακτήρια, 'bactéries']
+                - [ιός, 'virus']
+                - [λοίμωξη, 'infection']
+                - [κρυολόγημα, 'rhume']
+
+          - id: antibiotics-02
+            type: choose
+            prompt: Τα αντιβιοτικά δεν βοηθούν στο κρυολόγημα.
+            choices:
+                [
+                    'Les antibiotiques n’aident pas contre le rhume.',
+                    'Les antibiotiques sont le meilleur traitement contre le rhume.',
+                    'Le rhume rend les antibiotiques plus forts.',
+                ]
+            answer: 'Les antibiotiques n’aident pas contre le rhume.'
+
+          - id: antibiotics-03
+            type: gap
+            text: Η γρίπη προκαλείται από έναν ___.
+            translation: 'La grippe est causée par un virus.'
+            choices: [ιό, ιός, ιοί]
+            answers: [ιό]
+
+          - id: antibiotics-04
+            type: gap
+            text: Τα βακτήρια γίνονται ___ στα αντιβιοτικά.
+            translation: 'Les bactéries deviennent résistantes aux antibiotiques.'
+            choices: [ανθεκτικά, ανθεκτικός, ανθεκτική]
+            answers: [ανθεκτικά]
+
+          - id: antibiotics-05
+            type: translate
+            prompt: 'Πρέπει να ολοκληρώσετε τη θεραπεία, ακόμα κι αν νιώθετε καλύτερα.'
+            answers:
+                [
+                    'Vous devez aller jusqu’au bout du traitement, même si vous vous sentez mieux.',
+                    '[Vous devez|Il faut|Il vous faut] [aller jusqu’au bout du traitement|terminer le traitement|finir le traitement|suivre le traitement jusqu’au bout], même si vous vous sentez mieux.',
+                ]
+
+          - id: antibiotics-06
+            type: translate
+            from: fr
+            prompt: 'L’automédication est dangereuse.'
+            answers: [Η αυτοθεραπεία είναι επικίνδυνη.]
+
+          - id: antibiotics-07
+            type: translate
+            from: fr
+            prompt: 'J’ai la grippe depuis une semaine.'
+            answers: [Έχω γρίπη εδώ και μια εβδομάδα., Έχω γρίπη μία εβδομάδα., Έχω γρίπη εδώ και μία εβδομάδα.]
+
+          - id: antibiotics-08
+            type: listen
+            mode: pick
+            text: Η μικροβιακή αντοχή είναι μία από τις μεγαλύτερες απειλές για την υγεία.
+            translation: 'L’antibiorésistance est l’une des plus grandes menaces pour la santé.'
+            choices:
+                [
+                    Η μικροβιακή αντοχή είναι μία από τις μεγαλύτερες απειλές για την υγεία.,
+                    Η μικροβιακή αντοχή δεν είναι πια πρόβλημα.,
+                    Τα αντιβιοτικά είναι η μεγαλύτερη απειλή για τα βακτήρια.,
+                ]
+
+          - id: antibiotics-09
+            type: build
+            from: fr
+            prompt: 'L’infection était grave.'
+            answer: Η λοίμωξη ήταν σοβαρή.
+            distractors: [λοιμώξεις, σοβαρός]
+
+          - id: antibiotics-10
+            type: listen
+            mode: type
+            text: 'Τα αντιβιοτικά σκοτώνουν τα βακτήρια, όχι τους ιούς.'
+            translation: 'Les antibiotiques tuent les bactéries, pas les virus.'
+
+          - id: antibiotics-11
+            type: choose
+            from: fr
+            prompt: 'automédication'
+            choices: [αυτοθεραπεία, αυτοαπασχολούμενος, θεραπεία]
+            answer: αυτοθεραπεία
+
+          - id: antibiotics-12
+            type: translate
+            prompt: 'Στα νοσοκομεία, οι λοιμώξεις από ανθεκτικά μικρόβια είναι πολύ δύσκολο να θεραπευτούν.'
+            answers:
+                [
+                    'À l’hôpital, les infections à germes résistants sont très difficiles à soigner.',
+                    '[À l’hôpital|Dans les hôpitaux], les infections [à germes résistants|dues à des microbes résistants|causées par des microbes résistants|dues à des bactéries résistantes|causées par des bactéries résistantes|à bactéries résistantes] sont très difficiles à [soigner|traiter].',
+                ]
+
+          - id: antibiotics-13
+            type: gap
+            text: Τα ___ δεν είναι καραμέλες.
+            translation: 'Les antibiotiques, ce ne sont pas des bonbons.'
+            answers: [αντιβιοτικά]
+
+          - id: antibiotics-14
+            type: translate
+            from: fr
+            prompt: 'Lavez-vous les mains pour éviter les microbes.'
+            answers:
+                [
+                    Πλένετε τα χέρια σας για να αποφύγετε τα μικρόβια.,
+                    Πλύνε τα χέρια σου για να αποφύγεις τα μικρόβια.,
+                    Να πλένετε τα χέρια σας για να αποφεύγετε τα μικρόβια.,
+                ]
+
+          - id: antibiotics-15
+            type: speak
+            text: Δεν παίρνω ποτέ αντιβιοτικά χωρίς συνταγή.
+            translation: 'Je ne prends jamais d’antibiotiques sans ordonnance.'
+
+# The unit's graded reading: only words the course has taught so far.
+reading:
+    title: Τα αντιβιοτικά δεν είναι καραμέλες
+    text: |
+        Ήταν Σάββατο μεσημέρι, και περίμενα στην ουρά ενός φαρμακείου της γειτονιάς μου για να αγοράσω ένα σιρόπι για τον βήχα. Μπροστά μου, μια νεαρή μητέρα εξηγούσε στη φαρμακοποιό ότι ο γιος της είχε από το πρωί πυρετό και πονούσε ο λαιμός του. «Δώστε μου ένα αντιβιοτικό», είπε, «ό,τι του είχατε δώσει και τον χειμώνα. Ο παιδίατρος δεν απαντάει, και δεν θέλω να περιμένουμε ως τη Δευτέρα». Η φαρμακοποιός, ευγενικά αλλά σταθερά, της εξήγησε ότι χωρίς συνταγή δεν μπορεί να της δώσει αντιβιοτικό, και ότι ο πυρετός με πονόλαιμο είναι τις περισσότερες φορές ίωση. Η μητέρα έφυγε θυμωμένη. «Σε άλλο φαρμακείο μού δίνουν», είπε φεύγοντας. Δεν ξέρω αν βρήκε τελικά το αντιβιοτικό της. Ξέρω όμως ότι, αν το βρήκε, το παιδί της δεν έγινε καλά πιο γρήγορα, και ότι κάτι μικρό και αόρατο άλλαξε προς το χειρότερο στον κόσμο μας.
+        Ως γιατρός, βλέπω αυτή τη σκηνή σχεδόν κάθε εβδομάδα, με διάφορες παραλλαγές. Και κάθε φορά σκέφτομαι ότι η μητέρα αυτή δεν είναι ούτε αμελής ούτε ανεύθυνη. Αντίθετα, ανησυχεί για το παιδί της και θέλει να κάνει το καλύτερο. Απλώς πιστεύει, όπως πολλοί από εμάς, ότι το αντιβιοτικό είναι ένα δυνατό φάρμακο για κάθε δυνατή αρρώστια. Δυστυχώς, αυτό δεν ισχύει.
+        Ας ξεκινήσουμε από τα βασικά. Τα αντιβιοτικά σκοτώνουν τα βακτήρια, δηλαδή μικροοργανισμούς που ζουν μόνοι τους και μπορούν να προκαλέσουν λοιμώξεις, όπως μια ωτίτιδα, μια ουρολοίμωξη ή μια πνευμονία. Οι ιοί, όμως, που προκαλούν το κρυολόγημα, τη γρίπη και τις περισσότερες ιώσεις του λαιμού, είναι κάτι εντελώς διαφορετικό. Απέναντι σε αυτούς, τα αντιβιοτικά δεν κάνουν απολύτως τίποτα. Ένα παιδί με ίωση θα γίνει καλά σε τρεις με πέντε μέρες, είτε πάρει αντιβιοτικό είτε όχι. Αν πάρει, το μόνο που θα κερδίσει είναι οι παρενέργειες: διάρροια, πόνος στην κοιλιά, κάποιες φορές αλλεργία.
+        Το πρόβλημα, όμως, είναι πολύ μεγαλύτερο από ένα στομάχι που πονάει. Κάθε φορά που παίρνουμε αντιβιοτικό χωρίς λόγο, ή σταματάμε τη θεραπεία στη μέση επειδή νιώθουμε καλύτερα, δίνουμε στα βακτήρια του οργανισμού μας την ευκαιρία να «μάθουν» να αντιστέκονται. Τα πιο αδύναμα πεθαίνουν, αλλά τα πιο ανθεκτικά επιζούν και πολλαπλασιάζονται. Με τα χρόνια, δημιουργούνται μικρόβια στα οποία κανένα γνωστό φάρμακο δεν έχει πια αποτέλεσμα. Αυτό ονομάζουμε μικροβιακή αντοχή, και ο Παγκόσμιος Οργανισμός Υγείας τη θεωρεί μία από τις μεγαλύτερες απειλές για την ανθρωπότητα σε αυτόν τον αιώνα.
+        Η Ελλάδα, δυστυχώς, έχει θλιβερά πρωτεία σε αυτό το θέμα. Για πολλά χρόνια ήμασταν από τις χώρες της Ευρώπης με τη μεγαλύτερη κατανάλωση αντιβιοτικών ανά κάτοικο, και τα ελληνικά νοσοκομεία έχουν από τα υψηλότερα ποσοστά λοιμώξεων από ανθεκτικά μικρόβια. Σε μια μονάδα εντατικής θεραπείας, μια τέτοια λοίμωξη μπορεί να αποδειχτεί θανατηφόρα. Οι συνάδελφοί μου στα δημόσια νοσοκομεία το ξέρουν καλά: υπάρχουν πλέον ασθενείς για τους οποίους δεν έχουμε σχεδόν τίποτα να προσφέρουμε.
+        Πώς φτάσαμε ως εδώ; Οι αιτίες είναι πολλές, και οι γιατροί δεν είμαστε αθώοι. Η αυτοθεραπεία είναι μία από αυτές: το αντιβιοτικό που περίσσεψε από την προηγούμενη φορά, το κουτί που μας έδωσε ένας φίλος, ο φαρμακοποιός που «μας ξέρει». Μια άλλη είναι η πίεση που δέχονται οι γιατροί. Όταν ένας γονιός έρχεται στο ιατρείο εξαντλημένος, μετά από τρεις νύχτες χωρίς ύπνο, είναι πολύ πιο εύκολο να γράψεις ένα αντιβιοτικό από το να εξηγήσεις για είκοσι λεπτά γιατί δεν χρειάζεται. Και, τέλος, υπάρχει η ιδέα, βαθιά ριζωμένη στην κουλτούρα μας, ότι ένας «καλός» γιατρός είναι εκείνος που σου δίνει κάτι, και όχι εκείνος που σου λέει να περιμένεις.
+        Τα τελευταία χρόνια τα πράγματα έχουν αρχίσει να αλλάζουν. Με την ηλεκτρονική συνταγογράφηση, είναι πιο δύσκολο να πουληθεί αντιβιοτικό χωρίς συνταγή, και η κατανάλωση έχει μειωθεί. Τα νοσοκομεία εφαρμόζουν αυστηρότερα πρωτόκολλα, και οι νέοι γιατροί εκπαιδεύονται να συνταγογραφούν πιο προσεκτικά. Αλλά καμία αλλαγή δεν θα είναι αρκετή, αν δεν αλλάξουμε κι εμείς, οι ασθενείς και οι γονείς.
+        Γι' αυτό σας ζητάω τρία απλά πράγματα. Πρώτον, να παίρνετε αντιβιοτικό μόνο όταν το γράφει γιατρός, και ποτέ «για καλό και για κακό». Δεύτερον, όταν το παίρνετε, να ολοκληρώνετε τη θεραπεία όπως σας είπαν, ακόμα κι αν νιώθετε καλά από τη δεύτερη μέρα. Τρίτον, να μη δίνετε ποτέ στους άλλους, ούτε να παίρνετε από άλλους, αντιβιοτικά που περίσσεψαν. Ας μην ξεχνάμε ότι πριν από έναν αιώνα μια απλή πληγή μπορούσε να σκοτώσει. Τα αντιβιοτικά είναι ένα από τα μεγαλύτερα δώρα της επιστήμης στον άνθρωπο. Δεν είναι καραμέλες, και αν συνεχίσουμε να τα χρησιμοποιούμε σαν καραμέλες, τα παιδιά μας ίσως ζήσουν σε έναν κόσμο χωρίς αυτά.
+        Δρ Άννα Νικολάου, παθολόγος
+
+# The unit test: new sentences from the whole unit.
+test:
+    - id: medicine-test-01
+      type: choose
+      prompt: 'Στο κείμενο, γιατί η μητέρα στο φαρμακείο ζητούσε αντιβιοτικό;'
+      choices:
+          [
+              'Son enfant avait de la fièvre et mal à la gorge',
+              'Elle voulait l’emporter en vacances',
+              'Le médecin lui avait fait une ordonnance',
+          ]
+      answer: 'Son enfant avait de la fièvre et mal à la gorge'
+
+    - id: medicine-test-02
+      type: choose
+      prompt: Τι λέει η γιατρός για τους ιούς;
+      choices:
+          [
+              'Les antibiotiques ne font rien contre eux',
+              'Ce sont une sorte de bactéries',
+              'Ils ne sont pas du tout dangereux',
+          ]
+      answer: 'Les antibiotiques ne font rien contre eux'
+
+    - id: medicine-test-03
+      type: choose
+      prompt: Τι ζητάει η γιατρός από τους αναγνώστες στο τέλος;
+      choices:
+          [
+              'Ne prendre des antibiotiques que sur ordonnance et aller jusqu’au bout du traitement',
+              'Ne plus aller chez le médecin',
+              'Acheter des antibiotiques pour toute la famille',
+          ]
+      answer: 'Ne prendre des antibiotiques que sur ordonnance et aller jusqu’au bout du traitement'
+
+    - id: medicine-test-04
+      type: choose
+      from: fr
+      prompt: 'effets indésirables'
+      choices: [παρενέργειες, αντενδείξεις, συμπτώματα]
+      answer: παρενέργειες
+
+    - id: medicine-test-05
+      type: gap
+      text: Ο γιατρός μού έδωσε ___ για εξετάσεις αίματος.
+      translation: 'Le médecin m’a donné un bon pour une prise de sang.'
+      choices: [παραπεμπτικό, παραπεμπτικά, συνταγές]
+      answers: [παραπεμπτικό]
+
+    - id: medicine-test-06
+      type: gap
+      text: Τα βακτήρια γίνονται ___ στα αντιβιοτικά.
+      translation: 'Les bactéries deviennent résistantes aux antibiotiques.'
+      answers: [ανθεκτικά]
+
+    - id: medicine-test-07
+      type: listen
+      mode: pick
+      text: Ο παθολόγος με έστειλε σε καρδιολόγο.
+      translation: 'Le généraliste m’a envoyé chez un cardiologue.'
+      choices:
+          [
+              Ο παθολόγος με έστειλε σε καρδιολόγο.,
+              Ο καρδιολόγος με έστειλε σε παθολόγο.,
+              Ο παθολόγος με έστειλε σε δερματολόγο.,
+          ]
+
+    - id: medicine-test-08
+      type: listen
+      mode: type
+      text: Το φάρμακο λαμβάνεται μετά το φαγητό.
+      translation: 'Le médicament se prend après le repas.'
+
+    - id: medicine-test-09
+      type: translate
+      prompt: Η διάγνωση ήταν ωτίτιδα.
+      answers:
+          [
+              'Le diagnostic était une otite.',
+              'Le diagnostic, c’était une otite.',
+              'C’était une otite, selon le diagnostic.',
+          ]
+
+    - id: medicine-test-10
+      type: translate
+      prompt: Οι λίστες αναμονής στα δημόσια νοσοκομεία είναι μεγάλες.
+      answers:
+          [
+              'Les listes d’attente dans les hôpitaux publics sont longues.',
+              'Les listes d’attente [dans les|des] hôpitaux publics sont longues.',
+              'Dans les hôpitaux publics, les listes d’attente sont longues.',
+          ]
+
+    - id: medicine-test-11
+      type: translate
+      from: fr
+      prompt: 'Les antibiotiques n’aident pas contre le rhume.'
+      answers:
+          [
+              'Τα αντιβιοτικά [δεν|δε] βοηθούν στο κρυολόγημα.',
+              'Τα αντιβιοτικά [δεν|δε] βοηθάνε στο κρυολόγημα.',
+              Τα αντιβιοτικά δεν κάνουν τίποτα για το κρυολόγημα.,
+          ]
+
+    - id: medicine-test-12
+      type: translate
+      from: fr
+      prompt: 'Tenir hors de portée des enfants.'
+      answers: [Να φυλάσσεται μακριά από τα παιδιά.]
+
+    - id: medicine-test-13
+      type: build
+      from: fr
+      prompt: 'J’ai de la fièvre et de la toux.'
+      answer: Έχω πυρετό και βήχα.
+      distractors: [πυρετός, βήχας]
+
+    - id: medicine-test-14
+      type: speak
+      text: Πρέπει να ολοκληρώσετε τη θεραπεία.
+      translation: 'Vous devez aller jusqu’au bout du traitement.'
