@@ -1,0 +1,794 @@
+id: regrets
+title: If I had known
+description: Say what would have happened if things had gone differently, what you should or could have done, and talk about the big decisions of a life, with the past Konjunktiv II.
+cefr: B2
+
+words:
+    # Lesson had-known
+    - { text: gewusst, gloss: known (wissen), lemma: wissen }
+    - { text: gehabt, gloss: had (haben), lemma: haben }
+    - { text: wärt, gloss: (ihr) would be, lemma: sein, strict_accents: true }
+    - { text: hättet, gloss: (ihr) would have, lemma: haben, strict_accents: true }
+
+    # Lesson should-have
+    - { text: reservieren, gloss: to book; to reserve }
+    - { text: gekonnt, gloss: been able to (können); skilful }
+    - { text: gesollt, gloss: been supposed to (sollen) }
+    - { text: getan, gloss: done (tun), lemma: tun }
+
+    # Lesson almost
+    - { text: fast, gloss: almost; nearly }
+    - { text: beinahe, gloss: almost; nearly }
+    - { text: schaffen, gloss: to manage; to make it; to get (something) done }
+    - { text: geschafft, gloss: managed; made it (schaffen), lemma: schaffen }
+    - { text: schiefgehen, gloss: to go wrong }
+    - { text: schiefgegangen, gloss: gone wrong (schiefgehen), lemma: schiefgehen }
+    - { text: erwischen, gloss: to catch (a bus or train just in time) }
+    - { text: erwischt, gloss: caught (erwischen), lemma: erwischen }
+    - { text: gerade noch, gloss: only just; just in time }
+    - { text: hinfallen, gloss: to fall over; to fall down }
+    - { text: hingefallen, gloss: fallen over (hinfallen), lemma: hinfallen }
+    - { text: verlaufen, gloss: 'sich verlaufen: to get lost (on foot); (er, sie, es) gets lost' }
+    - { text: knapp, gloss: close; tight; only just (Das war knapp! That was close!) }
+
+    # Lesson if-only
+    - { text: losfuhr, gloss: '(ich, er, sie, es) set off; left (losfahren)', lemma: losfahren }
+    - { text: wünschte, gloss: '(ich, er, sie) wish (ich wünschte: I wish, about something not real)', lemma: wünschen }
+    - { text: mutig, gloss: brave; courageous }
+    - { text: mutige, gloss: brave (with an ending), lemma: mutig }
+    - { text: mutigen, gloss: brave (with an ending), lemma: mutig }
+    - { text: mutiger, gloss: braver (mutig), lemma: mutig }
+
+    # Lesson decisions
+    - { text: Entscheidung, gloss: 'die Entscheidung: decision (eine Entscheidung treffen: to make a decision)' }
+    - { text: entscheiden, gloss: 'to decide (sich entscheiden für, gegen: to decide on, against)' }
+    - { text: entschieden, gloss: decided (entscheiden), lemma: entscheiden }
+    - { text: bereuen, gloss: to regret }
+    - { text: bereue, gloss: (ich) regret, lemma: bereuen }
+    - { text: Mut, gloss: 'der Mut: courage' }
+    - { text: Risiko, gloss: 'das Risiko: risk' }
+    - { text: eingehen, gloss: 'ein Risiko eingehen: to take a risk' }
+    - { text: eingegangen, gloss: taken (a risk) (eingehen), lemma: eingehen }
+    - { text: kündigen, gloss: to quit (a job); to hand in your notice; to give notice }
+    - { text: gekündigt, gloss: quit; given notice (kündigen), lemma: kündigen }
+    - { text: hinterher, gloss: afterwards; with hindsight }
+    - { text: klug, gloss: clever; wise }
+    - { text: klüger, gloss: cleverer; wiser (klug), lemma: klug }
+    - { text: Lebens, gloss: 'of life; of (my, your…) life (das Leben in the genitive)', lemma: Leben }
+
+    # Reading
+    - { text: behalten, gloss: to keep }
+    - { text: Fotograf, gloss: 'der Fotograf: photographer' }
+    - {
+          text: Fotografen,
+          gloss: photographers; photographer (der Fotograf in every case but the nominative),
+          lemma: Fotograf,
+      }
+    - { text: Kamera, gloss: 'die Kamera: camera' }
+    - { text: Onkel, gloss: 'der Onkel: uncle' }
+    - { text: Dörfer, gloss: villages, lemma: Dorf }
+    - { text: überlegen, gloss: to think about; to consider }
+    - { text: überlegt, gloss: thought about; considered (überlegen), lemma: überlegen }
+    - { text: meinten, gloss: '(wir, sie, Sie) said; thought; meant', lemma: meinen }
+    - { text: verdiene, gloss: earns (in reported speech); (ich) earn, lemma: verdienen }
+    - { text: Vernünftiges, gloss: something sensible (etwas Vernünftiges), lemma: vernünftig }
+    - { text: vernünftig, gloss: sensible; reasonable }
+    - { text: Schalter, gloss: 'der Schalter: counter (in a bank or post office); switch' }
+    - { text: gäbe, gloss: 'would be; there would be (es gäbe: Konjunktiv II of es gibt)', lemma: geben }
+    - { text: bekannter, gloss: well-known; famous (with an ending), lemma: bekannt }
+    - { text: bekannt, gloss: well-known; famous; known }
+    - { text: enttäuscht, gloss: disappointed }
+    - { text: zurückgekommen, gloss: come back (zurückkommen), lemma: zurückkommen }
+    - { text: zurückkommen, gloss: to come back }
+    - { text: eigentlich, gloss: actually; really; in fact }
+    - { text: legen, gloss: to put; to lay (down flat) }
+    - { text: Rente, gloss: 'die Rente: pension (in Rente gehen: to retire)' }
+    - { text: lohne, gloss: is worth it (in reported speech; sich lohnen), lemma: lohnen }
+    - { text: lohnen, gloss: 'sich lohnen: to be worth it; to pay off' }
+    - { text: Talent, gloss: 'das Talent: talent' }
+    - { text: klappt, gloss: '(it) works out; goes well (klappen)', lemma: klappen }
+    - { text: klappen, gloss: to work out; to go well }
+    - { text: Chance, gloss: 'die Chance: chance; opportunity' }
+    - { text: selbst, gloss: yourself; myself; himself (and so on); even }
+    - { text: wählst, gloss: (du) choose; vote, lemma: wählen }
+    - { text: wählen, gloss: to choose; to vote; to dial }
+    - { text: stolz, gloss: 'proud (stolz auf: proud of)' }
+    - { text: falls, gloss: if; in case }
+    - { text: Dank, gloss: 'der Dank: thanks (vielen Dank: many thanks; thank you very much)' }
+    - { text: schreibst, gloss: (du) write, lemma: schreiben }
+    - { text: fragst, gloss: (du) ask, lemma: fragen }
+    - { text: sichere, gloss: safe; secure (with an ending), lemma: sicher }
+    - { text: einfache, gloss: simple; easy (with an ending), lemma: einfach }
+    - { text: durch, gloss: through; across }
+    - { text: also, gloss: so; therefore (not English also) }
+    - { text: passieren, gloss: to happen }
+    - { text: umziehst, gloss: (du) move house, lemma: umziehen }
+    - { text: entscheidest, gloss: (du) decide, lemma: entscheiden }
+    - { text: herzliche, gloss: 'warm; kind (with an ending; herzliche Grüße: best wishes)', lemma: herzlich }
+    - { text: was auch immer, gloss: whatever }
+
+lessons:
+    - id: had-known
+      title: If I had known…
+      tip: >-
+          To talk about the past as it didn't happen, German uses hätte or wäre with the past
+          participle at the end: Ich hätte dich angerufen, I would have called you. The verbs that
+          take sein in the Perfekt take wäre: Wir wären gekommen, we would have come. In a wenn
+          clause the participle comes before hätte or wäre, at the very end: Wenn ich das gewusst
+          hätte, wäre ich gekommen.
+      words: [gewusst, gehabt, wärt, hättet]
+      exercises:
+          - id: had-known-01
+            type: choose
+            prompt: Wenn ich das gewusst hätte, wäre ich gekommen.
+            choices:
+                [
+                    'If I had known that, I would have come.',
+                    'If I knew that, I would come.',
+                    'When I knew that, I came.',
+                ]
+            answer: If I had known that, I would have come.
+
+          - id: had-known-02
+            type: gap
+            text: Ich ___ dich angerufen, aber mein Handy war kaputt.
+            translation: I would have called you, but my phone was broken.
+            choices: [hätte, wäre, würde]
+            answers: [hätte]
+
+          - id: had-known-03
+            type: gap
+            text: Wir ___ gern länger geblieben.
+            translation: We would have liked to stay longer.
+            choices: [wären, hätten, würden]
+            answers: [wären]
+
+          - id: had-known-04
+            type: match
+            pairs:
+                - [gewusst, known]
+                - [gehabt, had]
+                - [geblieben, stayed]
+                - [geholfen, helped]
+                - [gekommen, come]
+
+          - id: had-known-05
+            type: translate
+            from: de
+            prompt: Ich hätte dir gern geholfen.
+            answers:
+                [
+                    'I would have [liked|loved] to help you.',
+                    'I would [gladly|happily] have helped you.',
+                    'I would have been [glad|happy] to help you.',
+                    'I would have helped you gladly.',
+                    'I would have liked to have helped you.',
+                ]
+
+          - id: had-known-06
+            type: translate
+            from: en
+            prompt: If I had known that, I would have come.
+            answers:
+                [
+                    'Wenn ich das gewusst hätte, [dann |]wäre ich gekommen.',
+                    'Hätte ich das gewusst, [dann |]wäre ich gekommen.',
+                    'Ich wäre gekommen, wenn ich das gewusst hätte.',
+                ]
+
+          - id: had-known-07
+            type: build
+            from: en
+            prompt: We would have gone to the seaside.
+            answer: Wir wären ans Meer gefahren.
+            distractors: [hätten, würden]
+
+          - id: had-known-08
+            type: listen
+            mode: type
+            text: Das hätte ich nicht gedacht.
+            translation: I wouldn't have thought so.
+
+          - id: had-known-09
+            type: gap
+            text: Wenn du früher gekommen ___, hättest du Tom gesehen.
+            translation: If you had come earlier, you would have seen Tom.
+            answers: [wärst]
+
+          - id: had-known-10
+            type: choose
+            from: en
+            prompt: She would have stayed.
+            choices: [Sie wäre geblieben., Sie hätte geblieben., Sie würde geblieben.]
+            answer: Sie wäre geblieben.
+
+          - id: had-known-11
+            type: translate
+            from: en
+            prompt: I would have bought the jacket, but it was too expensive.
+            answers: ['Ich hätte die Jacke gekauft, aber sie war zu teuer.']
+
+          - id: had-known-12
+            type: speak
+            text: Wenn ich Zeit gehabt hätte, wäre ich mitgekommen.
+            translation: If I'd had time, I would have come along.
+
+    - id: should-have
+      title: I should have said something
+      tip: >-
+          With a modal verb, the past Konjunktiv II takes hätte and two infinitives at the end, the
+          modal last: Ich hätte früher aufstehen sollen, I should have got up earlier. Du hättest
+          mich anrufen können, you could have called me. Das hättest du nicht sagen dürfen, you
+          shouldn't have said that. Hätte … müssen says that something would have been necessary:
+          Ich hätte mehr lernen müssen.
+      words: [reservieren, gekonnt, gesollt, getan]
+      exercises:
+          - id: should-have-01
+            type: choose
+            prompt: Ich hätte früher aufstehen sollen.
+            choices: ['I should have got up earlier.', 'I had to get up earlier.', 'I wanted to get up earlier.']
+            answer: I should have got up earlier.
+
+          - id: should-have-02
+            type: gap
+            text: Du hättest mich anrufen ___!
+            translation: You could have called me!
+            choices: [können, gekonnt, konntest]
+            answers: [können]
+
+          - id: should-have-03
+            type: gap
+            text: Wir hätten den Zug nehmen ___.
+            translation: We should have taken the train.
+            choices: [sollen, sollten, gesollt]
+            answers: [sollen]
+
+          - id: should-have-04
+            type: match
+            pairs:
+                - [Ich hätte fragen sollen., I should have asked.]
+                - [Ich hätte fragen können., I could have asked.]
+                - [Ich hätte fragen müssen., I would have had to ask.]
+                - [Ich hätte fragen dürfen., I would have been allowed to ask.]
+
+          - id: should-have-05
+            type: translate
+            from: de
+            prompt: Das hättest du nicht sagen sollen.
+            answers: ['You should not have said that.', 'You ought not to have said that.']
+
+          - id: should-have-06
+            type: translate
+            from: en
+            prompt: You could have told me that.
+            answers:
+                [
+                    'Das hättest du mir sagen können.',
+                    'Du hättest mir das [sagen|erzählen] können.',
+                    'Das hättest du mir erzählen können.',
+                    'Das hätten Sie mir sagen können.',
+                    'Sie hätten mir das sagen können.',
+                    'Das hättet ihr mir sagen können.',
+                    'Ihr hättet mir das sagen können.',
+                ]
+
+          - id: should-have-07
+            type: build
+            from: en
+            prompt: We should have booked a table.
+            answer: Wir hätten einen Tisch reservieren sollen.
+            distractors: [sollten, haben]
+
+          - id: should-have-08
+            type: listen
+            mode: type
+            text: Ich hätte mehr lernen müssen.
+            translation: I should have studied more.
+
+          - id: should-have-09
+            type: gap
+            text: Er hätte nicht so schnell fahren ___.
+            translation: He shouldn't have driven so fast.
+            answers: [sollen, dürfen]
+
+          - id: should-have-10
+            type: choose
+            from: en
+            prompt: I could have helped you.
+            choices: [Ich hätte dir helfen können., Ich könnte dir helfen., Ich konnte dir helfen.]
+            answer: Ich hätte dir helfen können.
+
+          - id: should-have-11
+            type: translate
+            from: en
+            prompt: We should have set off earlier.
+            answers: ['Wir hätten früher losfahren sollen.', 'Wir hätten früher [fahren|gehen] sollen.']
+
+          - id: should-have-12
+            type: translate
+            from: de
+            prompt: Was hätte ich denn tun sollen?
+            answers:
+                ['What [else |]should I have done?', 'What [else |]was I supposed to do?', 'What was I meant to do?']
+
+          - id: should-have-13
+            type: speak
+            text: Das hätte ich dir gleich sagen können.
+            translation: I could have told you that straight away.
+
+    - id: almost
+      title: That was close!
+      tip: >-
+          Fast and beinahe, almost and nearly, go with the past Konjunktiv II for something that
+          nearly happened but didn't: Ich hätte fast den Zug verpasst, I almost missed the train.
+          Ohne with a noun can take the place of a wenn clause: Ohne dich hätte ich das nicht
+          geschafft, I wouldn't have managed without you. Schaffen is a useful verb: to manage, to
+          make it, to get something done.
+      words:
+          [
+              fast,
+              beinahe,
+              schaffen,
+              geschafft,
+              schiefgehen,
+              schiefgegangen,
+              erwischen,
+              erwischt,
+              gerade noch,
+              hinfallen,
+              hingefallen,
+              verlaufen,
+              knapp,
+          ]
+      exercises:
+          - id: almost-01
+            type: choose
+            prompt: Ich hätte fast den Zug verpasst.
+            choices: ['I almost missed the train.', 'I missed the train.', 'I nearly took the wrong train.']
+            answer: I almost missed the train.
+
+          - id: almost-02
+            type: gap
+            text: Ohne dich ___ ich das nicht geschafft.
+            translation: I wouldn't have managed that without you.
+            choices: [hätte, wäre, habe]
+            answers: [hätte]
+
+          - id: almost-03
+            type: gap
+            text: Das ___ beinahe schiefgegangen.
+            translation: That nearly went wrong.
+            choices: [wäre, hätte, würde]
+            answers: [wäre]
+
+          - id: almost-04
+            type: match
+            pairs:
+                - [fast, almost]
+                - [geschafft, managed]
+                - [zum Glück, luckily]
+                - [gerade noch, only just]
+                - [knapp, close]
+
+          - id: almost-05
+            type: translate
+            from: de
+            prompt: Ohne deine Hilfe hätte ich das nicht geschafft.
+            answers:
+                [
+                    'Without your help I would not have managed [it|that].',
+                    'I would not have managed [it|that] without your help.',
+                    'Without your help I would not have made it.',
+                    'I would not have made it without your help.',
+                    'Without your help I could not have done [it|that].',
+                    'I could not have done [it|that] without your help.',
+                ]
+
+          - id: almost-06
+            type: translate
+            from: en
+            prompt: I almost forgot your birthday.
+            answers:
+                [
+                    '[Ich hätte fast|Ich hätte beinahe|Fast hätte ich|Beinahe hätte ich] deinen Geburtstag vergessen.',
+                    'Ich hätte deinen Geburtstag [fast|beinahe] vergessen.',
+                    'Ich habe [fast|beinahe] deinen Geburtstag vergessen.',
+                    'Ich habe deinen Geburtstag [fast|beinahe] vergessen.',
+                ]
+
+          - id: almost-07
+            type: build
+            from: en
+            prompt: We only just caught the bus.
+            answer: Wir haben den Bus gerade noch erwischt.
+            distractors: [hätten, fast]
+
+          - id: almost-08
+            type: listen
+            mode: pick
+            text: Beinahe wäre ich hingefallen.
+            translation: I almost fell over.
+            choices: [Beinahe wäre ich hingefallen., Beinahe hätte ich angefangen., Gerade bin ich hingefallen.]
+
+          - id: almost-09
+            type: gap
+            text: Fast ___ ich den Schlüssel vergessen.
+            translation: I almost forgot the key.
+            answers: [hätte]
+
+          - id: almost-10
+            type: choose
+            from: en
+            prompt: Without the map we would have got lost.
+            choices:
+                [
+                    Ohne die Karte hätten wir uns verlaufen.,
+                    Ohne die Karte haben wir uns verlaufen.,
+                    Ohne die Karte würden wir uns verlaufen.,
+                ]
+            answer: Ohne die Karte hätten wir uns verlaufen.
+
+          - id: almost-11
+            type: translate
+            from: en
+            prompt: That was close!
+            answers: ['Das war [aber |ganz schön |]knapp!']
+
+          - id: almost-12
+            type: speak
+            text: Zum Glück ist nichts passiert.
+            translation: Luckily nothing happened.
+
+    - id: wish-past
+      title: If only…
+      tip: >-
+          A wish about the past takes the past Konjunktiv II: Wenn ich nur mehr gelernt hätte! If
+          only I had studied more! Wenn can go, and then the verb comes first: Hätte ich nur mehr
+          gelernt! Doch makes the wish stronger: Wenn ich doch nur … Ich wünschte, I wish, is
+          followed by a plain clause in the Konjunktiv II: Ich wünschte, du wärst hier. Ich
+          wünschte, ich hätte das nie gesagt.
+      words: [wünschte, mutig, mutige, mutigen, mutiger, losfuhr]
+      exercises:
+          - id: wish-past-01
+            type: choose
+            prompt: Hätte ich nur mehr Zeit gehabt!
+            choices: ['If only I had had more time!', 'I had more time.', 'If I have more time…']
+            answer: If only I had had more time!
+
+          - id: wish-past-02
+            type: gap
+            text: Wenn ich nur früher ___ wäre!
+            translation: If only I had set off earlier!
+            choices: [losgefahren, losfahren, losfuhr]
+            answers: [losgefahren]
+
+          - id: wish-past-03
+            type: gap
+            text: Ich wünschte, du ___ hier.
+            translation: I wish you were here.
+            choices: [wärst, bist, warst]
+            answers: [wärst]
+
+          - id: wish-past-04
+            type: match
+            pairs:
+                - [wünschte, wish]
+                - [mutig, brave]
+                - [nie, never]
+                - [gewusst, known]
+                - [damals, back then]
+
+          - id: wish-past-05
+            type: translate
+            from: de
+            prompt: Wenn ich das nur nicht gesagt hätte!
+            answers: ["If only I [had not|hadn't] said that!", "I wish I [had not|hadn't] said that!"]
+
+          - id: wish-past-06
+            type: translate
+            from: en
+            prompt: I wish I had more time.
+            answers: ['Ich wünschte, ich hätte mehr Zeit.', 'Ich wünschte mir, ich hätte mehr Zeit.']
+
+          - id: wish-past-07
+            type: build
+            from: en
+            prompt: If only I had listened to you!
+            answer: Hätte ich nur auf dich gehört!
+            distractors: [wäre, habe]
+
+          - id: wish-past-08
+            type: listen
+            mode: type
+            text: Wenn wir doch nur ein bisschen mehr Geld gehabt hätten!
+            translation: If only we had had a bit more money!
+
+          - id: wish-past-09
+            type: gap
+            text: ___ ich das nur früher gewusst!
+            translation: If only I had known that sooner!
+            answers: [Hätte]
+
+          - id: wish-past-10
+            type: choose
+            from: en
+            prompt: I wish I had studied medicine.
+            choices:
+                [
+                    'Ich wünschte, ich hätte Medizin studiert.',
+                    'Ich wünschte, ich habe Medizin studiert.',
+                    'Ich wünschte, ich wäre Medizin studiert.',
+                ]
+            answer: Ich wünschte, ich hätte Medizin studiert.
+
+          - id: wish-past-11
+            type: translate
+            from: en
+            prompt: If only you had come with us!
+            answers:
+                [
+                    'Wenn du [doch |]nur mitgekommen wärst!',
+                    'Wärst du [doch |]nur mitgekommen!',
+                    'Wenn ihr [doch |]nur mitgekommen wärt!',
+                    'Wärt ihr [doch |]nur mitgekommen!',
+                    'Wenn Sie [doch |]nur mitgekommen wären!',
+                    'Wären Sie [doch |]nur mitgekommen!',
+                ]
+
+          - id: wish-past-12
+            type: speak
+            text: Ich wünschte, ich wäre damals mutiger gewesen.
+            translation: I wish I had been braver back then.
+
+    - id: decisions
+      title: The decision of a lifetime
+      tip: >-
+          Eine Entscheidung treffen is to make a decision: German makes decisions with treffen, not
+          machen. Sich entscheiden für or gegen is to decide on or against something: Ich habe mich
+          für Wien entschieden. Bereuen, to regret, takes a plain object: Ich bereue nichts. And a
+          saying for every regret: Hinterher ist man immer klüger, it's easy to be wise after the
+          event.
+      words:
+          [
+              Entscheidung,
+              entscheiden,
+              entschieden,
+              bereuen,
+              bereue,
+              Mut,
+              Risiko,
+              eingehen,
+              eingegangen,
+              kündigen,
+              gekündigt,
+              hinterher,
+              klug,
+              klüger,
+              Lebens,
+              behalten,
+              Fotograf,
+              Fotografen,
+              Kamera,
+              Onkel,
+              Dörfer,
+              überlegen,
+              überlegt,
+              meinten,
+              verdiene,
+              Vernünftiges,
+              vernünftig,
+              Schalter,
+              gäbe,
+              bekannter,
+              bekannt,
+              enttäuscht,
+              zurückgekommen,
+              zurückkommen,
+              eigentlich,
+              legen,
+              Rente,
+              lohne,
+              lohnen,
+              Talent,
+              klappt,
+              klappen,
+              Chance,
+              selbst,
+              wählst,
+              wählen,
+              stolz,
+              falls,
+              Dank,
+              schreibst,
+              fragst,
+              sichere,
+              einfache,
+              durch,
+              also,
+              passieren,
+              umziehst,
+              entscheidest,
+              herzliche,
+              was auch immer,
+          ]
+      exercises:
+          - id: decisions-01
+            type: choose
+            prompt: Ich bereue nichts.
+            choices: ['I regret nothing.', "I don't remember anything.", "I'm not afraid of anything."]
+            answer: I regret nothing.
+
+          - id: decisions-02
+            type: gap
+            text: Wir müssen bald eine Entscheidung ___.
+            translation: We have to make a decision soon.
+            choices: [treffen, machen, tun]
+            answers: [treffen]
+
+          - id: decisions-03
+            type: gap
+            text: Sie hat sich ___ das Studium in Wien entschieden.
+            translation: She decided to study in Vienna.
+            choices: [für, über, an]
+            answers: [für]
+
+          - id: decisions-04
+            type: match
+            pairs:
+                - [Entscheidung, decision]
+                - [bereuen, to regret]
+                - [Mut, courage]
+                - [Risiko, risk]
+                - [kündigen, to quit (a job)]
+
+          - id: decisions-05
+            type: translate
+            from: de
+            prompt: Er hat seine Stelle gekündigt und ist nach Wien gezogen.
+            answers:
+                [
+                    'He [quit|left] his job and moved to Vienna.',
+                    'He has [quit|left] his job and [has |]moved to Vienna.',
+                    'He resigned and moved to Vienna.',
+                    'He handed in his notice and moved to Vienna.',
+                ]
+
+          - id: decisions-06
+            type: translate
+            from: en
+            prompt: I don't regret the decision.
+            answers: ['Ich bereue die Entscheidung nicht.', 'Die Entscheidung bereue ich nicht.']
+
+          - id: decisions-07
+            type: build
+            from: en
+            prompt: You need courage for that.
+            answer: Dafür braucht man Mut.
+            answers: [Man braucht Mut dafür.]
+            distractors: [mutig, brauchst]
+
+          - id: decisions-08
+            type: listen
+            mode: type
+            text: Hinterher ist man immer klüger.
+            translation: It's easy to be wise after the event.
+
+          - id: decisions-09
+            type: gap
+            text: Ich habe mich gegen die Stelle in Hamburg ___.
+            translation: I decided against the job in Hamburg.
+            answers: [entschieden]
+
+          - id: decisions-10
+            type: choose
+            from: en
+            prompt: She made a brave decision.
+            choices:
+                [
+                    Sie hat eine mutige Entscheidung getroffen.,
+                    Sie hat eine mutige Entscheidung getan.,
+                    Sie hat einen mutigen Entscheidung getroffen.,
+                ]
+            answer: Sie hat eine mutige Entscheidung getroffen.
+
+          - id: decisions-11
+            type: translate
+            from: en
+            prompt: Would you have taken the risk? (to a friend)
+            answers: ['Wärst du das Risiko eingegangen?', 'Hättest du das Risiko auf dich genommen?']
+
+          - id: decisions-12
+            type: speak
+            text: Das war die beste Entscheidung meines Lebens.
+            translation: That was the best decision of my life.
+
+reading:
+    title: Brief an Sara
+    text: |
+        Liebe Sara,
+        vielen Dank für deinen langen Brief. Du schreibst, dass du eine wichtige Entscheidung treffen musst: Sollst du deine sichere Stelle bei der Bank in Zürich behalten oder in Wien Musik studieren? Und du fragst mich, was ich an deiner Stelle tun würde. Eine einfache Antwort habe ich nicht, aber ich kann dir erzählen, wie es bei mir war.
+        Als ich so alt war wie du, wollte ich Fotograf werden. Ich hatte eine alte Kamera von meinem Onkel und bin jedes Wochenende mit dem Fahrrad durch die Dörfer gefahren, um Bilder zu machen. Ein Freund von mir hatte damals eine Stelle bei einer Zeitung in Hamburg gefunden, und er sagte: "Komm doch mit! Die suchen noch Fotografen." Ich habe lange überlegt. Aber meine Eltern meinten, ein Fotograf verdiene zu wenig Geld, und ich solle lieber etwas Vernünftiges lernen. Also bin ich geblieben und habe eine Ausbildung bei der Post gemacht.
+        Ich will mich nicht beschweren. Ich hatte vierzig Jahre lang eine gute Arbeit, nette Kollegen und genug Geld für unsere Familie. Ohne diese Stelle hätte ich deine Oma nicht kennengelernt, denn sie arbeitete am Schalter neben mir. Und ohne deine Oma gäbe es deine Mutter nicht, und dich auch nicht. Schon deshalb bereue ich meine Entscheidung nicht.
+        Trotzdem denke ich manchmal darüber nach, wie mein Leben gewesen wäre, wenn ich damals nach Hamburg gegangen wäre. Vielleicht wäre ich ein bekannter Fotograf geworden. Vielleicht hätte ich aber auch nach einem Jahr keine Arbeit mehr gehabt und wäre enttäuscht nach Hause zurückgekommen. Das weiß niemand. Hinterher ist man immer klüger, sagt man. Aber eigentlich stimmt das nicht: Hinterher weiß man nur, was passiert ist, nicht, was hätte passieren können.
+        Eines habe ich aber gelernt: Ich hätte die Kamera nicht in den Schrank legen sollen. Ich hätte neben der Arbeit weiter fotografieren können, am Wochenende, im Urlaub, nur für mich. Erst als ich in Rente gegangen bin, habe ich wieder damit angefangen. Fast dreißig Jahre habe ich verloren, nur weil ich dachte, es lohne sich nicht.
+        Du hast Talent, liebe Sara, und du bist jung. Wenn es in Wien nicht klappt, kannst du immer noch zurückkommen. Eine Stelle bei einer Bank findet man überall, eine zweite Chance für einen Traum nicht so leicht. Aber entscheiden musst du selbst. Was auch immer du wählst, ich bin stolz auf dich.
+        Schreib mir bald, wie es dir geht. Und komm mich besuchen, bevor du umziehst, falls du dich für Wien entscheidest!
+        Herzliche Grüße
+        dein Opa
+
+test:
+    - id: regrets-test-01
+      type: gap
+      text: Wenn ich das gewusst ___, wäre ich gekommen.
+      translation: If I had known that, I would have come.
+      choices: [hätte, wäre, würde]
+      answers: [hätte]
+
+    - id: regrets-test-02
+      type: choose
+      prompt: Du hättest mich fragen sollen.
+      choices: ['You should have asked me.', 'You asked me.', 'You can ask me.']
+      answer: You should have asked me.
+
+    - id: regrets-test-03
+      type: translate
+      from: en
+      prompt: We would have stayed at home.
+      answers: ['Wir wären zu Hause geblieben.']
+
+    - id: regrets-test-04
+      type: gap
+      text: Ich hätte fast den Bus ___.
+      translation: I almost missed the bus.
+      answers: [verpasst]
+
+    - id: regrets-test-05
+      type: translate
+      from: de
+      prompt: Hätte ich nur mehr Zeit gehabt!
+      answers: ['If only I had had more time!', 'I wish I had had more time!']
+
+    - id: regrets-test-06
+      type: build
+      from: en
+      prompt: You could have called me.
+      answer: Du hättest mich anrufen können.
+      distractors: [konntest, gekonnt]
+
+    - id: regrets-test-07
+      type: listen
+      mode: type
+      text: Ohne dich hätten wir das nicht geschafft.
+      translation: We wouldn't have managed without you.
+
+    - id: regrets-test-08
+      type: choose
+      from: en
+      prompt: I wish you were here.
+      choices: ['Ich wünschte, du wärst hier.', 'Ich wünschte, du bist hier.', 'Ich wünschte, du warst hier.']
+      answer: Ich wünschte, du wärst hier.
+
+    - id: regrets-test-09
+      type: gap
+      text: Sie ___ gern mitgekommen.
+      translation: She would have liked to come along.
+      choices: [wäre, hätte, würde]
+      answers: [wäre]
+
+    - id: regrets-test-10
+      type: translate
+      from: en
+      prompt: I've made a decision.
+      answers: ['Ich habe eine Entscheidung getroffen.', 'Ich habe mich entschieden.']
+
+    - id: regrets-test-11
+      type: translate
+      from: de
+      prompt: Das hättest du nicht tun sollen.
+      answers: ['You should not have done that.', 'You ought not to have done that.']
+
+    - id: regrets-test-12
+      type: gap
+      text: Wir ___ früher losfahren sollen.
+      translation: We should have set off earlier.
+      answers: [hätten]
