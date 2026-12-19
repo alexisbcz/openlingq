@@ -1,0 +1,551 @@
+id: family
+title: La famille et le travail
+description: Parler de sa famille avec mon, ton, son, dire où les gens habitent et ce qu’ils font, et les décrire.
+cefr: A1
+
+words:
+    # Lesson family
+    - { text: famiglia, gloss: famille }
+    - { text: padre, gloss: père }
+    - { text: madre, gloss: mère }
+    - { text: fratello, gloss: frère }
+    - { text: sorella, gloss: sœur }
+    - { text: fratelli, gloss: frères ; frères et sœurs, lemma: fratello }
+    - { text: sorelle, gloss: sœurs, lemma: sorella }
+    - { text: genitori, gloss: parents (le père et la mère) }
+    - { text: mio, gloss: mon ; le mien }
+    - { text: mia, gloss: ma ; la mienne, lemma: mio }
+    - { text: o, gloss: ou }
+
+    # Lesson yours
+    - { text: figlio, gloss: fils ; enfant }
+    - { text: figlia, gloss: fille (l’enfant) }
+    - { text: figli, gloss: fils ; enfants (fils et filles), lemma: figlio }
+    - { text: marito, gloss: mari }
+    - { text: moglie, gloss: femme ; épouse }
+    - { text: nonno, gloss: grand-père }
+    - { text: nonna, gloss: grand-mère }
+    - { text: nonni, gloss: grands-parents ; grands-pères, lemma: nonno }
+    - { text: miei, gloss: mes ; les miens, lemma: mio }
+    - { text: tuo, gloss: ton ; le tien }
+    - { text: tua, gloss: ta ; la tienne, lemma: tuo }
+    - { text: tuoi, gloss: tes ; les tiens, lemma: tuo }
+    - { text: suo, gloss: son ; votre (vouvoiement) }
+    - { text: sua, gloss: sa ; votre (vouvoiement), lemma: suo }
+
+    # Lesson live
+    - { text: parlare, gloss: parler }
+    - { text: parlo, gloss: je parle, lemma: parlare }
+    - { text: parli, gloss: tu parles, lemma: parlare }
+    - { text: parla, gloss: il parle ; elle parle ; vous parlez (vouvoiement), lemma: parlare }
+    - { text: parliamo, gloss: nous parlons, lemma: parlare }
+    - { text: parlate, gloss: vous parlez (à plusieurs), lemma: parlare }
+    - { text: parlano, gloss: ils parlent ; elles parlent, lemma: parlare }
+    - { text: abitare, gloss: habiter }
+    - { text: abito, gloss: j’habite, lemma: abitare }
+    - { text: abiti, gloss: tu habites, lemma: abitare }
+    - { text: abita, gloss: il habite ; elle habite ; vous habitez (vouvoiement), lemma: abitare }
+    - { text: abitiamo, gloss: nous habitons, lemma: abitare }
+    - { text: abitano, gloss: ils habitent ; elles habitent, lemma: abitare }
+    - { text: in, gloss: 'en ; dans ; à (devant un pays, un lieu)' }
+    - { text: con, gloss: avec }
+    - { text: spagnolo, gloss: espagnol ; l’espagnol (la langue) }
+
+    # Lesson work
+    - { text: lavorare, gloss: travailler }
+    - { text: lavoro, gloss: je travaille ; le travail ; l’emploi, lemma: lavorare }
+    - { text: lavori, gloss: tu travailles, lemma: lavorare }
+    - { text: lavora, gloss: il travaille ; elle travaille ; vous travaillez (vouvoiement), lemma: lavorare }
+    - { text: lavoriamo, gloss: nous travaillons, lemma: lavorare }
+    - { text: lavorano, gloss: ils travaillent ; elles travaillent, lemma: lavorare }
+    - { text: che, gloss: que ; quoi ; quel ; qui }
+    - { text: fare, gloss: faire }
+    - { text: fai, gloss: tu fais, lemma: fare }
+    - { text: fa, gloss: il fait ; elle fait ; vous faites (vouvoiement) ; il y a (due anni fa), lemma: fare }
+    - { text: che lavoro fai, gloss: 'qu’est-ce que tu fais dans la vie ?' }
+    - { text: insegnante, gloss: enseignant ; enseignante ; professeur }
+    - { text: medico, gloss: médecin }
+    - { text: ospedale, gloss: hôpital }
+    - { text: negozio, gloss: magasin ; boutique }
+    - { text: banca, gloss: banque }
+
+    # Lesson looks
+    - { text: alto, gloss: grand (de taille) ; haut }
+    - { text: alta, gloss: grande (de taille) ; haute, lemma: alto }
+    - { text: alti, gloss: grands (de taille) ; hauts, lemma: alto }
+    - { text: basso, gloss: petit (de taille) ; bas }
+    - { text: bassa, gloss: petite (de taille) ; basse, lemma: basso }
+    - { text: giovane, gloss: jeune }
+    - { text: giovani, gloss: jeunes ; les jeunes, lemma: giovane }
+    - { text: bello, gloss: beau ; joli }
+    - { text: bella, gloss: belle ; jolie, lemma: bello }
+    - { text: sposato, gloss: marié }
+    - { text: sposata, gloss: mariée, lemma: sposato }
+    - { text: un po', gloss: un peu }
+    - { text: po', gloss: peu (dans un po') }
+
+lessons:
+    - id: my-family
+      title: Ma famille
+      tip: >-
+          Mio et mia s’accordent avec ce que l’on possède, comme « mon » et « ma » :
+          mio padre, mia madre. Devant un seul membre de la famille, il n’y a pas
+          d’article : mio fratello, mia sorella. Fratelli veut dire « frères », ou
+          « frères et sœurs ».
+      words: [famiglia, padre, madre, fratello, sorella, fratelli, sorelle, genitori, mio, mia, o]
+      exercises:
+          - {
+                id: my-family-01,
+                type: choose,
+                prompt: mia madre,
+                choices: [ma mère, mon père, ma sœur],
+                answer: ma mère,
+            }
+          - id: my-family-02
+            type: match
+            pairs: [[padre, père], [madre, mère], [fratello, frère], [sorella, sœur]]
+          - id: my-family-03
+            type: gap
+            text: ___ padre è di Palermo.
+            translation: Mon père est de Palerme.
+            choices: [Mio, Mia]
+            answers: [Mio]
+          - {
+                id: my-family-04,
+                type: translate,
+                from: it,
+                prompt: Mia sorella si chiama Anna.,
+                answers: [Ma sœur s’appelle Anna.],
+            }
+          - id: my-family-05
+            type: build
+            from: fr
+            prompt: Ma sœur et mon frère sont de Turin.
+            answer: Mia sorella e mio fratello sono di Torino.
+            distractors: [madre, è]
+          - id: my-family-06
+            type: listen
+            mode: pick
+            text: Ho due fratelli.
+            translation: J’ai deux frères.
+            choices: [Ho due fratelli., Ho due sorelle., Ho dieci fratelli.]
+          - id: my-family-07
+            type: translate
+            from: fr
+            prompt: Mon frère est étudiant.
+            answers: [Mio fratello è uno studente., Mio fratello è studente.]
+          - id: my-family-08
+            type: choose
+            from: fr
+            prompt: Tu as des frères et sœurs ?
+            choices: ['Hai fratelli o sorelle?', 'Hai fratelli e genitori?', 'Ha fratelli o sorelle?']
+            answer: 'Hai fratelli o sorelle?'
+          - {
+                id: my-family-09,
+                type: gap,
+                text: Ecco la ___ di Marco.,
+                translation: Voici la famille de Marco.,
+                answers: [famiglia],
+            }
+          - id: my-family-10
+            type: translate
+            from: it
+            prompt: Mia madre è italiana e mio padre è inglese.
+            answers: [Ma mère est italienne et mon père est anglais.]
+          - id: my-family-11
+            type: speak
+            text: Questa è mia sorella Giulia.
+            translation: Voici ma sœur Giulia.
+
+    - id: yours
+      title: Ta famille, sa famille
+      tip: >-
+          Partout ailleurs, l’italien met l’article devant le possessif, ce que le
+          français ne fait jamais : il mio libro, « mon livre » ; la tua casa, « ta
+          maison » ; et aussi avec la famille au pluriel : i miei nonni, i tuoi figli.
+          Suo et sua s’accordent avec ce que l’on possède, exactement comme « son »
+          et « sa » : sua moglie, « sa femme » ; suo marito, « son mari ». Ils servent
+          aussi de « votre » quand on vouvoie.
+      words: [figlio, figlia, figli, marito, moglie, nonno, nonna, nonni, miei, tuo, tua, tuoi, suo, sua]
+      exercises:
+          - {
+                id: yours-01,
+                type: choose,
+                prompt: tuo figlio,
+                choices: [ton fils, ta fille, mon fils],
+                answer: ton fils,
+            }
+          - id: yours-02
+            type: match
+            pairs: [[marito, mari], [moglie, épouse], [nonno, grand-père], [figlia, fille]]
+          - id: yours-03
+            type: gap
+            text: Come si chiama ___ moglie, signor Moretti?
+            translation: Comment s’appelle votre femme, monsieur Moretti ?
+            choices: [sua, suo, tua]
+            answers: [sua]
+          - id: yours-04
+            type: gap
+            text: Ecco ___ miei nonni.
+            translation: Voici mes grands-parents.
+            choices: [i, gli, le]
+            answers: [i]
+          - id: yours-05
+            type: translate
+            from: it
+            prompt: Paolo e sua moglie sono di Venezia.
+            answers: ['Paolo et sa [femme|épouse] sont de Venise.']
+          - id: yours-06
+            type: build
+            from: fr
+            prompt: Ta maison est très grande.
+            answer: La tua casa è molto grande.
+            distractors: [tuo, sua]
+          - id: yours-07
+            type: listen
+            mode: type
+            text: Il suo telefono è nuovo.
+            translation: Son téléphone est neuf.
+          - id: yours-08
+            type: translate
+            from: fr
+            prompt: Quel âge ont tes enfants ?
+            answers: ['Quanti anni hanno i tuoi figli?', 'I tuoi figli quanti anni hanno?']
+          - {
+                id: yours-09,
+                type: choose,
+                from: fr,
+                prompt: son mari,
+                choices: [suo marito, sua marito, il suo marito],
+                answer: suo marito,
+            }
+          - { id: yours-10, type: translate, from: fr, prompt: Anna est ma fille., answers: [Anna è mia figlia.] }
+          - id: yours-11
+            type: speak
+            text: Mia nonna ha due figli e una figlia.
+            translation: Ma grand-mère a deux fils et une fille.
+
+    - id: live
+      title: Où habites-tu ?
+      tip: >-
+          La plupart des verbes finissent en -are, comme les verbes français en -er.
+          On enlève -are et on ajoute -o, -i, -a, -iamo, -ate, -ano : parlo, parli,
+          parla, parliamo, parlate, parlano. À la forme en -ano, l’accent reste où il
+          était : PARlano, Abitano. Comme « à » et « en », on dit a devant une ville
+          et in devant un pays : abito a Roma, in Italia.
+      words:
+          [
+              parlare,
+              parlo,
+              parli,
+              parla,
+              parliamo,
+              parlate,
+              parlano,
+              abitare,
+              abito,
+              abiti,
+              abita,
+              abitiamo,
+              abitano,
+              in,
+              con,
+              spagnolo,
+          ]
+      exercises:
+          - id: live-01
+            type: choose
+            prompt: Abito a Milano.
+            choices: [J’habite à Milan., Je travaille à Milan., Nous habitons à Milan.]
+            answer: J’habite à Milan.
+          - id: live-02
+            type: match
+            pairs: [[parlo, je parle], [parli, tu parles], [parliamo, nous parlons], [parlano, ils parlent]]
+          - id: live-03
+            type: gap
+            text: 'Dove ___ i tuoi genitori?'
+            translation: Où habitent tes parents ?
+            choices: [abitano, abitiamo, abita]
+            answers: [abitano]
+          - id: live-04
+            type: translate
+            from: it
+            prompt: Parli italiano?
+            answers: ['[Tu parles|Parles-tu|Est-ce que tu parles] italien ?']
+          - {
+                id: live-05,
+                type: build,
+                from: fr,
+                prompt: Nous habitons en Italie.,
+                answer: Abitiamo in Italia.,
+                distractors: [a, abitano],
+            }
+          - id: live-06
+            type: listen
+            mode: pick
+            text: Mio fratello parla francese.
+            translation: Mon frère parle français.
+            choices: [Mio fratello parla francese., Mio fratello parla spagnolo., Mia sorella parla francese.]
+          - id: live-07
+            type: translate
+            from: fr
+            prompt: Où habites-tu ?
+            answers: ['Dove abiti?', 'Tu dove abiti?', 'Dove abiti tu?']
+          - id: live-08
+            type: gap
+            text: Voi ___ inglese?
+            translation: Vous parlez anglais ? (à plusieurs)
+            answers: [parlate]
+          - id: live-09
+            type: translate
+            from: fr
+            prompt: Ma sœur habite à Londres, mais elle parle espagnol.
+            answers: ['Mia sorella abita a Londra, ma [lei |]parla spagnolo.']
+          - id: live-10
+            type: choose
+            from: fr
+            prompt: Elle habite à Turin.
+            choices: [Abita a Torino., Abito a Torino., Abita in Torino.]
+            answer: Abita a Torino.
+          - id: live-11
+            type: speak
+            text: Abito a Firenze con la mia famiglia.
+            translation: J’habite à Florence avec ma famille.
+
+    - id: work
+      title: Qu’est-ce que tu fais dans la vie ?
+      tip: >-
+          Che lavoro fai? demande à un ami ce qu’il fait dans la vie ; quand on
+          vouvoie, Che lavoro fa? Comme en français, le métier se dit sans article :
+          sono medico, « je suis médecin » ; è insegnante. Lavoro, c’est « je
+          travaille », et aussi « le travail ». Beaucoup de lieux prennent in sans
+          article : in banca, « à la banque » ; in ufficio, « au bureau » ; in
+          ospedale, « à l’hôpital ».
+      words:
+          [
+              lavorare,
+              lavoro,
+              lavori,
+              lavora,
+              lavoriamo,
+              lavorano,
+              che,
+              fare,
+              fai,
+              fa,
+              che lavoro fai,
+              insegnante,
+              medico,
+              ospedale,
+              negozio,
+              banca,
+          ]
+      exercises:
+          - id: work-01
+            type: choose
+            prompt: 'Che lavoro fai?'
+            choices: ['Qu’est-ce que tu fais dans la vie ?', 'Où habites-tu ?', 'Où travailles-tu ?']
+            answer: 'Qu’est-ce que tu fais dans la vie ?'
+          - id: work-02
+            type: match
+            pairs: [[medico, médecin], [insegnante, enseignant], [negozio, magasin], [banca, banque]]
+          - id: work-03
+            type: gap
+            text: Mio marito ___ in ospedale.
+            translation: Mon mari travaille à l’hôpital.
+            choices: [lavora, lavoro, lavori]
+            answers: [lavora]
+          - id: work-04
+            type: translate
+            from: it
+            prompt: Sono insegnante.
+            answers: ['Je suis [enseignant|enseignante|professeur|professeure|prof].']
+          - {
+                id: work-05,
+                type: build,
+                from: fr,
+                prompt: 'Où travailles-tu ?',
+                answer: 'Dove lavori?',
+                distractors: [lavora, abiti],
+            }
+          - id: work-06
+            type: listen
+            mode: type
+            text: Lavoriamo in un negozio.
+            translation: Nous travaillons dans un magasin.
+          - id: work-07
+            type: translate
+            from: fr
+            prompt: Ma mère est médecin.
+            answers: [Mia madre è medico., Mia madre fa il medico.]
+          - id: work-08
+            type: choose
+            from: fr
+            prompt: Que faites-vous dans la vie ? (vouvoiement)
+            choices: ['Che lavoro fa?', 'Che lavoro fai?', 'Dove lavori?']
+            answer: 'Che lavoro fa?'
+          - id: work-09
+            type: translate
+            from: it
+            prompt: Lavoro in banca a Milano.
+            answers: ['Je travaille [dans une banque|à la banque] à Milan.']
+          - id: work-10
+            type: gap
+            text: I miei genitori ___ in ufficio.
+            translation: Mes parents travaillent au bureau.
+            answers: [lavorano]
+          - id: work-11
+            type: speak
+            text: Sono medico e lavoro in ospedale.
+            translation: Je suis médecin et je travaille à l’hôpital.
+
+    - id: looks
+      title: Grand, jeune, marié
+      tip: >-
+          Attention à la taille des gens : « grand » se dit alto et « petit » basso.
+          Grande et piccolo parlent plutôt des choses, ou de l’âge : un ragazzo alto
+          est un garçon grand, un ragazzo grande un garçon déjà grand. Bello, « beau »,
+          se dit des gens comme des choses. Un po' veut dire « un peu » : è un po'
+          basso, « il est un peu petit ». Sposato s’accorde comme tout adjectif :
+          Anna è sposata con Luca, « Anna est mariée avec Luca ».
+      words: [alto, alta, basso, bassa, giovane, giovani, bello, bella, sposato, sposata, un po', po', alti]
+      exercises:
+          - id: looks-01
+            type: choose
+            prompt: Mio fratello è alto.
+            choices: [Mon frère est grand., Mon frère est petit., Mon frère est jeune.]
+            answer: Mon frère est grand.
+          - { id: looks-02, type: match, pairs: [[alto, grand], [basso, petit], [giovane, jeune], [sposato, marié]] }
+          - id: looks-03
+            type: gap
+            text: Mia nonna è ___ ma molto simpatica.
+            translation: Ma grand-mère est petite mais très sympathique.
+            choices: [bassa, basso]
+            answers: [bassa]
+          - id: looks-04
+            type: translate
+            from: it
+            prompt: 'Giulia è sposata con un medico.'
+            answers: ['Giulia est mariée [à|avec] un médecin.']
+          - {
+                id: looks-05,
+                type: build,
+                from: fr,
+                prompt: Il est un peu petit.,
+                answer: "È un po' basso.",
+                distractors: [bassa, alto],
+            }
+          - id: looks-06
+            type: listen
+            mode: pick
+            text: I miei genitori sono giovani.
+            translation: Mes parents sont jeunes.
+            choices: [I miei genitori sono giovani., I miei genitori sono alti., I miei nonni sono giovani.]
+          - {
+                id: looks-07,
+                type: translate,
+                from: fr,
+                prompt: Ta sœur est très belle.,
+                answers: [Tua sorella è molto bella.],
+            }
+          - id: looks-08
+            type: choose
+            from: fr
+            prompt: Elle est grande et jeune.
+            choices: [È alta e giovane., È alto e giovane., È alta e giovani.]
+            answer: È alta e giovane.
+          - id: looks-09
+            type: translate
+            from: fr
+            prompt: J’habite avec mes grands-parents.
+            answers: [Abito con i miei nonni., Io abito con i miei nonni.]
+          - {
+                id: looks-10,
+                type: gap,
+                text: Paolo è ___ con Sara.,
+                translation: Paolo est marié avec Sara.,
+                answers: [sposato],
+            }
+          - id: looks-11
+            type: speak
+            text: 'Mia madre è alta e molto bella.'
+            translation: Ma mère est grande et très belle.
+
+reading:
+    title: La famiglia di Chiara
+    text: |
+        Mi chiamo Chiara e ho trentacinque anni. Abito a Bologna con mio marito Giorgio e due figli, Luca e Anna.
+        Giorgio è medico e lavora in ospedale. Io sono insegnante: lavoro in una scuola. Luca ha dodici anni e Anna ha nove anni. Sono molto simpatici!
+        Mia madre si chiama Elena. È giovane e molto bella. Abita a Firenze con mio padre. Mio padre lavora in banca.
+        Ho un fratello e una sorella. Mio fratello Paolo abita a Londra e parla inglese molto bene. È sposato con una ragazza inglese.
+        Mia sorella Sara è alta e bella. Lavora in un negozio a Milano.
+        I miei nonni abitano a Napoli, con un cane piccolo.
+        E tu? Hai fratelli o sorelle? Che lavoro fai?
+
+test:
+    - {
+          id: family-test-01,
+          type: choose,
+          prompt: i miei genitori,
+          choices: [mes parents, mes grands-parents, mes enfants],
+          answer: mes parents,
+      }
+    - id: family-test-02
+      type: gap
+      text: ___ sorella abita a Roma.
+      translation: Ma sœur habite à Rome.
+      choices: [Mia, Mio, La mia]
+      answers: [Mia]
+    - {
+          id: family-test-03,
+          type: translate,
+          from: fr,
+          prompt: Nous parlons italien.,
+          answers: ['[Noi |]parliamo italiano.'],
+      }
+    - id: family-test-04
+      type: build
+      from: fr
+      prompt: Son mari travaille dans un magasin.
+      answer: Suo marito lavora in un negozio.
+      distractors: [sua, lavoro]
+    - id: family-test-05
+      type: translate
+      from: it
+      prompt: 'Che lavoro fa tua moglie?'
+      answers:
+          - 'Qu’est-ce que ta femme fait dans la vie ?'
+          - 'Que fait ta femme [dans la vie|comme travail|comme métier] ?'
+          - 'Ta femme fait quoi [dans la vie|comme travail|comme métier] ?'
+          - 'Quel est le [métier|travail] de ta femme ?'
+    - id: family-test-06
+      type: listen
+      mode: pick
+      text: Abitano a Venezia.
+      translation: Ils habitent à Venise.
+      choices: [Abitano a Venezia., Abitiamo a Venezia., Abita a Venezia.]
+    - {
+          id: family-test-07,
+          type: gap,
+          text: I tuoi figli sono ___.,
+          translation: Tes enfants sont jeunes.,
+          answers: [giovani],
+      }
+    - id: family-test-08
+      type: translate
+      from: fr
+      prompt: Ton père est professeur ?
+      answers: ['Tuo padre è insegnante?', "Tuo padre fa l'insegnante?"]
+    - id: family-test-09
+      type: listen
+      mode: type
+      text: Mio nonno parla un po' di inglese.
+      translation: Mon grand-père parle un peu anglais.
+    - {
+          id: family-test-10,
+          type: choose,
+          from: fr,
+          prompt: mes livres,
+          choices: [i miei libri, miei libri, i mio libri],
+          answer: i miei libri,
+      }
