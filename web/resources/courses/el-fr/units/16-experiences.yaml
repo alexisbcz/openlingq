@@ -1,0 +1,918 @@
+id: experiences
+title: 'Tu as déjà… ?'
+description: 'Parler de ses expériences, de ce qu’on a déjà fait et pas encore fait : le parfait et le plus-que-parfait, avec ποτέ, ήδη et ακόμα.'
+cefr: B1
+
+words:
+    # Lesson have-been
+    - { text: έχω πάει, gloss: 'je suis allé ; j’y suis allé' }
+    - { text: φάει, gloss: 'mangé (après έχω ou είχα) ; il mange, elle mange (une fois, après να ou θα)', lemma: τρώω }
+    - { text: πιει, gloss: 'bu (après έχω ou είχα) ; il boit, elle boit (une fois, après να ou θα)', lemma: πίνω }
+    - { text: ταξιδέψει, gloss: 'voyagé (après έχω ou είχα) ; il voyage (une fois, après να ou θα)', lemma: ταξιδεύω }
+    - {
+          text: δοκιμάσει,
+          gloss: 'essayé ; goûté (après έχω ou είχα) ; il essaie (une fois, après να ou θα)',
+          lemma: δοκιμάζω,
+      }
+    - {
+          text: δουλέψει,
+          gloss: 'travaillé (après έχω ou είχα) ; il travaille (une fois, après να ou θα)',
+          lemma: δουλεύω,
+      }
+    - { text: φορές, gloss: 'fois', lemma: φορά }
+    - { text: δοκίμασες, gloss: 'tu as essayé ; tu as goûté', lemma: δοκιμάζω }
+    - { text: Ιταλία, gloss: 'Italie' }
+    - { text: Γαλλία, gloss: 'France' }
+    - { text: Ισπανία, gloss: 'Espagne' }
+    - { text: Γερμανία, gloss: 'Allemagne' }
+
+    # Lesson already-yet
+    - { text: ήδη, gloss: 'déjà' }
+    - { text: μόλις, gloss: 'venir de (avec l’aoriste) ; dès que' }
+    - { text: τελειώνω, gloss: 'je finis ; finir' }
+    - { text: τελείωσα, gloss: 'j’ai fini', lemma: τελειώνω }
+    - { text: τελειώσει, gloss: 'fini (après έχω ou είχα) ; il finit (une fois, après να ou θα)', lemma: τελειώνω }
+    - { text: διαβάσει, gloss: 'lu (après έχω ou είχα) ; il lit (une fois, après να ou θα)', lemma: διαβάζω }
+    - { text: γράψει, gloss: 'écrit (après έχω ou είχα) ; il écrit (une fois, après να ou θα)', lemma: γράφω }
+    - { text: ακούσει, gloss: 'entendu (après έχω ou είχα) ; il entend (une fois, après να ou θα)', lemma: ακούω }
+    - { text: φτάνω, gloss: 'j’arrive ; arriver' }
+    - { text: έφτασα, gloss: 'je suis arrivé', lemma: φτάνω }
+    - { text: έφτασε, gloss: 'il est arrivé ; elle est arrivée', lemma: φτάνω }
+    - { text: φτάσει, gloss: 'arrivé (après έχω ou είχα) ; il arrive (une fois, après να ou θα)', lemma: φτάνω }
+    - { text: εργασία, gloss: 'devoir ; dossier ; travail' }
+    - { text: τραγούδι, gloss: 'chanson' }
+    - {
+          text: καινούργια,
+          gloss: 'nouvelle ; neuve (avec les mots féminins, ou neutres au pluriel)',
+          lemma: καινούργιος,
+          also: [καινούρια],
+      }
+
+    # Lesson said-found-left
+    - { text: πει, gloss: 'dit (après έχω ou είχα) ; il dit (une fois, après να ou θα)', lemma: λέω }
+    - { text: βρει, gloss: 'trouvé (après έχω ou είχα) ; il trouve (une fois, après να ou θα)', lemma: βρίσκω }
+    - { text: φεύγω, gloss: 'je pars ; partir' }
+    - { text: έφυγε, gloss: 'il est parti ; elle est partie', lemma: φεύγω }
+    - { text: έφυγα, gloss: 'je suis parti', lemma: φεύγω }
+    - { text: φεύγει, gloss: 'il part ; elle part', lemma: φεύγω }
+    - { text: φύγει, gloss: 'parti (après έχω ou είχα) ; il part (une fois, après να ou θα)', lemma: φεύγω }
+    - { text: φύγω, gloss: 'partir (une fois, après να ou θα)', lemma: φεύγω }
+    - { text: μπαίνω, gloss: 'j’entre ; je monte (dans un bus)' }
+    - { text: μπει, gloss: 'entré (après έχω ou είχα) ; il entre (une fois, après να ou θα)', lemma: μπαίνω }
+    - { text: βγαίνω, gloss: 'je sors ; sortir' }
+    - { text: βγήκα, gloss: 'je suis sorti', lemma: βγαίνω }
+    - { text: βγει, gloss: 'sorti (après έχω ou είχα) ; il sort (une fois, après να ou θα)', lemma: βγαίνω }
+    - { text: μαθαίνω, gloss: 'j’apprends ; apprendre' }
+    - { text: έμαθα, gloss: 'j’ai appris', lemma: μαθαίνω }
+    - { text: μάθει, gloss: 'appris (après έχω ou είχα) ; il apprend (une fois, après να ou θα)', lemma: μαθαίνω }
+    - { text: χάνω, gloss: 'je perds ; je rate (un bus, un bateau)' }
+    - { text: έχασα, gloss: 'j’ai perdu ; j’ai raté', lemma: χάνω }
+    - { text: χάσει, gloss: 'perdu ; raté (après έχω ou είχα) ; il perd (une fois, après να ou θα)', lemma: χάνω }
+    - { text: φίλους, gloss: 'amis (après un verbe ou une préposition)', lemma: φίλος }
+    - { text: τίποτα, gloss: 'rien (avec δεν)' }
+    - { text: βγουν, gloss: 'ils sortent (une fois, après να ou θα)', lemma: βγαίνω }
+    - { text: έξω, gloss: 'dehors' }
+    - { text: λέει, gloss: 'il dit ; elle dit', lemma: λέω }
+
+    # Lesson had-done
+    - { text: είχατε, gloss: 'vous aviez', lemma: έχω }
+    - { text: είχαν, gloss: 'ils avaient ; elles avaient', lemma: έχω }
+    - { text: φτάσαμε, gloss: 'nous sommes arrivés', lemma: φτάνω }
+    - { text: κλείσει, gloss: 'fermé (après έχω ou είχα) ; il ferme (une fois, après να ou θα)', lemma: κλείνω }
+    - { text: ξεκινάω, gloss: 'je commence ; je pars (en voyage)' }
+    - {
+          text: ξεκινήσει,
+          gloss: 'commencé ; parti (après έχω ou είχα) ; il commence (une fois, après να ou θα)',
+          lemma: ξεκινάω,
+      }
+    - { text: ξύπνησε, gloss: 'il s’est réveillé ; elle s’est réveillée', lemma: ξυπνάω }
+    - {
+          text: ξυπνήσει,
+          gloss: 'réveillé (après έχω ou είχα) ; il se réveille (une fois, après να ou θα)',
+          lemma: ξυπνάω,
+      }
+    - { text: σταθμό, gloss: 'gare ; station (après un verbe ou une préposition)', lemma: σταθμός }
+    - { text: σταθμός, gloss: 'gare ; station' }
+    - { text: πριν από, gloss: 'avant (avec une heure ou un nom)' }
+    - { text: αρχίσει, gloss: 'commencé (après έχω ou είχα) ; il commence (une fois, après να ou θα)', lemma: αρχίζω }
+    - { text: έφυγαν, gloss: 'ils sont partis ; elles sont parties', lemma: φεύγω }
+    - { text: φάνε, gloss: 'ils mangent (une fois, après να ou θα)', lemma: τρώω }
+    - { text: τόσο, gloss: 'si ; tellement ; autant' }
+
+    # Lesson travel-stories
+    - { text: γνωρίζω, gloss: 'je connais (une personne, un lieu) ; je rencontre (pour la première fois)' }
+    - { text: γνώρισα, gloss: 'j’ai rencontré ; j’ai fait la connaissance de', lemma: γνωρίζω }
+    - {
+          text: γνωρίσει,
+          gloss: 'rencontré (après έχω ou είχα) ; il rencontre (une fois, après να ou θα)',
+          lemma: γνωρίζω,
+      }
+    - { text: ταξίδι, gloss: 'voyage' }
+    - { text: ταξίδια, gloss: 'voyages', lemma: ταξίδι }
+    - { text: καλό ταξίδι, gloss: 'bon voyage' }
+    - { text: χώρα, gloss: 'pays' }
+    - { text: χώρες, gloss: 'pays (pluriel)', lemma: χώρα }
+    - { text: ξένες, gloss: 'étrangères (avec les mots féminins au pluriel)', lemma: ξένος }
+    - { text: ξένος, gloss: 'étranger' }
+    - { text: γλώσσα, gloss: 'langue' }
+    - { text: γλώσσες, gloss: 'langues', lemma: γλώσσα }
+    - { text: αεροπλάνο, gloss: 'avion' }
+    - { text: πολλές, gloss: 'beaucoup de ; nombreuses (avec les mots féminins au pluriel)', lemma: πολύς }
+    - { text: πολύς, gloss: 'beaucoup de ; nombreux' }
+    - { text: πολλούς, gloss: 'beaucoup de ; nombreux (au masculin, après un verbe ou une préposition)', lemma: πολύς }
+    - { text: ποτέ μου, gloss: 'jamais de ma vie' }
+    - { text: μέρη, gloss: 'endroits ; lieux ; parties', lemma: μέρος }
+    - { text: μέρος, gloss: 'endroit ; lieu ; partie' }
+    - { text: κόσμου, gloss: 'du monde', lemma: κόσμος }
+    - { text: πόσες, gloss: 'combien (avec les mots féminins)', lemma: πόσος }
+    - { text: πόσος, gloss: 'combien' }
+    - { text: πιο, gloss: 'plus ; dans ο πιο : le plus' }
+    - { text: ανθρώπους, gloss: 'gens ; personnes (après un verbe ou une préposition)', lemma: άνθρωπος }
+    - { text: άνθρωπος, gloss: 'personne ; être humain ; homme' }
+    - { text: άνθρωποι, gloss: 'gens ; personnes', lemma: άνθρωπος }
+    - { text: γνώρισες, gloss: 'tu as rencontré', lemma: γνωρίζω }
+    - { text: Ελλάδας, gloss: 'de la Grèce', lemma: Ελλάδα }
+    - { text: τελευταία, gloss: 'derniers (avec les mots neutres au pluriel) ; ces derniers temps', lemma: τελευταίος }
+    - { text: τελευταίος, gloss: 'dernier' }
+    - { text: μερικές, gloss: 'quelques (avec les mots féminins)', lemma: μερικοί }
+    - { text: μερικοί, gloss: 'quelques ; certains' }
+    - { text: ερωτήσεις, gloss: 'questions', lemma: ερώτηση }
+    - { text: ερώτηση, gloss: 'question' }
+    - { text: περιοδικό, gloss: 'magazine ; revue' }
+    - { text: αρκετά, gloss: 'assez ; pas mal' }
+    - { text: μείνει, gloss: 'resté (après έχω ou είχα) ; il reste (une fois, après να ou θα)', lemma: μένω }
+    - { text: ισπανικά, gloss: 'espagnol (la langue)' }
+    - { text: όπως, gloss: 'comme' }
+    - { text: πρώτη, gloss: 'première (avec les mots féminins)', lemma: πρώτος }
+    - { text: τότε, gloss: 'alors ; à l’époque ; dans από τότε : depuis' }
+    - { text: ποιο, gloss: 'quel ; lequel (avec les mots neutres)', lemma: ποιος }
+    - { text: πονούσε, gloss: 'ça faisait mal', lemma: πονάω }
+    - { text: αστείο, gloss: 'drôle (avec les mots neutres) ; blague', lemma: αστείος }
+    - { text: αστείος, gloss: 'drôle' }
+    - { text: άντρα, gloss: 'homme ; mari (après un verbe ou une préposition)', lemma: άντρας }
+    - { text: ποτήρια, gloss: 'verres', lemma: ποτήρι }
+    - { text: άλλο, gloss: 'autre (avec les mots neutres, ou au masculin après un verbe)', lemma: άλλος }
+    - { text: κύριο, gloss: 'monsieur (après un verbe ou une préposition)', lemma: κύριος }
+    - { text: περιμένει, gloss: 'il attend ; elle attend', lemma: περιμένω }
+    - { text: περίμενα, gloss: 'j’ai attendu ; j’attendais', lemma: περιμένω }
+    - { text: πάρα πολύ, gloss: 'énormément ; vraiment beaucoup' }
+    - { text: πάρα, gloss: 'très (dans πάρα πολύ)' }
+
+lessons:
+    - id: have-been
+      title: 'Tu es déjà allé en Crète ?'
+      tip: >-
+          Le parfait grec se forme avec έχω et une forme en -ει, celle de « il » après να :
+          έχω πάει, « je suis allé » ; έχεις δει την Ακρόπολη;, « tu as vu l’Acropole ? ».
+          L’auxiliaire est toujours έχω, même là où le français prend « être », et seul έχω se
+          conjugue : έχω, έχεις, έχει, έχουμε, έχετε, έχουν φάει. Attention : le passé composé
+          français correspond surtout à l’aoriste. Le parfait grec ne sert qu’aux expériences
+          et aux résultats jusqu’à maintenant, jamais avec une date : on dit χτες έφαγα, pas
+          χτες έχω φάει. Dans une question, ποτέ veut dire « déjà » : έχεις πάει ποτέ στην
+          Κρήτη;. Avec δεν, « jamais » : δεν έχω πάει ποτέ.
+      words: [έχω πάει, φάει, πιει, ταξιδέψει, δοκιμάσει, δουλέψει, φορές, δοκίμασες, Ιταλία, Γαλλία, Ισπανία, Γερμανία]
+      exercises:
+          - id: have-been-01
+            type: match
+            pairs:
+                - [έχω πάει, 'je suis allé']
+                - [έχω δει, 'j’ai vu']
+                - [έχω φάει, 'j’ai mangé']
+                - [έχω πιει, 'j’ai bu']
+                - [φορές, 'fois']
+
+          - id: have-been-02
+            type: choose
+            prompt: Έχεις πάει ποτέ στην Κρήτη;
+            choices: ['Tu es déjà allé en Crète ?', 'Tu vas en Crète ?', 'Tu vas souvent en Crète ?']
+            answer: 'Tu es déjà allé en Crète ?'
+
+          - id: have-been-03
+            type: gap
+            text: Δεν έχω ___ ποτέ ούζο.
+            translation: 'Je n’ai jamais bu d’ouzo.'
+            choices: [πιει, πίνω, ήπια]
+            answers: [πιει]
+
+          - id: have-been-04
+            type: gap
+            text: Έχετε ___ την Ακρόπολη;
+            translation: 'Vous avez vu l’Acropole ?'
+            choices: [δει, είδα, δω]
+            answers: [δει]
+
+          - id: have-been-05
+            type: translate
+            prompt: Έχουμε πάει δύο φορές στην Ιταλία.
+            answers:
+                [
+                    '[Nous sommes|On est] allés deux fois en Italie.',
+                    '[Nous sommes|On est] allés en Italie deux fois.',
+                    '[Nous sommes|On est] allées deux fois en Italie.',
+                    '[Nous sommes|On est] allées en Italie deux fois.',
+                ]
+
+          - id: have-been-06
+            type: translate
+            from: fr
+            prompt: 'Tu as déjà mangé de la moussaka ?'
+            answers: [Έχεις φάει ποτέ μουσακά;, Έχεις φάει μουσακά ποτέ;, Έφαγες ποτέ μουσακά;]
+
+          - id: have-been-07
+            type: listen
+            mode: pick
+            text: Η Σάρα έχει ταξιδέψει πολύ.
+            translation: 'Sarah a beaucoup voyagé.'
+            choices: [Η Σάρα έχει ταξιδέψει πολύ., Η Σάρα θα ταξιδέψει πολύ., Η Σάρα έχει δουλέψει πολύ.]
+
+          - id: have-been-08
+            type: build
+            from: fr
+            prompt: 'Je ne suis jamais allé en Allemagne.'
+            answer: Δεν έχω πάει ποτέ στη Γερμανία.
+            answers: [Δεν έχω πάει στη Γερμανία ποτέ., Ποτέ δεν έχω πάει στη Γερμανία.]
+            distractors: [πήγα, είχα]
+
+          - id: have-been-09
+            type: listen
+            mode: type
+            text: Έχεις δοκιμάσει τζατζίκι;
+            translation: 'Tu as déjà goûté le tzatziki ?'
+
+          - id: have-been-10
+            type: translate
+            from: fr
+            prompt: 'Ils ont vu le film.'
+            answers: [Έχουν δει την ταινία., Την ταινία την έχουν δει.]
+
+          - id: have-been-11
+            type: choose
+            from: fr
+            prompt: 'Vous êtes allé en Espagne ?'
+            choices: [Έχετε πάει στην Ισπανία;, Πάτε στην Ισπανία;, Θα πάτε στην Ισπανία;]
+            answer: Έχετε πάει στην Ισπανία;
+
+          - id: have-been-12
+            type: translate
+            prompt: Δεν έχω κολυμπήσει ποτέ στη Νάξο.
+            answers:
+                [
+                    'Je n’ai jamais nagé à Naxos.',
+                    'Je ne me suis jamais baigné à Naxos.',
+                    'Je ne me suis jamais baignée à Naxos.',
+                    'J’ai jamais nagé à Naxos.',
+                ]
+
+          - id: have-been-13
+            type: translate
+            from: fr
+            prompt: 'Nous sommes allés trois fois en France.'
+            answers: ['Έχουμε πάει τρεις φορές [στη|στην] Γαλλία.', 'Έχουμε πάει [στη|στην] Γαλλία τρεις φορές.']
+
+          - id: have-been-14
+            type: speak
+            text: 'Έχω πάει στο Παρίσι, αλλά όχι στη Ρώμη.'
+            translation: 'Je suis allé à Paris, mais pas à Rome.'
+
+    - id: already-yet
+      title: 'Déjà, pas encore, venir de'
+      tip: >-
+          Ήδη veut dire « déjà » : έχω ήδη φάει. « Pas encore », c’est δεν… ακόμα : δεν έχω
+          τελειώσει ακόμα, « je n’ai pas encore fini ». Μόλις avec l’aoriste rend notre
+          « venir de » : μόλις ήρθε, « il vient d’arriver ». Le grec emploie volontiers
+          l’aoriste là où l’on pourrait attendre le parfait : έφαγες;, « tu as mangé ? », est
+          aussi courant que έχεις φάει;.
+      words:
+          [
+              ήδη,
+              μόλις,
+              τελειώνω,
+              τελείωσα,
+              τελειώσει,
+              διαβάσει,
+              γράψει,
+              ακούσει,
+              φτάνω,
+              έφτασα,
+              έφτασε,
+              φτάσει,
+              εργασία,
+              τραγούδι,
+              καινούργια,
+          ]
+      exercises:
+          - id: already-yet-01
+            type: match
+            pairs:
+                - [ήδη, 'déjà']
+                - [μόλις, 'venir de']
+                - [τελειώνω, 'je finis']
+                - [φτάνω, 'j’arrive']
+                - [τραγούδι, 'chanson']
+
+          - id: already-yet-02
+            type: choose
+            prompt: Έχω ήδη φάει.
+            choices: ['J’ai déjà mangé.', 'Je n’ai pas encore mangé.', 'Je viens de manger.']
+            answer: 'J’ai déjà mangé.'
+
+          - id: already-yet-03
+            type: gap
+            text: Δεν έχω τελειώσει ___.
+            translation: 'Je n’ai pas encore fini.'
+            choices: [ακόμα, ήδη]
+            answers: [ακόμα]
+
+          - id: already-yet-04
+            type: gap
+            text: Ο Νίκος ___ έφτασε.
+            translation: 'Nikos vient d’arriver.'
+            choices: [μόλις, ακόμα]
+            answers: [μόλις]
+
+          - id: already-yet-05
+            type: translate
+            prompt: Έχεις διαβάσει αυτό το βιβλίο;
+            answers:
+                [
+                    'Tu as lu ce livre ?',
+                    'As-tu lu ce livre ?',
+                    'Est-ce que tu as lu ce livre ?',
+                    'Tu as déjà lu ce livre ?',
+                ]
+
+          - id: already-yet-06
+            type: translate
+            from: fr
+            prompt: 'J’ai déjà fini.'
+            answers: [Έχω ήδη τελειώσει., Έχω τελειώσει ήδη., Τελείωσα ήδη., Ήδη τελείωσα.]
+
+          - id: already-yet-07
+            type: listen
+            mode: pick
+            text: Μόλις τελείωσα τη δουλειά.
+            translation: 'Je viens de finir le travail.'
+            choices: [Μόλις τελείωσα τη δουλειά., Μόλις τελείωσα την εργασία., Δεν έχω τελειώσει τη δουλειά.]
+
+          - id: already-yet-08
+            type: build
+            from: fr
+            prompt: 'Elle n’a pas encore écrit le message.'
+            answer: Δεν έχει γράψει ακόμα το μήνυμα.
+            answers: [Ακόμα δεν έχει γράψει το μήνυμα., Δεν έχει γράψει το μήνυμα ακόμα.]
+            distractors: [ήδη, έγραφε]
+
+          - id: already-yet-09
+            type: listen
+            mode: type
+            text: Έχετε ακούσει αυτό το τραγούδι;
+            translation: 'Vous avez entendu cette chanson ?'
+
+          - id: already-yet-10
+            type: translate
+            from: fr
+            prompt: 'Le bus est arrivé ?'
+            answers: [Έχει φτάσει το λεωφορείο;, Έφτασε το λεωφορείο;, Το λεωφορείο έχει φτάσει;, Το λεωφορείο έφτασε;]
+
+          - id: already-yet-11
+            type: choose
+            from: fr
+            prompt: 'Je viens d’arriver.'
+            choices: [Μόλις έφτασα., Έχω ήδη φτάσει., Δεν έφτασα ακόμα.]
+            answer: Μόλις έφτασα.
+
+          - id: already-yet-12
+            type: translate
+            prompt: Έφαγες;
+            answers: ['Tu as mangé ?', 'As-tu mangé ?', 'Est-ce que tu as mangé ?']
+
+          - id: already-yet-13
+            type: translate
+            from: fr
+            prompt: 'Je viens de finir mon devoir.'
+            answers: [Μόλις τελείωσα την εργασία., Μόλις τελείωσα την εργασία μου.]
+
+          - id: already-yet-14
+            type: speak
+            text: Δεν έχω δει ακόμα την καινούργια ταινία.
+            translation: 'Je n’ai pas encore vu le nouveau film.'
+
+    - id: said-found-left
+      title: 'Dit, trouvé, parti'
+      tip: >-
+          La forme en -ει est la forme courte, donc un verbe à forme courte irrégulière la
+          garde au parfait : έχω πει, « j’ai dit » ; έχω βρει, « j’ai trouvé » ; έχει φύγει,
+          « il est parti » ; έχει μπει, « elle est entrée » ; έχουν βγει, « ils sont
+          sortis » ; έχω μάθει, « j’ai appris ». Pas d’accord du participe à faire : la forme
+          en -ει ne change jamais. Ne confondez pas βγαίνω, « je sors » (moi-même), et βγάζω,
+          « je sors » (quelque chose) : βγήκα, « je suis sorti », mais έβγαλα, « j’ai sorti ».
+      words:
+          [
+              πει,
+              βρει,
+              φεύγω,
+              έφυγε,
+              έφυγα,
+              φεύγει,
+              φύγει,
+              φύγω,
+              μπαίνω,
+              μπει,
+              βγαίνω,
+              βγήκα,
+              βγει,
+              μαθαίνω,
+              έμαθα,
+              μάθει,
+              χάνω,
+              έχασα,
+              χάσει,
+              φίλους,
+              τίποτα,
+              βγουν,
+              έξω,
+              λέει,
+          ]
+      exercises:
+          - id: said-found-left-01
+            type: match
+            pairs:
+                - [φεύγω, 'je pars']
+                - [μπαίνω, 'j’entre']
+                - [βγαίνω, 'je sors']
+                - [μαθαίνω, 'j’apprends']
+                - [χάνω, 'je perds']
+
+          - id: said-found-left-02
+            type: choose
+            prompt: Ο Νίκος έχει φύγει.
+            choices: ['Nikos est parti.', 'Nikos est arrivé.', 'Nikos part.']
+            answer: 'Nikos est parti.'
+
+          - id: said-found-left-03
+            type: gap
+            text: Δεν έχω ___ ακόμα τα κλειδιά μου.
+            translation: 'Je n’ai pas encore retrouvé mes clés.'
+            choices: [βρει, βρήκα, βρίσκω]
+            answers: [βρει]
+
+          - id: said-found-left-04
+            type: gap
+            text: Τι σου έχει ___ η Μαρία;
+            translation: 'Qu’est-ce que Maria t’a dit ?'
+            choices: [πει, είπε, λέει]
+            answers: [πει]
+
+          - id: said-found-left-05
+            type: translate
+            prompt: Έχω μάθει λίγα ελληνικά.
+            answers: ['J’ai appris un peu de grec.', 'J’ai appris quelques mots de grec.']
+
+          - id: said-found-left-06
+            type: translate
+            from: fr
+            prompt: 'J’ai perdu mon téléphone !'
+            answers: ['Έχω χάσει το κινητό μου!', 'Έχασα το κινητό μου!']
+
+          - id: said-found-left-07
+            type: listen
+            mode: pick
+            text: Τα παιδιά έχουν βγει στην αυλή.
+            translation: 'Les enfants sont sortis dans la cour.'
+            choices: [Τα παιδιά έχουν βγει στην αυλή., Τα παιδιά έχουν μπει στο σπίτι., Τα παιδιά θα βγουν στην αυλή.]
+
+          - id: said-found-left-08
+            type: build
+            from: fr
+            prompt: 'Elle est partie à huit heures.'
+            answer: Έφυγε στις οχτώ.
+            answers: [Στις οχτώ έφυγε.]
+            distractors: [φεύγω, φύγει]
+
+          - id: said-found-left-09
+            type: listen
+            mode: type
+            text: Δεν έχω πει τίποτα.
+            translation: 'Je n’ai rien dit.'
+
+          - id: said-found-left-10
+            type: translate
+            from: fr
+            prompt: 'Je suis sorti avec mes amis.'
+            answers: [Βγήκα με τους φίλους μου., Βγήκα έξω με τους φίλους μου.]
+
+          - id: said-found-left-11
+            type: choose
+            from: fr
+            prompt: 'Il est entré.'
+            choices: [Έχει μπει., Έχει βγει., Θα μπει.]
+            answer: Έχει μπει.
+
+          - id: said-found-left-12
+            type: translate
+            prompt: Έχασα το λεωφορείο και ήρθα με τα πόδια.
+            answers:
+                [
+                    'J’ai raté le bus et je suis [venu|venue|rentré|rentrée] à pied.',
+                    'J’ai manqué le bus et je suis [venu|venue|rentré|rentrée] à pied.',
+                    'J’ai raté le bus, alors je suis [venu|venue] à pied.',
+                ]
+
+          - id: said-found-left-13
+            type: speak
+            text: Έχω μάθει πολλά πράγματα στην Ελλάδα.
+            translation: 'J’ai appris beaucoup de choses en Grèce.'
+
+    - id: had-done
+      title: 'Il était déjà parti'
+      tip: >-
+          Le plus-que-parfait se forme de la même façon avec είχα : είχα φύγει, « j’étais
+          parti ». Il s’emploie exactement comme le nôtre, pour ce qui s’était passé avant un
+          autre moment du passé : όταν φτάσαμε στο λιμάνι, το πλοίο είχε φύγει, « quand nous
+          sommes arrivés au port, le bateau était parti ». On conjugue είχα, είχες, είχε,
+          είχαμε, είχατε, είχαν, avec la même forme en -ει.
+      words:
+          [
+              είχατε,
+              είχαν,
+              φτάσαμε,
+              κλείσει,
+              ξεκινάω,
+              ξεκινήσει,
+              ξύπνησε,
+              ξυπνήσει,
+              σταθμό,
+              σταθμός,
+              πριν από,
+              αρχίσει,
+              έφυγαν,
+              φάνε,
+              τόσο,
+          ]
+      exercises:
+          - id: had-done-01
+            type: match
+            pairs:
+                - [είχα φύγει, 'j’étais parti']
+                - [είχε κλείσει, 'il avait fermé']
+                - [φτάσαμε, 'nous sommes arrivés']
+                - [ξεκινάω, 'je me mets en route']
+                - [σταθμός, 'gare']
+
+          - id: had-done-02
+            type: choose
+            prompt: 'Όταν φτάσαμε, το πλοίο είχε φύγει.'
+            choices:
+                [
+                    'Quand nous sommes arrivés, le bateau était parti.',
+                    'Quand nous sommes arrivés, le bateau partait.',
+                    'Quand nous arriverons, le bateau sera parti.',
+                ]
+            answer: 'Quand nous sommes arrivés, le bateau était parti.'
+
+          - id: had-done-03
+            type: gap
+            text: 'Όταν ήρθα, ο Νίκος είχε ήδη ___.'
+            translation: 'Quand je suis arrivé, Nikos était déjà parti.'
+            choices: [φύγει, φεύγει, έφυγε]
+            answers: [φύγει]
+
+          - id: had-done-04
+            type: gap
+            text: Το μαγαζί ___ κλείσει.
+            translation: 'Le magasin avait fermé.'
+            choices: [είχε, έχει, θα]
+            answers: [είχε]
+
+          - id: had-done-05
+            type: translate
+            prompt: Δεν είχαμε φάει τίποτα.
+            answers: ['[Nous n’avions|On n’avait|On avait] rien mangé.']
+
+          - id: had-done-06
+            type: translate
+            from: fr
+            prompt: 'Le film avait déjà commencé.'
+            answers: [Η ταινία είχε ήδη αρχίσει., Η ταινία είχε αρχίσει ήδη.]
+
+          - id: had-done-07
+            type: listen
+            mode: pick
+            text: 'Όταν ξύπνησε, οι γονείς του είχαν φύγει.'
+            translation: 'Quand il s’est réveillé, ses parents étaient partis.'
+            choices:
+                [
+                    'Όταν ξύπνησε, οι γονείς του είχαν φύγει.',
+                    'Όταν ξύπνησε, οι γονείς του είχαν έρθει.',
+                    'Όταν ξύπνησε, οι γονείς του έφυγαν.',
+                ]
+
+          - id: had-done-08
+            type: build
+            from: fr
+            prompt: 'Le train était parti.'
+            answer: Το τρένο είχε ξεκινήσει.
+            distractors: [έχει, ξεκινάω]
+
+          - id: had-done-09
+            type: listen
+            mode: type
+            text: Είχατε πάει ποτέ στην Ελλάδα πριν από το 2020;
+            translation: 'Vous étiez déjà allés en Grèce avant 2020 ?'
+
+          - id: had-done-10
+            type: translate
+            from: fr
+            prompt: 'Quand je suis arrivé à la gare, le bus était parti.'
+            answers:
+                ['Όταν έφτασα στον σταθμό, το λεωφορείο είχε φύγει.', Το λεωφορείο είχε φύγει όταν έφτασα στον σταθμό.]
+
+          - id: had-done-11
+            type: choose
+            from: fr
+            prompt: 'Ils avaient mangé.'
+            choices: [Είχαν φάει., Έχουν φάει., Θα φάνε.]
+            answer: Είχαν φάει.
+
+          - id: had-done-12
+            type: translate
+            prompt: Η Άννα δεν είχε ξυπνήσει ακόμα.
+            answers:
+                [
+                    'Anna ne s’était pas encore réveillée.',
+                    'Anna ne s’était pas encore levée.',
+                    'Anna s’était pas encore réveillée.',
+                ]
+
+          - id: had-done-13
+            type: speak
+            text: Δεν είχα δει ποτέ τόσο ωραία θάλασσα.
+            translation: 'Je n’avais jamais vu une mer aussi belle.'
+
+    - id: travel-stories
+      title: 'Récits de voyage'
+      tip: >-
+          Γνωρίζω veut dire « rencontrer » quelqu’un pour la première fois, et « connaître »
+          une personne ou un lieu : γνώρισα τη Σοφία στην Αθήνα, « j’ai rencontré Sofia à
+          Athènes ». Ταξίδι, « voyage », donne καλό ταξίδι!, « bon voyage ! ». Πολλές φορές
+          veut dire « souvent, bien des fois », et ποτέ μου « jamais de ma vie ». Ξένος veut
+          dire « étranger », pour les choses comme pour les gens : ξένες χώρες, « des pays
+          étrangers ».
+      words:
+          [
+              γνωρίζω,
+              γνώρισα,
+              γνωρίσει,
+              ταξίδι,
+              ταξίδια,
+              καλό ταξίδι,
+              χώρα,
+              χώρες,
+              ξένες,
+              ξένος,
+              γλώσσα,
+              γλώσσες,
+              αεροπλάνο,
+              πολλές,
+              πολύς,
+              πολλούς,
+              ποτέ μου,
+              μέρη,
+              μέρος,
+              κόσμου,
+              πόσες,
+              πόσος,
+              πιο,
+              ανθρώπους,
+              άνθρωπος,
+              άνθρωποι,
+              γνώρισες,
+              Ελλάδας,
+              τελευταία,
+              τελευταίος,
+              μερικές,
+              μερικοί,
+              ερωτήσεις,
+              ερώτηση,
+              περιοδικό,
+              αρκετά,
+              μείνει,
+              ισπανικά,
+              όπως,
+              πρώτη,
+              τότε,
+              ποιο,
+              πονούσε,
+              αστείο,
+              αστείος,
+              άντρα,
+              ποτήρια,
+              άλλο,
+              κύριο,
+              περιμένει,
+              περίμενα,
+              πάρα πολύ,
+              πάρα,
+          ]
+      exercises:
+          - id: travel-stories-01
+            type: match
+            pairs:
+                - [ταξίδι, 'voyage']
+                - [χώρα, 'pays']
+                - [γλώσσα, 'langue']
+                - [αεροπλάνο, 'avion']
+                - [γνωρίζω, 'je rencontre']
+
+          - id: travel-stories-02
+            type: choose
+            prompt: Γνώρισα τον άντρα μου σε ένα ταξίδι.
+            choices:
+                [
+                    'J’ai rencontré mon mari pendant un voyage.',
+                    'Je connais mon mari du travail.',
+                    'J’ai voyagé avec mon mari.',
+                ]
+            answer: 'J’ai rencontré mon mari pendant un voyage.'
+
+          - id: travel-stories-03
+            type: gap
+            text: Έχω πάει σε πολλές ξένες ___.
+            translation: 'Je suis allé dans beaucoup de pays étrangers.'
+            choices: [χώρες, χώρα]
+            answers: [χώρες]
+
+          - id: travel-stories-04
+            type: gap
+            text: Πόσες ___ μιλάς;
+            translation: 'Tu parles combien de langues ?'
+            choices: [γλώσσες, γλώσσα]
+            answers: [γλώσσες]
+
+          - id: travel-stories-05
+            type: translate
+            prompt: Δεν έχω πάει ποτέ μου με αεροπλάνο.
+            answers:
+                [
+                    'Je n’ai jamais pris l’avion de ma vie.',
+                    'Je n’ai jamais pris l’avion.',
+                    'De ma vie, je n’ai jamais pris l’avion.',
+                    'J’ai jamais pris l’avion de ma vie.',
+                    'Je ne suis jamais [monté|montée] dans un avion de ma vie.',
+                    'Je ne suis jamais [monté|montée] dans un avion.',
+                ]
+
+          - id: travel-stories-06
+            type: translate
+            from: fr
+            prompt: 'Bon voyage !'
+            answers: ['Καλό ταξίδι!']
+
+          - id: travel-stories-07
+            type: listen
+            mode: pick
+            text: Η Ελλάδα είναι η πιο ωραία χώρα του κόσμου.
+            translation: 'La Grèce est le plus beau pays du monde.'
+            choices:
+                [
+                    Η Ελλάδα είναι η πιο ωραία χώρα του κόσμου.,
+                    Η Ελλάδα είναι μια ωραία χώρα.,
+                    Η Ιταλία είναι η πιο ωραία χώρα του κόσμου.,
+                ]
+
+          - id: travel-stories-08
+            type: build
+            from: fr
+            prompt: 'J’ai rencontré beaucoup de gens.'
+            answer: Έχω γνωρίσει πολλούς ανθρώπους.
+            distractors: [γνώρισα, πολλές]
+
+          - id: travel-stories-09
+            type: listen
+            mode: type
+            text: Έχουμε κάνει πολλά ταξίδια μαζί.
+            translation: 'Nous avons fait beaucoup de voyages ensemble.'
+
+          - id: travel-stories-10
+            type: translate
+            from: fr
+            prompt: 'Où as-tu rencontré Sofia ?'
+            answers: ['Πού γνώρισες [τη|την] Σοφία;', 'Πού [τη|την] γνώρισες [τη|την] Σοφία;']
+
+          - id: travel-stories-11
+            type: choose
+            from: fr
+            prompt: 'des langues étrangères'
+            choices: [ξένες γλώσσες, ξένος γλώσσα, ξένες χώρες]
+            answer: ξένες γλώσσες
+
+          - id: travel-stories-12
+            type: translate
+            prompt: Η Κρήτη είναι ένα από τα πιο ωραία μέρη της Ελλάδας.
+            answers:
+                [
+                    'La Crète est l’un des plus beaux endroits de Grèce.',
+                    'La Crète est un des plus beaux endroits de Grèce.',
+                    'La Crète est l’un des plus beaux endroits de la Grèce.',
+                    'La Crète est un des plus beaux endroits de la Grèce.',
+                    'La Crète est l’un des plus beaux coins de Grèce.',
+                    'La Crète est un des plus beaux coins de Grèce.',
+                    'La Crète est l’un des plus beaux lieux de Grèce.',
+                ]
+
+          - id: travel-stories-13
+            type: speak
+            text: 'Έχω ταξιδέψει σε πολλές χώρες, αλλά η Ελλάδα είναι η αγαπημένη μου.'
+            translation: 'J’ai voyagé dans beaucoup de pays, mais mon préféré, c’est la Grèce.'
+
+# The unit's graded reading: only words the course has taught so far.
+reading:
+    title: Τα ταξίδια του Τομ
+    text: |
+        Ο Τομ είναι από το Λονδίνο, αλλά τα τελευταία δύο χρόνια μένει στην Αθήνα. Η Σοφία του έκανε μερικές ερωτήσεις για ένα περιοδικό.
+        Σοφία: Τομ, έχεις ταξιδέψει πολύ;
+        Τομ: Ναι, αρκετά. Έχω πάει σε δεκαπέντε χώρες. Έχω μείνει έναν χρόνο στην Ισπανία και έξι μήνες στη Γερμανία, για δουλειά.
+        Σοφία: Μιλάς ξένες γλώσσες;
+        Τομ: Μιλάω ισπανικά και λίγα γερμανικά. Και τώρα μαθαίνω ελληνικά, όπως ξέρεις!
+        Σοφία: Πότε ήρθες πρώτη φορά στην Ελλάδα;
+        Τομ: Πριν από δέκα χρόνια, με τους γονείς μου. Πήγαμε στη Νάξο. Δεν είχα δει ποτέ μου τόσο ωραία θάλασσα. Από τότε έχω έρθει πολλές φορές.
+        Σοφία: Ποιο είναι το αγαπημένο σου μέρος;
+        Τομ: Η Κρήτη. Έχω πάει τρεις φορές, και κάθε φορά βρίσκω κάτι καινούργιο.
+        Σοφία: Σου αρέσει η ελληνική κουζίνα;
+        Τομ: Πάρα πολύ! Τα έχω δοκιμάσει όλα. Μόνο το ούζο δεν το πίνω πια. Μια φορά ήπια τρία ποτήρια και την άλλη μέρα με πονούσε το κεφάλι μου όλη μέρα!
+        Σοφία: Θυμάσαι κάτι αστείο από ένα ταξίδι;
+        Τομ: Ναι! Μια φορά, στον Πειραιά, έχασα το πλοίο για την Κρήτη. Όταν έφτασα στο λιμάνι, το πλοίο είχε ήδη φύγει. Περίμενα έξι ώρες για το άλλο. Εκεί γνώρισα έναν κύριο από τη Θεσσαλονίκη, και μιλήσαμε όλο το βράδυ. Τώρα είμαστε φίλοι!
+        Σοφία: Και πού δεν έχεις πάει ακόμα;
+        Τομ: Στη Θεσσαλονίκη! Ο φίλος μου με περιμένει, γι' αυτό θα πάω του χρόνου.
+
+# The unit test: new sentences from the whole unit.
+test:
+    - id: experiences-test-01
+      type: choose
+      prompt: Έχεις δει ποτέ την Ακρόπολη;
+      choices: ['Tu as déjà vu l’Acropole ?', 'Tu as vu l’Acropole hier ?', 'Tu verras l’Acropole ?']
+      answer: 'Tu as déjà vu l’Acropole ?'
+
+    - id: experiences-test-02
+      type: choose
+      from: fr
+      prompt: 'Je ne suis jamais allé en Espagne.'
+      choices: [Δεν έχω πάει ποτέ στην Ισπανία., Δεν πάω ποτέ στην Ισπανία., Δεν θα πάω ποτέ στην Ισπανία.]
+      answer: Δεν έχω πάει ποτέ στην Ισπανία.
+
+    - id: experiences-test-03
+      type: gap
+      text: Το λεωφορείο είχε ήδη ___.
+      translation: 'Le bus était déjà parti.'
+      choices: [φύγει, φεύγει, φύγω]
+      answers: [φύγει]
+
+    - id: experiences-test-04
+      type: gap
+      text: Δεν έχω τελειώσει ___.
+      translation: 'Je n’ai pas encore fini.'
+      choices: [ακόμα, ήδη, μόλις]
+      answers: [ακόμα]
+
+    - id: experiences-test-05
+      type: listen
+      mode: pick
+      text: Μόλις έφτασε η Σοφία.
+      translation: 'Sofia vient d’arriver.'
+      choices: [Μόλις έφτασε η Σοφία., Μόλις έφυγε η Σοφία., Ακόμα δεν έφτασε η Σοφία.]
+
+    - id: experiences-test-06
+      type: listen
+      mode: type
+      text: Έχω χάσει τα κλειδιά μου.
+      translation: 'J’ai perdu mes clés.'
+
+    - id: experiences-test-07
+      type: translate
+      prompt: Έχουμε γνωρίσει πολλούς ανθρώπους εδώ.
+      answers:
+          [
+              '[Nous avons|On a] rencontré beaucoup de gens ici.',
+              '[Nous avons|On a] fait la connaissance de beaucoup de gens ici.',
+              'Ici, [nous avons|on a] rencontré beaucoup de gens.',
+          ]
+
+    - id: experiences-test-08
+      type: translate
+      from: fr
+      prompt: 'Tu as déjà goûté la fassolada ?'
+      answers: [Έχεις δοκιμάσει ποτέ φασολάδα;, Έχεις δοκιμάσει φασολάδα ποτέ;, Δοκίμασες ποτέ φασολάδα;]
+
+    - id: experiences-test-09
+      type: build
+      from: fr
+      prompt: 'Quand nous sommes arrivés, le magasin avait fermé.'
+      answer: 'Όταν φτάσαμε, το μαγαζί είχε κλείσει.'
+      answers: [Το μαγαζί είχε κλείσει όταν φτάσαμε.]
+      distractors: [έχει, κλείνω]
+
+    - id: experiences-test-10
+      type: translate
+      from: fr
+      prompt: 'Je n’ai rien dit.'
+      answers: [Δεν έχω πει τίποτα., Δεν είπα τίποτα.]
