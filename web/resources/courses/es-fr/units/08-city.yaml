@@ -1,0 +1,708 @@
+id: city
+title: Se déplacer en ville
+description: Trouver un lieu en ville, dire où l’on va et comment, suivre un itinéraire et dire ce qu’on doit faire.
+cefr: A1
+
+words:
+    # Lesson places
+    - { text: banco, gloss: banque ; banc }
+    - { text: farmacia, gloss: pharmacie }
+    - { text: supermercado, gloss: supermarché }
+    - { text: estación, gloss: gare ; station ; saison }
+    - { text: museo, gloss: musée }
+    - { text: plaza, gloss: place (dans une ville) }
+    - { text: parque, gloss: parc }
+    - { text: mercado, gloss: marché }
+    - { text: biblioteca, gloss: bibliothèque }
+    - { text: perdón, gloss: pardon }
+    - { text: disculpe, gloss: excusez-moi (vouvoiement) }
+    - { text: por aquí, gloss: près d’ici ; par ici }
+
+    # Lesson go
+    - { text: ir, gloss: aller }
+    - { text: voy, gloss: je vais, lemma: ir }
+    - { text: vas, gloss: tu vas, lemma: ir }
+    - { text: va, gloss: il va ; elle va ; vous allez (usted), lemma: ir }
+    - { text: vamos, gloss: nous allons ; allons-y, lemma: ir }
+    - { text: van, gloss: ils vont ; vous allez (ustedes), lemma: ir }
+    - { text: adónde, gloss: où (avec un mouvement) }
+    - { text: playa, gloss: plage }
+    - { text: cine, gloss: cinéma }
+
+    # Lesson transport
+    - { text: autobús, gloss: bus ; autobus }
+    - { text: metro, gloss: métro }
+    - { text: tren, gloss: train }
+    - { text: carro, gloss: voiture (dans la plupart de l’Amérique latine) }
+    - { text: coche, gloss: voiture (en Espagne) }
+    - { text: auto, gloss: voiture (en Argentine et au Chili) }
+    - { text: bicicleta, gloss: vélo ; bicyclette }
+    - { text: avión, gloss: avion }
+    - { text: taxi, gloss: taxi }
+    - { text: a pie, gloss: à pied }
+    - { text: pie, gloss: pied }
+    - { text: parada, gloss: arrêt (de bus) }
+    - { text: tomar, gloss: prendre }
+    - { text: tomo, gloss: je prends, lemma: tomar }
+    - { text: tomas, gloss: tu prends, lemma: tomar }
+    - { text: toma, gloss: il prend ; elle prend ; prends (à un ami), lemma: tomar }
+    - { text: tomamos, gloss: nous prenons, lemma: tomar }
+    - { text: coger, gloss: 'prendre (le bus, en Espagne) ; attraper' }
+    - { text: cojo, gloss: je prends (en Espagne), lemma: coger }
+
+    # Lesson directions
+    - { text: derecha, gloss: droite }
+    - { text: izquierda, gloss: gauche }
+    - { text: a la derecha, gloss: à droite }
+    - { text: a la izquierda, gloss: à gauche }
+    - { text: recto, gloss: droit }
+    - { text: todo recto, gloss: tout droit }
+    - { text: derecho, gloss: tout droit (en Amérique latine) ; droit (le droit) }
+    - { text: todo derecho, gloss: tout droit (en Amérique latine) }
+    - { text: todo, gloss: tout }
+    - { text: siga, gloss: continuez (à usted), lemma: seguir }
+    - { text: sigue, gloss: continue (à un ami) ; il continue, lemma: seguir }
+    - { text: seguir, gloss: suivre ; continuer }
+    - { text: gire, gloss: tournez (à usted), lemma: girar }
+    - { text: gira, gloss: tourne (à un ami) ; il tourne, lemma: girar }
+    - { text: girar, gloss: tourner }
+    - { text: cruce, gloss: traversez (à usted), lemma: cruzar }
+    - { text: cruza, gloss: traverse (à un ami) ; il traverse, lemma: cruzar }
+    - { text: cruzar, gloss: traverser }
+    - { text: tome, gloss: prenez (à usted), lemma: tomar }
+    - { text: primera, gloss: première, lemma: primero }
+    - { text: segunda, gloss: deuxième ; seconde }
+    - { text: esquina, gloss: coin (de rue) }
+    - { text: semáforo, gloss: feu (de circulation) }
+    - { text: llegar, gloss: arriver }
+    - { text: llego, gloss: j’arrive, lemma: llegar }
+
+    # Lesson have-to
+    - { text: tener que, gloss: devoir ; être obligé de }
+    - { text: que, gloss: 'que (tener que, devoir)' }
+    - { text: hay que, gloss: il faut }
+    - { text: llega, gloss: il arrive ; elle arrive, lemma: llegar }
+    - { text: boleto, gloss: billet ; ticket (en Amérique latine) }
+    - { text: boletos, gloss: billets (en Amérique latine), lemma: boleto }
+    - { text: billete, gloss: billet ; ticket (en Espagne) ; billet de banque }
+    - { text: comprar, gloss: acheter }
+    - { text: esperar, gloss: attendre ; espérer }
+    - { text: minuto, gloss: minute }
+    - { text: minutos, gloss: minutes, lemma: minuto }
+    - { text: muchas, gloss: beaucoup de (avec un nom féminin pluriel), lemma: mucho }
+    - { text: muchas gracias, gloss: merci beaucoup }
+    - { text: de nada, gloss: de rien }
+
+lessons:
+    - id: places
+      title: En ville
+      tip: >-
+          Pour aborder quelqu’un dans la rue, dites disculpe (en vouvoyant) ou perdón. ¿Hay un banco por aquí?
+          demande s’il y a une banque dans le coin ; ¿Dónde está el banco? demande où est une banque précise.
+          Attention aux faux amis : la estación est la gare, el banco la banque (ou le banc), et la
+          biblioteca la bibliothèque, pas la librairie.
+      words:
+          [
+              banco,
+              farmacia,
+              supermercado,
+              estación,
+              museo,
+              plaza,
+              parque,
+              mercado,
+              biblioteca,
+              perdón,
+              disculpe,
+              por aquí,
+          ]
+      exercises:
+          - id: places-01
+            type: choose
+            prompt: ¿Hay una farmacia por aquí?
+            choices: ['Il y a une pharmacie près d’ici ?', 'Où est la pharmacie ?', 'La pharmacie est ouverte ?']
+            answer: Il y a une pharmacie près d’ici ?
+
+          - id: places-02
+            type: match
+            pairs:
+                - [banco, banque]
+                - [farmacia, pharmacie]
+                - [estación, gare]
+                - [museo, musée]
+                - [parque, parc]
+
+          - id: places-03
+            type: gap
+            text: Disculpe, ¿dónde ___ el museo?
+            translation: Excusez-moi, où est le musée ?
+            choices: [está, hay, es]
+            answers: [está]
+
+          - id: places-04
+            type: translate
+            from: es
+            prompt: El supermercado está al lado del banco.
+            answers: ['Le supermarché est à côté de la banque.']
+
+          - id: places-05
+            type: build
+            from: fr
+            prompt: Excusez-moi, il y a une banque près d’ici ?
+            answer: Disculpe, ¿hay un banco por aquí?
+            distractors: [está, una]
+
+          - id: places-06
+            type: listen
+            mode: type
+            text: La biblioteca está en la plaza.
+            translation: La bibliothèque est sur la place.
+
+          - id: places-07
+            type: translate
+            from: fr
+            prompt: Excusez-moi, où est la gare ?
+            answers: ['[Disculpe|Perdón], ¿dónde está la estación?']
+
+          - id: places-08
+            type: choose
+            from: fr
+            prompt: le marché
+            choices: [el mercado, la mercado, el museo]
+            answer: el mercado
+
+          - id: places-09
+            type: translate
+            from: fr
+            prompt: Il y a un supermarché près d’ici ?
+            answers: ['¿Hay un supermercado [por aquí|cerca|cerca de aquí]?']
+
+          - id: places-10
+            type: gap
+            text: El parque está cerca de la ___.
+            translation: Le parc est près de la bibliothèque.
+            answers: [biblioteca]
+
+          - id: places-11
+            type: translate
+            from: es
+            prompt: Perdón, ¿hay un parque cerca?
+            answers:
+                - '[Pardon|Excusez-moi|Excuse-moi], [il y a|est-ce qu’il y a|y a-t-il] un parc [près d’ici|pas loin|dans le coin|à côté] ?'
+
+          - id: places-12
+            type: speak
+            text: Disculpe, ¿dónde está la farmacia?
+            translation: Excusez-moi, où est la pharmacie ?
+
+    - id: go
+      title: Où vas-tu ?
+      tip: >-
+          Ir, « aller », est irrégulier : voy, vas, va, vamos, van. Le lieu où l’on va prend a, et a + el
+          donne al, comme « au » : voy a la playa, voy al cine. ¿Adónde vas? demande où quelqu’un va. Vamos
+          veut aussi dire « allons-y » ou « on y va ». Et attention au genre : voy al banco, « je vais à la
+          banque ».
+      words: [ir, voy, vas, va, vamos, van, adónde, playa, cine]
+      exercises:
+          - id: go-01
+            type: choose
+            prompt: Voy al cine.
+            choices: [Je vais au cinéma., Je suis au cinéma., Nous allons au cinéma.]
+            answer: Je vais au cinéma.
+
+          - id: go-02
+            type: match
+            pairs:
+                - [voy, je vais]
+                - [vas, tu vas]
+                - [va, elle va]
+                - [vamos, nous allons]
+                - [van, ils vont]
+
+          - id: go-03
+            type: gap
+            text: ¿___ vas?
+            translation: Où vas-tu ?
+            choices: [Adónde, Quién, Cuántos]
+            answers: [Adónde]
+
+          - id: go-04
+            type: gap
+            text: Los sábados vamos ___ parque.
+            translation: Le samedi, nous allons au parc.
+            choices: [al, a el, en]
+            answers: [al]
+
+          - id: go-05
+            type: translate
+            from: es
+            prompt: Mis padres van a la playa en agosto.
+            answers: ['Mes parents vont à la plage en août.']
+
+          - id: go-06
+            type: build
+            from: fr
+            prompt: Je vais à la banque.
+            answer: Voy al banco.
+            distractors: [vas, el]
+
+          - id: go-07
+            type: listen
+            mode: pick
+            text: ¿Vamos al museo?
+            translation: On va au musée ?
+            choices: ['¿Vamos al museo?', '¿Van al museo?', '¿Vamos al mercado?']
+
+          - id: go-08
+            type: translate
+            from: fr
+            prompt: Où vas-tu ?
+            answers: ['¿[Adónde|A dónde] vas[ tú|]?']
+
+          - id: go-09
+            type: translate
+            from: fr
+            prompt: Nous allons au marché le samedi.
+            answers: ['[Nosotros |Nosotras |]vamos al mercado los sábados.', 'Los sábados vamos al mercado.']
+
+          - id: go-10
+            type: choose
+            from: fr
+            prompt: Elle va au travail à huit heures.
+            choices: [Va al trabajo a las ocho., Va a el trabajo a las ocho., Voy al trabajo a las ocho.]
+            answer: Va al trabajo a las ocho.
+
+          - id: go-11
+            type: gap
+            text: ¿Ustedes ___ al centro?
+            translation: Vous allez dans le centre ? (à plusieurs personnes)
+            answers: [van]
+
+          - id: go-12
+            type: speak
+            text: Hoy voy a la playa con mis amigos.
+            translation: Aujourd’hui, je vais à la plage avec mes amis.
+
+    - id: transport
+      title: En bus, en train, à pied
+      tip: >-
+          Le moyen de transport se dit avec en, comme en français : en autobús, en tren, en metro. Et « à
+          pied » se dit a pie. Ce cours dit carro pour la voiture, comme la plupart des pays d’Amérique
+          latine ; l’Espagne dit coche, l’Argentine auto. « Prendre le bus », c’est tomar el autobús partout,
+          et coger en Espagne ; mais évitez coger en Amérique latine, où il est grossier. Toutes ces formes
+          sont acceptées.
+      words:
+          [
+              autobús,
+              metro,
+              tren,
+              carro,
+              coche,
+              auto,
+              bicicleta,
+              avión,
+              taxi,
+              a pie,
+              pie,
+              parada,
+              tomar,
+              tomo,
+              tomas,
+              toma,
+              tomamos,
+              coger,
+              cojo,
+          ]
+      exercises:
+          - id: transport-01
+            type: choose
+            prompt: Voy al trabajo en metro.
+            choices: [Je vais au travail en métro., Je vais au travail à pied., Je vais au travail en bus.]
+            answer: Je vais au travail en métro.
+
+          - id: transport-02
+            type: match
+            pairs:
+                - [autobús, bus]
+                - [tren, train]
+                - [avión, avion]
+                - [bicicleta, vélo]
+                - [carro, voiture]
+
+          - id: transport-03
+            type: gap
+            text: Voy a la escuela ___ pie.
+            translation: Je vais à l’école à pied.
+            choices: [a, en]
+            answers: [a]
+
+          - id: transport-04
+            type: translate
+            from: es
+            prompt: Mi madre va a la oficina en carro.
+            answers: ['Ma mère va au bureau en voiture.']
+
+          - id: transport-05
+            type: build
+            from: fr
+            prompt: Nous prenons le train à sept heures.
+            answer: Tomamos el tren a las siete.
+            distractors: [toma, en]
+
+          - id: transport-06
+            type: listen
+            mode: type
+            text: Tomo el autobús todos los días.
+            translation: Je prends le bus tous les jours.
+
+          - id: transport-07
+            type: translate
+            from: fr
+            prompt: Je vais au travail à vélo.
+            answers: ['[Yo |]voy al trabajo en bicicleta.']
+
+          - id: transport-08
+            type: translate
+            from: fr
+            prompt: Tu as une voiture ?
+            answers: ['¿[Tú |]tienes [un |][carro|coche|auto]?']
+
+          - id: transport-09
+            type: choose
+            from: fr
+            prompt: en avion
+            choices: [en avión, a avión, con avión]
+            answer: en avión
+
+          - id: transport-10
+            type: gap
+            text: Mi hermano va a la universidad en ___.
+            translation: Mon frère va à l’université en bus.
+            answers: [autobús]
+
+          - id: transport-11
+            type: translate
+            from: es
+            prompt: ¿Vamos a pie o tomamos un taxi?
+            answers:
+                - '[On y va|On va|Nous y allons|Nous allons] à pied ou [on prend|nous prenons] un taxi ?'
+
+          - id: transport-12
+            type: translate
+            from: fr
+            prompt: Je prends le bus.
+            answers: ['[Yo |][tomo|cojo] el autobús.']
+
+          - id: transport-13
+            type: speak
+            text: No tengo carro. Voy en bicicleta.
+            translation: Je n’ai pas de voiture. Je vais à vélo.
+
+    - id: directions
+      title: Tournez à gauche
+      tip: >-
+          Pour indiquer le chemin à un inconnu, on emploie l’impératif de usted, notre « vous » : siga todo
+          recto, « continuez tout droit » ; gire a la derecha, « tournez à droite » ; tome la primera calle,
+          « prenez la première rue ». À un ami : sigue, gira, toma. Et comme en français, ne confondez pas
+          derecho, « tout droit » (todo derecho en Amérique latine), et a la derecha, « à droite ».
+      words:
+          [
+              derecha,
+              izquierda,
+              a la derecha,
+              a la izquierda,
+              recto,
+              todo recto,
+              derecho,
+              todo derecho,
+              todo,
+              siga,
+              sigue,
+              seguir,
+              gire,
+              gira,
+              girar,
+              cruce,
+              cruza,
+              cruzar,
+              tome,
+              primera,
+              segunda,
+              esquina,
+              semáforo,
+              llegar,
+              llego,
+          ]
+      exercises:
+          - id: directions-01
+            type: choose
+            prompt: Gire a la izquierda.
+            choices: [Tournez à gauche., Tournez à droite., Continuez tout droit.]
+            answer: Tournez à gauche.
+
+          - id: directions-02
+            type: match
+            pairs:
+                - [derecha, droite]
+                - [izquierda, gauche]
+                - [esquina, coin]
+                - [semáforo, feu]
+                - [segunda, deuxième]
+
+          - id: directions-03
+            type: gap
+            text: Siga todo ___.
+            translation: Continuez tout droit.
+            choices: [recto, derecha]
+            answers: [recto]
+
+          - id: directions-04
+            type: translate
+            from: es
+            prompt: Tome la primera calle a la derecha.
+            answers: ['Prenez la première [rue |]à droite.']
+
+          - id: directions-05
+            type: build
+            from: fr
+            prompt: Traversez la rue et tournez à gauche.
+            answer: Cruce la calle y gire a la izquierda.
+            distractors: [derecha, gira]
+
+          - id: directions-06
+            type: listen
+            mode: pick
+            text: El banco está a la derecha.
+            translation: La banque est à droite.
+            choices: [El banco está a la derecha., El banco está a la izquierda., El banco está todo recto.]
+
+          - id: directions-07
+            type: translate
+            from: fr
+            prompt: Excusez-moi, comment je vais à la gare ?
+            answers: ['[Disculpe|Perdón], ¿cómo llego a la estación?']
+
+          - id: directions-08
+            type: choose
+            from: fr
+            prompt: Tourne à droite au feu.
+            choices:
+                [
+                    Gira a la derecha en el semáforo.,
+                    Gira a la izquierda en el semáforo.,
+                    Gire a la derecha en el semáforo.,
+                ]
+            answer: Gira a la derecha en el semáforo.
+
+          - id: directions-09
+            type: translate
+            from: fr
+            prompt: Continuez tout droit et prenez la deuxième rue.
+            answers: ['Siga [todo recto|todo derecho|recto|derecho] y tome la segunda calle.']
+
+          - id: directions-10
+            type: gap
+            text: La farmacia está en la ___.
+            translation: La pharmacie est au coin de la rue.
+            answers: [esquina]
+
+          - id: directions-11
+            type: translate
+            from: es
+            prompt: Sigue todo derecho y gira a la derecha.
+            answers: ['[Continue|Va] tout droit et tourne à droite.']
+
+          - id: directions-12
+            type: speak
+            text: Siga todo recto y gire a la izquierda.
+            translation: Continuez tout droit et tournez à gauche.
+
+    - id: have-to
+      title: Je dois acheter un billet
+      tip: >-
+          Tener que suivi d’un infinitif dit ce que quelqu’un doit faire, comme « devoir » : tengo que
+          trabajar, « je dois travailler ». Hay que suivi d’un infinitif, c’est « il faut », pour tout le
+          monde : hay que comprar un boleto, « il faut acheter un billet ». Ce cours dit boleto pour le
+          billet, comme l’Amérique latine ; l’Espagne dit billete. Et esperar veut dire « attendre » autant
+          qu’« espérer ».
+      words:
+          [
+              tener que,
+              que,
+              hay que,
+              llega,
+              boleto,
+              boletos,
+              billete,
+              comprar,
+              esperar,
+              minuto,
+              minutos,
+              muchas,
+              muchas gracias,
+              de nada,
+          ]
+      exercises:
+          - id: have-to-01
+            type: choose
+            prompt: Tengo que trabajar mañana.
+            choices: [Je dois travailler demain., Je veux travailler demain., Je ne travaille pas demain.]
+            answer: Je dois travailler demain.
+
+          - id: have-to-02
+            type: match
+            pairs:
+                - [tener que, devoir]
+                - [comprar, acheter]
+                - [esperar, attendre]
+                - [boleto, billet]
+                - [de nada, de rien]
+
+          - id: have-to-03
+            type: gap
+            text: Tienes ___ tomar el metro.
+            translation: Tu dois prendre le métro.
+            choices: [que, de, a]
+            answers: [que]
+
+          - id: have-to-04
+            type: translate
+            from: es
+            prompt: El tren llega a las cinco.
+            answers: ['Le train arrive à cinq heures.']
+
+          - id: have-to-05
+            type: build
+            from: fr
+            prompt: Nous devons acheter deux billets.
+            answer: Tenemos que comprar dos boletos.
+            distractors: [hay, billete]
+
+          - id: have-to-06
+            type: listen
+            mode: type
+            text: Hay que esperar diez minutos.
+            translation: Il faut attendre dix minutes.
+
+          - id: have-to-07
+            type: translate
+            from: fr
+            prompt: Je dois prendre le bus.
+            answers: ['[Yo |]tengo que [tomar|coger] el autobús.']
+
+          - id: have-to-08
+            type: translate
+            from: fr
+            prompt: Il faut acheter un billet.
+            answers: ['Hay que comprar un [boleto|billete].']
+
+          - id: have-to-09
+            type: choose
+            from: fr
+            prompt: Elle doit attendre.
+            choices: [Tiene que esperar., Tengo que esperar., Hay que esperar.]
+            answer: Tiene que esperar.
+
+          - id: have-to-10
+            type: gap
+            text: ¿A qué hora ___ el autobús?
+            translation: À quelle heure arrive le bus ?
+            answers: [llega]
+
+          - id: have-to-11
+            type: translate
+            from: es
+            prompt: Tengo que ir al banco.
+            answers: ['Je dois aller à la banque.', 'Il faut que j’aille à la banque.']
+
+          - id: have-to-12
+            type: translate
+            from: fr
+            prompt: Tu dois travailler le samedi ?
+            answers: ['¿[Tú |]tienes que trabajar los sábados?', '¿Los sábados tienes que trabajar?']
+
+          - id: have-to-13
+            type: speak
+            text: Muchas gracias. De nada.
+            translation: Merci beaucoup. De rien.
+
+reading:
+    title: ¿Cómo llego al museo?
+    text: |
+        Andrés: Disculpe, señora. ¿Hay un museo por aquí?
+        Señora: Sí, el museo de la ciudad está cerca. ¿Va a pie?
+        Andrés: Sí, no tengo carro.
+        Señora: Siga todo recto y tome la segunda calle a la izquierda. Cruce la plaza. El museo está al lado de la biblioteca, en la esquina.
+        Andrés: ¿Está lejos?
+        Señora: No, no está lejos. Diez minutos a pie.
+        Andrés: ¿Hay que comprar un boleto?
+        Señora: Sí, hay que comprar un boleto en la tienda del museo.
+        Andrés: Muchas gracias. Después tengo que ir a la estación. Mi tren a Valencia sale a las seis.
+        Señora: Para la estación, tome el metro. La parada está detrás del banco.
+        Andrés: ¡Gracias, señora!
+        Señora: De nada. ¡Adiós!
+
+test:
+    - id: city-test-01
+      type: choose
+      prompt: La estación está a la izquierda.
+      choices: [La gare est à gauche., La gare est à droite., La gare est tout droit.]
+      answer: La gare est à gauche.
+
+    - id: city-test-02
+      type: gap
+      text: Mañana ___ al cine con mi hermana.
+      translation: Demain, je vais au cinéma avec ma sœur.
+      choices: [voy, va, vamos]
+      answers: [voy]
+
+    - id: city-test-03
+      type: translate
+      from: fr
+      prompt: Nous allons à la plage en train.
+      answers: ['[Nosotros |Nosotras |]vamos a la playa en tren.']
+
+    - id: city-test-04
+      type: translate
+      from: es
+      prompt: Hay que tomar el autobús en la plaza.
+      answers: ['Il faut prendre le bus sur la place.']
+
+    - id: city-test-05
+      type: build
+      from: fr
+      prompt: Comment je fais pour aller au musée ?
+      answer: ¿Cómo llego al museo?
+      distractors: [el, llega]
+
+    - id: city-test-06
+      type: listen
+      mode: type
+      text: Gire a la derecha en la esquina.
+      translation: Tournez à droite au coin de la rue.
+
+    - id: city-test-07
+      type: choose
+      from: fr
+      prompt: Je dois attendre.
+      choices: [Tengo que esperar., Tengo esperar., Hay esperar.]
+      answer: Tengo que esperar.
+
+    - id: city-test-08
+      type: gap
+      text: Voy a la oficina ___ metro.
+      translation: Je vais au bureau en métro.
+      choices: [en, a, por]
+      answers: [en]
+
+    - id: city-test-09
+      type: translate
+      from: fr
+      prompt: Il y a une pharmacie près d’ici ?
+      answers: ['¿Hay una farmacia [por aquí|cerca|cerca de aquí]?']
+
+    - id: city-test-10
+      type: translate
+      from: es
+      prompt: ¿Adónde van ustedes?
+      answers: ['[Où allez-vous|Vous allez où|Où est-ce que vous allez] ?']
