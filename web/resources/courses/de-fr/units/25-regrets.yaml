@@ -1,0 +1,743 @@
+id: regrets
+title: Si j’avais su
+description: Dire ce qui se serait passé si les choses avaient tourné autrement, ce qu’on aurait dû ou pu faire, et parler des grandes décisions d’une vie, avec le Konjunktiv II du passé.
+cefr: B2
+words:
+    - { text: gewusst, gloss: su (wissen), lemma: wissen }
+    - { text: gehabt, gloss: eu (haben), lemma: haben }
+    - { text: wärt, gloss: (ihr) seriez, lemma: sein, strict_accents: true }
+    - { text: hättet, gloss: (ihr) auriez, lemma: haben, strict_accents: true }
+    - { text: reservieren, gloss: réserver }
+    - { text: gekonnt, gloss: 'pu (können); habile, réussi' }
+    - { text: gesollt, gloss: dû (sollen) }
+    - { text: getan, gloss: fait (tun), lemma: tun }
+    - { text: fast, gloss: 'presque; failli (ich hätte fast … : j’ai failli …)' }
+    - { text: beinahe, gloss: presque; failli }
+    - { text: schaffen, gloss: réussir; y arriver; venir à bout de }
+    - { text: geschafft, gloss: réussi; arrivé à (schaffen), lemma: schaffen }
+    - { text: schiefgehen, gloss: mal tourner; rater }
+    - { text: schiefgegangen, gloss: mal tourné (schiefgehen), lemma: schiefgehen }
+    - { text: erwischen, gloss: 'attraper (un bus, un train de justesse)' }
+    - { text: erwischt, gloss: attrapé (erwischen), lemma: erwischen }
+    - { text: gerade noch, gloss: de justesse; tout juste }
+    - { text: hinfallen, gloss: tomber (par terre) }
+    - { text: hingefallen, gloss: tombé (hinfallen), lemma: hinfallen }
+    - { text: verlaufen, gloss: 'sich verlaufen : se perdre (à pied); (er, sie, es) se perd' }
+    - { text: knapp, gloss: 'juste; serré; de justesse (Das war knapp! : c’était juste !)' }
+    - { text: losfuhr, gloss: '(ich, er, sie, es) partit; est parti (losfahren)', lemma: losfahren }
+    - {
+          text: wünschte,
+          gloss: '(ich, er, sie) voudrais, voudrait bien (ich wünschte : si seulement, pour ce qui n’est pas réel)',
+          lemma: wünschen,
+      }
+    - { text: mutig, gloss: courageux }
+    - { text: mutige, gloss: courageuse; courageux (avec une terminaison), lemma: mutig }
+    - { text: mutigen, gloss: courageux (avec une terminaison), lemma: mutig }
+    - { text: mutiger, gloss: plus courageux (mutig), lemma: mutig }
+    - { text: Entscheidung, gloss: 'die Entscheidung : la décision (eine Entscheidung treffen : prendre une décision)' }
+    - { text: entscheiden, gloss: 'décider (sich entscheiden für, gegen : se décider pour, contre)' }
+    - { text: entschieden, gloss: décidé (entscheiden), lemma: entscheiden }
+    - { text: bereuen, gloss: regretter }
+    - { text: bereue, gloss: (ich) regrette, lemma: bereuen }
+    - { text: Mut, gloss: 'der Mut : le courage' }
+    - { text: Risiko, gloss: 'das Risiko : le risque' }
+    - { text: eingehen, gloss: 'ein Risiko eingehen : prendre un risque' }
+    - { text: eingegangen, gloss: pris (un risque) (eingehen), lemma: eingehen }
+    - { text: kündigen, gloss: démissionner; donner son préavis; résilier }
+    - { text: gekündigt, gloss: démissionné; résilié (kündigen), lemma: kündigen }
+    - { text: hinterher, gloss: après coup; ensuite }
+    - { text: klug, gloss: intelligent; sage; malin }
+    - { text: klüger, gloss: plus intelligent; plus sage (klug), lemma: klug }
+    - { text: Lebens, gloss: 'de la vie; de (ma, ta…) vie (das Leben au génitif)', lemma: Leben }
+    - { text: behalten, gloss: garder }
+    - { text: Fotograf, gloss: 'der Fotograf : le photographe' }
+    - {
+          text: Fotografen,
+          gloss: photographes; photographe (der Fotograf à tous les cas sauf le nominatif),
+          lemma: Fotograf,
+      }
+    - { text: Kamera, gloss: 'die Kamera : l’appareil photo; la caméra' }
+    - { text: Onkel, gloss: 'der Onkel : l’oncle' }
+    - { text: Dörfer, gloss: villages, lemma: Dorf }
+    - { text: überlegen, gloss: réfléchir à; envisager }
+    - { text: überlegt, gloss: réfléchi (überlegen), lemma: überlegen }
+    - { text: meinten, gloss: '(wir, sie, Sie) disions, disaient; pensions, pensaient', lemma: meinen }
+    - { text: verdiene, gloss: gagne (au discours indirect); (ich) gagne, lemma: verdienen }
+    - { text: Vernünftiges, gloss: 'quelque chose de sérieux, de raisonnable (etwas Vernünftiges)', lemma: vernünftig }
+    - { text: vernünftig, gloss: raisonnable; sensé }
+    - { text: Schalter, gloss: 'der Schalter : le guichet; l’interrupteur' }
+    - { text: gäbe, gloss: 'il y aurait (es gäbe : Konjunktiv II de es gibt)', lemma: geben }
+    - { text: bekannter, gloss: connu; célèbre (avec une terminaison), lemma: bekannt }
+    - { text: bekannt, gloss: connu; célèbre }
+    - { text: enttäuscht, gloss: déçu }
+    - { text: zurückgekommen, gloss: revenu (zurückkommen), lemma: zurückkommen }
+    - { text: zurückkommen, gloss: revenir }
+    - { text: eigentlich, gloss: en fait; au fond; à vrai dire }
+    - { text: legen, gloss: poser; mettre (à plat) }
+    - { text: Rente, gloss: 'die Rente : la retraite; la pension (in Rente gehen : partir à la retraite)' }
+    - { text: lohne, gloss: vaille la peine (au discours indirect; sich lohnen), lemma: lohnen }
+    - { text: lohnen, gloss: 'sich lohnen : valoir la peine; être rentable' }
+    - { text: Talent, gloss: 'das Talent : le talent' }
+    - { text: klappt, gloss: (ça) marche; réussit (klappen), lemma: klappen }
+    - { text: klappen, gloss: marcher; bien se passer }
+    - { text: Chance, gloss: 'die Chance : la chance (l’occasion à saisir; pas la chance qu’on a : das Glück)' }
+    - { text: selbst, gloss: soi-même; moi-même; lui-même (etc.); même }
+    - { text: wählst, gloss: (du) choisis; votes, lemma: wählen }
+    - { text: wählen, gloss: choisir; voter; composer (un numéro) }
+    - { text: stolz, gloss: 'fier (stolz auf : fier de)' }
+    - { text: falls, gloss: au cas où; si jamais }
+    - { text: Dank, gloss: 'der Dank : le remerciement (vielen Dank : merci beaucoup)' }
+    - { text: schreibst, gloss: (du) écris, lemma: schreiben }
+    - { text: fragst, gloss: (du) demandes, lemma: fragen }
+    - { text: sichere, gloss: sûr; stable (avec une terminaison), lemma: sicher }
+    - { text: einfache, gloss: simple; facile (avec une terminaison), lemma: einfach }
+    - { text: durch, gloss: à travers; par }
+    - { text: also, gloss: 'donc; alors (faux ami : pas « aussi »)' }
+    - { text: passieren, gloss: arriver; se passer }
+    - { text: umziehst, gloss: (du) déménages, lemma: umziehen }
+    - { text: entscheidest, gloss: (du) décides, lemma: entscheiden }
+    - {
+          text: herzliche,
+          gloss: 'chaleureux (avec une terminaison; herzliche Grüße : bien amicalement)',
+          lemma: herzlich,
+      }
+    - { text: was auch immer, gloss: quoi que }
+lessons:
+    - id: had-known
+      title: Si j’avais su…
+      tip: 'Pour parler d’un passé qui ne s’est pas réalisé, l’allemand emploie hätte ou wäre et le participe passé à la fin, comme notre conditionnel passé : Ich hätte dich angerufen, « je t’aurais appelé ». Le choix de l’auxiliaire est celui du Perfekt, et il ne suit pas toujours le français : Wir wären ans Meer gefahren, « nous serions allés à la mer », mais aussi Ich wäre gelaufen, « j’aurais couru ». Piège : après « si », le français passe au plus-que-parfait (« si j’avais su »), l’allemand garde le Konjunktiv dans les deux moitiés : Wenn ich das gewusst hätte, wäre ich gekommen. Jamais wenn ich das gewusst hatte.'
+      words: [gewusst, gehabt, wärt, hättet]
+      exercises:
+          - id: had-known-01
+            type: choose
+            prompt: Wenn ich das gewusst hätte, wäre ich gekommen.
+            choices:
+                [
+                    'Si j’avais su ça, je serais venu.',
+                    'Si je savais ça, je viendrais.',
+                    'Quand j’ai su ça, je suis venu.',
+                ]
+            answer: Si j’avais su ça, je serais venu.
+          - id: had-known-02
+            type: gap
+            text: Ich ___ dich angerufen, aber mein Handy war kaputt.
+            translation: Je t’aurais appelé, mais mon portable était cassé.
+            choices: [hätte, wäre, würde]
+            answers: [hätte]
+          - id: had-known-03
+            type: gap
+            text: Wir ___ gern länger geblieben.
+            translation: Nous serions bien restés plus longtemps.
+            choices: [wären, hätten, würden]
+            answers: [wären]
+          - id: had-known-04
+            type: match
+            pairs:
+                - [gewusst, su]
+                - [gehabt, eu]
+                - [geblieben, resté]
+                - [geholfen, aidé]
+                - [gekommen, venu]
+          - id: had-known-05
+            type: translate
+            from: de
+            prompt: Ich hätte dir gern geholfen.
+            answers:
+                [
+                    'Je t’aurais volontiers [aidé|aidée].',
+                    'Je t’aurais [aidé|aidée] avec plaisir.',
+                    'J’aurais [bien aimé|aimé|bien voulu|voulu] t’aider.',
+                    'J’aurais [bien aimé|aimé|bien voulu|voulu] vous aider.',
+                    'Je vous aurais volontiers [aidé|aidée|aidés|aidées].',
+                    'Je vous aurais [aidé|aidée|aidés|aidées] avec plaisir.',
+                    'J’aurais été [content|contente|heureux|heureuse|ravi|ravie] de t’aider.',
+                    J’aurais aimé pouvoir t’aider.,
+                    Je t’aurais aidé volontiers.,
+                ]
+          - id: had-known-06
+            type: translate
+            from: fr
+            prompt: Si j’avais su ça, je serais venu.
+            answers:
+                [
+                    'Wenn ich das gewusst hätte, [dann |]wäre ich gekommen.',
+                    'Hätte ich das gewusst, [dann |]wäre ich gekommen.',
+                    'Ich wäre gekommen, wenn ich das gewusst hätte.',
+                ]
+          - id: had-known-07
+            type: build
+            from: fr
+            prompt: Nous serions allés à la mer.
+            answer: Wir wären ans Meer gefahren.
+            distractors: [hätten, würden]
+          - {
+                id: had-known-08,
+                type: listen,
+                mode: type,
+                text: Das hätte ich nicht gedacht.,
+                translation: Je ne l’aurais pas cru.,
+            }
+          - id: had-known-09
+            type: gap
+            text: Wenn du früher gekommen ___, hättest du Tom gesehen.
+            translation: Si tu étais venu plus tôt, tu aurais vu Tom.
+            answers: [wärst]
+          - id: had-known-10
+            type: choose
+            from: fr
+            prompt: Elle serait restée.
+            choices: [Sie wäre geblieben., Sie hätte geblieben., Sie würde geblieben.]
+            answer: Sie wäre geblieben.
+          - id: had-known-11
+            type: translate
+            from: fr
+            prompt: J’aurais acheté la veste, mais elle était trop chère.
+            answers: ['Ich hätte die Jacke gekauft, aber sie war zu teuer.']
+          - {
+                id: had-known-12,
+                type: speak,
+                text: 'Wenn ich Zeit gehabt hätte, wäre ich mitgekommen.',
+                translation: 'Si j’avais eu le temps, je serais venu aussi.',
+            }
+    - id: should-have
+      title: J’aurais dû dire quelque chose
+      tip: '« J’aurais dû me lever plus tôt » se dit avec hätte et deux infinitifs à la fin, le verbe de modalité en dernier : Ich hätte früher aufstehen sollen. Pas de participe gesollt ou gekonnt ici : on dit Du hättest mich anrufen können, « tu aurais pu m’appeler », et Das hättest du nicht sagen dürfen, « tu n’aurais pas dû dire ça ». Attention, « devoir » a deux traductions : sollen pour ce qu’il aurait fallu faire selon la morale ou un conseil, müssen pour une nécessité : Ich hätte mehr lernen müssen, « il aurait fallu que je travaille plus ».'
+      words: [reservieren, gekonnt, gesollt, getan]
+      exercises:
+          - id: should-have-01
+            type: choose
+            prompt: Ich hätte früher aufstehen sollen.
+            choices: [J’aurais dû me lever plus tôt., J’ai dû me lever plus tôt., Je voulais me lever plus tôt.]
+            answer: J’aurais dû me lever plus tôt.
+          - id: should-have-02
+            type: gap
+            text: Du hättest mich anrufen ___!
+            translation: Tu aurais pu m’appeler !
+            choices: [können, gekonnt, konntest]
+            answers: [können]
+          - id: should-have-03
+            type: gap
+            text: Wir hätten den Zug nehmen ___.
+            translation: Nous aurions dû prendre le train.
+            choices: [sollen, sollten, gesollt]
+            answers: [sollen]
+          - id: should-have-04
+            type: match
+            pairs:
+                - [Ich hätte fragen sollen., J’aurais dû demander.]
+                - [Ich hätte fragen können., J’aurais pu demander.]
+                - [Ich hätte fragen müssen., Il aurait fallu que je demande.]
+                - [Ich hätte fragen dürfen., J’aurais eu le droit de demander.]
+          - id: should-have-05
+            type: translate
+            from: de
+            prompt: Das hättest du nicht sagen sollen.
+            answers: [Tu n’aurais pas dû dire ça., Tu n’aurais pas dû dire cela., Tu n’aurais pas dû le dire.]
+          - id: should-have-06
+            type: translate
+            from: fr
+            prompt: Tu aurais pu me le dire.
+            answers:
+                [
+                    Das hättest du mir sagen können.,
+                    'Du hättest mir das [sagen|erzählen] können.',
+                    Das hättest du mir erzählen können.,
+                    Du hättest es mir sagen können.,
+                ]
+          - id: should-have-07
+            type: build
+            from: fr
+            prompt: Nous aurions dû réserver une table.
+            answer: Wir hätten einen Tisch reservieren sollen.
+            distractors: [sollten, haben]
+          - {
+                id: should-have-08,
+                type: listen,
+                mode: type,
+                text: Ich hätte mehr lernen müssen.,
+                translation: J’aurais dû travailler davantage.,
+            }
+          - id: should-have-09
+            type: gap
+            text: Er hätte nicht so schnell fahren ___.
+            translation: Il n’aurait pas dû rouler si vite.
+            answers: [sollen, dürfen]
+          - id: should-have-10
+            type: choose
+            from: fr
+            prompt: J’aurais pu t’aider.
+            choices: [Ich hätte dir helfen können., Ich könnte dir helfen., Ich konnte dir helfen.]
+            answer: Ich hätte dir helfen können.
+          - id: should-have-11
+            type: translate
+            from: fr
+            prompt: Nous aurions dû partir plus tôt.
+            answers: [Wir hätten früher losfahren sollen., 'Wir hätten früher [fahren|gehen] sollen.']
+          - id: should-have-12
+            type: translate
+            from: de
+            prompt: Was hätte ich denn tun sollen?
+            answers:
+                [
+                    'Qu’est-ce que j’aurais dû faire ?',
+                    'Qu’aurais-je dû faire ?',
+                    'J’aurais dû faire quoi ?',
+                    'Qu’est-ce que j’étais censé faire ?',
+                    'Qu’est-ce que j’étais censée faire ?',
+                    'Qu’est-ce que j’aurais dû faire d’autre ?',
+                    'Que voulais-tu que je fasse ?',
+                    'Qu’est-ce que tu voulais que je fasse ?',
+                ]
+          - {
+                id: should-have-13,
+                type: speak,
+                text: Das hätte ich dir gleich sagen können.,
+                translation: J’aurais pu te le dire tout de suite.,
+            }
+    - id: almost
+      title: C’était juste !
+      tip: '« J’ai failli rater le train » : l’allemand n’a pas de verbe comme « faillir ». Il dit « j’aurais presque raté le train », avec fast ou beinahe et le Konjunktiv II du passé : Ich hätte fast den Zug verpasst. Fast wäre ich hingefallen, « j’ai failli tomber ». Ohne suivi d’un nom peut remplacer une proposition avec wenn : Ohne dich hätte ich das nicht geschafft, « sans toi, je n’y serais pas arrivé ». Retenez schaffen, très courant : réussir, y arriver, venir à bout de quelque chose. Das schaffst du! « Tu vas y arriver ! »'
+      words:
+          [
+              fast,
+              beinahe,
+              schaffen,
+              geschafft,
+              schiefgehen,
+              schiefgegangen,
+              erwischen,
+              erwischt,
+              gerade noch,
+              hinfallen,
+              hingefallen,
+              verlaufen,
+              knapp,
+          ]
+      exercises:
+          - id: almost-01
+            type: choose
+            prompt: Ich hätte fast den Zug verpasst.
+            choices: [J’ai failli rater le train., J’ai raté le train., J’ai failli prendre le mauvais train.]
+            answer: J’ai failli rater le train.
+          - id: almost-02
+            type: gap
+            text: Ohne dich ___ ich das nicht geschafft.
+            translation: Sans toi, je n’y serais pas arrivé.
+            choices: [hätte, wäre, habe]
+            answers: [hätte]
+          - id: almost-03
+            type: gap
+            text: Das ___ beinahe schiefgegangen.
+            translation: Ça a failli mal tourner.
+            choices: [wäre, hätte, würde]
+            answers: [wäre]
+          - id: almost-04
+            type: match
+            pairs:
+                - [fast, presque]
+                - [geschafft, réussi]
+                - [zum Glück, heureusement]
+                - [gerade noch, de justesse]
+                - [knapp, juste]
+          - id: almost-05
+            type: translate
+            from: de
+            prompt: Ohne deine Hilfe hätte ich das nicht geschafft.
+            answers:
+                [
+                    'Sans ton aide, je n’y serais pas [arrivé|arrivée].',
+                    'Je n’y serais pas [arrivé|arrivée] sans ton aide.',
+                    'Sans ton aide, je n’aurais pas [réussi|pu le faire|pu faire ça|y arriver].',
+                    'Je n’aurais pas [réussi|pu le faire|pu faire ça] sans ton aide.',
+                    'Sans ton aide, je ne l’aurais pas fait.',
+                    'Sans votre aide, je n’y serais pas [arrivé|arrivée].',
+                    'Sans votre aide, je n’aurais pas réussi.',
+                    'Sans ton aide, je ne m’en serais pas sorti.',
+                    'Sans ton aide, je ne m’en serais pas sortie.',
+                ]
+          - id: almost-06
+            type: translate
+            from: fr
+            prompt: J’ai failli oublier ton anniversaire.
+            answers:
+                [
+                    '[Ich hätte fast|Ich hätte beinahe|Fast hätte ich|Beinahe hätte ich] deinen Geburtstag vergessen.',
+                    'Ich hätte deinen Geburtstag [fast|beinahe] vergessen.',
+                    'Ich habe [fast|beinahe] deinen Geburtstag vergessen.',
+                    'Ich habe deinen Geburtstag [fast|beinahe] vergessen.',
+                ]
+          - id: almost-07
+            type: build
+            from: fr
+            prompt: Nous avons attrapé le bus de justesse.
+            answer: Wir haben den Bus gerade noch erwischt.
+            distractors: [hätten, fast]
+          - id: almost-08
+            type: listen
+            mode: pick
+            text: Beinahe wäre ich hingefallen.
+            translation: J’ai failli tomber.
+            choices: [Beinahe wäre ich hingefallen., Beinahe hätte ich angefangen., Gerade bin ich hingefallen.]
+          - id: almost-09
+            type: gap
+            text: Fast ___ ich den Schlüssel vergessen.
+            translation: J’ai failli oublier la clé.
+            answers: [hätte]
+          - id: almost-10
+            type: choose
+            from: fr
+            prompt: Sans la carte, nous nous serions perdus.
+            choices:
+                [
+                    Ohne die Karte hätten wir uns verlaufen.,
+                    Ohne die Karte haben wir uns verlaufen.,
+                    Ohne die Karte würden wir uns verlaufen.,
+                ]
+            answer: Ohne die Karte hätten wir uns verlaufen.
+          - id: almost-11
+            type: translate
+            from: fr
+            prompt: C’était juste !
+            answers: ['Das war [aber |ganz schön |]knapp!']
+          - {
+                id: almost-12,
+                type: speak,
+                text: Zum Glück ist nichts passiert.,
+                translation: 'Heureusement, il ne s’est rien passé.',
+            }
+    - id: wish-past
+      title: Si seulement…
+      tip: 'Un regret sur le passé, « si seulement j’avais plus travaillé ! », prend le Konjunktiv II du passé avec nur : Wenn ich nur mehr gelernt hätte! On peut supprimer wenn, et le verbe passe en tête : Hätte ich nur mehr gelernt! Doch renforce le regret : Wenn ich doch nur … Pour « j’aimerais que tu sois là », l’allemand ne prend ni dass ni subjonctif : Ich wünschte, suivi d’une proposition au Konjunktiv II, verbe en deuxième place : Ich wünschte, du wärst hier. Ich wünschte, ich hätte das nie gesagt, « si seulement je n’avais jamais dit ça ».'
+      words: [wünschte, mutig, mutige, mutigen, mutiger, losfuhr]
+      exercises:
+          - id: wish-past-01
+            type: choose
+            prompt: Hätte ich nur mehr Zeit gehabt!
+            choices: [Si seulement j’avais eu plus de temps !, J’avais plus de temps., Si j’ai plus de temps…]
+            answer: Si seulement j’avais eu plus de temps !
+          - id: wish-past-02
+            type: gap
+            text: Wenn ich nur früher ___ wäre!
+            translation: Si seulement j’étais parti plus tôt !
+            choices: [losgefahren, losfahren, losfuhr]
+            answers: [losgefahren]
+          - id: wish-past-03
+            type: gap
+            text: Ich wünschte, du ___ hier.
+            translation: J’aimerais que tu sois là.
+            choices: [wärst, bist, warst]
+            answers: [wärst]
+          - id: wish-past-04
+            type: match
+            pairs:
+                - [wünschte, si seulement]
+                - [mutig, courageux]
+                - [nie, jamais]
+                - [gewusst, su]
+                - [damals, à l’époque]
+          - id: wish-past-05
+            type: translate
+            from: de
+            prompt: Wenn ich das nur nicht gesagt hätte!
+            answers:
+                [
+                    Si seulement je n’avais pas dit ça !,
+                    Si seulement je n’avais pas dit cela !,
+                    Si seulement je ne l’avais pas dit !,
+                    J’aurais mieux fait de me taire !,
+                    Je regrette d’avoir dit ça !,
+                    J’aurais aimé ne pas dire ça !,
+                    J’aurais mieux fait de ne pas dire ça !,
+                ]
+          - id: wish-past-06
+            type: translate
+            from: fr
+            prompt: J’aimerais avoir plus de temps.
+            answers:
+                [
+                    'Ich wünschte, ich hätte mehr Zeit.',
+                    'Ich wünschte mir, ich hätte mehr Zeit.',
+                    Ich hätte gern mehr Zeit.,
+                    Ich hätte gerne mehr Zeit.,
+                ]
+          - id: wish-past-07
+            type: build
+            from: fr
+            prompt: Si seulement je t’avais écouté !
+            answer: Hätte ich nur auf dich gehört!
+            distractors: [wäre, habe]
+          - {
+                id: wish-past-08,
+                type: listen,
+                mode: type,
+                text: Wenn wir doch nur ein bisschen mehr Geld gehabt hätten!,
+                translation: Si seulement nous avions eu un peu plus d’argent !,
+            }
+          - id: wish-past-09
+            type: gap
+            text: ___ ich das nur früher gewusst!
+            translation: Si seulement je l’avais su plus tôt !
+            answers: [Hätte]
+          - id: wish-past-10
+            type: choose
+            from: fr
+            prompt: J’aurais aimé faire des études de médecine.
+            choices:
+                [
+                    'Ich wünschte, ich hätte Medizin studiert.',
+                    'Ich wünschte, ich habe Medizin studiert.',
+                    'Ich wünschte, ich wäre Medizin studiert.',
+                ]
+            answer: Ich wünschte, ich hätte Medizin studiert.
+          - id: wish-past-11
+            type: translate
+            from: fr
+            prompt: Si seulement tu étais venu avec nous !
+            answers: ['Wenn du [doch |]nur mitgekommen wärst!', 'Wärst du [doch |]nur mitgekommen!']
+          - {
+                id: wish-past-12,
+                type: speak,
+                text: 'Ich wünschte, ich wäre damals mutiger gewesen.',
+                translation: Si seulement j’avais été plus courageux à l’époque.,
+            }
+    - id: decisions
+      title: La décision d’une vie
+      tip: 'Attention au calque : « prendre une décision » se dit eine Entscheidung treffen, jamais nehmen ni machen. Sich entscheiden für ou gegen, c’est se décider pour ou contre quelque chose : Ich habe mich für Wien entschieden, « j’ai choisi Vienne ». Bereuen, « regretter », prend un complément direct, comme en français : Ich bereue nichts, « je ne regrette rien ». Mais pour « je regrette de … », on dit Es tut mir leid, dass … ou Ich bereue, dass … Et un dicton pour tous les regrets : Hinterher ist man immer klüger, « après coup, c’est facile ».'
+      words:
+          [
+              Entscheidung,
+              entscheiden,
+              entschieden,
+              bereuen,
+              bereue,
+              Mut,
+              Risiko,
+              eingehen,
+              eingegangen,
+              kündigen,
+              gekündigt,
+              hinterher,
+              klug,
+              klüger,
+              Lebens,
+              behalten,
+              Fotograf,
+              Fotografen,
+              Kamera,
+              Onkel,
+              Dörfer,
+              überlegen,
+              überlegt,
+              meinten,
+              verdiene,
+              Vernünftiges,
+              vernünftig,
+              Schalter,
+              gäbe,
+              bekannter,
+              bekannt,
+              enttäuscht,
+              zurückgekommen,
+              zurückkommen,
+              eigentlich,
+              legen,
+              Rente,
+              lohne,
+              lohnen,
+              Talent,
+              klappt,
+              klappen,
+              Chance,
+              selbst,
+              wählst,
+              wählen,
+              stolz,
+              falls,
+              Dank,
+              schreibst,
+              fragst,
+              sichere,
+              einfache,
+              durch,
+              also,
+              passieren,
+              umziehst,
+              entscheidest,
+              herzliche,
+              was auch immer,
+          ]
+      exercises:
+          - id: decisions-01
+            type: choose
+            prompt: Ich bereue nichts.
+            choices: [Je ne regrette rien., Je ne me souviens de rien., Je n’ai peur de rien.]
+            answer: Je ne regrette rien.
+          - id: decisions-02
+            type: gap
+            text: Wir müssen bald eine Entscheidung ___.
+            translation: Nous devons bientôt prendre une décision.
+            choices: [treffen, machen, tun]
+            answers: [treffen]
+          - id: decisions-03
+            type: gap
+            text: Sie hat sich ___ das Studium in Wien entschieden.
+            translation: Elle a choisi de faire ses études à Vienne.
+            choices: [für, über, an]
+            answers: [für]
+          - id: decisions-04
+            type: match
+            pairs:
+                - [Entscheidung, la décision]
+                - [bereuen, regretter]
+                - [Mut, le courage]
+                - [Risiko, le risque]
+                - [kündigen, démissionner]
+          - id: decisions-05
+            type: translate
+            from: de
+            prompt: Er hat seine Stelle gekündigt und ist nach Wien gezogen.
+            answers:
+                [
+                    'Il a [démissionné|quitté son poste|quitté son travail|quitté son emploi] et [il |]est parti [vivre |s’installer |habiter |]à Vienne.',
+                    'Il a donné sa démission et [il |]est parti [vivre |s’installer |]à Vienne.',
+                    'Il a [démissionné|quitté son travail|quitté son poste] et [il |]a déménagé à Vienne.',
+                    'Il a [démissionné|quitté son travail|quitté son poste] et [il |]s’est installé à Vienne.',
+                ]
+          - id: decisions-06
+            type: translate
+            from: fr
+            prompt: Je ne regrette pas cette décision.
+            answers:
+                [
+                    Ich bereue die Entscheidung nicht.,
+                    Die Entscheidung bereue ich nicht.,
+                    Ich bereue diese Entscheidung nicht.,
+                    Diese Entscheidung bereue ich nicht.,
+                ]
+          - id: decisions-07
+            type: build
+            from: fr
+            prompt: Il faut du courage pour ça.
+            answer: Dafür braucht man Mut.
+            answers: [Man braucht Mut dafür.]
+            distractors: [mutig, brauchst]
+          - {
+                id: decisions-08,
+                type: listen,
+                mode: type,
+                text: Hinterher ist man immer klüger.,
+                translation: 'Après coup, c’est facile.',
+            }
+          - id: decisions-09
+            type: gap
+            text: Ich habe mich gegen die Stelle in Hamburg ___.
+            translation: J’ai choisi de ne pas prendre le poste à Hambourg.
+            answers: [entschieden]
+          - id: decisions-10
+            type: choose
+            from: fr
+            prompt: Elle a pris une décision courageuse.
+            choices:
+                [
+                    Sie hat eine mutige Entscheidung getroffen.,
+                    Sie hat eine mutige Entscheidung getan.,
+                    Sie hat einen mutigen Entscheidung getroffen.,
+                ]
+            answer: Sie hat eine mutige Entscheidung getroffen.
+          - id: decisions-11
+            type: translate
+            from: fr
+            prompt: Tu aurais pris le risque ?
+            answers: ['Wärst du das Risiko eingegangen?', 'Hättest du das Risiko auf dich genommen?']
+          - {
+                id: decisions-12,
+                type: speak,
+                text: Das war die beste Entscheidung meines Lebens.,
+                translation: Ça a été la meilleure décision de ma vie.,
+            }
+reading:
+    title: Brief an Sara
+    text: |
+        Liebe Sara,
+        vielen Dank für deinen langen Brief. Du schreibst, dass du eine wichtige Entscheidung treffen musst: Sollst du deine sichere Stelle bei der Bank in Zürich behalten oder in Wien Musik studieren? Und du fragst mich, was ich an deiner Stelle tun würde. Eine einfache Antwort habe ich nicht, aber ich kann dir erzählen, wie es bei mir war.
+        Als ich so alt war wie du, wollte ich Fotograf werden. Ich hatte eine alte Kamera von meinem Onkel und bin jedes Wochenende mit dem Fahrrad durch die Dörfer gefahren, um Bilder zu machen. Ein Freund von mir hatte damals eine Stelle bei einer Zeitung in Hamburg gefunden, und er sagte: "Komm doch mit! Die suchen noch Fotografen." Ich habe lange überlegt. Aber meine Eltern meinten, ein Fotograf verdiene zu wenig Geld, und ich solle lieber etwas Vernünftiges lernen. Also bin ich geblieben und habe eine Ausbildung bei der Post gemacht.
+        Ich will mich nicht beschweren. Ich hatte vierzig Jahre lang eine gute Arbeit, nette Kollegen und genug Geld für unsere Familie. Ohne diese Stelle hätte ich deine Oma nicht kennengelernt, denn sie arbeitete am Schalter neben mir. Und ohne deine Oma gäbe es deine Mutter nicht, und dich auch nicht. Schon deshalb bereue ich meine Entscheidung nicht.
+        Trotzdem denke ich manchmal darüber nach, wie mein Leben gewesen wäre, wenn ich damals nach Hamburg gegangen wäre. Vielleicht wäre ich ein bekannter Fotograf geworden. Vielleicht hätte ich aber auch nach einem Jahr keine Arbeit mehr gehabt und wäre enttäuscht nach Hause zurückgekommen. Das weiß niemand. Hinterher ist man immer klüger, sagt man. Aber eigentlich stimmt das nicht: Hinterher weiß man nur, was passiert ist, nicht, was hätte passieren können.
+        Eines habe ich aber gelernt: Ich hätte die Kamera nicht in den Schrank legen sollen. Ich hätte neben der Arbeit weiter fotografieren können, am Wochenende, im Urlaub, nur für mich. Erst als ich in Rente gegangen bin, habe ich wieder damit angefangen. Fast dreißig Jahre habe ich verloren, nur weil ich dachte, es lohne sich nicht.
+        Du hast Talent, liebe Sara, und du bist jung. Wenn es in Wien nicht klappt, kannst du immer noch zurückkommen. Eine Stelle bei einer Bank findet man überall, eine zweite Chance für einen Traum nicht so leicht. Aber entscheiden musst du selbst. Was auch immer du wählst, ich bin stolz auf dich.
+        Schreib mir bald, wie es dir geht. Und komm mich besuchen, bevor du umziehst, falls du dich für Wien entscheidest!
+        Herzliche Grüße
+        dein Opa
+test:
+    - id: regrets-test-01
+      type: gap
+      text: Wenn ich das gewusst ___, wäre ich gekommen.
+      translation: Si j’avais su ça, je serais venu.
+      choices: [hätte, wäre, würde]
+      answers: [hätte]
+    - id: regrets-test-02
+      type: choose
+      prompt: Du hättest mich fragen sollen.
+      choices: [Tu aurais dû me demander., Tu m’as demandé., Tu peux me demander.]
+      answer: Tu aurais dû me demander.
+    - id: regrets-test-03
+      type: translate
+      from: fr
+      prompt: Nous serions restés à la maison.
+      answers: [Wir wären zu Hause geblieben.]
+    - id: regrets-test-04
+      type: gap
+      text: Ich hätte fast den Bus ___.
+      translation: J’ai failli rater le bus.
+      answers: [verpasst]
+    - id: regrets-test-05
+      type: translate
+      from: de
+      prompt: Hätte ich nur mehr Zeit gehabt!
+      answers:
+          [
+              Si seulement j’avais eu plus de temps !,
+              J’aurais aimé avoir plus de temps !,
+              J’aurais voulu avoir plus de temps !,
+              Si seulement j’avais eu davantage de temps !,
+          ]
+    - id: regrets-test-06
+      type: build
+      from: fr
+      prompt: Tu aurais pu m’appeler.
+      answer: Du hättest mich anrufen können.
+      distractors: [konntest, gekonnt]
+    - {
+          id: regrets-test-07,
+          type: listen,
+          mode: type,
+          text: Ohne dich hätten wir das nicht geschafft.,
+          translation: 'Sans toi, nous n’y serions pas arrivés.',
+      }
+    - id: regrets-test-08
+      type: choose
+      from: fr
+      prompt: J’aimerais que tu sois là.
+      choices: ['Ich wünschte, du wärst hier.', 'Ich wünschte, du bist hier.', 'Ich wünschte, du warst hier.']
+      answer: Ich wünschte, du wärst hier.
+    - id: regrets-test-09
+      type: gap
+      text: Sie ___ gern mitgekommen.
+      translation: Elle serait bien venue aussi.
+      choices: [wäre, hätte, würde]
+      answers: [wäre]
+    - id: regrets-test-10
+      type: translate
+      from: fr
+      prompt: J’ai pris une décision.
+      answers: [Ich habe eine Entscheidung getroffen., Ich habe mich entschieden.]
+    - id: regrets-test-11
+      type: translate
+      from: de
+      prompt: Das hättest du nicht tun sollen.
+      answers: [Tu n’aurais pas dû faire ça., Tu n’aurais pas dû faire cela., Tu n’aurais pas dû le faire.]
+    - id: regrets-test-12
+      type: gap
+      text: Wir ___ früher losfahren sollen.
+      translation: Nous aurions dû partir plus tôt.
+      answers: [hätten]
