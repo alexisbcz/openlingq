@@ -1,0 +1,683 @@
+id: the-past
+title: ¿Qué hiciste?
+description: Decir qué hiciste ayer y la semana pasada con el passato prossimo, con avere y con essere, y contar un fin de semana.
+cefr: A2
+
+words:
+    # Lesson with-avere
+    - { text: mangiato, gloss: comido (participio de mangiare), lemma: mangiare }
+    - { text: parlato, gloss: hablado (participio de parlare), lemma: parlare }
+    - { text: lavorato, gloss: trabajado (participio de lavorare), lemma: lavorare }
+    - { text: comprato, gloss: comprado (participio de comprare), lemma: comprare }
+    - { text: guardato, gloss: mirado; visto (participio de guardare), lemma: guardare }
+    - { text: giocato, gloss: jugado (participio de giocare), lemma: giocare }
+    - { text: cucinato, gloss: cocinado (participio de cucinare), lemma: cucinare }
+    - { text: ieri, gloss: ayer }
+    - { text: ieri sera, gloss: anoche; ayer por la noche }
+    - { text: scorso, gloss: pasado (el anterior) }
+    - { text: scorsa, gloss: pasada, lemma: scorso }
+    - { text: già, gloss: ya }
+
+    # Lesson irregular
+    - { text: avuto, gloss: tenido; habido (participio de avere), lemma: avere }
+    - { text: dormito, gloss: dormido (participio de dormire), lemma: dormire }
+    - { text: finito, gloss: terminado; acabado (participio de finire), lemma: finire }
+    - { text: bevuto, gloss: bebido (participio de bere), lemma: bere }
+    - { text: fatto, gloss: hecho (participio de fare), lemma: fare }
+    - { text: preso, gloss: tomado; cogido (participio de prendere), lemma: prendere }
+    - { text: vedere, gloss: ver }
+    - { text: visto, gloss: visto (participio de vedere), lemma: vedere }
+    - { text: scrivere, gloss: escribir }
+    - { text: scritto, gloss: escrito (participio de scrivere), lemma: scrivere }
+    - { text: scrivo, gloss: escribo, lemma: scrivere }
+    - { text: dire, gloss: decir }
+    - { text: detto, gloss: dicho (participio de dire), lemma: dire }
+    - { text: chiuso, gloss: cerrado (participio de chiudere), lemma: chiudere }
+    - { text: lettera, gloss: carta (la que se escribe) }
+    - { text: email, gloss: correo electrónico; email }
+    - { text: stanotte, gloss: anoche; esta noche }
+    - { text: problema, gloss: 'problema (masculino, como en español)' }
+    - { text: chi, gloss: quién }
+    - { text: mie, gloss: mis; mías, lemma: mio }
+
+    # Lesson with-essere
+    - { text: andato, gloss: ido (participio de andare), lemma: andare }
+    - { text: andati, gloss: idos (masculino plural), lemma: andare }
+    - { text: arrivato, gloss: llegado (participio de arrivare), lemma: arrivare }
+    - { text: arrivata, gloss: llegada (femenino), lemma: arrivare }
+    - { text: arrivati, gloss: llegados (masculino plural), lemma: arrivare }
+    - { text: partito, gloss: salido (participio de partire); partido (político), lemma: partire }
+    - { text: partita, gloss: salida (femenino); partido (de fútbol), lemma: partire }
+    - { text: partiti, gloss: salidos (masculino plural), lemma: partire }
+    - { text: tornare, gloss: volver; regresar }
+    - { text: tornato, gloss: vuelto (participio de tornare), lemma: tornare }
+    - { text: tornata, gloss: vuelta (femenino), lemma: tornare }
+    - { text: tornati, gloss: vueltos (masculino plural), lemma: tornare }
+    - { text: tornate, gloss: vueltas (femenino plural), lemma: tornare }
+    - { text: uscire, gloss: salir }
+    - { text: uscito, gloss: salido (participio de uscire), lemma: uscire }
+    - { text: uscita, gloss: salida (femenino); salida (de un edificio), lemma: uscire }
+    - { text: usciti, gloss: salidos (masculino plural), lemma: uscire }
+    - { text: stato, gloss: sido; estado (participio de essere y de stare), lemma: essere }
+    - { text: stata, gloss: sido; estado (femenino), lemma: essere }
+    - { text: stati, gloss: sido; estado (masculino plural), lemma: essere }
+    - { text: venuto, gloss: venido (participio de venire), lemma: venire }
+    - { text: venuta, gloss: venida (femenino), lemma: venire }
+    - { text: nato, gloss: nacido }
+    - { text: nata, gloss: nacida, lemma: nato }
+
+    # Lesson ago
+    - { text: svegliato, gloss: despertado (participio de svegliarsi), lemma: svegliarsi }
+    - { text: svegliata, gloss: despertada (femenino), lemma: svegliarsi }
+    - { text: svegliati, gloss: despertados (masculino plural), lemma: svegliarsi }
+    - { text: alzato, gloss: levantado (participio de alzarsi), lemma: alzarsi }
+    - { text: alzata, gloss: levantada (femenino), lemma: alzarsi }
+    - { text: alzati, gloss: levantados (masculino plural), lemma: alzarsi }
+    - { text: lavato, gloss: lavado (participio de lavarsi), lemma: lavarsi }
+    - { text: stamattina, gloss: esta mañana }
+    - { text: finalmente, gloss: por fin; finalmente }
+
+    # Lesson story
+    - { text: ed, gloss: 'y (delante de vocal, sobre todo delante de e)' }
+    - { text: alla fine, gloss: al final }
+    - { text: com'è, gloss: '¿cómo es?; ¿qué tal es?' }
+    - { text: com'è andata, gloss: '¿qué tal fue?; ¿cómo te fue?' }
+    - { text: divertirsi, gloss: divertirse; pasarlo bien }
+    - { text: divertito, gloss: divertido (participio de divertirsi), lemma: divertirsi }
+    - { text: divertita, gloss: divertida (femenino), lemma: divertirsi }
+    - { text: divertiti, gloss: divertidos (masculino plural), lemma: divertirsi }
+    - { text: piaciuto, gloss: 'gustado (mi è piaciuto: me gustó)', lemma: piacere }
+    - { text: piaciuta, gloss: gustado (con algo femenino), lemma: piacere }
+    - { text: piaciuti, gloss: gustado (con algo masculino plural), lemma: piacere }
+    - { text: bellissimo, gloss: precioso; bellísimo, lemma: bello }
+    - { text: bellissima, gloss: preciosa; bellísima, lemma: bello }
+    - { text: noioso, gloss: aburrido; pesado }
+    - { text: viaggio, gloss: viaje }
+    - { text: visitare, gloss: visitar }
+    - { text: visitato, gloss: visitado (participio de visitare), lemma: visitare }
+    - { text: musei, gloss: museos, lemma: museo }
+    - { text: benissimo, gloss: muy bien; estupendamente, lemma: bene }
+    - { text: buonissimo, gloss: buenísimo; riquísimo, lemma: buono }
+    - { text: suoi, gloss: 'sus; suyos (de él, de ella o de usted)', lemma: suo }
+
+lessons:
+    - id: with-avere
+      title: Ayer comí pasta
+      tip: >-
+          El passato prossimo se forma como nuestro pretérito perfecto: avere y
+          un participio. Los verbos en -are lo hacen en -ato, como nuestro -ado:
+          ho mangiato, hai parlato, abbiamo lavorato. Pero se usa mucho más: es
+          el pasado de todos los días, también con ieri o l'anno scorso, donde el
+          español dice comí o hablé. Ieri ho mangiato la pizza es «ayer comí
+          pizza». Non va delante de avere: non ho mangiato.
+      words: [mangiato, parlato, lavorato, comprato, guardato, giocato, cucinato, ieri, ieri sera, scorso, scorsa, già]
+      exercises:
+          - {
+                id: with-avere-01,
+                type: choose,
+                prompt: Ieri ho mangiato la pizza.,
+                choices: [Ayer comí pizza., Hoy como pizza., Mañana comeré pizza.],
+                answer: Ayer comí pizza.,
+            }
+          - {
+                id: with-avere-02,
+                type: match,
+                pairs: [[mangiato, comido], [comprato, comprado], [ieri, ayer], [già, ya]],
+            }
+          - {
+                id: with-avere-03,
+                type: gap,
+                text: Ieri sera ___ guardato un film.,
+                translation: Anoche vimos una película.,
+                choices: [abbiamo, siamo, avete],
+                answers: [abbiamo],
+            }
+          - id: with-avere-04
+            type: translate
+            from: it
+            prompt: 'Hai già mangiato?'
+            answers: ['¿Ya [has comido|comiste]?', '¿[Has comido|Comiste] ya?']
+          - {
+                id: with-avere-05,
+                type: build,
+                from: es,
+                prompt: La semana pasada trabajé mucho.,
+                answer: La settimana scorsa ho lavorato molto.,
+                answers: [Ho lavorato molto la settimana scorsa.],
+                distractors: [scorso, lavoro],
+            }
+          - id: with-avere-06
+            type: listen
+            mode: pick
+            text: Marco ha comprato una macchina nuova.
+            translation: Marco ha comprado un coche nuevo.
+            choices:
+                [
+                    Marco ha comprato una macchina nuova.,
+                    Marco compra una macchina nuova.,
+                    Marco ha guardato una macchina nuova.,
+                ]
+          - id: with-avere-07
+            type: translate
+            from: es
+            prompt: Ayer hablé con mi madre.
+            answers: [Ieri ho parlato con mia madre., Ho parlato con mia madre ieri.]
+          - {
+                id: with-avere-08,
+                type: gap,
+                text: I ragazzi hanno ___ a calcio tutto il pomeriggio.,
+                translation: Los chicos jugaron al fútbol toda la tarde.,
+                answers: [giocato],
+            }
+          - id: with-avere-09
+            type: choose
+            from: es
+            prompt: No hemos cocinado.
+            choices: [Non abbiamo cucinato., Abbiamo non cucinato., Non siamo cucinato.]
+            answer: Non abbiamo cucinato.
+          - id: with-avere-10
+            type: translate
+            from: es
+            prompt: ¿Qué has comprado?
+            answers: ['[Che cosa|Cosa|Che] hai comprato?']
+          - {
+                id: with-avere-11,
+                type: speak,
+                text: Ieri sera ho cucinato per i miei amici.,
+                translation: Anoche cociné para mis amigos.,
+            }
+
+    - id: irregular
+      title: Hice, vi, escribí
+      tip: >-
+          Los verbos en -ere suelen hacer el participio en -uto (avere, avuto;
+          bere, bevuto) y los en -ire, en -ito (dormire, dormito; finire,
+          finito). Muchos verbos de cada día son irregulares, y varios se parecen
+          a los nuestros: fare, fatto («hecho»); dire, detto («dicho»); scrivere,
+          scritto («escrito»); vedere, visto. Otros no: prendere, preso; leggere,
+          letto; chiudere, chiuso.
+      words:
+          [
+              avuto,
+              dormito,
+              finito,
+              bevuto,
+              fatto,
+              preso,
+              vedere,
+              visto,
+              scrivere,
+              scritto,
+              scrivo,
+              dire,
+              detto,
+              chiuso,
+              lettera,
+              email,
+              stanotte,
+              problema,
+              chi,
+              mie,
+          ]
+      exercises:
+          - {
+                id: irregular-01,
+                type: choose,
+                prompt: 'Che cosa hai fatto ieri?',
+                choices: ['¿Qué hiciste ayer?', '¿Qué haces hoy?', '¿Adónde fuiste ayer?'],
+                answer: '¿Qué hiciste ayer?',
+            }
+          - {
+                id: irregular-02,
+                type: match,
+                pairs: [[fatto, hecho], [visto, visto], [scritto, escrito], [detto, dicho]],
+            }
+          - {
+                id: irregular-03,
+                type: gap,
+                text: Ho ___ un bel film.,
+                translation: Vi una película muy buena.,
+                choices: [visto, fatto, preso],
+                answers: [visto],
+            }
+          - id: irregular-04
+            type: translate
+            from: it
+            prompt: Stanotte non ho dormito.
+            answers: ['[Esta noche|Anoche] no [he dormido|dormí].', 'No [he dormido|dormí] [esta noche|anoche].']
+          - {
+                id: irregular-05,
+                type: build,
+                from: es,
+                prompt: Le escribí un correo a Paolo.,
+                answer: "Ho scritto un'email a Paolo.",
+                distractors: [scrivo, letto],
+            }
+          - id: irregular-06
+            type: listen
+            mode: type
+            text: Abbiamo preso il treno delle otto.
+            translation: Tomamos el tren de las ocho.
+          - id: irregular-07
+            type: translate
+            from: es
+            prompt: ¿Has leído el periódico?
+            answers: ['Hai letto il giornale?']
+          - {
+                id: irregular-08,
+                type: gap,
+                text: 'Che cosa ti ha ___ Marco?',
+                translation: '¿Qué te ha dicho Marco?',
+                answers: [detto],
+            }
+          - id: irregular-09
+            type: choose
+            from: es
+            prompt: Tuvieron un problema.
+            choices: [Hanno avuto un problema., Sono avuto un problema., Hanno avere un problema.]
+            answer: Hanno avuto un problema.
+          - {
+                id: irregular-10,
+                type: translate,
+                from: es,
+                prompt: '¿Quién ha cerrado la ventana?',
+                answers: ['Chi ha chiuso la finestra?'],
+            }
+          - {
+                id: irregular-11,
+                type: speak,
+                text: Ho finito il lavoro e ho bevuto un caffè.,
+                translation: Terminé el trabajo y me tomé un café.,
+            }
+
+    - id: with-essere
+      title: Fui, ella llegó
+      tip: >-
+          Aquí está la gran diferencia con el español, que usa siempre haber:
+          los verbos de ir, venir y cambiar de estado llevan essere. Andare,
+          venire, arrivare, partire, tornare, uscire y el propio essere: sono
+          andato, «fui» o «he ido». Con essere el participio concuerda con el
+          sujeto, como un adjetivo: Marco è andato, Giulia è andata, siamo
+          andati, le ragazze sono tornate. Essere y stare comparten participio:
+          sono stato es «fui», «estuve» o «he estado». Sono nato es «nací».
+      words:
+          [
+              andato,
+              andati,
+              arrivato,
+              arrivata,
+              arrivati,
+              partito,
+              partita,
+              partiti,
+              tornare,
+              tornato,
+              tornata,
+              tornati,
+              tornate,
+              uscire,
+              uscito,
+              uscita,
+              usciti,
+              stato,
+              stata,
+              stati,
+              venuto,
+              venuta,
+              nato,
+              nata,
+          ]
+      exercises:
+          - {
+                id: with-essere-01,
+                type: choose,
+                prompt: Sono andato a Roma.,
+                choices: [Fui a Roma., Voy a Roma., Estuve en Roma.],
+                answer: Fui a Roma.,
+            }
+          - {
+                id: with-essere-02,
+                type: match,
+                pairs: [[andato, ido], [tornato, vuelto], [nato, nacido], [uscito, salido]],
+            }
+          - {
+                id: with-essere-03,
+                type: gap,
+                text: Giulia è ___ ieri sera.,
+                translation: Giulia llegó anoche.,
+                choices: [arrivata, arrivato, arrivati],
+                answers: [arrivata],
+            }
+          - {
+                id: with-essere-04,
+                type: gap,
+                text: Ieri ___ usciti con gli amici.,
+                translation: Ayer salimos con los amigos.,
+                choices: [siamo, abbiamo],
+                answers: [siamo],
+            }
+          - id: with-essere-05
+            type: translate
+            from: it
+            prompt: Mia sorella è nata a Napoli.
+            answers: [Mi hermana nació en Nápoles.]
+          - {
+                id: with-essere-06,
+                type: build,
+                from: es,
+                prompt: El tren salió a las nueve.,
+                answer: Il treno è partito alle nove.,
+                distractors: [ha, partita],
+            }
+          - id: with-essere-07
+            type: listen
+            mode: pick
+            text: 'Siete stati in Italia?'
+            translation: '¿Habéis estado en Italia?'
+            choices: ['Siete stati in Italia?', 'Sei stato in Italia?', 'Siamo stati in Italia.']
+          - id: with-essere-08
+            type: translate
+            from: es
+            prompt: Anna vino a la fiesta.
+            answers: [Anna è venuta alla festa.]
+          - {
+                id: with-essere-09,
+                type: gap,
+                text: Le ragazze sono ___ a casa tardi.,
+                translation: Las chicas volvieron a casa tarde.,
+                answers: [tornate],
+            }
+          - id: with-essere-10
+            type: choose
+            from: es
+            prompt: ¿Adónde fue usted? (a un hombre)
+            choices: ["Dov'è andato?", 'Dove ha andato?', "Dov'è andata?"]
+            answer: "Dov'è andato?"
+          - id: with-essere-11
+            type: translate
+            from: es
+            prompt: Nosotros fuimos al cine.
+            answers: ['[Noi |]siamo andati al cinema.']
+          - {
+                id: with-essere-12,
+                type: speak,
+                text: 'Sono stata a Firenze la settimana scorsa.',
+                translation: Estuve en Florencia la semana pasada.,
+            }
+
+    - id: ago
+      title: Esta mañana, hace dos días
+      tip: >-
+          Los reflexivos también llevan essere, con el pronombre delante: mi sono
+          alzato, «me levanté» o «me he levantado»; ci siamo svegliati. «Hace»
+          con un tiempo es fa, y va detrás: due giorni fa, «hace dos días»; un
+          anno fa. Scorso, «pasado», concuerda con su sustantivo: la settimana
+          scorsa, l'anno scorso.
+      words: [svegliato, svegliata, svegliati, alzato, alzata, alzati, lavato, stamattina, finalmente]
+      exercises:
+          - {
+                id: ago-01,
+                type: choose,
+                prompt: Mi sono svegliato tardi.,
+                choices: [Me desperté tarde., Me despierto tarde., Me acosté tarde.],
+                answer: Me desperté tarde.,
+            }
+          - {
+                id: ago-02,
+                type: match,
+                pairs: [[stamattina, esta mañana], [finalmente, por fin], [ieri, ayer], [fa, hace]],
+            }
+          - {
+                id: ago-03,
+                type: gap,
+                text: Stamattina Sara si è ___ alle sei.,
+                translation: Esta mañana Sara se levantó a las seis.,
+                choices: [alzata, alzato, alzati],
+                answers: [alzata],
+            }
+          - id: ago-04
+            type: translate
+            from: it
+            prompt: Sono arrivato due giorni fa.
+            answers: ['[Llegué|He llegado] hace dos días.', 'Hace dos días que llegué.']
+          - {
+                id: ago-05,
+                type: build,
+                from: es,
+                prompt: Esta mañana nos hemos levantado temprano.,
+                answer: Stamattina ci siamo alzati presto.,
+                answers: [Ci siamo alzati presto stamattina.],
+                distractors: [abbiamo, alzato],
+            }
+          - id: ago-06
+            type: listen
+            mode: type
+            text: "L'anno scorso sono andata in Inghilterra."
+            translation: El año pasado fui a Inglaterra.
+          - id: ago-07
+            type: translate
+            from: es
+            prompt: ¡Por fin ha llegado el tren!
+            answers:
+                [
+                    'Finalmente il treno è arrivato!',
+                    'Il treno è finalmente arrivato!',
+                    'Il treno è arrivato, finalmente!',
+                ]
+          - { id: ago-08, type: gap, text: Mi sono ___ e sono uscito., translation: Me lavé y salí., answers: [lavato] }
+          - id: ago-09
+            type: choose
+            from: es
+            prompt: hace una semana
+            choices: [una settimana fa, fa una settimana, una settimana scorsa]
+            answer: una settimana fa
+          - id: ago-10
+            type: translate
+            from: es
+            prompt: '¿A qué hora te despertaste esta mañana?'
+            answers:
+                [
+                    'A che ora ti sei [svegliato|svegliata] stamattina?',
+                    'Stamattina a che ora ti sei [svegliato|svegliata]?',
+                ]
+          - {
+                id: ago-11,
+                type: speak,
+                text: Stamattina mi sono alzata alle sette.,
+                translation: Esta mañana me he levantado a las siete.,
+            }
+
+    - id: story
+      title: ¿Qué tal fue?
+      tip: >-
+          Para contar una historia: prima, poi, dopo y alla fine, «primero»,
+          «luego», «después» y «al final». Mi è piaciuto, «me gustó», concuerda
+          con lo que gustó, como siempre con piacere: mi è piaciuta la città, mi
+          sono piaciuti i musei, «me gustaron los museos». Com'è andata? es «¿qué
+          tal fue?». Delante de vocal, e suele pasar a ed: ed è arrivato, como
+          nuestro y pasa a e delante de i.
+      words:
+          [
+              ed,
+              alla fine,
+              com'è,
+              com'è andata,
+              divertirsi,
+              divertito,
+              divertita,
+              divertiti,
+              piaciuto,
+              piaciuta,
+              piaciuti,
+              bellissimo,
+              bellissima,
+              noioso,
+              viaggio,
+              visitare,
+              visitato,
+              musei,
+              benissimo,
+              buonissimo,
+              suoi,
+          ]
+      exercises:
+          - {
+                id: story-01,
+                type: choose,
+                prompt: "Com'è andata la festa?",
+                choices: ['¿Qué tal fue la fiesta?', '¿Dónde fue la fiesta?', '¿Cuándo es la fiesta?'],
+                answer: '¿Qué tal fue la fiesta?',
+            }
+          - {
+                id: story-02,
+                type: match,
+                pairs: [[viaggio, viaje], [noioso, aburrido], [bellissimo, precioso], [alla fine, al final]],
+            }
+          - {
+                id: story-03,
+                type: gap,
+                text: Mi è ___ molto la città.,
+                translation: Me gustó mucho la ciudad.,
+                choices: [piaciuta, piaciuto],
+                answers: [piaciuta],
+            }
+          - id: story-04
+            type: translate
+            from: it
+            prompt: Ci siamo divertiti molto.
+            answers:
+                [
+                    '[Nos divertimos|Nos hemos divertido] mucho.',
+                    '[Lo pasamos|Lo hemos pasado|La pasamos] [muy bien|genial|en grande].',
+                ]
+          - {
+                id: story-05,
+                type: build,
+                from: es,
+                prompt: 'Primero visitamos un museo, luego comimos.',
+                answer: 'Prima abbiamo visitato un museo, poi abbiamo mangiato.',
+                distractors: [siamo, visitare],
+            }
+          - id: story-06
+            type: listen
+            mode: pick
+            text: È stato un viaggio bellissimo.
+            translation: Fue un viaje precioso.
+            choices: [È stato un viaggio bellissimo., È stato un viaggio noioso., È stata una festa bellissima.]
+          - id: story-07
+            type: translate
+            from: es
+            prompt: ¿Te divertiste? (a una amiga)
+            answers: ['Ti sei divertita?']
+          - {
+                id: story-08,
+                type: gap,
+                text: "Il film è stato un po' ___.",
+                translation: La película fue un poco aburrida.,
+                answers: [noioso],
+            }
+          - id: story-09
+            type: choose
+            from: es
+            prompt: '¿Te gustaron los museos?'
+            choices: ['Ti sono piaciuti i musei?', 'Ti è piaciuto i musei?', 'Ti piaciuti i musei?']
+            answer: 'Ti sono piaciuti i musei?'
+          - id: story-10
+            type: translate
+            from: es
+            prompt: Al final volvimos a casa.
+            answers: ['Alla fine siamo [tornati|tornate|andati|andate] a casa.']
+          - {
+                id: story-11,
+                type: speak,
+                text: "Com'è andata? Benissimo, grazie!",
+                translation: '¿Qué tal fue? ¡Muy bien, gracias!',
+            }
+
+reading:
+    title: Un fine settimana a Venezia
+    text: |
+        Sabato mattina mi sono svegliata presto, alle sei. Ho fatto colazione e sono uscita di casa alle sette.
+        Il treno per Venezia è partito alle sette e mezza ed è arrivato alle dieci.
+        A Venezia ho visitato due musei e ho mangiato in un piccolo ristorante vicino a una chiesa. Il pesce è stato buonissimo!
+        Il pomeriggio ho comprato una maglietta per mio fratello e ho scritto un messaggio a mia madre.
+        La sera sono andata a un concerto con un'amica, Chiara. Ci è piaciuto molto!
+        Domenica abbiamo preso il treno insieme e siamo tornate a Bologna.
+        È stato un fine settimana bellissimo e mi sono divertita molto.
+        E tu? Che cosa hai fatto il fine settimana scorso?
+
+test:
+    - {
+          id: the-past-test-01,
+          type: choose,
+          prompt: Siamo arrivati ieri.,
+          choices: [Llegamos ayer., Llegamos mañana., Llegaron ayer.],
+          answer: Llegamos ayer.,
+      }
+    - {
+          id: the-past-test-02,
+          type: gap,
+          text: Mia madre ___ andata al mercato.,
+          translation: Mi madre fue al mercado.,
+          choices: [è, ha],
+          answers: [è],
+      }
+    - {
+          id: the-past-test-03,
+          type: translate,
+          from: es,
+          prompt: Ayer comí en el restaurante.,
+          answers: [Ieri ho mangiato al ristorante., Ho mangiato al ristorante ieri.],
+      }
+    - {
+          id: the-past-test-04,
+          type: build,
+          from: es,
+          prompt: '¿Has visto mis llaves?',
+          answer: 'Hai visto le mie chiavi?',
+          distractors: [sono, sei],
+      }
+    - {
+          id: the-past-test-05,
+          type: translate,
+          from: it,
+          prompt: Luca è uscito con i suoi amici.,
+          answers: ['Luca [salió|ha salido] con sus amigos.'],
+      }
+    - {
+          id: the-past-test-06,
+          type: listen,
+          mode: pick,
+          text: Ho fatto la doccia.,
+          translation: Me duché.,
+          choices: [Ho fatto la doccia., Faccio la doccia., Ho fatto colazione.],
+      }
+    - {
+          id: the-past-test-07,
+          type: gap,
+          text: Le mie amiche sono ___ a Londra.,
+          translation: Mis amigas fueron a Londres.,
+          answers: [andate],
+      }
+    - {
+          id: the-past-test-08,
+          type: choose,
+          from: es,
+          prompt: Nací en 1990. (habla un hombre),
+          choices: [Sono nato nel 1990., Ho nato nel 1990., Sono nato in 1990.],
+          answer: Sono nato nel 1990.,
+      }
+    - {
+          id: the-past-test-09,
+          type: translate,
+          from: es,
+          prompt: Hace dos años fui a Milán.,
+          answers: ['Due anni fa sono [andato|andata] a Milano.', 'Sono [andato|andata] a Milano due anni fa.'],
+      }
+    - {
+          id: the-past-test-10,
+          type: listen,
+          mode: type,
+          text: 'Ti è piaciuto il viaggio?',
+          translation: '¿Te gustó el viaje?',
+      }
