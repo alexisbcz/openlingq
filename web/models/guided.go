@@ -7,6 +7,7 @@ import (
 	"go.laravel.com/db"
 
 	"app/guided"
+	"app/i18n"
 )
 
 // GuidedCourse is a course imported from resources/courses: a path of units
@@ -85,6 +86,20 @@ func (c GuidedCourse) In(locale string) GuidedCourse {
 	}
 
 	return c
+}
+
+// LevelTitle is the name of one of the course's levels in an interface
+// language: the course's own name for it, else the level's usual one
+// (Beginner for A1). It is "" for no level.
+func (c GuidedCourse) LevelTitle(level, locale string) string {
+	if level == "" {
+		return ""
+	}
+	if name := c.Translations.V[locale].Levels[level]; name != "" {
+		return name
+	}
+
+	return i18n.For(i18n.Locale(locale)).GuidedLevel(level)
 }
 
 // In is the unit with its title and description in an interface language.

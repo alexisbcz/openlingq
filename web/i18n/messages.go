@@ -60,6 +60,13 @@ type Messages struct {
 	GuidedNotInLesson      string
 	GuidedGoalInvalid      string
 	GuidedLessonRequired   string
+	// The usual names of the CEFR levels, over the sections of a course's
+	// path.
+	GuidedLevelA1 string
+	GuidedLevelA2 string
+	GuidedLevelB1 string
+	GuidedLevelB2 string
+	GuidedLevelC1 string
 
 	// The titles and descriptions search engines and link previews show.
 	// SEOLearnTitle and SEOLearnDescription use :language.
@@ -131,6 +138,11 @@ var en = Messages{
 	GuidedNotInLesson:      "This exercise isn't part of the lesson.",
 	GuidedGoalInvalid:      "Choose a daily goal of 10, 20, 30 or 50 XP.",
 	GuidedLessonRequired:   "Choose a lesson, or a unit for its test.",
+	GuidedLevelA1:          "Beginner",
+	GuidedLevelA2:          "Elementary",
+	GuidedLevelB1:          "Intermediate",
+	GuidedLevelB2:          "Upper intermediate",
+	GuidedLevelC1:          "Advanced",
 
 	SEOHome:                 "Home",
 	SEOHomeTitle:            "OpenLingQ: the free, open source LingQ alternative",
@@ -198,6 +210,11 @@ var fr = Messages{
 	GuidedNotInLesson:      "Cet exercice ne fait pas partie de la leçon.",
 	GuidedGoalInvalid:      "Choisissez un objectif quotidien de 10, 20, 30 ou 50 XP.",
 	GuidedLessonRequired:   "Choisissez une leçon, ou une unité pour passer son test.",
+	GuidedLevelA1:          "Débutant",
+	GuidedLevelA2:          "Élémentaire",
+	GuidedLevelB1:          "Intermédiaire",
+	GuidedLevelB2:          "Intermédiaire avancé",
+	GuidedLevelC1:          "Avancé",
 
 	SEOHome:                 "Accueil",
 	SEOHomeTitle:            "OpenLingQ : l’alternative gratuite et open source à LingQ",
@@ -265,6 +282,11 @@ var es = Messages{
 	GuidedNotInLesson:      "Este ejercicio no forma parte de la lección.",
 	GuidedGoalInvalid:      "Elige un objetivo diario de 10, 20, 30 o 50 XP.",
 	GuidedLessonRequired:   "Elige una lección, o una unidad para hacer su test.",
+	GuidedLevelA1:          "Principiante",
+	GuidedLevelA2:          "Elemental",
+	GuidedLevelB1:          "Intermedio",
+	GuidedLevelB2:          "Intermedio alto",
+	GuidedLevelC1:          "Avanzado",
 
 	SEOHome:                 "Inicio",
 	SEOHomeTitle:            "OpenLingQ: la alternativa gratuita y de código abierto a LingQ",
@@ -275,4 +297,11 @@ var es = Messages{
 	SEOLearnDescription:     "Aprende :language con los textos, artículos, vídeos de YouTube y libros que elijas. Toca una palabra para ver su significado, guárdala y repásala con repetición espaciada. Gratis y de código abierto.",
 	SEOLanguages:            "idiomas",
 	SEOLanguagesDescription: "Aprende cualquiera de los 28 idiomas, del inglés y el francés al japonés, el árabe y el tailandés, leyendo y escuchando contenido real. Gratis y de código abierto.",
+}
+
+// GuidedLevel is the usual name of a CEFR level (A1 is Beginner), or "".
+func (m *Messages) GuidedLevel(level string) string {
+	return map[string]string{
+		"A1": m.GuidedLevelA1, "A2": m.GuidedLevelA2, "B1": m.GuidedLevelB1, "B2": m.GuidedLevelB2, "C1": m.GuidedLevelC1,
+	}[level]
 }

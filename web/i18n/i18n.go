@@ -87,6 +87,16 @@ func FromRequest(r *web.Request) Locale {
 	return Negotiate(r.Header.Get("Accept-Language"))
 }
 
+// For returns the server's messages in a locale, English for one it doesn't
+// speak.
+func For(locale Locale) *Messages {
+	if messages, ok := dictionaries[locale]; ok {
+		return messages
+	}
+
+	return dictionaries[Default]
+}
+
 // T returns the server's messages in the visitor's language.
 func T(r *web.Request) *Messages {
 	return dictionaries[FromRequest(r)]

@@ -21,14 +21,22 @@ import (
 	"app/tests"
 )
 
-// importCourses imports the shipped courses, and returns the Spanish one as
-// written in its files, to answer its exercises.
+// importCourses imports the shipped courses taught from English, and returns
+// the Spanish one as written in its files, to answer its exercises. The ones
+// taught from French and Spanish stay out, so these tests don't change as
+// they ship; guided_sources_test.go has its own.
 func importCourses(t *testing.T, client *laraveltest.Client) guided.Course {
 	t.Helper()
 
-	courses, err := guided.Load(resources.Courses)
+	all, err := guided.Load(resources.Courses)
 	if err != nil {
 		t.Fatal(err)
+	}
+	var courses []guided.Course
+	for _, course := range all {
+		if course.From == "en" {
+			courses = append(courses, course)
+		}
 	}
 	if _, err := actions.ImportCourses(client.Context(), courses, false); err != nil {
 		t.Fatal(err)

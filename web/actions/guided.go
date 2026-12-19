@@ -81,7 +81,7 @@ func importCourse(ctx context.Context, course guided.Course, force bool) (Import
 	}
 
 	courseTexts := guided.Texts{}
-	for _, locale := range course.TranslatedLocales() {
+	for _, locale := range guided.Locales {
 		courseTexts[locale] = course.TextIn(locale)
 	}
 	if err := model.Update(ctx, &row, db.Values{
@@ -182,8 +182,9 @@ type CourseSummary struct {
 	Enrolled  bool `json:"enrolled"`
 }
 
-// GuidedCourses lists every imported course in an interface language, the
-// user's study language first, then by title.
+// GuidedCourses lists every imported course in an interface language: the
+// ones taught from that language first, then the user's study language
+// first, then by title.
 func GuidedCourses(ctx context.Context, user *models.User, locale string) ([]CourseSummary, error) {
 	courses, err := db.Select[CourseSummary](ctx, `
 		select c.id, c.slug, c.language, c.source_language, c.title, c.description, c.cefr, c.translations,
@@ -205,6 +206,9 @@ func GuidedCourses(ctx context.Context, user *models.User, locale string) ([]Cou
 	}
 	titles := collate.New(language.Make(locale))
 	slices.SortStableFunc(courses, func(a, b CourseSummary) int {
+		if first := cmp.Compare(boolRank(b.SourceLanguage == locale), boolRank(a.SourceLanguage == locale)); first != 0 {
+			return first
+		}
 		if first := cmp.Compare(boolRank(b.Language == user.Language()), boolRank(a.Language == user.Language())); first != 0 {
 			return first
 		}
@@ -244,12 +248,16 @@ type PathLesson struct {
 
 // PathUnit is a unit on the path, with its lessons, its test and its reading.
 type PathUnit struct {
-	ID              int64        `json:"id"`
-	Slug            string       `json:"slug"`
-	Position        int64        `json:"position"`
-	Title           string       `json:"title"`
-	Description     string       `json:"description"`
-	CEFR            string       `json:"cefr"`
+	ID          int64  `json:"id"`
+	Slug        string `json:"slug"`
+	Position    int64  `json:"position"`
+	Title       string `json:"title"`
+	Description string `json:"description"`
+	CEFR        string `json:"cefr"`
+	// Level is the section of the path the unit is in (A1 for A1–A2), and
+	// LevelTitle that section's name in the interface language.
+	Level           string       `json:"level"`
+	LevelTitle      string       `json:"level_title"`
 	State           string       `json:"state"`
 	Words           int          `json:"words_count"`
 	Lessons         []PathLesson `json:"lessons"`
@@ -306,9 +314,11 @@ func CoursePath(ctx context.Context, user *models.User, course models.GuidedCour
 
 	for _, unit := range units {
 		unit = unit.In(locale)
+		level := guided.Level(unit.CEFR)
 		pathUnit := PathUnit{
 			ID: unit.ID, Slug: unit.Slug, Position: unit.Position, Title: unit.Title,
-			Description: unit.Description, CEFR: unit.CEFR, Words: len(unit.Words.V),
+			Description: unit.Description, CEFR: unit.CEFR, Level: level,
+			LevelTitle: course.LevelTitle(level, locale), Words: len(unit.Words.V),
 			ReadingTitle: unit.ReadingTitle, Lessons: []PathLesson{},
 		}
 		for _, r := range readings {
