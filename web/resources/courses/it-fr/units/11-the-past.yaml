@@ -1,0 +1,629 @@
+id: the-past
+title: Qu’est-ce que tu as fait ?
+description: Dire ce que l’on a fait hier et la semaine dernière avec le passato prossimo, avec avere et avec essere, et raconter un week-end.
+cefr: A2
+
+words:
+    # Lesson with-avere
+    - { text: mangiato, gloss: mangé (participe de mangiare), lemma: mangiare }
+    - { text: parlato, gloss: parlé (participe de parlare), lemma: parlare }
+    - { text: lavorato, gloss: travaillé (participe de lavorare), lemma: lavorare }
+    - { text: comprato, gloss: acheté (participe de comprare), lemma: comprare }
+    - { text: guardato, gloss: regardé (participe de guardare), lemma: guardare }
+    - { text: giocato, gloss: joué (participe de giocare), lemma: giocare }
+    - { text: cucinato, gloss: cuisiné (participe de cucinare), lemma: cucinare }
+    - { text: ieri, gloss: hier }
+    - { text: ieri sera, gloss: hier soir }
+    - { text: scorso, gloss: 'dernier (la semaine dernière, l’an dernier)' }
+    - { text: scorsa, gloss: dernière, lemma: scorso }
+    - { text: già, gloss: déjà }
+
+    # Lesson irregular
+    - { text: avuto, gloss: eu (participe de avere), lemma: avere }
+    - { text: dormito, gloss: dormi (participe de dormire), lemma: dormire }
+    - { text: finito, gloss: fini (participe de finire), lemma: finire }
+    - { text: bevuto, gloss: bu (participe de bere), lemma: bere }
+    - { text: fatto, gloss: fait (participe de fare), lemma: fare }
+    - { text: preso, gloss: pris (participe de prendere), lemma: prendere }
+    - { text: vedere, gloss: voir }
+    - { text: visto, gloss: vu (participe de vedere), lemma: vedere }
+    - { text: scrivere, gloss: écrire }
+    - { text: scritto, gloss: écrit (participe de scrivere), lemma: scrivere }
+    - { text: scrivo, gloss: j’écris, lemma: scrivere }
+    - { text: dire, gloss: dire }
+    - { text: detto, gloss: dit (participe de dire), lemma: dire }
+    - { text: chiuso, gloss: fermé (participe de chiudere), lemma: chiudere }
+    - { text: lettera, gloss: lettre }
+    - { text: email, gloss: e-mail ; courriel (féminin en italien) }
+    - { text: stanotte, gloss: cette nuit ; la nuit dernière }
+    - { text: problema, gloss: problème (masculin ; il problema) }
+    - { text: chi, gloss: qui }
+    - { text: mie, gloss: mes (féminin), lemma: mio }
+
+    # Lesson with-essere
+    - { text: andato, gloss: allé (participe de andare), lemma: andare }
+    - { text: andati, gloss: allés, lemma: andare }
+    - { text: arrivato, gloss: arrivé (participe de arrivare), lemma: arrivare }
+    - { text: arrivata, gloss: arrivée, lemma: arrivare }
+    - { text: arrivati, gloss: arrivés, lemma: arrivare }
+    - { text: partito, gloss: parti (participe de partire), lemma: partire }
+    - { text: partita, gloss: partie ; un match, lemma: partire }
+    - { text: partiti, gloss: partis, lemma: partire }
+    - { text: tornare, gloss: revenir ; rentrer ; retourner }
+    - { text: tornato, gloss: revenu ; rentré (participe de tornare), lemma: tornare }
+    - { text: tornata, gloss: revenue ; rentrée, lemma: tornare }
+    - { text: tornati, gloss: revenus ; rentrés, lemma: tornare }
+    - { text: tornate, gloss: revenues ; rentrées, lemma: tornare }
+    - { text: uscire, gloss: sortir }
+    - { text: uscito, gloss: sorti (participe de uscire), lemma: uscire }
+    - { text: uscita, gloss: sortie (participe féminin) ; la sortie, lemma: uscire }
+    - { text: usciti, gloss: sortis, lemma: uscire }
+    - { text: stato, gloss: été (participe de essere et de stare), lemma: essere }
+    - { text: stata, gloss: été (au féminin), lemma: essere }
+    - { text: stati, gloss: été (au masculin pluriel), lemma: essere }
+    - { text: venuto, gloss: venu (participe de venire), lemma: venire }
+    - { text: venuta, gloss: venue, lemma: venire }
+    - { text: nato, gloss: né }
+    - { text: nata, gloss: née, lemma: nato }
+
+    # Lesson ago
+    - { text: svegliato, gloss: réveillé (participe de svegliarsi), lemma: svegliarsi }
+    - { text: svegliata, gloss: réveillée, lemma: svegliarsi }
+    - { text: svegliati, gloss: réveillés, lemma: svegliarsi }
+    - { text: alzato, gloss: levé (participe de alzarsi), lemma: alzarsi }
+    - { text: alzata, gloss: levée, lemma: alzarsi }
+    - { text: alzati, gloss: levés, lemma: alzarsi }
+    - { text: lavato, gloss: lavé (participe de lavarsi), lemma: lavarsi }
+    - { text: stamattina, gloss: ce matin }
+    - { text: finalmente, gloss: enfin }
+
+    # Lesson story
+    - { text: ed, gloss: 'et (devant une voyelle, surtout devant e)' }
+    - { text: alla fine, gloss: à la fin ; finalement }
+    - { text: com'è, gloss: 'comment est ?' }
+    - { text: com'è andata, gloss: 'comment ça s’est passé ?' }
+    - { text: divertirsi, gloss: s’amuser }
+    - { text: divertito, gloss: amusé (participe de divertirsi), lemma: divertirsi }
+    - { text: divertita, gloss: amusée, lemma: divertirsi }
+    - { text: divertiti, gloss: amusés, lemma: divertirsi }
+    - { text: piaciuto, gloss: 'plu (mi è piaciuto, ça m’a plu)', lemma: piacere }
+    - { text: piaciuta, gloss: plu (avec un sujet féminin), lemma: piacere }
+    - { text: piaciuti, gloss: plu (avec un sujet masculin pluriel), lemma: piacere }
+    - { text: bellissimo, gloss: magnifique ; très beau, lemma: bello }
+    - { text: bellissima, gloss: magnifique ; très belle, lemma: bello }
+    - { text: noioso, gloss: ennuyeux }
+    - { text: viaggio, gloss: voyage }
+    - { text: visitare, gloss: visiter }
+    - { text: visitato, gloss: visité (participe de visitare), lemma: visitare }
+    - { text: musei, gloss: musées, lemma: museo }
+    - { text: benissimo, gloss: très bien, lemma: bene }
+    - { text: buonissimo, gloss: délicieux ; très bon, lemma: buono }
+    - { text: suoi, gloss: ses ; vos (vouvoiement), lemma: suo }
+
+lessons:
+    - id: with-avere
+      title: Hier, j’ai mangé des pâtes
+      tip: >-
+          Bonne nouvelle : le passato prossimo est votre passé composé, et il se
+          construit de la même façon, avec avere et un participe passé : ho mangiato,
+          « j’ai mangé ». Les verbes en -are font leur participe en -ato : hai
+          parlato, abbiamo lavorato. Non se place devant avere : non ho mangiato, « je
+          n’ai pas mangé ».
+      words: [mangiato, parlato, lavorato, comprato, guardato, giocato, cucinato, ieri, ieri sera, scorso, scorsa, già]
+      exercises:
+          - id: with-avere-01
+            type: choose
+            prompt: Ieri ho mangiato la pizza.
+            choices:
+                ['Hier, j’ai mangé une pizza.', 'Aujourd’hui, je mange une pizza.', 'Demain, je vais manger une pizza.']
+            answer: 'Hier, j’ai mangé une pizza.'
+          - id: with-avere-02
+            type: match
+            pairs: [[mangiato, mangé], [comprato, acheté], [ieri, hier], [già, déjà]]
+          - id: with-avere-03
+            type: gap
+            text: Ieri sera ___ guardato un film.
+            translation: Hier soir, nous avons regardé un film.
+            choices: [abbiamo, siamo, avete]
+            answers: [abbiamo]
+          - id: with-avere-04
+            type: translate
+            from: it
+            prompt: 'Hai già mangiato?'
+            answers: ['[Tu as déjà mangé|As-tu déjà mangé|Est-ce que tu as déjà mangé|Tu as mangé] ?']
+          - id: with-avere-05
+            type: build
+            from: fr
+            prompt: La semaine dernière, j’ai beaucoup travaillé.
+            answer: La settimana scorsa ho lavorato molto.
+            answers: [Ho lavorato molto la settimana scorsa.]
+            distractors: [scorso, lavoro]
+          - id: with-avere-06
+            type: listen
+            mode: pick
+            text: Marco ha comprato una macchina nuova.
+            translation: Marco a acheté une nouvelle voiture.
+            choices:
+                [
+                    Marco ha comprato una macchina nuova.,
+                    Marco compra una macchina nuova.,
+                    Marco ha guardato una macchina nuova.,
+                ]
+          - id: with-avere-07
+            type: translate
+            from: fr
+            prompt: Hier, j’ai parlé avec ma mère.
+            answers: [Ieri ho parlato con mia madre., Ho parlato con mia madre ieri.]
+          - id: with-avere-08
+            type: gap
+            text: I ragazzi hanno ___ a calcio tutto il pomeriggio.
+            translation: Les garçons ont joué au foot tout l’après-midi.
+            answers: [giocato]
+          - id: with-avere-09
+            type: choose
+            from: fr
+            prompt: Nous n’avons pas cuisiné.
+            choices: [Non abbiamo cucinato., Abbiamo non cucinato., Non siamo cucinato.]
+            answer: Non abbiamo cucinato.
+          - {
+                id: with-avere-10,
+                type: translate,
+                from: fr,
+                prompt: 'Qu’est-ce que tu as acheté ?',
+                answers: ['[Che cosa|Cosa|Che] hai comprato?'],
+            }
+          - {
+                id: with-avere-11,
+                type: speak,
+                text: Ieri sera ho cucinato per i miei amici.,
+                translation: 'Hier soir, j’ai cuisiné pour mes amis.',
+            }
+
+    - id: irregular
+      title: J’ai fait, j’ai vu, j’ai écrit
+      tip: >-
+          Les verbes en -ere font souvent -uto (avere, avuto, « eu » ; bere, bevuto,
+          « bu ») et ceux en -ire font -ito (dormire, dormito ; finire, finito). Les
+          participes irréguliers ressemblent souvent aux vôtres : fatto, « fait » ;
+          preso, « pris » ; letto, « lu » ; visto, « vu » ; scritto, « écrit » ; detto,
+          « dit » ; chiuso, « fermé ». Attention au genre : il problema est masculin,
+          comme « le problème », mais l'email est féminin : un'email.
+      words:
+          [
+              avuto,
+              dormito,
+              finito,
+              bevuto,
+              fatto,
+              preso,
+              vedere,
+              visto,
+              scrivere,
+              scritto,
+              scrivo,
+              dire,
+              detto,
+              chiuso,
+              lettera,
+              email,
+              stanotte,
+              problema,
+              chi,
+              mie,
+          ]
+      exercises:
+          - id: irregular-01
+            type: choose
+            prompt: 'Che cosa hai fatto ieri?'
+            choices: ['Qu’est-ce que tu as fait hier ?', 'Qu’est-ce que tu fais aujourd’hui ?', 'Où es-tu allé hier ?']
+            answer: 'Qu’est-ce que tu as fait hier ?'
+          - { id: irregular-02, type: match, pairs: [[fatto, fait], [visto, vu], [scritto, écrit], [detto, dit]] }
+          - id: irregular-03
+            type: gap
+            text: Ho ___ un bel film.
+            translation: J’ai vu un beau film.
+            choices: [visto, fatto, preso]
+            answers: [visto]
+          - id: irregular-04
+            type: translate
+            from: it
+            prompt: Stanotte non ho dormito.
+            answers: ['Cette nuit, je n’ai pas dormi.', 'Je n’ai pas dormi [cette nuit|de la nuit].']
+          - id: irregular-05
+            type: build
+            from: fr
+            prompt: J’ai écrit un e-mail à Paolo.
+            answer: "Ho scritto un'email a Paolo."
+            distractors: [scrivo, letto]
+          - id: irregular-06
+            type: listen
+            mode: type
+            text: Abbiamo preso il treno delle otto.
+            translation: Nous avons pris le train de huit heures.
+          - {
+                id: irregular-07,
+                type: translate,
+                from: fr,
+                prompt: 'Tu as lu le journal ?',
+                answers: ['Hai letto il giornale?'],
+            }
+          - id: irregular-08
+            type: gap
+            text: 'Che cosa ti ha ___ Marco?'
+            translation: Qu’est-ce que Marco t’a dit ?
+            answers: [detto]
+          - id: irregular-09
+            type: choose
+            from: fr
+            prompt: Ils ont eu un problème.
+            choices: [Hanno avuto un problema., Sono avuto un problema., Hanno avere un problema.]
+            answer: Hanno avuto un problema.
+          - {
+                id: irregular-10,
+                type: translate,
+                from: fr,
+                prompt: 'Qui a fermé la fenêtre ?',
+                answers: ['Chi ha chiuso la finestra?'],
+            }
+          - {
+                id: irregular-11,
+                type: speak,
+                text: Ho finito il lavoro e ho bevuto un caffè.,
+                translation: J’ai fini le travail et j’ai bu un café.,
+            }
+
+    - id: with-essere
+      title: Je suis allé, elle est arrivée
+      tip: >-
+          Comme en français, les verbes de mouvement prennent essere, et le participe
+          s’accorde avec le sujet : Giulia è andata, « Giulia est allée » ; siamo
+          andati ; le ragazze sono tornate. Mais l’italien va plus loin : essere
+          lui-même se conjugue avec essere. « J’ai été » se dit sono stato (ou sono
+          stata pour une femme). Sono nato, c’est « je suis né ».
+      words:
+          [
+              andato,
+              andati,
+              arrivato,
+              arrivata,
+              arrivati,
+              partito,
+              partita,
+              partiti,
+              tornare,
+              tornato,
+              tornata,
+              tornati,
+              tornate,
+              uscire,
+              uscito,
+              uscita,
+              usciti,
+              stato,
+              stata,
+              stati,
+              venuto,
+              venuta,
+              nato,
+              nata,
+          ]
+      exercises:
+          - id: with-essere-01
+            type: choose
+            prompt: Sono andato a Roma.
+            choices: [Je suis allé à Rome., Je vais à Rome., J’étais à Rome.]
+            answer: Je suis allé à Rome.
+          - id: with-essere-02
+            type: match
+            pairs: [[andato, allé], [tornato, revenu], [nato, né], [uscito, sorti]]
+          - id: with-essere-03
+            type: gap
+            text: Giulia è ___ ieri sera.
+            translation: Giulia est arrivée hier soir.
+            choices: [arrivata, arrivato, arrivati]
+            answers: [arrivata]
+          - id: with-essere-04
+            type: gap
+            text: Ieri ___ usciti con gli amici.
+            translation: Hier, nous sommes sortis avec des amis.
+            choices: [siamo, abbiamo]
+            answers: [siamo]
+          - {
+                id: with-essere-05,
+                type: translate,
+                from: it,
+                prompt: Mia sorella è nata a Napoli.,
+                answers: [Ma sœur est née à Naples.],
+            }
+          - id: with-essere-06
+            type: build
+            from: fr
+            prompt: Le train est parti à neuf heures.
+            answer: Il treno è partito alle nove.
+            distractors: [ha, partita]
+          - id: with-essere-07
+            type: listen
+            mode: pick
+            text: 'Siete stati in Italia?'
+            translation: Vous êtes allés en Italie ? (à plusieurs)
+            choices: ['Siete stati in Italia?', 'Sei stato in Italia?', 'Siamo stati in Italia.']
+          - {
+                id: with-essere-08,
+                type: translate,
+                from: fr,
+                prompt: Anna est venue à la fête.,
+                answers: [Anna è venuta alla festa.],
+            }
+          - id: with-essere-09
+            type: gap
+            text: Le ragazze sono ___ a casa tardi.
+            translation: Les filles sont rentrées tard à la maison.
+            answers: [tornate]
+          - id: with-essere-10
+            type: choose
+            from: fr
+            prompt: Où êtes-vous allé ? (vouvoiement)
+            choices: ["Dov'è andato?", 'Dove ha andato?', "Dov'è andata?"]
+            answer: "Dov'è andato?"
+          - {
+                id: with-essere-11,
+                type: translate,
+                from: fr,
+                prompt: Nous sommes allés au cinéma.,
+                answers: ['[Noi |]siamo andati al cinema.'],
+            }
+          - id: with-essere-12
+            type: speak
+            text: 'Sono stata a Firenze la settimana scorsa.'
+            translation: J’étais à Florence la semaine dernière.
+
+    - id: ago
+      title: Ce matin, il y a deux jours
+      tip: >-
+          Comme en français, les verbes pronominaux prennent essere, pronom en tête :
+          mi sono alzato, « je me suis levé » ; ci siamo svegliati, « nous nous sommes
+          réveillés ». « Il y a » suivi d’une durée se dit fa, placé après : due giorni
+          fa, « il y a deux jours » ; un anno fa. Scorso, « dernier », s’accorde : la
+          settimana scorsa, l'anno scorso.
+      words: [svegliato, svegliata, svegliati, alzato, alzata, alzati, lavato, stamattina, finalmente]
+      exercises:
+          - id: ago-01
+            type: choose
+            prompt: Mi sono svegliato tardi.
+            choices: [Je me suis réveillé tard., Je me réveille tard., Je me suis couché tard.]
+            answer: Je me suis réveillé tard.
+          - id: ago-02
+            type: match
+            pairs: [[stamattina, ce matin], [finalmente, enfin], [ieri, hier], [fa, il y a]]
+          - id: ago-03
+            type: gap
+            text: Stamattina Sara si è ___ alle sei.
+            translation: Ce matin, Sara s’est levée à six heures.
+            choices: [alzata, alzato, alzati]
+            answers: [alzata]
+          - {
+                id: ago-04,
+                type: translate,
+                from: it,
+                prompt: Sono arrivato due giorni fa.,
+                answers: [Je suis arrivé il y a deux jours.],
+            }
+          - id: ago-05
+            type: build
+            from: fr
+            prompt: Ce matin, nous nous sommes levés tôt.
+            answer: Stamattina ci siamo alzati presto.
+            answers: [Ci siamo alzati presto stamattina.]
+            distractors: [abbiamo, alzato]
+          - id: ago-06
+            type: listen
+            mode: type
+            text: "L'anno scorso sono andata in Inghilterra."
+            translation: L’année dernière, je suis allée en Angleterre.
+          - id: ago-07
+            type: translate
+            from: fr
+            prompt: Enfin, le train est arrivé !
+            answers:
+                [
+                    'Finalmente il treno è arrivato!',
+                    'Il treno è finalmente arrivato!',
+                    'Il treno è arrivato, finalmente!',
+                ]
+          - id: ago-08
+            type: gap
+            text: Mi sono ___ e sono uscito.
+            translation: Je me suis lavé et je suis sorti.
+            answers: [lavato]
+          - id: ago-09
+            type: choose
+            from: fr
+            prompt: il y a une semaine
+            choices: [una settimana fa, fa una settimana, una settimana scorsa]
+            answer: una settimana fa
+          - id: ago-10
+            type: translate
+            from: fr
+            prompt: À quelle heure tu t’es réveillé ce matin ?
+            answers: ['A che ora ti sei svegliato stamattina?', 'Stamattina a che ora ti sei svegliato?']
+          - {
+                id: ago-11,
+                type: speak,
+                text: Stamattina mi sono alzata alle sette.,
+                translation: 'Ce matin, je me suis levée à sept heures.',
+            }
+
+    - id: story
+      title: Comment ça s’est passé ?
+      tip: >-
+          On enchaîne un récit avec prima, poi, dopo et alla fine : « d’abord »,
+          « puis », « après », « à la fin ». Mi è piaciuto, c’est « ça m’a plu », mais
+          avec essere là où le français prend avoir, et il s’accorde avec ce qui a plu :
+          mi è piaciuta la città, « la ville m’a plu » ; mi sono piaciuti i musei.
+          Com'è andata? demande « comment ça s’est passé ? ». Devant une voyelle, e
+          devient souvent ed : ed è arrivato.
+      words:
+          [
+              ed,
+              alla fine,
+              com'è,
+              com'è andata,
+              divertirsi,
+              divertito,
+              divertita,
+              divertiti,
+              piaciuto,
+              piaciuta,
+              piaciuti,
+              bellissimo,
+              bellissima,
+              noioso,
+              viaggio,
+              visitare,
+              visitato,
+              musei,
+              benissimo,
+              buonissimo,
+              suoi,
+          ]
+      exercises:
+          - id: story-01
+            type: choose
+            prompt: "Com'è andata la festa?"
+            choices: ['Comment s’est passée la fête ?', 'Où était la fête ?', 'Quand est la fête ?']
+            answer: 'Comment s’est passée la fête ?'
+          - id: story-02
+            type: match
+            pairs: [[viaggio, voyage], [noioso, ennuyeux], [bellissimo, magnifique], [alla fine, à la fin]]
+          - id: story-03
+            type: gap
+            text: Mi è ___ molto la città.
+            translation: La ville m’a beaucoup plu.
+            choices: [piaciuta, piaciuto]
+            answers: [piaciuta]
+          - id: story-04
+            type: translate
+            from: it
+            prompt: Ci siamo divertiti molto.
+            answers:
+                [
+                    'Nous nous sommes [bien|beaucoup|très bien] amusés.',
+                    'On s’est [bien|beaucoup|très bien] [amusés|amusé].',
+                ]
+          - id: story-05
+            type: build
+            from: fr
+            prompt: D’abord, nous avons visité un musée, puis nous avons mangé.
+            answer: 'Prima abbiamo visitato un museo, poi abbiamo mangiato.'
+            distractors: [siamo, visitare]
+          - id: story-06
+            type: listen
+            mode: pick
+            text: È stato un viaggio bellissimo.
+            translation: C’était un voyage magnifique.
+            choices: [È stato un viaggio bellissimo., È stato un viaggio noioso., È stata una festa bellissima.]
+          - {
+                id: story-07,
+                type: translate,
+                from: fr,
+                prompt: 'Tu t’es bien amusée ?',
+                answers: ['Ti sei divertita?', 'Ti sei divertita molto?'],
+            }
+          - {
+                id: story-08,
+                type: gap,
+                text: "Il film è stato un po' ___.",
+                translation: Le film était un peu ennuyeux.,
+                answers: [noioso],
+            }
+          - id: story-09
+            type: choose
+            from: fr
+            prompt: Les musées t’ont plu ?
+            choices: ['Ti sono piaciuti i musei?', 'Ti è piaciuto i musei?', 'Ti piaciuti i musei?']
+            answer: 'Ti sono piaciuti i musei?'
+          - id: story-10
+            type: translate
+            from: fr
+            prompt: À la fin, nous sommes rentrés à la maison.
+            answers: ['Alla fine siamo [tornati|andati] a casa.']
+          - {
+                id: story-11,
+                type: speak,
+                text: "Com'è andata? Benissimo, grazie!",
+                translation: 'Comment ça s’est passé ? Très bien, merci !',
+            }
+
+reading:
+    title: Un fine settimana a Venezia
+    text: |
+        Sabato mattina mi sono svegliata presto, alle sei. Ho fatto colazione e sono uscita di casa alle sette.
+        Il treno per Venezia è partito alle sette e mezza ed è arrivato alle dieci.
+        A Venezia ho visitato due musei e ho mangiato in un piccolo ristorante vicino a una chiesa. Il pesce è stato buonissimo!
+        Il pomeriggio ho comprato una maglietta per mio fratello e ho scritto un messaggio a mia madre.
+        La sera sono andata a un concerto con un'amica, Chiara. Ci è piaciuto molto!
+        Domenica abbiamo preso il treno insieme e siamo tornate a Bologna.
+        È stato un fine settimana bellissimo e mi sono divertita molto.
+        E tu? Che cosa hai fatto il fine settimana scorso?
+
+test:
+    - id: the-past-test-01
+      type: choose
+      prompt: Siamo arrivati ieri.
+      choices: [Nous sommes arrivés hier., Nous arrivons demain., Ils sont arrivés hier.]
+      answer: Nous sommes arrivés hier.
+    - id: the-past-test-02
+      type: gap
+      text: Mia madre ___ andata al mercato.
+      translation: Ma mère est allée au marché.
+      choices: [è, ha]
+      answers: [è]
+    - id: the-past-test-03
+      type: translate
+      from: fr
+      prompt: Hier, j’ai mangé au restaurant.
+      answers: [Ieri ho mangiato al ristorante., Ho mangiato al ristorante ieri.]
+    - id: the-past-test-04
+      type: build
+      from: fr
+      prompt: Tu as vu mes clés ?
+      answer: 'Hai visto le mie chiavi?'
+      distractors: [sono, sei]
+    - {
+          id: the-past-test-05,
+          type: translate,
+          from: it,
+          prompt: Luca è uscito con i suoi amici.,
+          answers: [Luca est sorti avec ses amis.],
+      }
+    - id: the-past-test-06
+      type: listen
+      mode: pick
+      text: Ho fatto la doccia.
+      translation: J’ai pris une douche.
+      choices: [Ho fatto la doccia., Faccio la doccia., Ho fatto colazione.]
+    - {
+          id: the-past-test-07,
+          type: gap,
+          text: Le mie amiche sono ___ a Londra.,
+          translation: Mes amies sont allées à Londres.,
+          answers: [andate],
+      }
+    - id: the-past-test-08
+      type: choose
+      from: fr
+      prompt: Je suis né en 1990.
+      choices: [Sono nato nel 1990., Ho nato nel 1990., Sono nato in 1990.]
+      answer: Sono nato nel 1990.
+    - id: the-past-test-09
+      type: translate
+      from: fr
+      prompt: Il y a deux ans, je suis allé à Milan.
+      answers: ['Due anni fa sono andato a Milano.', 'Sono andato a Milano due anni fa.']
+    - {
+          id: the-past-test-10,
+          type: listen,
+          mode: type,
+          text: 'Ti è piaciuto il viaggio?',
+          translation: 'Le voyage t’a plu ?',
+      }
