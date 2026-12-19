@@ -1,0 +1,812 @@
+id: must-and-should
+title: 'Je veux que tu viennes'
+description: 'Dire ce qu’il faut faire, ce qu’on veut que les autres fassent, dans quel but, et donner des conseils : πρέπει να, θέλω να έρθεις, για να, ας et θα έπρεπε να.'
+cefr: B1
+
+words:
+    # Lesson must
+    - { text: πρέπει, gloss: 'il faut ; devoir (dans πρέπει να)' }
+    - { text: έπρεπε, gloss: 'il fallait ; j’ai dû (dans έπρεπε να) ; dans θα έπρεπε να : je devrais', lemma: πρέπει }
+    - { text: φύγεις, gloss: 'tu pars (une fois, après να ou θα)', lemma: φεύγω }
+    - { text: φύγουμε, gloss: 'nous partons (une fois, après να ou θα)', lemma: φεύγω }
+    - { text: διαβάσω, gloss: 'lire ; réviser (une fois, après να ou θα)', lemma: διαβάζω }
+    - { text: ξυπνήσω, gloss: 'me réveiller (une fois, après να ou θα)', lemma: ξυπνάω }
+    - { text: πληρώσεις, gloss: 'tu paies (une fois, après να ou θα)', lemma: πληρώνω }
+    - { text: πάρουμε, gloss: 'nous prenons (une fois, après να ou θα)', lemma: παίρνω }
+    - { text: εξετάσεις, gloss: 'examens' }
+    - { text: διαβατήριο, gloss: 'passeport' }
+    - { text: αγγίζεις, gloss: 'tu touches', lemma: αγγίζω }
+    - { text: αγγίξεις, gloss: 'tu touches (une fois, après να ou θα)', lemma: αγγίζω }
+
+    # Lesson want-you-to
+    - { text: ελπίζω, gloss: 'j’espère' }
+    - { text: ζήτησε, gloss: 'il a demandé ; elle a demandé', lemma: ζητάω }
+    - { text: έρθετε, gloss: 'vous venez (une fois, après να ou θα)', lemma: έρχομαι }
+    - { text: έρθουν, gloss: 'ils viennent (une fois, après να ou θα)', lemma: έρχομαι }
+    - { text: μείνεις, gloss: 'tu restes (une fois, après να ou θα)', lemma: μένω }
+    - { text: μιλήσεις, gloss: 'tu parles (une fois, après να ou θα)', lemma: μιλάω }
+    - { text: βοηθήσετε, gloss: 'vous aidez (une fois, après να ou θα)', lemma: βοηθάω }
+    - { text: τηλεφωνήσεις, gloss: 'tu téléphones (une fois, après να ou θα)', lemma: τηλεφωνώ }
+    - { text: σύντομα, gloss: 'bientôt ; brièvement' }
+    - { text: μείνουν, gloss: 'ils restent (une fois, après να ou θα)', lemma: μένω }
+    - { text: μιλήσει, gloss: 'il parle ; elle parle (une fois, après να ou θα)', lemma: μιλάω }
+    - { text: μαζί του, gloss: 'avec lui' }
+    - { text: τηλεφωνεί, gloss: 'il téléphone ; elle appelle', lemma: τηλεφωνώ }
+
+    # Lesson so-that
+    - { text: για να, gloss: 'pour ; pour que ; afin de' }
+    - { text: χωρίς, gloss: 'sans' }
+    - { text: αντί, gloss: 'au lieu de (dans αντί να)' }
+    - { text: ρωτήσω, gloss: 'demander (une fois, après να ou θα)', lemma: ρωτάω }
+    - { text: μάθω, gloss: 'apprendre (une fois, après να ou θα)', lemma: μαθαίνω }
+    - { text: μάθεις, gloss: 'tu apprends (une fois, après να ou θα)', lemma: μαθαίνω }
+    - { text: τελειώσω, gloss: 'finir (une fois, après να ou θα)', lemma: τελειώνω }
+    - { text: τελειώσεις, gloss: 'tu finis (une fois, après να ou θα)', lemma: τελειώνω }
+    - { text: μαγειρέψεις, gloss: 'tu cuisines (une fois, après να ou θα)', lemma: μαγειρεύω }
+    - { text: λεφτά, gloss: 'argent ; sous' }
+    - { text: έφυγες, gloss: 'tu es parti ; tu es partie', lemma: φεύγω }
+    - { text: πάρω, gloss: 'prendre (une fois, après να ou θα)', lemma: παίρνω }
+    - { text: βγεις, gloss: 'tu sors (une fois, après να ou θα)', lemma: βγαίνω }
+
+    # Lesson lets
+    - { text: περιμένουμε, gloss: 'nous attendons', lemma: περιμένω }
+    - { text: ανοίξω, gloss: 'ouvrir (une fois, après να ou θα)', lemma: ανοίγω }
+    - { text: κλείσω, gloss: 'fermer (une fois, après να ou θα)', lemma: κλείνω }
+    - { text: καλώ, gloss: 'j’invite ; j’appelle' }
+    - { text: καλέσουμε, gloss: 'nous invitons (une fois, après να ou θα)', lemma: καλώ }
+    - { text: ξεκινήσουμε, gloss: 'nous commençons ; nous partons (une fois, après να ou θα)', lemma: ξεκινάω }
+    - { text: πούμε, gloss: 'nous disons (une fois, après να ou θα)', lemma: λέω }
+    - { text: βόλτα, gloss: 'promenade ; balade ; tour' }
+    - { text: πάμε βόλτα, gloss: 'allons nous promener ; on va faire un tour' }
+    - { text: επιτέλους, gloss: 'enfin' }
+    - { text: ζήτησες, gloss: 'tu as demandé', lemma: ζητάω }
+    - { text: πρώτα, gloss: 'd’abord' }
+    - { text: "πρώτα απ' όλα", gloss: 'tout d’abord ; avant tout' }
+    - { text: κλείσεις, gloss: 'tu fermes ; tu réserves (une fois, après να ou θα)', lemma: κλείνω }
+    - { text: Οκτώβριο, gloss: 'octobre ; en octobre (après un verbe, ou pour dire quand)', lemma: Οκτώβριος }
+    - { text: Οκτώβριος, gloss: 'octobre' }
+    - { text: γεμάτα, gloss: 'pleins (avec les mots neutres au pluriel)', lemma: γεμάτος }
+    - { text: γεμάτος, gloss: 'plein' }
+    - { text: αργό, gloss: 'lent (avec les mots neutres)', lemma: αργός }
+    - { text: χωριά, gloss: 'villages', lemma: χωριό }
+    - { text: πουλόβερ, gloss: 'pull' }
+    - { text: φας, gloss: 'tu manges (une fois, après να ou θα)', lemma: τρώω }
+    - { text: μπουγάτσα, gloss: 'bougatsa (feuilleté à la crème ou au fromage)' }
+    - { text: μιλήσουν, gloss: 'ils parlent (une fois, après να ou θα)', lemma: μιλάω }
+    - { text: διαβάζεις, gloss: 'tu lis ; tu révises', lemma: διαβάζω }
+    - { text: ξεκουράζεσαι, gloss: 'tu te reposes', lemma: ξεκουράζομαι }
+    - { text: πληρώσει, gloss: 'il paie ; elle paie (une fois, après να ou θα)', lemma: πληρώνω }
+    - { text: καπνίζετε, gloss: 'vous fumez', lemma: καπνίζω }
+    - { text: χρειαστείς, gloss: 'tu as besoin (une fois, après να, θα ou αν)', lemma: χρειάζομαι }
+    - { text: τρένα, gloss: 'trains', lemma: τρένο }
+    - { text: ζεστό, gloss: 'chaud (avec les mots neutres)', lemma: ζεστός }
+    - { text: γνωρίσεις, gloss: 'tu rencontres ; tu fais la connaissance (une fois, après να ou θα)', lemma: γνωρίζω }
+    - { text: πιεις, gloss: 'tu bois (une fois, après να ou θα)', lemma: πίνω }
+    - { text: πιούμε, gloss: 'nous buvons (une fois, après να ou θα)', lemma: πίνω }
+
+    # Lesson advice
+    - { text: συμβουλή, gloss: 'conseil' }
+    - { text: συμβουλές, gloss: 'conseils', lemma: συμβουλή }
+    - { text: ξεκουράζομαι, gloss: 'je me repose' }
+    - { text: ξεκουραστείς, gloss: 'tu te reposes (une fois, après να ou θα)', lemma: ξεκουράζομαι }
+    - { text: γυμνάζομαι, gloss: 'je fais du sport ; je m’entraîne' }
+    - { text: γυμνάζεσαι, gloss: 'tu fais du sport', lemma: γυμνάζομαι }
+    - { text: κοιμάσαι, gloss: 'tu dors', lemma: κοιμάμαι }
+    - { text: ύπνο, gloss: 'sommeil (après un verbe ou une préposition)', lemma: ύπνος }
+    - { text: ύπνος, gloss: 'sommeil' }
+    - { text: καπνίζω, gloss: 'je fume' }
+    - { text: καπνίζεις, gloss: 'tu fumes', lemma: καπνίζω }
+    - { text: τσιγάρο, gloss: 'cigarette ; tabac' }
+    - { text: υγιεινά, gloss: 'sainement ; sains (avec les mots neutres au pluriel)', lemma: υγιεινός }
+    - { text: υγιεινός, gloss: 'sain (nourriture, mode de vie)' }
+    - { text: κόψεις, gloss: 'tu coupes ; tu arrêtes (une fois, après να ou θα)', lemma: κόβω }
+    - { text: δώσεις, gloss: 'tu donnes (une fois, après να ou θα)', lemma: δίνω }
+    - { text: κοιμηθείς, gloss: 'tu dors ; tu t’endors (une fois, après να ou θα)', lemma: κοιμάμαι }
+
+lessons:
+    - id: must
+      title: 'Il faut que j’y aille'
+      tip: >-
+          Πρέπει να, c’est notre « il faut que » : πρέπει ne change jamais, et la personne est
+          dans le verbe après να. Πρέπει να φύγω, « il faut que je parte, je dois partir » ;
+          πρέπει να φύγεις, « tu dois partir » ; πρέπει να φύγουμε, « nous devons partir ».
+          Δεν πρέπει να veut dire « il ne faut pas » ; « pas besoin de », c’est δεν χρειάζεται
+          να. Au passé, έπρεπε να veut dire « je devais, il a fallu » : έπρεπε να δουλέψω,
+          « j’ai dû travailler ».
+      words:
+          [
+              πρέπει,
+              έπρεπε,
+              φύγεις,
+              φύγουμε,
+              διαβάσω,
+              ξυπνήσω,
+              πληρώσεις,
+              πάρουμε,
+              εξετάσεις,
+              διαβατήριο,
+              αγγίζεις,
+              αγγίξεις,
+          ]
+      exercises:
+          - id: must-01
+            type: match
+            pairs:
+                - [πρέπει να, 'il faut']
+                - [δεν πρέπει να, 'il ne faut pas']
+                - [δεν χρειάζεται να, 'pas besoin de']
+                - [έπρεπε να, 'il fallait']
+                - [εξετάσεις, 'examens']
+
+          - id: must-02
+            type: choose
+            prompt: Πρέπει να φύγω.
+            choices: ['Il faut que j’y aille.', 'Je veux y aller.', 'Je peux y aller.']
+            answer: 'Il faut que j’y aille.'
+
+          - id: must-03
+            type: gap
+            text: Πρέπει να ___ αύριο νωρίς.
+            translation: 'Je dois me réveiller tôt demain.'
+            choices: [ξυπνήσω, ξύπνησα, ξυπνάει]
+            answers: [ξυπνήσω]
+
+          - id: must-04
+            type: gap
+            text: 'Δεν ___ να πληρώσεις, είναι δώρο.'
+            translation: 'Tu n’as pas besoin de payer, c’est un cadeau.'
+            choices: [χρειάζεται, πρέπει, μπορείς]
+            answers: [χρειάζεται]
+
+          - id: must-05
+            type: translate
+            prompt: Πρέπει να διαβάσω για τις εξετάσεις.
+            answers:
+                [
+                    'Je dois réviser pour les examens.',
+                    'Il faut que je révise pour les examens.',
+                    'Je dois [étudier|travailler] pour les examens.',
+                    'Je dois réviser mes examens.',
+                    'Je dois réviser pour mes examens.',
+                ]
+
+          - id: must-06
+            type: translate
+            from: fr
+            prompt: 'Nous devons partir maintenant.'
+            answers: [Πρέπει να φύγουμε τώρα., Τώρα πρέπει να φύγουμε.]
+
+          - id: must-07
+            type: listen
+            mode: pick
+            text: Δεν πρέπει να ξεχάσεις το διαβατήριο.
+            translation: 'Il ne faut pas que tu oublies ton passeport.'
+            choices:
+                [
+                    Δεν πρέπει να ξεχάσεις το διαβατήριο.,
+                    Δεν χρειάζεται να πάρεις το διαβατήριο.,
+                    Πρέπει να βρεις το διαβατήριο.,
+                ]
+
+          - id: must-08
+            type: build
+            from: fr
+            prompt: 'Hier, j’ai dû travailler.'
+            answer: Χτες έπρεπε να δουλέψω.
+            answers: [Έπρεπε να δουλέψω χτες.]
+            distractors: [πρέπει, δουλεύω]
+
+          - id: must-09
+            type: listen
+            mode: type
+            text: Πρέπει να πάρουμε ταξί.
+            translation: 'Il faut que nous prenions un taxi.'
+
+          - id: must-10
+            type: translate
+            from: fr
+            prompt: 'Tu ne dois pas y toucher.'
+            answers: [Δεν πρέπει να το αγγίξεις., Δεν πρέπει να το αγγίζεις.]
+
+          - id: must-11
+            type: choose
+            from: fr
+            prompt: 'Il le fallait.'
+            choices: [Έπρεπε., Πρέπει., Θα πρέπει.]
+            answer: Έπρεπε.
+
+          - id: must-12
+            type: translate
+            prompt: 'Έπρεπε να έρθεις χτες!'
+            answers: ['Tu aurais dû venir hier !', 'Tu devais venir hier !', 'Il fallait venir hier !']
+
+          - id: must-13
+            type: speak
+            text: Πρέπει να πάω στον γιατρό αύριο το πρωί.
+            translation: 'Je dois aller chez le médecin demain matin.'
+
+    - id: want-you-to
+      title: 'Je veux que tu viennes'
+      tip: >-
+          Να fonctionne un peu comme notre subjonctif : θέλω να έρθεις, « je veux que tu
+          viennes ». Mais le grec n’a pas d’infinitif, et il garde να même quand le sujet est
+          le même, là où le français prend l’infinitif : θέλω να έρθω, « je veux venir ». Le
+          verbe après να porte toujours la personne qui fait l’action. Ελπίζω να,
+          « j’espère », et ζητάω να, « je demande », fonctionnent pareil : μου ζήτησε να τον
+          βοηθήσω, « elle m’a demandé de l’aider ».
+      words:
+          [
+              ελπίζω,
+              ζήτησε,
+              έρθετε,
+              έρθουν,
+              μείνεις,
+              μιλήσεις,
+              βοηθήσετε,
+              τηλεφωνήσεις,
+              σύντομα,
+              μείνουν,
+              μιλήσει,
+              μαζί του,
+              τηλεφωνεί,
+          ]
+      exercises:
+          - id: want-you-to-01
+            type: match
+            pairs:
+                - [θέλω να έρθεις, 'je veux que tu viennes']
+                - [ελπίζω, 'j’espère']
+                - [ζητάω, 'je demande']
+                - [θέλω να έρθω, 'je veux venir']
+                - [ζήτησε, 'elle a demandé']
+
+          - id: want-you-to-02
+            type: choose
+            prompt: Θέλω να έρθεις μαζί μου.
+            choices: ['Je veux que tu viennes avec moi.', 'Je veux venir avec toi.', 'Je viendrai avec toi.']
+            answer: 'Je veux que tu viennes avec moi.'
+
+          - id: want-you-to-03
+            type: gap
+            text: Η μαμά θέλει να της ___ κάθε μέρα.
+            translation: 'Maman veut que je l’appelle tous les jours.'
+            choices: [τηλεφωνώ, τηλεφωνεί, τηλεφωνήσεις]
+            answers: [τηλεφωνώ]
+
+          - id: want-you-to-04
+            type: gap
+            text: Ελπίζω να ___ σύντομα.
+            translation: 'J’espère que vous viendrez bientôt.'
+            choices: [έρθετε, έρθω, ήρθατε]
+            answers: [έρθετε]
+
+          - id: want-you-to-05
+            type: translate
+            prompt: Μου ζήτησε να τον βοηθήσω.
+            answers: ['[Il|Elle] m’a demandé de l’aider.']
+
+          - id: want-you-to-06
+            type: translate
+            from: fr
+            prompt: 'Je veux que tu restes.'
+            answers: [Θέλω να μείνεις.]
+
+          - id: want-you-to-07
+            type: listen
+            mode: pick
+            text: Θέλουν να μείνουμε για φαγητό.
+            translation: 'Ils veulent que nous restions manger.'
+            choices: [Θέλουν να μείνουμε για φαγητό., Θέλουν να μείνουν για φαγητό., Θέλουμε να μείνουμε για φαγητό.]
+
+          - id: want-you-to-08
+            type: build
+            from: fr
+            prompt: 'J’espère qu’ils viendront demain.'
+            answer: Ελπίζω να έρθουν αύριο.
+            answers: [Ελπίζω αύριο να έρθουν.]
+            distractors: [ήρθαν, έρθω]
+
+          - id: want-you-to-09
+            type: listen
+            mode: type
+            text: Μπορείτε να με βοηθήσετε;
+            translation: 'Pouvez-vous m’aider ?'
+
+          - id: want-you-to-10
+            type: translate
+            from: fr
+            prompt: 'Tu veux que je lui parle ? (à lui)'
+            answers: [Θέλεις να του μιλήσω;, Θέλεις να μιλήσω μαζί του;, Θες να του μιλήσω;]
+
+          - id: want-you-to-11
+            type: choose
+            from: fr
+            prompt: 'Je veux venir.'
+            choices: [Θέλω να έρθω., Θέλω να έρθεις., Θέλει να έρθω.]
+            answer: Θέλω να έρθω.
+
+          - id: want-you-to-12
+            type: translate
+            prompt: Ο διευθυντής ζήτησε να μιλήσει μαζί σας.
+            answers:
+                [
+                    'Le directeur a demandé à vous parler.',
+                    'Le directeur a demandé à parler avec vous.',
+                    'Le directeur a demandé à vous voir.',
+                ]
+
+          - id: want-you-to-13
+            type: speak
+            text: Ελπίζω να σε δω σύντομα.
+            translation: 'J’espère te voir bientôt.'
+
+    - id: so-that
+      title: 'Pour, sans, avant de'
+      tip: >-
+          Για να veut dire « pour » ou « pour que » : ήρθα για να σε δω, « je suis venu pour
+          te voir ». Le même να suit χωρίς, « sans » : έφυγε χωρίς να πει τίποτα, « il est
+          parti sans rien dire » ; μέχρι, « jusqu’à ce que » : περίμενε μέχρι να έρθω ; et
+          αντί, « au lieu de » : αντί να μαγειρέψεις, έλα να φάμε έξω. Πριν, « avant de, avant
+          que », prend le même verbe, avec ou sans να : πριν φύγεις, κλείσε το παράθυρο,
+          « avant de partir, ferme la fenêtre ».
+      words: [για να, χωρίς, αντί, ρωτήσω, μάθω, μάθεις, τελειώσω, τελειώσεις, μαγειρέψεις, λεφτά, έφυγες, πάρω, βγεις]
+      exercises:
+          - id: so-that-01
+            type: match
+            pairs:
+                - [για να, 'pour']
+                - [χωρίς να, 'sans']
+                - [μέχρι να, 'jusqu’à ce que']
+                - [αντί να, 'au lieu de']
+                - [πριν, 'avant de']
+
+          - id: so-that-02
+            type: choose
+            prompt: Ήρθα για να σε δω.
+            choices: ['Je suis venu pour te voir.', 'Je suis venu sans te voir.', 'Je suis venu avant de te voir.']
+            answer: 'Je suis venu pour te voir.'
+
+          - id: so-that-03
+            type: gap
+            text: Έφυγε ___ να πει τίποτα.
+            translation: 'Il est parti sans rien dire.'
+            choices: [χωρίς, για, αντί]
+            answers: [χωρίς]
+
+          - id: so-that-04
+            type: gap
+            text: Περίμενε ___ να τελειώσω.
+            translation: 'Attends que j’aie fini.'
+            choices: [μέχρι, χωρίς, για]
+            answers: [μέχρι]
+
+          - id: so-that-05
+            type: translate
+            prompt: Μαθαίνω ελληνικά για να μιλάω με τη γιαγιά μου.
+            answers:
+                [
+                    'J’apprends le grec pour parler avec ma grand-mère.',
+                    'J’apprends le grec pour pouvoir parler avec ma grand-mère.',
+                    'J’apprends le grec pour parler à ma grand-mère.',
+                    'J’apprends le grec pour pouvoir parler à ma grand-mère.',
+                    'J’apprends le grec pour parler avec ma mamie.',
+                ]
+
+          - id: so-that-06
+            type: translate
+            from: fr
+            prompt: 'Ferme la fenêtre avant de partir.'
+            answers:
+                [
+                    Κλείσε το παράθυρο πριν φύγεις.,
+                    'Πριν φύγεις, κλείσε το παράθυρο.',
+                    Κλείσε το παράθυρο πριν να φύγεις.,
+                    'Πριν να φύγεις, κλείσε το παράθυρο.',
+                ]
+
+          - id: so-that-07
+            type: listen
+            mode: pick
+            text: 'Αντί να μαγειρέψεις, έλα να φάμε έξω.'
+            translation: 'Au lieu de cuisiner, viens manger dehors avec nous.'
+            choices:
+                [
+                    'Αντί να μαγειρέψεις, έλα να φάμε έξω.',
+                    'Αντί να φάμε έξω, θα μαγειρέψω.',
+                    'Πριν μαγειρέψεις, έλα να φάμε έξω.',
+                ]
+
+          - id: so-that-08
+            type: build
+            from: fr
+            prompt: 'Je vais à la banque pour retirer de l’argent.'
+            answer: Πάω στην τράπεζα για να πάρω λεφτά.
+            distractors: [χωρίς, πάρεις]
+
+          - id: so-that-09
+            type: listen
+            mode: type
+            text: Τηλεφώνησέ μου μόλις μάθεις κάτι.
+            translation: 'Appelle-moi dès que tu sais quelque chose.'
+
+          - id: so-that-10
+            type: translate
+            from: fr
+            prompt: 'Pourquoi es-tu parti sans me le dire ?'
+            answers: [Γιατί έφυγες χωρίς να μου πεις;, Γιατί έφυγες χωρίς να μου το πεις;]
+
+          - id: so-that-11
+            type: choose
+            from: fr
+            prompt: 'pour apprendre'
+            choices: [για να μάθω, χωρίς να μάθω, αντί να μάθω]
+            answer: για να μάθω
+
+          - id: so-that-12
+            type: translate
+            prompt: Θα ρωτήσω πριν πληρώσω.
+            answers:
+                [
+                    'Je demanderai avant de payer.',
+                    'Je vais demander avant de payer.',
+                    'Je poserai la question avant de payer.',
+                ]
+
+          - id: so-that-13
+            type: speak
+            text: Πρέπει να τελειώσεις τη δουλειά πριν βγεις.
+            translation: 'Tu dois finir le travail avant de sortir.'
+
+    - id: lets
+      title: 'Allons-y !'
+      tip: >-
+          Ας avec la forme de να rend notre impératif en « -ons » et notre « que » : ας πάμε,
+          « allons-y » ; ας περιμένουμε λίγο, « attendons un peu » ; ας έρθει, « qu’il
+          vienne ». Une question avec να propose quelque chose : να σου φέρω ένα νερό;, « je
+          t’apporte de l’eau ? » ; να ανοίξω το παράθυρο;, « j’ouvre la fenêtre ? ». Πάμε να
+          veut dire « allons » : πάμε να φάμε, « allons manger ». Τι λες να κάνουμε; veut dire
+          « qu’est-ce qu’on fait ? ».
+      words:
+          [
+              περιμένουμε,
+              ανοίξω,
+              κλείσω,
+              καλώ,
+              καλέσουμε,
+              ξεκινήσουμε,
+              πούμε,
+              βόλτα,
+              πάμε βόλτα,
+              επιτέλους,
+              ζήτησες,
+              πρώτα,
+              "πρώτα απ' όλα",
+              κλείσεις,
+              Οκτώβριο,
+              Οκτώβριος,
+              γεμάτα,
+              γεμάτος,
+              αργό,
+              χωριά,
+              πουλόβερ,
+              φας,
+              μπουγάτσα,
+              μιλήσουν,
+              διαβάζεις,
+              ξεκουράζεσαι,
+              πληρώσει,
+              καπνίζετε,
+              χρειαστείς,
+              τρένα,
+              ζεστό,
+              γνωρίσεις,
+              πιεις,
+              πιούμε,
+          ]
+      exercises:
+          - id: lets-01
+            type: match
+            pairs:
+                - [ας πάμε, 'allons-y']
+                - [ας περιμένουμε, 'attendons']
+                - [να ανοίξω, 'j’ouvre ?']
+                - [πάμε να φάμε, 'allons manger']
+                - [βόλτα, 'promenade']
+
+          - id: lets-02
+            type: choose
+            prompt: Ας περιμένουμε λίγο.
+            choices: ['Attendons un peu.', 'Partons un peu.', 'Nous avons attendu un peu.']
+            answer: 'Attendons un peu.'
+
+          - id: lets-03
+            type: gap
+            text: Να ___ το παράθυρο; Κάνει ζέστη.
+            translation: 'J’ouvre la fenêtre ? Il fait chaud.'
+            choices: [ανοίξω, άνοιξε, ανοίγει]
+            answers: [ανοίξω]
+
+          - id: lets-04
+            type: gap
+            text: '___ πάμε σινεμά απόψε!'
+            translation: 'Allons au cinéma ce soir !'
+            choices: [Ας, Θα, Να]
+            answers: [Ας]
+
+          - id: lets-05
+            type: translate
+            prompt: Να σου φέρω κάτι να πιεις;
+            answers:
+                [
+                    'Je t’apporte quelque chose à boire ?',
+                    'Je peux t’apporter quelque chose à boire ?',
+                    'Tu veux que je t’apporte quelque chose à boire ?',
+                    'Je te sers quelque chose à boire ?',
+                ]
+
+          - id: lets-06
+            type: translate
+            from: fr
+            prompt: 'Invitons les voisins.'
+            answers: [Ας καλέσουμε τους γείτονες., Να καλέσουμε τους γείτονες.]
+
+          - id: lets-07
+            type: listen
+            mode: pick
+            text: Πάμε να φάμε κάτι;
+            translation: 'On va manger quelque chose ?'
+            choices: [Πάμε να φάμε κάτι;, Πάμε να πιούμε κάτι;, Πάμε να δούμε κάτι;]
+
+          - id: lets-08
+            type: build
+            from: fr
+            prompt: 'Commençons !'
+            answer: 'Ας ξεκινήσουμε!'
+            distractors: [να, ξεκινάω]
+
+          - id: lets-09
+            type: listen
+            mode: type
+            text: Τι λες να κάνουμε το Σάββατο;
+            translation: 'Qu’est-ce qu’on fait samedi ?'
+
+          - id: lets-10
+            type: translate
+            from: fr
+            prompt: 'On va se promener ?'
+            answers: [Πάμε βόλτα;, Πάμε μια βόλτα;, Να πάμε βόλτα;]
+
+          - id: lets-11
+            type: choose
+            from: fr
+            prompt: 'Je ferme la porte ?'
+            choices: [Να κλείσω την πόρτα;, Κλείσε την πόρτα., Θα κλείσεις την πόρτα;]
+            answer: Να κλείσω την πόρτα;
+
+          - id: lets-12
+            type: translate
+            prompt: Ας πούμε την αλήθεια.
+            answers: ['Disons la vérité.', 'Soyons honnêtes.', 'Disons les choses comme elles sont.']
+
+          - id: lets-13
+            type: speak
+            text: 'Ας μείνουμε σπίτι σήμερα, βρέχει.'
+            translation: 'Restons à la maison aujourd’hui, il pleut.'
+
+    - id: advice
+      title: 'Tu devrais te reposer'
+      tip: >-
+          Θα έπρεπε να se construit comme notre « tu devrais », avec le conditionnel de
+          « devoir » : θα έπρεπε να κοιμάσαι περισσότερο, « tu devrais dormir plus ». Καλύτερα
+          να veut dire « tu ferais mieux de » : καλύτερα να μείνεις σπίτι σήμερα. Pour
+          conseiller avec tact, on commence par αν θέλεις τη γνώμη μου, « si tu veux mon
+          avis ». Une phrase avec να toute seule est un conseil ferme, comme ceux du médecin :
+          να πίνεις πολύ νερό, « buvez beaucoup d’eau ».
+      words:
+          [
+              συμβουλή,
+              συμβουλές,
+              ξεκουράζομαι,
+              ξεκουραστείς,
+              γυμνάζομαι,
+              γυμνάζεσαι,
+              κοιμάσαι,
+              ύπνο,
+              ύπνος,
+              καπνίζω,
+              καπνίζεις,
+              τσιγάρο,
+              υγιεινά,
+              υγιεινός,
+              κόψεις,
+              δώσεις,
+              κοιμηθείς,
+          ]
+      exercises:
+          - id: advice-01
+            type: match
+            pairs:
+                - [συμβουλή, 'conseil']
+                - [ξεκουράζομαι, 'je me repose']
+                - [γυμνάζομαι, 'je fais du sport']
+                - [καπνίζω, 'je fume']
+                - [ύπνος, 'sommeil']
+
+          - id: advice-02
+            type: choose
+            prompt: Θα έπρεπε να ξεκουραστείς.
+            choices: ['Tu devrais te reposer.', 'Tu dois te reposer maintenant.', 'Tu t’es reposé.']
+            answer: 'Tu devrais te reposer.'
+
+          - id: advice-03
+            type: gap
+            text: Καλύτερα να ___ σπίτι σήμερα.
+            translation: 'Tu ferais mieux de rester à la maison aujourd’hui.'
+            choices: [μείνεις, μένεις, έμεινα]
+            answers: [μείνεις]
+
+          - id: advice-04
+            type: gap
+            text: Θα ___ να κοιμάσαι περισσότερο.
+            translation: 'Tu devrais dormir plus.'
+            choices: [έπρεπε, πρέπει, μπορεί]
+            answers: [έπρεπε]
+
+          - id: advice-05
+            type: translate
+            prompt: 'Αν θέλεις τη γνώμη μου, πρέπει να κόψεις το τσιγάρο.'
+            answers:
+                [
+                    'Si tu veux mon avis, tu [dois|devrais] arrêter de fumer.',
+                    'Si tu veux mon avis, il faut que tu arrêtes de fumer.',
+                    'Si tu veux mon avis, tu [dois|devrais] arrêter la cigarette.',
+                    'Si tu veux mon avis, tu [dois|devrais] arrêter le tabac.',
+                ]
+
+          - id: advice-06
+            type: translate
+            from: fr
+            prompt: 'Tu devrais faire plus de sport.'
+            answers: [Θα έπρεπε να γυμνάζεσαι περισσότερο., Πρέπει να γυμνάζεσαι περισσότερο.]
+
+          - id: advice-07
+            type: listen
+            mode: pick
+            text: Να πίνεις πολύ νερό και να τρως υγιεινά.
+            translation: 'Buvez beaucoup d’eau et mangez sainement.'
+            choices:
+                [
+                    Να πίνεις πολύ νερό και να τρως υγιεινά.,
+                    Να πίνεις πολύ νερό και να τρως λίγο.,
+                    Να πίνεις λίγο νερό και να τρως υγιεινά.,
+                ]
+
+          - id: advice-08
+            type: build
+            from: fr
+            prompt: 'Tu peux me donner un conseil ?'
+            answer: Μπορείς να μου δώσεις μια συμβουλή;
+            distractors: [δώσε, συμβουλές]
+
+          - id: advice-09
+            type: listen
+            mode: type
+            text: Ο γιατρός μου είπε να μην καπνίζω.
+            translation: 'Le médecin m’a dit de ne pas fumer.'
+
+          - id: advice-10
+            type: translate
+            from: fr
+            prompt: 'Tu ferais mieux de ne pas boire de café le soir.'
+            answers: [Καλύτερα να μην πίνεις καφέ το βράδυ., Καλύτερα να μην πίνεις καφέ τα βράδια.]
+
+          - id: advice-11
+            type: choose
+            from: fr
+            prompt: 'Tu devrais dormir plus.'
+            choices: [Θα έπρεπε να κοιμάσαι περισσότερο., Πρέπει να κοιμηθώ περισσότερο., Θα κοιμάσαι περισσότερο.]
+            answer: Θα έπρεπε να κοιμάσαι περισσότερο.
+
+          - id: advice-12
+            type: translate
+            prompt: Δεν μπορείς να κοιμηθείς; Να κάνεις μια βόλτα πριν πας για ύπνο.
+            answers:
+                [
+                    'Tu n’arrives pas à dormir ? Fais une promenade avant d’aller te coucher.',
+                    'Tu n’arrives pas à dormir ? Va te promener avant d’aller te coucher.',
+                    'Tu ne peux pas dormir ? Fais une promenade avant d’aller te coucher.',
+                    'Tu n’arrives pas à dormir ? Fais un tour avant d’aller te coucher.',
+                    'Tu n’arrives pas à dormir ? Fais une balade avant d’aller [te coucher|dormir].',
+                ]
+
+          - id: advice-13
+            type: speak
+            text: Θα έπρεπε να καπνίζεις λιγότερο και να γυμνάζεσαι περισσότερο.
+            translation: 'Tu devrais fumer moins et faire plus de sport.'
+
+# The unit's graded reading: only words the course has taught so far.
+reading:
+    title: Πριν έρθεις στη Θεσσαλονίκη
+    text: |
+        Γεια σου, Τομ!
+        Χαίρομαι πολύ που θα έρθεις επιτέλους στη Θεσσαλονίκη! Μου ζήτησες μερικές συμβουλές, λοιπόν ορίστε.
+        Πρώτα απ' όλα, πρέπει να κλείσεις εισιτήριο από τώρα, γιατί τον Οκτώβριο τα τρένα είναι γεμάτα. Αν θέλεις τη γνώμη μου, πάρε το τρένο και όχι το αεροπλάνο. Είναι πιο αργό, αλλά είναι πιο φτηνό, και θα δεις την Ελλάδα από το παράθυρο: τα βουνά, τα χωριά και τη θάλασσα.
+        Δεν χρειάζεται να κλείσεις ξενοδοχείο. Θέλω να μείνεις σε εμάς! Το διαμέρισμά μας δεν είναι μεγάλο, αλλά έχουμε έναν καναπέ για σένα.
+        Φέρε μια ομπρέλα. Στη Θεσσαλονίκη βρέχει πιο συχνά, και κάνει περισσότερο αέρα. Και μην ξεχάσεις ένα ζεστό πουλόβερ για το βράδυ.
+        Για να γνωρίσεις την πόλη, ας κάνουμε μια μεγάλη βόλτα στην παραλία την πρώτη μέρα. Μετά πρέπει να φας μπουγάτσα για πρωινό: είναι το πιο νόστιμο πράγμα της πόλης. Αλλά καλύτερα να μην τη φας κάθε μέρα!
+        Η Άννα θέλει να σε καλέσουμε σε μια ταβέρνα με τους φίλους μας το Σάββατο. Εκεί θα σου μιλήσουν όλοι ελληνικά, γι' αυτό θα έπρεπε να διαβάζεις λίγο κάθε μέρα μέχρι να έρθεις!
+        Πριν φύγεις από την Αθήνα, πάρε με τηλέφωνο για να σε περιμένω στον σταθμό. Και μην ανησυχείς για τίποτα: αν χρειαστείς κάτι, εδώ είμαστε!
+        Τα λέμε σύντομα,
+        Δημήτρης
+
+# The unit test: new sentences from the whole unit.
+test:
+    - id: must-and-should-test-01
+      type: choose
+      prompt: Πρέπει να φύγουμε νωρίς.
+      choices: ['Nous devons partir tôt.', 'Nous voulons partir tôt.', 'Nous sommes partis tôt.']
+      answer: 'Nous devons partir tôt.'
+
+    - id: must-and-should-test-02
+      type: choose
+      from: fr
+      prompt: 'Je veux que tu m’aides.'
+      choices: [Θέλω να με βοηθήσεις., Θέλω να σε βοηθήσω., Θέλεις να με βοηθήσεις;]
+      answer: Θέλω να με βοηθήσεις.
+
+    - id: must-and-should-test-03
+      type: gap
+      text: Πήγα στον φούρνο ___ να πάρω ψωμί.
+      translation: 'Je suis allé à la boulangerie pour acheter du pain.'
+      choices: [για, χωρίς, αντί]
+      answers: [για]
+
+    - id: must-and-should-test-04
+      type: gap
+      text: '___ πάμε για καφέ!'
+      translation: 'Allons prendre un café !'
+      choices: [Ας, Θα, Πρέπει]
+      answers: [Ας]
+
+    - id: must-and-should-test-05
+      type: listen
+      mode: pick
+      text: Δεν χρειάζεται να έρθετε νωρίς.
+      translation: 'Vous n’avez pas besoin de venir tôt.'
+      choices: [Δεν χρειάζεται να έρθετε νωρίς., Δεν πρέπει να έρθετε νωρίς., Πρέπει να έρθετε νωρίς.]
+
+    - id: must-and-should-test-06
+      type: listen
+      mode: type
+      text: Θα έπρεπε να ξεκουράζεσαι περισσότερο.
+      translation: 'Tu devrais te reposer davantage.'
+
+    - id: must-and-should-test-07
+      type: translate
+      prompt: Ελπίζω να μην αργήσεις.
+      answers:
+          [
+              'J’espère que tu ne seras pas en retard.',
+              'J’espère que tu ne vas pas être en retard.',
+              'J’espère que tu n’arriveras pas en retard.',
+              'J’espère que tu vas pas être en retard.',
+          ]
+
+    - id: must-and-should-test-08
+      type: translate
+      from: fr
+      prompt: 'J’apporte quelque chose ?'
+      answers: [Να φέρω κάτι;]
+
+    - id: must-and-should-test-09
+      type: build
+      from: fr
+      prompt: 'Il est parti sans payer.'
+      answer: Έφυγε χωρίς να πληρώσει.
+      distractors: [για, πληρώσω]
+
+    - id: must-and-should-test-10
+      type: translate
+      from: fr
+      prompt: 'Vous ne devez pas fumer ici.'
+      answers: [Δεν πρέπει να καπνίζετε εδώ., Εδώ δεν πρέπει να καπνίζετε.]
