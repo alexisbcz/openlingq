@@ -1,0 +1,589 @@
+id: letters
+title: Les lettres et les premiers mots
+description: Lire l’alphabet ukrainien à travers de vrais mots, quelques lettres à la fois.
+cefr: A1
+letters: [К, М, Т, О, Р, В, Н]
+
+words:
+    # Lesson letters-familiar: А, К, М, О, Т, Е, І
+    - { text: ма́ма, gloss: maman ; mère }
+    - { text: та́то, gloss: papa ; père }
+    - { text: так, gloss: oui ; ainsi }
+    - { text: там, gloss: là-bas ; là }
+    - { text: кіт, gloss: 'chat (un matou, ou un chat en général)' }
+    - { text: і, gloss: et }
+    - { text: а, gloss: et ; mais (pour opposer deux choses) }
+
+    # Lesson letters-false-friends: В, Н, Р, С, У, Х, И
+    - { text: він, gloss: 'il ; lui (une personne, ou un mot masculin)' }
+    - { text: вона́, gloss: 'elle (une personne, ou un mot féminin)' }
+    - { text: ні, gloss: non }
+    - { text: вода́, gloss: eau }
+    - { text: сік, gloss: jus }
+    - { text: сестра́, gloss: sœur }
+    - { text: син, gloss: fils }
+    - { text: тут, gloss: ici }
+    - { text: хто, gloss: qui }
+    - { text: ось, gloss: voici ; voilà ; regarde }
+    - { text: ти, gloss: 'tu ; toi (à un ami, à la famille, à un enfant)' }
+    - { text: ми, gloss: nous ; on }
+
+    # Lesson letters-new-shapes: Б, Г, Ґ, Д, З, Л, П
+    - { text: приві́т, gloss: salut (entre amis) }
+    - { text: брат, gloss: frère }
+    - { text: дім, gloss: maison ; chez-soi }
+    - { text: хліб, gloss: pain }
+    - { text: молоко́, gloss: lait }
+    - { text: до́бре, gloss: bien ; bon ; d’accord }
+    - { text: га́рно, gloss: joli ; beau ; c’est beau ; bien }
+    - { text: ґа́нок, gloss: perron ; marches de l’entrée }
+    - { text: друг, gloss: 'ami (un homme, un garçon)' }
+    - { text: по́друга, gloss: 'amie (une femme, une fille)' }
+
+    # Lesson letters-soft: Я, Ю, Є, Ї, Й, Ь and the apostrophe
+    - { text: я, gloss: je ; moi }
+    - { text: мій, gloss: mon (avec un mot masculin) }
+    - { text: моя́, gloss: ma ; mon (avec un mot féminin) }
+    - { text: її́, gloss: 'son ; sa ; ses (à elle) ; la (elle, complément)' }
+    - { text: сімʼя́, gloss: famille }
+    - { text: день, gloss: jour ; journée }
+    - { text: до́брий, gloss: bon ; gentil (avec un mot masculin) }
+    - { text: до́брий день, gloss: 'bonjour (poli, à toute heure de la journée)' }
+    - { text: дя́кую, gloss: merci }
+    - { text: є, gloss: il y a ; est (existe) }
+
+    # Lesson letters-last: Ж, Ц, Ч, Ш, Щ, Ф
+    - { text: що, gloss: quoi ; que ; qu’est-ce que ; que (pour relier deux parties d’une phrase) }
+    - { text: це, gloss: c’est ; ce ; ceci ; cela ; voici }
+    - { text: чи, gloss: ou (dans une question) ; est-ce que ; si }
+    - { text: чай, gloss: thé }
+    - { text: ка́ва, gloss: café (la boisson) }
+    - { text: борщ, gloss: bortsch (soupe de betterave) }
+    - { text: жі́нка, gloss: femme ; épouse }
+    - { text: чолові́к, gloss: homme ; mari }
+    - { text: фо́то, gloss: photo }
+
+lessons:
+    - id: letters-familiar
+      title: Des lettres familières
+      tip: >-
+          L’ukrainien s’écrit en cyrillique : 33 lettres et une apostrophe. А, К, М, О et Т ressemblent
+          aux nôtres et se prononcent presque pareil ; Е est le è de « mère », et І le i de « lit ».
+          L’ukrainien n’a pas d’articles, et en général pas de verbe « être » au présent : кіт там veut
+          dire « le chat est là-bas ». L’accent sur а́ indique seulement la syllabe accentuée : les
+          Ukrainiens ne l’écrivent pas, et vous n’avez jamais besoin de le taper.
+      words: [ма́ма, та́то, так, там, кіт, і, а]
+      exercises:
+          - id: letters-familiar-01
+            type: choose
+            prompt: Ма́ма
+            choices: [Maman, Papa, Oui]
+            answer: Maman
+
+          - id: letters-familiar-02
+            type: listen
+            mode: pick
+            text: Та́то.
+            translation: Papa.
+            choices: [Та́то., Ма́ма., Там.]
+
+          - id: letters-familiar-03
+            type: match
+            pairs:
+                - [ма́ма, maman]
+                - [та́то, papa]
+                - [так, oui]
+                - [кіт, chat]
+                - [там, là-bas]
+
+          - id: letters-familiar-04
+            type: choose
+            from: fr
+            prompt: chat
+            choices: [кіт, так, там]
+            answer: кіт
+
+          - id: letters-familiar-05
+            type: listen
+            mode: pick
+            text: Так.
+            translation: Oui.
+            choices: [Так., Там., Кіт.]
+
+          - id: letters-familiar-06
+            type: translate
+            from: uk
+            prompt: Ма́ма і та́то.
+            answers:
+                - '[Maman|Mère] et [papa|père].'
+                - Ma mère et mon père.
+                - Le père et la mère.
+                - La mère et le père.
+
+          - id: letters-familiar-07
+            type: gap
+            text: Кіт ___.
+            translation: Le chat est là-bas.
+            choices: [там, так]
+            answers: [там]
+
+          - id: letters-familiar-08
+            type: build
+            from: fr
+            prompt: 'Oui, le chat est là-bas.'
+            answer: Так, кіт там.
+            answers: ['Так, там кіт.']
+            distractors: [та́то, і]
+
+          - id: letters-familiar-09
+            type: choose
+            prompt: Там ма́ма, а там та́то.
+            choices:
+                - 'Maman est là, et papa est là-bas.'
+                - Maman et papa sont ici.
+                - 'Oui, maman est là-bas.'
+            answer: 'Maman est là, et papa est là-bas.'
+
+          - id: letters-familiar-10
+            type: translate
+            from: uk
+            prompt: Так, кіт там.
+            answers:
+                - 'Oui, [le|un] chat est [là-bas|là].'
+                - 'Oui, il y a un chat [là-bas|là].'
+
+          - id: letters-familiar-11
+            type: speak
+            text: Ма́ма і та́то.
+            translation: Maman et papa.
+
+          - id: letters-familiar-12
+            type: match
+            pairs:
+                - [К, k]
+                - [М, m]
+                - [Т, t]
+                - [О, o]
+
+    - id: letters-false-friends
+      title: Des lettres qui trompent
+      tip: >-
+          Ces lettres ressemblent à des lettres latines mais n’en sont pas : В se dit v, Н se dit n, Р
+          est un r roulé du bout de la langue, pas le r de gorge du français, С se dit s, У est le ou de
+          « fou », et Х un h soufflé du fond de la gorge, comme la jota espagnole. И est un i bref et
+          ouvert, presque un é : ти, ми, син.
+      words: [він, вона́, ні, вода́, сік, сестра́, син, тут, хто, ось, ти, ми]
+      exercises:
+          - id: letters-false-friends-01
+            type: choose
+            prompt: Ось вода́.
+            choices: [Voici l’eau., Voici le jus., Voici ma sœur.]
+            answer: Voici l’eau.
+
+          - id: letters-false-friends-02
+            type: match
+            pairs:
+                - [він, il]
+                - [вона́, elle]
+                - [ти, tu]
+                - [ми, nous]
+                - [ні, non]
+
+          - id: letters-false-friends-03
+            type: listen
+            mode: pick
+            text: Хто там?
+            translation: Qui est là ?
+            choices: ['Хто там?', 'Хто тут?', 'Ось там.']
+
+          - id: letters-false-friends-04
+            type: gap
+            text: Він тут, а вона́ ___.
+            translation: 'Il est ici, et elle est là-bas.'
+            choices: [там, тут]
+            answers: [там]
+
+          - id: letters-false-friends-05
+            type: translate
+            from: uk
+            prompt: Ось сік.
+            answers: ['[Voici|Voilà] [le|du] jus.']
+
+          - id: letters-false-friends-06
+            type: choose
+            from: fr
+            prompt: sœur
+            choices: [сестра́, син, сік]
+            answer: сестра́
+
+          - id: letters-false-friends-07
+            type: build
+            from: fr
+            prompt: 'Il est ici, et elle est là-bas.'
+            answer: Він тут, а вона́ там.
+            distractors: [ти, ні]
+
+          - id: letters-false-friends-08
+            type: translate
+            from: uk
+            prompt: Ні, син там.
+            answers: ['Non, [le|mon] fils est [là-bas|là].']
+
+          - id: letters-false-friends-09
+            type: listen
+            mode: pick
+            text: Ми тут.
+            translation: Nous sommes ici.
+            choices: [Ми тут., Ти тут., Ми там.]
+
+          - id: letters-false-friends-10
+            type: choose
+            prompt: Ти тут?
+            choices: ['Tu es ici ?', 'Nous sommes ici ?', 'Il est ici ?']
+            answer: Tu es ici ?
+
+          - id: letters-false-friends-11
+            type: speak
+            text: Хто там? Ма́ма і та́то.
+            translation: Qui est là ? Maman et papa.
+
+          - id: letters-false-friends-12
+            type: choose
+            from: fr
+            prompt: Quelle lettre se dit r ?
+            choices: [Р, В, Н]
+            answer: Р
+
+    - id: letters-new-shapes
+      title: De nouvelles formes
+      tip: >-
+          Г est un h sonore, qu’on entend, comme dans l’anglais « hello » : га́рно. Ґ est le g dur de
+          « gare », et il est rare : ґа́нок. Б se dit b, Д d, З z, Л l et П p. À partir de maintenant,
+          certains exercices vous demandent de taper en ukrainien : ajoutez le clavier ukrainien sur
+          votre appareil.
+      words: [приві́т, брат, дім, хліб, молоко́, до́бре, га́рно, ґа́нок, друг, по́друга]
+      exercises:
+          - id: letters-new-shapes-01
+            type: choose
+            prompt: Приві́т!
+            choices: [Salut !, Merci !, Oui !]
+            answer: Salut !
+
+          - id: letters-new-shapes-02
+            type: match
+            pairs:
+                - [брат, frère]
+                - [хліб, pain]
+                - [молоко́, lait]
+                - [дім, maison]
+                - [друг, ami]
+                - [по́друга, amie]
+
+          - id: letters-new-shapes-03
+            type: listen
+            mode: pick
+            text: Ось хліб і молоко́.
+            translation: Voici du pain et du lait.
+            choices: [Ось хліб і молоко́., Ось хліб і вода́., Ось сік і молоко́.]
+
+          - id: letters-new-shapes-04
+            type: gap
+            text: Тут ___.
+            translation: C’est beau ici.
+            choices: [га́рно, хліб]
+            answers: [га́рно]
+
+          - id: letters-new-shapes-05
+            type: translate
+            from: uk
+            prompt: Брат тут, а сестра́ там.
+            answers:
+                - '[Mon|Le] frère est ici, [et|mais] [ma|la] sœur est [là-bas|là].'
+
+          - id: letters-new-shapes-06
+            type: choose
+            from: fr
+            prompt: pain
+            choices: [хліб, брат, дім]
+            answer: хліб
+
+          - id: letters-new-shapes-07
+            type: build
+            from: fr
+            prompt: 'Voici la maison, et là-bas, le perron.'
+            answer: Ось дім, а там ґа́нок.
+            distractors: [брат, тут]
+
+          - id: letters-new-shapes-08
+            type: translate
+            from: uk
+            prompt: До́бре!
+            answers: ['[Bien|Bon|D’accord|OK|Okay|Très bien|C’est bien] !']
+
+          - id: letters-new-shapes-09
+            type: listen
+            mode: type
+            text: Тут га́рно.
+            translation: C’est beau ici.
+
+          - id: letters-new-shapes-10
+            type: choose
+            prompt: Він друг, а вона́ по́друга.
+            choices:
+                - 'C’est un ami, et elle, c’est une amie.'
+                - 'C’est un frère, et elle, c’est une sœur.'
+                - 'Il est ici, et elle est là-bas.'
+            answer: 'C’est un ami, et elle, c’est une amie.'
+
+          - id: letters-new-shapes-11
+            type: speak
+            text: Приві́т! Ось хліб, молоко́ і сік.
+            translation: 'Salut ! Voici du pain, du lait et du jus.'
+
+    - id: letters-soft
+      title: Ia, iou, ié, ï
+      tip: >-
+          Я, Ю, Є et Ї se disent ia, iou, ié et yi ; Й est un y bref, comme dans « paille ». Ь ne se
+          prononce pas : il mouille la lettre qui le précède, comme le gn de « montagne » mouille le n,
+          dans день. L’apostrophe garde dure et séparée la lettre qui précède я, ю, є ou ї : сімʼя́ se
+          lit « sim-ia ». Tapez-la avec n’importe quelle touche d’apostrophe.
+      words: [я, мій, моя́, її́, сімʼя́, день, до́брий, до́брий день, дя́кую, є]
+      exercises:
+          - id: letters-soft-01
+            type: choose
+            prompt: До́брий день!
+            choices: [Bonjour !, Merci !, 'Salut, maman !']
+            answer: Bonjour !
+
+          - id: letters-soft-02
+            type: match
+            pairs:
+                - [я, je]
+                - [дя́кую, merci]
+                - [сімʼя́, famille]
+                - [день, jour]
+                - [її́, sa (à elle)]
+
+          - id: letters-soft-03
+            type: gap
+            text: ___ сестра́ тут.
+            translation: Ma sœur est ici.
+            choices: [Моя́, Мій]
+            answers: [Моя́]
+
+          - id: letters-soft-04
+            type: gap
+            text: ___ брат там.
+            translation: Mon frère est là-bas.
+            choices: [Мій, Моя́]
+            answers: [Мій]
+
+          - id: letters-soft-05
+            type: listen
+            mode: pick
+            text: Ось моя́ сімʼя́.
+            translation: Voici ma famille.
+            choices: [Ось моя́ сімʼя́., Ось мій брат., Ось її́ сімʼя́.]
+
+          - id: letters-soft-06
+            type: translate
+            from: uk
+            prompt: Тут є хліб?
+            answers: ['[Il y a|Est-ce qu’il y a|Y a-t-il] du pain ici ?', 'Il y a du pain ?']
+
+          - id: letters-soft-07
+            type: translate
+            from: uk
+            prompt: Так, є. Дя́кую!
+            answers: ['Oui, il y en a. Merci !', 'Oui, il y a. Merci !']
+
+          - id: letters-soft-08
+            type: build
+            from: fr
+            prompt: 'Mon papa est ici, et son papa à elle est là-bas.'
+            answer: Мій та́то тут, а її́ та́то там.
+            distractors: [моя́, я]
+
+          - id: letters-soft-09
+            type: choose
+            from: fr
+            prompt: Merci !
+            choices: [Дя́кую!, До́брий день!, Приві́т!]
+            answer: Дя́кую!
+
+          - id: letters-soft-10
+            type: listen
+            mode: type
+            text: Дя́кую.
+            translation: Merci.
+
+          - id: letters-soft-11
+            type: speak
+            text: До́брий день! Я Оле́на.
+            translation: 'Bonjour ! Moi, c’est Olena.'
+
+    - id: letters-last
+      title: Les dernières lettres
+      tip: >-
+          Bonne nouvelle : le français a ces sons. Ж est le j de « jour », Ш le ch de « chat », Ч le tch
+          de « tchèque » et Ц le ts de « tsar ». Щ se dit chtch, comme à la fin de борщ, et Ф f. Це veut
+          dire « c’est » ou « voici » : Це чай, « c’est du thé ». Чи veut dire « ou » dans une question.
+      words: [що, це, чи, чай, ка́ва, борщ, жі́нка, чолові́к, фо́то]
+      exercises:
+          - id: letters-last-01
+            type: choose
+            prompt: Що це?
+            choices: ['Qu’est-ce que c’est ?', 'Qui est-ce ?', 'C’est du thé ?']
+            answer: Qu’est-ce que c’est ?
+
+          - id: letters-last-02
+            type: choose
+            prompt: Хто це?
+            choices: ['Qui est-ce ?', 'Qu’est-ce que c’est ?', 'C’est ma sœur ?']
+            answer: Qui est-ce ?
+
+          - id: letters-last-03
+            type: match
+            pairs:
+                - [чай, thé]
+                - [ка́ва, café]
+                - [борщ, bortsch]
+                - [жі́нка, femme]
+                - [чолові́к, homme]
+
+          - id: letters-last-04
+            type: gap
+            text: Це ка́ва ___ чай?
+            translation: C’est du café ou du thé ?
+            choices: [чи, і]
+            answers: [чи]
+
+          - id: letters-last-05
+            type: listen
+            mode: pick
+            text: Це мій чолові́к.
+            translation: C’est mon mari.
+            choices: [Це мій чолові́к., Це мій брат., Це мій кіт.]
+
+          - id: letters-last-06
+            type: translate
+            from: uk
+            prompt: Це борщ.
+            answers: ['[C’est|Voici|Voilà] [du|le|un] [bortsch|borchtch|borsch|borscht|bortch].']
+
+          - id: letters-last-07
+            type: build
+            from: fr
+            prompt: 'Qui est-ce ? C’est ma sœur.'
+            answer: Хто це? Це моя́ сестра́.
+            distractors: [що, мій]
+
+          - id: letters-last-08
+            type: translate
+            from: uk
+            prompt: Що це? Це фо́то.
+            answers: ['[Qu’est-ce que c’est|C’est quoi] ? [C’est|Voici|Voilà] [une|la] photo.']
+
+          - id: letters-last-09
+            type: choose
+            from: fr
+            prompt: C’est du thé.
+            choices: ['Це чай.', 'Це ка́ва.', 'Що це?']
+            answer: Це чай.
+
+          - id: letters-last-10
+            type: listen
+            mode: type
+            text: Хто це?
+            translation: Qui est-ce ?
+
+          - id: letters-last-11
+            type: speak
+            text: Це жі́нка, а це чолові́к.
+            translation: 'C’est une femme, et c’est un homme.'
+
+reading:
+    title: Фо́то
+    text: |
+        Оле́на: Приві́т, Тара́се!
+        Тара́с: Приві́т! Що це?
+        Оле́на: Це фо́то. Це моя́ сімʼя́.
+        Тара́с: Хто це?
+        Оле́на: Це ма́ма, а це та́то.
+        Тара́с: А хто це?
+        Оле́на: Це мій брат. А це моя́ сестра́ і її́ чолові́к.
+        Тара́с: А кіт? Кіт є?
+        Оле́на: Так, є! Ось він, тут.
+        Тара́с: Га́рно! А що це? Ка́ва?
+        Оле́на: Ні, це чай. А це борщ і хліб.
+        Тара́с: До́бре. Дя́кую, Оле́но!
+
+test:
+    - id: letters-test-01
+      type: choose
+      prompt: Ось мій брат і моя́ сестра́.
+      choices:
+          - Voici mon frère et ma sœur.
+          - Voici ma mère et mon père.
+          - Mon frère et ma sœur sont là-bas.
+      answer: Voici mon frère et ma sœur.
+
+    - id: letters-test-02
+      type: listen
+      mode: pick
+      text: Ось хліб.
+      translation: Voici le pain.
+      choices: [Ось хліб., Ось брат., Ось дім.]
+
+    - id: letters-test-03
+      type: gap
+      text: ___ це? Це мій друг.
+      translation: 'Qui est-ce ? C’est mon ami.'
+      choices: [Хто, Що]
+      answers: [Хто]
+
+    - id: letters-test-04
+      type: translate
+      from: uk
+      prompt: Це ка́ва чи чай?
+      answers: ['[C’est|Est-ce que c’est|Est-ce] du café ou du thé ?']
+
+    - id: letters-test-05
+      type: build
+      from: fr
+      prompt: 'Salut ! Voici ma famille.'
+      answer: Приві́т! Це моя́ сімʼя́.
+      distractors: [мій, що]
+
+    - id: letters-test-06
+      type: choose
+      from: fr
+      prompt: lait
+      choices: [молоко́, ма́ма, вода́]
+      answer: молоко́
+
+    - id: letters-test-07
+      type: translate
+      from: uk
+      prompt: Ні, це вода́.
+      answers: ['Non, [c’est|voici|voilà] de l’eau.', 'Non, c’est l’eau.']
+
+    - id: letters-test-08
+      type: gap
+      text: Тут є молоко́? Так, ___.
+      translation: 'Il y a du lait ici ? Oui, il y en a.'
+      choices: [є, ні]
+      answers: [є]
+
+    - id: letters-test-09
+      type: listen
+      mode: type
+      text: Ось ма́ма і та́то.
+      translation: Voici maman et papa.
+
+    - id: letters-test-10
+      type: build
+      from: fr
+      prompt: C’est mon amie.
+      answer: Вона́ моя́ по́друга.
+      distractors: [він, мій]
