@@ -1,0 +1,712 @@
+id: health
+title: La salud
+description: Nombrar las partes del cuerpo, decir qué te duele, ir al médico y dar y seguir consejos.
+cefr: A2
+
+words:
+    # Lesson body
+    - { text: Körper, gloss: 'der Körper: el cuerpo' }
+    - { text: Kopf, gloss: 'der Kopf: la cabeza' }
+    - { text: Bauch, gloss: 'der Bauch: la barriga; el vientre' }
+    - { text: Rücken, gloss: 'der Rücken: la espalda' }
+    - { text: Hals, gloss: 'der Hals: la garganta; el cuello' }
+    - { text: Arm, gloss: 'der Arm: el brazo' }
+    - { text: Arme, gloss: brazos, lemma: Arm }
+    - { text: Bein, gloss: 'das Bein: la pierna' }
+    - { text: Beine, gloss: piernas, lemma: Bein }
+    - { text: Hand, gloss: 'die Hand: la mano' }
+    - { text: Hände, gloss: manos, lemma: Hand }
+    - { text: Auge, gloss: 'das Auge: el ojo' }
+    - { text: Augen, gloss: ojos, lemma: Auge }
+    - { text: Ohr, gloss: 'das Ohr: la oreja; el oído' }
+    - { text: Ohren, gloss: orejas; oídos, lemma: Ohr }
+    - { text: Zahn, gloss: 'der Zahn: el diente' }
+    - { text: Zähne, gloss: dientes, lemma: Zahn }
+    - { text: Mensch, gloss: 'der Mensch: la persona; el ser humano' }
+    - { text: blaue, gloss: azules (con plurales), lemma: blau }
+    - { text: kalte, gloss: fríos; frías (con plurales), lemma: kalt }
+
+    # Lesson hurts
+    - { text: wehtun, gloss: doler (es tut … weh) }
+    - { text: tun, gloss: hacer }
+    - { text: tut, gloss: '(er, sie, es) hace (tut weh: duele)', lemma: tun }
+    - { text: tun weh, gloss: duelen (con plurales) }
+    - { text: tust, gloss: (du) haces, lemma: tun }
+    - { text: weh, gloss: dolorido (en wehtun) }
+    - { text: ihm, gloss: (a) él; le }
+    - { text: Schmerzen, gloss: 'die Schmerzen (plural): el dolor' }
+    - { text: Kopfschmerzen, gloss: 'die Kopfschmerzen (plural): el dolor de cabeza' }
+    - { text: Bauchschmerzen, gloss: 'die Bauchschmerzen (plural): el dolor de barriga' }
+    - { text: Halsschmerzen, gloss: 'die Halsschmerzen (plural): el dolor de garganta' }
+    - { text: krank, gloss: enfermo }
+    - { text: fehlen, gloss: faltar; pasarle algo a alguien }
+    - { text: fehlt, gloss: '(er, sie, es) falta (was fehlt Ihnen: ¿qué le pasa?)', lemma: fehlen }
+
+    # Lesson doctor
+    - { text: Praxis, gloss: 'die Praxis: la consulta (del médico)' }
+    - { text: Termin, gloss: 'der Termin: la cita' }
+    - { text: Fieber, gloss: 'das Fieber: la fiebre' }
+    - { text: Husten, gloss: 'der Husten: la tos' }
+    - { text: Schnupfen, gloss: 'der Schnupfen: el catarro; los mocos' }
+    - { text: Erkältung, gloss: 'die Erkältung: el resfriado' }
+    - { text: erkältet, gloss: 'resfriado (ich bin erkältet: estoy resfriado)' }
+    - { text: seit, gloss: desde; desde hace (con dativo) }
+    - { text: gestern, gloss: ayer }
+    - { text: Tagen, gloss: días (en dativo), lemma: Tag }
+    - { text: beim, gloss: en el; en casa del (bei dem) }
+    - { text: geschlossen, gloss: cerrado }
+
+    # Lesson advice
+    - { text: sollen, gloss: 'deber (porque alguien lo dice); (wir, sie, Sie) deben' }
+    - { text: soll, gloss: '(ich) debo; (er, sie, es) debe', lemma: sollen }
+    - { text: sollst, gloss: (du) debes, lemma: sollen }
+    - { text: sagen, gloss: decir }
+    - { text: sagt, gloss: '(er, sie, es) dice', lemma: sagen }
+    - { text: Tablette, gloss: 'die Tablette: la pastilla; el comprimido' }
+    - { text: Tabletten, gloss: pastillas; comprimidos, lemma: Tablette }
+    - { text: Medikament, gloss: 'das Medikament: el medicamento' }
+    - { text: Rezept, gloss: 'das Rezept: la receta (del médico y de cocina)' }
+    - { text: bleib, gloss: ¡quédate! (a un amigo), lemma: bleiben }
+    - { text: trink, gloss: ¡bebe! (a un amigo), lemma: trinken }
+    - { text: bekommen, gloss: recibir; conseguir; (Sie) reciben }
+    - { text: dreimal, gloss: tres veces }
+    - { text: Gute Besserung, gloss: ¡que te mejores!; ¡que se mejore! }
+    - { text: Besserung, gloss: 'die Besserung: la mejoría (Gute Besserung: que te mejores)' }
+
+    # Lesson better
+    - { text: fühlen, gloss: 'sentir (sich fühlen: sentirse)' }
+    - { text: fühle, gloss: (ich) siento, lemma: fühlen }
+    - { text: fühlst, gloss: (du) sientes, lemma: fühlen }
+    - { text: fühlt, gloss: '(er, sie, es) siente', lemma: fühlen }
+    - { text: sich, gloss: se (reflexivo; también con Sie) }
+    - { text: reinkommen, gloss: entrar; pasar }
+    - { text: gar nicht, gloss: nada; en absoluto }
+    - { text: gar, gloss: en absoluto (en gar nicht) }
+    - { text: stark, gloss: fuerte; mucho }
+    - { text: erst, gloss: solo; no antes de; primero }
+    - { text: Doktor, gloss: 'der Doktor: el doctor (como título: Frau Doktor, Herr Doktor)' }
+    - { text: besser, gloss: mejor }
+    - { text: gesund, gloss: sano }
+    - { text: dürfen, gloss: 'poder (tener permiso); (wir, sie, Sie) pueden' }
+    - { text: darf, gloss: '(ich) puedo; (er, sie, es) puede (con permiso)', lemma: dürfen }
+    - { text: darfst, gloss: (du) puedes (con permiso), lemma: dürfen }
+    - { text: rauchen, gloss: fumar }
+    - { text: Alkohol, gloss: 'der Alkohol: el alcohol' }
+
+lessons:
+    - id: body
+      title: El cuerpo
+      tip: >-
+          Las partes del cuerpo tienen su género, como cualquier sustantivo, y a menudo no el
+          nuestro: der Kopf («la cabeza»), der Bauch, das Bein («la pierna»), das Auge, die Hand
+          («la mano», esta sí). Muchos plurales añaden -e o -en, algunos con diéresis: die Hand, die
+          Hände; der Zahn, die Zähne.
+      words:
+          [
+              Körper,
+              Kopf,
+              Bauch,
+              Rücken,
+              Hals,
+              Arm,
+              Arme,
+              Bein,
+              Beine,
+              Hand,
+              Hände,
+              Auge,
+              Augen,
+              Ohr,
+              Ohren,
+              Zahn,
+              Zähne,
+              Mensch,
+              blaue,
+              kalte,
+          ]
+      exercises:
+          - id: body-01
+            type: match
+            pairs:
+                - [Kopf, cabeza]
+                - [Bauch, barriga]
+                - [Rücken, espalda]
+                - [Hals, garganta]
+                - [Hand, mano]
+
+          - id: body-02
+            type: match
+            pairs:
+                - [Bein, pierna]
+                - [Arm, brazo]
+                - [Auge, ojo]
+                - [Ohr, oreja]
+                - [Zahn, diente]
+
+          - id: body-03
+            type: choose
+            from: es
+            prompt: las manos
+            choices: [die Hände, die Hand, der Hände]
+            answer: die Hände
+
+          - id: body-04
+            type: gap
+            text: ___ Auge ist rot.
+            translation: El ojo está rojo.
+            choices: [Das, Der, Die]
+            answers: [Das]
+
+          - id: body-05
+            type: translate
+            from: de
+            prompt: Das Kind hat blaue Augen.
+            answers: ['El niño tiene los ojos azules.', 'La niña tiene los ojos azules.']
+
+          - id: body-06
+            type: build
+            from: es
+            prompt: Mis piernas son muy largas.
+            answer: Meine Beine sind sehr lang.
+            distractors: [mein, ist]
+
+          - id: body-07
+            type: listen
+            mode: pick
+            text: Mein Kopf ist heiß.
+            translation: Tengo la cabeza caliente.
+            choices: [Mein Kopf ist heiß., Mein Bauch ist heiß., Meine Hand ist heiß.]
+
+          - id: body-08
+            type: translate
+            from: es
+            prompt: Mis manos son pequeñas.
+            answers: [Meine Hände sind klein.]
+
+          - id: body-09
+            type: gap
+            text: Ein Mensch hat zwei Arme und zwei ___.
+            translation: Una persona tiene dos brazos y dos piernas.
+            answers: [Beine]
+
+          - id: body-10
+            type: choose
+            prompt: Ich habe kalte Hände.
+            choices: [Tengo las manos frías., Tengo los pies fríos., Estoy resfriado.]
+            answer: Tengo las manos frías.
+
+          - id: body-11
+            type: translate
+            from: es
+            prompt: Las orejas son pequeñas.
+            answers: [Die Ohren sind klein.]
+
+          - id: body-12
+            type: speak
+            text: Ich habe zwei Augen, zwei Ohren und zwei Hände.
+            translation: Tengo dos ojos, dos orejas y dos manos.
+
+    - id: hurts
+      title: ¿Qué te duele?
+      tip: >-
+          Aquí el alemán funciona como el español: Mir tut der Kopf weh es «me duele la cabeza»,
+          con mir en dativo, como nuestro «me», y el verbo concordando con lo que duele. En plural
+          va tun: Mir tun die Beine weh, «me duelen las piernas». También se dice Ich habe
+          Kopfschmerzen, «tengo dolor de cabeza»; Schmerzen siempre va en plural. Was fehlt Ihnen?
+          es «¿qué le pasa?».
+      words:
+          [
+              wehtun,
+              tun,
+              tut,
+              tun weh,
+              tust,
+              weh,
+              ihm,
+              Schmerzen,
+              Kopfschmerzen,
+              Bauchschmerzen,
+              Halsschmerzen,
+              krank,
+              fehlen,
+              fehlt,
+          ]
+      exercises:
+          - id: hurts-01
+            type: choose
+            prompt: Mir tut der Kopf weh.
+            choices: [Me duele la cabeza., Me duele la espalda., Te duele la cabeza.]
+            answer: Me duele la cabeza.
+
+          - id: hurts-02
+            type: gap
+            text: Mir ___ der Rücken weh.
+            translation: Me duele la espalda.
+            choices: [tut, tun]
+            answers: [tut]
+
+          - id: hurts-03
+            type: gap
+            text: Mir ___ die Beine weh.
+            translation: Me duelen las piernas.
+            choices: [tun, tut]
+            answers: [tun]
+
+          - id: hurts-04
+            type: translate
+            from: de
+            prompt: Ich habe Halsschmerzen.
+            answers: ['[Tengo|Yo tengo] dolor de garganta.', 'Me duele la garganta.']
+
+          - id: hurts-05
+            type: match
+            pairs:
+                - [Kopfschmerzen, dolor de cabeza]
+                - [Bauchschmerzen, dolor de barriga]
+                - [Halsschmerzen, dolor de garganta]
+                - [krank, enfermo]
+
+          - id: hurts-06
+            type: build
+            from: es
+            prompt: A él le duele la barriga.
+            answer: Ihm tut der Bauch weh.
+            distractors: [tun, mir]
+
+          - id: hurts-07
+            type: listen
+            mode: type
+            text: Was fehlt Ihnen?
+            translation: ¿Qué le pasa?
+
+          - id: hurts-08
+            type: translate
+            from: es
+            prompt: Hoy estoy enfermo.
+            answers: [Ich bin heute krank., Heute bin ich krank.]
+
+          - id: hurts-09
+            type: gap
+            text: Ich habe ___.
+            translation: Tengo dolor de cabeza.
+            answers: [Kopfschmerzen]
+
+          - id: hurts-10
+            type: choose
+            from: es
+            prompt: ¿Te duele el oído?
+            choices: ['Tut dir das Ohr weh?', 'Tut dich das Ohr weh?', 'Tun dir das Ohr weh?']
+            answer: Tut dir das Ohr weh?
+
+          - id: hurts-11
+            type: translate
+            from: de
+            prompt: Mein Sohn ist krank. Ihm tut der Hals weh.
+            answers: ['Mi hijo está enfermo. [Le duele la garganta|Tiene dolor de garganta].']
+
+          - id: hurts-12
+            type: speak
+            text: Mir tut der Rücken weh.
+            translation: Me duele la espalda.
+
+    - id: doctor
+      title: En el médico
+      tip: >-
+          Como nuestro «desde» y «desde hace», seit va con presente, porque la enfermedad sigue: Ich
+          habe seit gestern Fieber, «tengo fiebre desde ayer»; seit zwei Tagen, «desde hace dos
+          días». Seit lleva dativo, de ahí Tagen. Ich bin erkältet es «estoy resfriado». Beim Arzt
+          es «en el médico».
+      words: [Praxis, Termin, Fieber, Husten, Schnupfen, Erkältung, erkältet, seit, gestern, Tagen, beim, geschlossen]
+      exercises:
+          - id: doctor-01
+            type: choose
+            prompt: Ich habe seit gestern Fieber.
+            choices: ['Tengo fiebre desde ayer.', 'Ayer tuve fiebre.', 'Tengo tos desde ayer.']
+            answer: Tengo fiebre desde ayer.
+
+          - id: doctor-02
+            type: match
+            pairs:
+                - [Fieber, fiebre]
+                - [Husten, tos]
+                - [Termin, cita]
+                - [gestern, ayer]
+                - [Erkältung, resfriado]
+
+          - id: doctor-03
+            type: gap
+            text: Ich habe seit drei ___ Husten.
+            translation: Tengo tos desde hace tres días.
+            choices: [Tagen, Tage]
+            answers: [Tagen]
+
+          - id: doctor-04
+            type: translate
+            from: es
+            prompt: Quisiera una cita, por favor.
+            answers:
+                [
+                    'Ich möchte einen Termin, bitte.',
+                    'Ich hätte gern einen Termin, bitte.',
+                    'Ich brauche einen Termin, bitte.',
+                ]
+
+          - id: doctor-05
+            type: build
+            from: es
+            prompt: Estoy resfriado.
+            answer: Ich bin erkältet.
+            distractors: [habe, Erkältung]
+
+          - id: doctor-06
+            type: listen
+            mode: pick
+            text: Haben Sie heute noch einen Termin frei?
+            translation: ¿Le queda alguna cita libre para hoy?
+            choices:
+                [
+                    'Haben Sie heute noch einen Termin frei?',
+                    'Haben Sie morgen noch einen Termin frei?',
+                    'Haben Sie heute Fieber?',
+                ]
+
+          - id: doctor-07
+            type: translate
+            from: de
+            prompt: Mein Mann ist beim Arzt.
+            answers: ['Mi [marido|esposo] está en el médico.', 'Mi [marido|esposo] ha ido al médico.']
+
+          - id: doctor-08
+            type: gap
+            text: Die ___ ist am Montag geschlossen.
+            translation: La consulta está cerrada el lunes.
+            answers: [Praxis]
+
+          - id: doctor-09
+            type: choose
+            from: es
+            prompt: Tengo catarro desde hace dos días.
+            choices:
+                [
+                    Ich habe seit zwei Tagen Schnupfen.,
+                    Ich habe für zwei Tage Schnupfen.,
+                    Ich habe seit zwei Tag Schnupfen.,
+                ]
+            answer: Ich habe seit zwei Tagen Schnupfen.
+
+          - id: doctor-10
+            type: translate
+            from: es
+            prompt: ¿Tiene usted fiebre?
+            answers: ['Haben Sie Fieber?']
+
+          - id: doctor-11
+            type: translate
+            from: de
+            prompt: Seit gestern habe ich Husten und Schnupfen.
+            answers: ['Desde ayer tengo tos y [catarro|mocos].', 'Tengo tos y [catarro|mocos] desde ayer.']
+
+          - id: doctor-12
+            type: speak
+            text: Guten Tag, ich brauche einen Termin. Ich bin erkältet.
+            translation: Buenos días, necesito una cita. Estoy resfriado.
+
+    - id: advice
+      title: ¿Qué debo hacer?
+      tip: >-
+          Sollen dice lo que debes hacer, a menudo porque alguien te lo ha dicho, y funciona como
+          müssen: ich soll, du sollst, er soll. Donde el español pone subjuntivo, el alemán usa
+          sollen: Der Arzt sagt, ich soll im Bett bleiben, «el médico dice que me quede en la
+          cama». El médico aconseja con el imperativo de Sie: Nehmen Sie die Tabletten! A un amigo:
+          Bleib im Bett! Y se desea Gute Besserung!, «¡que te mejores!». Como en español, das
+          Rezept es la receta del médico y también la de cocina.
+      words:
+          [
+              sollen,
+              soll,
+              sollst,
+              sagen,
+              sagt,
+              Tablette,
+              Tabletten,
+              Medikament,
+              Rezept,
+              bleib,
+              trink,
+              bekommen,
+              dreimal,
+              Gute Besserung,
+              Besserung,
+          ]
+      exercises:
+          - id: advice-01
+            type: choose
+            prompt: Gute Besserung!
+            choices: ['¡Que te mejores!', '¡Buen provecho!', '¡Buen viaje!']
+            answer: ¡Que te mejores!
+
+          - id: advice-02
+            type: gap
+            text: Der Arzt sagt, ich ___ im Bett bleiben.
+            translation: El médico dice que me quede en la cama.
+            choices: [soll, sollst, sollen]
+            answers: [soll]
+
+          - id: advice-03
+            type: translate
+            from: de
+            prompt: Nehmen Sie die Tabletten dreimal am Tag.
+            answers: ['[Tome|Tómese] [las pastillas|los comprimidos] tres veces al día.']
+
+          - id: advice-04
+            type: match
+            pairs:
+                - [Tablette, pastilla]
+                - [Medikament, medicamento]
+                - [Rezept, receta]
+                - [sagen, decir]
+                - [sollen, deber]
+
+          - id: advice-05
+            type: build
+            from: es
+            prompt: ¡Beba mucha agua!
+            answer: Trinken Sie viel Wasser!
+            distractors: [Trink, du]
+
+          - id: advice-06
+            type: listen
+            mode: type
+            text: Bleib heute im Bett!
+            translation: ¡Quédate hoy en la cama!
+
+          - id: advice-07
+            type: translate
+            from: es
+            prompt: El médico dice que duermas mucho.
+            answers: ['Der Arzt sagt, du sollst viel schlafen.']
+
+          - id: advice-08
+            type: gap
+            text: Hier ist das Rezept. Sie bekommen das ___ in der Apotheke.
+            translation: Aquí tiene la receta. Le darán el medicamento en la farmacia.
+            answers: [Medikament]
+
+          - id: advice-09
+            type: choose
+            from: es
+            prompt: ¡Tome una pastilla!
+            choices: ['Nehmen Sie eine Tablette!', 'Nimm Sie eine Tablette!', 'Sie nehmen eine Tablette!']
+            answer: Nehmen Sie eine Tablette!
+
+          - id: advice-10
+            type: translate
+            from: es
+            prompt: ¿Qué dice el médico?
+            answers: ['Was sagt der Arzt?']
+
+          - id: advice-11
+            type: translate
+            from: de
+            prompt: Du bist krank. Bleib zu Hause!
+            answers: ['Estás [enfermo|enferma]. ¡Quédate en casa!']
+
+          - id: advice-12
+            type: speak
+            text: Trinken Sie viel Tee und schlafen Sie viel. Gute Besserung!
+            translation: Beba mucho té y duerma mucho. ¡Que se mejore!
+
+    - id: better
+      title: Sentirse mejor
+      tip: >-
+          Sich fühlen es «sentirse», y es reflexivo como en español: Ich fühle mich besser, «me
+          siento mejor»; Wie fühlst du dich? Ojo con nuestro «poder»: el alemán distingue können,
+          ser capaz, y dürfen, tener permiso. Darf ich hier rauchen? es «¿se puede fumar aquí?», y
+          Sie dürfen nicht rauchen, «no puede fumar», es decir, está prohibido.
+      words:
+          [
+              fühlen,
+              fühle,
+              fühlst,
+              fühlt,
+              sich,
+              reinkommen,
+              gar nicht,
+              gar,
+              stark,
+              erst,
+              Doktor,
+              besser,
+              gesund,
+              dürfen,
+              darf,
+              darfst,
+              rauchen,
+              Alkohol,
+          ]
+      exercises:
+          - id: better-01
+            type: choose
+            prompt: Wie fühlst du dich?
+            choices: ['¿Cómo te sientes?', '¿Qué te duele?', '¿Estás enfermo?']
+            answer: ¿Cómo te sientes?
+
+          - id: better-02
+            type: gap
+            text: Danke, ich fühle mich schon ___.
+            translation: Gracias, ya me siento mejor.
+            choices: [besser, gesund]
+            answers: [besser]
+
+          - id: better-03
+            type: translate
+            from: de
+            prompt: Sie dürfen keinen Alkohol trinken.
+            answers:
+                ['[No|Usted no] [puede|debe] [beber|tomar] alcohol.', '[No|Ustedes no] pueden [beber|tomar] alcohol.']
+
+          - id: better-04
+            type: match
+            pairs:
+                - [besser, mejor]
+                - [gesund, sano]
+                - [rauchen, fumar]
+                - [dürfen, tener permiso]
+                - [fühlen, sentir]
+
+          - id: better-05
+            type: build
+            from: es
+            prompt: No me siento bien.
+            answer: Ich fühle mich nicht gut.
+            distractors: [dich, fühlst]
+
+          - id: better-06
+            type: listen
+            mode: pick
+            text: Darf ich hier rauchen?
+            translation: ¿Puedo fumar aquí?
+            choices: ['Darf ich hier rauchen?', 'Darf ich hier essen?', 'Kann ich hier rauchen?']
+
+          - id: better-07
+            type: translate
+            from: es
+            prompt: Vuelvo a estar sano.
+            answers: [Ich bin wieder gesund.]
+
+          - id: better-08
+            type: gap
+            text: Du ___ heute nicht Fußball spielen.
+            translation: Hoy no puedes jugar al fútbol.
+            answers: [darfst]
+
+          - id: better-09
+            type: choose
+            from: es
+            prompt: Ella se siente mejor.
+            choices: [Sie fühlt sich besser., Sie fühlt mich besser., Sie fühle sich besser.]
+            answer: Sie fühlt sich besser.
+
+          - id: better-10
+            type: translate
+            from: es
+            prompt: ¿Puedo ir a trabajar mañana?
+            answers:
+                [
+                    'Kann ich morgen zur Arbeit gehen?',
+                    'Darf ich morgen zur Arbeit gehen?',
+                    'Kann ich morgen arbeiten?',
+                    'Darf ich morgen arbeiten?',
+                ]
+
+          - id: better-11
+            type: translate
+            from: de
+            prompt: Rauchen ist nicht gesund.
+            answers: ['Fumar no es [sano|saludable|bueno para la salud].', 'Fumar es malo para la salud.']
+
+          - id: better-12
+            type: speak
+            text: Mir geht es schon viel besser, danke.
+            translation: Ya me encuentro mucho mejor, gracias.
+
+reading:
+    title: Beim Arzt
+    text: |
+        Ärztin: Guten Tag, Herr Fischer. Was fehlt Ihnen?
+        Herr Fischer: Guten Tag. Ich fühle mich gar nicht gut. Mir tut der Kopf weh, und ich habe Halsschmerzen.
+        Ärztin: Seit wann haben Sie die Schmerzen?
+        Herr Fischer: Seit drei Tagen. Und seit gestern habe ich auch Fieber und Husten.
+        Ärztin: Haben Sie auch Schnupfen?
+        Herr Fischer: Ja, ein bisschen.
+        Ärztin: Sie sind stark erkältet. Sie müssen zu Hause bleiben und viel schlafen. Trinken Sie viel Tee und Wasser. Hier ist ein Rezept für Tabletten. Nehmen Sie eine Tablette am Morgen und eine am Abend.
+        Herr Fischer: Darf ich morgen zur Arbeit gehen?
+        Ärztin: Nein, das dürfen Sie nicht. Bleiben Sie bis Freitag im Bett.
+        Herr Fischer: Und darf ich Sport machen?
+        Ärztin: Nein, erst wenn Sie wieder gesund sind. Gute Besserung!
+        Herr Fischer: Danke, Frau Doktor. Auf Wiedersehen!
+
+test:
+    - id: health-test-01
+      type: gap
+      text: Mir ___ der Bauch weh.
+      translation: Me duele la barriga.
+      choices: [tut, tun, tust]
+      answers: [tut]
+
+    - id: health-test-02
+      type: translate
+      from: es
+      prompt: Tengo dolor de cabeza.
+      answers: [Ich habe Kopfschmerzen., Mir tut der Kopf weh.]
+
+    - id: health-test-03
+      type: choose
+      prompt: Ich bin seit Montag krank.
+      choices: ['Estoy enfermo desde el lunes.', 'El lunes estuve enfermo.', 'El lunes estaré enfermo.']
+      answer: Estoy enfermo desde el lunes.
+
+    - id: health-test-04
+      type: build
+      from: es
+      prompt: El médico dice que usted se quede en casa.
+      answer: Der Arzt sagt, Sie sollen zu Hause bleiben.
+      distractors: [soll, bleib]
+
+    - id: health-test-05
+      type: translate
+      from: de
+      prompt: Wie fühlen Sie sich heute?
+      answers: ['¿Cómo se [siente|encuentra] [usted |]hoy?', '¿Cómo se [sienten|encuentran] [ustedes |]hoy?']
+
+    - id: health-test-06
+      type: gap
+      text: Ich habe seit zwei ___ Fieber.
+      translation: Tengo fiebre desde hace dos días.
+      choices: [Tagen, Tage, Tag]
+      answers: [Tagen]
+
+    - id: health-test-07
+      type: listen
+      mode: type
+      text: Ich brauche einen Termin beim Arzt.
+      translation: Necesito una cita con el médico.
+
+    - id: health-test-08
+      type: translate
+      from: es
+      prompt: ¡Que te mejores!
+      answers: ['Gute Besserung!']
+
+    - id: health-test-09
+      type: choose
+      from: es
+      prompt: ¿Puedo pasar?
+      choices: ['Darf ich reinkommen?', 'Darfst ich reinkommen?', 'Darf ich reinkommen ich?']
+      answer: Darf ich reinkommen?
+
+    - id: health-test-10
+      type: gap
+      text: Ihm tun die ___ weh.
+      translation: A él le duelen los dientes.
+      answers: [Zähne]
