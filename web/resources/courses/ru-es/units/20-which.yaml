@@ -1,0 +1,753 @@
+id: relative-clauses
+title: El piso que alquilo
+description: Describir personas, cosas y lugares con кото́рый, “que, el cual”, en todos sus casos, y buscar un piso de alquiler.
+cefr: B1
+words:
+    - { text: кото́рая, gloss: que; la cual (femenino), lemma: кото́рый }
+    - { text: кото́рое, gloss: que; el cual (neutro), lemma: кото́рый }
+    - { text: кото́рые, gloss: que; los cuales (plural), lemma: кото́рый }
+    - { text: же́нщина, gloss: mujer }
+    - { text: мужчи́на, gloss: hombre }
+    - { text: висе́ть, gloss: estar colgado }
+    - { text: виси́т, gloss: está colgado; cuelga, lemma: висе́ть }
+    - { text: карти́на, gloss: cuadro; pintura }
+    - { text: о́кнами, gloss: 'ventanas (después de с: с о́кнами, con ventanas)', lemma: окно́ }
+    - { text: ти́хий, gloss: tranquilo; silencioso }
+    - { text: ти́хая, gloss: tranquila (femenino), lemma: ти́хий }
+    - { text: мужчи́ну, gloss: hombre (como complemento), lemma: мужчи́на }
+    - { text: игра́ла, gloss: jugaba (una mujer), lemma: игра́ть }
+    - { text: вокза́лом, gloss: 'estación (después de с, ря́дом с)', lemma: вокза́л }
+    - { text: твое́й, gloss: 'tu (femenino, después de в, на, о)', lemma: твоя́ }
+    - { text: мо́рю, gloss: mar (después de к), lemma: мо́ре }
+    - { text: ря́дом с, gloss: al lado de; junto a }
+    - { text: кото́рую, gloss: 'que; la cual (femenino, como complemento)', lemma: кото́рый }
+    - { text: кото́рого, gloss: 'que; al que; del que (masculino, como complemento)', lemma: кото́рый }
+    - { text: кото́рых, gloss: 'que; a los que; de los que (plural, como complemento)', lemma: кото́рый }
+    - { text: подари́ть, gloss: regalar }
+    - { text: подари́л, gloss: regaló (un hombre), lemma: подари́ть }
+    - { text: подари́ла, gloss: regaló (una mujer), lemma: подари́ть }
+    - { text: жда́ть, gloss: esperar }
+    - { text: ждём, gloss: esperamos, lemma: ждать }
+    - { text: ждал, gloss: esperaba; esperó (un hombre), lemma: ждать }
+    - { text: челове́ка, gloss: 'persona (como complemento; después de у, нет)', lemma: челове́к }
+    - { text: пе́сня, gloss: canción }
+    - { text: пе́сню, gloss: canción (como complemento), lemma: пе́сня }
+    - { text: пе́сни, gloss: canciones, lemma: пе́сня }
+    - { text: ждёшь, gloss: esperas (tú), lemma: ждать }
+    - { text: ждёт, gloss: 'espera (él, ella)', lemma: ждать }
+    - { text: поёт, gloss: canta, lemma: петь }
+    - { text: петь, gloss: cantar }
+    - { text: гру́стные, gloss: tristes (plural), lemma: гру́стный }
+    - { text: тот, gloss: ese; aquel; el mismo }
+    - { text: кото́ром, gloss: 'el que; el cual (masculino y neutro, después de в, на, о)', lemma: кото́рый }
+    - { text: кото́рой, gloss: 'la que; la cual (femenino, después de в, на, о, с, у; a la que)', lemma: кото́рый }
+    - { text: говори́л, gloss: hablaba (un hombre), lemma: говори́ть }
+    - { text: расска́зывать, gloss: contar; hablar de }
+    - { text: расска́зывал, gloss: contaba; hablaba de (un hombre), lemma: расска́зывать }
+    - { text: расска́зывала, gloss: contaba; hablaba de (una mujer), lemma: расска́зывать }
+    - { text: отдыха́ли, gloss: descansábamos; estábamos de vacaciones, lemma: отдыха́ть }
+    - { text: мечта́ю, gloss: sueño (con), lemma: мечта́ть }
+    - { text: гости́ницу, gloss: hotel (como complemento), lemma: гости́ница }
+    - { text: закры́лось, gloss: cerró; ha cerrado (neutro), lemma: закры́ться }
+    - { text: закры́ться, gloss: cerrar; cerrarse }
+    - { text: откры́лось, gloss: abrió; ha abierto (neutro), lemma: откры́ться }
+    - { text: откры́ться, gloss: abrir; abrirse }
+    - { text: у́жинали, gloss: cenábamos; cenaron, lemma: у́жинать }
+    - { text: кото́рым, gloss: 'el que (masculino, después de с; plural, dativo)', lemma: кото́рый }
+    - { text: кото́рыми, gloss: 'los que (plural, después de с)', lemma: кото́рый }
+    - { text: кото́рому, gloss: 'al que (masculino, dativo)', lemma: кото́рый }
+    - { text: расска́зываю, gloss: cuento, lemma: расска́зывать }
+    - { text: похо́ж, gloss: 'parecido (un hombre: он похо́ж на отца́, se parece a su padre)' }
+    - { text: похо́жа, gloss: parecida (una mujer), lemma: похо́ж }
+    - { text: ко́шек, gloss: 'gatos (después de пять, мно́го)', lemma: ко́шка }
+    - { text: ты́сяч, gloss: 'mil (después de пять, мно́го)', lemma: ты́сяча, number: 1000 }
+    - { text: снима́ть, gloss: alquilar (como inquilino) }
+    - { text: снима́ю, gloss: alquilo (como inquilino), lemma: снима́ть }
+    - { text: снять, gloss: alquilar (una vez; encontrar y tomar) }
+    - { text: сдаётся, gloss: se alquila }
+    - { text: сдаёт, gloss: alquila (como dueño), lemma: сдава́ть }
+    - { text: сдава́ть, gloss: alquilar (como dueño); arrendar }
+    - { text: хозя́ин, gloss: casero; dueño }
+    - { text: хозя́йка, gloss: casera; dueña }
+    - { text: ме́бель, gloss: muebles; mobiliario }
+    - { text: балко́н, gloss: balcón }
+    - { text: ме́сяц, gloss: mes }
+    - { text: в ме́сяц, gloss: al mes }
+    - { text: объявле́ние, gloss: anuncio }
+    - { text: ти́хую, gloss: 'tranquila (femenino, como complemento)', lemma: ти́хий }
+    - { text: шу́мный, gloss: ruidoso }
+    - { text: ремо́нт, gloss: 'reforma; obras (сде́лать ремо́нт: reformar)' }
+    - { text: снима́ем, gloss: alquilamos (como inquilinos), lemma: снима́ть }
+    - { text: ме́бели, gloss: 'muebles (después de нет, мно́го)', lemma: ме́бель }
+    - { text: ищу́, gloss: busco, lemma: иска́ть }
+    - { text: иска́ть, gloss: buscar }
+    - { text: балко́ном, gloss: balcón (después de с), lemma: балко́н }
+    - { text: больши́м, gloss: 'grande (masculino, después de с)', lemma: большо́й }
+    - { text: сде́лали, gloss: hicimos; hicieron, lemma: сде́лать }
+    - { text: написа́ли, gloss: escribió usted; escribimos; escribieron, lemma: написа́ть }
+    - { text: шу́мная, gloss: ruidosa (femenino), lemma: шу́мный }
+    - { text: тепе́рь, gloss: ahora (a diferencia de antes) }
+    - { text: интерне́т, gloss: internet }
+    - { text: интерне́те, gloss: 'internet (después de в: в интерне́те, en internet)', lemma: интерне́т }
+    - { text: найти́, gloss: encontrar }
+    - { text: нашёл, gloss: encontró (un hombre), lemma: найти́ }
+    - { text: сли́шком, gloss: 'demasiado (сли́шком до́рого: demasiado caro)' }
+    - { text: шу́мно, gloss: hay mucho ruido }
+    - { text: поду́мать, gloss: pensar (un momento) }
+    - { text: поду́мал, gloss: pensó (un hombre), lemma: поду́мать }
+    - { text: ти́хом, gloss: 'tranquilo (después de в, на, о)', lemma: ти́хий }
+    - { text: в про́шлом году́, gloss: el año pasado }
+    - { text: про́шлом, gloss: 'pasado (después de в, на, о)', lemma: про́шлый }
+    - { text: про́шлый, gloss: pasado; anterior }
+    - { text: году́, gloss: 'año (después de в: в э́том году́, este año)', lemma: год }
+    - { text: пе́рвый, gloss: primero }
+    - { text: пе́рвая, gloss: primera (femenino), lemma: пе́рвый }
+    - { text: пе́рвом, gloss: 'primero (después de в, на)', lemma: пе́рвый }
+    - { text: того́ же, gloss: 'el mismo (того́ же до́ма: del mismo edificio)' }
+    - { text: окно́м, gloss: ventana (después de с), lemma: окно́ }
+    - { text: ви́ден, gloss: se ve; visible }
+    - { text: спроси́ть, gloss: preguntar (una vez) }
+    - { text: спроси́л, gloss: preguntó (un hombre), lemma: спроси́ть }
+    - { text: смо́жет, gloss: podrá, lemma: смочь }
+    - { text: бе́гать, gloss: correr; salir a correr }
+    - { text: по утра́м, gloss: por las mañanas }
+    - { text: перее́хать, gloss: mudarse }
+    - { text: перее́хал, gloss: se mudó (un hombre), lemma: перее́хать }
+    - { text: соба́ками, gloss: perros (después de с), lemma: соба́ка }
+    - { text: дорога́я, gloss: cara; querida (femenino), lemma: дорого́й }
+    - { text: перее́хали, gloss: nos mudamos; se mudaron, lemma: перее́хать }
+    - { text: бе́гаю, gloss: corro; salgo a correr, lemma: бе́гать }
+    - { text: снима́л, gloss: alquilaba (un hombre), lemma: снима́ть }
+    - { text: объявле́ния, gloss: anuncios, lemma: объявле́ние }
+    - { text: ней, gloss: 'ella (después de в, на, о, с: в ней, en ella)' }
+    - { text: маши́н, gloss: 'coches (después de мно́го, пять)', lemma: маши́на }
+    - { text: хозя́йке, gloss: 'casera (dativo: a la casera)', lemma: хозя́йка }
+    - { text: хозя́йку, gloss: casera (como complemento), lemma: хозя́йка }
+    - { text: понра́вились, gloss: 'gustaron (con algo plural: мне понра́вились)', lemma: понра́виться }
+    - { text: балко́не, gloss: balcón (después de на), lemma: балко́н }
+    - { text: гуля́ют, gloss: pasean, lemma: гуля́ть }
+    - { text: су́мке, gloss: bolso (después de в), lemma: су́мка }
+    - { text: приглаша́ть, gloss: invitar (a menudo) }
+    - { text: приглаша́ет, gloss: invita, lemma: приглаша́ть }
+    - { text: расска́зывает, gloss: cuenta; habla de, lemma: расска́зывать }
+    - { text: лю́дях, gloss: 'gente; personas (después de о, в)', lemma: лю́ди }
+lessons:
+    - id: who-which
+      title: Un amigo que vive en Londres
+      tip: 'Кото́рый une una descripción a un sustantivo, después de una coma: У меня́ есть друг, кото́рый живёт в Ло́ндоне. Funciona como «el cual, la cual»: toma el género y el número de ese sustantivo: кото́рый para un masculino, кото́рая para un femenino, кото́рое para un neutro, кото́рые en plural. Sirve para personas y cosas, donde el español dice casi siempre «que».'
+      words:
+          [
+              кото́рая,
+              кото́рое,
+              кото́рые,
+              же́нщина,
+              мужчи́на,
+              висе́ть,
+              виси́т,
+              карти́на,
+              о́кнами,
+              ти́хий,
+              ти́хая,
+              мужчи́ну,
+              игра́ла,
+              вокза́лом,
+              твое́й,
+              мо́рю,
+              ря́дом с,
+          ]
+      exercises:
+          - id: who-which-01
+            type: match
+            pairs:
+                - [кото́рый, 'que, el cual (masc.)']
+                - [кото́рая, 'que, la cual (fem.)']
+                - [же́нщина, mujer]
+                - [мужчи́на, hombre]
+                - [ти́хий, tranquilo]
+          - id: who-which-02
+            type: choose
+            prompt: У меня́ есть друг, кото́рый живёт в Ло́ндоне.
+            choices:
+                [
+                    Tengo un amigo que vive en Londres.,
+                    Mi amigo tiene un piso en Londres.,
+                    'Tengo un amigo en Londres, y yo también vivo allí.',
+                ]
+            answer: Tengo un amigo que vive en Londres.
+          - id: who-which-03
+            type: gap
+            text: Э́то же́нщина, ___ рабо́тает в библиоте́ке.
+            translation: Es la mujer que trabaja en la biblioteca.
+            choices: [кото́рая, кото́рый, кото́рые]
+            answers: [кото́рая]
+          - id: who-which-04
+            type: gap
+            text: Где кни́ги, ___ бы́ли на столе́?
+            translation: ¿Dónde están los libros que estaban en la mesa?
+            choices: [кото́рые, кото́рая, кото́рое]
+            answers: [кото́рые]
+          - id: who-which-05
+            type: gap
+            text: Мы живём в до́ме, ___ нахо́дится у реки́.
+            translation: Vivimos en una casa que está junto al río.
+            answers: [кото́рый]
+          - id: who-which-06
+            type: translate
+            prompt: Я зна́ю мужчи́ну, кото́рый говори́т по-ру́сски.
+            answers: [Conozco a un hombre que habla ruso., '[Conozco|Yo conozco] a un [hombre|señor] que habla ruso.']
+          - id: who-which-07
+            type: translate
+            from: es
+            prompt: Es la cafetería que está al lado de la estación.
+            answers: ['Э́то кафе́, кото́рое ря́дом с вокза́лом.', 'Э́то кафе́, кото́рое нахо́дится ря́дом с вокза́лом.']
+          - id: who-which-08
+            type: build
+            from: es
+            prompt: Me gusta el cuadro que está colgado en tu habitación.
+            answer: Мне нра́вится карти́на, кото́рая виси́т в твое́й ко́мнате.
+            distractors: [кото́рый, висе́ть]
+          - id: who-which-09
+            type: listen
+            mode: pick
+            text: Где де́ти, кото́рые игра́ли в па́рке?
+            translation: ¿Dónde están los niños que jugaban en el parque?
+            choices:
+                [
+                    'Где де́ти, кото́рые игра́ли в па́рке?',
+                    'Где де́ти, кото́рые гуля́ли в па́рке?',
+                    'Где же́нщина, кото́рая игра́ла в па́рке?',
+                ]
+          - id: who-which-10
+            type: listen
+            mode: type
+            text: Э́то у́лица, кото́рая идёт к мо́рю.
+            translation: Es la calle que baja hasta el mar.
+          - id: who-which-11
+            type: translate
+            from: es
+            prompt: El hombre que te llamó es mi hermano.
+            answers:
+                [
+                    '[Мужчи́на|Челове́к], кото́рый тебе́ звони́л, — мой брат.',
+                    '[Мужчи́на|Челове́к], кото́рый звони́л тебе́, — мой брат.',
+                ]
+          - id: who-which-12
+            type: speak
+            text: У меня́ есть сестра́, кото́рая живёт в Петербу́рге.
+            translation: Tengo una hermana que vive en San Petersburgo.
+    - id: whom
+      title: El libro que leo
+      tip: 'Кото́рый toma el género y el número del sustantivo, pero su caso depende de su propia oración. Cuando es complemento directo, va en acusativo: кни́га, кото́рую я чита́ю, «el libro que leo»; челове́к, кото́рого я люблю́. Para las cosas masculinas y los plurales de cosas, el acusativo es igual que el sujeto: фильм, кото́рый мы смотре́ли.'
+      words:
+          [
+              кото́рую,
+              кото́рого,
+              кото́рых,
+              подари́ть,
+              подари́л,
+              подари́ла,
+              жда́ть,
+              ждём,
+              ждал,
+              челове́ка,
+              пе́сня,
+              пе́сню,
+              пе́сни,
+              ждёшь,
+              ждёт,
+              поёт,
+              петь,
+              гру́стные,
+              тот,
+          ]
+      exercises:
+          - id: whom-01
+            type: match
+            pairs:
+                - [подари́ть, regalar]
+                - [ждать, esperar]
+                - [пе́сня, canción]
+                - [кото́рую, 'que, la cual (fem., complemento)']
+          - id: whom-02
+            type: choose
+            prompt: Кни́га, кото́рую я чита́ю, о́чень интере́сная.
+            choices:
+                [
+                    El libro que estoy leyendo es muy interesante.,
+                    El libro que me está leyendo es muy interesante.,
+                    Estoy leyendo un libro muy interesante.,
+                ]
+            answer: El libro que estoy leyendo es muy interesante.
+          - id: whom-03
+            type: gap
+            text: Э́то пе́сня, ___ я о́чень люблю́.
+            translation: Es una canción que me encanta.
+            choices: [кото́рую, кото́рая, кото́рые]
+            answers: [кото́рую]
+          - id: whom-04
+            type: gap
+            text: Где челове́к, ___ мы ждём?
+            translation: ¿Dónde está el hombre al que esperamos?
+            choices: [кото́рого, кото́рый, кото́рая]
+            answers: [кото́рого]
+          - id: whom-05
+            type: gap
+            text: Фильм, ___ мы смотре́ли вчера́, был ску́чный.
+            translation: La película que vimos ayer era aburrida.
+            choices: [кото́рый, кото́рого, кото́рую]
+            answers: [кото́рый]
+          - id: whom-06
+            type: translate
+            prompt: Э́то сви́тер, кото́рый мне подари́ла ба́бушка.
+            answers:
+                [
+                    Es el jersey que me regaló mi abuela.,
+                    '[Es|Este es] el [jersey|suéter|chompa|buzo] que me regaló [mi abuela|la abuela].',
+                    '[Es|Este es] el [jersey|suéter|chompa|buzo] que [mi abuela|la abuela] me regaló.',
+                ]
+          - id: whom-07
+            type: translate
+            from: es
+            prompt: La gente a la que invitamos no vino.
+            answers: ['Лю́ди, кото́рых мы пригласи́ли, не пришли́.', 'Го́сти, кото́рых мы пригласи́ли, не пришли́.']
+          - id: whom-08
+            type: build
+            from: es
+            prompt: Conozco al hombre al que estás esperando.
+            answer: Я зна́ю челове́ка, кото́рого ты ждёшь.
+            distractors: [кото́рый, ждёт]
+          - id: whom-09
+            type: listen
+            mode: pick
+            text: Пе́сни, кото́рые она́ поёт, о́чень гру́стные.
+            translation: Las canciones que canta son muy tristes.
+            choices:
+                [
+                    'Пе́сни, кото́рые она́ поёт, о́чень гру́стные.',
+                    'Пе́сни, кото́рые она́ поёт, о́чень смешны́е.',
+                    'Кни́ги, кото́рые она́ пи́шет, о́чень гру́стные.',
+                ]
+          - id: whom-10
+            type: listen
+            mode: type
+            text: Где су́мка, кото́рую я купи́ла вчера́?
+            translation: ¿Dónde está el bolso que compré ayer?
+          - id: whom-11
+            type: translate
+            from: es
+            prompt: ¿Es este el regalo que le hiciste? (a un hombre, de ella)
+            answers: ['Э́то пода́рок, кото́рый ты ей подари́л?', 'Э́то тот пода́рок, кото́рый ты ей подари́л?']
+          - id: whom-12
+            type: speak
+            text: Э́то друг, кото́рого я давно́ не ви́дел.
+            translation: Es un amigo al que hace mucho que no veo.
+    - id: in-which
+      title: La casa donde vivo
+      tip: 'Después de una preposición, кото́рый toma el caso que esta pide: дом, в кото́ром я живу́, «la casa en la que vivo»; го́род, о кото́ром я говори́л, «la ciudad de la que hablaba»; у́лица, на кото́рой нахо́дится шко́ла. Como en español, la preposición va delante: «en la que», в кото́ром. Para un lugar, где y куда́ suelen ser más sencillos, como «donde» y «adonde»: дом, где я живу́; го́род, куда́ мы е́дем.'
+      words:
+          [
+              кото́ром,
+              кото́рой,
+              говори́л,
+              расска́зывать,
+              расска́зывал,
+              расска́зывала,
+              отдыха́ли,
+              мечта́ю,
+              гости́ницу,
+              закры́лось,
+              закры́ться,
+              откры́лось,
+              откры́ться,
+              у́жинали,
+          ]
+      exercises:
+          - id: in-which-01
+            type: match
+            pairs:
+                - ['дом, где я живу́', la casa donde vivo]
+                - [расска́зывать, contar]
+                - [мечта́ю, sueño con]
+                - [кото́ром, en el que]
+          - id: in-which-02
+            type: choose
+            prompt: Э́то дом, в кото́ром я роди́лся.
+            choices: [Esta es la casa donde nací., Esta es la casa que construí., Nací en esta ciudad.]
+            answer: Esta es la casa donde nací.
+          - id: in-which-03
+            type: gap
+            text: Го́род, в ___ мы отдыха́ли, был о́чень краси́вый.
+            translation: La ciudad en la que pasamos las vacaciones era muy bonita.
+            choices: [кото́ром, кото́рый, кото́рой]
+            answers: [кото́ром]
+          - id: in-which-04
+            type: gap
+            text: Э́то у́лица, на ___ нахо́дится моя́ шко́ла.
+            translation: Esta es la calle en la que está mi escuela.
+            choices: [кото́рой, кото́ром, кото́рую]
+            answers: [кото́рой]
+          - id: in-which-05
+            type: gap
+            text: Вот парк, ___ мы ча́сто гуля́ем.
+            translation: Este es el parque donde paseamos a menudo.
+            answers: [где]
+          - id: in-which-06
+            type: translate
+            prompt: Э́то кни́га, о кото́рой я тебе́ расска́зывал.
+            answers:
+                [
+                    Es el libro del que te hablé.,
+                    '[Es|Este es] el libro del que te [hablé|hablaba|he hablado].',
+                    '[Es|Este es] el libro [sobre el que|del cual|sobre el cual] te [hablé|hablaba|he hablado].',
+                ]
+          - id: in-which-07
+            type: translate
+            from: es
+            prompt: Es la ciudad con la que sueño.
+            answers: ['Э́то го́род, о кото́ром я мечта́ю.']
+          - id: in-which-08
+            type: build
+            from: es
+            prompt: El pueblo donde vive mi abuela está lejos.
+            answer: Дере́вня, где живёт моя́ ба́бушка, далеко́.
+            answers: ['Дере́вня, где моя́ ба́бушка живёт, далеко́.']
+            distractors: [куда́, живу́т]
+          - id: in-which-09
+            type: listen
+            mode: pick
+            text: Кафе́, в кото́ром мы за́втракали, закры́лось.
+            translation: La cafetería donde desayunábamos ha cerrado.
+            choices:
+                [
+                    'Кафе́, в кото́ром мы за́втракали, закры́лось.',
+                    'Кафе́, в кото́ром мы у́жинали, закры́лось.',
+                    'Кафе́, в кото́ром мы за́втракали, откры́лось.',
+                ]
+          - id: in-which-10
+            type: listen
+            mode: type
+            text: Страна́, куда́ мы е́дем, о́чень далеко́.
+            translation: El país al que vamos está muy lejos.
+          - id: in-which-11
+            type: translate
+            from: es
+            prompt: ¿Te acuerdas del hotel en el que nos alojamos?
+            answers: ['Ты по́мнишь гости́ницу, в кото́рой мы жи́ли?', 'Ты по́мнишь гости́ницу, где мы жи́ли?']
+          - id: in-which-12
+            type: speak
+            text: Э́то го́род, где я вы́рос.
+            translation: Esta es la ciudad donde crecí.
+    - id: with-whom
+      title: El compañero con el que trabajo
+      tip: 'Кото́рый se pone en todos los casos: челове́к, с кото́рым я рабо́таю, «el hombre con el que trabajo»; подру́га, кото́рой я звоню́, «la amiga a la que llamo»; друг, кото́рому я пишу́; сосе́д, у кото́рого есть соба́ка, «el vecino que tiene perro»; лю́ди, с кото́рыми мы познако́мились. Pregúntate qué caso tendría la palabra en su propia oración: Я рабо́таю с ним, así que с кото́рым.'
+      words: [кото́рым, кото́рыми, кото́рому, расска́зываю, похо́ж, похо́жа, ко́шек, ты́сяч]
+      exercises:
+          - id: with-whom-01
+            type: match
+            pairs:
+                - [с кото́рым, con el que (masc.)]
+                - [кото́рому, al que (masc.)]
+                - [у кото́рого, que tiene]
+                - [похо́ж на, se parece a]
+          - id: with-whom-02
+            type: choose
+            prompt: Э́то колле́га, с кото́рым я рабо́таю.
+            choices:
+                [
+                    Es el compañero con el que trabajo.,
+                    Es el compañero que ahora trabaja conmigo.,
+                    Este compañero trabaja sin mí.,
+                ]
+            answer: Es el compañero con el que trabajo.
+          - id: with-whom-03
+            type: gap
+            text: Подру́га, ___ я звоню́, живёт в Ло́ндоне.
+            translation: La amiga a la que llamo vive en Londres.
+            choices: [кото́рой, кото́рую, кото́рая]
+            answers: [кото́рой]
+          - id: with-whom-04
+            type: gap
+            text: У меня́ есть сосе́д, у ___ пять ко́шек.
+            translation: Tengo un vecino que tiene cinco gatos.
+            choices: [кото́рого, кото́рый, кото́рому]
+            answers: [кото́рого]
+          - id: with-whom-05
+            type: gap
+            text: Друг, ___ я пишу́, у́чит ру́сский.
+            translation: El amigo al que escribo está aprendiendo ruso.
+            answers: [кото́рому]
+          - id: with-whom-06
+            type: translate
+            prompt: Лю́ди, с кото́рыми мы познако́мились, бы́ли о́чень симпати́чные.
+            answers:
+                [
+                    Las personas que conocimos eran muy agradables.,
+                    'Las personas que conocimos [eran|fueron] muy [agradables|simpáticas|majas].',
+                    'La gente que conocimos [era|fue] muy [agradable|simpática|maja].',
+                ]
+          - id: with-whom-07
+            type: build
+            from: es
+            prompt: Es el hombre del que te hablé. (habla un hombre)
+            answer: Э́то челове́к, о кото́ром я тебе́ расска́зывал.
+            distractors: [кото́рого, расска́зывала]
+          - id: with-whom-08
+            type: listen
+            mode: pick
+            text: Э́то студе́нты, кото́рым я помога́ю.
+            translation: Son los estudiantes a los que ayudo.
+            choices:
+                [
+                    'Э́то студе́нты, кото́рым я помога́ю.',
+                    'Э́то студе́нты, с кото́рыми я рабо́таю.',
+                    'Э́то студе́нты, кото́рых я зна́ю.',
+                ]
+          - id: with-whom-09
+            type: listen
+            mode: type
+            text: Мой брат о́чень похо́ж на отца́.
+            translation: Mi hermano se parece mucho a nuestro padre.
+          - id: with-whom-10
+            type: translate
+            from: es
+            prompt: Tengo un amigo que tiene un perro grande.
+            answers:
+                ['У меня́ есть друг, у кото́рого больша́я соба́ка.', 'У меня́ есть друг, у кото́рого есть больша́я соба́ка.']
+          - id: with-whom-11
+            type: speak
+            text: Она́ похо́жа на ма́му.
+            translation: Se parece a su madre. (ella)
+    - id: flat-hunting
+      title: Buscar piso
+      tip: 'El español dice «alquilar» tanto para el inquilino como para el dueño; el ruso, no. Снима́ть кварти́ру es «alquilar un piso» como inquilino; el dueño la сдаёт, «la alquila, la arrienda». Un anuncio dice Сдаётся кварти́ра, «se alquila piso». El alquiler se paga в ме́сяц, «al mes»: два́дцать ты́сяч рубле́й в ме́сяц. Хозя́ин y хозя́йка son el casero y la casera, y ме́бель, «los muebles», es un sustantivo femenino singular: вся ме́бель, «todos los muebles».'
+      words:
+          [
+              снима́ть,
+              снима́ю,
+              снять,
+              сдаётся,
+              сдаёт,
+              сдава́ть,
+              хозя́ин,
+              хозя́йка,
+              ме́бель,
+              балко́н,
+              ме́сяц,
+              в ме́сяц,
+              объявле́ние,
+              ти́хую,
+              шу́мный,
+              ремо́нт,
+              снима́ем,
+              ме́бели,
+              ищу́,
+              иска́ть,
+              балко́ном,
+              больши́м,
+              сде́лали,
+              написа́ли,
+              шу́мная,
+              тепе́рь,
+              интерне́т,
+              интерне́те,
+              найти́,
+              нашёл,
+              сли́шком,
+              шу́мно,
+              поду́мать,
+              поду́мал,
+              ти́хом,
+              в про́шлом году́,
+              про́шлом,
+              про́шлый,
+              году́,
+              пе́рвый,
+              пе́рвая,
+              пе́рвом,
+              того́ же,
+              окно́м,
+              ви́ден,
+              спроси́ть,
+              спроси́л,
+              смо́жет,
+              бе́гать,
+              по утра́м,
+              перее́хать,
+              перее́хал,
+              соба́ками,
+              дорога́я,
+              перее́хали,
+              бе́гаю,
+              снима́л,
+              объявле́ния,
+              ней,
+              маши́н,
+              хозя́йке,
+              хозя́йку,
+              понра́вились,
+              балко́не,
+              гуля́ют,
+              су́мке,
+              приглаша́ть,
+              приглаша́ет,
+              расска́зывает,
+              лю́дях,
+          ]
+      exercises:
+          - id: flat-hunting-01
+            type: match
+            pairs:
+                - [снима́ть, alquilar (como inquilino)]
+                - [хозя́ин, casero]
+                - [ме́бель, muebles]
+                - [балко́н, balcón]
+                - [объявле́ние, anuncio]
+          - id: flat-hunting-02
+            type: choose
+            prompt: Сдаётся кварти́ра в це́нтре.
+            choices: [Se alquila piso en el centro., Se vende piso en el centro., Alquilamos un piso en el centro.]
+            answer: Se alquila piso en el centro.
+          - id: flat-hunting-03
+            type: gap
+            text: Мы ___ кварти́ру в Москве́.
+            translation: Alquilamos un piso en Moscú.
+            choices: [снима́ем, снима́ю, сдаёт]
+            answers: [снима́ем]
+          - id: flat-hunting-04
+            type: gap
+            text: Кварти́ра сто́ит три́дцать ты́сяч рубле́й в ___.
+            translation: El piso cuesta treinta mil rublos al mes.
+            answers: [ме́сяц]
+          - id: flat-hunting-05
+            type: gap
+            text: В кварти́ре есть вся ___.
+            translation: El piso tiene todos los muebles.
+            choices: [ме́бель, ме́бели]
+            answers: [ме́бель]
+          - id: flat-hunting-06
+            type: translate
+            prompt: Хозя́йка сдаёт кварти́ру с балко́ном.
+            answers:
+                [
+                    La casera alquila un piso con balcón.,
+                    '[La casera|La dueña|La propietaria] alquila un [piso|apartamento|departamento] con balcón.',
+                    '[La casera|La dueña|La propietaria] tiene un [piso|apartamento|departamento] con balcón en alquiler.',
+                ]
+          - id: flat-hunting-07
+            type: translate
+            from: es
+            prompt: Busco un piso tranquilo.
+            answers: [Я ищу́ ти́хую кварти́ру.]
+          - id: flat-hunting-08
+            type: build
+            from: es
+            prompt: He leído el anuncio que usted escribió. (habla un hombre)
+            answer: Я прочита́л объявле́ние, кото́рое вы написа́ли.
+            distractors: [кото́рую, написа́л]
+          - id: flat-hunting-09
+            type: listen
+            mode: pick
+            text: В э́той кварти́ре на́до сде́лать ремо́нт.
+            translation: Este piso necesita una reforma.
+            choices:
+                [В э́той кварти́ре на́до сде́лать ремо́нт., В э́той кварти́ре уже́ сде́лали ремо́нт., В э́той кварти́ре нет ме́бели.]
+          - id: flat-hunting-10
+            type: listen
+            mode: type
+            text: Ули́ца шу́мная, но кварти́ра ти́хая.
+            translation: La calle es ruidosa, pero el piso es tranquilo.
+          - id: flat-hunting-11
+            type: translate
+            from: es
+            prompt: El casero, que vive al lado, es muy agradable.
+            answers: ['Хозя́ин, кото́рый живёт ря́дом, о́чень симпати́чный.', 'Хозя́ин, кото́рый живёт ря́дом, о́чень хоро́ший.']
+          - id: flat-hunting-12
+            type: speak
+            text: Я снима́ю кварти́ру с больши́м балко́ном.
+            translation: Alquilo un piso con un balcón grande.
+          - id: flat-hunting-13
+            type: gap
+            text: Кварти́ра сли́шком ___ для нас.
+            translation: El piso es demasiado caro para nosotros.
+            choices: [дорога́я, дорого́й]
+            answers: [дорога́я]
+          - id: flat-hunting-14
+            type: translate
+            from: es
+            prompt: El año pasado nos mudamos a Moscú.
+            answers: [В про́шлом году́ мы перее́хали в Москву́., Мы перее́хали в Москву́ в про́шлом году́.]
+          - id: flat-hunting-15
+            type: listen
+            mode: type
+            text: Тепе́рь я бе́гаю по утра́м.
+            translation: Ahora salgo a correr por las mañanas.
+reading:
+    title: Но́вая кварти́ра
+    text: |
+        Том уже́ два го́да живёт в Москве́. Ра́ньше он снима́л кварти́ру вме́сте с дру́гом, но тепе́рь он хо́чет жить оди́н. Ка́ждый ве́чер он чита́ет объявле́ния в интерне́те.
+        Снача́ла он нашёл кварти́ру, кото́рая была́ о́чень дешёвая. Но в ней не́ было ме́бели, а на у́лице, на кото́рой нахо́дится дом, всегда́ мно́го маши́н. «Э́то сли́шком шу́мно», — поду́мал Том.
+        Пото́м он уви́дел объявле́ние, кото́рое ему́ сра́зу понра́вилось: «Сдаётся ма́ленькая кварти́ра в ти́хом це́нтре. Есть ме́бель и балко́н. Ремо́нт сде́лали в про́шлом году́». Том позвони́л хозя́йке, кото́рая написа́ла объявле́ние, и в суббо́ту пое́хал смотре́ть кварти́ру.
+        Хозя́йку зову́т Ни́на Серге́евна. Э́то весёлая же́нщина, кото́рая живёт на пе́рвом этаже́ того́ же до́ма. Кварти́ра, кото́рую она́ сдаёт, нахо́дится на пя́том этаже́. Там одна́ ко́мната с больши́м окно́м, ма́ленькая ку́хня и балко́н, с кото́рого ви́ден парк.
+        — Ско́лько сто́ит кварти́ра? — спроси́л Том.
+        — Три́дцать ты́сяч рубле́й в ме́сяц.
+        Э́то бы́ло доро́же, чем пе́рвая кварти́ра, но Том реши́л её снять. Ему́ понра́вились и кварти́ра, и хозя́йка, и парк, в кото́ром он смо́жет бе́гать по утра́м.
+        Ни́на Серге́евна ча́сто приглаша́ет его́ на чай и расска́зывает о лю́дях, кото́рые жи́ли в э́той кварти́ре ра́ньше. Том ду́мает, что э́то лу́чшая кварти́ра, в кото́рой он когда́-нибудь жил.
+        Че́рез неде́лю Том перее́хал. Тепе́рь он пьёт ко́фе на балко́не и смо́трит на парк, где гуля́ют лю́ди с соба́ками.
+test:
+    - id: relative-clauses-test-01
+      type: choose
+      prompt: Э́то челове́к, кото́рому я помога́ю.
+      choices: [Es el hombre al que ayudo., Es el hombre que me ayuda., Es el hombre al que conozco.]
+      answer: Es el hombre al que ayudo.
+    - id: relative-clauses-test-02
+      type: gap
+      text: Кварти́ра, ___ мы снима́ем, в це́нтре.
+      translation: El piso que alquilamos está en el centro.
+      choices: [кото́рую, кото́рая, кото́рой]
+      answers: [кото́рую]
+    - id: relative-clauses-test-03
+      type: translate
+      from: es
+      prompt: Tengo una hermana que trabaja de médica.
+      answers: ['У меня́ есть сестра́, кото́рая рабо́тает врачо́м.', 'У меня́ сестра́, кото́рая рабо́тает врачо́м.']
+    - id: relative-clauses-test-04
+      type: listen
+      mode: pick
+      text: Где ключи́, кото́рые бы́ли на столе́?
+      translation: ¿Dónde están las llaves que estaban en la mesa?
+      choices:
+          ['Где ключи́, кото́рые бы́ли на столе́?', 'Где ключи́, кото́рые бы́ли в су́мке?', 'Где кни́ги, кото́рые бы́ли на столе́?']
+    - id: relative-clauses-test-05
+      type: translate
+      prompt: Го́род, в кото́ром я живу́, не о́чень большо́й.
+      answers:
+          [
+              La ciudad en la que vivo no es muy grande.,
+              'La ciudad [en la que|en la cual|donde] vivo no es muy grande.',
+              'El pueblo [en el que|en el cual|donde] vivo no es muy grande.',
+          ]
+    - id: relative-clauses-test-06
+      type: build
+      from: es
+      prompt: Es el amigo con el que voy al cine.
+      answer: Э́то друг, с кото́рым я хожу́ в кино́.
+      distractors: [кото́рого, иду́]
+    - id: relative-clauses-test-07
+      type: gap
+      text: Вот рестора́н, ___ мы у́жинали вчера́.
+      translation: Aquí está el restaurante donde cenamos ayer.
+      answers: [где, в кото́ром]
+    - id: relative-clauses-test-08
+      type: listen
+      mode: type
+      text: Хозя́ин, у кото́рого мы снима́ем кварти́ру, живёт в Петербу́рге.
+      translation: El casero que nos alquila el piso vive en San Petersburgo.
+    - id: relative-clauses-test-09
+      type: translate
+      from: es
+      prompt: ¿Dónde está el libro que estaba leyendo? (habla una mujer)
+      answers: ['Где кни́га, кото́рую я чита́ла?']
+    - id: relative-clauses-test-10
+      type: translate
+      prompt: Мне нра́вятся лю́ди, кото́рые мно́го чита́ют.
+      answers: [Me gusta la gente que lee mucho., Me gustan las personas que leen mucho.]
