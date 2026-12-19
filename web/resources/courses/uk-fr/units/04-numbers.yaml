@@ -1,0 +1,575 @@
+id: numbers
+title: Les nombres et l’âge
+description: Compter jusqu’à cent, dire l’âge des gens et dire ce que l’on a.
+cefr: A1
+
+words:
+    # Lesson zero-to-ten
+    - { text: нуль, gloss: zéro, number: 0 }
+    - { text: оди́н, gloss: un (avec un mot masculin), number: 1 }
+    - { text: одна́, gloss: une (avec un mot féminin), lemma: оди́н, number: 1 }
+    - { text: одне́, gloss: un ; une (avec un mot neutre), lemma: оди́н, number: 1 }
+    - { text: два, gloss: deux (avec un mot masculin ou neutre), number: 2 }
+    - { text: дві, gloss: deux (avec un mot féminin), lemma: два, number: 2 }
+    - { text: три, gloss: trois, number: 3 }
+    - { text: чоти́ри, gloss: quatre, number: 4 }
+    - { text: пʼять, gloss: cinq, number: 5 }
+    - { text: шість, gloss: six, number: 6 }
+    - { text: сім, gloss: sept, number: 7 }
+    - { text: ві́сім, gloss: huit, number: 8 }
+    - { text: де́вʼять, gloss: neuf, number: 9 }
+    - { text: де́сять, gloss: dix, number: 10 }
+
+    # Lesson teens
+    - { text: одина́дцять, gloss: onze, number: 11 }
+    - { text: двана́дцять, gloss: douze, number: 12 }
+    - { text: трина́дцять, gloss: treize, number: 13 }
+    - { text: чотирна́дцять, gloss: quatorze, number: 14 }
+    - { text: пʼятна́дцять, gloss: quinze, number: 15 }
+    - { text: шістна́дцять, gloss: seize, number: 16 }
+    - { text: сімна́дцять, gloss: dix-sept, number: 17 }
+    - { text: вісімна́дцять, gloss: dix-huit, number: 18 }
+    - { text: девʼятна́дцять, gloss: dix-neuf, number: 19 }
+    - { text: два́дцять, gloss: vingt, number: 20 }
+
+    # Lesson tens
+    - { text: три́дцять, gloss: trente, number: 30 }
+    - { text: со́рок, gloss: quarante, number: 40 }
+    - { text: пʼятдеся́т, gloss: cinquante, number: 50 }
+    - { text: шістдеся́т, gloss: soixante, number: 60 }
+    - { text: сімдеся́т, gloss: soixante-dix ; septante, number: 70 }
+    - { text: вісімдеся́т, gloss: quatre-vingts ; huitante, number: 80 }
+    - { text: девʼяно́сто, gloss: quatre-vingt-dix ; nonante, number: 90 }
+    - { text: сто, gloss: cent, number: 100 }
+    - { text: но́мер, gloss: 'numéro (de téléphone, de chambre, de bus)' }
+
+    # Lesson age
+    - { text: скі́льки, gloss: combien }
+    - { text: рік, gloss: an ; année (après 1) }
+    - { text: ро́ки, gloss: 'ans (après 2, 3 et 4)', lemma: рік }
+    - { text: ро́ків, gloss: 'ans (de 5 à 20, et après скі́льки)', lemma: рік }
+    - { text: тобі́, gloss: te ; à toi (à un ami) }
+    - { text: вам, gloss: 'vous ; à vous (poli, ou à plusieurs)' }
+    - { text: йому́, gloss: lui ; à lui }
+    - { text: їй, gloss: lui ; à elle }
+
+    # Lesson having
+    - { text: у ме́не є, gloss: j’ai (mot à mot chez moi il y a) }
+    - { text: в, gloss: 'à ; dans ; chez (у, à côté d’une voyelle)' }
+    - { text: ньо́го, gloss: 'lui (après у, в, до)' }
+    - { text: не́ї, gloss: 'elle (après у, в, до)' }
+    - { text: нас, gloss: nous }
+    - { text: нема́є, gloss: il n’y a pas ; non (je n’en ai pas) }
+    - { text: ще, gloss: aussi ; encore ; en plus }
+    - { text: соба́ка, gloss: chien }
+    - { text: коти́, gloss: chats, lemma: кіт }
+
+lessons:
+    - id: zero-to-ten
+      title: De zéro à dix
+      tip: >-
+          Un et deux s’accordent avec le nom : оди́н брат, одна́ сестра́, одне́ фо́то ; два брати́, mais
+          дві кни́жки avec un mot féminin. Trois et quatre ne changent jamais.
+      words: [нуль, оди́н, одна́, одне́, два, дві, три, чоти́ри, пʼять, шість, сім, ві́сім, де́вʼять, де́сять]
+      exercises:
+          - id: zero-to-ten-01
+            type: match
+            pairs:
+                - [оди́н, un]
+                - [два, deux]
+                - [три, trois]
+                - [чоти́ри, quatre]
+                - [пʼять, cinq]
+
+          - id: zero-to-ten-02
+            type: match
+            pairs:
+                - [шість, six]
+                - [сім, sept]
+                - [ві́сім, huit]
+                - [де́вʼять, neuf]
+                - [де́сять, dix]
+                - [нуль, zéro]
+
+          - id: zero-to-ten-03
+            type: listen
+            mode: pick
+            text: Сім.
+            translation: Sept.
+            choices: [Сім., Шість., Ві́сім.]
+
+          - id: zero-to-ten-04
+            type: gap
+            text: Це ___ кни́жки.
+            translation: Ce sont deux livres.
+            choices: [дві, два]
+            answers: [дві]
+
+          - id: zero-to-ten-05
+            type: choose
+            from: fr
+            prompt: neuf
+            choices: [де́вʼять, де́сять, пʼять]
+            answer: де́вʼять
+
+          - id: zero-to-ten-06
+            type: gap
+            text: Це ___ фо́то.
+            translation: C’est une seule photo.
+            choices: [одне́, оди́н, одна́]
+            answers: [одне́]
+
+          - id: zero-to-ten-07
+            type: translate
+            from: uk
+            prompt: Оди́н, два, три, чоти́ри, пʼять.
+            answers: ['Un, deux, trois, quatre, cinq.', '1, 2, 3, 4, 5.']
+
+          - id: zero-to-ten-08
+            type: translate
+            from: fr
+            prompt: 'trois, six, huit'
+            answers: ['Три, шість, ві́сім.']
+
+          - id: zero-to-ten-09
+            type: listen
+            mode: type
+            text: Пʼять.
+            translation: Cinq.
+
+          - id: zero-to-ten-10
+            type: speak
+            text: Шість, сім, ві́сім, де́вʼять, де́сять.
+            translation: 'Six, sept, huit, neuf, dix.'
+
+    - id: teens
+      title: De onze à vingt
+      tip: >-
+          De onze à dix-neuf, les nombres sont réguliers : le chiffre plus -на́дцять, et l’accent tombe
+          toujours sur на : одина́дцять, двана́дцять, пʼятна́дцять. Pas de « dix-sept » en deux mots ici :
+          сімна́дцять est « sept-sur-dix ». Deux mots ont l’apostrophe : пʼятна́дцять et девʼятна́дцять.
+      words:
+          [
+              одина́дцять,
+              двана́дцять,
+              трина́дцять,
+              чотирна́дцять,
+              пʼятна́дцять,
+              шістна́дцять,
+              сімна́дцять,
+              вісімна́дцять,
+              девʼятна́дцять,
+              два́дцять,
+          ]
+      exercises:
+          - id: teens-01
+            type: match
+            pairs:
+                - [одина́дцять, onze]
+                - [двана́дцять, douze]
+                - [трина́дцять, treize]
+                - [чотирна́дцять, quatorze]
+                - [пʼятна́дцять, quinze]
+
+          - id: teens-02
+            type: match
+            pairs:
+                - [шістна́дцять, seize]
+                - [сімна́дцять, dix-sept]
+                - [вісімна́дцять, dix-huit]
+                - [девʼятна́дцять, dix-neuf]
+                - [два́дцять, vingt]
+
+          - id: teens-03
+            type: choose
+            prompt: двана́дцять
+            choices: ['12', '2', '20']
+            answer: '12'
+
+          - id: teens-04
+            type: listen
+            mode: pick
+            text: Шістна́дцять.
+            translation: Seize.
+            choices: [Шістна́дцять., Сімна́дцять., Шість.]
+
+          - id: teens-05
+            type: translate
+            from: uk
+            prompt: вісімна́дцять
+            answers: [dix-huit]
+
+          - id: teens-06
+            type: choose
+            from: fr
+            prompt: '13'
+            choices: [трина́дцять, три, чотирна́дцять]
+            answer: трина́дцять
+
+          - id: teens-07
+            type: translate
+            from: fr
+            prompt: quinze
+            answers: [пʼятна́дцять]
+
+          - id: teens-08
+            type: gap
+            text: де́сять, одина́дцять, ___
+            translation: 'dix, onze, douze'
+            choices: [двана́дцять, два́дцять]
+            answers: [двана́дцять]
+
+          - id: teens-09
+            type: listen
+            mode: type
+            text: Девʼятна́дцять.
+            translation: Dix-neuf.
+
+          - id: teens-10
+            type: build
+            from: fr
+            prompt: 'quatorze, dix-sept, vingt'
+            answer: чотирна́дцять, сімна́дцять, два́дцять
+            distractors: [чоти́ри, сім]
+
+          - id: teens-11
+            type: speak
+            text: Одина́дцять, двана́дцять, трина́дцять.
+            translation: 'Onze, douze, treize.'
+
+    - id: tens
+      title: Jusqu’à cent
+      tip: >-
+          Bonne nouvelle : pas de soixante-dix ni de quatre-vingts. Chaque dizaine est un seul mot, et
+          les unités suivent, sans « et » ni trait d’union : сімдеся́т, 70, est « sept dizaines », et
+          вісімдеся́т ві́сім, 88, « huit dizaines huit ». Seuls со́рок, 40, et девʼяно́сто, 90, ne suivent
+          pas le modèle.
+      words: [три́дцять, со́рок, пʼятдеся́т, шістдеся́т, сімдеся́т, вісімдеся́т, девʼяно́сто, сто, но́мер]
+      exercises:
+          - id: tens-01
+            type: match
+            pairs:
+                - [три́дцять, trente]
+                - [со́рок, quarante]
+                - [пʼятдеся́т, cinquante]
+                - [девʼяно́сто, quatre-vingt-dix]
+                - [сто, cent]
+
+          - id: tens-02
+            type: choose
+            prompt: со́рок два
+            choices: ['42', '24', '52']
+            answer: '42'
+
+          - id: tens-03
+            type: choose
+            from: fr
+            prompt: '70'
+            choices: [сімдеся́т, сімна́дцять, шістдеся́т]
+            answer: сімдеся́т
+
+          - id: tens-04
+            type: listen
+            mode: pick
+            text: Вісімдеся́т ві́сім.
+            translation: Quatre-vingt-huit.
+            choices: [Вісімдеся́т ві́сім., Вісімна́дцять., Сімдеся́т сім.]
+
+          - id: tens-05
+            type: translate
+            from: uk
+            prompt: три́дцять три
+            answers: [trente-trois]
+
+          - id: tens-06
+            type: translate
+            from: fr
+            prompt: '61'
+            answers: [шістдеся́т оди́н]
+
+          - id: tens-07
+            type: build
+            from: fr
+            prompt: Mon numéro est le vingt-cinq.
+            answer: Мій но́мер два́дцять пʼять.
+            distractors: [пʼятна́дцять, моя́]
+
+          - id: tens-08
+            type: gap
+            text: Де́вʼять, ___, сто.
+            translation: 'Neuf, quatre-vingt-dix, cent.'
+            choices: [девʼяно́сто, девʼятна́дцять]
+            answers: [девʼяно́сто]
+
+          - id: tens-09
+            type: translate
+            from: uk
+            prompt: Це но́мер со́рок?
+            answers: ['[C’est|Est-ce que c’est|C’est bien] le numéro quarante ?', 'C’est le quarante ?']
+
+          - id: tens-10
+            type: listen
+            mode: type
+            text: Пʼятдеся́т.
+            translation: Cinquante.
+
+          - id: tens-11
+            type: speak
+            text: Два́дцять, три́дцять, со́рок, пʼятдеся́т.
+            translation: 'Vingt, trente, quarante, cinquante.'
+
+          - id: tens-12
+            type: translate
+            from: fr
+            prompt: quatre-vingt-dix-neuf
+            answers: [девʼяно́сто де́вʼять]
+
+    - id: age
+      title: Quel âge as-tu ?
+      tip: >-
+          Le français « a » son âge ; l’ukrainien le dit « à » la personne : Мені́ два́дцять ро́ків, mot à
+          mot « à moi vingt ans ». Le mot « ans » dépend du dernier nombre : 1 рік, de 2 à 4 ро́ки, de 5 à
+          20 ро́ків, puis de nouveau selon le dernier chiffre : два́дцять оди́н рік, три́дцять два ро́ки,
+          со́рок пʼять ро́ків.
+      words: [скі́льки, рік, ро́ки, ро́ків, тобі́, вам, йому́, їй]
+      exercises:
+          - id: age-01
+            type: choose
+            prompt: Скі́льки тобі́ ро́ків?
+            choices: ['Quel âge as-tu ?', 'Combien d’enfants as-tu ?', 'Quel est ton numéro ?']
+            answer: Quel âge as-tu ?
+
+          - id: age-02
+            type: gap
+            text: Мені́ два́дцять оди́н ___.
+            translation: J’ai vingt et un ans.
+            choices: [рік, ро́ки, ро́ків]
+            answers: [рік]
+
+          - id: age-03
+            type: gap
+            text: Йому́ три ___.
+            translation: Il a trois ans.
+            choices: [ро́ки, рік, ро́ків]
+            answers: [ро́ки]
+
+          - id: age-04
+            type: match
+            pairs:
+                - [мені́, à moi]
+                - [тобі́, à toi]
+                - [вам, à vous]
+                - [йому́, à lui]
+                - [їй, à elle]
+
+          - id: age-05
+            type: translate
+            from: uk
+            prompt: Їй со́рок ві́сім ро́ків.
+            answers: ['Elle a quarante-huit ans.']
+
+          - id: age-06
+            type: build
+            from: fr
+            prompt: Quel âge avez-vous ?
+            answer: Скі́льки вам ро́ків?
+            answers: ['Вам скі́льки ро́ків?']
+            distractors: [тобі́, рік]
+
+          - id: age-07
+            type: listen
+            mode: pick
+            text: Мені́ пʼятна́дцять ро́ків.
+            translation: J’ai quinze ans.
+            choices: [Мені́ пʼятна́дцять ро́ків., Мені́ пʼятдеся́т ро́ків., Йому́ пʼятна́дцять ро́ків.]
+
+          - id: age-08
+            type: translate
+            from: fr
+            prompt: J’ai trente-deux ans.
+            answers: [Мені́ три́дцять два ро́ки.]
+
+          - id: age-09
+            type: choose
+            from: fr
+            prompt: Il a vingt ans.
+            choices: [Йому́ два́дцять ро́ків., Їй два́дцять ро́ків., Йому́ два́дцять ро́ки.]
+            answer: Йому́ два́дцять ро́ків.
+
+          - id: age-10
+            type: translate
+            from: fr
+            prompt: 'Quel âge as-tu, Olena ?'
+            answers: ['Скі́льки тобі́ ро́ків, Оле́но?', 'Оле́но, скі́льки тобі́ ро́ків?']
+
+          - id: age-11
+            type: speak
+            text: Мені́ два́дцять ві́сім ро́ків.
+            translation: J’ai vingt-huit ans.
+
+    - id: having
+      title: J’ai
+      tip: >-
+          L’ukrainien n’emploie guère de verbe « avoir » : on dit у ме́не є, mot à mot « chez moi il y
+          a » : У ме́не є брат, « j’ai un frère ». On demande à un ami У те́бе є…?, et à toute autre
+          personne У вас є…? À côté d’une voyelle, у devient souvent в : А в те́бе? Pour dire non : Ні,
+          нема́є, « non, il n’y en a pas ».
+      words: [у ме́не є, в, ньо́го, не́ї, нас, нема́є, ще, соба́ка, коти́]
+      exercises:
+          - id: having-01
+            type: choose
+            prompt: У ме́не є соба́ка.
+            choices: [J’ai un chien., Tu as un chien., J’ai un chat.]
+            answer: J’ai un chien.
+
+          - id: having-02
+            type: choose
+            prompt: У те́бе є брати́?
+            choices: ['Tu as des frères ?', 'Tu as des sœurs ?', 'Ce sont tes frères ?']
+            answer: Tu as des frères ?
+
+          - id: having-03
+            type: gap
+            text: У ___ є ді́ти?
+            translation: Vous avez des enfants ?
+            choices: [вас, вам]
+            answers: [вас]
+
+          - id: having-04
+            type: match
+            pairs:
+                - [у ме́не є, j’ai]
+                - [нема́є, il n’y a pas]
+                - [соба́ка, chien]
+                - [коти́, chats]
+                - [ще, aussi]
+
+          - id: having-05
+            type: translate
+            from: uk
+            prompt: У не́ї дві до́ньки і оди́н син.
+            answers: ['Elle a deux filles et un fils.', 'Elle a deux filles et un seul fils.']
+
+          - id: having-06
+            type: listen
+            mode: pick
+            text: У ньо́го є кіт.
+            translation: Il a un chat.
+            choices: [У ньо́го є кіт., У не́ї є кіт., У нас є кіт.]
+
+          - id: having-07
+            type: translate
+            from: fr
+            prompt: Tu as un chien ?
+            answers: ['[У|В] те́бе є соба́ка?']
+
+          - id: having-08
+            type: build
+            from: fr
+            prompt: Nous avons deux chats et un chien.
+            answer: У нас два коти́ і соба́ка.
+            answers: ['У нас соба́ка і два коти́.']
+            distractors: [дві, кіт]
+
+          - id: having-09
+            type: translate
+            from: uk
+            prompt: У те́бе є се́стри? — Ні, нема́є.
+            answers:
+                - '[Tu as|Est-ce que tu as|As-tu] des sœurs ? Non, [je n’en ai pas|j’en ai pas|pas du tout].'
+                - '[Tu as|Est-ce que tu as|As-tu] des sœurs ? Non.'
+
+          - id: having-10
+            type: gap
+            text: У ме́не є брат і ___ сестра́.
+            translation: J’ai un frère et aussi une sœur.
+            choices: [ще, нема́є]
+            answers: [ще]
+
+          - id: having-11
+            type: speak
+            text: У ме́не є два брати́ і сестра́.
+            answers: [У ме́не два брати́ і сестра́.]
+            translation: J’ai deux frères et une sœur.
+
+reading:
+    title: Скі́льки тобі́ ро́ків?
+    text: |
+        Оле́на: Тара́се, скі́льки тобі́ ро́ків?
+        Тара́с: Мені́ три́дцять оди́н рік. А тобі́?
+        Оле́на: Мені́ два́дцять ві́сім. У те́бе є ді́ти?
+        Тара́с: Так, у ме́не є син і до́нька. Йому́ пʼять ро́ків, а їй одина́дцять.
+        Оле́на: А брати́ чи се́стри в те́бе є?
+        Тара́с: У ме́не два брати́ і одна́ сестра́. А в те́бе?
+        Оле́на: Ні, нема́є. Але́ у ме́не є соба́ка і два коти́.
+        Тара́с: Два коти́ і соба́ка? Чудо́во!
+        Оле́на: І ще в ме́не є бабу́ся. Їй девʼяно́сто ро́ків!
+        Тара́с: Девʼяно́сто? А де вона́?
+        Оле́на: Вона́ тут, у Ки́єві. Ось її́ фо́то.
+        Тара́с: Вона́ ду́же га́рна!
+
+test:
+    - id: numbers-test-01
+      type: choose
+      prompt: сімна́дцять
+      choices: ['17', '70', '7']
+      answer: '17'
+
+    - id: numbers-test-02
+      type: gap
+      text: Їй два́дцять чоти́ри ___.
+      translation: Elle a vingt-quatre ans.
+      choices: [ро́ки, ро́ків, рік]
+      answers: [ро́ки]
+
+    - id: numbers-test-03
+      type: translate
+      from: uk
+      prompt: У нас є дві до́ньки.
+      answers: ['[Nous avons|On a] deux filles.']
+
+    - id: numbers-test-04
+      type: listen
+      mode: pick
+      text: Со́рок три.
+      translation: Quarante-trois.
+      choices: [Со́рок три., Три́дцять чоти́ри., Трина́дцять.]
+
+    - id: numbers-test-05
+      type: build
+      from: fr
+      prompt: Quel âge a-t-il ?
+      answer: Скі́льки йому́ ро́ків?
+      distractors: [їй, рік]
+
+    - id: numbers-test-06
+      type: translate
+      from: fr
+      prompt: J’ai dix-neuf ans.
+      answers: [Мені́ девʼятна́дцять ро́ків., Мені́ девʼятна́дцять.]
+
+    - id: numbers-test-07
+      type: gap
+      text: У ме́не ___ брат.
+      translation: J’ai un seul frère.
+      choices: [оди́н, одна́, одне́]
+      answers: [оди́н]
+
+    - id: numbers-test-08
+      type: choose
+      from: fr
+      prompt: Elle a un chien.
+      choices: [У не́ї є соба́ка., У ньо́го є соба́ка., У нас є соба́ка.]
+      answer: У не́ї є соба́ка.
+
+    - id: numbers-test-09
+      type: listen
+      mode: type
+      text: Мені́ сто ро́ків!
+      translation: J’ai cent ans !
+
+    - id: numbers-test-10
+      type: translate
+      from: uk
+      prompt: Ні, у ньо́го нема́є.
+      answers: ['Non, il n’en a pas.', 'Non, il en a pas.']
