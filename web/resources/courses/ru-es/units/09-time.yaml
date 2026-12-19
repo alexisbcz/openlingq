@@ -1,0 +1,610 @@
+id: time
+title: La hora y el día
+description: >-
+    Decir la hora, nombrar los días, contar tu día con verbos reflexivos y decir lo que hiciste: el
+    pasado.
+cefr: A2
+words:
+    - { text: кото́рый час, gloss: '¿qué hora es?' }
+    - { text: кото́рый, gloss: cuál; qué }
+    - { text: ско́лько вре́мени, gloss: '¿qué hora es?' }
+    - { text: час, gloss: hora; la una }
+    - { text: часа́, gloss: 'horas (después de 2, 3, 4: son las dos)', lemma: час }
+    - { text: часо́в, gloss: horas (después de 5 o más), lemma: час }
+    - { text: мину́т, gloss: minutos (después de 5 o más), lemma: мину́та }
+    - { text: мину́та, gloss: minuto }
+    - { text: уро́к, gloss: clase; lección }
+    - { text: понеде́льник, gloss: lunes }
+    - { text: вто́рник, gloss: martes }
+    - { text: среда́, gloss: miércoles }
+    - { text: сре́ду, gloss: 'miércoles (después de в: el miércoles)', lemma: среда́ }
+    - { text: четве́рг, gloss: jueves }
+    - { text: пя́тница, gloss: viernes }
+    - { text: пя́тницу, gloss: 'viernes (después de в: el viernes)', lemma: пя́тница }
+    - { text: суббо́та, gloss: sábado }
+    - { text: суббо́ту, gloss: 'sábado (después de в: el sábado)', lemma: суббо́та }
+    - { text: воскресе́нье, gloss: domingo }
+    - { text: во, gloss: 'en (в delante de algunas palabras: во вто́рник)' }
+    - { text: за́втра, gloss: mañana (el día siguiente) }
+    - { text: вчера́, gloss: ayer }
+    - { text: неде́ля, gloss: semana }
+    - { text: просыпа́ться, gloss: despertarse }
+    - { text: просыпа́юсь, gloss: me despierto, lemma: просыпа́ться }
+    - { text: просыпа́ется, gloss: 'se despierta (él, ella)', lemma: просыпа́ться }
+    - { text: встава́ть, gloss: levantarse }
+    - { text: встаю́, gloss: me levanto, lemma: встава́ть }
+    - { text: встаёшь, gloss: te levantas (a un amigo), lemma: встава́ть }
+    - { text: встаёт, gloss: 'se levanta (él, ella)', lemma: встава́ть }
+    - { text: умыва́ться, gloss: lavarse (la cara y las manos); asearse }
+    - { text: умыва́юсь, gloss: me lavo; me aseo, lemma: умыва́ться }
+    - { text: одева́ться, gloss: vestirse }
+    - { text: одева́юсь, gloss: me visto, lemma: одева́ться }
+    - { text: за́втракать, gloss: desayunar }
+    - { text: за́втракаю, gloss: desayuno, lemma: за́втракать }
+    - { text: за́втракает, gloss: 'desayuna (él, ella)', lemma: за́втракать }
+    - { text: у́тром, gloss: por la mañana }
+    - { text: днём, gloss: de día; a mediodía; por la tarde (temprano) }
+    - { text: ве́чером, gloss: por la tarde; por la noche (antes de acostarse) }
+    - { text: но́чью, gloss: de noche; por la noche }
+    - { text: пото́м, gloss: luego; después }
+    - { text: во ско́лько, gloss: a qué hora }
+    - { text: обе́дать, gloss: comer; almorzar (a mediodía) }
+    - { text: обе́даю, gloss: como; almuerzo, lemma: обе́дать }
+    - { text: обе́дает, gloss: 'come; almuerza (él, ella)', lemma: обе́дать }
+    - { text: у́жинать, gloss: cenar }
+    - { text: у́жинаем, gloss: cenamos, lemma: у́жинать }
+    - { text: ложи́ться спать, gloss: acostarse; irse a dormir }
+    - { text: ложу́сь, gloss: me acuesto; (con спать) me voy a dormir, lemma: ложи́ться }
+    - { text: ложи́тся, gloss: se acuesta; (con спать) se va a dormir, lemma: ложи́ться }
+    - { text: ложи́ться, gloss: acostarse; tumbarse }
+    - { text: всегда́, gloss: siempre }
+    - { text: обы́чно, gloss: normalmente; por lo general }
+    - { text: иногда́, gloss: a veces }
+    - { text: никогда́, gloss: nunca }
+    - { text: ра́но, gloss: temprano }
+    - { text: по́здно, gloss: tarde }
+    - { text: у́жинает, gloss: 'cena (él, ella)', lemma: у́жинать }
+    - { text: у́жинаю, gloss: ceno, lemma: у́жинать }
+    - { text: смо́трим, gloss: miramos; vemos, lemma: смотре́ть }
+    - { text: был, gloss: 'fue; estuvo; estaba; era (un hombre, una palabra masculina)', lemma: быть }
+    - { text: была́, gloss: 'fue; estuvo; estaba; era (una mujer, una palabra femenina)', lemma: быть }
+    - { text: бы́ло, gloss: fue; estuvo; había (una palabra neutra), lemma: быть }
+    - { text: бы́ли, gloss: fueron; estuvieron; estaban; eran, lemma: быть }
+    - { text: быть, gloss: ser; estar }
+    - { text: де́лал, gloss: hizo; hacía (un hombre), lemma: де́лать }
+    - { text: де́лала, gloss: hizo; hacía (una mujer), lemma: де́лать }
+    - { text: рабо́тал, gloss: trabajó; trabajaba (un hombre), lemma: рабо́тать }
+    - { text: рабо́тала, gloss: trabajó; trabajaba (una mujer), lemma: рабо́тать }
+    - { text: чита́л, gloss: leyó; leía (un hombre), lemma: чита́ть }
+    - { text: чита́ла, gloss: leyó; leía (una mujer), lemma: чита́ть }
+    - { text: смотре́л, gloss: vio; miraba (un hombre), lemma: смотре́ть }
+    - { text: смотре́ли, gloss: 'vieron; veían (varias personas, o вы)', lemma: смотре́ть }
+    - { text: гуля́ли, gloss: 'pasearon; paseaban (varias personas, o вы)', lemma: гуля́ть }
+    - { text: жил, gloss: vivió; vivía (un hombre), lemma: жить }
+    - { text: жила́, gloss: vivió; vivía (una mujer), lemma: жить }
+    - { text: кни́гу, gloss: libro (como complemento), lemma: кни́га }
+    - { text: гуля́л, gloss: paseó; paseaba (un hombre), lemma: гуля́ть }
+    - { text: гуля́ем, gloss: paseamos, lemma: гуля́ть }
+lessons:
+    - id: what-time
+      title: ¿Qué hora es?
+      tip: >-
+          Кото́рый час? y Ско́лько вре́мени? preguntan la hora. La hora sigue la regla que ya conoces de
+          год y рубль: час (1, 21), два часа́ (2 a 4), пять часо́в (5 a 20). Se dice literalmente «ahora
+          tres horas», sin «son las». «A» una hora es в: в семь часо́в, «a las siete».
+      words: [кото́рый час, кото́рый, ско́лько вре́мени, час, часа́, часо́в, мину́т, мину́та, уро́к]
+      exercises:
+          - id: what-time-01
+            type: match
+            pairs:
+                - [час, la una]
+                - [мину́та, minuto]
+                - [уро́к, clase]
+                - [кото́рый, cuál]
+          - id: what-time-02
+            type: choose
+            prompt: Кото́рый час?
+            choices: ['¿Qué hora es?', '¿Cuántos años tienes?', '¿Cuánto cuesta?']
+            answer: ¿Qué hora es?
+          - id: what-time-03
+            type: gap
+            text: Сейча́с три ___.
+            translation: Ahora son las tres.
+            choices: [часа́, часо́в, час]
+            answers: [часа́]
+          - id: what-time-04
+            type: gap
+            text: Уро́к в де́вять ___.
+            translation: La clase es a las nueve.
+            choices: [часо́в, часа́, час]
+            answers: [часо́в]
+          - id: what-time-05
+            type: gap
+            text: Сейча́с ___.
+            translation: Ahora es la una.
+            choices: [час, часа́, часо́в]
+            answers: [час]
+          - id: what-time-06
+            type: translate
+            prompt: Сейча́с два часа́ пять мину́т.
+            answers: [
+                    '[Ahora |]son las dos y cinco.',
+                    '[Ahora |]son las dos y cinco minutos.',
+                    Son las dos
+                    y cinco ahora.,
+                    '[Ahora |]son las 2:05.',
+                ]
+          - id: what-time-07
+            type: translate
+            from: es
+            prompt: ¿Qué hora es?
+            answers: [
+                    'Кото́рый час?',
+                    'Ско́лько вре́мени?',
+                    'Ско́лько сейча́с вре́мени?',
+                    'Кото́рый сейча́с
+                    час?',
+                ]
+          - id: what-time-08
+            type: build
+            from: es
+            prompt: La película es a las ocho.
+            answer: Фильм в во́семь часо́в.
+            distractors: [часа́, семь]
+          - id: what-time-09
+            type: listen
+            mode: pick
+            text: Сейча́с оди́ннадцать часо́в.
+            translation: Ahora son las once.
+            choices: [Сейча́с оди́ннадцать часо́в., Сейча́с двена́дцать часо́в., Сейча́с оди́н час.]
+          - { id: what-time-10, type: listen, mode: type, text: 'Ско́лько вре́мени?', translation: '¿Qué hora
+                    es?' }
+          - id: what-time-11
+            type: translate
+            prompt: Мой уро́к в четы́ре часа́.
+            answers: ['Mi [clase|lección] es a las cuatro.', Tengo clase a las cuatro.]
+          - { id: what-time-12, type: speak, text: Сейча́с де́сять часо́в., translation: Ahora son las diez. }
+    - id: days
+      title: Los días de la semana
+      tip: >-
+          «El lunes» es в понеде́льник, con в. Los días femeninos van en acusativo: в сре́ду, в пя́тницу,
+          в суббо́ту. Delante de вто́рник, в se convierte en во: во вто́рник. Como en español, los días
+          se escriben con minúscula. Y ojo: за́втра es «mañana», el día siguiente; la mañana del día es
+          у́тро.
+      words:
+          [
+              понеде́льник,
+              вто́рник,
+              среда́,
+              сре́ду,
+              четве́рг,
+              пя́тница,
+              пя́тницу,
+              суббо́та,
+              суббо́ту,
+              воскресе́нье,
+              во,
+              за́втра,
+              вчера́,
+              неде́ля,
+          ]
+      exercises:
+          - id: days-01
+            type: match
+            pairs:
+                - [понеде́льник, lunes]
+                - [вто́рник, martes]
+                - [среда́, miércoles]
+                - [четве́рг, jueves]
+                - [пя́тница, viernes]
+          - id: days-02
+            type: match
+            pairs:
+                - [суббо́та, sábado]
+                - [воскресе́нье, domingo]
+                - [за́втра, mañana]
+                - [вчера́, ayer]
+                - [неде́ля, semana]
+          - id: days-03
+            type: gap
+            text: Я рабо́таю в ___.
+            translation: Trabajo el sábado.
+            choices: [суббо́ту, суббо́та]
+            answers: [суббо́ту]
+          - id: days-04
+            type: gap
+            text: ___ вто́рник у нас уро́к.
+            translation: El martes tenemos clase.
+            choices: [Во, В]
+            answers: [Во]
+          - id: days-05
+            type: choose
+            prompt: За́втра пя́тница.
+            choices: [Mañana es viernes., Hoy es viernes., Ayer fue viernes.]
+            answer: Mañana es viernes.
+          - id: days-06
+            type: translate
+            prompt: Сего́дня понеде́льник, а за́втра вто́рник.
+            answers: ['Hoy es lunes, y mañana [es |]martes.']
+          - id: days-07
+            type: translate
+            from: es
+            prompt: El domingo estamos en casa.
+            answers: [В воскресе́нье мы до́ма., Мы до́ма в воскресе́нье.]
+          - id: days-08
+            type: build
+            from: es
+            prompt: La película es el miércoles.
+            answer: Фильм в сре́ду.
+            distractors: [среда́, во]
+          - id: days-09
+            type: listen
+            mode: pick
+            text: В пя́тницу я в Москве́.
+            translation: El viernes estoy en Moscú.
+            choices: [В пя́тницу я в Москве́., В суббо́ту я в Москве́., В пя́тницу я в Ло́ндоне.]
+          - { id: days-10, type: listen, mode: type, text: В четве́рг у меня́ уро́к., translation: El jueves
+                    tengo clase. }
+          - id: days-11
+            type: choose
+            from: es
+            prompt: El miércoles
+            choices: [в сре́ду, в среда́, во сре́ду]
+            answer: в сре́ду
+          - { id: days-12, type: speak, text: За́втра суббо́та!, translation: ¡Mañana es sábado! }
+    - id: morning
+      title: Mi mañana
+      tip: >-
+          Los verbos en -ся son reflexivos, como los nuestros en -se, y su -ся también va al final: просыпа́ться,
+          «despertarse»: я просыпа́юсь, ты просыпа́ешься, он просыпа́ется. Después de vocal, -ся se convierte
+          en -сь. Pero no siempre coinciden con el español: встава́ть, «levantarse», no es reflexivo, y
+          pierde su -ва-: я встаю́, ты встаёшь. У́тром, днём, ве́чером y но́чью son «por la mañana», «de
+          día», «por la tarde» y «de noche».
+      words:
+          [
+              просыпа́ться,
+              просыпа́юсь,
+              просыпа́ется,
+              встава́ть,
+              встаю́,
+              встаёшь,
+              встаёт,
+              умыва́ться,
+              умыва́юсь,
+              одева́ться,
+              одева́юсь,
+              за́втракать,
+              за́втракаю,
+              за́втракает,
+              у́тром,
+              днём,
+              ве́чером,
+              но́чью,
+              пото́м,
+              во ско́лько,
+          ]
+      exercises:
+          - id: morning-01
+            type: match
+            pairs:
+                - [у́тром, por la mañana]
+                - [днём, de día]
+                - [ве́чером, por la tarde]
+                - [но́чью, de noche]
+                - [пото́м, luego]
+          - id: morning-02
+            type: choose
+            prompt: Я встаю́ в семь часо́в.
+            choices: [Me levanto a las siete., Me despierto a las siete., Desayuno a las siete.]
+            answer: Me levanto a las siete.
+          - id: morning-03
+            type: gap
+            text: Я ___ в шесть часо́в.
+            translation: Me despierto a las seis.
+            choices: [просыпа́юсь, просыпа́ется, просыпа́ться]
+            answers: [просыпа́юсь]
+          - id: morning-04
+            type: gap
+            text: Во ско́лько ты ___?
+            translation: ¿A qué hora te levantas?
+            choices: [встаёшь, встаю́, встаёт]
+            answers: [встаёшь]
+          - id: morning-05
+            type: gap
+            text: Па́па ___ и пьёт ко́фе.
+            translation: Papá desayuna y toma café.
+            choices: [за́втракает, за́втракаю, за́втракать]
+            answers: [за́втракает]
+          - id: morning-06
+            type: translate
+            prompt: Я встаю́, умыва́юсь, одева́юсь и пото́м за́втракаю.
+            answers: ['Me levanto, [me lavo|me lavo la cara|me aseo], me visto y [luego|después] desayuno.']
+          - id: morning-07
+            type: translate
+            from: es
+            prompt: Ella se despierta a las ocho.
+            answers: [Она́ просыпа́ется в во́семь часо́в., Она́ просыпа́ется в во́семь.]
+          - id: morning-08
+            type: build
+            from: es
+            prompt: Por la mañana tomo café.
+            answer: У́тром я пью ко́фе.
+            answers: [Я пью ко́фе у́тром.]
+            distractors: [ве́чером, пьёт]
+          - id: morning-09
+            type: listen
+            mode: pick
+            text: Он встаёт в шесть часо́в.
+            translation: Él se levanta a las seis.
+            choices: [Он встаёт в шесть часо́в., Он встаёт в семь часо́в., Он просыпа́ется в шесть часо́в.]
+          - { id: morning-10, type: listen, mode: type, text: Но́чью я сплю., translation: De noche duermo. }
+          - { id: morning-11, type: speak, text: У́тром я за́втракаю до́ма., translation: Por la mañana desayuno
+                    en casa. }
+    - id: evening
+      title: Comida, cena y a la cama
+      tip: >-
+          Обе́дать es «comer» o «almorzar», la comida principal, a mediodía, y у́жинать es «cenar»: verbos,
+          como en español. Con никогда́, «nunca», el verbo lleva también не, una doble negación como la
+          nuestra de «no… nunca»: Я никогда́ не ем мя́со, «nunca como carne».
+      words:
+          [
+              обе́дать,
+              обе́даю,
+              обе́дает,
+              у́жинать,
+              у́жинаем,
+              ложи́ться спать,
+              ложу́сь,
+              ложи́тся,
+              ложи́ться,
+              всегда́,
+              обы́чно,
+              иногда́,
+              никогда́,
+              ра́но,
+              по́здно,
+              у́жинает,
+              у́жинаю,
+              смо́трим,
+          ]
+      exercises:
+          - id: evening-01
+            type: match
+            pairs:
+                - [всегда́, siempre]
+                - [обы́чно, normalmente]
+                - [иногда́, a veces]
+                - [никогда́, nunca]
+                - [ра́но, temprano]
+          - id: evening-02
+            type: choose
+            prompt: Я обы́чно обе́даю на рабо́те.
+            choices: [
+                    Normalmente almuerzo en el trabajo.,
+                    Siempre almuerzo en el trabajo.,
+                    Normalmente ceno
+                    en el trabajo.,
+                ]
+            answer: Normalmente almuerzo en el trabajo.
+          - id: evening-03
+            type: gap
+            text: Мы ___ в семь часо́в.
+            translation: Cenamos a las siete.
+            choices: [у́жинаем, у́жинать]
+            answers: [у́жинаем]
+          - id: evening-04
+            type: gap
+            text: Я ___ не пью ко́фе.
+            translation: Nunca tomo café.
+            choices: [никогда́, всегда́, иногда́]
+            answers: [никогда́]
+          - id: evening-05
+            type: gap
+            text: Ба́бушка ложи́тся спать ___.
+            translation: La abuela se acuesta temprano.
+            choices: [ра́но, по́здно]
+            answers: [ра́но]
+          - id: evening-06
+            type: translate
+            prompt: Иногда́ я ложу́сь спать о́чень по́здно.
+            answers: [
+                    A veces me acuesto muy tarde.,
+                    Me acuesto muy tarde a veces.,
+                    'A veces me voy a [dormir|la
+                    cama] muy tarde.',
+                ]
+          - id: evening-07
+            type: translate
+            from: es
+            prompt: Él siempre almuerza en casa.
+            answers: [Он всегда́ обе́дает до́ма., До́ма он всегда́ обе́дает.]
+          - id: evening-08
+            type: build
+            from: es
+            prompt: Normalmente cenamos en la cocina.
+            answer: Мы обы́чно у́жинаем на ку́хне.
+            answers: [Обы́чно мы у́жинаем на ку́хне.]
+            distractors: [в, ку́хня]
+          - id: evening-09
+            type: listen
+            mode: pick
+            text: Она́ обе́дает в кафе́.
+            translation: Ella almuerza en un café.
+            choices: [Она́ обе́дает в кафе́., Она́ у́жинает в кафе́., Она́ обе́дает в рестора́не.]
+          - { id: evening-10, type: listen, mode: type, text: Я ложу́сь спать в оди́ннадцать часо́в., translation: Me
+                    acuesto a las once. }
+          - id: evening-11
+            type: choose
+            from: es
+            prompt: Tarde
+            choices: [по́здно, ра́но, ча́сто]
+            answer: по́здно
+          - { id: evening-12, type: speak, text: Я никогда́ не встаю́ ра́но., translation: Nunca me levanto
+                    temprano. }
+    - id: yesterday
+      title: ¿Qué hiciste ayer?
+      tip: >-
+          El pasado es fácil: quita el -ть del verbo y añade -л para un hombre, -ла para una mujer y -ли
+          para varias personas o para вы: он чита́л, она́ чита́ла, они́ чита́ли. Una sola forma vale por
+          «leyó» y «leía», y el verbo dice si habla un hombre o una mujer: я был, я была́. «Ser» y «estar»
+          tienen pasado: был, была́, бы́ло, бы́ли. Algunos verbos mueven el acento: жил, pero жила́.
+      words:
+          [
+              был,
+              была́,
+              бы́ло,
+              бы́ли,
+              быть,
+              де́лал,
+              де́лала,
+              рабо́тал,
+              рабо́тала,
+              чита́л,
+              чита́ла,
+              смотре́л,
+              смотре́ли,
+              гуля́ли,
+              жил,
+              жила́,
+              кни́гу,
+              гуля́л,
+              гуля́ем,
+          ]
+      exercises:
+          - id: yesterday-01
+            type: match
+            pairs:
+                - [был, estuvo (un hombre)]
+                - [была́, estuvo (una mujer)]
+                - [бы́ли, estuvieron]
+                - [жила́, vivió (una mujer)]
+          - id: yesterday-02
+            type: choose
+            prompt: Что ты де́лал вчера́?
+            choices: ['¿Qué hiciste ayer?', '¿Qué haces hoy?', '¿Qué harás mañana?']
+            answer: ¿Qué hiciste ayer?
+          - id: yesterday-03
+            type: gap
+            text: Вчера́ я ___ до́ма.
+            translation: Ayer estuve en casa. (habla una mujer)
+            choices: [была́, был, бы́ли]
+            answers: [была́]
+          - id: yesterday-04
+            type: gap
+            text: Где вы ___ в суббо́ту?
+            translation: ¿Dónde estuvo usted el sábado?
+            choices: [бы́ли, был, была́]
+            answers: [бы́ли]
+          - id: yesterday-05
+            type: gap
+            text: Па́па ___ в Ло́ндоне.
+            translation: Papá vivió en Londres.
+            choices: [жил, жила́, живёт]
+            answers: [жил]
+          - id: yesterday-06
+            type: translate
+            prompt: Вчера́ ве́чером мы смотре́ли фильм.
+            answers:
+                [
+                    '[Anoche|Ayer por la noche|Ayer por la tarde] [vimos|estuvimos viendo] una película.',
+                    '[Vimos|Estuvimos viendo] una película [anoche|ayer por la noche|ayer por la tarde].',
+                ]
+          - id: yesterday-07
+            type: translate
+            from: es
+            prompt: Ella trabajó el domingo.
+            answers: [Она́ рабо́тала в воскресе́нье., В воскресе́нье она́ рабо́тала.]
+          - id: yesterday-08
+            type: build
+            from: es
+            prompt: Ayer leí un libro. (habla un hombre)
+            answer: Вчера́ я чита́л кни́гу.
+            answers: [Я чита́л кни́гу вчера́.]
+            distractors: [чита́ла, кни́га]
+          - id: yesterday-09
+            type: listen
+            mode: pick
+            text: Мы гуля́ли в па́рке.
+            translation: Dimos un paseo por el parque.
+            choices: [Мы гуля́ли в па́рке., Мы бы́ли в па́рке., Мы гуля́ем в па́рке.]
+          - { id: yesterday-10, type: listen, mode: type, text: Ба́бушка жила́ в дере́вне., translation: La
+                    abuela vivía en un pueblo. }
+          - id: yesterday-11
+            type: translate
+            prompt: Ди́ма рабо́тал, а Ле́на чита́ла.
+            answers:
+                - >-
+                    Dima [trabajaba|estaba trabajando|trabajó|estuvo trabajando], [y|mientras|mientras que] Lena
+                    [leía|estaba leyendo|leyó|estuvo leyendo].
+          - { id: yesterday-12, type: speak, text: Вчера́ я был в Москве́., translation: Ayer estuve en Moscú. }
+reading:
+    title: Мой день
+    text: |
+        Меня́ зову́т Ива́н. Я инжене́р, я рабо́таю в це́нтре.
+        Обы́чно я просыпа́юсь в шесть часо́в. Я встаю́, умыва́юсь и одева́юсь.
+        Пото́м я за́втракаю: ка́ша, хлеб и ко́фе. Я всегда́ пью ко́фе у́тром.
+        В во́семь часо́в я на рабо́те. Днём я обе́даю в кафе́.
+        Ве́чером я до́ма. Мы у́жинаем на ку́хне, а пото́м смо́трим телеви́зор.
+        Я ложу́сь спать в оди́ннадцать часо́в.
+        В суббо́ту и в воскресе́нье я не рабо́таю. Я встаю́ по́здно, в де́сять часо́в.
+        Вчера́ бы́ло воскресе́нье. Я был до́ма, а жена́ была́ на рабо́те. Она́ врач, и иногда́ она́ рабо́тает в воскресе́нье.
+        Днём я гуля́л в па́рке, а ве́чером мы смотре́ли фильм.
+test:
+    - id: time-test-01
+      type: choose
+      prompt: Во ско́лько ты встаёшь?
+      choices: ['¿A qué hora te levantas?', '¿Qué hora es?', '¿Cuándo almuerzas?']
+      answer: ¿A qué hora te levantas?
+    - id: time-test-02
+      type: choose
+      from: es
+      prompt: El viernes
+      choices: [в пя́тницу, в пя́тница, на пя́тницу]
+      answer: в пя́тницу
+    - id: time-test-03
+      type: gap
+      text: Сейча́с пять ___.
+      translation: Ahora son las cinco.
+      choices: [часо́в, часа́, час]
+      answers: [часо́в]
+    - id: time-test-04
+      type: listen
+      mode: pick
+      text: Я обы́чно у́жинаю в во́семь часо́в.
+      translation: Normalmente ceno a las ocho.
+      choices: [
+              Я обы́чно у́жинаю в во́семь часо́в.,
+              Я обы́чно обе́даю в во́семь часо́в.,
+              Я всегда́ у́жинаю
+              в во́семь часо́в.,
+          ]
+    - id: time-test-05
+      type: translate
+      prompt: Вчера́ была́ суббо́та.
+      answers: [Ayer fue sábado., Ayer era sábado.]
+    - id: time-test-06
+      type: build
+      from: es
+      prompt: Siempre me levanto temprano.
+      answer: Я всегда́ встаю́ ра́но.
+      distractors: [встаёт, по́здно]
+    - id: time-test-07
+      type: translate
+      from: es
+      prompt: ¿Dónde estuvo usted ayer?
+      answers: [
+              'Где вы бы́ли вчера́?',
+              'Вчера́ где вы бы́ли?',
+              'Где вчера́ вы бы́ли?',
+              'Где бы́ли вы
+              вчера́?',
+          ]
+    - { id: time-test-08, type: listen, mode: type, text: Сего́дня среда́., translation: Hoy es miércoles. }
+    - id: time-test-09
+      type: translate
+      prompt: Ве́чером мы у́жинаем, а пото́м смо́трим телеви́зор.
+      answers:
+          [
+              'Por la [noche|tarde] cenamos, y [luego|después] [vemos|miramos] la [tele|televisión].',
+              'Cenamos por la [noche|tarde] y [luego|después] [vemos|miramos] la [tele|televisión].',
+          ]
