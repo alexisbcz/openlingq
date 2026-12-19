@@ -1,0 +1,640 @@
+id: food
+title: Comida y bebida
+description: Decir qué comes y qué bebes, pedir en una cafetería y decir lo que te gusta.
+cefr: A1
+
+words:
+    # Lesson drinks
+    - { text: пи́ти, gloss: beber; tomar }
+    - { text: пʼю, gloss: (yo) bebo, lemma: пи́ти }
+    - { text: пʼєш, gloss: (tú) bebes, lemma: пи́ти }
+    - { text: пʼє, gloss: '(él, ella) bebe', lemma: пи́ти }
+    - { text: пʼємо́, gloss: (nosotros) bebemos, lemma: пи́ти }
+    - { text: пʼєте́, gloss: '(vosotros) bebéis; (usted, ustedes) bebe, beben', lemma: пи́ти }
+    - { text: пʼють, gloss: (ellos) beben, lemma: пи́ти }
+    - { text: пи́во, gloss: cerveza }
+    - { text: вино́, gloss: vino }
+    - { text: зара́з, gloss: ahora; ahora mismo }
+
+    # Lesson eating
+    - { text: ї́сти, gloss: comer }
+    - { text: їм, gloss: '(yo) como; les, a ellos (dativo de вони́)', lemma: ї́сти }
+    - { text: їси́, gloss: (tú) comes, lemma: ї́сти }
+    - { text: їсть, gloss: '(él, ella) come', lemma: ї́сти }
+    - { text: їмо́, gloss: (nosotros) comemos, lemma: ї́сти }
+    - { text: їсте́, gloss: '(vosotros) coméis; (usted, ustedes) come, comen', lemma: ї́сти }
+    - { text: їдя́ть, gloss: (ellos) comen, lemma: ї́сти }
+    - { text: ка́ву, gloss: café (como complemento), lemma: ка́ва }
+    - { text: во́ду, gloss: agua (como complemento), lemma: вода́ }
+    - { text: ри́ба, gloss: pescado; pez }
+    - { text: ри́бу, gloss: pescado (como complemento), lemma: ри́ба }
+    - { text: карто́пля, gloss: patatas; papas }
+    - { text: карто́плю, gloss: patatas; papas (como complemento), lemma: карто́пля }
+    - { text: ка́ша, gloss: kasha; gachas de cereal }
+    - { text: ка́шу, gloss: kasha; gachas (como complemento), lemma: ка́ша }
+    - { text: суп, gloss: sopa }
+    - { text: сир, gloss: queso; requesón }
+    - { text: сала́т, gloss: ensalada }
+
+    # Lesson ordering
+    - { text: хоті́ти, gloss: querer }
+    - { text: хочу́, gloss: (yo) quiero, lemma: хоті́ти }
+    - { text: хо́чеш, gloss: (tú) quieres, lemma: хоті́ти }
+    - { text: хо́че, gloss: '(él, ella) quiere', lemma: хоті́ти }
+    - { text: хо́чемо, gloss: (nosotros) queremos, lemma: хоті́ти }
+    - { text: хо́чете, gloss: '(vosotros) queréis; (usted, ustedes) quiere, quieren', lemma: хоті́ти }
+    - { text: хо́чуть, gloss: (ellos) quieren, lemma: хоті́ти }
+    - { text: мо́жна, gloss: '¿me da…?; ¿se puede?; se puede' }
+    - { text: меню́, gloss: carta; menú }
+    - { text: раху́нок, gloss: cuenta }
+    - { text: одну́, gloss: 'una (como complemento)', lemma: оди́н, number: 1 }
+    - { text: кафе́, gloss: cafetería; café }
+
+    # Lesson likes
+    - { text: люби́ти, gloss: querer; amar; gustar mucho }
+    - { text: люблю́, gloss: me encanta; me gusta; quiero, lemma: люби́ти }
+    - { text: лю́биш, gloss: te encanta; te gusta; quieres, lemma: люби́ти }
+    - { text: лю́бить, gloss: '(a él, a ella) le encanta; le gusta', lemma: люби́ти }
+    - { text: лю́бимо, gloss: nos encanta; nos gusta, lemma: люби́ти }
+    - { text: лю́бите, gloss: '(a vosotros) os encanta; (a usted) le gusta', lemma: люби́ти }
+    - { text: лю́блять, gloss: les encanta; les gusta, lemma: люби́ти }
+    - { text: смачни́й, gloss: rico; sabroso; delicioso }
+    - { text: смачна́, gloss: rica; sabrosa, lemma: смачни́й }
+    - { text: смачні́, gloss: ricos; ricas; sabrosos, lemma: смачни́й }
+    - { text: сма́чно, gloss: está rico; qué rico }
+    - { text: смачно́го, gloss: ¡buen provecho!; ¡que aproveche! }
+    - { text: варе́ники, gloss: varéniki (empanadillas cocidas rellenas) }
+
+    # Lesson meals
+    - { text: сніда́нок, gloss: desayuno }
+    - { text: обі́д, gloss: comida; almuerzo (la comida principal del mediodía) }
+    - { text: вече́ря, gloss: cena }
+    - { text: вече́рю, gloss: cena (como complemento), lemma: вече́ря }
+    - { text: сні́дати, gloss: desayunar }
+    - { text: сні́даю, gloss: (yo) desayuno, lemma: сні́дати }
+    - { text: сні́даєш, gloss: (tú) desayunas, lemma: сні́дати }
+    - { text: сні́дає, gloss: '(él, ella) desayuna', lemma: сні́дати }
+    - { text: сні́даємо, gloss: (nosotros) desayunamos, lemma: сні́дати }
+    - { text: обі́дати, gloss: comer; almorzar (al mediodía) }
+    - { text: обі́даю, gloss: (yo) como; almuerzo, lemma: обі́дати }
+    - { text: вече́ряти, gloss: cenar }
+    - { text: вече́ряємо, gloss: (nosotros) cenamos, lemma: вече́ряти }
+    - { text: зазвича́й, gloss: normalmente; por lo general }
+    - { text: вдо́ма, gloss: en casa }
+    - { text: сього́дні, gloss: hoy }
+
+lessons:
+    - id: drinks
+      title: ¿Qué bebes?
+      tip: >-
+          Como en español, la terminación del verbo dice quién hace la acción, así que se puede omitir el
+          pronombre: Пʼю чай, «bebo té». El presente vale a la vez por «bebo» y «estoy bebiendo». Пи́ти se
+          conjuga я пʼю, ти пʼєш, він пʼє, ми пʼємо́, ви пʼєте́, вони́ пʼють; y ви, también cuando es usted,
+          lleva siempre la forma de vosotros.
+      words: [пи́ти, пʼю, пʼєш, пʼє, пʼємо́, пʼєте́, пʼють, пи́во, вино́, зара́з]
+      exercises:
+          - id: drinks-01
+            type: choose
+            prompt: Що ти пʼєш?
+            choices: ['¿Qué bebes?', '¿Qué bebe ella?', '¿Estás bebiendo té?']
+            answer: ¿Qué bebes?
+
+          - id: drinks-02
+            type: match
+            pairs:
+                - [пʼю, bebo]
+                - [пʼєш, bebes]
+                - [пʼє, bebe]
+                - [пʼємо́, bebemos]
+                - [пʼють, beben]
+
+          - id: drinks-03
+            type: gap
+            text: Я ___ чай.
+            translation: Estoy bebiendo té.
+            choices: [пʼю, пʼє, пʼють]
+            answers: [пʼю]
+
+          - id: drinks-04
+            type: gap
+            text: Ми ___ молоко́.
+            translation: Bebemos leche.
+            choices: [пʼємо́, пʼєте́, пʼє]
+            answers: [пʼємо́]
+
+          - id: drinks-05
+            type: translate
+            from: uk
+            prompt: Тара́с пʼє пи́во, а Оле́на пʼє вино́.
+            answers:
+                - 'Taras [bebe|está bebiendo|toma|está tomando] cerveza, [y|pero|mientras que] Olena [bebe|está bebiendo|toma|está tomando] vino.'
+                - 'Taras [bebe|está bebiendo|toma|está tomando] cerveza, y Olena, vino.'
+
+          - id: drinks-06
+            type: listen
+            mode: pick
+            text: Що ви пʼєте́?
+            translation: ¿Qué bebe usted?
+            choices: ['Що ви пʼєте́?', 'Що ти пʼєш?', 'Що вони́ пʼють?']
+
+          - id: drinks-07
+            type: build
+            from: es
+            prompt: Ahora estoy bebiendo zumo.
+            answer: Я зара́з пʼю сік.
+            answers: [Зара́з я пʼю сік., Я пʼю сік зара́з.]
+            distractors: [пʼє, чай]
+
+          - id: drinks-08
+            type: translate
+            from: es
+            prompt: ¿Qué beben ellos?
+            answers: ['Що вони́ пʼють?', 'Що пʼють вони́?']
+
+          - id: drinks-09
+            type: choose
+            from: es
+            prompt: Ella está bebiendo leche.
+            choices: [Вона́ пʼє молоко́., Вона́ пʼю молоко́., Він пʼє молоко́.]
+            answer: Вона́ пʼє молоко́.
+
+          - id: drinks-10
+            type: listen
+            mode: type
+            text: Я не пʼю пи́во.
+            translation: No bebo cerveza.
+
+          - id: drinks-11
+            type: speak
+            text: Ми пʼємо́ чай, а ви?
+            translation: Nosotros tomamos té, ¿y vosotros?
+
+    - id: eating
+      title: ¿Qué comes?
+      tip: >-
+          Lo que comes, bebes o quieres cambia de forma: va en acusativo. Los sustantivos femeninos cambian
+          -а por -у y -я por -ю: ри́ба, Я їм ри́бу; карто́пля, Я їм карто́плю. Las cosas masculinas y los
+          neutros no cambian: Я їм борщ, Я пʼю молоко́. Ри́ба es a la vez el pez y el pescado. Ї́сти es
+          irregular: я їм, ти їси́, він їсть, ми їмо́, ви їсте́, вони́ їдя́ть.
+      words:
+          [
+              ї́сти,
+              їм,
+              їси́,
+              їсть,
+              їмо́,
+              їсте́,
+              їдя́ть,
+              ка́ву,
+              во́ду,
+              ри́ба,
+              ри́бу,
+              карто́пля,
+              карто́плю,
+              ка́ша,
+              ка́шу,
+              суп,
+              сир,
+              сала́т,
+          ]
+      exercises:
+          - id: eating-01
+            type: choose
+            prompt: Я їм ри́бу.
+            choices: [Estoy comiendo pescado., Estoy bebiendo agua., Ella está comiendo pescado.]
+            answer: Estoy comiendo pescado.
+
+          - id: eating-02
+            type: gap
+            text: Я пʼю ___.
+            translation: Estoy tomando café.
+            choices: [ка́ву, ка́ва]
+            answers: [ка́ву]
+
+          - id: eating-03
+            type: gap
+            text: Ти ___ карто́плю?
+            translation: ¿Comes patatas?
+            choices: [їси́, їсть, їм]
+            answers: [їси́]
+
+          - id: eating-04
+            type: match
+            pairs:
+                - [ри́ба, pescado]
+                - [карто́пля, patatas]
+                - [ка́ша, gachas]
+                - [сир, queso]
+                - [сала́т, ensalada]
+
+          - id: eating-05
+            type: translate
+            from: uk
+            prompt: Ді́ти їдя́ть ка́шу і пʼють молоко́.
+            answers:
+                - 'Los [niños|hijos|chicos] [comen|están comiendo] [gachas|papilla|kasha] y [beben|están bebiendo|toman|están tomando] leche.'
+
+          - id: eating-06
+            type: build
+            from: es
+            prompt: Estamos comiendo sopa y ensalada.
+            answer: Ми їмо́ суп і сала́т.
+            answers: [Ми їмо́ сала́т і суп.]
+            distractors: [їсть, ка́шу]
+
+          - id: eating-07
+            type: listen
+            mode: pick
+            text: Він їсть сир і хліб.
+            translation: Él está comiendo pan y queso.
+            choices: [Він їсть сир і хліб., Вони́ їдя́ть сир і хліб., Він їсть суп і хліб.]
+
+          - id: eating-08
+            type: translate
+            from: es
+            prompt: Estoy bebiendo agua.
+            answers: ['[Я |]пʼю во́ду.']
+
+          - id: eating-09
+            type: gap
+            text: Ви ___ борщ?
+            translation: ¿Come usted borsch?
+            choices: [їсте́, їмо́, їдя́ть]
+            answers: [їсте́]
+
+          - id: eating-10
+            type: choose
+            from: es
+            prompt: Ella está tomando café.
+            choices: [Вона́ пʼє ка́ву., Вона́ пʼє ка́ва., Вона́ їсть ка́ву.]
+            answer: Вона́ пʼє ка́ву.
+
+          - id: eating-11
+            type: listen
+            mode: type
+            text: Що ти їси́?
+            translation: ¿Qué estás comiendo?
+
+          - id: eating-12
+            type: speak
+            text: Я їм борщ, а ти їси́ сала́т.
+            translation: Yo como borsch, y tú, ensalada.
+
+    - id: ordering
+      title: En una cafetería
+      tip: >-
+          Хоті́ти se conjuga я хочу́, ти хо́чеш, він хо́че, ми хо́чемо, ви хо́чете, вони́ хо́чуть. Para pedir
+          algo, di Мо́жна…?, como nuestro «¿me pone…?» o «¿me da…?», o nómbralo sin más con будь ла́ска. Los
+          números también van en acusativo: одна́ ка́ва, pero Одну́ ка́ву, будь ла́ска, «un café, por favor».
+      words: [хоті́ти, хочу́, хо́чеш, хо́че, хо́чемо, хо́чете, хо́чуть, мо́жна, меню́, раху́нок, одну́, кафе́]
+      exercises:
+          - id: ordering-01
+            type: choose
+            prompt: Мо́жна меню́, будь ла́ска?
+            choices: ['¿Me trae la carta, por favor?', '¿Me trae la cuenta, por favor?', '¿Esta es la carta?']
+            answer: ¿Me trae la carta, por favor?
+
+          - id: ordering-02
+            type: gap
+            text: Я ___ ка́ву.
+            translation: Quiero un café.
+            choices: [хочу́, хо́че, хо́чуть]
+            answers: [хочу́]
+
+          - id: ordering-03
+            type: match
+            pairs:
+                - [хочу́, quiero]
+                - [хо́чеш, quieres]
+                - [хо́чемо, queremos]
+                - [меню́, carta]
+                - [раху́нок, cuenta]
+
+          - id: ordering-04
+            type: listen
+            mode: pick
+            text: Одну́ ка́ву і оди́н чай, будь ла́ска.
+            translation: Un café y un té, por favor.
+            choices:
+                - Одну́ ка́ву і оди́н чай, будь ла́ска.
+                - Одну́ во́ду і оди́н чай, будь ла́ска.
+                - Одну́ ка́ву і оди́н сік, будь ла́ска.
+
+          - id: ordering-05
+            type: translate
+            from: es
+            prompt: ¿Me trae la cuenta, por favor?
+            answers: ['Мо́жна раху́нок, будь ла́ска?', 'Раху́нок, будь ла́ска.']
+
+          - id: ordering-06
+            type: build
+            from: es
+            prompt: ¿Qué quiere usted?
+            answer: Що ви хо́чете?
+            distractors: [хо́чеш, ти]
+
+          - id: ordering-07
+            type: translate
+            from: uk
+            prompt: Ді́ти хо́чуть сік.
+            answers: ['Los [niños|hijos|chicos] quieren [zumo|jugo].']
+
+          - id: ordering-08
+            type: gap
+            text: ___ во́ду, будь ла́ска.
+            translation: Un agua, por favor.
+            choices: [Одну́, Одна́, Оди́н]
+            answers: [Одну́]
+
+          - id: ordering-09
+            type: choose
+            from: es
+            prompt: Él quiere sopa.
+            choices: [Він хо́че суп., Він хочу́ суп., Вона́ хо́че суп.]
+            answer: Він хо́че суп.
+
+          - id: ordering-10
+            type: translate
+            from: uk
+            prompt: Що ти хо́чеш? Ка́ву чи чай?
+            answers: ['¿[Qué quieres|Qué te apetece|Qué vas a tomar|Qué tomas]? ¿[Café o té|Un café o un té]?']
+
+          - id: ordering-11
+            type: speak
+            text: До́брий день! Мо́жна меню́, будь ла́ска?
+            translation: ¡Buenos días! ¿Me trae la carta, por favor?
+
+    - id: likes
+      title: Me encanta el borsch
+      tip: >-
+          Люби́ти se conjuga con -иш y -ить: я люблю́, ти лю́биш, він лю́бить, ми лю́бимо, ви лю́бите, вони́
+          лю́блять. Es «querer» y «amar», y con la comida, «gustar» o «encantar». Pero no funciona como
+          «gustar»: la persona es el sujeto y la cosa, el complemento en acusativo. Я люблю́ ка́ву es «me
+          encanta el café», literalmente «yo quiero el café». Antes de comer se dice Смачно́го!
+      words:
+          [люби́ти, люблю́, лю́биш, лю́бить, лю́бимо, лю́бите, лю́блять, смачни́й, смачна́, смачні́, сма́чно, смачно́го, варе́ники]
+      exercises:
+          - id: likes-01
+            type: choose
+            prompt: Я люблю́ варе́ники.
+            choices: [Me encantan los varéniki., Como varéniki., Nos encantan los varéniki.]
+            answer: Me encantan los varéniki.
+
+          - id: likes-02
+            type: gap
+            text: Ти ___ ри́бу?
+            translation: ¿Te gusta el pescado?
+            choices: [лю́биш, люблю́, лю́бить]
+            answers: [лю́биш]
+
+          - id: likes-03
+            type: gap
+            text: Борщ ду́же ___!
+            translation: ¡El borsch está muy rico!
+            choices: [смачни́й, смачна́, смачні́]
+            answers: [смачни́й]
+
+          - id: likes-04
+            type: match
+            pairs:
+                - [люблю́, me encanta]
+                - [лю́бить, le encanta]
+                - [лю́блять, les encanta]
+                - [смачни́й, rico]
+                - [смачно́го, ¡buen provecho!]
+
+          - id: likes-05
+            type: translate
+            from: uk
+            prompt: Оле́на не лю́бить ка́ву.
+            answers: ['A Olena no le gusta el café.', 'A Olena no le encanta el café.']
+
+          - id: likes-06
+            type: listen
+            mode: pick
+            text: Ми лю́бимо борщ.
+            translation: Nos encanta el borsch.
+            choices: [Ми лю́бимо борщ., Ви лю́бите борщ., Ми їмо́ борщ.]
+
+          - id: likes-07
+            type: build
+            from: es
+            prompt: ¿A usted le gusta la sopa?
+            answer: Ви лю́бите суп?
+            distractors: [лю́биш, ти]
+
+          - id: likes-08
+            type: translate
+            from: es
+            prompt: Me encanta el pescado.
+            answers: ['[Я |]люблю́ ри́бу.']
+
+          - id: likes-09
+            type: translate
+            from: uk
+            prompt: Ду́же сма́чно, дя́кую!
+            answers:
+                - '¡[Muy rico|Está muy rico|Riquísimo|Está riquísimo|Delicioso|Está delicioso|Muy bueno|Está muy bueno], gracias!'
+
+          - id: likes-10
+            type: choose
+            from: es
+            prompt: Los varéniki están ricos.
+            choices: [Варе́ники смачні́., Варе́ники смачни́й., Варе́ники смачна́.]
+            answer: Варе́ники смачні́.
+
+          - id: likes-11
+            type: speak
+            text: Смачно́го!
+            translation: ¡Buen provecho!
+
+    - id: meals
+      title: Desayuno, comida y cena
+      tip: >-
+          Como en español, cada comida tiene su verbo: сні́дати (desayunar), обі́дати (comer o almorzar) y
+          вече́ряти (cenar). Los verbos en -ати se conjugan como сні́дати: я сні́даю, ти сні́даєш, він
+          сні́дає, ми сні́даємо, ви сні́даєте, вони́ сні́дають. «De desayuno» se dice на сніда́нок, y la
+          comida va en acusativo: на обі́д, на вече́рю.
+      words:
+          [
+              сніда́нок,
+              обі́д,
+              вече́ря,
+              вече́рю,
+              сні́дати,
+              сні́даю,
+              сні́даєш,
+              сні́дає,
+              сні́даємо,
+              обі́дати,
+              обі́даю,
+              вече́ряти,
+              вече́ряємо,
+              зазвича́й,
+              вдо́ма,
+              сього́дні,
+          ]
+      exercises:
+          - id: meals-01
+            type: choose
+            prompt: Що ти їси́ на сніда́нок?
+            choices: ['¿Qué desayunas?', '¿Qué comes a mediodía?', '¿Desayunas?']
+            answer: ¿Qué desayunas?
+
+          - id: meals-02
+            type: match
+            pairs:
+                - [сніда́нок, desayuno]
+                - [обі́д, comida]
+                - [вече́ря, cena]
+                - [зазвича́й, normalmente]
+
+          - id: meals-03
+            type: gap
+            text: На ___ я їм суп.
+            translation: De cena tomo sopa.
+            choices: [вече́рю, вече́ря]
+            answers: [вече́рю]
+
+          - id: meals-04
+            type: gap
+            text: Ми ___ зара́з.
+            translation: Ahora estamos desayunando.
+            choices: [сні́даємо, сні́даю, сні́дає]
+            answers: [сні́даємо]
+
+          - id: meals-05
+            type: translate
+            from: uk
+            prompt: На сніда́нок я зазвича́й їм ка́шу.
+            answers:
+                - '[De|Para el|En el] desayuno normalmente [como|tomo] [gachas|papilla|kasha].'
+                - 'Normalmente desayuno [gachas|papilla|kasha].'
+                - 'Suelo desayunar [gachas|papilla|kasha].'
+                - '[Normalmente|Por lo general|Generalmente] [como|tomo] [gachas|papilla|kasha] [de|en el|para el] desayuno.'
+
+          - id: meals-06
+            type: listen
+            mode: pick
+            text: Ти зара́з сні́даєш?
+            translation: ¿Estás desayunando ahora?
+            choices: ['Ти зара́з сні́даєш?', 'Я зара́з сні́даю.', 'Він зара́з сні́дає?']
+
+          - id: meals-07
+            type: build
+            from: es
+            prompt: Normalmente cenamos en casa.
+            answer: Ми зазвича́й вече́ряємо вдо́ма.
+            answers: [Зазвича́й ми вече́ряємо вдо́ма.]
+            distractors: [вече́ря, сні́даємо]
+
+          - id: meals-08
+            type: translate
+            from: es
+            prompt: ¿Qué comes a mediodía?
+            answers: ['Що ти їси́ на обі́д?', 'Що ти зазвича́й їси́ на обі́д?']
+
+          - id: meals-09
+            type: choose
+            from: es
+            prompt: Ella desayuna.
+            choices: [Вона́ сні́дає., Вона́ сні́даю., Вона́ сні́даєш.]
+            answer: Вона́ сні́дає.
+
+          - id: meals-10
+            type: listen
+            mode: type
+            text: Я обі́даю зара́з.
+            translation: Ahora estoy almorzando.
+
+          - id: meals-11
+            type: speak
+            text: На сніда́нок я пʼю ка́ву і їм сир.
+            translation: De desayuno tomo café y como queso.
+
+reading:
+    title: У кафе́
+    text: |
+        Оле́на і Тара́с у кафе́. Вони́ хо́чуть обі́дати.
+        Тара́с: Мо́жна меню́, будь ла́ска? Дя́кую. Оле́но, що ти хо́чеш?
+        Оле́на: Я хочу́ борщ і сала́т. А ти?
+        Тара́с: А я хочу́ варе́ники. Я ду́же люблю́ варе́ники!
+        Оле́на: І я. Але́ сього́дні я хочу́ борщ. Що ти пʼєш?
+        Тара́с: Я пʼю сік. А ти? Ка́ву чи чай?
+        Оле́на: Ка́ву, будь ла́ска. Я не пʼю чай на обі́д.
+        Тара́с: Одну́ ка́ву, оди́н сік, оди́н борщ, оди́н сала́т і варе́ники, будь ла́ска.
+        Оле́на: Смачно́го, Тара́се!
+        Тара́с: Смачно́го! Варе́ники ду́же смачні́. А борщ?
+        Оле́на: Борщ теж ду́же смачни́й. Мо́жна раху́нок, будь ла́ска?
+
+test:
+    - id: food-test-01
+      type: choose
+      prompt: Вони́ пʼють ка́ву.
+      choices: [Están tomando café., Estamos tomando café., Quieren café.]
+      answer: Están tomando café.
+
+    - id: food-test-02
+      type: gap
+      text: Я хочу́ ___ і сік.
+      translation: Quiero pescado y zumo.
+      choices: [ри́бу, ри́ба]
+      answers: [ри́бу]
+
+    - id: food-test-03
+      type: translate
+      from: es
+      prompt: Nos encantan los varéniki.
+      answers: ['[Ми |]лю́бимо варе́ники.']
+
+    - id: food-test-04
+      type: listen
+      mode: pick
+      text: Він не їсть карто́плю.
+      translation: Él no come patatas.
+      choices: [Він не їсть карто́плю., Він не пʼє во́ду., Вона́ не їсть карто́плю.]
+
+    - id: food-test-05
+      type: build
+      from: es
+      prompt: ¿Qué quieres para cenar?
+      answer: Що ти хо́чеш на вече́рю?
+      distractors: [хо́чете, вече́ря]
+
+    - id: food-test-06
+      type: translate
+      from: uk
+      prompt: Ви пʼєте́ вино́?
+      answers:
+          - '¿[Bebe|Toma] usted vino?'
+          - '¿Usted [bebe|toma] vino?'
+          - '¿[Bebe|Toma|Bebéis|Tomáis|Beben|Toman] vino?'
+          - '¿[Quiere|Queréis|Quieren] vino?'
+
+    - id: food-test-07
+      type: gap
+      text: Ти ___ сала́т?
+      translation: ¿Quieres ensalada?
+      choices: [хо́чеш, хо́че, хочу́]
+      answers: [хо́чеш]
+
+    - id: food-test-08
+      type: choose
+      from: es
+      prompt: La sopa está rica.
+      choices: [Суп смачни́й., Суп смачна́., Суп сма́чно.]
+      answer: Суп смачни́й.
+
+    - id: food-test-09
+      type: listen
+      mode: type
+      text: Мо́жна во́ду, будь ла́ска?
+      translation: ¿Me da agua, por favor?
+
+    - id: food-test-10
+      type: translate
+      from: uk
+      prompt: Я зазвича́й обі́даю в кафе́.
+      answers:
+          - '[Normalmente|Por lo general|Generalmente] [como|almuerzo] en [una cafetería|la cafetería|un café|el café].'
+          - 'Suelo [comer|almorzar] en [una cafetería|la cafetería|un café|el café].'
