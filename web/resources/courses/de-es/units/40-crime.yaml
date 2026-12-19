@@ -1,0 +1,841 @@
+id: crime
+title: Una historia policíaca
+description: Deducir lo que debió, no pudo o pudo haber pasado con los verbos modales y el infinitivo compuesto, transmitir afirmaciones con soll y will … haben, conceder con mögen, aprender las palabras de la policía y los tribunales, y resolver el caso de un cuadro que desapareció de un museo de Leipzig.
+cefr: C1
+
+words:
+    # Lesson must-have
+    - { text: Täter, gloss: 'der Täter: el autor (de un delito); el culpable' }
+    - { text: ausgekannt, gloss: conocido bien; sabido moverse (sich auskennen), lemma: auskennen }
+    - { text: auskennen, gloss: 'sich auskennen: conocer bien un sitio; saber mucho (de algo)' }
+    - { text: auskennt, gloss: '(er, sie, es) conoce bien; se mueve bien (sich auskennen)', lemma: auskennen }
+    - { text: müsst, gloss: (ihr) tenéis que; debéis, lemma: müssen }
+    - { text: abgefahren, gloss: salido; partido (abfahren), lemma: abfahren }
+    - { text: aufgebrochen, gloss: puesto en camino (aufbrechen), lemma: aufbrechen }
+    - { text: weggegangen, gloss: ido; marchado (weggehen), lemma: weggehen }
+    - { text: weggehen, gloss: irse; marcharse; salir }
+
+    # Lesson cant-have
+    - { text: Techniker, gloss: 'der Techniker: el técnico' }
+    - { text: Mallorca, gloss: 'Mallorca: Mallorca' }
+    - { text: Zufall, gloss: 'der Zufall: la casualidad; el azar' }
+
+    # Lesson claims-to-have
+    - { text: wert, gloss: 'que vale; valioso (wert sein: valer)' }
+    - { text: Wachmann, gloss: 'der Wachmann: el vigilante de seguridad' }
+    - {
+          text: Ungewöhnliches,
+          gloss: 'algo fuera de lo normal (nichts Ungewöhnliches: nada fuera de lo normal)',
+          lemma: ungewöhnlich,
+      }
+    - { text: ungewöhnlich, gloss: poco habitual; insólito }
+    - { text: Mitternacht, gloss: 'die Mitternacht: la medianoche' }
+
+    # Lesson may-well
+    - { text: verfahren, gloss: 'sich verfahren: perderse (conduciendo); perdido' }
+
+    # Lesson the-case
+    - { text: Tat, gloss: 'die Tat: el delito; el acto; el hecho', case_sensitive: true }
+    - { text: Verdacht, gloss: 'der Verdacht: la sospecha' }
+    - { text: Aussage, gloss: 'die Aussage: la declaración; el testimonio (eine Aussage machen: declarar)' }
+    - { text: Verdächtigen, gloss: sospechoso (der/die Verdächtige; con terminación), lemma: Verdächtige }
+    - { text: Verdächtige, gloss: 'der/die Verdächtige: el sospechoso; la sospechosa' }
+    - { text: festgenommen, gloss: detenido (festnehmen), lemma: festnehmen }
+    - { text: festnehmen, gloss: detener }
+    - { text: Tatort, gloss: 'der Tatort: el lugar del crimen; la escena del delito' }
+    - { text: Spuren, gloss: huellas; rastros; pistas, lemma: Spur }
+    - { text: Spur, gloss: 'die Spur: la huella; el rastro; la pista; el carril' }
+    - { text: Alibis, gloss: coartadas, lemma: Alibi }
+    - { text: Alibi, gloss: 'das Alibi: la coartada' }
+    - { text: Urteile, gloss: sentencias; veredictos; juicios, lemma: Urteil }
+    - { text: Urteil, gloss: 'das Urteil: la sentencia; el veredicto; el juicio' }
+    - { text: ausgesagt, gloss: declarado; testificado (aussagen), lemma: aussagen }
+    - { text: aussagen, gloss: declarar; testificar; decir }
+    - { text: verurteilt, gloss: condenado (verurteilen), lemma: verurteilen }
+    - { text: verurteilen, gloss: condenar }
+    - { text: Beweise, gloss: pruebas, lemma: Beweis }
+    - { text: Angeklagte, gloss: 'der/die Angeklagte: el acusado; la acusada' }
+    - { text: freigesprochen, gloss: absuelto (freisprechen), lemma: freisprechen }
+    - { text: freisprechen, gloss: absolver }
+    - { text: gestehen, gloss: confesar; admitir }
+    - { text: Tatzeit, gloss: 'die Tatzeit: la hora del delito' }
+    - { text: Gefängnis, gloss: 'das Gefängnis: la cárcel; la prisión' }
+    - { text: Zeugen, gloss: testigos, lemma: Zeuge }
+    - { text: Zeuginnen, gloss: testigos (mujeres), lemma: Zeugin }
+    - { text: verhaftet, gloss: detenido; arrestado (verhaften), lemma: verhaften }
+    - { text: verhaften, gloss: detener; arrestar }
+    - { text: verhaftete, gloss: '(ich, er, sie, es) detuvo; arrestó', lemma: verhaften }
+    - { text: verschwundenen, gloss: desaparecido (con terminación), lemma: verschwinden }
+    - { text: Gemäldes, gloss: del cuadro, lemma: Gemälde }
+    - { text: klingelte, gloss: '(ich, er, sie, es) sonó; llamó al timbre', lemma: klingeln }
+    - { text: Kommissarin, gloss: 'die Kommissarin: la inspectora (de policía)' }
+    - { text: Apparat, gloss: 'der Apparat: el aparato; el teléfono (am Apparat: al aparato)' }
+    - { text: Direktor, gloss: 'der Direktor: el director' }
+    - { text: Museums, gloss: del museo, lemma: Museum }
+    - { text: klang, gloss: '(ich, er, sie, es) sonaba', lemma: klingen }
+    - { text: aufgeregt, gloss: nervioso; alterado }
+    - { text: verschwunden, gloss: desaparecido (verschwinden), lemma: verschwinden }
+    - { text: mindestens, gloss: por lo menos; como mínimo }
+    - { text: heller, gloss: claro; luminoso (con terminación); más claro, lemma: hell }
+    - { text: Fleck, gloss: 'der Fleck: la mancha' }
+    - { text: Haken, gloss: 'der Haken: el gancho; los ganchos; la pega' }
+    - { text: zeigten, gloss: '(wir, sie, Sie) mostraron; señalaban', lemma: zeigen }
+    - { text: gehangen, gloss: colgado (hängen), lemma: hängen }
+    - { text: Alarmanlage, gloss: 'die Alarmanlage: la alarma; el sistema de alarma' }
+    - { text: ausgelöst, gloss: activado; desencadenado (auslösen), lemma: auslösen }
+    - { text: auslösen, gloss: activar; desencadenar; provocar }
+    - { text: Fenstern, gloss: ventanas (en dativo), lemma: Fenster }
+    - { text: Einbruchs, gloss: de un robo con allanamiento, lemma: Einbruch }
+    - { text: Einbruch, gloss: 'der Einbruch: el robo (con allanamiento); el asalto' }
+    - { text: ausgerechnet, gloss: 'precisamente; justo (ausgerechnet heute: justo hoy)' }
+    - { text: Erklärungen, gloss: explicaciones, lemma: Erklärung }
+    - { text: misstrauen, gloss: desconfiar de (con dativo) }
+    - { text: passten, gloss: '(wir, sie, Sie) encajaban; cuadraban', lemma: passen }
+    - { text: führte, gloss: '(ich, er, sie, es) llevó; condujo', lemma: führen }
+    - { text: Rundgang, gloss: 'der Rundgang: la ronda; el recorrido' }
+    - { text: privaten, gloss: privado (con terminación), lemma: privat }
+    - { text: privat, gloss: privado; en privado }
+    - { text: Mitarbeiterin, gloss: 'die Mitarbeiterin: la empleada; la trabajadora' }
+    - { text: leere, gloss: vacío (con terminación), lemma: leer }
+    - { text: vorbeigegangen, gloss: pasado por delante (vorbeigehen), lemma: vorbeigehen }
+    - { text: vorbeigehen, gloss: pasar por delante; pasarse (por un sitio) }
+    - { text: Restauratorin, gloss: 'die Restauratorin: la restauradora' }
+    - { text: Krause, gloss: Krause (apellido) }
+    - { text: jemandem, gloss: alguien; a alguien (en dativo), lemma: jemand }
+    - { text: wirkte, gloss: '(ich, er, sie, es) parecía; daba la impresión', lemma: wirken }
+    - { text: erschüttert, gloss: conmocionado; afectado }
+    - { text: restauriert, gloss: restaurado (restaurieren), lemma: restaurieren }
+    - { text: restaurieren, gloss: 'restaurar (un cuadro, un edificio)' }
+    - { text: Lieblingsbild, gloss: 'das Lieblingsbild: el cuadro favorito' }
+    - { text: angestellt, gloss: empleado; contratado (anstellen), lemma: anstellen }
+    - { text: anstellen, gloss: contratar; emplear; encender }
+    - { text: mehrmals, gloss: varias veces }
+    - { text: gebrauchen, gloss: 'usar; utilizar (gut gebrauchen können: venir muy bien)' }
+    - { text: Schicht, gloss: 'die Schicht: el turno; la capa' }
+    - { text: ausfällt, gloss: '(er, sie, es) falla; se suspende (ausfallen)', lemma: ausfallen }
+    - { text: mochte, gloss: '(ich, er, sie, es) le gustaba; podía (mögen)', lemma: mögen }
+    - { text: stiehlt, gloss: '(er, sie, es) roba', lemma: stehlen }
+    - { text: bestätigten, gloss: '(wir, sie, Sie) confirmaron', lemma: bestätigen }
+    - { text: vergangenen, gloss: pasado (con terminación), lemma: vergangen }
+    - { text: vergrößerte, gloss: '(ich, er, sie, es) amplió', lemma: vergrößern }
+    - { text: vergrößern, gloss: ampliar; agrandar }
+    - { text: verglich, gloss: '(ich, er, sie, es) comparó', lemma: vergleichen }
+    - { text: Aufnahme, gloss: 'die Aufnahme: la foto; la grabación; la admisión' }
+    - { text: Katalog, gloss: 'der Katalog: el catálogo' }
+    - { text: erstarrte, gloss: '(ich, er, sie, es) se quedó helado; se quedó de piedra', lemma: erstarren }
+    - { text: erstarren, gloss: quedarse helado; quedarse rígido }
+    - { text: Farben, gloss: colores, lemma: Farbe }
+    - { text: unteren, gloss: inferior; de abajo (con terminación) }
+    - { text: Unterschrift, gloss: 'die Unterschrift: la firma' }
+    - { text: Restaurierung, gloss: 'die Restaurierung: la restauración' }
+    - { text: hing, gloss: '(ich, er, sie, es) colgaba; estaba colgado', lemma: hängen }
+    - { text: Kopie, gloss: 'die Kopie: la copia' }
+    - { text: schwieg, gloss: '(ich, er, sie, es) calló; guardó silencio (schweigen)', lemma: schweigen }
+    - { text: schweigen, gloss: callar; guardar silencio }
+    - { text: begann, gloss: '(ich, er, sie, es) empezó; comenzó', lemma: beginnen }
+    - { text: hergeben, gloss: dar; entregar; desprenderse de }
+    - { text: gepflegt, gloss: cuidado (pflegen), lemma: pflegen }
+    - { text: pflegen, gloss: cuidar; atender }
+    - { text: erkannt, gloss: reconocido; descubierto (erkennen), lemma: erkennen }
+    - { text: zurückkommt, gloss: '(er, sie, es) vuelve', lemma: zurückkommen }
+    - { text: selben, gloss: 'mismo (am selben Tag: el mismo día)' }
+    - { text: sorgfältig, gloss: con cuidado; cuidadoso }
+    - { text: verpackt, gloss: embalado; envuelto (verpacken), lemma: verpacken }
+    - { text: verpacken, gloss: embalar; envolver }
+    - { text: irgendwo, gloss: en algún sitio }
+    - { text: Elster, gloss: 'die Elster: el Elster (un río de Leipzig); la urraca' }
+
+lessons:
+    - id: must-have
+      title: Tuvo que saberlo
+      tip: >-
+          En español, tuvo que saberlo sirve para dos cosas: lo que deducimos (seguro que lo sabía)
+          y lo que era obligatorio (estaba obligado a saberlo). El alemán las separa. Para lo que
+          deduces, se usa müssen con un infinitivo compuesto, el participio más haben o sein, como
+          en debe de haberlo sabido: Er muss es gewusst haben; Sie muss schon gegangen sein, ya debe
+          de haberse ido. Para la obligación, el pasado del propio modal: Er hat es wissen müssen,
+          tuvo que saberlo, no le quedaba otra. En una subordinada, el modal va al final: Ich
+          glaube, dass er es gewusst haben muss.
+      words: [Täter, ausgekannt, auskennen, auskennt, müsst, abgefahren, aufgebrochen, weggegangen, weggehen]
+      exercises:
+          - id: must-have-01
+            type: choose
+            prompt: Er muss den Schlüssel verloren haben.
+            choices: [Debe de haber perdido la llave., Estaba obligado a perder la llave., No debe perder la llave.]
+            answer: Debe de haber perdido la llave.
+
+          - id: must-have-02
+            type: gap
+            text: Das Fenster ist offen. Jemand muss hier ___ sein.
+            translation: La ventana está abierta. Alguien ha tenido que estar aquí.
+            choices: [gewesen, haben, war]
+            answers: [gewesen]
+
+          - id: must-have-03
+            type: gap
+            text: Sie ist nicht da. Sie muss den Zug verpasst ___.
+            translation: No está. Debe de haber perdido el tren.
+            choices: [haben, sein, hat]
+            answers: [haben]
+
+          - id: must-have-04
+            type: translate
+            from: de
+            prompt: Der Täter muss sich im Museum gut ausgekannt haben.
+            answers:
+                - El [ladrón|autor|culpable|delincuente] [debía|debe] de conocer bien el museo.
+                - El [ladrón|autor|culpable|delincuente] [debía|debe] conocer bien el museo.
+                - El [ladrón|autor|culpable|delincuente] [tenía que|tiene que|tuvo que] conocer bien el museo.
+                - El [ladrón|autor|culpable|delincuente] [debe de|debe|tiene que|ha tenido que] haber conocido bien el museo.
+                - El [ladrón|autor|culpable|delincuente] [debía|debe de|debe|tenía que|tuvo que] conocer muy bien el museo.
+                - El [ladrón|autor|culpable|delincuente] [debía de|debía|tenía que] moverse bien por el museo.
+                - Seguro que el [ladrón|autor|culpable|delincuente] conocía bien el museo.
+
+          - id: must-have-05
+            type: translate
+            from: es
+            prompt: Debiste de estar muy cansado.
+            answers: ['[Du musst|Sie müssen|Ihr müsst] sehr müde gewesen sein.']
+
+          - id: must-have-06
+            type: choose
+            from: es
+            prompt: Debe de haberlo olvidado.
+            choices: [Sie muss es vergessen haben., Sie hat es vergessen müssen., Sie muss es vergessen sein.]
+            answer: Sie muss es vergessen haben.
+
+          - id: must-have-07
+            type: build
+            from: es
+            prompt: El ladrón debía de tener una llave.
+            answer: Der Dieb muss einen Schlüssel gehabt haben.
+            distractors: [hat, sein]
+
+          - id: must-have-08
+            type: listen
+            mode: type
+            text: Das muss jemand gewesen sein, der sich hier auskennt.
+            translation: Tiene que haber sido alguien que conoce bien el lugar.
+
+          - id: must-have-09
+            type: gap
+            text: Die Straße ist nass. Es muss geregnet ___.
+            translation: La calle está mojada. Ha tenido que llover.
+            answers: [haben]
+
+          - id: must-have-10
+            type: translate
+            from: es
+            prompt: Deben de haberse ido temprano.
+            answers:
+                - Sie müssen früh [gegangen|losgefahren|abgefahren|aufgebrochen|weggegangen] sein.
+
+          - id: must-have-11
+            type: speak
+            text: Er muss das Bild schon vorher ausgetauscht haben.
+            translation: Debe de haber cambiado el cuadro antes.
+
+    - id: cant-have
+      title: No puede haber sido él
+      tip: >-
+          Nicht können con un infinitivo compuesto descarta algo, igual que no puede haber sido: Er
+          kann es nicht gewesen sein, no puede haber sido él. Könnte dice que algo es posible, como
+          puede que o podría: Sie könnte den Schlüssel verloren haben, puede que haya perdido la
+          llave. Dürfte dice que es probable, como seguramente o el futuro de probabilidad: Das
+          dürfte schwierig gewesen sein, habrá sido difícil. De más a menos seguro: muss, dürfte,
+          könnte; y kann nicht para lo que se descarta. Ojo con la diéresis: dürfte es probabilidad,
+          durfte, sin diéresis, es pudo (tenía permiso).
+      words: [Techniker, Mallorca, Zufall]
+      exercises:
+          - id: cant-have-01
+            type: choose
+            prompt: Er kann es nicht gewesen sein, er war im Urlaub.
+            choices:
+                [
+                    'No puede haber sido él, estaba de vacaciones.',
+                    No pudo estar allí porque quería vacaciones.,
+                    No le dejaron irse de vacaciones.,
+                ]
+            answer: No puede haber sido él, estaba de vacaciones.
+
+          - id: cant-have-02
+            type: gap
+            text: Der Techniker war auf Mallorca. Er ___ den Schlüssel nicht benutzt haben.
+            translation: El técnico estaba en Mallorca. No puede haber usado la llave.
+            choices: [kann, muss, will]
+            answers: [kann]
+
+          - id: cant-have-03
+            type: gap
+            text: Das ___ nicht einfach gewesen sein.
+            translation: Seguramente no fue fácil.
+            choices: [dürfte, darf, durfte]
+            answers: [dürfte]
+
+          - id: cant-have-04
+            type: translate
+            from: de
+            prompt: Sie könnte den Bus verpasst haben.
+            answers:
+                - '[Puede que haya|Puede que hubiera|Quizá haya|Quizás haya|A lo mejor ha|Podría haber|Pudo haber] perdido el autobús.'
+                - Es posible que haya perdido el autobús.
+                - '[Puede|Podría] ser que haya perdido el autobús.'
+                - Puede que se le haya escapado el autobús.
+
+          - id: cant-have-05
+            type: translate
+            from: es
+            prompt: No puede haberlo sabido.
+            answers: ['Er kann [das|es] nicht gewusst haben.', Das kann er nicht gewusst haben.]
+
+          - id: cant-have-06
+            type: choose
+            from: es
+            prompt: Seguramente fue caro.
+            choices: [Das dürfte teuer gewesen sein., Das durfte teuer gewesen sein., Das dürfte teuer sein gewesen.]
+            answer: Das dürfte teuer gewesen sein.
+
+          - id: cant-have-07
+            type: build
+            from: es
+            prompt: Puede que la carta se haya perdido.
+            answer: Der Brief könnte verloren gegangen sein.
+            distractors: [haben, kann]
+
+          - id: cant-have-08
+            type: listen
+            mode: type
+            text: Er kann unmöglich allein gewesen sein.
+            translation: Es imposible que estuviera solo.
+
+          - id: cant-have-09
+            type: gap
+            text: Wo ist mein Handy? Ich ___ es im Café vergessen haben.
+            translation: ¿Dónde está mi móvil? Puede que me lo haya dejado en la cafetería.
+            answers: [könnte]
+
+          - id: cant-have-10
+            type: translate
+            from: es
+            prompt: Puede que tuviera razón.
+            answers: ['Sie [könnte|mag] recht gehabt haben.', 'Vielleicht [hat sie recht gehabt|hatte sie recht].']
+
+          - id: cant-have-11
+            type: speak
+            text: Das dürfte kein Zufall gewesen sein.
+            translation: Seguramente no fue casualidad.
+
+    - id: claims-to-have
+      title: Dice que no vio nada
+      tip: >-
+          Sollen con un infinitivo compuesto transmite lo que dicen otros, como el condicional de
+          rumor del periodismo español: Er soll bis Mitternacht Karten gespielt haben, habría jugado
+          a las cartas hasta medianoche, según dicen. Wollen da lo que el propio sujeto afirma, y
+          quien habla lo pone en duda: Er will nichts gesehen haben, asegura no haber visto nada. En
+          pasiva, el infinitivo compuesto es el participio más worden sein: Das Bild soll gestohlen
+          worden sein, el cuadro habría sido robado.
+      words: [wert, Wachmann, Ungewöhnliches, ungewöhnlich, Mitternacht]
+      exercises:
+          - id: claims-to-have-01
+            type: choose
+            prompt: Er will das Bild um sieben noch gesehen haben.
+            choices:
+                [
+                    Asegura que a las siete todavía vio el cuadro.,
+                    A las siete quería volver a ver el cuadro.,
+                    Dicen que lo pintó a las siete.,
+                ]
+            answer: Asegura que a las siete todavía vio el cuadro.
+
+          - id: claims-to-have-02
+            type: gap
+            text: Der Dieb ___ über das Dach geflohen sein.
+            translation: Al parecer, el ladrón huyó por el tejado.
+            choices: [soll, will, muss]
+            answers: [soll]
+
+          - id: claims-to-have-03
+            type: gap
+            text: Die Zeugin will nichts gehört ___.
+            translation: La testigo asegura no haber oído nada.
+            choices: [haben, sein, hat]
+            answers: [haben]
+
+          - id: claims-to-have-04
+            type: translate
+            from: de
+            prompt: Das Gemälde soll zwei Millionen Euro wert gewesen sein.
+            answers:
+                - Al parecer, el cuadro valía dos millones de euros.
+                - El cuadro, al parecer, valía dos millones de euros.
+                - El cuadro [habría valido|valdría|valía, al parecer,|valía supuestamente] dos millones de euros.
+                - '[Dicen|Se dice] que el cuadro valía dos millones de euros.'
+                - Supuestamente, el cuadro valía dos millones de euros.
+                - Según dicen, el cuadro valía dos millones de euros.
+
+          - id: claims-to-have-05
+            type: translate
+            from: es
+            prompt: Asegura haber estado en casa.
+            answers:
+                - Er will zu Hause gewesen sein.
+                - Er behauptet, zu Hause gewesen zu sein.
+                - Er behauptet, [dass er zu Hause war|dass er zu Hause gewesen ist|er sei zu Hause gewesen|er war zu Hause].
+
+          - id: claims-to-have-06
+            type: choose
+            from: es
+            prompt: Al parecer, la casa ha sido vendida.
+            choices:
+                [
+                    Das Haus soll verkauft worden sein.,
+                    Das Haus will verkauft worden sein.,
+                    Das Haus soll verkauft geworden sein.,
+                ]
+            answer: Das Haus soll verkauft worden sein.
+
+          - id: claims-to-have-07
+            type: build
+            from: es
+            prompt: Al parecer, vivió en Viena.
+            answer: Sie soll in Wien gelebt haben.
+            distractors: [will, sein]
+
+          - id: claims-to-have-08
+            type: listen
+            mode: type
+            text: Der Wachmann will nichts Ungewöhnliches bemerkt haben.
+            translation: El vigilante asegura no haber notado nada raro.
+
+          - id: claims-to-have-09
+            type: gap
+            text: Die Bilder ___ im Krieg versteckt worden sein.
+            translation: Al parecer, los cuadros se escondieron durante la guerra.
+            answers: [sollen]
+
+          - id: claims-to-have-10
+            type: translate
+            from: es
+            prompt: Al parecer, el ladrón tenía una llave.
+            answers: [Der Dieb soll einen Schlüssel gehabt haben.]
+
+          - id: claims-to-have-11
+            type: speak
+            text: Am Samstag soll er bis Mitternacht Karten gespielt haben.
+            translation: Al parecer, el sábado estuvo jugando a las cartas hasta medianoche.
+
+    - id: may-well
+      title: Puede ser
+      tip: >-
+          Mögen concede un punto antes de objetar: Das mag sein, aber …, puede ser, pero …; Er mag
+          Schulden haben, aber ein Dieb ist er nicht, tendrá deudas, pero no es un ladrón. Con un
+          infinitivo compuesto da una estimación aproximada, como nuestro condicional: Es mag zehn
+          Uhr gewesen sein, serían las diez. Y werden con un infinitivo compuesto es exactamente el
+          futuro compuesto de probabilidad: Sie wird den Zug verpasst haben, habrá perdido el tren.
+          Aquí el español te lleva ventaja: piensa en habrá y en sería.
+      words: [verfahren]
+      exercises:
+          - id: may-well-01
+            type: choose
+            prompt: Das mag sein, aber es erklärt nicht alles.
+            choices:
+                [
+                    'Puede ser, pero eso no lo explica todo.',
+                    'Eso me gusta, pero no lo explica todo.',
+                    'Eso tiene que ser verdad, así que lo explica todo.',
+                ]
+            answer: Puede ser, pero eso no lo explica todo.
+
+          - id: may-well-02
+            type: gap
+            text: Er ___ reich sein, aber glücklich ist er nicht.
+            translation: Será rico, pero feliz no es.
+            choices: [mag, möchte, muss]
+            answers: [mag]
+
+          - id: may-well-03
+            type: gap
+            text: Wo ist Jonas? Er wird den Bus verpasst ___.
+            translation: ¿Dónde está Jonas? Habrá perdido el autobús.
+            choices: [haben, sein, werden]
+            answers: [haben]
+
+          - id: may-well-04
+            type: translate
+            from: de
+            prompt: Es mag gegen Mitternacht gewesen sein.
+            answers:
+                - Serían [cerca de|alrededor de|casi|más o menos] las doce de la noche.
+                - Sería [cerca de|alrededor de|casi|más o menos] medianoche.
+                - Sería [cerca de la|alrededor de la|casi] medianoche.
+                - Debían de ser [cerca de|alrededor de|casi] las doce de la noche.
+                - Puede que fuera [cerca de|alrededor de|casi] medianoche.
+                - Puede que fuera [cerca de la|alrededor de la] medianoche.
+                - Serían [cerca de|alrededor de|casi] las doce.
+
+          - id: may-well-05
+            type: translate
+            from: es
+            prompt: Puede que sea verdad, pero no me lo creo.
+            answers:
+                - Das mag [stimmen|wahr sein|richtig sein], aber ich glaube [es|das] nicht.
+
+          - id: may-well-06
+            type: choose
+            from: es
+            prompt: Se le habrá olvidado, me imagino.
+            choices: [Sie wird es vergessen haben., Sie wird es vergessen., Sie hat es vergessen werden.]
+            answer: Sie wird es vergessen haben.
+
+          - id: may-well-07
+            type: build
+            from: es
+            prompt: Tendría unos cuarenta años.
+            answer: Er mag etwa vierzig gewesen sein.
+            distractors: [möchte, ist]
+
+          - id: may-well-08
+            type: listen
+            mode: type
+            text: Er mag Schulden haben, aber ein Dieb ist er nicht.
+            translation: Tendrá deudas, pero no es un ladrón.
+
+          - id: may-well-09
+            type: gap
+            text: Sie geht nicht ans Telefon. Sie wird schon ___ sein.
+            translation: No coge el teléfono. Se habrá quedado dormida.
+            answers: [eingeschlafen]
+
+          - id: may-well-10
+            type: translate
+            from: es
+            prompt: Se habrán perdido.
+            answers: ['Sie werden sich [verlaufen|verfahren] haben.']
+
+          - id: may-well-11
+            type: speak
+            text: Das mag stimmen, aber es ist nicht die ganze Wahrheit.
+            translation: Puede que sea verdad, pero no es toda la verdad.
+
+    - id: the-case
+      title: El caso
+      tip: >-
+          Las historias policíacas tienen su propio vocabulario. Der Täter comete die Tat; la
+          policía tiene einen Verdacht y busca Spuren y Beweise; ein Zeuge o eine Zeugin macht eine
+          Aussage, presta declaración. Alguien puede tener un Alibi, gestehen, confesar, o ser
+          festgenommen, detenido. En el juicio, das Gericht o bien verurteilt, condena, o bien
+          spricht frei, absuelve. Ojo: la Spur es la huella o la pista, y también el carril de una
+          carretera; y der Kommissar no es el comisario de la policía española, sino el inspector
+          que lleva el caso.
+      words:
+          [
+              Tat,
+              Verdacht,
+              Aussage,
+              Verdächtigen,
+              Verdächtige,
+              festgenommen,
+              festnehmen,
+              Tatort,
+              Spuren,
+              Spur,
+              Alibis,
+              Alibi,
+              Urteile,
+              Urteil,
+              ausgesagt,
+              aussagen,
+              verurteilt,
+              verurteilen,
+              Beweise,
+              Angeklagte,
+              freigesprochen,
+              freisprechen,
+              gestehen,
+              Tatzeit,
+              Gefängnis,
+              Zeugen,
+              Zeuginnen,
+              verhaftet,
+              verhaften,
+              verhaftete,
+              verschwundenen,
+              Gemäldes,
+              klingelte,
+              Kommissarin,
+              Apparat,
+              Direktor,
+              Museums,
+              klang,
+              aufgeregt,
+              verschwunden,
+              mindestens,
+              heller,
+              Fleck,
+              Haken,
+              zeigten,
+              gehangen,
+              Alarmanlage,
+              ausgelöst,
+              auslösen,
+              Fenstern,
+              Einbruchs,
+              Einbruch,
+              ausgerechnet,
+              Erklärungen,
+              misstrauen,
+              passten,
+              führte,
+              Rundgang,
+              privaten,
+              privat,
+              Mitarbeiterin,
+              leere,
+              vorbeigegangen,
+              vorbeigehen,
+              Restauratorin,
+              Krause,
+              jemandem,
+              wirkte,
+              erschüttert,
+              restauriert,
+              restaurieren,
+              Lieblingsbild,
+              angestellt,
+              anstellen,
+              mehrmals,
+              gebrauchen,
+              Schicht,
+              ausfällt,
+              mochte,
+              stiehlt,
+              bestätigten,
+              vergangenen,
+              vergrößerte,
+              vergrößern,
+              verglich,
+              Aufnahme,
+              Katalog,
+              erstarrte,
+              erstarren,
+              Farben,
+              unteren,
+              Unterschrift,
+              Restaurierung,
+              hing,
+              Kopie,
+              schwieg,
+              schweigen,
+              begann,
+              hergeben,
+              gepflegt,
+              pflegen,
+              erkannt,
+              zurückkommt,
+              selben,
+              sorgfältig,
+              verpackt,
+              verpacken,
+              irgendwo,
+              Elster,
+          ]
+      exercises:
+          - id: the-case-01
+            type: choose
+            prompt: Die Polizei hat einen Verdächtigen festgenommen.
+            choices:
+                [
+                    La policía ha detenido a un sospechoso.,
+                    La policía sospecha de una detención.,
+                    La policía ha puesto en libertad a un sospechoso.,
+                ]
+            answer: La policía ha detenido a un sospechoso.
+
+          - id: the-case-02
+            type: gap
+            text: Am Tatort fand die Polizei keine ___.
+            translation: En el lugar del crimen la policía no encontró ninguna huella.
+            choices: [Spuren, Alibis, Urteile]
+            answers: [Spuren]
+
+          - id: the-case-03
+            type: gap
+            text: Die Zeugin hat vor Gericht ___.
+            translation: La testigo declaró ante el tribunal.
+            choices: [ausgesagt, verurteilt, festgenommen]
+            answers: [ausgesagt]
+
+          - id: the-case-04
+            type: match
+            pairs:
+                - [Täter, el culpable]
+                - [Zeugin, la testigo]
+                - [Beweis, la prueba]
+                - [Gericht, el tribunal]
+                - [Spur, la huella]
+
+          - id: the-case-05
+            type: translate
+            from: de
+            prompt: Der Angeklagte wurde freigesprochen.
+            answers:
+                [
+                    'El acusado [fue|ha sido] absuelto.',
+                    '[Absolvieron|Han absuelto] al acusado.',
+                    Se absolvió al acusado.,
+                    'El acusado [fue|ha sido] declarado inocente.',
+                    'El acusado [fue|ha sido] declarado no culpable.',
+                ]
+
+          - id: the-case-06
+            type: translate
+            from: es
+            prompt: Nadie vio al ladrón.
+            answers:
+                [
+                    '[Niemand|Keiner] hat den Dieb gesehen.',
+                    '[Niemand|Keiner] sah den Dieb.',
+                    'Den Dieb hat [niemand|keiner] gesehen.',
+                ]
+
+          - id: the-case-07
+            type: build
+            from: es
+            prompt: Lo confesó todo.
+            answer: Sie hat alles gestanden.
+            distractors: [ist, gestehen]
+
+          - id: the-case-08
+            type: listen
+            mode: type
+            text: Für die Tatzeit hat er ein Alibi.
+            translation: Tiene coartada para la hora del delito.
+
+          - id: the-case-09
+            type: gap
+            text: Er wurde zu drei Jahren Gefängnis ___.
+            translation: Lo condenaron a tres años de cárcel.
+            answers: [verurteilt]
+
+          - id: the-case-10
+            type: translate
+            from: es
+            prompt: La policía busca testigos.
+            answers: ['Die Polizei sucht [nach |]Zeugen.', 'Die Polizei sucht [nach |]Zeuginnen und Zeugen.']
+
+          - id: the-case-11
+            type: speak
+            text: Die Polizei hat noch keine Spur von dem Bild.
+            translation: La policía todavía no tiene ninguna pista del cuadro.
+
+reading:
+    title: Der Fall des verschwundenen Gemäldes
+    text: |
+        Am Montagmorgen um halb neun klingelte im Büro von Kommissarin Sophie Wagner das Telefon. Am Apparat war der Direktor des Museums der bildenden Künste, und er klang so aufgeregt, dass sie ihn zweimal bitten musste, langsamer zu sprechen. Aus dem dritten Saal sei über das Wochenende ein Gemälde verschwunden, ein kleines Bild einer Leipziger Malerin aus dem Jahr 1912. Wert: mindestens zwei Millionen Euro.
+        Eine Stunde später stand Wagner zusammen mit ihrem Kollegen Jonas vor einer leeren Wand. Nur ein heller Fleck und zwei Haken zeigten, wo das Bild gehangen hatte. "Das muss jemand gewesen sein, der sich hier sehr gut auskennt", sagte Jonas. Die Alarmanlage war nicht ausgelöst worden, an den Fenstern und Türen gab es keine Spuren eines Einbruchs, und die Kamera im dritten Saal hatte ausgerechnet am Wochenende nicht funktioniert.
+        "Oder jemand, der Glück gehabt hat", antwortete Wagner. Sie war seit zwanzig Jahren bei der Polizei und hatte gelernt, Erklärungen zu misstrauen, die zu gut passten.
+        Der Direktor, ein großer, nervöser Mann, führte sie in sein Büro. Am Samstag habe das Museum wie immer um achtzehn Uhr geschlossen. Der Wachmann, Herr Fischer, habe um neunzehn Uhr seinen Rundgang gemacht und nichts Ungewöhnliches bemerkt. Am Sonntag sei das Museum wegen einer privaten Veranstaltung geschlossen gewesen. Erst am Montagmorgen habe eine Mitarbeiterin die leere Wand entdeckt.
+        "Herr Fischer will um neunzehn Uhr das Bild noch gesehen haben?", fragte Wagner. Der Direktor nickte. "Er sagt, er sei an dem Bild vorbeigegangen, und es habe dort gehangen wie immer."
+        "Dann muss es zwischen Samstagabend und Montagmorgen gestohlen worden sein", sagte Jonas. "Wer hatte in dieser Zeit einen Schlüssel?"
+        Es stellte sich heraus, dass es vier Personen waren: der Direktor selbst, Herr Fischer, die Restauratorin Frau Krause und ein Techniker, der für die Alarmanlage zuständig war. Der Techniker war seit einer Woche im Urlaub auf Mallorca. Er konnte es also nicht gewesen sein, es sei denn, er hätte jemandem seinen Schlüssel gegeben.
+        Frau Krause, eine kleine Frau mit grauen Haaren, die seit über dreißig Jahren im Museum arbeitete, wirkte ehrlich erschüttert. "Ich habe das Bild vor drei Wochen noch restauriert", erzählte sie. "Es war mein Lieblingsbild." Am Samstagabend sei sie mit ihrer Schwester im Theater gewesen. Die Schwester bestätigte das später am Telefon.
+        Blieb Herr Fischer. Er war erst seit vier Monaten im Museum angestellt, hatte Schulden und war am Sonntag mehrmals in der Nähe des Museums gesehen worden. Für Jonas war die Sache klar. "Er dürfte das Geld gut gebrauchen können", sagte er. "Und dass die Kamera ausgerechnet in seiner Schicht ausfällt, kann kein Zufall gewesen sein."
+        Wagner war nicht überzeugt. Fischer mochte Schulden haben, aber ein Dieb, der ein Bild für zwei Millionen stiehlt und am nächsten Tag vor dem Tatort spazieren geht, wäre ziemlich dumm. Außerdem hatte er ein Alibi: Am Samstagabend soll er bis Mitternacht mit Freunden Karten gespielt haben, und zwei von ihnen bestätigten das.
+        Am Abend saß Wagner allein in ihrem Büro und ging die Fotos aus dem dritten Saal noch einmal durch. Auf einem Foto vom vergangenen Freitag, das ein Besucher in den sozialen Medien geteilt hatte, war das Bild deutlich zu sehen. Wagner vergrößerte das Foto, verglich es mit einer Aufnahme aus dem Katalog und erstarrte. Die Farben waren etwas heller, und in der unteren Ecke fehlte die Unterschrift der Malerin. Dann fiel ihr noch etwas auf: Für den Samstagabend hatte Frau Krause ein Alibi. Wo sie am Sonntag gewesen war, hatte niemand gefragt.
+        Am nächsten Morgen fuhr sie mit Jonas zu Frau Krause. "Sie müssen das Bild schon vor drei Wochen ausgetauscht haben", sagte Wagner ruhig. "Bei der Restaurierung. Seitdem hing eine Kopie im Saal. Am Sonntag haben Sie die Kopie verschwinden lassen, damit niemand merkt, dass das Original schon lange weg ist."
+        Frau Krause schwieg lange. Dann begann sie zu weinen. Sie habe das Bild nicht verkaufen wollen, sagte sie, sie habe es nur nicht hergeben können. Dreißig Jahre lang habe sie es gepflegt, und jetzt hätte es für eine große Ausstellung nach Amerika reisen sollen. Dort hätten Fachleute die Kopie sofort erkannt. "Ich hatte Angst, dass es nie zurückkommt."
+        Das Original fand die Polizei noch am selben Tag, sorgfältig verpackt, im Schlafzimmer von Frau Krause. Die Kopie dagegen blieb verschwunden. Sie dürfte irgendwo in der Elster gelandet sein, aber das wollte Frau Krause nicht bestätigen.
+
+test:
+    - id: crime-test-01
+      type: gap
+      text: Er muss den Schlüssel verloren ___.
+      translation: Debe de haber perdido la llave.
+      choices: [haben, sein, werden]
+      answers: [haben]
+
+    - id: crime-test-02
+      type: choose
+      prompt: Sie soll das Geld gestohlen haben.
+      choices: ['Al parecer, ella robó el dinero.', Ella debería haber robado el dinero., Ella quiere robar el dinero.]
+      answer: Al parecer, ella robó el dinero.
+
+    - id: crime-test-03
+      type: translate
+      from: es
+      prompt: No puede haber sido él.
+      answers: [Er kann es nicht gewesen sein., Er kann das nicht gewesen sein., Das kann nicht er gewesen sein.]
+
+    - id: crime-test-04
+      type: gap
+      text: Der Zeuge ___ nichts gesehen haben, aber das glaubt ihm niemand.
+      translation: El testigo asegura no haber visto nada, pero nadie le cree.
+      choices: [will, soll, muss]
+      answers: [will]
+
+    - id: crime-test-05
+      type: translate
+      from: de
+      prompt: Das dürfte nicht leicht gewesen sein.
+      answers:
+          - Seguramente no fue [fácil|sencillo].
+          - Seguramente no [ha sido|habrá sido] [fácil|sencillo].
+          - Probablemente no fue [fácil|sencillo].
+          - Probablemente no [ha sido|habrá sido] [fácil|sencillo].
+          - No [habrá sido|debió de ser|debió ser|debe de haber sido|debe haber sido] [fácil|sencillo].
+          - Eso no [habrá sido|debió de ser|debió ser] [fácil|sencillo].
+          - Eso seguramente no fue [fácil|sencillo].
+
+    - id: crime-test-06
+      type: build
+      from: es
+      prompt: Debe de haber olvidado la cita.
+      answer: Sie muss den Termin vergessen haben.
+      distractors: [hat, sein]
+
+    - id: crime-test-07
+      type: listen
+      mode: type
+      text: Das Bild soll schon vor Wochen ausgetauscht worden sein.
+      translation: Al parecer, el cuadro se cambió hace semanas.
+
+    - id: crime-test-08
+      type: choose
+      from: es
+      prompt: Puede que haya perdido el tren.
+      choices: [Er könnte den Zug verpasst haben., Er konnte den Zug verpasst haben., Er könnte den Zug verpasst sein.]
+      answer: Er könnte den Zug verpasst haben.
+
+    - id: crime-test-09
+      type: gap
+      text: Das mag ___, aber es ist nicht die ganze Wahrheit.
+      translation: Puede ser, pero no es toda la verdad.
+      answers: [sein, stimmen]
+
+    - id: crime-test-10
+      type: translate
+      from: es
+      prompt: La policía detuvo al ladrón.
+      answers:
+          [
+              'Die Polizei hat den Dieb [festgenommen|verhaftet].',
+              'Die Polizei [nahm den Dieb fest|verhaftete den Dieb].',
+          ]
+
+    - id: crime-test-11
+      type: translate
+      from: de
+      prompt: Sie wird den Zug verpasst haben.
+      answers:
+          - '[Habrá|Debe de haber|Debe haber|Seguramente ha|Seguramente habrá|Probablemente ha|Probablemente habrá] perdido el tren.'
+          - Seguramente perdió el tren.
+          - Probablemente perdió el tren.
+          - Se le habrá escapado el tren.
+          - Ella habrá perdido el tren.
+
+    - id: crime-test-12
+      type: gap
+      text: Die Zeugin hat vor Gericht ___.
+      translation: La testigo declaró ante el tribunal.
+      choices: [ausgesagt, festgenommen, freigesprochen]
+      answers: [ausgesagt]
