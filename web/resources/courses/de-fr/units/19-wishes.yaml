@@ -1,0 +1,632 @@
+id: wishes
+title: Si seulement…
+description: Parler de ses souhaits et de ses rêves, demander poliment, dire ce qu’on ferait si les choses étaient différentes et donner des conseils, avec le Konjunktiv II.
+cefr: B1
+words:
+    - {
+          text: würde,
+          gloss: '(ich, er, sie, es) -rais, -rait (conditionnel : ich würde kommen : je viendrais)',
+          lemma: werden,
+          strict_accents: true,
+      }
+    - { text: würdest, gloss: (du) -rais (conditionnel), lemma: werden, strict_accents: true }
+    - {
+          text: würden,
+          gloss: '(wir, sie, Sie) -rions, -raient, -riez (conditionnel)',
+          lemma: werden,
+          strict_accents: true,
+      }
+    - { text: reisen, gloss: voyager }
+    - { text: Weltreise, gloss: 'die Weltreise : le tour du monde' }
+    - { text: wäre, gloss: '(ich, er, sie, es) serais, serait', lemma: sein, strict_accents: true }
+    - { text: wärst, gloss: (du) serais, lemma: sein, strict_accents: true }
+    - { text: wären, gloss: '(wir, sie, Sie) serions, seraient, seriez', lemma: sein, strict_accents: true }
+    - { text: hättest, gloss: (du) aurais, lemma: haben, strict_accents: true }
+    - { text: hätten, gloss: '(wir, sie, Sie) aurions, auraient, auriez', lemma: haben, strict_accents: true }
+    - { text: größere, gloss: 'plus grand, plus grande (avec une terminaison)', lemma: groß }
+    - { text: glücklicher, gloss: plus heureux, lemma: glücklich }
+    - { text: öfter, gloss: plus souvent }
+    - { text: könnte, gloss: '(ich, er, sie, es) pourrais, pourrait', lemma: können, strict_accents: true }
+    - { text: könntest, gloss: (du) pourrais, lemma: können, strict_accents: true }
+    - { text: könnten, gloss: '(wir, sie, Sie) pourrions, pourraient, pourriez', lemma: können, strict_accents: true }
+    - {
+          text: dürfte,
+          gloss: '(ich, er, sie, es) pourrais, pourrait (poli : dürfte ich … ? puis-je … ?)',
+          lemma: dürfen,
+          strict_accents: true,
+      }
+    - { text: müssten, gloss: '(wir, sie, Sie) devrions, devraient, devriez', lemma: müssen, strict_accents: true }
+    - { text: aufmachen, gloss: ouvrir }
+    - { text: zumachen, gloss: fermer }
+    - { text: leiser, gloss: moins fort; plus bas, lemma: leise }
+    - { text: leise, gloss: doucement; bas (pas fort) }
+    - { text: langsamer, gloss: plus lentement; plus lent, lemma: langsam }
+    - { text: langsam, gloss: lent; lentement }
+    - {
+          text: Gefallen,
+          gloss: 'der Gefallen : le service (einen Gefallen tun : rendre un service)',
+          case_sensitive: true,
+      }
+    - { text: reich, gloss: riche }
+    - { text: Million, gloss: 'die Million : le million' }
+    - { text: Lotto, gloss: 'das Lotto : le loto (im Lotto gewinnen : gagner au loto)' }
+    - { text: Insel, gloss: 'die Insel : l’île' }
+    - { text: gründen, gloss: fonder; créer (une entreprise) }
+    - { text: spenden, gloss: donner (à une association); faire un don }
+    - { text: an deiner Stelle, gloss: à ta place }
+    - { text: sollten, gloss: '(wir, sie, Sie) devrions, devraient, devriez; devaient', lemma: sollen }
+    - { text: Rat, gloss: 'der Rat : le conseil' }
+    - { text: Vorschlag, gloss: 'der Vorschlag : la proposition; la suggestion' }
+    - { text: Problem, gloss: 'das Problem : le problème' }
+    - { text: unbedingt, gloss: absolument; à tout prix }
+    - { text: ehrlich gesagt, gloss: à vrai dire; honnêtement }
+    - { text: Rentner, gloss: 'der Rentner : le retraité' }
+    - { text: Enkel, gloss: 'der Enkel : le petit-fils (die Enkel : les petits-enfants)' }
+    - { text: Enkeln, gloss: petits-enfants (au datif), lemma: Enkel }
+    - { text: Teil, gloss: 'der Teil : la partie' }
+    - { text: ändern, gloss: changer; modifier }
+    - { text: ziemlich, gloss: assez; plutôt }
+lessons:
+    - id: would
+      title: J’aimerais…
+      tip: 'Le Konjunktiv II joue le rôle du conditionnel français. Avec la plupart des verbes, on le forme avec würde et l’infinitif à la fin : Ich würde gern reisen, « j’aimerais voyager », mot à mot « je voyagerais volontiers ». Würde a un Umlaut ; sans lui, wurde veut dire « devenait, est devenu ». Ich würde gern … est une forme plus douce de ich möchte ….'
+      words: [würde, würdest, würden, reisen, Weltreise]
+      exercises:
+          - id: would-01
+            type: choose
+            prompt: Ich würde gern in Italien wohnen.
+            choices: [J’aimerais habiter en Italie., J’habite en Italie., 'Avant, j’habitais en Italie.']
+            answer: J’aimerais habiter en Italie.
+          - id: would-02
+            type: gap
+            text: ___ du gern mitkommen?
+            translation: Tu aimerais venir avec nous ?
+            choices: [Würdest, Würde, Würden]
+            answers: [Würdest]
+          - id: would-03
+            type: gap
+            text: Wir ___ gern ein Haus kaufen.
+            translation: Nous aimerions acheter une maison.
+            choices: [würden, würde, würdest]
+            answers: [würden]
+          - id: would-04
+            type: translate
+            from: fr
+            prompt: J’aimerais voyager davantage.
+            answers: [Ich würde gern mehr reisen., Ich möchte mehr reisen.]
+          - id: would-05
+            type: translate
+            from: de
+            prompt: Was würdest du an meiner Stelle machen?
+            answers:
+                [
+                    'Qu’est-ce que tu ferais à ma place ?',
+                    'Que ferais-tu à ma place ?',
+                    'Tu ferais quoi à ma place ?',
+                    'À ma place, qu’est-ce que tu ferais ?',
+                    'À ma place, que ferais-tu ?',
+                    'À ma place, tu ferais quoi ?',
+                ]
+          - id: would-06
+            type: build
+            from: fr
+            prompt: Elle ne ferait jamais ça.
+            answer: Das würde sie nie machen.
+            answers: [Sie würde das nie machen.]
+            distractors: [würden, hat]
+          - {
+                id: would-07,
+                type: listen,
+                mode: type,
+                text: Ich würde gern eine Weltreise machen.,
+                translation: J’aimerais faire le tour du monde.,
+            }
+          - id: would-08
+            type: gap
+            text: Er ___ gern Arzt werden.
+            translation: Il aimerait devenir médecin.
+            answers: [würde]
+          - id: would-09
+            type: choose
+            from: fr
+            prompt: Vous m’aideriez ? (poli)
+            choices: ['Würden Sie mir helfen?', 'Würden Sie mich helfen?', 'Würdest Sie mir helfen?']
+            answer: Würden Sie mir helfen?
+          - id: would-10
+            type: translate
+            from: fr
+            prompt: Nous aimerions avoir plus de temps.
+            answers: [Wir würden gern mehr Zeit haben.]
+          - id: would-11
+            type: translate
+            from: de
+            prompt: Würdest du lieber in der Stadt oder auf dem Land wohnen?
+            answers:
+                [
+                    'Tu préférerais habiter en ville ou à la campagne ?',
+                    '[Préférerais-tu|Est-ce que tu préférerais] habiter en ville ou à la campagne ?',
+                    'Tu préférerais vivre en ville ou à la campagne ?',
+                    '[Préférerais-tu|Est-ce que tu préférerais] vivre en ville ou à la campagne ?',
+                    'Tu aimerais mieux habiter en ville ou à la campagne ?',
+                    'Tu aimerais mieux vivre en ville ou à la campagne ?',
+                ]
+          - {
+                id: would-12,
+                type: speak,
+                text: Ich würde gern besser Deutsch sprechen.,
+                translation: J’aimerais parler mieux l’allemand.,
+            }
+    - id: if-only
+      title: Ce serait bien
+      tip: 'Sein et haben ont leurs propres formes, plus courantes que würde sein et würde haben : ich wäre, « je serais » ; ich hätte, « j’aurais ». Elles viennent de war et hatte, avec un Umlaut et, pour wäre, un e : Das wäre schön!, « ce serait bien ! ». Ich hätte gern mehr Zeit. Wir wären gern am Meer. Gardez bien l’Umlaut : war et hatte sont « était » et « avait ».'
+      words: [wäre, wärst, wären, hättest, hätten, größere, glücklicher, öfter]
+      exercises:
+          - id: if-only-01
+            type: choose
+            prompt: Das wäre schön!
+            choices: [Ce serait bien !, C’était bien !, C’est bien !]
+            answer: Ce serait bien !
+          - id: if-only-02
+            type: gap
+            text: Wenn ich Zeit ___, würde ich mitkommen.
+            translation: Si j’avais le temps, je viendrais.
+            choices: [hätte, hatte, habe]
+            answers: [hätte]
+            strict_accents: true
+          - id: if-only-03
+            type: gap
+            text: Ich ___ gern Lehrerin.
+            translation: J’aimerais être professeure.
+            choices: [wäre, war, bin]
+            answers: [wäre]
+          - id: if-only-04
+            type: translate
+            from: fr
+            prompt: Ce serait génial !
+            answers: ['Das wäre [toll|super|schön|wunderbar]!']
+          - id: if-only-05
+            type: translate
+            from: de
+            prompt: Hättest du morgen Zeit?
+            answers:
+                [
+                    'Tu aurais le temps demain ?',
+                    '[Aurais-tu|Est-ce que tu aurais] le temps demain ?',
+                    'Tu aurais du temps demain ?',
+                    '[Aurais-tu|Est-ce que tu aurais] du temps demain ?',
+                    'Tu serais libre demain ?',
+                    '[Serais-tu|Est-ce que tu serais] libre demain ?',
+                    'Tu as le temps demain ?',
+                ]
+          - id: if-only-06
+            type: build
+            from: fr
+            prompt: Nous aimerions être à la mer maintenant.
+            answer: Wir wären jetzt gern am Meer.
+            answers: [Wir wären gern jetzt am Meer.]
+            distractors: [waren, sind]
+          - id: if-only-07
+            type: listen
+            mode: pick
+            text: Wärst du gern wieder ein Kind?
+            translation: Tu aimerais redevenir un enfant ?
+            choices: ['Wärst du gern wieder ein Kind?', 'Warst du gern ein Kind?', 'Bist du gern wieder ein Kind?']
+          - id: if-only-08
+            type: gap
+            text: Wir ___ gern einen Hund.
+            translation: Nous aimerions avoir un chien.
+            answers: [hätten]
+          - id: if-only-09
+            type: choose
+            from: fr
+            prompt: Ce serait mieux.
+            choices: [Es wäre besser., Es war besser., Es würde besser.]
+            answer: Es wäre besser.
+          - id: if-only-10
+            type: translate
+            from: fr
+            prompt: J’aimerais un appartement plus grand.
+            strict_accents: true
+            answers:
+                [
+                    Ich hätte gern eine größere Wohnung.,
+                    Ich möchte eine größere Wohnung.,
+                    Ich würde gern eine größere Wohnung haben.,
+                ]
+          - id: if-only-11
+            type: translate
+            from: de
+            prompt: Ich wäre gern öfter zu Hause.
+            answers:
+                [
+                    J’aimerais être plus souvent à la maison.,
+                    J’aimerais être à la maison plus souvent.,
+                    J’aimerais être plus souvent chez moi.,
+                    J’aimerais être chez moi plus souvent.,
+                ]
+          - { id: if-only-12, type: speak, text: Das wäre wirklich schön., translation: Ce serait vraiment bien. }
+    - id: could-you
+      title: Pourriez-vous… ?
+      tip: 'Comme le conditionnel en français, le Konjunktiv II rend une demande polie : Könnten Sie mir helfen?, « pourriez-vous m’aider ? ». Würden Sie bitte die Tür zumachen? Dürfte ich Sie etwas fragen? Comme wäre et hätte, les verbes de modalité prennent le prétérit avec un Umlaut : konnte devient könnte, musste müsste, durfte dürfte. Sans l’Umlaut, könnten redevient konnten, « pouvaient ».'
+      words:
+          [könnte, könntest, könnten, dürfte, müssten, aufmachen, zumachen, leiser, leise, langsamer, langsam, Gefallen]
+      exercises:
+          - id: could-you-01
+            type: choose
+            prompt: Könnten Sie mir bitte helfen?
+            choices:
+                ['Pourriez-vous m’aider, s’il vous plaît ?', 'Est-ce que je peux vous aider ?', 'Vous m’avez aidé ?']
+            answer: Pourriez-vous m’aider, s’il vous plaît ?
+          - id: could-you-02
+            type: gap
+            text: ___ du bitte das Fenster aufmachen?
+            translation: Tu pourrais ouvrir la fenêtre, s’il te plaît ?
+            choices: [Könntest, Konntest]
+            answers: [Könntest]
+            strict_accents: true
+          - id: could-you-03
+            type: match
+            pairs:
+                - [könnte, pourrait]
+                - [dürfte, aurait la permission de]
+                - [aufmachen, ouvrir]
+                - [zumachen, fermer]
+                - [leiser, moins fort]
+          - id: could-you-04
+            type: translate
+            from: fr
+            prompt: Pourriez-vous parler plus lentement, s’il vous plaît ?
+            answers:
+                [
+                    'Könnten Sie bitte langsamer sprechen?',
+                    'Könnten Sie langsamer sprechen, bitte?',
+                    'Würden Sie bitte langsamer sprechen?',
+                ]
+          - id: could-you-05
+            type: translate
+            from: de
+            prompt: Dürfte ich Sie etwas fragen?
+            answers:
+                [
+                    'Puis-je vous poser une question ?',
+                    'Pourrais-je vous poser une question ?',
+                    'Est-ce que je pourrais vous poser une question ?',
+                    'Puis-je vous demander quelque chose ?',
+                    'Pourrais-je vous demander quelque chose ?',
+                    'Est-ce que je pourrais vous demander quelque chose ?',
+                    'Je pourrais vous poser une question ?',
+                ]
+          - id: could-you-06
+            type: build
+            from: fr
+            prompt: Tu pourrais me rendre un service ?
+            answer: Könntest du mir einen Gefallen tun?
+            distractors: [konntest, mich]
+          - {
+                id: could-you-07,
+                type: listen,
+                mode: type,
+                text: 'Könnten Sie die Musik bitte leiser machen?',
+                translation: 'Pourriez-vous baisser la musique, s’il vous plaît ?',
+            }
+          - id: could-you-08
+            type: gap
+            text: Wir ___ uns morgen treffen, wenn du Zeit hast.
+            translation: Nous pourrions nous voir demain, si tu as le temps.
+            answers: [könnten]
+          - id: could-you-09
+            type: choose
+            from: fr
+            prompt: Pourriez-vous fermer la porte, s’il vous plaît ?
+            choices:
+                [
+                    'Würden Sie bitte die Tür zumachen?',
+                    'Würden Sie bitte die Tür aufmachen?',
+                    'Würdest Sie bitte die Tür zumachen?',
+                ]
+            answer: Würden Sie bitte die Tür zumachen?
+          - id: could-you-10
+            type: translate
+            from: fr
+            prompt: Je voudrais un café, s’il vous plaît.
+            strict_accents: true
+            answers: ['Ich [hätte gern|möchte] einen Kaffee, bitte.', 'Ich [hätte gern|möchte] bitte einen Kaffee.']
+          - id: could-you-11
+            type: translate
+            from: de
+            prompt: Es wäre nett, wenn du mich anrufen könntest.
+            answers:
+                [
+                    Ce serait gentil si tu pouvais m’appeler.,
+                    Ce serait sympa si tu pouvais m’appeler.,
+                    Ce serait gentil que tu m’appelles.,
+                    Ce serait sympa que tu m’appelles.,
+                    Ce serait gentil de m’appeler.,
+                    Ce serait sympa de m’appeler.,
+                    Ce serait gentil si tu pouvais me téléphoner.,
+                    Ce serait bien si tu pouvais m’appeler.,
+                ]
+          - {
+                id: could-you-12,
+                type: speak,
+                text: 'Könnten Sie mir bitte sagen, wie spät es ist?',
+                translation: 'Pourriez-vous me dire quelle heure il est, s’il vous plaît ?',
+            }
+    - id: if-i
+      title: Si j’étais riche
+      tip: 'Piège pour les francophones : après « si », le français met l’imparfait (« si j’étais riche »), mais l’allemand met le Konjunktiv II dans les deux parties de la phrase : Wenn ich reich wäre, würde ich nicht arbeiten, « si j’étais riche, je ne travaillerais pas ». Wenn ich Zeit hätte, würde ich kommen. Comparez la condition réelle, au présent : Wenn ich Zeit habe, komme ich. Wenn … nur, « si seulement », exprime un souhait : Wenn ich nur mehr Zeit hätte!'
+      words: [reich, Million, Lotto, Insel, gründen, spenden]
+      exercises:
+          - id: if-i-01
+            type: choose
+            prompt: Wenn ich reich wäre, würde ich nicht mehr arbeiten.
+            choices:
+                [
+                    'Si j’étais riche, je ne travaillerais plus.',
+                    'Quand je serai riche, je ne travaillerai plus.',
+                    'Si j’étais riche, je travaillerais plus.',
+                ]
+            answer: Si j’étais riche, je ne travaillerais plus.
+          - id: if-i-02
+            type: gap
+            text: Wenn ich Zeit hätte, ___ ich dich besuchen.
+            translation: Si j’avais le temps, je te rendrais visite.
+            choices: [würde, werde, habe]
+            answers: [würde]
+          - id: if-i-03
+            type: gap
+            text: Wenn es nicht so kalt ___, würden wir schwimmen gehen.
+            translation: S’il ne faisait pas si froid, nous irions nous baigner.
+            choices: [wäre, war, ist]
+            answers: [wäre]
+          - id: if-i-04
+            type: translate
+            from: fr
+            prompt: Si je gagnais au loto, j’achèterais une maison.
+            answers: ['Wenn ich im Lotto gewinnen würde, würde ich [mir |]ein Haus kaufen.']
+          - id: if-i-05
+            type: translate
+            from: de
+            prompt: Was würdest du machen, wenn du eine Million Euro hättest?
+            answers:
+                [
+                    'Qu’est-ce que tu ferais si tu avais un million d’euros ?',
+                    'Que ferais-tu si tu avais un million d’euros ?',
+                    'Tu ferais quoi si tu avais un million d’euros ?',
+                    'Si tu avais un million d’euros, qu’est-ce que tu ferais ?',
+                    'Si tu avais un million d’euros, que ferais-tu ?',
+                    'Si tu avais un million d’euros, tu ferais quoi ?',
+                ]
+          - id: if-i-06
+            type: build
+            from: fr
+            prompt: S’il pleuvait, nous resterions à la maison.
+            answer: Wenn es regnen würde, würden wir zu Hause bleiben.
+            distractors: [werden, wäre]
+          - {
+                id: if-i-07,
+                type: listen,
+                mode: type,
+                text: 'Wenn ich mehr Geld hätte, würde ich eine Weltreise machen.',
+                translation: 'Si j’avais plus d’argent, je ferais le tour du monde.',
+            }
+          - id: if-i-08
+            type: match
+            pairs:
+                - [reich, riche]
+                - [Million, le million]
+                - [Lotto, le loto]
+                - [Insel, l’île]
+                - [gründen, fonder]
+          - id: if-i-09
+            type: gap
+            text: Wenn ich ein Auto ___, würde ich ans Meer fahren.
+            translation: Si j’avais une voiture, j’irais à la mer.
+            answers: [hätte]
+            strict_accents: true
+          - id: if-i-10
+            type: choose
+            from: fr
+            prompt: Si j’avais le temps, je viendrais.
+            choices:
+                [
+                    'Wenn ich Zeit hätte, würde ich kommen.',
+                    'Wenn ich Zeit habe, würde ich kommen.',
+                    'Wenn ich Zeit hätte, ich würde kommen.',
+                ]
+            answer: Wenn ich Zeit hätte, würde ich kommen.
+          - id: if-i-11
+            type: translate
+            from: fr
+            prompt: Si j’étais riche, je vivrais sur une île.
+            answers: ['Wenn ich reich wäre, würde ich auf einer Insel [wohnen|leben].']
+          - {
+                id: if-i-12,
+                type: speak,
+                text: Wenn ich nur mehr Zeit hätte!,
+                translation: Si seulement j’avais plus de temps !,
+            }
+    - id: in-your-place
+      title: À ta place…
+      tip: 'Pour donner un conseil, on dit du solltest, « tu devrais », ou an deiner Stelle würde ich …, « à ta place, je … ». Es wäre besser, wenn … veut dire « ce serait mieux si … », avec le Konjunktiv II là où le français met l’imparfait. Wie wäre es mit …? propose quelque chose : Wie wäre es mit einem Kaffee?, « et si on prenait un café ? ».'
+      words:
+          [
+              an deiner Stelle,
+              sollten,
+              Rat,
+              Vorschlag,
+              Problem,
+              unbedingt,
+              ehrlich gesagt,
+              Rentner,
+              Enkel,
+              Enkeln,
+              Teil,
+              ändern,
+              ziemlich,
+          ]
+      exercises:
+          - id: in-your-place-01
+            type: choose
+            prompt: An deiner Stelle würde ich zum Arzt gehen.
+            choices:
+                [
+                    'À ta place, j’irais chez le médecin.',
+                    J’aimerais aller chez le médecin.,
+                    Je suis allé chez le médecin pour toi.,
+                ]
+            answer: À ta place, j’irais chez le médecin.
+          - id: in-your-place-02
+            type: gap
+            text: Du ___ mehr schlafen.
+            translation: Tu devrais dormir plus.
+            choices: [solltest, sollte, sollten]
+            answers: [solltest]
+          - id: in-your-place-03
+            type: gap
+            text: Wie wäre es ___ einem Kaffee?
+            translation: Et si on prenait un café ?
+            choices: [mit, für, von]
+            answers: [mit]
+          - id: in-your-place-04
+            type: match
+            pairs:
+                - [Rat, le conseil]
+                - [Vorschlag, la proposition]
+                - [Problem, le problème]
+                - [unbedingt, absolument]
+                - [an deiner Stelle, à ta place]
+          - id: in-your-place-05
+            type: translate
+            from: fr
+            prompt: Tu devrais boire plus d’eau.
+            answers: [Du solltest mehr Wasser trinken.]
+          - id: in-your-place-06
+            type: translate
+            from: de
+            prompt: Sie sollten unbedingt das Museum besuchen.
+            answers:
+                [
+                    Vous devriez absolument visiter le musée.,
+                    Vous devez absolument visiter le musée.,
+                    Il faut absolument que vous visitiez le musée.,
+                    Vous devriez vraiment visiter le musée.,
+                    Ils devraient absolument visiter le musée.,
+                    Elles devraient absolument visiter le musée.,
+                ]
+          - id: in-your-place-07
+            type: build
+            from: fr
+            prompt: Ce serait mieux si tu restais à la maison.
+            answer: Es wäre besser, wenn du zu Hause bleiben würdest.
+            distractors: [war, wirst]
+          - id: in-your-place-08
+            type: listen
+            mode: pick
+            text: Was soll ich nur machen?
+            translation: Mais qu’est-ce que je dois faire ?
+            choices: ['Was soll ich nur machen?', 'Was soll ich nicht machen?', 'Was soll ich morgen machen?']
+          - id: in-your-place-09
+            type: gap
+            text: Ich habe ein Problem. Kannst du mir einen ___ geben?
+            translation: J’ai un problème. Tu peux me donner un conseil ?
+            answers: [Rat]
+          - id: in-your-place-10
+            type: choose
+            from: fr
+            prompt: Nous devrions partir maintenant.
+            choices: [Wir sollten jetzt gehen., Wir sollte jetzt gehen., Wir sollten jetzt gegangen.]
+            answer: Wir sollten jetzt gehen.
+          - id: in-your-place-11
+            type: translate
+            from: fr
+            prompt: Et si on disait samedi ?
+            answers: ['Wie wäre es mit Samstag?', 'Wie wäre es am Samstag?']
+          - id: in-your-place-12
+            type: translate
+            from: de
+            prompt: An deiner Stelle würde ich das nicht machen.
+            answers:
+                [
+                    'À ta place, je ne ferais pas ça.',
+                    Je ne ferais pas ça à ta place.,
+                    'À ta place, je ne le ferais pas.',
+                    Je ne le ferais pas à ta place.,
+                    'Moi, à ta place, je ne ferais pas ça.',
+                ]
+          - {
+                id: in-your-place-13,
+                type: speak,
+                text: Du solltest mal Urlaub machen.,
+                translation: Tu devrais prendre des vacances.,
+            }
+reading:
+    title: Was wäre, wenn …?
+    text: |
+        Was würden Sie mit einer Million Euro machen? Wir haben fünf Leute in Hamburg gefragt.
+        Max, Student: Wenn ich eine Million hätte, würde ich zuerst eine Weltreise machen. Ich würde gern nach Amerika, nach Kanada und nach Spanien fliegen. Danach würde ich mein Studium abschließen und eine Firma gründen.
+        Frau Weber, Lehrerin: Ich würde weiter als Lehrerin arbeiten, denn meine Arbeit macht mir Spaß. Aber ich würde ein Haus am Meer kaufen, und meine Kinder müssten keine Miete mehr zahlen.
+        Herr Fischer, Rentner: Ehrlich gesagt wäre ich nicht glücklicher. Geld ist nicht alles. Ich hätte gern mehr Zeit mit meinen Enkeln, aber die wohnen leider in Zürich. Vielleicht würde ich einen großen Teil spenden.
+        Sophie, Ärztin: Wenn ich so viel Geld hätte, würde ich weniger arbeiten. Ich wäre gern öfter mit meiner Familie zusammen. Und ich würde endlich Klavier lernen!
+        Lukas, Koch: Ich hätte gern ein kleines Restaurant am Meer. Ich würde jeden Tag kochen, und meine Freunde müssten nie etwas zahlen. Ein neues Auto würde ich nicht kaufen, denn ich fahre lieber Fahrrad.
+        Interessant ist: Viele würden weniger arbeiten oder mehr reisen. Aber niemand würde sein Leben ganz ändern. Vielleicht sind die Leute in Hamburg schon ziemlich glücklich.
+        Und Sie? Was würden Sie machen? Schreiben Sie uns!
+test:
+    - id: wishes-test-01
+      type: gap
+      text: Ich ___ gern nach Kanada fliegen.
+      translation: J’aimerais aller au Canada en avion.
+      choices: [würde, würden, werde]
+      answers: [würde]
+    - id: wishes-test-02
+      type: choose
+      prompt: Könnten Sie das Fenster zumachen?
+      choices: ['Pourriez-vous fermer la fenêtre ?', 'Pourriez-vous ouvrir la fenêtre ?', 'Je peux fermer la fenêtre ?']
+      answer: Pourriez-vous fermer la fenêtre ?
+    - id: wishes-test-03
+      type: translate
+      from: fr
+      prompt: Si j’avais le temps, je te rendrais visite.
+      answers: ['Wenn ich Zeit hätte, würde ich dich besuchen.']
+    - id: wishes-test-04
+      type: gap
+      text: Das ___ toll!
+      translation: Ce serait génial !
+      choices: [wäre, war, würde]
+      answers: [wäre]
+    - id: wishes-test-05
+      type: translate
+      from: de
+      prompt: Du solltest weniger arbeiten.
+      answers: [Tu devrais travailler moins., Tu devrais moins travailler.]
+    - id: wishes-test-06
+      type: build
+      from: fr
+      prompt: À ta place, je prendrais le train.
+      answer: An deiner Stelle würde ich den Zug nehmen.
+      distractors: [werde, nimm]
+    - {
+          id: wishes-test-07,
+          type: listen,
+          mode: type,
+          text: 'Wenn ich reich wäre, würde ich ein Haus am Meer kaufen.',
+          translation: 'Si j’étais riche, j’achèterais une maison au bord de la mer.',
+      }
+    - id: wishes-test-08
+      type: choose
+      from: fr
+      prompt: Tu pourrais m’aider ?
+      choices: ['Könntest du mir helfen?', 'Konntest du mir helfen?', 'Könntest du mich helfen?']
+      answer: Könntest du mir helfen?
+    - id: wishes-test-09
+      type: translate
+      from: fr
+      prompt: Nous aurions plus de temps.
+      strict_accents: true
+      answers: [Wir hätten mehr Zeit., Wir würden mehr Zeit haben.]
+    - id: wishes-test-10
+      type: gap
+      text: Wie wäre es ___ Sonntag?
+      translation: Et si on disait dimanche ?
+      choices: [mit, für, an]
+      answers: [mit]
