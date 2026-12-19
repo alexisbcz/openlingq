@@ -1,0 +1,677 @@
+id: daily-routine
+title: La journée
+description: Raconter sa journée, du lever au coucher, et dire à quelle fréquence on fait les choses.
+cefr: A1
+
+words:
+    # Lesson wake-up
+    - { text: levantarse, gloss: se lever }
+    - { text: levanto, gloss: 'je lève (me levanto, je me lève)', lemma: levantarse }
+    - { text: levantas, gloss: 'tu lèves (te levantas, tu te lèves)', lemma: levantarse }
+    - { text: levanta, gloss: 'il lève ; elle lève (se levanta, il se lève)', lemma: levantarse }
+    - { text: despertarse, gloss: se réveiller }
+    - { text: despierto, gloss: 'je réveille (me despierto, je me réveille) ; réveillé', lemma: despertarse }
+    - { text: despiertas, gloss: 'tu réveilles (te despiertas, tu te réveilles)', lemma: despertarse }
+    - { text: despierta, gloss: 'il réveille ; elle réveille (se despierta, il se réveille)', lemma: despertarse }
+    - { text: ducharse, gloss: se doucher ; prendre une douche }
+    - { text: ducho, gloss: 'je douche (me ducho, je me douche)', lemma: ducharse }
+    - { text: duchas, gloss: 'tu douches (te duchas, tu te douches)', lemma: ducharse }
+    - { text: ducha, gloss: 'douche ; il douche (se ducha, il se douche)', lemma: ducharse }
+
+    # Lesson breakfast
+    - { text: desayunar, gloss: prendre le petit-déjeuner }
+    - { text: desayuno, gloss: petit-déjeuner ; je prends le petit-déjeuner, lemma: desayunar }
+    - { text: desayunas, gloss: tu prends le petit-déjeuner, lemma: desayunar }
+    - { text: desayuna, gloss: il prend le petit-déjeuner ; vous prenez le petit-déjeuner (usted), lemma: desayunar }
+    - { text: después, gloss: après ; ensuite }
+    - { text: antes, gloss: avant ; plus tôt }
+    - { text: casa, gloss: maison ; chez soi }
+    - { text: en casa, gloss: à la maison ; chez moi }
+    - { text: tostada, gloss: tranche de pain grillé ; tartine }
+    - { text: tostadas, gloss: pain grillé ; tartines, lemma: tostada }
+
+    # Lesson stem
+    - { text: empezar, gloss: commencer }
+    - { text: empiezo, gloss: je commence, lemma: empezar }
+    - { text: empiezas, gloss: tu commences, lemma: empezar }
+    - { text: empieza, gloss: il commence ; elle commence ; vous commencez (usted), lemma: empezar }
+    - { text: volver, gloss: revenir ; rentrer ; retourner }
+    - { text: vuelvo, gloss: je reviens ; je rentre, lemma: volver }
+    - { text: vuelves, gloss: tu reviens ; tu rentres, lemma: volver }
+    - { text: vuelve, gloss: il revient ; elle rentre ; vous revenez (usted), lemma: volver }
+    - { text: volvemos, gloss: nous revenons ; nous rentrons, lemma: volver }
+    - { text: dormir, gloss: dormir }
+    - { text: duermo, gloss: je dors, lemma: dormir }
+    - { text: duermes, gloss: tu dors, lemma: dormir }
+    - { text: duerme, gloss: il dort ; elle dort ; vous dormez (usted), lemma: dormir }
+    - { text: dormimos, gloss: nous dormons, lemma: dormir }
+    - { text: acostarse, gloss: se coucher }
+    - { text: acuesto, gloss: 'je couche (me acuesto, je me couche)', lemma: acostarse }
+    - { text: acuestas, gloss: 'tu couches (te acuestas, tu te couches)', lemma: acostarse }
+    - { text: acuesta, gloss: 'il couche ; elle couche (se acuesta, il se couche)', lemma: acostarse }
+    - { text: horas, gloss: heures, lemma: hora }
+
+    # Lesson often
+    - { text: siempre, gloss: toujours }
+    - { text: nunca, gloss: jamais }
+    - { text: a veces, gloss: parfois ; quelquefois }
+    - { text: vez, gloss: fois }
+    - { text: veces, gloss: fois (pluriel), lemma: vez }
+    - { text: normalmente, gloss: d’habitude ; normalement }
+    - { text: todos los días, gloss: tous les jours }
+    - { text: todos, gloss: tous }
+    - { text: cada, gloss: chaque }
+
+    # Lesson evening
+    - { text: cenar, gloss: dîner }
+    - { text: ceno, gloss: je dîne, lemma: cenar }
+    - { text: cenas, gloss: tu dînes, lemma: cenar }
+    - { text: cena, gloss: dîner (le repas) ; il dîne ; elle dîne, lemma: cenar }
+    - { text: ver, gloss: voir ; regarder }
+    - { text: veo, gloss: je vois ; je regarde, lemma: ver }
+    - { text: ves, gloss: tu vois ; tu regardes, lemma: ver }
+    - { text: ve, gloss: il voit ; elle regarde ; vous voyez (usted), lemma: ver }
+    - { text: tele, gloss: télé }
+    - { text: televisión, gloss: télévision }
+    - { text: leer, gloss: lire }
+    - { text: leo, gloss: je lis, lemma: leer }
+    - { text: lees, gloss: tu lis, lemma: leer }
+    - { text: lee, gloss: il lit ; elle lit ; vous lisez (usted), lemma: leer }
+    - { text: libro, gloss: livre }
+    - { text: hacer, gloss: faire }
+    - { text: hago, gloss: je fais, lemma: hacer }
+    - { text: haces, gloss: tu fais, lemma: hacer }
+    - {
+          text: hace,
+          gloss: 'il fait ; elle fait ; vous faites (usted) ; il fait (le temps : hace frío) ; il y a (hace dos años)',
+          lemma: hacer,
+      }
+    - { text: salir, gloss: sortir ; partir }
+    - { text: salgo, gloss: je sors ; je pars, lemma: salir }
+    - { text: sales, gloss: tu sors ; tu pars, lemma: salir }
+    - { text: sale, gloss: il sort ; elle part ; vous sortez (usted), lemma: salir }
+    - { text: amigos, gloss: amis, lemma: amigo }
+    - { text: cansado, gloss: fatigué }
+    - { text: cansada, gloss: fatiguée, lemma: cansado }
+
+lessons:
+    - id: wake-up
+      title: Je me lève à sept heures
+      tip: >-
+          Les verbes pronominaux marchent comme en français : me levanto, « je me lève » ; te levantas, se
+          levanta. Le pronom se place devant le verbe conjugué, mais il se colle à la fin de l’infinitif :
+          levantarse, « se lever ». ¿A qué hora te levantas? « À quelle heure tu te lèves ? »
+      words:
+          [
+              levantarse,
+              levanto,
+              levantas,
+              levanta,
+              despertarse,
+              despierto,
+              despiertas,
+              despierta,
+              ducharse,
+              ducho,
+              duchas,
+              ducha,
+          ]
+      exercises:
+          - id: wake-up-01
+            type: choose
+            prompt: Me levanto a las siete.
+            choices: [Je me lève à sept heures., Je me réveille à huit heures., Tu te lèves à sept heures.]
+            answer: Je me lève à sept heures.
+
+          - id: wake-up-02
+            type: match
+            pairs:
+                - [me levanto, je me lève]
+                - [me despierto, je me réveille]
+                - [me ducho, je me douche]
+                - [te levantas, tu te lèves]
+
+          - id: wake-up-03
+            type: gap
+            text: ¿A qué hora te ___?
+            translation: À quelle heure tu te lèves ?
+            choices: [levantas, levanto, levanta]
+            answers: [levantas]
+
+          - id: wake-up-04
+            type: translate
+            from: es
+            prompt: Mi padre se despierta muy temprano.
+            answers: ['Mon père se réveille très tôt.']
+
+          - id: wake-up-05
+            type: build
+            from: fr
+            prompt: Je me douche le matin.
+            answer: Me ducho por la mañana.
+            distractors: [te, ducha]
+
+          - id: wake-up-06
+            type: listen
+            mode: type
+            text: Me despierto a las seis y media.
+            translation: Je me réveille à six heures et demie.
+
+          - id: wake-up-07
+            type: gap
+            text: Ana ___ ducha por la noche.
+            translation: Ana se douche le soir.
+            choices: [se, me, te]
+            answers: [se]
+
+          - id: wake-up-08
+            type: translate
+            from: fr
+            prompt: À quelle heure tu te réveilles ?
+            answers: ['¿A qué hora te despiertas[ tú|]?']
+
+          - id: wake-up-09
+            type: choose
+            from: fr
+            prompt: Elle se lève à huit heures.
+            choices: [Se levanta a las ocho., Me levanto a las ocho., Se levanta a las nueve.]
+            answer: Se levanta a las ocho.
+
+          - id: wake-up-10
+            type: translate
+            from: fr
+            prompt: Je me lève à sept heures.
+            answers: ['[Yo |]me levanto a las siete.']
+
+          - id: wake-up-11
+            type: speak
+            text: Me despierto, me levanto y me ducho.
+            translation: Je me réveille, je me lève et je me douche.
+
+    - id: breakfast
+      title: Le petit-déjeuner
+      tip: >-
+          Desayuno, c’est à la fois « le petit-déjeuner » et « je prends mon petit-déjeuner » : l’espagnol a
+          un verbe, desayunar, là où le français a une périphrase. Pour raconter dans l’ordre, on dit
+          primero, luego et después : Primero me ducho, luego desayuno. Antes de et después de se
+          construisent avec l’infinitif, comme « avant de » : antes de desayunar.
+      words: [desayunar, desayuno, desayunas, desayuna, después, antes, casa, en casa, tostada, tostadas]
+      exercises:
+          - id: breakfast-01
+            type: choose
+            prompt: Desayuno en casa.
+            choices: [Je prends mon petit-déjeuner à la maison., Je dîne à la maison., J’habite à la maison.]
+            answer: Je prends mon petit-déjeuner à la maison.
+
+          - id: breakfast-02
+            type: match
+            pairs:
+                - [desayunar, prendre le petit-déjeuner]
+                - [después, après]
+                - [antes, avant]
+                - [casa, maison]
+                - [tostada, tartine]
+
+          - id: breakfast-03
+            type: gap
+            text: Primero me ducho y ___ desayuno.
+            translation: D’abord je me douche, puis je prends mon petit-déjeuner.
+            choices: [luego, antes]
+            answers: [luego]
+
+          - id: breakfast-04
+            type: translate
+            from: es
+            prompt: ¿Qué desayunas?
+            answers:
+                - '[Qu’est-ce que tu prends|Tu prends quoi|Qu’est-ce que tu manges|Tu manges quoi] au petit-déjeuner ?'
+
+          - id: breakfast-05
+            type: build
+            from: fr
+            prompt: Au petit-déjeuner, je prends du café et des tartines.
+            answer: Desayuno café con tostadas.
+            answers: [Desayuno tostadas con café.]
+            distractors: [desayuna, tostada]
+
+          - id: breakfast-06
+            type: listen
+            mode: pick
+            text: Después desayuno con mi familia.
+            translation: Ensuite, je prends le petit-déjeuner avec ma famille.
+            choices:
+                [Después desayuno con mi familia., Antes desayuno con mi familia., Después desayuna con mi familia.]
+
+          - id: breakfast-07
+            type: translate
+            from: fr
+            prompt: Je ne prends pas mon petit-déjeuner à la maison.
+            answers: ['[Yo |]no desayuno en casa.']
+
+          - id: breakfast-08
+            type: gap
+            text: Me ducho ___ de desayunar.
+            translation: Je me douche avant de prendre mon petit-déjeuner.
+            answers: [antes]
+
+          - id: breakfast-09
+            type: translate
+            from: fr
+            prompt: Ma sœur prend son petit-déjeuner à huit heures.
+            answers: [Mi hermana desayuna a las ocho.]
+
+          - id: breakfast-10
+            type: choose
+            from: fr
+            prompt: Vous prenez votre petit-déjeuner à la maison ? (vouvoiement)
+            choices: ['¿Desayuna usted en casa?', '¿Desayunas usted en casa?', '¿Desayuno usted en casa?']
+            answer: ¿Desayuna usted en casa?
+
+          - id: breakfast-11
+            type: speak
+            text: Primero me levanto, luego me ducho y después desayuno.
+            translation: D’abord je me lève, puis je me douche et ensuite je prends mon petit-déjeuner.
+
+    - id: stem
+      title: Je dors, je rentre
+      tip: >-
+          Certains verbes changent de voyelle quand elle porte l’accent : e devient ie (empezar, empiezo) et
+          o devient ue (volver, vuelvo ; dormir, duermo ; acostarse, me acuesto). Le français connaît ce jeu :
+          je viens, nous venons ; je peux, nous pouvons. Avec nosotros, l’accent se déplace et la voyelle
+          reste : volvemos, dormimos. Volver, c’est « revenir » ou « rentrer » : vuelvo a casa, « je rentre
+          à la maison ».
+      words:
+          [
+              empezar,
+              empiezo,
+              empiezas,
+              empieza,
+              volver,
+              vuelvo,
+              vuelves,
+              vuelve,
+              volvemos,
+              dormir,
+              duermo,
+              duermes,
+              duerme,
+              dormimos,
+              acostarse,
+              acuesto,
+              acuestas,
+              acuesta,
+              horas,
+          ]
+      exercises:
+          - id: stem-01
+            type: choose
+            prompt: Vuelvo a casa a las seis.
+            choices:
+                [Je rentre à la maison à six heures., Je pars de chez moi à six heures., Je me couche à six heures.]
+            answer: Je rentre à la maison à six heures.
+
+          - id: stem-02
+            type: match
+            pairs:
+                - [empiezo, je commence]
+                - [vuelvo, je reviens]
+                - [duermo, je dors]
+                - [me acuesto, je me couche]
+
+          - id: stem-03
+            type: gap
+            text: La clase ___ a las nueve.
+            translation: Le cours commence à neuf heures.
+            choices: [empieza, empiezas, empiezo]
+            answers: [empieza]
+
+          - id: stem-04
+            type: translate
+            from: es
+            prompt: Duermo ocho horas.
+            answers: ['Je dors huit heures.']
+
+          - id: stem-05
+            type: build
+            from: fr
+            prompt: Nous rentrons à la maison le soir.
+            answer: Volvemos a casa por la noche.
+            distractors: [vuelve, en]
+
+          - id: stem-06
+            type: listen
+            mode: type
+            text: ¿A qué hora te acuestas?
+            translation: À quelle heure tu te couches ?
+
+          - id: stem-07
+            type: translate
+            from: fr
+            prompt: Je me couche à onze heures.
+            answers: ['[Yo |]me acuesto a las once.']
+
+          - id: stem-08
+            type: choose
+            from: fr
+            prompt: Mon travail commence à huit heures.
+            choices: [Mi trabajo empieza a las ocho., Mi trabajo empiezo a las ocho., Mi trabajo empieza a las nueve.]
+            answer: Mi trabajo empieza a las ocho.
+
+          - id: stem-09
+            type: gap
+            text: Mi hija ___ diez horas.
+            translation: Ma fille dort dix heures.
+            answers: [duerme]
+
+          - id: stem-10
+            type: translate
+            from: fr
+            prompt: Quand est-ce que tu reviens ?
+            answers: ['¿Cuándo vuelves[ tú|]?']
+
+          - id: stem-11
+            type: translate
+            from: es
+            prompt: Los domingos dormimos mucho.
+            answers:
+                - 'Le dimanche, [nous dormons|on dort] beaucoup.'
+                - '[Nous dormons|On dort] beaucoup le dimanche.'
+
+          - id: stem-12
+            type: speak
+            text: Me acuesto a las once y duermo bien.
+            translation: Je me couche à onze heures et je dors bien.
+
+    - id: often
+      title: Toujours, parfois, jamais
+      tip: >-
+          Siempre, a veces et nunca disent la fréquence. Nunca, c’est « jamais », mais devant le verbe il se
+          passe de négation : nunca desayuno, « je ne prends jamais de petit-déjeuner ». Après le verbe, il
+          faut no devant, comme le « ne… jamais » français : no desayuno nunca. Et « une fois par semaine »
+          se dit una vez a la semana.
+      words: [siempre, nunca, a veces, vez, veces, normalmente, todos los días, todos, cada]
+      exercises:
+          - id: often-01
+            type: choose
+            prompt: Siempre desayuno café.
+            choices:
+                [
+                    Je prends toujours un café au petit-déjeuner.,
+                    Je ne prends jamais de café au petit-déjeuner.,
+                    Je prends parfois un café au petit-déjeuner.,
+                ]
+            answer: Je prends toujours un café au petit-déjeuner.
+
+          - id: often-02
+            type: match
+            pairs:
+                - [siempre, toujours]
+                - [nunca, jamais]
+                - [a veces, parfois]
+                - [normalmente, d’habitude]
+                - [todos los días, tous les jours]
+
+          - id: often-03
+            type: gap
+            text: ___ como carne. No me gusta.
+            translation: Je ne mange jamais de viande. Je n’aime pas ça.
+            choices: [Nunca, Siempre]
+            answers: [Nunca]
+
+          - id: often-04
+            type: translate
+            from: es
+            prompt: A veces trabajo los sábados.
+            answers:
+                - '[Parfois|De temps en temps], je travaille le samedi.'
+                - 'Je travaille [parfois |]le samedi[ parfois|].'
+                - 'Il m’arrive de travailler le samedi.'
+
+          - id: often-05
+            type: build
+            from: fr
+            prompt: Mon père ne prend jamais de petit-déjeuner.
+            answer: Mi padre nunca desayuna.
+            distractors: [siempre, desayuno]
+
+          - id: often-06
+            type: listen
+            mode: pick
+            text: Normalmente me acuesto tarde.
+            translation: D’habitude, je me couche tard.
+            choices: [Normalmente me acuesto tarde., Normalmente me acuesto temprano., Nunca me acuesto tarde.]
+
+          - id: often-07
+            type: translate
+            from: fr
+            prompt: J’étudie l’espagnol tous les jours.
+            answers:
+                - '[Yo |]estudio español [todos los días|cada día].'
+                - '[Todos los días|Cada día] estudio español.'
+
+          - id: often-08
+            type: translate
+            from: fr
+            prompt: Je ne travaille jamais le dimanche.
+            answers:
+                - '[Yo |]nunca trabajo los domingos.'
+                - '[Yo |]no trabajo nunca los domingos.'
+                - 'Los domingos [nunca trabajo|no trabajo nunca].'
+
+          - id: often-09
+            type: gap
+            text: Mi hermano siempre se levanta ___.
+            translation: Mon frère se lève toujours tard.
+            answers: [tarde]
+
+          - id: often-10
+            type: choose
+            from: fr
+            prompt: une fois par semaine
+            choices: [una vez a la semana, una vez la semana, dos veces a la semana]
+            answer: una vez a la semana
+
+          - id: often-11
+            type: translate
+            from: es
+            prompt: Como con mis abuelos dos veces a la semana.
+            answers: ['Je [mange|déjeune] avec mes grands-parents deux fois par semaine.']
+
+          - id: often-12
+            type: speak
+            text: A veces me levanto tarde.
+            translation: Parfois, je me lève tard.
+
+    - id: evening
+      title: Le soir
+      tip: >-
+          Quelques verbes très courants ne sont irréguliers qu’avec yo : hacer, « faire », donne hago ; salir,
+          « sortir », donne salgo ; ver, « voir » ou « regarder », donne veo. Les autres formes sont
+          régulières : haces, sales, ves. Attention, salir veut dire « sortir », pas « salir » ! Et cenar,
+          c’est « dîner », un repas que l’on prend tard en Espagne, souvent vers neuf ou dix heures.
+      words:
+          [
+              cenar,
+              ceno,
+              cenas,
+              cena,
+              ver,
+              veo,
+              ves,
+              ve,
+              tele,
+              televisión,
+              leer,
+              leo,
+              lees,
+              lee,
+              libro,
+              hacer,
+              hago,
+              haces,
+              hace,
+              salir,
+              salgo,
+              sales,
+              sale,
+              amigos,
+              cansado,
+              cansada,
+          ]
+      exercises:
+          - id: evening-01
+            type: choose
+            prompt: ¿Qué haces por la noche?
+            choices: ['Qu’est-ce que tu fais le soir ?', 'À quelle heure tu dînes ?', 'Qu’est-ce que tu lis le soir ?']
+            answer: Qu’est-ce que tu fais le soir ?
+
+          - id: evening-02
+            type: match
+            pairs:
+                - [ceno, je dîne]
+                - [veo, je vois]
+                - [leo, je lis]
+                - [hago, je fais]
+                - [salgo, je sors]
+
+          - id: evening-03
+            type: gap
+            text: Por la noche ___ la tele.
+            translation: Le soir, je regarde la télé.
+            choices: [veo, ve, ves]
+            answers: [veo]
+
+          - id: evening-04
+            type: translate
+            from: es
+            prompt: Ceno a las nueve con mi familia.
+            answers:
+                - Je [dîne|soupe] à neuf heures avec ma famille.
+                - Je [dîne|soupe] avec ma famille à neuf heures.
+
+          - id: evening-05
+            type: build
+            from: fr
+            prompt: Le vendredi, je sors avec mes amis.
+            answer: Los viernes salgo con mis amigos.
+            answers: [Salgo con mis amigos los viernes.]
+            distractors: [sale, mi]
+
+          - id: evening-06
+            type: listen
+            mode: type
+            text: Leo un libro antes de dormir.
+            translation: Je lis un livre avant de dormir.
+
+          - id: evening-07
+            type: translate
+            from: fr
+            prompt: Je suis fatigué.
+            answers: ['[Yo |]estoy cansado.']
+
+          - id: evening-08
+            type: gap
+            text: Mi madre está muy ___.
+            translation: Ma mère est très fatiguée.
+            choices: [cansada, cansado]
+            answers: [cansada]
+
+          - id: evening-09
+            type: translate
+            from: fr
+            prompt: Qu’est-ce que tu fais ?
+            answers: ['¿Qué haces[ tú|]?']
+
+          - id: evening-10
+            type: choose
+            from: fr
+            prompt: Il regarde la télé tous les jours.
+            choices: [Ve la tele todos los días., Veo la tele todos los días., Ves la tele todos los días.]
+            answer: Ve la tele todos los días.
+
+          - id: evening-11
+            type: translate
+            from: es
+            prompt: ¿Lees mucho?
+            answers: ['[Tu lis|Est-ce que tu lis|Lis-tu] beaucoup ?']
+
+          - id: evening-12
+            type: speak
+            text: Ceno, veo la tele y me acuesto.
+            translation: Je dîne, je regarde la télé et je me couche.
+
+reading:
+    title: Un día de Mateo
+    text: |
+        Me llamo Mateo. Soy cocinero y trabajo en un restaurante en Valencia.
+        De lunes a viernes me despierto a las ocho. Me levanto, me ducho y desayuno café con tostadas en casa.
+        Mi trabajo empieza a las doce. Normalmente vuelvo a casa a las cuatro y duermo una hora. Por la noche trabajo de las siete a las once.
+        Ceno tarde, a las once y media, y me acuesto a la una. Estoy muy cansado, pero me gusta mucho mi trabajo.
+        Los sábados y los domingos no trabajo. A veces salgo con mis amigos, y a veces leo un libro o veo la tele. ¡Nunca me levanto temprano el fin de semana!
+        ¿Y tú? ¿A qué hora te levantas? ¿Qué haces por la noche?
+
+test:
+    - id: routine-test-01
+      type: choose
+      prompt: Me acuesto a las doce.
+      choices: [Je me couche à minuit., Je me lève à midi., Je dîne à minuit.]
+      answer: Je me couche à minuit.
+
+    - id: routine-test-02
+      type: gap
+      text: ¿A qué hora ___ tú?
+      translation: À quelle heure tu rentres, toi ?
+      choices: [vuelves, vuelvo, volvemos]
+      answers: [vuelves]
+
+    - id: routine-test-03
+      type: translate
+      from: fr
+      prompt: Je me lève toujours tôt.
+      answers: ['[Yo |]siempre me levanto temprano.', '[Yo |]me levanto siempre temprano.']
+
+    - id: routine-test-04
+      type: translate
+      from: es
+      prompt: Mi hermano nunca lee.
+      answers: [Mon frère ne lit jamais.]
+
+    - id: routine-test-05
+      type: build
+      from: fr
+      prompt: Elle dort huit heures.
+      answer: Ella duerme ocho horas.
+      distractors: [duermo, duermes]
+
+    - id: routine-test-06
+      type: listen
+      mode: type
+      text: Normalmente ceno a las nueve.
+      translation: D’habitude, je dîne à neuf heures.
+      answers: [Normalmente ceno a las 9.]
+
+    - id: routine-test-07
+      type: choose
+      from: fr
+      prompt: Je sors le samedi.
+      choices: [Salgo los sábados., Sales los sábados., Sale los sábados.]
+      answer: Salgo los sábados.
+
+    - id: routine-test-08
+      type: gap
+      text: Mi madre ___ levanta a las siete.
+      translation: Ma mère se lève à sept heures.
+      choices: [se, me, te]
+      answers: [se]
+
+    - id: routine-test-09
+      type: translate
+      from: fr
+      prompt: Qu’est-ce que tu fais le dimanche ?
+      answers: ['¿Qué haces[ tú|] los domingos?', 'Los domingos, ¿qué haces[ tú|]?']
+
+    - id: routine-test-10
+      type: translate
+      from: es
+      prompt: Mi clase empieza a las ocho y media.
+      answers: ['Mon cours commence à huit heures [et demie|trente].']
