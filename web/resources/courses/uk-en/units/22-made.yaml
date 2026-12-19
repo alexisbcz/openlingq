@@ -1,0 +1,991 @@
+id: made
+title: 'Made in Ukraine'
+description: 'Say what has been done without saying who did it, read signs and notices, and learn the history of Lviv.'
+cefr: B1
+
+words:
+    # Lesson closed
+    - { text: 'зачи́нений', gloss: 'closed; shut (with a masculine word)' }
+    - { text: 'зачи́нена', gloss: 'closed; shut (with a feminine word)', lemma: 'зачи́нений' }
+    - { text: 'зачи́нене', gloss: 'closed; shut (with a neuter word)', lemma: 'зачи́нений' }
+    - { text: 'зачи́нені', gloss: 'closed; shut (plural)', lemma: 'зачи́нений' }
+    - { text: 'відчи́нений', gloss: 'open (a door, a window; with a masculine word)' }
+    - { text: 'відчи́нене', gloss: 'open (with a neuter word)', lemma: 'відчи́нений' }
+    - { text: 'відчи́нені', gloss: 'open (plural)', lemma: 'відчи́нений' }
+    - { text: 'відкри́тий', gloss: 'open (with a masculine word)' }
+    - { text: 'відкри́та', gloss: 'open (with a feminine word)', lemma: 'відкри́тий' }
+    - { text: 'зро́блений', gloss: 'made; done (with a masculine word)' }
+    - { text: 'зро́блена', gloss: 'made; done (with a feminine word)', lemma: 'зро́блений' }
+    - { text: 'напи́саний', gloss: 'written (with a masculine word)' }
+    - { text: 'напи́сана', gloss: 'written (with a feminine word)', lemma: 'напи́саний' }
+    - { text: 'заброньо́ваний', gloss: 'booked; reserved (with a masculine word)' }
+    - { text: 'заброньо́вана', gloss: 'booked; reserved (with a feminine word)', lemma: 'заброньо́ваний' }
+    - { text: 'заброньо́вані', gloss: 'booked; reserved (plural)', lemma: 'заброньо́ваний' }
+    - { text: 'про́даний', gloss: 'sold (with a masculine word)' }
+    - { text: 'про́дані', gloss: 'sold (plural)', lemma: 'про́даний' }
+    - { text: 'вручну́', gloss: 'by hand' }
+    - { text: 'зачи́нено', gloss: 'closed (it is closed; on signs)' }
+    - { text: 'чому́', gloss: 'why' }
+    # Lesson signs
+    - { text: 'відчи́нено', gloss: 'open (it is open; on signs)' }
+    - { text: 'заборо́нено', gloss: 'forbidden; not allowed (it is forbidden)' }
+    - { text: 'дозво́лено', gloss: 'allowed; permitted (it is allowed)' }
+    - { text: 'паля́ти', gloss: 'to smoke' }
+    - { text: 'зро́блено', gloss: 'made; done (it has been done)' }
+    - { text: 'про́дано', gloss: 'sold (it has been sold)' }
+    - { text: 'скасо́вано', gloss: 'cancelled (it has been cancelled)' }
+    - { text: 'скасо́вана', gloss: 'cancelled (with a feminine word)', lemma: 'скасо́ваний' }
+    - { text: 'скасо́ваний', gloss: 'cancelled' }
+    - { text: 'пого́ду', gloss: 'weather (as the object: че́рез пого́ду, because of the weather)', lemma: 'пого́да' }
+    - { text: 'заборо́нена', gloss: 'forbidden (with a feminine word)', lemma: 'заборо́нений' }
+    - { text: 'заборо́нений', gloss: 'forbidden; banned' }
+    - { text: 'пали́ти', gloss: 'to smoke; to burn' }
+    - { text: 'відкри́то', gloss: 'open; opened (it has been opened)' }
+    - { text: 'вхід', gloss: 'entrance; entry; way in' }
+    - { text: 'ви́хід', gloss: 'exit; way out' }
+    - { text: 'фотографува́ти', gloss: 'to take photos; to photograph' }
+    - { text: 'рейс', gloss: 'flight; trip (a scheduled service)' }
+    - { text: 'ремо́нт', gloss: 'repairs; renovation' }
+    - { text: 'ремо́нту', gloss: 'repairs (genitive)', lemma: 'ремо́нт' }
+    - { text: 'скасува́ти', gloss: 'to cancel' }
+    - { text: 'деся́тої', gloss: "ten (genitive: з деся́тої, from ten o'clock)", lemma: 'деся́та' }
+    - { text: 'шо́стої', gloss: "six (genitive: до шо́стої, until six o'clock)", lemma: 'шо́ста' }
+    # Lesson they-sell
+    - { text: 'продаю́ть', gloss: 'they sell; (it is) sold', lemma: 'продава́ти' }
+    - { text: 'продава́ти', gloss: 'to sell' }
+    - { text: 'продаю́ться', gloss: 'are sold', lemma: 'продава́тися' }
+    - { text: 'продава́тися', gloss: 'to be sold; to be for sale' }
+    - { text: 'весі́лля', gloss: 'wedding' }
+    - { text: 'вкра́ли', gloss: 'stole; (it was) stolen', lemma: 'вкра́сти' }
+    - { text: 'вкра́сти', gloss: 'to steal' }
+    - { text: 'гамане́ць', gloss: 'wallet; purse' }
+    - { text: 'полаго́дили', gloss: 'repaired; fixed (several people; it was fixed)', lemma: 'полаго́дити' }
+    - { text: 'полаго́дити', gloss: 'to repair; to fix' }
+    - { text: 'звільни́ли', gloss: 'fired; dismissed (several people; someone was fired)', lemma: 'звільни́ти' }
+    - { text: 'звільни́ти', gloss: 'to dismiss; to fire; to free' }
+    - { text: 'звільни́в', gloss: 'fired; dismissed (a man)', lemma: 'звільни́ти' }
+    - { text: 'па́лять', gloss: 'they smoke; (people) smoke', lemma: 'паля́ти' }
+    - { text: 'запро́шують', gloss: 'they invite; (you are) invited', lemma: 'запро́шувати' }
+    - { text: 'запро́шувати', gloss: 'to invite (again and again)' }
+    - { text: 'запро́шую', gloss: 'I invite', lemma: 'запро́шувати' }
+    - { text: 'вкрав', gloss: 'stole (a man)', lemma: 'вкра́сти' }
+    - { text: 'па́лить', gloss: 'smokes (he; she)', lemma: 'паля́ти' }
+    - { text: 'запроси́в', gloss: 'invited (a man)', lemma: 'запроси́ти' }
+    - { text: 'сві́жі', gloss: 'fresh (plural)', lemma: 'сві́жий' }
+    - { text: 'сві́жий', gloss: 'fresh' }
+    # Lesson is-sold
+    - { text: 'продає́ться', gloss: 'is sold; is for sale', lemma: 'продава́тися' }
+    - { text: 'ка́сі', gloss: 'box office; ticket office; till (after в)', lemma: 'ка́са' }
+    - { text: 'ка́са', gloss: 'box office; ticket office; till' }
+    - { text: 'пи́шеться', gloss: 'is written; is spelt', lemma: 'писа́тися' }
+    - { text: 'писа́тися', gloss: 'to be written; to be spelt' }
+    - { text: 'вимовля́ється', gloss: 'is pronounced', lemma: 'вимовля́тися' }
+    - { text: 'вимовля́тися', gloss: 'to be pronounced' }
+    - { text: 'відчиня́ється', gloss: 'opens (itself; it opens)', lemma: 'відчиня́тися' }
+    - { text: 'відчиня́тися', gloss: 'to open (itself)' }
+    - { text: 'зачиня́ється', gloss: 'closes (itself; it closes)', lemma: 'зачиня́тися' }
+    - { text: 'зачиня́тися', gloss: 'to close (itself)' }
+    - { text: 'перекла́дається', gloss: 'is translated', lemma: 'переклада́тися' }
+    - { text: 'переклада́тися', gloss: 'to be translated' }
+    - { text: 'ро́биться', gloss: 'is done; is made', lemma: 'роби́тися' }
+    - { text: 'роби́тися', gloss: 'to be done; to be made' }
+    - { text: 'відчиня́ються', gloss: 'open (themselves; they open)', lemma: 'відчиня́тися' }
+    - { text: 'відчини́ла', gloss: 'opened (a woman)', lemma: 'відчини́ти' }
+    - { text: 'вимовля́ю', gloss: 'I pronounce', lemma: 'вимовля́ти' }
+    - { text: 'вимовля́ти', gloss: 'to pronounce' }
+    - { text: 'імʼя́', gloss: 'name; first name' }
+    - { text: 'прі́звище', gloss: 'surname; family name' }
+    - { text: 'буряка́', gloss: 'beetroot (genitive)', lemma: 'буря́к' }
+    - { text: 'відчини́в', gloss: 'opened (a man)', lemma: 'відчини́ти' }
+    - { text: 'відкрива́ється', gloss: 'opens (itself; it opens)', lemma: 'відкрива́тися' }
+    - { text: 'відкрива́тися', gloss: 'to open (itself)' }
+    # Lesson history
+    - { text: 'трина́дцятому', gloss: 'thirteenth (after в, на)', lemma: 'трина́дцятий' }
+    - { text: 'трина́дцятий', gloss: 'thirteenth' }
+    - { text: 'двадця́тому', gloss: 'twentieth (after в, на)', lemma: 'двадця́тий' }
+    - { text: 'девʼятна́дцятому', gloss: 'nineteenth (after в, на)', lemma: 'девʼятна́дцятий' }
+    - { text: 'девʼятна́дцятий', gloss: 'nineteenth' }
+    - { text: 'засно́ваний', gloss: 'founded (with a masculine word)' }
+    - { text: 'засно́ване', gloss: 'founded (with a neuter word)', lemma: 'засно́ваний' }
+    - { text: 'побудо́ваний', gloss: 'built (with a masculine word)' }
+    - { text: 'побудо́вана', gloss: 'built (with a feminine word)', lemma: 'побудо́ваний' }
+    - { text: 'на́званий', gloss: 'named; called (with a masculine word)' }
+    - { text: 'на́зване', gloss: 'named; called (with a neuter word)', lemma: 'на́званий' }
+    - { text: 'на́звана', gloss: 'named; called (with a feminine word)', lemma: 'на́званий' }
+    - { text: 'на честь', gloss: 'in honour of; named after' }
+    - { text: 'си́на', gloss: 'son (genitive)', lemma: 'син' }
+    - { text: 'коро́ля', gloss: 'king (genitive)', lemma: 'коро́ль' }
+    - { text: 'коро́ль', gloss: 'king' }
+    - { text: 'істо́рії', gloss: 'history (genitive)', lemma: 'істо́рія' }
+    - { text: 'о́пери', gloss: 'opera (genitive: теа́тр о́пери, opera house)', lemma: 'о́пера' }
+    - { text: 'о́пера', gloss: 'opera' }
+    - { text: 'пло́ща', gloss: 'square (in a town)' }
+    - { text: 'ра́туша', gloss: 'town hall' }
+    - { text: 'шістна́дцятому', gloss: 'sixteenth (after в, на)', lemma: 'шістна́дцятий' }
+    - { text: 'шістна́дцятий', gloss: 'sixteenth' }
+    - { text: 'побудо́вали', gloss: 'built (several people; it was built)', lemma: 'побудува́ти' }
+    - { text: 'поча́тку', gloss: 'beginning (after на: на поча́тку, at the beginning)', lemma: 'поча́ток' }
+    - { text: 'поча́ток', gloss: 'beginning; start' }
+    - { text: 'побудо́вано', gloss: 'built (it has been built)' }
+    - { text: 'пло́щі', gloss: 'square (after на)', lemma: 'пло́ща' }
+    - { text: 'ціка́влюся', gloss: "I'm interested (in)", lemma: 'ціка́витися' }
+    - { text: 'істо́рією', gloss: 'history (instrumental: ціка́витися істо́рією)', lemma: 'істо́рія' }
+    - { text: 'назва́ли', gloss: 'named; called (several people; it was named)', lemma: 'назва́ти' }
+    - { text: 'назва́ти', gloss: 'to name; to call' }
+    - { text: 'цьо́му', gloss: 'this (to this; with a masculine or neuter word)', lemma: 'цей' }
+    - { text: 'вісімсо́т', gloss: 'eight hundred' }
+    - { text: 'уже́', gloss: 'already (after a consonant)', lemma: 'вже' }
+    - { text: 'ро́ці', gloss: 'year (after в: в 1900 ро́ці, in 1900)', lemma: 'рік' }
+    - { text: 'своє́ю', gloss: "its own; one's own (instrumental, with a feminine word)", lemma: 'свій' }
+    - { text: 'зга́дано', gloss: 'mentioned (it was mentioned)' }
+    - { text: 'сувені́рах', gloss: 'souvenirs (after на)', lemma: 'сувені́р' }
+    - { text: 'сувені́р', gloss: 'souvenir' }
+    - { text: 'найкраси́віших', gloss: 'the most beautiful (genitive plural)', lemma: 'найкраси́віший' }
+    - { text: 'найкраси́віший', gloss: 'the most beautiful' }
+    - { text: 'засно́вав', gloss: 'founded (a man)', lemma: 'заснува́ти' }
+    - { text: 'заснува́ти', gloss: 'to found' }
+    - { text: 'упе́рше', gloss: 'for the first time (after a consonant)', lemma: 'впе́рше' }
+    - { text: 'літо́писі', gloss: 'chronicle (after в)', lemma: 'лі́топис' }
+    - { text: 'лі́топис', gloss: 'chronicle' }
+    - { text: 'си́мвол', gloss: 'symbol' }
+    - { text: 'скрізь', gloss: 'everywhere' }
+    - { text: 'буди́нках', gloss: 'buildings; houses (after на, в)', lemma: 'буди́нок' }
+    - { text: 'пло́щах', gloss: 'squares (after на)', lemma: 'пло́ща' }
+    - { text: 'навко́ло', gloss: 'around' }
+    - { text: 'стари́нні', gloss: 'ancient; old (plural)', lemma: 'стари́нний' }
+    - { text: 'стари́нний', gloss: 'ancient; old' }
+    - { text: 'ко́жної', gloss: 'each; every (genitive, with a feminine word)', lemma: 'ко́жен' }
+    - { text: 'вне́сено', gloss: 'entered; included (it was entered)' }
+    - { text: 'спи́ску', gloss: 'list (genitive)', lemma: 'спи́сок' }
+    - { text: 'спи́сок', gloss: 'list' }
+    - { text: 'спа́дщини', gloss: 'heritage (genitive)', lemma: 'спа́дщина' }
+    - { text: 'спа́дщина', gloss: 'heritage' }
+    - { text: 'перли́на', gloss: 'pearl' }
+    - { text: 'бале́ту', gloss: 'ballet (genitive)', lemma: 'бале́т' }
+    - { text: 'бале́т', gloss: 'ballet' }
+    - { text: 'тури́стам', gloss: 'tourists (to the tourists)', lemma: 'тури́ст' }
+    - { text: 'відо́мий', gloss: 'known; famous' }
+    - { text: 'ка́вою', gloss: 'coffee (instrumental)', lemma: 'ка́ва' }
+    - { text: 'кі́лька', gloss: 'several; a few' }
+    - { text: 'столі́ть', gloss: 'centuries (genitive)', lemma: 'столі́ття' }
+    - { text: 'всю́ди', gloss: 'everywhere' }
+    - { text: 'улю́блену', gloss: 'favourite (with a feminine word, as the object)', lemma: 'улю́блений' }
+    - { text: 'ва́рять', gloss: 'they brew; they cook', lemma: 'вари́ти' }
+    - { text: 'лев', gloss: 'lion' }
+    - { text: 'ле́вів', gloss: 'lions (as the object; genitive)', lemma: 'лев' }
+    - { text: 'камʼяни́ці', gloss: 'old stone town houses', lemma: 'камʼяни́ця' }
+    - { text: 'камʼяни́ця', gloss: 'old stone town house (in Lviv)' }
+    - { text: 'Всесві́тньої', gloss: 'World (genitive: Всесві́тньої спа́дщини, of World Heritage)', lemma: 'всесві́тній' }
+    - { text: 'всесві́тній', gloss: 'world; worldwide' }
+    - { text: 'ка́вʼярню', gloss: 'café; coffee house (as the object)', lemma: 'ка́вʼярня' }
+    - { text: 'ка́вʼярня', gloss: 'café; coffee house' }
+    - { text: 'столі́ттях', gloss: 'centuries (after в)', lemma: 'столі́ття' }
+
+lessons:
+    - id: closed
+      title: 'The shop is closed'
+      tip: >-
+          Many past participles work as plain adjectives and agree like them: зачи́нений магази́н, зачи́нена апте́ка,
+          зачи́нене вікно́, зачи́нені две́рі. They come from perfective verbs with -ений, -аний or -тий: зачини́ти gives
+          зачи́нений, зроби́ти gives зро́блений, написа́ти gives напи́саний, відкри́ти gives відкри́тий.
+      words:
+          [
+              'зачи́нений',
+              'зачи́нена',
+              'зачи́нене',
+              'зачи́нені',
+              'відчи́нений',
+              'відчи́нене',
+              'відчи́нені',
+              'відкри́тий',
+              'відкри́та',
+              'зро́блений',
+              'зро́блена',
+              'напи́саний',
+              'напи́сана',
+              'заброньо́ваний',
+              'заброньо́вана',
+              'заброньо́вані',
+              'про́даний',
+              'про́дані',
+              'вручну́',
+              'зачи́нено',
+              'чому́',
+          ]
+      exercises:
+          - id: closed-01
+            type: choose
+            prompt: 'Апте́ка вже́ зачи́нена.'
+            choices: ['The pharmacy is already closed.', 'The pharmacy is already open.', 'The pharmacy closes soon.']
+            answer: 'The pharmacy is already closed.'
+
+          - id: closed-02
+            type: gap
+            text: 'Вікно́ ___.'
+            translation: 'The window is open.'
+            choices: ['відчи́нений', 'відчи́нене', 'відчи́нені']
+            answers: ['відчи́нене']
+
+          - id: closed-03
+            type: gap
+            text: 'Цей сто́лик ___.'
+            translation: 'This table is reserved.'
+            choices: ['заброньо́вана', 'заброньо́вані', 'заброньо́ваний']
+            answers: ['заброньо́ваний']
+
+          - id: closed-04
+            type: match
+            pairs:
+                - ['зачи́нений', 'closed']
+                - ['відчи́нений', 'open']
+                - ['зро́блений', 'made']
+                - ['напи́саний', 'written']
+                - ['про́даний', 'sold']
+
+          - id: closed-05
+            type: translate
+            from: uk
+            prompt: 'Усі́ квитки́ вже́ про́дані.'
+            answers:
+                [
+                    'All the tickets are already sold.',
+                    'All the tickets have already been sold.',
+                    'All tickets are already sold.',
+                    'All tickets have already been sold.',
+                    'The tickets are all sold out already.',
+                    'All the tickets are already sold out.',
+                ]
+
+          - id: closed-06
+            type: translate
+            from: en
+            prompt: 'The door is closed.'
+            answers: ['Две́рі зачи́нені.', 'Две́рі зачи́нено.']
+
+          - id: closed-07
+            type: listen
+            mode: pick
+            text: 'Ця кни́га напи́сана украї́нською.'
+            translation: 'This book is written in Ukrainian.'
+            choices:
+                ['Ця кни́га напи́сана украї́нською.', 'Ця кни́га напи́сана англі́йською.', 'Цей лист напи́саний украї́нською.']
+
+          - id: closed-08
+            type: build
+            from: en
+            prompt: 'The museum is open on Sundays.'
+            answer: 'Музе́й відкри́тий у неді́лю.'
+            answers: ['У неді́лю музе́й відкри́тий.', 'Музе́й у неді́лю відкри́тий.']
+            distractors: ['відкри́та', 'зачи́нений']
+
+          - id: closed-09
+            type: translate
+            from: en
+            prompt: 'This sweater is handmade.'
+            answers: ['Цей светр зро́блений вручну́.']
+
+          - id: closed-10
+            type: translate
+            from: uk
+            prompt: 'Чому́ магази́н зачи́нений? Сього́дні ж вівто́рок!'
+            answers:
+                [
+                    "Why is the shop closed? It's Tuesday today!",
+                    'Why is the shop closed? Today is Tuesday!',
+                    "Why's the shop closed? It's Tuesday today!",
+                    "Why is the store closed? It's Tuesday today!",
+                    'Why is the store closed? Today is Tuesday!',
+                ]
+
+          - id: closed-11
+            type: choose
+            from: en
+            prompt: 'a written letter'
+            choices: ['напи́сана лист', 'напи́саний лист', 'написа́ти лист']
+            answer: 'напи́саний лист'
+
+          - id: closed-12
+            type: speak
+            text: 'Банк зачи́нений.'
+            translation: 'The bank is closed.'
+
+    - id: signs
+      title: 'Signs and notices'
+      tip: >-
+          A form in -но or -то says "it has been done" with no subject at all, and is what you read on signs: Зачи́нено,
+          "Closed"; Відчи́нено, "Open"; Паля́ти заборо́нено, "No smoking"; Зро́блено в Украї́ні, "Made in Ukraine". The
+          object stays in the accusative: Кварти́ру про́дано, "The flat has been sold". For the past add було́: Мі́сто
+          було́ засно́вано…
+      words:
+          [
+              'відчи́нено',
+              'заборо́нено',
+              'дозво́лено',
+              'паля́ти',
+              'зро́блено',
+              'про́дано',
+              'скасо́вано',
+              'скасо́вана',
+              'скасо́ваний',
+              'пого́ду',
+              'заборо́нена',
+              'заборо́нений',
+              'пали́ти',
+              'відкри́то',
+              'вхід',
+              'ви́хід',
+              'фотографува́ти',
+              'рейс',
+              'ремо́нт',
+              'ремо́нту',
+              'скасува́ти',
+              'деся́тої',
+              'шо́стої',
+          ]
+      exercises:
+          - id: signs-01
+            type: choose
+            prompt: 'Паля́ти заборо́нено.'
+            choices: ['Smoking is allowed.', 'Please smoke outside.', 'No smoking.']
+            answer: 'No smoking.'
+
+          - id: signs-02
+            type: gap
+            text: 'Магази́н ___ на ремо́нт.'
+            translation: 'The shop is closed for renovation.'
+            choices: ['зачи́нено', 'зачи́нена', 'зачини́ти']
+            answers: ['зачи́нено']
+
+          - id: signs-03
+            type: gap
+            text: 'Рейс до Льво́ва ___.'
+            translation: 'The flight to Lviv has been cancelled.'
+            choices: ['скасо́вана', 'скасо́вано', 'скасува́ти']
+            answers: ['скасо́вано']
+
+          - id: signs-04
+            type: match
+            pairs:
+                - ['вхід', 'entrance']
+                - ['ви́хід', 'exit']
+                - ['заборо́нено', 'forbidden']
+                - ['дозво́лено', 'allowed']
+                - ['скасо́вано', 'cancelled']
+
+          - id: signs-05
+            type: translate
+            from: uk
+            prompt: 'Вхід ві́льний, фотографува́ти дозво́лено.'
+            answers:
+                [
+                    'Entry is free, taking photos is allowed.',
+                    'Admission is free, photography is allowed.',
+                    'Entry is free and taking photos is allowed.',
+                    'Admission is free and photography is allowed.',
+                    'Entry is free, photos are allowed.',
+                    'Entry is free, photography is allowed.',
+                ]
+
+          - id: signs-06
+            type: translate
+            from: en
+            prompt: 'Made in Ukraine'
+            answers: ['Зро́блено в Украї́ні']
+
+          - id: signs-07
+            type: listen
+            mode: pick
+            text: 'Усе́ вже́ зро́блено.'
+            translation: 'Everything has already been done.'
+            choices: ['Нічо́го ще не зро́блено.', 'Усе́ вже́ про́дано.', 'Усе́ вже́ зро́блено.']
+
+          - id: signs-08
+            type: build
+            from: en
+            prompt: 'The flat has already been sold.'
+            answer: 'Кварти́ру вже́ про́дано.'
+            answers: ['Кварти́ру про́дано вже́.', 'Вже́ кварти́ру про́дано.']
+            distractors: ['кварти́ра', 'про́даний']
+
+          - id: signs-09
+            type: translate
+            from: en
+            prompt: 'Where is the exit?'
+            answers: ['Де ви́хід?', 'А де ви́хід?']
+
+          - id: signs-10
+            type: translate
+            from: uk
+            prompt: 'Музе́й відкри́то з деся́тої до шо́стої.'
+            answers:
+                [
+                    'The museum is open from ten to six.',
+                    'The museum is open from ten till six.',
+                    'The museum is open from ten until six.',
+                    'The museum is open from 10 to 6.',
+                ]
+
+          - id: signs-11
+            type: choose
+            from: en
+            prompt: 'Entry forbidden'
+            choices: ['Вхід заборо́нено', 'Вхід заборо́нена', 'Ви́хід дозво́лено']
+            answer: 'Вхід заборо́нено'
+
+          - id: signs-12
+            type: speak
+            text: 'Фотографува́ти заборо́нено.'
+            translation: 'Taking photos is not allowed.'
+
+    - id: they-sell
+      title: 'They sell tickets here'
+      tip: >-
+          The commonest way to leave out who did it is the "they" form with no вони́: Тут продаю́ть квитки́, "Tickets
+          are sold here"; Мене́ запроси́ли на весі́лля, "I've been invited to a wedding"; Його́ зва́ли Дмитро́, "His
+          name was Dmytro". The person the action happens to goes first, in the accusative.
+      words:
+          [
+              'продаю́ть',
+              'продава́ти',
+              'продаю́ться',
+              'продава́тися',
+              'весі́лля',
+              'вкра́ли',
+              'вкра́сти',
+              'гамане́ць',
+              'полаго́дили',
+              'полаго́дити',
+              'звільни́ли',
+              'звільни́ти',
+              'звільни́в',
+              'па́лять',
+              'запро́шують',
+              'запро́шувати',
+              'запро́шую',
+              'вкрав',
+              'па́лить',
+              'запроси́в',
+              'сві́жі',
+              'сві́жий',
+          ]
+      exercises:
+          - id: they-sell-01
+            type: choose
+            prompt: 'Тут продаю́ть квитки́?'
+            choices: ['Do you buy tickets here?', 'Are tickets sold here?', 'Are the tickets here?']
+            answer: 'Are tickets sold here?'
+
+          - id: they-sell-02
+            type: gap
+            text: 'Ме́не ___ на весі́лля.'
+            translation: "I've been invited to a wedding."
+            choices: ['запроси́в', 'запро́шую', 'запроси́ли']
+            answers: ['запроси́ли']
+
+          - id: they-sell-03
+            type: gap
+            text: 'У ме́не ___ гамане́ць!'
+            translation: 'My wallet has been stolen!'
+            choices: ['вкра́ли', 'вкрав', 'вкра́сти']
+            answers: ['вкра́ли']
+
+          - id: they-sell-04
+            type: match
+            pairs:
+                - ['продава́ти', 'to sell']
+                - ['весі́лля', 'wedding']
+                - ['вкра́сти', 'to steal']
+                - ['гамане́ць', 'wallet']
+                - ['полаго́дити', 'to fix']
+
+          - id: they-sell-05
+            type: translate
+            from: uk
+            prompt: 'Маши́ну вже́ полаго́дили.'
+            answers:
+                [
+                    'The car has already been fixed.',
+                    'The car has already been repaired.',
+                    "They've already fixed the car.",
+                    "The car's already been fixed.",
+                    "They've already repaired the car.",
+                ]
+
+          - id: they-sell-06
+            type: translate
+            from: en
+            prompt: 'Where are the tickets sold?'
+            answers: ['Де продаю́ть квитки́?', 'А де продаю́ть квитки́?', 'Де продаю́ться квитки́?']
+
+          - id: they-sell-07
+            type: listen
+            mode: pick
+            text: 'Тара́са звільни́ли з робо́ти.'
+            translation: 'Taras was fired from his job.'
+            choices: ['Тара́са запроси́ли на робо́ту.', 'Тара́са звільни́ли з робо́ти.', 'Тара́с звільни́в ме́не з робо́ти.']
+
+          - id: they-sell-08
+            type: build
+            from: en
+            prompt: "People don't smoke here."
+            answer: 'Тут не па́лять.'
+            distractors: ['па́лить', 'паля́ти']
+
+          - id: they-sell-09
+            type: translate
+            from: en
+            prompt: "We've been invited to dinner."
+            answers: ['Нас запроси́ли на вече́рю.', 'Нас запроси́ли на обі́д.']
+
+          - id: they-sell-10
+            type: translate
+            from: uk
+            prompt: 'На ри́нку продаю́ть сві́жі о́вочі.'
+            answers:
+                [
+                    'They sell fresh vegetables at the market.',
+                    'Fresh vegetables are sold at the market.',
+                    'At the market they sell fresh vegetables.',
+                    'At the market fresh vegetables are sold.',
+                ]
+
+          - id: they-sell-11
+            type: choose
+            from: en
+            prompt: 'I was told…'
+            choices: ['Я сказа́ла…', 'Мене́ сказа́ли…', 'Мені́ сказа́ли…']
+            answer: 'Мені́ сказа́ли…'
+
+          - id: they-sell-12
+            type: speak
+            text: 'Нас запро́шують на свя́то.'
+            translation: "We're invited to a celebration."
+
+    - id: is-sold
+      title: 'How is it spelt?'
+      tip: >-
+          A verb with -ся can also be passive for things: Квитки́ продаю́ться в ка́сі, "Tickets are sold at the box
+          office"; Як це пи́шеться?, "How is that spelt?"; Як це сло́во вимовля́ється?. Timetables use it too: Музе́й
+          відчиня́ється о деся́тій і зачиня́ється о шо́стій.
+      words:
+          [
+              'продає́ться',
+              'ка́сі',
+              'ка́са',
+              'пи́шеться',
+              'писа́тися',
+              'вимовля́ється',
+              'вимовля́тися',
+              'відчиня́ється',
+              'відчиня́тися',
+              'зачиня́ється',
+              'зачиня́тися',
+              'перекла́дається',
+              'переклада́тися',
+              'ро́биться',
+              'роби́тися',
+              'відчиня́ються',
+              'відчини́ла',
+              'вимовля́ю',
+              'вимовля́ти',
+              'імʼя́',
+              'прі́звище',
+              'буряка́',
+              'відчини́в',
+              'відкрива́ється',
+              'відкрива́тися',
+          ]
+      exercises:
+          - id: is-sold-01
+            type: choose
+            prompt: 'Як це пи́шеться?'
+            choices: ['How is that spelt?', 'How do you say that?', 'Who wrote that?']
+            answer: 'How is that spelt?'
+
+          - id: is-sold-02
+            type: gap
+            text: 'Квитки́ ___ в ка́сі.'
+            translation: 'Tickets are sold at the box office.'
+            choices: ['продає́ться', 'продаю́ться', 'продаю́ть']
+            answers: ['продаю́ться']
+
+          - id: is-sold-03
+            type: gap
+            text: 'Апте́ка ___ о во́сьмій.'
+            translation: 'The pharmacy opens at eight.'
+            choices: ['відчиня́ються', 'відчини́ла', 'відчиня́ється']
+            answers: ['відчиня́ється']
+
+          - id: is-sold-04
+            type: match
+            pairs:
+                - ['пи́шеться', 'is spelt']
+                - ['вимовля́ється', 'is pronounced']
+                - ['продає́ться', 'is for sale']
+                - ['ка́са', 'box office']
+                - ['зачиня́ється', 'closes']
+
+          - id: is-sold-05
+            type: translate
+            from: uk
+            prompt: 'Як перекла́дається це сло́во англі́йською?'
+            answers:
+                [
+                    'How is this word translated into English?',
+                    'How do you translate this word into English?',
+                    'How is this word translated in English?',
+                    'How does this word translate into English?',
+                    'How do you say this word in English?',
+                ]
+
+          - id: is-sold-06
+            type: translate
+            from: en
+            prompt: 'The museum closes at six.'
+            answers: ['Музе́й зачиня́ється о шо́стій.', 'Музе́й зачиня́ється о 6.']
+
+          - id: is-sold-07
+            type: listen
+            mode: pick
+            text: 'Цей буди́нок продає́ться.'
+            translation: 'This house is for sale.'
+            choices: ['Цей буди́нок продає́ться.', 'Цей буди́нок не продає́ться.', 'Ця кварти́ра продає́ться.']
+
+          - id: is-sold-08
+            type: build
+            from: en
+            prompt: 'How is this word pronounced?'
+            answer: 'Як вимовля́ється це сло́во?'
+            answers: ['Як це сло́во вимовля́ється?']
+            distractors: ['вимовля́ю', 'слова́']
+
+          - id: is-sold-09
+            type: translate
+            from: en
+            prompt: 'How is your name spelt? (formal)'
+            answers: ['Як пи́шеться ва́ше імʼя́?', 'Як пи́шеться ва́ше прі́звище?']
+
+          - id: is-sold-10
+            type: translate
+            from: uk
+            prompt: 'Борщ ро́биться з буряка́, капу́сти і карто́плі.'
+            answers:
+                [
+                    'Borscht is made from beetroot, cabbage and potatoes.',
+                    'Borscht is made with beetroot, cabbage and potatoes.',
+                    'Borscht is made of beetroot, cabbage and potatoes.',
+                    'Borscht is made from beets, cabbage and potatoes.',
+                    'Borscht is made with beets, cabbage and potatoes.',
+                ]
+
+          - id: is-sold-11
+            type: choose
+            from: en
+            prompt: 'The shop opens at nine.'
+            choices:
+                ['Магази́н відчиня́ються о девʼя́тій.', 'Магази́н відчиня́ється о девʼя́тій.', 'Магази́н відчини́в о девʼя́тій.']
+            answer: 'Магази́н відчиня́ється о девʼя́тій.'
+
+          - id: is-sold-12
+            type: speak
+            text: 'Як це пи́шеться украї́нською?'
+            translation: 'How is that spelt in Ukrainian?'
+
+    - id: history
+      title: 'History'
+      tip: >-
+          Centuries are ordinals: у трина́дцятому столі́тті, "in the thirteenth century"; written with Roman numerals, у
+          XIII столі́тті. Засно́ваний (founded), побудо́ваний (built) and на́званий на честь (named after) are the words
+          of every guidebook: Мі́сто на́зване на честь си́на кня́зя.
+      words:
+          [
+              'трина́дцятому',
+              'трина́дцятий',
+              'двадця́тому',
+              'девʼятна́дцятому',
+              'девʼятна́дцятий',
+              'засно́ваний',
+              'засно́ване',
+              'побудо́ваний',
+              'побудо́вана',
+              'на́званий',
+              'на́зване',
+              'на́звана',
+              'на честь',
+              'си́на',
+              'коро́ля',
+              'коро́ль',
+              'істо́рії',
+              'о́пери',
+              'о́пера',
+              'пло́ща',
+              'ра́туша',
+              'шістна́дцятому',
+              'шістна́дцятий',
+              'побудо́вали',
+              'поча́тку',
+              'поча́ток',
+              'побудо́вано',
+              'пло́щі',
+              'ціка́влюся',
+              'істо́рією',
+              'назва́ли',
+              'назва́ти',
+              'цьо́му',
+              'вісімсо́т',
+              'уже́',
+              'ро́ці',
+              'своє́ю',
+              'зга́дано',
+              'сувені́рах',
+              'сувені́р',
+              'найкраси́віших',
+              'найкраси́віший',
+              'засно́вав',
+              'заснува́ти',
+              'упе́рше',
+              'літо́писі',
+              'лі́топис',
+              'си́мвол',
+              'скрізь',
+              'буди́нках',
+              'пло́щах',
+              'навко́ло',
+              'стари́нні',
+              'стари́нний',
+              'ко́жної',
+              'вне́сено',
+              'спи́ску',
+              'спи́сок',
+              'спа́дщини',
+              'спа́дщина',
+              'перли́на',
+              'бале́ту',
+              'бале́т',
+              'тури́стам',
+              'відо́мий',
+              'ка́вою',
+              'кі́лька',
+              'столі́ть',
+              'всю́ди',
+              'улю́блену',
+              'ва́рять',
+              'лев',
+              'ле́вів',
+              'камʼяни́ці',
+              'камʼяни́ця',
+              'Всесві́тньої',
+              'всесві́тній',
+              'ка́вʼярню',
+              'ка́вʼярня',
+              'столі́ттях',
+          ]
+      exercises:
+          - id: history-01
+            type: choose
+            prompt: 'Мі́сто засно́ване в трина́дцятому столі́тті.'
+            choices:
+                [
+                    'The city has thirteen centuries of history.',
+                    'The city will be founded in the thirteenth century.',
+                    'The city was founded in the thirteenth century.',
+                ]
+            answer: 'The city was founded in the thirteenth century.'
+
+          - id: history-02
+            type: gap
+            text: 'Мі́сто ___ на честь си́на кня́зя.'
+            translation: "The city is named after the prince's son."
+            choices: ['на́зване', 'на́званий', 'на́звана']
+            answers: ['на́зване']
+
+          - id: history-03
+            type: gap
+            text: 'Ця це́рква ___ в шістна́дцятому столі́тті.'
+            translation: 'This church was built in the sixteenth century.'
+            choices: ['побудо́ваний', 'побудо́вана', 'побудува́ти']
+            answers: ['побудо́вана']
+
+          - id: history-04
+            type: match
+            pairs:
+                - ['засно́ваний', 'founded']
+                - ['побудо́ваний', 'built']
+                - ['на́званий', 'named']
+                - ['коро́ль', 'king']
+                - ['ра́туша', 'town hall']
+
+          - id: history-05
+            type: translate
+            from: uk
+            prompt: 'Теа́тр о́пери побудо́вали на поча́тку двадця́того столі́ття.'
+            answers:
+                [
+                    'The opera house was built at the beginning of the twentieth century.',
+                    'The opera house was built at the start of the twentieth century.',
+                    'They built the opera house at the beginning of the twentieth century.',
+                    'The opera house was built in the early twentieth century.',
+                    'The opera house was built at the beginning of the 20th century.',
+                    'The opera house was built in the early 20th century.',
+                ]
+
+          - id: history-06
+            type: translate
+            from: en
+            prompt: 'This house was built in the nineteenth century.'
+            answers:
+                [
+                    'Цей буди́нок побудо́ваний у девʼятна́дцятому столі́тті.',
+                    'Цей буди́нок побудо́вали в девʼятна́дцятому столі́тті.',
+                    'Цей буди́нок побудо́вали у девʼятна́дцятому столі́тті.',
+                    'Цей буди́нок побудо́ваний в девʼятна́дцятому столі́тті.',
+                    'Цей буди́нок було́ побудо́вано в девʼятна́дцятому столі́тті.',
+                    'Цей буди́нок було́ побудо́вано у девʼятна́дцятому столі́тті.',
+                ]
+
+          - id: history-07
+            type: listen
+            mode: pick
+            text: 'Ра́туша стої́ть на пло́щі Ри́нок.'
+            translation: 'The town hall stands on Rynok Square.'
+            choices: ['Теа́тр стої́ть на пло́щі Ри́нок.', 'Ра́туша стої́ть бі́ля о́пери.', 'Ра́туша стої́ть на пло́щі Ри́нок.']
+
+          - id: history-08
+            type: build
+            from: en
+            prompt: "I'm interested in the history of Lviv."
+            answer: 'Я ціка́влюся істо́рією Льво́ва.'
+            distractors: ['істо́рія', 'ціка́вить']
+
+          - id: history-09
+            type: translate
+            from: en
+            prompt: "The city was named after the king's son."
+            answers: ['Мі́сто на́зване на честь си́на коро́ля.', 'Мі́сто назва́ли на честь си́на коро́ля.']
+
+          - id: history-10
+            type: translate
+            from: uk
+            prompt: 'Цьо́му мі́сту ма́йже вісімсо́т ро́ків.'
+            answers:
+                [
+                    'This city is almost eight hundred years old.',
+                    'This town is almost eight hundred years old.',
+                    'The city is almost eight hundred years old.',
+                    'This city is nearly eight hundred years old.',
+                    'This town is nearly eight hundred years old.',
+                    'The city is nearly eight hundred years old.',
+                ]
+
+          - id: history-11
+            type: choose
+            from: en
+            prompt: 'in the twentieth century'
+            choices: ['у двадця́тому столі́тті', 'у двадця́тий столі́ття', 'у двадця́ть столі́ттях']
+            answer: 'у двадця́тому столі́тті'
+
+          - id: history-12
+            type: speak
+            text: 'Цей собо́р побудо́вали ду́же давно́.'
+            translation: 'This cathedral was built a very long time ago.'
+
+reading:
+    title: 'Істо́рія Льво́ва'
+    text: |
+        Львів — одне́ з найкраси́віших міст Украї́ни. Його́ істо́рія ду́же ціка́ва.
+        Мі́сто засно́вав коро́ль Дани́ло Гали́цький у трина́дцятому столі́тті. Упе́рше Львів зга́дано в літо́писі 1256 ро́ку. Мі́сто на́зване на честь си́на Дани́ла — Ле́ва. Тому́ си́мвол Льво́ва — лев. Ле́вів тут мо́жна поба́чити скрізь: на буди́нках, на пло́щах, на сувені́рах.
+        У це́нтрі мі́ста є пло́ща Ри́нок. Тут стої́ть ра́туша, яку́ побудо́вали в девʼятна́дцятому столі́тті. Навко́ло пло́щі — стари́нні камʼяни́ці, і в ко́жної своя́ істо́рія. Ста́ре мі́сто Льво́ва вне́сено до спи́ску Всесві́тньої спа́дщини ЮНЕ́СКО.
+        Ще одна́ перли́на мі́ста — Теа́тр о́пери та бале́ту. Його́ відкри́ли в 1900 ро́ці. Вели́кий і га́рний, він ду́же подо́бається тури́стам.
+        А ще Львів відо́мий своє́ю ка́вою. Ка́жуть, що ка́ву тут пʼю́ть уже́ кі́лька столі́ть. Сього́дні її́ пʼю́ть усі́ і всю́ди. Е́мма вже́ ма́є свою́ улю́блену ка́вʼярню, де ка́ву ва́рять са́ме так, як вона́ лю́бить.
+
+test:
+    - id: made-test-01
+      type: choose
+      prompt: 'Магази́н зачи́нений.'
+      choices: ['The shop is open.', 'The shop is closed.', 'The shop closes at six.']
+      answer: 'The shop is closed.'
+
+    - id: made-test-02
+      type: gap
+      text: 'Ця кни́га ___ украї́нською.'
+      translation: 'This book is written in Ukrainian.'
+      choices: ['напи́саний', 'написа́ла', 'напи́сана']
+      answers: ['напи́сана']
+
+    - id: made-test-03
+      type: translate
+      from: uk
+      prompt: 'Тут продаю́ть сві́жий хліб.'
+      answers:
+          [
+              'Fresh bread is sold here.',
+              'They sell fresh bread here.',
+              'Here they sell fresh bread.',
+              'Here fresh bread is sold.',
+          ]
+
+    - id: made-test-04
+      type: translate
+      from: en
+      prompt: 'No smoking.'
+      answers: ['Паля́ти заборо́нено.', 'Тут паля́ти заборо́нено.', 'Не пали́ти!']
+
+    - id: made-test-05
+      type: gap
+      text: 'Як це ___?'
+      translation: 'How is that spelt?'
+      choices: ['пи́шеться', 'пи́шуть', 'писа́ти']
+      answers: ['пи́шеться']
+
+    - id: made-test-06
+      type: listen
+      mode: pick
+      text: 'Мене́ запроси́ли на весі́лля.'
+      translation: "I've been invited to a wedding."
+      choices: ['Мене́ запроси́ли на вече́рю.', 'Мене́ запроси́ли на весі́лля.', 'Я запроси́ла їх на весі́лля.']
+
+    - id: made-test-07
+      type: build
+      from: en
+      prompt: 'The city was founded in the thirteenth century.'
+      answer: 'Мі́сто засно́ване в трина́дцятому столі́тті.'
+      answers: ['В трина́дцятому столі́тті мі́сто засно́ване.']
+      distractors: ['засно́ваний', 'столі́ття']
+
+    - id: made-test-08
+      type: choose
+      from: en
+      prompt: 'Entrance'
+      choices: ['Ви́хід', 'Вхід заборо́нено', 'Вхід']
+      answer: 'Вхід'
+
+    - id: made-test-09
+      type: translate
+      from: uk
+      prompt: 'Рейс скасо́вано че́рез пого́ду.'
+      answers:
+          [
+              'The flight has been cancelled because of the weather.',
+              'The flight was cancelled because of the weather.',
+              'The flight has been cancelled due to the weather.',
+              'The flight was cancelled due to the weather.',
+              "The flight's been cancelled because of the weather.",
+          ]
+
+    - id: made-test-10
+      type: listen
+      mode: type
+      text: 'Зро́блено в Украї́ні.'
+      translation: 'Made in Ukraine.'
+
+    - id: made-test-11
+      type: translate
+      from: en
+      prompt: 'The museum opens at ten.'
+      answers:
+          [
+              'Музе́й відчиня́ється о деся́тій.',
+              'Музе́й відкрива́ється о деся́тій.',
+              'Музе́й відчиня́ється о 10.',
+              'Музе́й відкрива́ється о 10.',
+          ]
