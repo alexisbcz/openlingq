@@ -1,0 +1,950 @@
+id: comparisons
+title: 'Plus grand, meilleur, le meilleur'
+description: 'Comparer des gens, des lieux et des choses, dire ce qui est le meilleur, et peser le pour et le contre de la ville et du village : comparatifs, superlatifs et τόσο… όσο.'
+cefr: B1
+
+words:
+    # Lesson more-than
+    - { text: ψηλός, gloss: 'grand (de taille) ; haut' }
+    - { text: ψηλή, gloss: 'grande ; haute (avec les mots féminins)', lemma: ψηλός }
+    - { text: ψηλό, gloss: 'grand ; haut (avec les mots neutres)', lemma: ψηλός }
+    - { text: κοντός, gloss: 'petit (de taille)' }
+    - { text: κοντή, gloss: 'petite (de taille ; avec les mots féminins)', lemma: κοντός }
+    - { text: γρήγορος, gloss: 'rapide' }
+    - { text: γρήγορο, gloss: 'rapide (avec les mots neutres)', lemma: γρήγορος }
+    - { text: μένα, gloss: 'moi (après une préposition : από μένα, για μένα)' }
+    - { text: σένα, gloss: 'toi (après une préposition : από σένα, για σένα)' }
+    - { text: αυτόν, gloss: 'lui ; celui-ci (après un verbe ou une préposition)', lemma: αυτός }
+    - { text: αυτήν, gloss: 'elle ; celle-ci (après un verbe ou une préposition)', lemma: αυτή }
+    - { text: λιγότερο, gloss: 'moins' }
+    - { text: ακριβή, gloss: 'chère (avec les mots féminins)', lemma: ακριβός }
+    - { text: φτηνή, gloss: 'bon marché (avec les mots féminins)', lemma: φτηνός }
+    - { text: γρηγορότερος, gloss: 'plus rapide', lemma: γρήγορος }
+    - { text: γρηγορότερη, gloss: 'plus rapide (avec les mots féminins)', lemma: γρήγορος }
+    - { text: γρήγορη, gloss: 'rapide (avec les mots féminins)', lemma: γρήγορος }
+    - { text: ψηλότερη, gloss: 'plus grande ; plus haute (avec les mots féminins)', lemma: ψηλός }
+
+    # Lesson bigger
+    - { text: μεγαλύτερος, gloss: 'plus grand ; plus âgé', lemma: μεγάλος }
+    - { text: μεγαλύτερη, gloss: 'plus grande ; plus âgée (avec les mots féminins)', lemma: μεγάλος }
+    - { text: μικρότερος, gloss: 'plus petit ; plus jeune', lemma: μικρός }
+    - { text: μικρότερη, gloss: 'plus petite ; plus jeune (avec les mots féminins)', lemma: μικρός }
+    - { text: μικρότερο, gloss: 'plus petit ; plus jeune (avec les mots neutres)', lemma: μικρός }
+    - { text: φτηνότερο, gloss: 'moins cher (avec les mots neutres)', lemma: φτηνός }
+    - { text: καλύτερος, gloss: 'meilleur', lemma: καλός }
+    - { text: καλύτερη, gloss: 'meilleure (avec les mots féminins)', lemma: καλός }
+    - { text: καλύτερο, gloss: 'meilleur (avec les mots neutres)', lemma: καλός }
+    - { text: κακός, gloss: 'mauvais ; méchant' }
+    - { text: χειρότερος, gloss: 'pire ; plus mauvais', lemma: κακός }
+    - { text: χειρότερο, gloss: 'pire (avec les mots neutres)', lemma: κακός }
+    - { text: χειρότερα, gloss: 'plus mal ; pire (adverbe)', lemma: κακός }
+    - { text: περισσότερο, gloss: 'plus ; davantage (adverbe, ou avec les mots neutres)', lemma: πολύς }
+    - { text: περισσότερα, gloss: 'plus de (avec les mots neutres au pluriel)', lemma: πολύς }
+    - { text: νιώθω, gloss: 'je me sens ; ressentir' }
+    - { text: κίνηση, gloss: 'circulation ; mouvement' }
+    - { text: χειρότερη, gloss: 'pire (avec les mots féminins)', lemma: κακός }
+    - { text: υπάρχει, gloss: 'il y a ; il existe', lemma: υπάρχω }
+    - { text: υπάρχω, gloss: 'j’existe' }
+    - { text: πράγμα, gloss: 'chose' }
+
+    # Lesson the-best
+    - { text: όλους, gloss: 'tous ; tout le monde (au masculin, après un verbe ou une préposition)', lemma: όλος }
+    - { text: όλες, gloss: 'toutes (avec les mots féminins au pluriel)', lemma: όλος }
+    - { text: ωραιότατος, gloss: 'superbe ; magnifique (à l’écrit)', lemma: ωραίος }
+    - { text: ωραιότατη, gloss: 'superbe (avec les mots féminins ; à l’écrit)', lemma: ωραίος }
+    - { text: ταβέρνες, gloss: 'tavernes', lemma: ταβέρνα }
+    - { text: βουνό, gloss: 'montagne' }
+    - { text: βουνά, gloss: 'montagnes', lemma: βουνό }
+    - { text: Όλυμπος, gloss: 'Olympe' }
+    - { text: Ευρώπη, gloss: 'Europe' }
+    - { text: Ευρώπης, gloss: 'de l’Europe', lemma: Ευρώπη }
+    - { text: παλιότερη, gloss: 'plus ancienne (avec les mots féminins)', lemma: παλιός }
+    - { text: φίλη μου, gloss: 'mon amie' }
+    - { text: παλιότερες, gloss: 'plus anciennes (avec les mots féminins au pluriel)', lemma: παλιός }
+    - { text: πόλεις, gloss: 'villes', lemma: πόλη }
+    - { text: ακριβές, gloss: 'chères (avec les mots féminins au pluriel)', lemma: ακριβός }
+    - { text: νησιού, gloss: 'de l’île', lemma: νησί }
+    - { text: ποια, gloss: 'quelle ; laquelle ; qui (avec les mots féminins)', lemma: ποιος }
+    - { text: εποχή, gloss: 'saison ; époque' }
+    - { text: ωραίες, gloss: 'belles (avec les mots féminins au pluriel)', lemma: ωραίος }
+    - { text: δεύτερη, gloss: 'deuxième ; seconde (avec les mots féminins)', lemma: δεύτερος }
+
+    # Lesson as-as
+    - { text: όσο, gloss: 'que (dans τόσο… όσο : aussi… que) ; autant que' }
+    - { text: ίδιος, gloss: 'même ; lui-même (dans ο ίδιος)' }
+    - { text: ίδιο, gloss: 'même (avec les mots neutres)', lemma: ίδιος }
+    - { text: ίδια, gloss: 'même (avec les mots féminins, ou neutres au pluriel)', lemma: ίδιος }
+    - { text: σαν, gloss: 'comme' }
+    - { text: διαφορετικός, gloss: 'différent' }
+    - { text: διαφορετικό, gloss: 'différent (avec les mots neutres)', lemma: διαφορετικός }
+    - { text: διαφορετική, gloss: 'différente (avec les mots féminins)', lemma: διαφορετικός }
+    - { text: δικό, gloss: 'propre (avec les mots neutres) ; dans το δικό μου : le mien', lemma: δικός }
+    - { text: δική, gloss: 'propre (avec les mots féminins) ; dans η δική μου : la mienne', lemma: δικός }
+    - { text: δικός, gloss: 'propre ; dans ο δικός μου : le mien' }
+    - { text: μιλάει σαν, gloss: 'parle comme' }
+    - { text: ζωή, gloss: 'vie' }
+    - { text: μαλλιών, gloss: 'des cheveux (dans χρώμα μαλλιών : couleur de cheveux)', lemma: μαλλιά }
+    - { text: μαλλιά, gloss: 'cheveux' }
+
+    # Lesson city-village
+    - { text: ησυχία, gloss: 'calme ; tranquillité' }
+    - { text: θόρυβος, gloss: 'bruit' }
+    - { text: θόρυβο, gloss: 'bruit (après un verbe ou une préposition)', lemma: θόρυβος }
+    - { text: φύση, gloss: 'nature' }
+    - { text: καθαρός, gloss: 'propre ; pur' }
+    - { text: καθαρός αέρας, gloss: 'air pur' }
+    - { text: εύκολος, gloss: 'facile' }
+    - { text: εύκολη, gloss: 'facile (avec les mots féminins)', lemma: εύκολος }
+    - { text: εύκολο, gloss: 'facile (avec les mots neutres)', lemma: εύκολος }
+    - { text: δύσκολος, gloss: 'difficile ; dur' }
+    - { text: δύσκολη, gloss: 'difficile (avec les mots féminins)', lemma: δύσκολος }
+    - { text: δύσκολο, gloss: 'difficile (avec les mots neutres)', lemma: δύσκολος }
+    - { text: ευκολότερη, gloss: 'plus facile (avec les mots féminins)', lemma: εύκολος }
+    - { text: γείτονες, gloss: 'voisins', lemma: γείτονας }
+    - { text: γείτονας, gloss: 'voisin' }
+    - { text: όλοι, gloss: 'tous ; tout le monde (au masculin pluriel)', lemma: όλος }
+    - { text: γνωρίζονται, gloss: 'ils se connaissent', lemma: γνωρίζω }
+    - { text: ευκαιρίες, gloss: 'occasions ; possibilités', lemma: ευκαιρία }
+    - { text: ευκαιρία, gloss: 'occasion ; chance' }
+    - { text: υπάρχουν, gloss: 'il y a (plusieurs choses) ; ils existent', lemma: υπάρχω }
+    - { text: περισσότερες, gloss: 'plus de (avec les mots féminins au pluriel)', lemma: πολύς }
+    - { text: λείπει, gloss: 'manque ; dans μου λείπει : il me manque', lemma: λείπω }
+    - { text: λείπω, gloss: 'je suis absent ; je manque' }
+    - { text: χωριού, gloss: 'du village', lemma: χωριό }
+    - { text: γείτονές, gloss: 'voisins (γείτονες, avec un second accent devant μου, μας…)', lemma: γείτονας }
+    - { text: καλοί, gloss: 'bons ; gentils (au masculin pluriel)', lemma: καλός }
+    - { text: αντέχω, gloss: 'je supporte ; je tiens le coup' }
+    - { text: βρεις, gloss: 'tu trouves (une fois, après να ou θα)', lemma: βρίσκω }
+    - { text: ζήσω, gloss: 'vivre (une fois, après να ou θα)', lemma: ζω }
+    - { text: ζω, gloss: 'je vis ; vivre' }
+    - { text: γύρισε, gloss: 'il est revenu ; elle est rentrée', lemma: γυρίζω }
+    - { text: γύριζα, gloss: 'je revenais ; je rentrais', lemma: γυρίζω }
+    - { text: γυρίσω, gloss: 'revenir ; rentrer (une fois, après να ou θα)', lemma: γυρίζω }
+    - { text: ρώτησε, gloss: 'il a demandé ; elle a demandé', lemma: ρωτάω }
+    - { text: έγραψε, gloss: 'il a écrit ; elle a écrit', lemma: γράφω }
+    - { text: αγαπητή, gloss: 'chère (en début de lettre, à une femme)', lemma: αγαπητός }
+    - { text: αγαπητός, gloss: 'cher (en début de lettre)' }
+    - { text: σταματούσε, gloss: 'il s’arrêtait', lemma: σταματάω }
+    - { text: σταματάω, gloss: 'je m’arrête ; j’arrête' }
+    - { text: ούτε, gloss: 'même pas ; dans ούτε… ούτε : ni… ni' }
+    - { text: αργή, gloss: 'lente (avec les mots féminins)', lemma: αργός }
+    - { text: αργός, gloss: 'lent' }
+    - { text: λαχανικά, gloss: 'légumes' }
+    - { text: νόστιμα, gloss: 'bons ; savoureux (avec les mots neutres au pluriel)', lemma: νόστιμος }
+    - { text: εύκολα, gloss: 'faciles (avec les mots neutres au pluriel) ; facilement', lemma: εύκολος }
+    - { text: βέβαια, gloss: 'bien sûr ; certes' }
+    - { text: λιγότερες, gloss: 'moins de (avec les mots féminins au pluriel)', lemma: λίγος }
+    - { text: λίγος, gloss: 'peu ; un peu de' }
+    - { text: τα πάντα, gloss: 'tout' }
+    - { text: λείπουν, gloss: 'manquent ; dans μου λείπουν : ils me manquent', lemma: λείπω }
+    - { text: θέατρα, gloss: 'théâtres', lemma: θέατρο }
+    - { text: θέατρο, gloss: 'théâtre' }
+    - { text: ελεύθερος, gloss: 'libre' }
+    - { text: δεις, gloss: 'tu vois (une fois, après να ou θα)', lemma: βλέπω }
+    - { text: κοντινό, gloss: 'proche ; le plus proche (avec les mots neutres)', lemma: κοντινός }
+    - { text: κοντινός, gloss: 'proche' }
+    - { text: δυσκολότερα, gloss: 'plus difficiles (avec les mots neutres au pluriel)', lemma: δύσκολος }
+    - { text: διαμέρισμά, gloss: 'appartement (διαμέρισμα, avec un second accent devant μου, σου…)', lemma: διαμέρισμα }
+    - { text: δούλευα, gloss: 'je travaillais', lemma: δουλεύω }
+    - { text: ξέρουν, gloss: 'ils savent ; ils connaissent', lemma: ξέρω }
+    - { text: δύσκολα, gloss: 'difficiles (avec les mots neutres au pluriel) ; difficilement', lemma: δύσκολος }
+
+lessons:
+    - id: more-than
+      title: 'Plus grand que moi'
+      tip: >-
+          Pour comparer, le grec fait comme le français : πιο, « plus », devant l’adjectif, et
+          από pour « que » : η Αθήνα είναι πιο μεγάλη από τη Θεσσαλονίκη, « Athènes est plus
+          grande que Thessalonique ». Après από, les pronoms prennent leur forme longue, comme
+          nos « moi » et « toi » : από μένα, « que moi », από σένα, « que toi », από αυτόν,
+          « que lui », από αυτήν, « qu’elle ». Λιγότερο veut dire « moins » : λιγότερο ακριβό,
+          « moins cher ».
+      words:
+          [
+              ψηλός,
+              ψηλή,
+              ψηλό,
+              κοντός,
+              κοντή,
+              γρήγορος,
+              γρήγορο,
+              μένα,
+              σένα,
+              αυτόν,
+              αυτήν,
+              λιγότερο,
+              ακριβή,
+              φτηνή,
+              γρηγορότερος,
+              γρηγορότερη,
+              γρήγορη,
+              ψηλότερη,
+          ]
+      exercises:
+          - id: more-than-01
+            type: match
+            pairs:
+                - [πιο, 'plus']
+                - [ψηλός, 'grand']
+                - [κοντός, 'petit']
+                - [γρήγορος, 'rapide']
+                - [λιγότερο, 'moins']
+
+          - id: more-than-02
+            type: choose
+            prompt: Ο Νίκος είναι πιο ψηλός από μένα.
+            choices: ['Nikos est plus grand que moi.', 'Nikos est plus petit que moi.', 'Je suis plus grand que Nikos.']
+            answer: 'Nikos est plus grand que moi.'
+
+          - id: more-than-03
+            type: gap
+            text: Η Σοφία είναι πιο κοντή ___ τον αδερφό της.
+            translation: 'Sofia est plus petite que son frère.'
+            choices: [από, πιο]
+            answers: [από]
+
+          - id: more-than-04
+            type: gap
+            text: Το τρένο είναι πιο ___ από το λεωφορείο.
+            translation: 'Le train est plus rapide que le bus.'
+            choices: [γρήγορο, γρήγορος]
+            answers: [γρήγορο]
+
+          - id: more-than-05
+            type: translate
+            prompt: Το Λονδίνο είναι πιο ακριβό από την Αθήνα.
+            answers: ['Londres est plus [cher|chère] qu’Athènes.', 'La vie est plus chère à Londres qu’à Athènes.']
+
+          - id: more-than-06
+            type: translate
+            from: fr
+            prompt: 'Ma sœur est plus grande que moi.'
+            answers: [Η αδερφή μου είναι πιο ψηλή από μένα., Η αδερφή μου είναι ψηλότερη από μένα.]
+
+          - id: more-than-07
+            type: listen
+            mode: pick
+            text: Η Κρήτη είναι πιο μεγάλη από τη Νάξο.
+            translation: 'La Crète est plus grande que Naxos.'
+            choices:
+                [
+                    Η Κρήτη είναι πιο μεγάλη από τη Νάξο.,
+                    Η Κρήτη είναι πιο μικρή από τη Νάξο.,
+                    Η Νάξος είναι πιο μεγάλη από την Κρήτη.,
+                ]
+
+          - id: more-than-08
+            type: build
+            from: fr
+            prompt: 'La robe rouge est moins chère.'
+            answer: Το κόκκινο φόρεμα είναι πιο φτηνό.
+            distractors: [φτηνή, από]
+
+          - id: more-than-09
+            type: listen
+            mode: type
+            text: Αυτή η τσάντα είναι λιγότερο ακριβή.
+            translation: 'Ce sac est moins cher.'
+
+          - id: more-than-10
+            type: translate
+            from: fr
+            prompt: 'Tu es plus rapide que lui.'
+            answers:
+                [
+                    Είσαι πιο γρήγορος από αυτόν.,
+                    Είσαι πιο γρήγορη από αυτόν.,
+                    Είσαι γρηγορότερος από αυτόν.,
+                    Είσαι γρηγορότερη από αυτόν.,
+                ]
+
+          - id: more-than-11
+            type: choose
+            from: fr
+            prompt: 'que toi'
+            choices: [από σένα, από σου, από σε]
+            answer: από σένα
+
+          - id: more-than-12
+            type: translate
+            prompt: Ο σκύλος μου είναι πιο μεγάλος από αυτήν τη γάτα.
+            answers: ['Mon chien est plus grand que ce chat.', 'Mon chien est plus gros que ce chat.']
+
+          - id: more-than-13
+            type: speak
+            text: Η Αθήνα είναι πιο ζεστή από το Λονδίνο.
+            translation: 'Il fait plus chaud à Athènes qu’à Londres.'
+
+    - id: bigger
+      title: 'Plus grand et meilleur'
+      tip: >-
+          Beaucoup d’adjectifs ont aussi un comparatif en un seul mot, en -τερος, -τερη,
+          -τερο : μεγαλύτερος, μικρότερος, φτηνότερος, ψηλότερος. Les deux sont corrects : πιο
+          μεγάλος et μεγαλύτερος. Pour les personnes, μεγαλύτερος veut aussi dire « plus
+          âgé », et μικρότερος « plus jeune ». Certains sont irréguliers, comme « meilleur »
+          et « pire » : καλός, καλύτερος ; κακός, χειρότερος ; πολύς, περισσότερος, « plus
+          de ». Les adverbes sont καλύτερα, « mieux », χειρότερα et περισσότερο : σήμερα είμαι
+          καλύτερα, « je vais mieux aujourd’hui ».
+      words:
+          [
+              μεγαλύτερος,
+              μεγαλύτερη,
+              μικρότερος,
+              μικρότερη,
+              μικρότερο,
+              φτηνότερο,
+              καλύτερος,
+              καλύτερη,
+              καλύτερο,
+              κακός,
+              χειρότερος,
+              χειρότερο,
+              χειρότερα,
+              περισσότερο,
+              περισσότερα,
+              νιώθω,
+              κίνηση,
+              χειρότερη,
+              υπάρχει,
+              υπάρχω,
+              πράγμα,
+          ]
+      exercises:
+          - id: bigger-01
+            type: match
+            pairs:
+                - [καλύτερος, 'meilleur']
+                - [χειρότερος, 'pire']
+                - [μεγαλύτερος, 'plus grand']
+                - [μικρότερος, 'plus petit']
+                - [περισσότερο, 'plus']
+
+          - id: bigger-02
+            type: choose
+            prompt: Ο αδερφός μου είναι μεγαλύτερος από μένα.
+            choices:
+                [
+                    'Mon frère est plus âgé que moi.',
+                    'Mon frère est plus jeune que moi.',
+                    'Mon frère a le même âge que moi.',
+                ]
+            answer: 'Mon frère est plus âgé que moi.'
+
+          - id: bigger-03
+            type: gap
+            text: Σήμερα ο καιρός είναι ___ από χτες.
+            translation: 'Aujourd’hui, il fait meilleur qu’hier.'
+            choices: [καλύτερος, καλύτερη, καλύτερα]
+            answers: [καλύτερος]
+
+          - id: bigger-04
+            type: gap
+            text: Η Ελένη είναι ___ από την αδερφή της.
+            translation: 'Eleni est plus jeune que sa sœur.'
+            choices: [μικρότερη, μικρότερος, μικρότερο]
+            answers: [μικρότερη]
+
+          - id: bigger-05
+            type: translate
+            prompt: Αυτό το διαμέρισμα είναι φτηνότερο.
+            answers:
+                [
+                    'Cet appartement est moins cher.',
+                    'Cet appartement est meilleur marché.',
+                    'Cet appartement coûte moins cher.',
+                ]
+
+          - id: bigger-06
+            type: translate
+            from: fr
+            prompt: 'Je me sens mieux aujourd’hui.'
+            answers: [Σήμερα είμαι καλύτερα., Είμαι καλύτερα σήμερα., Σήμερα νιώθω καλύτερα., Νιώθω καλύτερα σήμερα.]
+
+          - id: bigger-07
+            type: listen
+            mode: pick
+            text: Η κίνηση είναι χειρότερη το πρωί.
+            translation: 'La circulation est pire le matin.'
+            choices:
+                [
+                    Η κίνηση είναι χειρότερη το πρωί.,
+                    Η κίνηση είναι καλύτερη το πρωί.,
+                    Η κίνηση είναι χειρότερη το βράδυ.,
+                ]
+
+          - id: bigger-08
+            type: build
+            from: fr
+            prompt: 'Je veux travailler moins et voyager plus.'
+            answer: Θέλω να δουλεύω λιγότερο και να ταξιδεύω περισσότερο.
+            distractors: [πιο, περισσότερα]
+
+          - id: bigger-09
+            type: listen
+            mode: type
+            text: Το δεύτερο κρασί είναι καλύτερο.
+            translation: 'Le deuxième vin est meilleur.'
+
+          - id: bigger-10
+            type: translate
+            from: fr
+            prompt: 'Mon anglais est moins bon que ton grec.'
+            answers: [Τα αγγλικά μου είναι χειρότερα από τα ελληνικά σου.]
+
+          - id: bigger-11
+            type: choose
+            from: fr
+            prompt: 'plus de livres'
+            choices: [περισσότερα βιβλία, περισσότερο βιβλία, πιο βιβλία]
+            answer: περισσότερα βιβλία
+
+          - id: bigger-12
+            type: translate
+            prompt: Δεν υπάρχει χειρότερο πράγμα από την κίνηση στην Αθήνα.
+            answers:
+                [
+                    'Il n’y a rien de pire que la circulation à Athènes.',
+                    'Rien n’est pire que la circulation à Athènes.',
+                    'Il y a rien de pire que la circulation à Athènes.',
+                ]
+
+          - id: bigger-13
+            type: speak
+            text: Η μικρότερη κόρη μου είναι οχτώ χρονών.
+            translation: 'Ma fille cadette a huit ans.'
+
+    - id: the-best
+      title: 'La meilleure taverne de la ville'
+      tip: >-
+          Le superlatif, c’est le comparatif avec l’article, comme en français : ο πιο ωραίος,
+          « le plus beau » ; η καλύτερη ταβέρνα, « la meilleure taverne » ; το μεγαλύτερο
+          νησί, « la plus grande île ». Notre « de » se rend par le génitif : η μεγαλύτερη
+          πόλη της Ελλάδας, « la plus grande ville de Grèce ». « De tous » se dit από όλους,
+          όλες ou όλα. Pour « très, très », on dit πάρα πολύ, ou à l’écrit -τατος :
+          ωραιότατος, « superbe ».
+      words:
+          [
+              όλους,
+              όλες,
+              ωραιότατος,
+              ωραιότατη,
+              ταβέρνες,
+              βουνό,
+              βουνά,
+              Όλυμπος,
+              Ευρώπη,
+              Ευρώπης,
+              παλιότερη,
+              φίλη μου,
+              παλιότερες,
+              πόλεις,
+              ακριβές,
+              νησιού,
+              ποια,
+              εποχή,
+              ωραίες,
+              δεύτερη,
+          ]
+      exercises:
+          - id: the-best-01
+            type: match
+            pairs:
+                - [ο καλύτερος, 'le meilleur']
+                - [ο χειρότερος, 'le pire']
+                - [ο πιο ψηλός, 'le plus grand']
+                - [βουνό, 'montagne']
+                - [Ευρώπη, 'Europe']
+
+          - id: the-best-02
+            type: choose
+            prompt: Η Κρήτη είναι το μεγαλύτερο νησί της Ελλάδας.
+            choices:
+                [
+                    'La Crète est la plus grande île de Grèce.',
+                    'La Crète est une île plus grande que Naxos.',
+                    'La Crète est la plus petite île de Grèce.',
+                ]
+            answer: 'La Crète est la plus grande île de Grèce.'
+
+          - id: the-best-03
+            type: gap
+            text: Ο Όλυμπος είναι το πιο ___ βουνό της Ελλάδας.
+            translation: 'L’Olympe est la plus haute montagne de Grèce.'
+            choices: [ψηλό, ψηλός, ψηλή]
+            answers: [ψηλό]
+
+          - id: the-best-04
+            type: gap
+            text: Αυτή είναι η ___ ταβέρνα της πόλης.
+            translation: 'C’est la meilleure taverne de la ville.'
+            choices: [καλύτερη, καλύτερος, καλύτερα]
+            answers: [καλύτερη]
+
+          - id: the-best-05
+            type: translate
+            prompt: Η Θεσσαλονίκη είναι η δεύτερη μεγαλύτερη πόλη της Ελλάδας.
+            answers:
+                [
+                    'Thessalonique est la deuxième ville de Grèce.',
+                    'Thessalonique est la deuxième plus grande ville de Grèce.',
+                    'Thessalonique est la seconde ville de Grèce.',
+                    'Thessalonique est la deuxième ville de la Grèce.',
+                    'Thessalonique est la deuxième plus grande ville de la Grèce.',
+                ]
+
+          - id: the-best-06
+            type: translate
+            from: fr
+            prompt: 'C’est la meilleure de tous.'
+            answers: [Είναι η καλύτερη από όλους., Είναι η καλύτερη από όλες., Αυτή είναι η καλύτερη από όλους.]
+
+          - id: the-best-07
+            type: listen
+            mode: pick
+            text: Η Αθήνα είναι μια από τις παλιότερες πόλεις της Ευρώπης.
+            translation: 'Athènes est l’une des plus anciennes villes d’Europe.'
+            choices:
+                [
+                    Η Αθήνα είναι μια από τις παλιότερες πόλεις της Ευρώπης.,
+                    Η Αθήνα είναι η μεγαλύτερη πόλη της Ευρώπης.,
+                    Η Αθήνα είναι μια από τις πιο ακριβές πόλεις της Ευρώπης.,
+                ]
+
+          - id: the-best-08
+            type: build
+            from: fr
+            prompt: 'C’est la plus belle plage de l’île.'
+            answer: Είναι η πιο ωραία παραλία του νησιού.
+            distractors: [ωραίος, στο]
+
+          - id: the-best-09
+            type: listen
+            mode: type
+            text: Ποια είναι η πιο ωραία εποχή στην Ελλάδα;
+            translation: 'Quelle est la plus belle saison en Grèce ?'
+
+          - id: the-best-10
+            type: translate
+            from: fr
+            prompt: 'C’est le pire café du monde !'
+            answers: ['Αυτός είναι ο χειρότερος καφές του κόσμου!']
+
+          - id: the-best-11
+            type: choose
+            from: fr
+            prompt: 'la plus grande maison'
+            choices: [το μεγαλύτερο σπίτι, η μεγαλύτερη σπίτι, ο μεγαλύτερος σπίτι]
+            answer: το μεγαλύτερο σπίτι
+
+          - id: the-best-12
+            type: translate
+            prompt: Η Σάρα είναι η καλύτερη φίλη μου.
+            answers: ['Sarah est ma meilleure amie.']
+
+          - id: the-best-13
+            type: speak
+            text: Οι ταβέρνες της Πλάκας είναι οι πιο ωραίες της Αθήνας.
+            translation: 'Les tavernes de Plaka sont les plus belles d’Athènes.'
+
+    - id: as-as
+      title: 'Aussi bon que, le même'
+      tip: >-
+          « Aussi… que », c’est τόσο… όσο : η Νάξος δεν είναι τόσο μεγάλη όσο η Κρήτη, « Naxos
+          n’est pas aussi grande que la Crète ». Ίδιος, « même », prend toujours l’article :
+          το ίδιο χρώμα, « la même couleur » ; η ίδια μέρα. Το ίδιο, seul, veut dire
+          « pareil » ou « c’est égal ». Σαν veut dire « comme » : μιλάει σαν Έλληνας.
+          Διαφορετικός, « différent », se construit avec από : διαφορετικό από το δικό μου,
+          « différent du mien ».
+      words:
+          [
+              όσο,
+              ίδιος,
+              ίδιο,
+              ίδια,
+              σαν,
+              διαφορετικός,
+              διαφορετικό,
+              διαφορετική,
+              δικό,
+              δική,
+              δικός,
+              μιλάει σαν,
+              ζωή,
+              μαλλιών,
+              μαλλιά,
+          ]
+      exercises:
+          - id: as-as-01
+            type: match
+            pairs:
+                - [τόσο… όσο, 'aussi… que']
+                - [ίδιος, 'même']
+                - [σαν, 'comme']
+                - [διαφορετικός, 'différent']
+                - [το δικό μου, 'le mien']
+
+          - id: as-as-02
+            type: choose
+            prompt: Η Νάξος δεν είναι τόσο μεγάλη όσο η Κρήτη.
+            choices:
+                [
+                    'Naxos n’est pas aussi grande que la Crète.',
+                    'Naxos est plus grande que la Crète.',
+                    'Naxos est aussi grande que la Crète.',
+                ]
+            answer: 'Naxos n’est pas aussi grande que la Crète.'
+
+          - id: as-as-03
+            type: gap
+            text: Έχουμε το ___ χρώμα μαλλιών.
+            translation: 'Nous avons la même couleur de cheveux.'
+            choices: [ίδιο, ίδια, ίδιος]
+            answers: [ίδιο]
+
+          - id: as-as-04
+            type: gap
+            text: Ο Τομ μιλάει ελληνικά ___ Έλληνας.
+            translation: 'Tom parle grec comme un Grec.'
+            choices: [σαν, από]
+            answers: [σαν]
+
+          - id: as-as-05
+            type: translate
+            prompt: Το κινητό σου είναι ίδιο με το δικό μου.
+            answers:
+                [
+                    'Ton [portable|téléphone] est le même que le mien.',
+                    'Ton [portable|téléphone] est pareil que le mien.',
+                    'Ton [portable|téléphone] est comme le mien.',
+                    'Tu as le même [portable|téléphone] que moi.',
+                ]
+
+          - id: as-as-06
+            type: translate
+            from: fr
+            prompt: 'Ici, la vie est différente.'
+            answers: [Η ζωή εδώ είναι διαφορετική., Εδώ η ζωή είναι διαφορετική.]
+
+          - id: as-as-07
+            type: listen
+            mode: pick
+            text: Δεν είναι τόσο ακριβό όσο το Λονδίνο.
+            translation: 'Ce n’est pas aussi cher que Londres.'
+            choices:
+                [
+                    Δεν είναι τόσο ακριβό όσο το Λονδίνο.,
+                    Είναι πιο ακριβό από το Λονδίνο.,
+                    Δεν είναι τόσο φτηνό όσο το Λονδίνο.,
+                ]
+
+          - id: as-as-08
+            type: build
+            from: fr
+            prompt: 'J’ai le même sac.'
+            answer: Έχω την ίδια τσάντα.
+            distractors: [ίδιο, ίδιος]
+
+          - id: as-as-09
+            type: listen
+            mode: type
+            text: Για μένα είναι το ίδιο.
+            translation: 'Pour moi, c’est pareil.'
+
+          - id: as-as-10
+            type: translate
+            from: fr
+            prompt: 'Ton sac est le même que le mien.'
+            answers:
+                ['Η τσάντα σου είναι ίδια με [τη|την] δική μου.', 'Η τσάντα σου είναι η ίδια με [τη|την] δική μου.']
+
+          - id: as-as-11
+            type: choose
+            from: fr
+            prompt: 'différent du mien'
+            choices: [διαφορετικό από το δικό μου, διαφορετικό σαν το δικό μου, ίδιο από το δικό μου]
+            answer: διαφορετικό από το δικό μου
+
+          - id: as-as-12
+            type: translate
+            prompt: Η αδερφή μου είναι σαν τη μητέρα μου.
+            answers: ['Ma sœur est comme ma mère.', 'Ma sœur ressemble à ma mère.']
+
+          - id: as-as-13
+            type: speak
+            text: Η ζωή στο χωριό είναι πολύ διαφορετική από τη ζωή στην πόλη.
+            translation: 'La vie au village est très différente de la vie en ville.'
+
+    - id: city-village
+      title: 'La ville ou le village ?'
+      tip: >-
+          Quand les Grecs comparent la ville et le village, ils parlent de ησυχία, « calme »,
+          et de θόρυβος, « bruit », de κίνηση, « circulation », et de φύση, « nature ».
+          Εύκολος, « facile », et δύσκολος, « difficile », s’accordent comme les autres
+          adjectifs ; leurs comparatifs sont ευκολότερος et δυσκολότερος, ou πιο εύκολος.
+          Attention aux langues : τα ελληνικά est un pluriel neutre, d’où τα ελληνικά είναι
+          δύσκολα, « le grec est difficile ». Beaucoup d’Athéniens appellent encore le village
+          de leurs grands-parents το χωριό μου.
+      words:
+          [
+              ησυχία,
+              θόρυβος,
+              θόρυβο,
+              φύση,
+              καθαρός,
+              καθαρός αέρας,
+              εύκολος,
+              εύκολη,
+              εύκολο,
+              δύσκολος,
+              δύσκολη,
+              δύσκολο,
+              ευκολότερη,
+              γείτονες,
+              γείτονας,
+              όλοι,
+              γνωρίζονται,
+              ευκαιρίες,
+              ευκαιρία,
+              υπάρχουν,
+              περισσότερες,
+              λείπει,
+              λείπω,
+              χωριού,
+              γείτονές,
+              καλοί,
+              αντέχω,
+              βρεις,
+              ζήσω,
+              ζω,
+              γύρισε,
+              γύριζα,
+              γυρίσω,
+              ρώτησε,
+              έγραψε,
+              αγαπητή,
+              αγαπητός,
+              σταματούσε,
+              σταματάω,
+              ούτε,
+              αργή,
+              αργός,
+              λαχανικά,
+              νόστιμα,
+              εύκολα,
+              βέβαια,
+              λιγότερες,
+              λίγος,
+              τα πάντα,
+              λείπουν,
+              θέατρα,
+              θέατρο,
+              ελεύθερος,
+              δεις,
+              κοντινό,
+              κοντινός,
+              δυσκολότερα,
+              διαμέρισμά,
+              δούλευα,
+              ξέρουν,
+              δύσκολα,
+          ]
+      exercises:
+          - id: city-village-01
+            type: match
+            pairs:
+                - [ησυχία, 'calme']
+                - [θόρυβος, 'bruit']
+                - [φύση, 'nature']
+                - [εύκολος, 'facile']
+                - [δύσκολος, 'difficile']
+
+          - id: city-village-02
+            type: choose
+            prompt: Στο χωριό έχει ησυχία.
+            choices:
+                ['C’est calme au village.', 'C’est bruyant au village.', 'Il y a beaucoup de circulation au village.']
+            answer: 'C’est calme au village.'
+
+          - id: city-village-03
+            type: gap
+            text: Στην Αθήνα έχει πολύ ___.
+            translation: 'À Athènes, il y a beaucoup de circulation.'
+            choices: [κίνηση, ησυχία]
+            answers: [κίνηση]
+
+          - id: city-village-04
+            type: gap
+            text: Η ζωή στην πόλη είναι πιο ___.
+            translation: 'La vie en ville est plus difficile.'
+            choices: [δύσκολη, δύσκολος, δύσκολο]
+            answers: [δύσκολη]
+
+          - id: city-village-05
+            type: translate
+            prompt: Στο χωριό όλοι γνωρίζονται.
+            answers:
+                [
+                    'Au village, tout le monde se connaît.',
+                    'Tout le monde se connaît au village.',
+                    'Dans le village, tout le monde se connaît.',
+                    'Tout le monde se connaît dans le village.',
+                ]
+
+          - id: city-village-06
+            type: translate
+            from: fr
+            prompt: 'En ville, il y a plus de possibilités.'
+            answers:
+                [
+                    Στην πόλη υπάρχουν περισσότερες ευκαιρίες.,
+                    Στην πόλη έχει περισσότερες ευκαιρίες.,
+                    Υπάρχουν περισσότερες ευκαιρίες στην πόλη.,
+                ]
+
+          - id: city-village-07
+            type: listen
+            mode: pick
+            text: Μου λείπει ο καθαρός αέρας του χωριού.
+            translation: 'L’air pur du village me manque.'
+            choices:
+                [
+                    Μου λείπει ο καθαρός αέρας του χωριού.,
+                    Μου αρέσει ο καθαρός αέρας του χωριού.,
+                    Μου λείπει η ησυχία του χωριού.,
+                ]
+
+          - id: city-village-08
+            type: build
+            from: fr
+            prompt: 'La vie au village est plus facile.'
+            answer: Η ζωή στο χωριό είναι ευκολότερη.
+            distractors: [εύκολος, στην]
+
+          - id: city-village-09
+            type: listen
+            mode: type
+            text: Οι γείτονές μας είναι πολύ καλοί.
+            translation: 'Nos voisins sont très gentils.'
+
+          - id: city-village-10
+            type: translate
+            from: fr
+            prompt: 'Je ne supporte pas le bruit.'
+            answers: [Δεν αντέχω τον θόρυβο.]
+
+          - id: city-village-11
+            type: choose
+            from: fr
+            prompt: 'la nature'
+            choices: [η φύση, η ησυχία, η κίνηση]
+            answer: η φύση
+
+          - id: city-village-12
+            type: translate
+            prompt: Δεν είναι εύκολο να βρεις δουλειά στο χωριό.
+            answers:
+                [
+                    'Ce n’est pas facile de trouver du travail au village.',
+                    'Il n’est pas facile de trouver du travail au village.',
+                    'C’est pas facile de trouver du travail au village.',
+                    'Ce n’est pas facile de trouver [un travail|un emploi|du boulot] au village.',
+                    'Au village, ce n’est pas facile de trouver du travail.',
+                ]
+
+          - id: city-village-13
+            type: speak
+            text: Θέλω να ζήσω κοντά στη φύση.
+            translation: 'Je veux vivre près de la nature.'
+
+# The unit's graded reading: only words the course has taught so far.
+reading:
+    title: Αθήνα ή χωριό;
+    text: |
+        Ο Κώστας είναι σαράντα χρονών. Έμενε είκοσι χρόνια στην Αθήνα, αλλά πέρσι γύρισε στο χωριό του, στην Κρήτη. Η φίλη του η Ελένη τον ρώτησε: «Πού είναι καλύτερα;» Ορίστε τι της έγραψε.
+        Αγαπητή Ελένη,
+        Στην Αθήνα είχα μια καλή δουλειά και ένα ωραίο διαμέρισμα, αλλά κάθε μέρα ήταν η ίδια. Ξυπνούσα στις έξι, ήμουν μία ώρα στην κίνηση, δούλευα δέκα ώρες και γύριζα σπίτι πολύ κουρασμένος. Το ενοίκιο ήταν ακριβό, ο θόρυβος δεν σταματούσε ποτέ και δεν ήξερα ούτε τους γείτονές μου.
+        Στο χωριό η ζωή είναι πολύ διαφορετική. Είναι πιο αργή και πιο ήσυχη. Εδώ όλοι γνωρίζονται. Ο αέρας είναι πιο καθαρός, η θάλασσα είναι δίπλα, και το σπίτι μου είναι μεγαλύτερο και φτηνότερο από το διαμέρισμα της Αθήνας. Τα φρούτα και τα λαχανικά είναι πιο νόστιμα, γιατί τα έχω στον κήπο μου!
+        Δεν είναι όλα εύκολα, βέβαια. Εδώ υπάρχουν λιγότερες ευκαιρίες για δουλειά, και ο χειμώνας εδώ είναι ήσυχος, ίσως πολύ ήσυχος. Το πιο κοντινό σινεμά είναι μισή ώρα με το αυτοκίνητο. Και οι γείτονες ξέρουν τα πάντα για σένα!
+        Μου λείπουν οι φίλοι μου και τα θέατρα της Αθήνας. Αλλά για μένα το χωριό είναι καλύτερο. Νιώθω πιο ελεύθερος και λιγότερο κουρασμένος. Δεν θέλω να γυρίσω.
+        Έλα να με δεις το καλοκαίρι, να δεις κι εσύ!
+        Κώστας
+
+# The unit test: new sentences from the whole unit.
+test:
+    - id: comparisons-test-01
+      type: choose
+      prompt: Η Μαρία είναι πιο ψηλή από τη Σοφία.
+      choices:
+          ['Maria est plus grande que Sofia.', 'Sofia est plus grande que Maria.', 'Maria est aussi grande que Sofia.']
+      answer: 'Maria est plus grande que Sofia.'
+
+    - id: comparisons-test-02
+      type: choose
+      from: fr
+      prompt: 'le meilleur'
+      choices: [ο καλύτερος, ο πιο καλύτερος, πιο καλός]
+      answer: ο καλύτερος
+
+    - id: comparisons-test-03
+      type: gap
+      text: Το διαμέρισμά μου είναι ___ από το δικό σου.
+      translation: 'Mon appartement est plus petit que le tien.'
+      choices: [μικρότερο, μικρότερος, πιο]
+      answers: [μικρότερο]
+
+    - id: comparisons-test-04
+      type: gap
+      text: Ο Νίκος δεν είναι τόσο ψηλός ___ ο αδερφός του.
+      translation: 'Nikos n’est pas aussi grand que son frère.'
+      choices: [όσο, από, σαν]
+      answers: [όσο]
+
+    - id: comparisons-test-05
+      type: listen
+      mode: pick
+      text: Αυτή είναι η πιο ωραία παραλία της Κρήτης.
+      translation: 'C’est la plus belle plage de Crète.'
+      choices:
+          [
+              Αυτή είναι η πιο ωραία παραλία της Κρήτης.,
+              Αυτή είναι η πιο μεγάλη παραλία της Κρήτης.,
+              Αυτή είναι μια ωραία παραλία της Κρήτης.,
+          ]
+
+    - id: comparisons-test-06
+      type: listen
+      mode: type
+      text: Η ζωή στο χωριό είναι πιο ήσυχη.
+      translation: 'La vie au village est plus calme.'
+
+    - id: comparisons-test-07
+      type: translate
+      prompt: Σήμερα νιώθω χειρότερα από χτες.
+      answers:
+          [
+              'Aujourd’hui, je me sens plus mal qu’hier.',
+              'Aujourd’hui, je me sens moins bien qu’hier.',
+              'Je me sens plus mal aujourd’hui qu’hier.',
+              'Je me sens moins bien aujourd’hui qu’hier.',
+              'Aujourd’hui, je vais plus mal qu’hier.',
+              'Aujourd’hui, je vais moins bien qu’hier.',
+          ]
+
+    - id: comparisons-test-08
+      type: translate
+      from: fr
+      prompt: 'Mon frère est plus âgé que moi.'
+      answers: [Ο αδερφός μου είναι μεγαλύτερος από μένα., Ο αδερφός μου είναι πιο μεγάλος από μένα.]
+
+    - id: comparisons-test-09
+      type: build
+      from: fr
+      prompt: 'Nous avons la même voiture.'
+      answer: Έχουμε το ίδιο αυτοκίνητο.
+      distractors: [ίδιος, ίδια]
+
+    - id: comparisons-test-10
+      type: translate
+      from: fr
+      prompt: 'Le grec est plus difficile que l’espagnol.'
+      answers: [Τα ελληνικά είναι πιο δύσκολα από τα ισπανικά., Τα ελληνικά είναι δυσκολότερα από τα ισπανικά.]
