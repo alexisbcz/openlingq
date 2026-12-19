@@ -738,11 +738,11 @@ test:
       prompt: not only in Berlin but also in Vienna
       choices:
           [
-              nicht nur in Berlin sondern auch in Wien,
-              nicht nur in Berlin aber auch in Wien,
-              nicht nur in Berlin als auch in Wien,
+              'nicht nur in Berlin, sondern auch in Wien',
+              'nicht nur in Berlin, aber auch in Wien',
+              'nicht nur in Berlin, als auch in Wien',
           ]
-      answer: nicht nur in Berlin sondern auch in Wien
+      answer: 'nicht nur in Berlin, sondern auch in Wien'
 
     - id: university-test-09
       type: gap
