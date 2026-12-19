@@ -1,0 +1,828 @@
+id: stories
+title: Telling a story
+description: Say what is happening and what was happening, tell a story with the preterite and the imperfect, and react to other people's stories.
+cefr: B1
+
+words:
+    # Lesson right-now
+    - { text: estamos, gloss: we are, lemma: estar }
+    - { text: escribir, gloss: to write }
+    - { text: escribo, gloss: I write, lemma: escribir }
+    - { text: escribes, gloss: you write (to a friend), lemma: escribir }
+    - { text: mirar, gloss: to look at; to watch }
+    - { text: juegan, gloss: they play; you play (plural), lemma: jugar }
+    - { text: vemos, gloss: we see; we watch, lemma: ver }
+    - { text: hacías, gloss: you were doing; you used to do (to a friend), lemma: hacer }
+    - { text: mensaje, gloss: message }
+    - { text: hablando, gloss: speaking; talking, lemma: hablar }
+    - { text: comiendo, gloss: eating, lemma: comer }
+    - { text: haciendo, gloss: doing; making, lemma: hacer }
+    - { text: viendo, gloss: seeing; watching, lemma: ver }
+    - { text: jugando, gloss: playing, lemma: jugar }
+    - { text: trabajando, gloss: working, lemma: trabajar }
+    - { text: estudiando, gloss: studying, lemma: estudiar }
+    - { text: esperando, gloss: waiting; waiting for, lemma: esperar }
+    - { text: mirando, gloss: looking at; watching, lemma: mirar }
+    - { text: leyendo, gloss: reading, lemma: leer }
+    - { text: durmiendo, gloss: sleeping, lemma: dormir }
+    - { text: escribiendo, gloss: writing, lemma: escribir }
+    - { text: ahora mismo, gloss: right now }
+    - { text: mismo, gloss: same; -self; right (in ahora mismo) }
+    - { text: momento, gloss: moment }
+
+    # Lesson was-doing
+    - { text: mientras, gloss: while }
+    - { text: sonar, gloss: to ring; to sound }
+    - { text: sonó, gloss: rang; sounded, lemma: sonar }
+    - { text: llamé, gloss: I called; I phoned, lemma: llamar }
+    - { text: llamaste, gloss: you called (to a friend), lemma: llamar }
+    - { text: llamó, gloss: he called; she phoned; you called (formal), lemma: llamar }
+    - { text: entrar, gloss: to go in; to come in; to enter }
+    - { text: entré, gloss: I went in; I came in, lemma: entrar }
+    - { text: entró, gloss: he came in; she went in, lemma: entrar }
+    - { text: empezó, gloss: he started; she began; it started, lemma: empezar }
+    - { text: empezaron, gloss: they started; they began, lemma: empezar }
+    - { text: dejar, gloss: to leave; to let; to lend (dejar de is to stop doing) }
+    - { text: dejó, gloss: he left; she stopped (dejó de), lemma: dejar }
+    - { text: de repente, gloss: suddenly }
+    - { text: llovía, gloss: it was raining, lemma: llover }
+    - { text: dormía, gloss: I was sleeping; he slept; she used to sleep, lemma: dormir }
+    - { text: leía, gloss: I was reading; he read; she used to read, lemma: leer }
+    - { text: bailando, gloss: dancing, lemma: bailar }
+    - { text: leyó, gloss: he read; she read (once; in the past), lemma: leer }
+    - { text: duchando, gloss: showering (me estaba duchando), lemma: ducharse }
+    - { text: duchándome, gloss: having a shower; showering (myself), lemma: ducharse }
+    - { text: periódico, gloss: newspaper }
+    - { text: puerta, gloss: door }
+
+    # Lesson background
+    - { text: vi, gloss: I saw, lemma: ver }
+    - { text: viste, gloss: you saw (to a friend), lemma: ver }
+    - { text: vio, gloss: he saw; she saw; you saw (formal), lemma: ver }
+    - { text: vimos, gloss: we saw, lemma: ver }
+    - { text: vieron, gloss: they saw; you saw (plural), lemma: ver }
+    - { text: perder, gloss: to lose; to miss (a train or bus) }
+    - { text: perdí, gloss: I lost; I missed, lemma: perder }
+    - { text: perdió, gloss: he lost; she missed, lemma: perder }
+    - { text: encontrar, gloss: to find }
+    - { text: encontré, gloss: I found, lemma: encontrar }
+    - { text: encontró, gloss: he found; she found; you found (formal), lemma: encontrar }
+    - { text: pasó, gloss: happened; he spent (time), lemma: pasar }
+    - { text: nadie, gloss: nobody; no one; anyone (after a negative) }
+    - { text: cartera, gloss: wallet }
+    - { text: bolso, gloss: bag; handbag }
+    - { text: móvil, gloss: mobile phone (in Spain) }
+    - { text: celular, gloss: cell phone (in Latin America) }
+    - { text: asiento, gloss: seat }
+    - { text: suelo, gloss: floor; ground }
+
+    # Lesson then
+    - { text: entonces, gloss: then; so }
+    - { text: al final, gloss: in the end; at the end }
+    - { text: final, gloss: end; final }
+    - { text: por fin, gloss: at last; finally }
+    - { text: más tarde, gloss: later }
+    - { text: rato, gloss: while; short time }
+    - { text: un rato, gloss: a while; a bit }
+    - { text: decir, gloss: to say; to tell }
+    - { text: dije, gloss: I said; I told, lemma: decir }
+    - { text: dijiste, gloss: you said; you told (to a friend), lemma: decir }
+    - { text: dijo, gloss: he said; she told; you said (formal), lemma: decir }
+    - { text: dijeron, gloss: they said; they told; you said (plural), lemma: decir }
+    - { text: pude, gloss: I could; I managed to, lemma: poder }
+    - { text: pudo, gloss: he could; she managed to, lemma: poder }
+    - { text: pudimos, gloss: we could; we managed to, lemma: poder }
+    - { text: decidir, gloss: to decide }
+    - { text: decidí, gloss: I decided, lemma: decidir }
+    - { text: decidimos, gloss: we decide; we decided, lemma: decidir }
+    - { text: terminar, gloss: to finish; to end }
+    - { text: terminó, gloss: it finished; he finished; she ended, lemma: terminar }
+    - { text: esperamos, gloss: we wait; we waited, lemma: esperar }
+    - { text: esperé, gloss: I waited, lemma: esperar }
+    - { text: cenamos, gloss: we have dinner; we had dinner, lemma: cenar }
+    - { text: película, gloss: film; movie }
+    - { text: otros, gloss: other; others (with masculine plural words), lemma: otro }
+
+    # Lesson react
+    - { text: qué susto, gloss: 'what a fright!; you scared me!' }
+    - { text: susto, gloss: fright; scare }
+    - { text: qué suerte, gloss: 'how lucky!; lucky you!' }
+    - { text: suerte, gloss: luck }
+    - { text: mala, gloss: bad (with feminine words), lemma: malo }
+    - { text: tomé, gloss: I took; I caught (a bus or train), lemma: tomar }
+    - { text: qué mala suerte, gloss: 'what bad luck!' }
+    - { text: no me digas, gloss: "no way!; you don't say!" }
+    - { text: en serio, gloss: 'really?; seriously' }
+    - { text: menos mal, gloss: thank goodness; just as well }
+    - { text: qué pena, gloss: 'what a shame!; what a pity!' }
+    - { text: pena, gloss: shame; pity; sorrow }
+    - { text: qué bien, gloss: 'great!; how nice!' }
+    - { text: contar, gloss: to tell (a story); to count }
+    - { text: cuéntame, gloss: tell me (to a friend), lemma: contar }
+    - { text: historia, gloss: story; history }
+    - { text: historias, gloss: stories, lemma: historia }
+    - { text: fiesta, gloss: party; celebration; holiday }
+    - { text: especial, gloss: special }
+    - { text: tan, gloss: so; such (tan cansado que is so tired that) }
+    - { text: me dormí, gloss: I fell asleep }
+    - { text: dormí, gloss: I slept, lemma: dormir }
+
+lessons:
+    - id: right-now
+      title: What are you doing?
+      tip: >-
+          Estar with a gerund says what is going on at this moment: estoy comiendo, "I'm eating". The gerund
+          ends in -ando for -ar verbs and -iendo for -er and -ir verbs; leer gives leyendo and dormir durmiendo.
+          Spanish uses it less than English does: for plans, the plain present is enough (mañana trabajo).
+      words:
+          [
+              estamos,
+              escribir,
+              escribo,
+              escribes,
+              mirar,
+              juegan,
+              vemos,
+              hacías,
+              mensaje,
+              hablando,
+              comiendo,
+              haciendo,
+              viendo,
+              jugando,
+              trabajando,
+              estudiando,
+              esperando,
+              mirando,
+              leyendo,
+              durmiendo,
+              escribiendo,
+              ahora mismo,
+              mismo,
+              momento,
+          ]
+      exercises:
+          - id: right-now-01
+            type: choose
+            prompt: Estoy escribiendo un mensaje.
+            choices: [I'm writing a message., I wrote a message., I write a lot of messages.]
+            answer: I'm writing a message.
+
+          - id: right-now-02
+            type: match
+            pairs:
+                - [hablando, talking]
+                - [comiendo, eating]
+                - [leyendo, reading]
+                - [durmiendo, sleeping]
+                - [escribiendo, writing]
+
+          - id: right-now-03
+            type: gap
+            text: Mis hijos están ___ en el jardín.
+            translation: My children are playing in the garden.
+            choices: [jugando, jugar, juegan]
+            answers: [jugando]
+
+          - id: right-now-04
+            type: translate
+            from: es
+            prompt: ¿Qué estás haciendo?
+            answers: ['What are you doing?']
+
+          - id: right-now-05
+            type: build
+            from: en
+            prompt: We're watching TV.
+            answer: Estamos viendo la tele.
+            distractors: [están, vemos]
+
+          - id: right-now-06
+            type: listen
+            mode: type
+            text: Ahora mismo estoy trabajando.
+            translation: Right now I'm working.
+
+          - id: right-now-07
+            type: translate
+            from: en
+            prompt: My sister is sleeping.
+            answers: ['Mi hermana está durmiendo.']
+
+          - id: right-now-08
+            type: choose
+            from: en
+            prompt: Are you studying? (to a friend)
+            choices: ['¿Estás estudiando?', '¿Está estudiando?', '¿Estoy estudiando?']
+            answer: ¿Estás estudiando?
+
+          - id: right-now-09
+            type: translate
+            from: es
+            prompt: Ana está leyendo un libro en el salón.
+            answers: ['Ana is reading a book in the [living room|lounge|sitting room].']
+
+          - id: right-now-10
+            type: gap
+            text: Estoy ___ a mi amiga. Llega a las seis.
+            translation: I'm waiting for my friend. She arrives at six.
+            answers: [esperando]
+
+          - id: right-now-11
+            type: translate
+            from: en
+            prompt: What are you eating? (to a friend)
+            answers: ['¿Qué [estás comiendo|comes]?']
+
+          - id: right-now-12
+            type: translate
+            from: es
+            prompt: En este momento no estamos trabajando.
+            answers:
+                [
+                    "[At the moment|Right now|At this moment], we aren't working.",
+                    "We aren't working [at the moment|right now].",
+                ]
+
+          - id: right-now-13
+            type: speak
+            text: No puedo hablar ahora. Estoy trabajando.
+            translation: I can't talk now. I'm working.
+
+    - id: was-doing
+      title: I was reading when the phone rang
+      tip: >-
+          Estaba with a gerund is what was going on when something else happened, and that event takes the
+          preterite: estaba leyendo cuando sonó el teléfono. Mientras, "while", joins two things going on at
+          the same time, both in the imperfect: mientras yo cocinaba, él leía.
+      words:
+          [
+              mientras,
+              sonar,
+              sonó,
+              llamé,
+              llamaste,
+              llamó,
+              entrar,
+              entré,
+              entró,
+              empezó,
+              empezaron,
+              dejar,
+              dejó,
+              de repente,
+              llovía,
+              dormía,
+              leía,
+              bailando,
+              leyó,
+              duchando,
+              duchándome,
+              periódico,
+              puerta,
+          ]
+      exercises:
+          - id: was-doing-01
+            type: choose
+            prompt: Estaba durmiendo cuando sonó el teléfono.
+            choices:
+                [
+                    I was sleeping when the phone rang.,
+                    I slept until the phone rang.,
+                    I'm sleeping and the phone is ringing.,
+                ]
+            answer: I was sleeping when the phone rang.
+
+          - id: was-doing-02
+            type: match
+            pairs:
+                - [mientras, while]
+                - [sonó, rang]
+                - [entró, came in]
+                - [de repente, suddenly]
+                - [empezó, started]
+
+          - id: was-doing-03
+            type: gap
+            text: Estábamos comiendo cuando ___ mi padre.
+            translation: We were eating when my father arrived.
+            choices: [llegó, llega, llegué]
+            answers: [llegó]
+
+          - id: was-doing-04
+            type: translate
+            from: es
+            prompt: Mientras yo cocinaba, él leía el periódico.
+            answers: ['While I [was cooking|cooked], he [was reading|read] the [newspaper|paper].']
+
+          - id: was-doing-05
+            type: build
+            from: en
+            prompt: It was raining when we went out.
+            answer: Llovía cuando salimos.
+            answers: ['Cuando salimos, llovía.']
+            distractors: [llueve, salíamos]
+
+          - id: was-doing-06
+            type: listen
+            mode: pick
+            text: ¿Qué estabas haciendo?
+            translation: What were you doing?
+            choices: ['¿Qué estabas haciendo?', '¿Qué estás haciendo?', '¿Qué estaba haciendo?']
+
+          - id: was-doing-07
+            type: translate
+            from: en
+            prompt: I was having a shower when you called me. (to a friend)
+            answers:
+                - '[Me estaba duchando|Estaba duchándome] cuando [tú |]me llamaste.'
+                - 'Cuando [tú |]me llamaste, [me estaba duchando|estaba duchándome].'
+
+          - id: was-doing-08
+            type: choose
+            from: en
+            prompt: Suddenly, it started to rain.
+            choices: ['De repente, empezó a llover.', 'De repente, dejó de llover.', 'De repente, llueve.']
+            answer: De repente, empezó a llover.
+
+          - id: was-doing-09
+            type: translate
+            from: es
+            prompt: Cuando entré, todos estaban bailando.
+            answers: ['When I [came in|went in|walked in|got in|entered], [everyone|everybody] was dancing.']
+
+          - id: was-doing-10
+            type: gap
+            text: Mientras ella ___, yo leía.
+            translation: While she was singing, I was reading.
+            answers: [cantaba]
+
+          - id: was-doing-11
+            type: translate
+            from: en
+            prompt: The phone rang while I was working.
+            answers: ['[El teléfono sonó|Sonó el teléfono] mientras [yo |][estaba trabajando|trabajaba].']
+
+          - id: was-doing-12
+            type: translate
+            from: es
+            prompt: Mi padre me llamó y dejó un mensaje.
+            answers: ['My father [called|phoned|rang] me and left a message.']
+
+          - id: was-doing-13
+            type: speak
+            text: Estábamos en la playa cuando empezó a llover.
+            translation: We were on the beach when it started to rain.
+
+    - id: background
+      title: It was a sunny day
+      tip: >-
+          In a story, the imperfect sets the scene, the time, the weather, what people were like and doing,
+          and the preterite moves it on: era sábado, hacía sol y había mucha gente en la playa. De repente, vi
+          a Pablo. Ask ¿Qué pasó? for "What happened?".
+      words:
+          [
+              vi,
+              viste,
+              vio,
+              vimos,
+              vieron,
+              perder,
+              perdí,
+              perdió,
+              encontrar,
+              encontré,
+              encontró,
+              pasó,
+              nadie,
+              cartera,
+              bolso,
+              móvil,
+              celular,
+              asiento,
+              suelo,
+          ]
+      exercises:
+          - id: background-01
+            type: choose
+            prompt: Hacía sol y había mucha gente en la calle.
+            choices:
+                - It was sunny and there were a lot of people in the street.
+                - It's sunny and there are a lot of people in the street.
+                - It was sunny, but there was nobody in the street.
+            answer: It was sunny and there were a lot of people in the street.
+
+          - id: background-02
+            type: match
+            pairs:
+                - [vi, I saw]
+                - [perdí, I lost]
+                - [encontré, I found]
+                - [nadie, nobody]
+                - [cartera, wallet]
+
+          - id: background-03
+            type: gap
+            text: Era tarde y yo ___ muy cansada.
+            translation: It was late and I was very tired.
+            choices: [estaba, estoy, estuvieron]
+            answers: [estaba]
+
+          - id: background-04
+            type: translate
+            from: es
+            prompt: ¿Qué pasó anoche?
+            answers: ['What happened last night?']
+
+          - id: background-05
+            type: build
+            from: en
+            prompt: I lost my wallet on the bus.
+            answer: Perdí mi cartera en el autobús.
+            distractors: [perdió, encontré]
+
+          - id: background-06
+            type: listen
+            mode: type
+            text: Era de noche y no había nadie en la calle.
+            translation: It was dark and there was nobody in the street.
+
+          - id: background-07
+            type: translate
+            from: en
+            prompt: Yesterday I saw Pablo at the station.
+            answers: ['Ayer [yo |]vi a Pablo en la estación.', '[Yo |]vi a Pablo en la estación ayer.']
+
+          - id: background-08
+            type: choose
+            from: en
+            prompt: Did you see Ana yesterday? (to a friend)
+            choices: ['¿Viste a Ana ayer?', '¿Vio a Ana ayer?', '¿Vi a Ana ayer?']
+            answer: ¿Viste a Ana ayer?
+
+          - id: background-09
+            type: translate
+            from: es
+            prompt: Mi hermano encontró un perro en el parque.
+            answers: ['My brother found a dog in the park.']
+
+          - id: background-10
+            type: gap
+            text: Cuando llegamos, ___ mucha gente en la playa.
+            translation: When we arrived, there were a lot of people on the beach.
+            answers: [había]
+
+          - id: background-11
+            type: translate
+            from: en
+            prompt: I found my phone under the sofa.
+            answers: ['[Yo |]encontré mi [móvil|celular|teléfono] debajo del sofá.']
+
+          - id: background-12
+            type: translate
+            from: es
+            prompt: Era sábado y hacía mucho calor.
+            answers: ['It was Saturday and it was very hot.', 'It was Saturday and it was really hot.']
+
+          - id: background-13
+            type: speak
+            text: Era domingo, hacía sol y no había nadie en la playa.
+            translation: It was Sunday, it was sunny and there was nobody on the beach.
+
+    - id: then
+      title: First, then, in the end
+      tip: >-
+          Primero, luego, entonces, más tarde and al final put the events of a story in order, and por fin is
+          "at last". Decir is irregular in the preterite: dije, dijiste, dijo, dijimos, dijeron. Poder in the
+          preterite says whether you managed: no pude dormir, "I couldn't get to sleep".
+      words:
+          [
+              entonces,
+              al final,
+              final,
+              por fin,
+              más tarde,
+              rato,
+              un rato,
+              decir,
+              dije,
+              dijiste,
+              dijo,
+              dijeron,
+              pude,
+              pudo,
+              pudimos,
+              decidir,
+              decidí,
+              decidimos,
+              terminar,
+              terminó,
+              esperamos,
+              esperé,
+              cenamos,
+              película,
+              otros,
+          ]
+      exercises:
+          - id: then-01
+            type: choose
+            prompt: Al final, no pudimos ir a la playa.
+            choices:
+                [
+                    "In the end, we couldn't go to the beach.",
+                    "In the end, we didn't want to go to the beach.",
+                    'At last, we went to the beach.',
+                ]
+            answer: In the end, we couldn't go to the beach.
+
+          - id: then-02
+            type: match
+            pairs:
+                - [entonces, then]
+                - [al final, in the end]
+                - [por fin, at last]
+                - [más tarde, later]
+                - [un rato, a while]
+
+          - id: then-03
+            type: gap
+            text: Mi madre me ___ que no.
+            translation: My mother told me no.
+            choices: [dijo, dije, dijeron]
+            answers: [dijo]
+
+          - id: then-04
+            type: translate
+            from: es
+            prompt: Esperamos un rato y, por fin, llegó el autobús.
+            answers: ['We waited [a while|for a while|a bit|for a bit] and [at last|finally] the bus [came|arrived].']
+
+          - id: then-05
+            type: build
+            from: en
+            prompt: First we had dinner and then we went to the cinema.
+            answer: Primero cenamos y luego fuimos al cine.
+            distractors: [cenábamos, íbamos]
+
+          - id: then-06
+            type: listen
+            mode: type
+            text: Anoche no pude dormir.
+            translation: Last night I couldn't sleep.
+
+          - id: then-07
+            type: translate
+            from: en
+            prompt: What did you say? (to a friend)
+            answers: ['¿Qué [me |]dijiste?']
+
+          - id: then-08
+            type: choose
+            from: en
+            prompt: We decided to go by train.
+            choices: [Decidimos ir en tren., Decidimos ir en avión., Decidí ir en tren.]
+            answer: Decidimos ir en tren.
+
+          - id: then-09
+            type: translate
+            from: es
+            prompt: La película terminó a las once.
+            answers: ['The [film|movie] [finished|ended] at eleven.']
+
+          - id: then-10
+            type: gap
+            text: Ellos me ___ que la tienda estaba cerrada.
+            translation: They told me that the shop was closed.
+            answers: [dijeron]
+
+          - id: then-11
+            type: translate
+            from: en
+            prompt: Then we decided to go home.
+            answers: ['[Entonces|Luego|Después] decidimos [volver|ir] a casa.']
+
+          - id: then-12
+            type: translate
+            from: es
+            prompt: Más tarde, los otros llegaron al restaurante.
+            answers: ['Later, the others [arrived at|got to|came to] the restaurant.']
+
+          - id: then-13
+            type: speak
+            text: Primero esperamos un rato y luego decidimos tomar un taxi.
+            translation: First we waited for a while and then we decided to take a taxi.
+
+    - id: react
+      title: No way!
+      tip: >-
+          ¡Qué…! with a noun or an adjective makes an exclamation: ¡Qué susto!, ¡Qué suerte!, ¡Qué bien!.
+          ¿En serio? and ¡No me digas! show surprise, and ¡Menos mal! that you're relieved. To hear more, ask ¿Y
+          qué pasó después? or say Cuéntame.
+      words:
+          [
+              qué susto,
+              susto,
+              qué suerte,
+              suerte,
+              mala,
+              tomé,
+              qué mala suerte,
+              no me digas,
+              en serio,
+              menos mal,
+              qué pena,
+              pena,
+              qué bien,
+              contar,
+              cuéntame,
+              historia,
+              historias,
+              fiesta,
+              especial,
+              tan,
+              me dormí,
+              dormí,
+          ]
+      exercises:
+          - id: react-01
+            type: choose
+            prompt: ¡Qué susto!
+            choices: [What a fright!, How lucky!, What a shame!]
+            answer: What a fright!
+
+          - id: react-02
+            type: match
+            pairs:
+                - [qué suerte, how lucky]
+                - [qué pena, what a shame]
+                - [menos mal, thank goodness]
+                - [en serio, really]
+                - [qué susto, what a fright]
+
+          - id: react-03
+            type: gap
+            text: Perdí el tren. ¡Qué mala ___!
+            translation: I missed the train. What bad luck!
+            choices: [suerte, pena, susto]
+            answers: [suerte]
+
+          - id: react-04
+            type: translate
+            from: es
+            prompt: ¿En serio? ¡No me digas!
+            answers: ["[Really|Seriously]? [No way|You don't say|You're kidding|You're joking]!"]
+
+          - id: react-05
+            type: build
+            from: en
+            prompt: Tell me what happened. (to a friend)
+            answer: Cuéntame qué pasó.
+            distractors: [cuenta, pasa]
+
+          - id: react-06
+            type: listen
+            mode: pick
+            text: ¡Menos mal!
+            translation: Thank goodness!
+            choices: ['¡Menos mal!', '¡Más o menos!', '¡Qué mal!']
+
+          - id: react-07
+            type: translate
+            from: en
+            prompt: What a shame! And what happened next?
+            answers: ['¡Qué pena! ¿Y qué pasó [después|luego]?']
+
+          - id: react-08
+            type: choose
+            from: en
+            prompt: How lucky!
+            choices: ['¡Qué suerte!', '¡Qué susto!', '¡Qué pena!']
+            answer: ¡Qué suerte!
+
+          - id: react-09
+            type: translate
+            from: es
+            prompt: Me encantan las historias de mi abuelo.
+            answers: ["I love my grandfather's stories.", 'I love the stories my grandfather tells.']
+
+          - id: react-10
+            type: gap
+            text: Encontré mi cartera. ¡Menos ___!
+            translation: I found my wallet. Thank goodness!
+            answers: [mal]
+
+          - id: react-11
+            type: translate
+            from: en
+            prompt: Really? That's great!
+            answers: ['¿En serio? ¡Qué [bien|bueno]!']
+
+          - id: react-12
+            type: translate
+            from: es
+            prompt: Estaba tan cansado que me dormí en el tren.
+            answers: ['I was so tired that I fell asleep on the train.', 'I was so tired I fell asleep on the train.']
+
+          - id: react-13
+            type: speak
+            text: ¿En serio? ¡Qué susto! ¿Y qué pasó después?
+            translation: Really? What a fright! And what happened next?
+
+reading:
+    title: Un día de mala suerte
+    text: |
+        El sábado pasado fui a Valencia para ver a mi amigo Mateo. Era muy temprano y hacía mucho frío. Llegué a la estación a las siete, pero el tren ya no estaba allí: ¡lo perdí por dos minutos!
+        Esperé una hora en la estación y por fin tomé otro tren. Estaba muy cansado, así que me dormí.
+        Cuando llegué a Valencia, quería llamar a Mateo, pero no encontré mi móvil. No estaba en mi chaqueta ni en mi maleta. ¡Qué susto! Entonces vi a una señora con un teléfono en la mano. ¡Era mi móvil! La señora me dijo: «Estaba en el suelo, debajo de su asiento». Yo le dije: «¡Muchas gracias, señora! ¡Qué suerte!».
+        Llamé a Mateo y fui a su restaurante a pie. Mientras estaba en la calle, empezó a llover, y llegué al restaurante tarde, cansado y con mucho frío.
+        Cuando entré, todo estaba muy tranquilo y no había nadie. De repente, mis amigos empezaron a cantar: ¡era mi cumpleaños y Mateo hizo una fiesta para mí!
+        Al final fue un día de mala suerte, pero también un día muy especial.
+        ¿Y tú? ¿Qué hiciste el sábado?
+
+test:
+    - id: stories-test-01
+      type: choose
+      prompt: Estábamos viendo la tele cuando llegó Ana.
+      choices:
+          [
+              We were watching TV when Ana arrived.,
+              We watched TV after Ana arrived.,
+              We're watching TV and Ana is arriving.,
+          ]
+      answer: We were watching TV when Ana arrived.
+
+    - id: stories-test-02
+      type: gap
+      text: Mi hermano está ___ un libro.
+      translation: My brother is reading a book.
+      choices: [leyendo, leía, leyó]
+      answers: [leyendo]
+
+    - id: stories-test-03
+      type: translate
+      from: en
+      prompt: I was sleeping when the phone rang.
+      answers:
+          - '[Yo |][estaba durmiendo|dormía] cuando [sonó el teléfono|el teléfono sonó].'
+          - 'Cuando [sonó el teléfono|el teléfono sonó], [yo |][estaba durmiendo|dormía].'
+
+    - id: stories-test-04
+      type: translate
+      from: es
+      prompt: Hacía mucho frío y no había nadie en la calle.
+      answers:
+          [
+              'It was very cold and there was [nobody|no one] in the street.',
+              "It was very cold and there wasn't anyone in the street.",
+          ]
+
+    - id: stories-test-05
+      type: build
+      from: en
+      prompt: In the end, we decided to take a taxi.
+      answer: Al final, decidimos tomar un taxi.
+      distractors: [decidí, por]
+
+    - id: stories-test-06
+      type: listen
+      mode: type
+      text: De repente, vi a mi profesor en la calle.
+      translation: Suddenly, I saw my teacher in the street.
+
+    - id: stories-test-07
+      type: choose
+      from: en
+      prompt: She told me that she was tired.
+      choices: [Me dijo que estaba cansada., Me dijo que está cansado., Le dije que estaba cansada.]
+      answer: Me dijo que estaba cansada.
+
+    - id: stories-test-08
+      type: gap
+      text: Ayer ___ mi cartera, pero hoy la encontré.
+      translation: Yesterday I lost my wallet, but today I found it.
+      answers: [perdí]
+
+    - id: stories-test-09
+      type: translate
+      from: en
+      prompt: What were you doing at ten? (to a friend)
+      answers: ['¿Qué estabas haciendo a las diez?', '¿Qué hacías a las diez?']
+
+    - id: stories-test-10
+      type: translate
+      from: es
+      prompt: ¿En serio? ¡Qué mala suerte!
+      answers: ['[Really|Seriously]? What bad luck!', '[Really|Seriously]? [How unlucky|Bad luck]!']
+
+    - id: stories-test-11
+      type: match
+      pairs:
+          - [mientras, while]
+          - [entonces, then]
+          - [por fin, at last]
+          - [de repente, suddenly]
+
+    - id: stories-test-12
+      type: speak
+      text: Mientras yo cocinaba, mi hermana estaba estudiando.
+      translation: While I was cooking, my sister was studying.
