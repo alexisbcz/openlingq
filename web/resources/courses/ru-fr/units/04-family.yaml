@@ -1,0 +1,536 @@
+id: family
+title: La famille et les nombres
+description: Parler de sa famille, dire ce qu’on a, compter jusqu’à cent et dire son âge.
+cefr: A1
+words:
+    - { text: оте́ц, gloss: père }
+    - { text: мать, gloss: mère }
+    - { text: сын, gloss: fils }
+    - { text: дочь, gloss: fille (l’enfant) }
+    - { text: ба́бушка, gloss: grand-mère ; mamie }
+    - { text: де́душка, gloss: grand-père ; papi }
+    - { text: роди́тели, gloss: parents }
+    - { text: ребёнок, gloss: enfant }
+    - { text: де́ти, gloss: enfants, lemma: ребёнок }
+    - { text: ста́рший, gloss: aîné ; plus âgé (grand frère) }
+    - { text: ста́ршая, gloss: aînée ; plus âgée (avec un mot féminin), lemma: ста́рший }
+    - { text: мла́дший, gloss: cadet ; plus jeune (petit frère) }
+    - { text: мла́дшая, gloss: cadette ; plus jeune (avec un mot féminin), lemma: мла́дший }
+    - { text: до́брые, gloss: gentils ; bons (avec un mot pluriel), lemma: до́брый }
+    - { text: есть, gloss: 'il y a (у меня́ есть : j’ai) ; manger' }
+    - { text: у меня́ есть, gloss: j’ai }
+    - { text: него́, gloss: 'lui (après у : у него́, il a)' }
+    - { text: неё, gloss: 'elle (après у : у неё, elle a)' }
+    - { text: них, gloss: 'eux ; elles (après у : у них, ils ont)' }
+    - { text: соба́ка, gloss: chien }
+    - { text: ко́шка, gloss: 'chat (une chatte, ou un chat en général)' }
+    - { text: оди́н, gloss: un (avec un mot masculin) ; seul, number: 1 }
+    - { text: одна́, gloss: une (avec un mot féminin), lemma: оди́н, number: 1 }
+    - { text: одно́, gloss: un (avec un mot neutre), lemma: оди́н, number: 1 }
+    - { text: два, gloss: deux (avec un mot masculin ou neutre), number: 2 }
+    - { text: две, gloss: deux (avec un mot féminin), lemma: два, number: 2 }
+    - { text: три, gloss: trois, number: 3 }
+    - { text: четы́ре, gloss: quatre, number: 4 }
+    - { text: пять, gloss: cinq, number: 5 }
+    - { text: шесть, gloss: six, number: 6 }
+    - { text: семь, gloss: sept, number: 7 }
+    - { text: во́семь, gloss: huit, number: 8 }
+    - { text: де́вять, gloss: neuf, number: 9 }
+    - { text: де́сять, gloss: dix, number: 10 }
+    - { text: ско́лько, gloss: combien }
+    - { text: бра́та, gloss: 'frère (après два, три, четы́ре ; en complément : ви́жу бра́та ; du frère)', lemma: брат }
+    - { text: сы́на, gloss: 'fils (après два, три, четы́ре ; du fils)', lemma: сын }
+    - { text: сестры́, gloss: 'sœur (après две, три, четы́ре ; de la sœur)', lemma: сестра́ }
+    - { text: оди́ннадцать, gloss: onze, number: 11 }
+    - { text: двена́дцать, gloss: douze, number: 12 }
+    - { text: трина́дцать, gloss: treize, number: 13 }
+    - { text: четы́рнадцать, gloss: quatorze, number: 14 }
+    - { text: пятна́дцать, gloss: quinze, number: 15 }
+    - { text: шестна́дцать, gloss: seize, number: 16 }
+    - { text: семна́дцать, gloss: dix-sept, number: 17 }
+    - { text: восемна́дцать, gloss: dix-huit, number: 18 }
+    - { text: девятна́дцать, gloss: dix-neuf, number: 19 }
+    - { text: два́дцать, gloss: vingt, number: 20 }
+    - { text: три́дцать, gloss: trente, number: 30 }
+    - { text: со́рок, gloss: quarante, number: 40 }
+    - { text: но́мер, gloss: 'numéro (de téléphone, de maison) ; chambre d’hôtel' }
+    - { text: ско́лько тебе́ лет, gloss: 'quel âge as-tu ?' }
+    - { text: ско́лько вам лет, gloss: 'quel âge avez-vous ?' }
+    - { text: мне, gloss: 'à moi ; me (мне 20 лет : j’ai 20 ans)' }
+    - { text: тебе́, gloss: à toi ; te (à un ami) }
+    - { text: вам, gloss: à vous ; vous (poli ou pluriel) }
+    - { text: ему́, gloss: à lui ; lui }
+    - { text: ей, gloss: à elle ; lui }
+    - { text: год, gloss: 'an ; année (après 1, 21, 31…)' }
+    - { text: го́да, gloss: 'ans (après 2, 3, 4)', lemma: год }
+    - { text: лет, gloss: 'ans (après 5 et plus, et après ско́лько)', lemma: год }
+    - { text: пятьдеся́т, gloss: cinquante, number: 50 }
+    - { text: шестьдеся́т, gloss: soixante, number: 60 }
+    - { text: се́мьдесят, gloss: soixante-dix, number: 70 }
+    - { text: во́семьдесят, gloss: quatre-vingts, number: 80 }
+    - { text: девяно́сто, gloss: quatre-vingt-dix, number: 90 }
+lessons:
+    - id: relatives
+      title: Ma famille
+      tip: 'Ма́ма et па́па sont les mots pour appeler ses parents, comme « maman » et « papa » ; мать et оте́ц veulent dire « mère » et « père », pour parler d’eux. Дочь, мать et ночь se terminent par un signe mou et sont féminins. Le pluriel de ребёнок, « enfant », est un autre mot : де́ти. Ста́рший брат et мла́дшая сестра́ sont le « grand frère » et la « petite sœur ».'
+      words:
+          [оте́ц, мать, сын, дочь, ба́бушка, де́душка, роди́тели, ребёнок, де́ти, ста́рший, ста́ршая, мла́дший, мла́дшая, до́брые]
+      exercises:
+          - id: relatives-01
+            type: match
+            pairs:
+                - [оте́ц, père]
+                - [мать, mère]
+                - [сын, fils]
+                - [дочь, fille]
+                - [де́ти, enfants]
+          - id: relatives-02
+            type: choose
+            prompt: Ба́бушка
+            choices: [grand-mère, tante, fille]
+            answer: grand-mère
+          - id: relatives-03
+            type: choose
+            from: fr
+            prompt: Les parents
+            choices: [роди́тели, де́ти, ба́бушка]
+            answer: роди́тели
+          - id: relatives-04
+            type: gap
+            text: Э́то мой ___.
+            translation: C’est mon fils.
+            choices: [сын, дочь, мать]
+            answers: [сын]
+          - id: relatives-05
+            type: gap
+            text: Э́то моя́ ___.
+            translation: C’est ma fille.
+            choices: [дочь, сын, оте́ц]
+            answers: [дочь]
+          - id: relatives-06
+            type: translate
+            prompt: Мой де́душка ста́рый, но о́чень до́брый.
+            answers: ['Mon [grand-père|papi|papy|pépé] est [vieux|âgé], mais très [gentil|bon].']
+          - id: relatives-07
+            type: translate
+            from: fr
+            prompt: Où sont les enfants ?
+            answers: ['Где де́ти?']
+          - id: relatives-08
+            type: build
+            from: fr
+            prompt: Son père (à elle) est russe.
+            answer: Её оте́ц ру́сский.
+            distractors: [его́, ру́сская]
+          - id: relatives-09
+            type: listen
+            mode: pick
+            text: Э́то наш ребёнок.
+            translation: C’est notre enfant.
+            choices: [Э́то наш ребёнок., Э́то на́ши де́ти., Э́то наш сын.]
+          - {
+                id: relatives-10,
+                type: listen,
+                mode: type,
+                text: Его́ роди́тели до́ма.,
+                translation: Ses parents sont à la maison.,
+            }
+          - id: relatives-11
+            type: translate
+            prompt: Ба́бушка и де́душка из Москвы́.
+            answers:
+                [
+                    '[Ma |La |]grand-mère et [mon |le |]grand-père [sont de|viennent de|sont originaires de] Moscou.',
+                    '[Mamie et papi|Papi et mamie|Mes grands-parents] [sont de|viennent de|sont originaires de] Moscou.',
+                ]
+          - id: relatives-12
+            type: gap
+            text: Э́то мой ___ брат.
+            translation: C’est mon grand frère.
+            choices: [ста́рший, ста́ршая, ста́рый]
+            answers: [ста́рший]
+          - id: relatives-13
+            type: translate
+            from: fr
+            prompt: Ma petite sœur est étudiante.
+            answers: [Моя́ мла́дшая сестра́ студе́нтка.]
+          - {
+                id: relatives-14,
+                type: speak,
+                text: 'Э́то моя́ мать, а э́то мой оте́ц.',
+                translation: 'C’est ma mère, et voici mon père.',
+            }
+    - id: have
+      title: J’ai un frère
+      tip: 'Pour dire « j’ai », le russe dit « chez moi il y a » : у меня́ есть брат. Avec « lui », « elle » et « eux », on ajoute un н : у него́, у неё, у них. Dans une réponse, есть suffit, comme notre « oui, j’en ai » : У тебя́ есть сестра́? Да, есть.'
+      words: [есть, у меня́ есть, него́, неё, них, соба́ка, ко́шка]
+      exercises:
+          - id: have-01
+            type: match
+            pairs:
+                - [соба́ка, chien]
+                - [ко́шка, chat]
+                - [есть, il y a]
+                - [него́, lui]
+          - id: have-02
+            type: choose
+            prompt: У меня́ есть соба́ка.
+            choices: [J’ai un chien., Je suis un chien., Tu as un chien.]
+            answer: J’ai un chien.
+          - id: have-03
+            type: gap
+            text: У ___ есть брат?
+            translation: Tu as un frère ?
+            choices: [тебя́, ты, твой]
+            answers: [тебя́]
+          - id: have-04
+            type: gap
+            text: У ___ есть дочь.
+            translation: Elle a une fille.
+            choices: [неё, она́, него́]
+            answers: [неё]
+          - id: have-05
+            type: translate
+            prompt: У него́ есть маши́на?
+            answers: ['[Il a|Est-ce qu’il a|A-t-il] une voiture ?']
+          - id: have-06
+            type: translate
+            from: fr
+            prompt: J’ai un chat.
+            answers: [У меня́ есть ко́шка., У меня́ есть кот.]
+          - id: have-07
+            type: build
+            from: fr
+            prompt: Ils ont un chien et un chat.
+            answer: У них есть соба́ка и ко́шка.
+            answers: [У них есть ко́шка и соба́ка.]
+            distractors: [они́, него́]
+          - id: have-08
+            type: listen
+            mode: pick
+            text: У вас есть де́ти?
+            translation: Vous avez des enfants ?
+            choices: ['У вас есть де́ти?', У нас есть де́ти., 'У вас есть дочь?']
+          - { id: have-09, type: listen, mode: type, text: 'Да, есть.', translation: 'Oui, j’en ai.' }
+          - id: have-10
+            type: translate
+            prompt: У нас есть сын и дочь.
+            answers: ['[Nous avons|On a] un fils et une fille.']
+          - id: have-11
+            type: choose
+            from: fr
+            prompt: Elle a un chien ?
+            choices: ['У неё есть соба́ка?', 'У него́ есть соба́ка?', 'Она́ есть соба́ка?']
+            answer: У неё есть соба́ка?
+          - { id: have-12, type: speak, text: У меня́ есть брат и сестра́., translation: J’ai un frère et une sœur. }
+    - id: one-to-ten
+      title: De un à dix
+      tip: '« Un » s’accorde comme un adjectif, comme « un » et « une » : оди́н брат, одна́ сестра́, одно́ окно́. Mais ce n’est qu’un nombre : le russe n’a pas d’article, et Э́то брат dit déjà « c’est un frère ». « Deux » se dit два, ou две devant les mots féminins. Après два, три et четы́ре, le nom change de terminaison : два бра́та, две сестры́. Vous apprendrez la règle complète plus tard ; pour l’instant, retenez ces formes.'
+      words:
+          [
+              оди́н,
+              одна́,
+              одно́,
+              два,
+              две,
+              три,
+              четы́ре,
+              пять,
+              шесть,
+              семь,
+              во́семь,
+              де́вять,
+              де́сять,
+              ско́лько,
+              бра́та,
+              сы́на,
+              сестры́,
+          ]
+      exercises:
+          - id: one-to-ten-01
+            type: match
+            pairs:
+                - [три, trois]
+                - [пять, cinq]
+                - [семь, sept]
+                - [де́вять, neuf]
+                - [де́сять, dix]
+          - id: one-to-ten-02
+            type: match
+            pairs:
+                - [четы́ре, quatre]
+                - [шесть, six]
+                - [во́семь, huit]
+                - [оди́н, un]
+                - [два, deux]
+          - id: one-to-ten-03
+            type: gap
+            text: У меня́ ___ сестра́.
+            translation: J’ai une sœur.
+            choices: [одна́, оди́н, одно́]
+            answers: [одна́]
+          - id: one-to-ten-04
+            type: gap
+            text: У нас ___ сестры́.
+            translation: Nous avons deux sœurs.
+            choices: [две, два]
+            answers: [две]
+          - id: one-to-ten-05
+            type: choose
+            prompt: Ско́лько?
+            choices: ['Combien ?', 'Qui ?', 'D’où ?']
+            answer: Combien ?
+          - id: one-to-ten-06
+            type: listen
+            mode: pick
+            text: Шесть, семь, во́семь.
+            translation: Six, sept, huit.
+            choices: ['Шесть, семь, во́семь.', 'Шесть, семь, де́вять.', 'Пять, шесть, семь.']
+          - id: one-to-ten-07
+            type: translate
+            prompt: У меня́ два бра́та и одна́ сестра́.
+            answers: [J’ai deux frères et une sœur.]
+          - id: one-to-ten-08
+            type: translate
+            from: fr
+            prompt: J’ai trois frères.
+            answers: [У меня́ три бра́та., У меня́ есть три бра́та.]
+          - id: one-to-ten-09
+            type: build
+            from: fr
+            prompt: Nous avons deux sœurs et un frère.
+            answer: У нас две сестры́ и оди́н брат.
+            answers: [У нас оди́н брат и две сестры́.]
+            distractors: [два, одна́]
+          - {
+                id: one-to-ten-10,
+                type: listen,
+                mode: type,
+                text: 'Оди́н, два, три, четы́ре, пять.',
+                translation: 'Un, deux, trois, quatre, cinq.',
+            }
+          - {
+                id: one-to-ten-11,
+                type: speak,
+                text: 'Семь, во́семь, де́вять, де́сять!',
+                translation: 'Sept, huit, neuf, dix !',
+            }
+    - id: eleven-to-forty
+      title: De onze à quarante
+      tip: 'Les nombres de onze à dix-neuf, c’est « un-sur-dix », « deux-sur-dix » et ainsi de suite, en un seul mot : оди́ннадцать, двена́дцать. Leur accent tombe toujours sur -на́-. Les nombres comme 21 ou 35 s’écrivent en mots qui se suivent, sans « et » ni trait d’union : два́дцать оди́н, « vingt et un », три́дцать пять, « trente-cinq ».'
+      words:
+          [
+              оди́ннадцать,
+              двена́дцать,
+              трина́дцать,
+              четы́рнадцать,
+              пятна́дцать,
+              шестна́дцать,
+              семна́дцать,
+              восемна́дцать,
+              девятна́дцать,
+              два́дцать,
+              три́дцать,
+              со́рок,
+              но́мер,
+          ]
+      exercises:
+          - id: eleven-to-forty-01
+            type: match
+            pairs:
+                - [оди́ннадцать, onze]
+                - [двена́дцать, douze]
+                - [пятна́дцать, quinze]
+                - [два́дцать, vingt]
+                - [со́рок, quarante]
+          - id: eleven-to-forty-02
+            type: match
+            pairs:
+                - [трина́дцать, treize]
+                - [четы́рнадцать, quatorze]
+                - [шестна́дцать, seize]
+                - [семна́дцать, dix-sept]
+                - [восемна́дцать, dix-huit]
+          - id: eleven-to-forty-03
+            type: choose
+            prompt: Девятна́дцать
+            choices: [dix-neuf, neuf, quatre-vingt-dix]
+            answer: dix-neuf
+          - id: eleven-to-forty-04
+            type: choose
+            from: fr
+            prompt: Trente
+            choices: [три́дцать, трина́дцать, три]
+            answer: три́дцать
+          - id: eleven-to-forty-05
+            type: gap
+            text: Два́дцать, три́дцать, ___.
+            translation: Vingt, trente, quarante.
+            choices: [со́рок, четы́рнадцать, четы́ре]
+            answers: [со́рок]
+          - id: eleven-to-forty-06
+            type: listen
+            mode: pick
+            text: Моя́ кварти́ра — но́мер двена́дцать.
+            translation: Mon appartement, c’est le numéro douze.
+            choices: [Моя́ кварти́ра — но́мер двена́дцать., Моя́ кварти́ра — но́мер два́дцать., Моя́ кварти́ра — но́мер два.]
+          - id: eleven-to-forty-07
+            type: translate
+            prompt: Ско́лько? Три́дцать пять?
+            answers: ['Combien ? Trente-cinq ?']
+          - id: eleven-to-forty-08
+            type: translate
+            from: fr
+            prompt: Vingt et un
+            answers: [Два́дцать оди́н., '21']
+          - {
+                id: eleven-to-forty-09,
+                type: listen,
+                mode: type,
+                text: 'Како́й у вас но́мер?',
+                translation: 'Quel est votre numéro ?',
+            }
+          - id: eleven-to-forty-10
+            type: build
+            from: fr
+            prompt: Ma chambre d’hôtel, c’est la dix-sept.
+            answer: Мой но́мер — семна́дцать.
+            distractors: [семь, моя́]
+          - {
+                id: eleven-to-forty-11,
+                type: speak,
+                text: 'Оди́ннадцать, двена́дцать, трина́дцать.',
+                translation: 'Onze, douze, treize.',
+            }
+    - id: age
+      title: Quel âge as-tu ?
+      tip: 'Là où le français dit « j’ai vingt ans », le russe dit « à moi vingt ans » : Мне два́дцать лет. Тебе́, вам, ему́ et ей veulent dire « à toi », « à vous », « à lui » et « à elle ». Le mot « an » dépend du nombre : 1, 21, 31 prennent год ; 2 à 4, 22 à 24 prennent го́да ; 5 à 20, 25 à 30 prennent лет. Bonne nouvelle : pas de « soixante-dix » ni de « quatre-vingts » en russe, се́мьдесят et во́семьдесят sont « sept dizaines » et « huit dizaines ».'
+      words:
+          [
+              ско́лько тебе́ лет,
+              ско́лько вам лет,
+              мне,
+              тебе́,
+              вам,
+              ему́,
+              ей,
+              год,
+              го́да,
+              лет,
+              пятьдеся́т,
+              шестьдеся́т,
+              се́мьдесят,
+              во́семьдесят,
+              девяно́сто,
+          ]
+      exercises:
+          - id: age-01
+            type: match
+            pairs:
+                - [пятьдеся́т, cinquante]
+                - [шестьдеся́т, soixante]
+                - [се́мьдесят, soixante-dix]
+                - [во́семьдесят, quatre-vingts]
+                - [девяно́сто, quatre-vingt-dix]
+          - id: age-02
+            type: choose
+            prompt: Ско́лько вам лет?
+            choices: ['Quel âge avez-vous ?', 'Combien d’enfants avez-vous ?', 'Comment vous appelez-vous ?']
+            answer: Quel âge avez-vous ?
+          - id: age-03
+            type: gap
+            text: Мне два́дцать оди́н ___.
+            translation: J’ai vingt et un ans.
+            choices: [год, го́да, лет]
+            answers: [год]
+          - id: age-04
+            type: gap
+            text: Ему́ три ___.
+            translation: Il a trois ans.
+            choices: [го́да, год, лет]
+            answers: [го́да]
+          - id: age-05
+            type: gap
+            text: Ей де́сять ___.
+            translation: Elle a dix ans.
+            choices: [лет, год, го́да]
+            answers: [лет]
+          - id: age-06
+            type: translate
+            prompt: Ему́ се́мьдесят лет.
+            answers: [Il a soixante-dix ans.]
+          - id: age-07
+            type: translate
+            from: fr
+            prompt: Quel âge as-tu ?
+            answers: ['Ско́лько тебе́ лет?']
+          - id: age-08
+            type: build
+            from: fr
+            prompt: Il a soixante-trois ans.
+            answer: Ему́ шестьдеся́т три го́да.
+            distractors: [ей, лет]
+          - id: age-09
+            type: listen
+            mode: pick
+            text: Мне пятьдеся́т два го́да.
+            translation: J’ai cinquante-deux ans.
+            choices: [Мне пятьдеся́т два го́да., Мне шестьдеся́т два го́да., Мне пятна́дцать лет.]
+          - { id: age-10, type: listen, mode: type, text: Ей два́дцать лет., translation: Elle a vingt ans. }
+          - { id: age-11, type: speak, text: Мне три́дцать лет., translation: J’ai trente ans. }
+reading:
+    title: Моя́ семья́
+    text: |
+        Приве́т! Меня́ зову́т О́льга. Мне два́дцать пять лет. Я студе́нтка.
+        У меня́ больша́я семья́. Вот мои́ роди́тели. Мой оте́ц ру́сский, а мать англича́нка. Ему́ пятьдеся́т во́семь лет, а ей пятьдеся́т три го́да.
+        У меня́ два бра́та и одна́ сестра́.
+        Ива́н — мой ста́рший брат. Ему́ три́дцать два го́да. У него́ есть жена́ и сын.
+        Ми́ша — мой мла́дший брат. Ему́ девятна́дцать лет. Он то́же студе́нт.
+        Ле́на — моя́ мла́дшая сестра́. Ей пятна́дцать лет. У неё есть ко́шка.
+        А у меня́ есть соба́ка! Она́ ма́ленькая и о́чень краси́вая.
+        Ба́бушка и де́душка то́же здесь. Они́ ста́рые, но о́чень до́брые.
+        А у вас больша́я семья́?
+test:
+    - id: family-test-01
+      type: choose
+      prompt: Дочь
+      choices: [fille, fils, mère]
+      answer: fille
+    - id: family-test-02
+      type: choose
+      from: fr
+      prompt: Grand-père
+      choices: [де́душка, ба́бушка, дя́дя]
+      answer: де́душка
+    - id: family-test-03
+      type: gap
+      text: У ___ есть ко́шка.
+      translation: Il a un chat.
+      choices: [него́, неё, них]
+      answers: [него́]
+    - id: family-test-04
+      type: listen
+      mode: pick
+      text: Ско́лько вам лет?
+      translation: Quel âge avez-vous ?
+      choices: ['Ско́лько вам лет?', 'Ско́лько тебе́ лет?', 'Как вас зову́т?']
+    - id: family-test-05
+      type: translate
+      prompt: У неё два сы́на.
+      answers: [Elle a deux fils.]
+    - id: family-test-06
+      type: build
+      from: fr
+      prompt: J’ai quarante et un ans.
+      answer: Мне со́рок оди́н год.
+      distractors: [го́да, лет]
+    - id: family-test-07
+      type: translate
+      from: fr
+      prompt: Nous avons un chien.
+      answers: [У нас есть соба́ка., У нас соба́ка.]
+    - { id: family-test-08, type: listen, mode: type, text: Ему́ со́рок лет., translation: Il a quarante ans. }
+    - id: family-test-09
+      type: translate
+      prompt: Ско́лько тебе́ лет? Мне восемна́дцать.
+      answers: ['[Quel âge as-tu|Tu as quel âge|Quel âge tu as] ? [J’ai dix-huit ans|Dix-huit ans|Dix-huit].']
