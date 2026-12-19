@@ -1,0 +1,641 @@
+id: health-and-travel
+title: La santé et les vacances
+description: Dire où l’on a mal et suivre les conseils du médecin, préparer des vacances au futur, et réserver une chambre d’hôtel.
+cefr: A2
+
+words:
+    # Lesson body
+    - { text: testa, gloss: tête }
+    - { text: gola, gloss: gorge }
+    - { text: pancia, gloss: ventre }
+    - { text: schiena, gloss: dos }
+    - { text: braccio, gloss: bras }
+    - { text: braccia, gloss: bras (pluriel féminin de braccio), lemma: braccio }
+    - { text: gamba, gloss: jambe }
+    - { text: gambe, gloss: jambes, lemma: gamba }
+    - { text: mano, gloss: main (féminin ; la mano) }
+    - { text: mani, gloss: mains (le mani), lemma: mano }
+    - { text: occhi, gloss: yeux }
+    - { text: piede, gloss: pied }
+    - { text: mal, gloss: mal (dans mal di testa), lemma: male }
+    - { text: mal di testa, gloss: mal de tête }
+    - { text: mi fa male, gloss: j’ai mal à… ; ça me fait mal }
+
+    # Lesson doctor
+    - { text: dovere, gloss: devoir }
+    - { text: devo, gloss: je dois, lemma: dovere }
+    - { text: devi, gloss: tu dois, lemma: dovere }
+    - { text: deve, gloss: il doit ; elle doit ; vous devez (vouvoiement), lemma: dovere }
+    - { text: dobbiamo, gloss: nous devons, lemma: dovere }
+    - { text: devono, gloss: ils doivent ; elles doivent, lemma: dovere }
+    - { text: riposare, gloss: se reposer }
+    - { text: stanco, gloss: fatigué }
+    - { text: stanca, gloss: fatiguée, lemma: stanco }
+    - { text: febbre, gloss: fièvre }
+    - { text: raffreddore, gloss: rhume }
+    - { text: tosse, gloss: toux }
+    - { text: medicina, gloss: médicament ; médecine }
+    - { text: sentirsi, gloss: se sentir }
+    - { text: sento, gloss: 'je sens (mi sento, je me sens) ; j’entends', lemma: sentirsi }
+    - { text: sente, gloss: 'il sent ; elle sent (si sente, il se sent ; vous vous sentez)', lemma: sentirsi }
+    - { text: meglio, gloss: mieux }
+    - { text: adesso, gloss: maintenant }
+
+    # Lesson holidays
+    - { text: vacanza, gloss: vacances }
+    - { text: vacanze, gloss: vacances, lemma: vacanza }
+    - { text: in vacanza, gloss: en vacances }
+    - { text: mare, gloss: mer (masculin ; il mare) }
+    - { text: montagna, gloss: montagne }
+    - { text: lago, gloss: lac }
+    - { text: spiaggia, gloss: plage }
+    - { text: albergo, gloss: hôtel }
+    - { text: aereo, gloss: avion }
+    - { text: valigia, gloss: valise }
+    - { text: passaporto, gloss: passeport }
+    - { text: estero, gloss: "étranger (all'estero, à l’étranger)" }
+    - { text: quest', gloss: ce ; cette (questo ou questa devant une voyelle), lemma: questo }
+    - { text: Natale, gloss: Noël }
+
+    # Lesson plans
+    - { text: andrò, gloss: j’irai, lemma: andare }
+    - { text: andrai, gloss: tu iras, lemma: andare }
+    - { text: andrà, gloss: il ira ; elle ira ; vous irez (vouvoiement), lemma: andare }
+    - { text: andremo, gloss: nous irons, lemma: andare }
+    - { text: andranno, gloss: ils iront ; elles iront, lemma: andare }
+    - { text: sarò, gloss: je serai, lemma: essere }
+    - { text: sarà, gloss: il sera ; elle sera ; ce sera, lemma: essere }
+    - { text: saremo, gloss: nous serons, lemma: essere }
+    - { text: farò, gloss: je ferai, lemma: fare }
+    - { text: farà, gloss: il fera ; elle fera, lemma: fare }
+    - { text: faranno, gloss: ils feront ; elles feront, lemma: fare }
+    - { text: partirò, gloss: je partirai, lemma: partire }
+    - { text: partiremo, gloss: nous partirons, lemma: partire }
+    - { text: restare, gloss: rester }
+    - { text: resterò, gloss: je resterai, lemma: restare }
+    - { text: resteremo, gloss: nous resterons, lemma: restare }
+    - { text: visiterò, gloss: je visiterai, lemma: visitare }
+    - { text: visiteremo, gloss: nous visiterons, lemma: visitare }
+    - { text: prossimo, gloss: prochain }
+    - { text: prossima, gloss: prochaine, lemma: prossimo }
+    - { text: forse, gloss: peut-être }
+    - { text: ad, gloss: 'à ; en (a devant une voyelle, surtout devant a)' }
+
+    # Lesson hotel
+    - { text: prenotare, gloss: réserver }
+    - { text: prenotato, gloss: réservé (participe de prenotare), lemma: prenotare }
+    - { text: prenotazione, gloss: réservation }
+    - { text: singola, gloss: simple ; individuelle (la chambre) }
+    - { text: doppia, gloss: double (la chambre) }
+    - { text: notti, gloss: nuits, lemma: notte }
+    - { text: compreso, gloss: compris ; inclus }
+    - { text: compresa, gloss: comprise ; incluse, lemma: compreso }
+    - { text: nome, gloss: prénom ; nom }
+    - { text: a nome, gloss: au nom de }
+    - { text: documento, gloss: pièce d’identité ; document }
+    - { text: ascensore, gloss: ascenseur }
+    - { text: buon viaggio, gloss: bon voyage }
+    - { text: buone, gloss: bonnes, lemma: buono }
+
+lessons:
+    - id: body
+      title: J’ai mal à la tête
+      tip: >-
+          « J’ai mal à la tête » se dit mi fa male la testa, « la tête me fait mal »,
+          ou ho mal di testa, avec di là où le français met « à ». Quand plusieurs
+          choses font mal, c’est mi fanno male : mi fanno male i piedi, « j’ai mal aux
+          pieds ». Quelques pluriels sont à part : la mano, féminin malgré son -o, fait
+          le mani ; il braccio fait le braccia.
+      words:
+          [
+              testa,
+              gola,
+              pancia,
+              schiena,
+              braccio,
+              braccia,
+              gamba,
+              gambe,
+              mano,
+              mani,
+              occhi,
+              piede,
+              mal,
+              mal di testa,
+              mi fa male,
+          ]
+      exercises:
+          - id: body-01
+            type: choose
+            prompt: Mi fa male la testa.
+            choices: [J’ai mal à la tête., J’ai mal au dos., J’ai mal à la gorge.]
+            answer: J’ai mal à la tête.
+          - { id: body-02, type: match, pairs: [[testa, tête], [gola, gorge], [schiena, dos], [gamba, jambe]] }
+          - id: body-03
+            type: gap
+            text: Mi ___ male i piedi.
+            translation: J’ai mal aux pieds.
+            choices: [fanno, fa]
+            answers: [fanno]
+          - id: body-04
+            type: translate
+            from: it
+            prompt: Ho mal di testa.
+            answers: ['[J’ai mal à la tête|J’ai un mal de tête|La tête me fait mal].']
+          - {
+                id: body-05,
+                type: build,
+                from: fr,
+                prompt: J’ai mal au dos.,
+                answer: Mi fa male la schiena.,
+                distractors: [fanno, mia],
+            }
+          - id: body-06
+            type: listen
+            mode: pick
+            text: Mi fa male la pancia.
+            translation: J’ai mal au ventre.
+            choices: [Mi fa male la pancia., Mi fa male la gamba., Mi fanno male le gambe.]
+          - {
+                id: body-07,
+                type: translate,
+                from: fr,
+                prompt: J’ai mal à la gorge.,
+                answers: [Mi fa male la gola., Ho mal di gola.],
+            }
+          - id: body-08
+            type: gap
+            text: Mi lavo le ___.
+            translation: Je me lave les mains.
+            choices: [mani, mano]
+            answers: [mani]
+          - {
+                id: body-09,
+                type: choose,
+                from: fr,
+                prompt: deux bras,
+                choices: [due braccia, due braccio, i braccia],
+                answer: due braccia,
+            }
+          - { id: body-10, type: translate, from: fr, prompt: J’ai mal aux yeux., answers: [Mi fanno male gli occhi.] }
+          - {
+                id: body-11,
+                type: speak,
+                text: 'Mi fanno male la testa e la gola.',
+                translation: J’ai mal à la tête et à la gorge.,
+            }
+
+    - id: doctor
+      title: Chez le médecin
+      tip: >-
+          Dovere, « devoir », est irrégulier : devo, devi, deve, dobbiamo, dovete,
+          devono, suivi de l’infinitif comme en français : devo riposare. Le médecin
+          vous vouvoie : Come si sente?, « comment vous sentez-vous ? ». « Chez le
+          médecin » se dit dal medico : da veut aussi dire « chez ». Ho il raffreddore,
+          avec l’article, c’est « j’ai un rhume » ; una medicina, c’est aussi « un
+          médicament ».
+      words:
+          [
+              dovere,
+              devo,
+              devi,
+              deve,
+              dobbiamo,
+              devono,
+              riposare,
+              stanco,
+              stanca,
+              febbre,
+              raffreddore,
+              tosse,
+              medicina,
+              sentirsi,
+              sento,
+              sente,
+              meglio,
+              adesso,
+          ]
+      exercises:
+          - id: doctor-01
+            type: choose
+            prompt: 'Come si sente?'
+            choices: ['Comment vous sentez-vous ?', 'Où avez-vous mal ?', 'Qu’est-ce que vous avez ?']
+            answer: 'Comment vous sentez-vous ?'
+          - id: doctor-02
+            type: match
+            pairs: [[febbre, fièvre], [tosse, toux], [raffreddore, rhume], [medicina, médicament]]
+          - id: doctor-03
+            type: gap
+            text: Lei ___ riposare tre giorni.
+            translation: Vous devez vous reposer trois jours.
+            choices: [deve, devo, devi]
+            answers: [deve]
+          - id: doctor-04
+            type: translate
+            from: it
+            prompt: Ho la febbre e la tosse.
+            answers: ['J’ai [de la|la] fièvre et [je tousse|de la toux].']
+          - {
+                id: doctor-05,
+                type: build,
+                from: fr,
+                prompt: Je suis très fatiguée.,
+                answer: Sono molto stanca.,
+                distractors: [stanco, ho],
+            }
+          - {
+                id: doctor-06,
+                type: listen,
+                mode: type,
+                text: Adesso mi sento meglio.,
+                translation: 'Maintenant, je me sens mieux.',
+            }
+          - id: doctor-07
+            type: translate
+            from: fr
+            prompt: Nous devons aller chez le médecin.
+            answers: [Dobbiamo andare dal medico., Dobbiamo andare al medico.]
+          - id: doctor-08
+            type: gap
+            text: I bambini ___ andare a letto presto.
+            translation: Les enfants doivent se coucher tôt.
+            answers: [devono]
+          - id: doctor-09
+            type: choose
+            from: fr
+            prompt: J’ai un rhume.
+            choices: [Ho il raffreddore., Sono il raffreddore., Ho freddo.]
+            answer: Ho il raffreddore.
+          - {
+                id: doctor-10,
+                type: translate,
+                from: fr,
+                prompt: Tu dois prendre ce médicament.,
+                answers: [Devi prendere questa medicina.],
+            }
+          - {
+                id: doctor-11,
+                type: speak,
+                text: 'Non sto bene, ho la febbre.',
+                translation: 'Je ne vais pas bien, j’ai de la fièvre.',
+            }
+
+    - id: holidays
+      title: En vacances
+      tip: >-
+          Andare in vacanza, c’est « partir en vacances » ; vacanza s’emploie aussi
+          au singulier. On dit al mare, « à la mer », mais in montagna, « à la
+          montagne », et all'estero, « à l’étranger ». Attention : il mare est
+          masculin. On voyage in aereo, comme in treno. Faux ami : un albergo est un
+          hôtel, pas une auberge.
+      words:
+          [
+              vacanza,
+              vacanze,
+              in vacanza,
+              mare,
+              montagna,
+              lago,
+              spiaggia,
+              albergo,
+              aereo,
+              valigia,
+              passaporto,
+              estero,
+              quest',
+              Natale,
+          ]
+      exercises:
+          - id: holidays-01
+            type: choose
+            prompt: Vado in vacanza al mare.
+            choices: [Je pars en vacances à la mer., Je pars en vacances à la montagne., Je pars en vacances au lac.]
+            answer: Je pars en vacances à la mer.
+          - id: holidays-02
+            type: match
+            pairs: [[spiaggia, plage], [albergo, hôtel], [valigia, valise], [lago, lac]]
+          - id: holidays-03
+            type: gap
+            text: In inverno andiamo ___ montagna.
+            translation: En hiver, nous allons à la montagne.
+            choices: [in, al, a]
+            answers: [in]
+          - id: holidays-04
+            type: translate
+            from: it
+            prompt: "Quest'estate andiamo all'estero in aereo."
+            answers: ['Cet été, [nous allons|on va|nous partons|on part] à l’étranger en avion.']
+          - {
+                id: holidays-05,
+                type: build,
+                from: fr,
+                prompt: 'Où est mon passeport ?',
+                answer: "Dov'è il mio passaporto?",
+                distractors: [mia, sono],
+            }
+          - id: holidays-06
+            type: listen
+            mode: pick
+            text: "L'albergo è vicino alla spiaggia."
+            translation: L’hôtel est près de la plage.
+            choices:
+                [
+                    "L'albergo è vicino alla spiaggia.",
+                    "L'albergo è lontano dalla spiaggia.",
+                    "L'albergo è vicino al lago.",
+                ]
+          - id: holidays-07
+            type: translate
+            from: fr
+            prompt: Où vas-tu en vacances ?
+            answers: ['Dove vai in vacanza?', 'Tu dove vai in vacanza?']
+          - id: holidays-08
+            type: gap
+            text: Le ___ di Natale sono a dicembre.
+            translation: Les vacances de Noël sont en décembre.
+            answers: [vacanze]
+          - {
+                id: holidays-09,
+                type: choose,
+                from: fr,
+                prompt: à la mer,
+                choices: [al mare, in mare, alla mare],
+                answer: al mare,
+            }
+          - {
+                id: holidays-10,
+                type: translate,
+                from: fr,
+                prompt: La valise est très grande.,
+                answers: [La valigia è molto grande.],
+            }
+          - {
+                id: holidays-11,
+                type: speak,
+                text: 'In estate andiamo al lago in macchina.',
+                translation: 'En été, nous allons au lac en voiture.',
+            }
+
+    - id: plans
+      title: L’été prochain
+      tip: >-
+          Le futur ressemble au vôtre : on part de l’infinitif et on ajoute -ò, -ai, -à,
+          -emo, -ete, -anno, cousins de -ai, -as, -a, -ons, -ez, -ont. Les verbes en
+          -are changent a en e : visitare, visiterò, comme « visiter, je visiterai ».
+          Essere, andare et fare ont des formes courtes : sarò, andrò, farò, « je
+          serai », « j’irai », « je ferai ». Pour un projet déjà fixé, les Italiens
+          emploient volontiers le présent : domani parto.
+      words:
+          [
+              andrò,
+              andrai,
+              andrà,
+              andremo,
+              andranno,
+              sarò,
+              sarà,
+              saremo,
+              farò,
+              farà,
+              faranno,
+              partirò,
+              partiremo,
+              restare,
+              resterò,
+              resteremo,
+              visiterò,
+              visiteremo,
+              prossimo,
+              prossima,
+              forse,
+              ad,
+          ]
+      exercises:
+          - id: plans-01
+            type: choose
+            prompt: "L'estate prossima andrò in Italia."
+            choices:
+                [
+                    'L’été prochain, j’irai en Italie.',
+                    'L’été dernier, je suis allé en Italie.',
+                    'Cet été, je suis en Italie.',
+                ]
+            answer: 'L’été prochain, j’irai en Italie.'
+          - id: plans-02
+            type: match
+            pairs: [[andrò, j’irai], [sarò, je serai], [farò, je ferai], [forse, peut-être]]
+          - id: plans-03
+            type: gap
+            text: Domani ___ bel tempo.
+            translation: Demain, il fera beau.
+            choices: [farà, farò, faranno]
+            answers: [farà]
+          - id: plans-04
+            type: translate
+            from: it
+            prompt: Resteremo a Roma una settimana.
+            answers:
+                [
+                    '[Nous resterons|On restera|Nous allons rester|On va rester] [une semaine à Rome|à Rome une semaine|à Rome pendant une semaine].',
+                ]
+          - id: plans-05
+            type: build
+            from: fr
+            prompt: La semaine prochaine, nous partirons pour Naples.
+            answer: La settimana prossima partiremo per Napoli.
+            answers: [Partiremo per Napoli la settimana prossima.]
+            distractors: [prossimo, partirò]
+          - {
+                id: plans-06,
+                type: listen,
+                mode: type,
+                text: Forse visiterò un museo.,
+                translation: Je visiterai peut-être un musée.,
+            }
+          - id: plans-07
+            type: translate
+            from: fr
+            prompt: Où iras-tu l’été prochain ?
+            answers: ["Dove andrai l'estate prossima?", "L'estate prossima dove andrai?"]
+          - id: plans-08
+            type: gap
+            text: I miei genitori ___ in vacanza ad agosto.
+            translation: Mes parents partiront en vacances en août.
+            answers: [andranno]
+          - id: plans-09
+            type: choose
+            from: fr
+            prompt: Ce sera un voyage magnifique.
+            choices: [Sarà un viaggio bellissimo., Sarò un viaggio bellissimo., È stato un viaggio bellissimo.]
+            answer: Sarà un viaggio bellissimo.
+          - {
+                id: plans-10,
+                type: translate,
+                from: fr,
+                prompt: 'Vendredi, nous serons à Florence.',
+                answers: ['Venerdì saremo a Firenze.', 'Saremo a Firenze venerdì.'],
+            }
+          - {
+                id: plans-11,
+                type: speak,
+                text: 'Il mese prossimo andremo al mare.',
+                translation: 'Le mois prochain, nous irons à la mer.',
+            }
+
+    - id: hotel
+      title: J’ai réservé une chambre
+      tip: >-
+          À l’hôtel, on vous vouvoie. Ho prenotato una camera a nome Esposito, c’est
+          « j’ai réservé une chambre au nom d’Esposito » : a nome, sans di. Une camera
+          singola est pour une personne, une camera doppia pour deux. Compreso
+          s’accorde : la colazione è compresa?, « le petit-déjeuner est compris ? ».
+      words:
+          [
+              prenotare,
+              prenotato,
+              prenotazione,
+              singola,
+              doppia,
+              notti,
+              compreso,
+              compresa,
+              nome,
+              a nome,
+              documento,
+              ascensore,
+              buon viaggio,
+              buone,
+          ]
+      exercises:
+          - id: hotel-01
+            type: choose
+            prompt: Ho prenotato una camera doppia.
+            choices:
+                [J’ai réservé une chambre double., Je voudrais une chambre double., J’ai réservé une chambre simple.]
+            answer: J’ai réservé une chambre double.
+          - id: hotel-02
+            type: match
+            pairs: [[prenotazione, réservation], [ascensore, ascenseur], [documento, pièce d’identité], [nome, nom]]
+          - id: hotel-03
+            type: gap
+            text: 'La colazione è ___?'
+            translation: Le petit-déjeuner est compris ?
+            choices: [compresa, compreso]
+            answers: [compresa]
+          - id: hotel-04
+            type: translate
+            from: it
+            prompt: 'Buonasera, ho una prenotazione a nome Moretti.'
+            answers: ['Bonsoir, [j’ai une réservation|j’ai réservé] au nom de Moretti.']
+          - id: hotel-05
+            type: build
+            from: fr
+            prompt: Une chambre simple pour deux nuits, s’il vous plaît.
+            answer: 'Una camera singola per due notti, per favore.'
+            distractors: [doppia, notte]
+          - id: hotel-06
+            type: listen
+            mode: pick
+            text: 'Un documento, per favore.'
+            translation: Une pièce d’identité, s’il vous plaît.
+            choices: ['Un documento, per favore.', 'Il passaporto, per favore.', 'La chiave, per favore.']
+          - { id: hotel-07, type: translate, from: fr, prompt: 'Où est l’ascenseur ?', answers: ["Dov'è l'ascensore?"] }
+          - id: hotel-08
+            type: gap
+            text: 'A che ora è la ___?'
+            translation: À quelle heure est le petit-déjeuner ?
+            answers: [colazione]
+          - {
+                id: hotel-09,
+                type: choose,
+                from: fr,
+                prompt: 'Bon voyage !',
+                choices: [Buon viaggio!, Buona viaggio!, Buon appetito!],
+                answer: 'Buon viaggio!',
+            }
+          - {
+                id: hotel-10,
+                type: translate,
+                from: fr,
+                prompt: J’ai réservé une chambre pour trois nuits.,
+                answers: ['Ho prenotato una camera per tre notti.'],
+            }
+          - {
+                id: hotel-11,
+                type: speak,
+                text: 'Buonasera, ho prenotato una camera singola.',
+                translation: 'Bonsoir, j’ai réservé une chambre simple.',
+            }
+
+reading:
+    title: Le vacanze di Giorgio
+    text: |
+        La settimana scorsa Giorgio è stato male: ha avuto la febbre e il mal di gola. Il medico ha detto: «Deve stare a letto tre giorni e riposare.»
+        Adesso Giorgio sta meglio.
+        In agosto andrà in vacanza con sua moglie Elena. Prima andranno al mare, vicino a Palermo. Hanno prenotato una camera doppia in un albergo sulla spiaggia, per sette notti. La colazione è compresa!
+        Poi andranno in montagna per tre giorni, perché lì fa più fresco.
+        Giorgio deve comprare una valigia nuova, ed Elena deve cercare il suo passaporto.
+        L'anno prossimo, forse, faranno un viaggio all'estero.
+        Buone vacanze, Giorgio! E buon viaggio!
+
+test:
+    - id: health-and-travel-test-01
+      type: choose
+      prompt: Devo prendere una medicina.
+      choices: [Je dois prendre un médicament., Je veux prendre un médicament., J’ai pris un médicament.]
+      answer: Je dois prendre un médicament.
+    - id: health-and-travel-test-02
+      type: gap
+      text: Mi fanno male le ___.
+      translation: J’ai mal aux jambes.
+      choices: [gambe, gamba]
+      answers: [gambe]
+    - id: health-and-travel-test-03
+      type: translate
+      from: fr
+      prompt: L’année prochaine, nous irons à la montagne.
+      answers: ["L'anno prossimo andremo in montagna.", "Andremo in montagna l'anno prossimo."]
+    - id: health-and-travel-test-04
+      type: build
+      from: fr
+      prompt: J’ai réservé une chambre double.
+      answer: Ho prenotato una camera doppia.
+      distractors: [singola, sono]
+    - id: health-and-travel-test-05
+      type: translate
+      from: it
+      prompt: 'Come si sente oggi?'
+      answers: ['[Comment vous sentez-vous|Comment allez-vous|Vous vous sentez comment] aujourd’hui ?']
+    - id: health-and-travel-test-06
+      type: listen
+      mode: pick
+      text: Domani partirò per Londra.
+      translation: Demain, je partirai pour Londres.
+      choices: [Domani partirò per Londra., Domani partiremo per Londra., Ieri sono partito per Londra.]
+    - {
+          id: health-and-travel-test-07,
+          type: gap,
+          text: Noi ___ lavorare domani.,
+          translation: Nous devons travailler demain.,
+          answers: [dobbiamo],
+      }
+    - {
+          id: health-and-travel-test-08,
+          type: choose,
+          from: fr,
+          prompt: à l’étranger,
+          choices: ["all'estero", 'al estero', 'in estero'],
+          answer: "all'estero",
+      }
+    - {
+          id: health-and-travel-test-09,
+          type: translate,
+          from: fr,
+          prompt: J’ai mal à la tête.,
+          answers: [Mi fa male la testa., Ho mal di testa.],
+      }
+    - id: health-and-travel-test-10
+      type: listen
+      mode: type
+      text: "Forse l'estate prossima saremo a Venezia."
+      translation: L’été prochain, nous serons peut-être à Venise.
