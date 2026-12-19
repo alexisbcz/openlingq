@@ -1,0 +1,571 @@
+id: food
+title: Manger et boire
+description: Dire ce qu’on aime manger et boire, commander au café et découvrir l’accusatif.
+cefr: A1
+words:
+    - { text: trinken, gloss: 'boire; (wir) buvons; (sie, Sie) boivent, buvez' }
+    - { text: trinke, gloss: (ich) bois, lemma: trinken }
+    - { text: trinkst, gloss: (du) bois, lemma: trinken }
+    - { text: trinkt, gloss: '(er, sie, es) boit; (ihr) buvez', lemma: trinken }
+    - { text: Kaffee, gloss: 'der Kaffee : le café (la boisson)' }
+    - { text: Tee, gloss: 'der Tee : le thé' }
+    - { text: Wasser, gloss: 'das Wasser : l’eau' }
+    - { text: Milch, gloss: 'die Milch : le lait' }
+    - { text: Saft, gloss: 'der Saft : le jus' }
+    - { text: Bier, gloss: 'das Bier : la bière' }
+    - { text: Wein, gloss: 'der Wein : le vin' }
+    - { text: Zucker, gloss: 'der Zucker : le sucre' }
+    - text: gern
+      gloss: volontiers; (après un verbe) aimer faire
+      also: [gerne]
+    - { text: mit, gloss: avec }
+    - { text: ohne, gloss: sans }
+    - { text: essen, gloss: 'manger; (wir) mangeons; (sie, Sie) mangent, mangez', case_sensitive: true }
+    - { text: Essen, gloss: 'das Essen : la nourriture; le repas', case_sensitive: true }
+    - { text: esse, gloss: (ich) mange, lemma: essen }
+    - { text: isst, gloss: '(du) manges; (er, sie, es) mange', lemma: essen }
+    - { text: Brot, gloss: 'das Brot : le pain' }
+    - { text: Käse, gloss: 'der Käse : le fromage' }
+    - { text: Apfel, gloss: 'der Apfel : la pomme' }
+    - { text: Äpfel, gloss: pommes, lemma: Apfel }
+    - { text: Fleisch, gloss: 'das Fleisch : la viande' }
+    - { text: Fisch, gloss: 'der Fisch : le poisson' }
+    - { text: Salat, gloss: 'der Salat : la salade' }
+    - { text: Kuchen, gloss: 'der Kuchen : le gâteau' }
+    - { text: Obst, gloss: 'das Obst : les fruits' }
+    - { text: Gemüse, gloss: 'das Gemüse : les légumes' }
+    - { text: was, gloss: que; quoi; qu’est-ce que }
+    - { text: oder, gloss: ou }
+    - { text: möchten, gloss: 'voudrais, aimerais; (wir) voudrions; (sie, Sie) voudraient, voudriez' }
+    - { text: möchte, gloss: '(ich) voudrais; (er, sie, es) voudrait', lemma: möchten }
+    - { text: möchtest, gloss: (du) voudrais, lemma: möchten }
+    - { text: einen, gloss: 'un (mot en der, à l’accusatif)', lemma: ein }
+    - { text: den, gloss: 'le (mot en der, à l’accusatif)', lemma: der }
+    - { text: nehmen, gloss: 'prendre; (wir) prenons; (sie, Sie) prennent, prenez' }
+    - { text: nehme, gloss: (ich) prends, lemma: nehmen }
+    - { text: nimmst, gloss: (du) prends, lemma: nehmen }
+    - { text: nimmt, gloss: '(er, sie, es) prend', lemma: nehmen }
+    - { text: Glas, gloss: 'das Glas : le verre' }
+    - { text: Tasse, gloss: 'die Tasse : la tasse' }
+    - { text: Suppe, gloss: 'die Suppe : la soupe' }
+    - { text: Cola, gloss: 'die Cola : le coca' }
+    - { text: kein, gloss: pas de; aucun (avec un mot en der ou das) }
+    - { text: keine, gloss: pas de; aucune (avec un mot en die et au pluriel), lemma: kein }
+    - { text: keinen, gloss: 'pas de; aucun (mot en der, à l’accusatif)', lemma: kein }
+    - { text: Hunger, gloss: 'der Hunger : la faim (Hunger haben : avoir faim)' }
+    - { text: Durst, gloss: 'der Durst : la soif (Durst haben : avoir soif)' }
+    - { text: mögen, gloss: 'aimer (bien); (wir) aimons; (sie, Sie) aiment, aimez' }
+    - { text: mag, gloss: '(ich) aime; (er, sie, es) aime', lemma: mögen }
+    - { text: magst, gloss: (du) aimes, lemma: mögen }
+    - { text: lecker, gloss: bon; délicieux }
+    - { text: Vegetarier, gloss: 'der Vegetarier : le végétarien' }
+    - { text: Vegetarierin, gloss: 'die Vegetarierin : la végétarienne' }
+    - { text: Café, gloss: 'das Café : le café (le lieu)' }
+    - { text: Kellner, gloss: 'der Kellner : le serveur' }
+    - { text: Kellnerin, gloss: 'die Kellnerin : la serveuse' }
+    - { text: Speisekarte, gloss: 'die Speisekarte : la carte (au restaurant)' }
+    - { text: Rechnung, gloss: 'die Rechnung : l’addition; la facture' }
+    - { text: zahlen, gloss: payer }
+    - { text: ich hätte gern, gloss: je voudrais (poli) }
+    - { text: hätte, gloss: aurais, lemma: haben }
+    - { text: Entschuldigung, gloss: 'die Entschuldigung : excusez-moi; pardon' }
+    - { text: noch, gloss: encore; (dans noch ein) un autre }
+    - { text: etwas, gloss: quelque chose; un peu }
+    - { text: zusammen, gloss: ensemble }
+    - { text: getrennt, gloss: séparément }
+    - { text: Moment, gloss: 'der Moment : le moment' }
+    - { text: guten Appetit, gloss: bon appétit }
+    - { text: Appetit, gloss: 'der Appetit : l’appétit' }
+    - { text: natürlich, gloss: bien sûr; naturel }
+    - { text: sofort, gloss: tout de suite }
+    - { text: wirklich, gloss: vraiment }
+lessons:
+    - id: drinks
+      title: Café ou thé ?
+      tip: 'Gern après le verbe dit qu’on aime faire quelque chose : Ich trinke gern Kaffee, « j’aime boire du café ». Gerne, c’est le même mot, et nicht gern dit qu’on n’aime pas. L’allemand n’a pas d’article partitif : du café, c’est Kaffee tout court. Attention, der Kaffee est la boisson, das Café le lieu. Trinken est régulier : ich trinke, du trinkst, er trinkt.'
+      words: [trinken, trinke, trinkst, trinkt, Kaffee, Tee, Wasser, Milch, Saft, Bier, Wein, Zucker, gern, mit, ohne]
+      exercises:
+          - id: drinks-01
+            type: choose
+            prompt: Ich trinke Kaffee.
+            choices: [Je bois du café., Je bois du thé., J’aime le café.]
+            answer: Je bois du café.
+          - id: drinks-02
+            type: match
+            pairs:
+                - [Kaffee, le café]
+                - [Tee, le thé]
+                - [Wasser, l’eau]
+                - [Milch, le lait]
+                - [Saft, le jus]
+          - id: drinks-03
+            type: gap
+            text: Ich trinke ___ Tee.
+            translation: J’aime boire du thé.
+            choices: [gern, gut]
+            answers: [gern]
+          - id: drinks-04
+            type: translate
+            from: de
+            prompt: Trinkst du gern Wein?
+            answers:
+                [
+                    'Tu aimes [boire du vin|le vin] ?',
+                    'Est-ce que tu aimes [boire du vin|le vin] ?',
+                    'Aimes-tu [boire du vin|le vin] ?',
+                ]
+          - id: drinks-05
+            type: build
+            from: fr
+            prompt: Je bois du café avec du lait.
+            answer: Ich trinke Kaffee mit Milch.
+            distractors: [ohne, trinkst]
+          - id: drinks-06
+            type: listen
+            mode: pick
+            text: Sie trinkt Tee ohne Zucker.
+            translation: Elle boit du thé sans sucre.
+            choices: [Sie trinkt Tee ohne Zucker., Sie trinkt Tee mit Zucker., Sie trinkt Kaffee ohne Zucker.]
+          - id: drinks-07
+            type: gap
+            text: Du ___ gern Saft.
+            translation: Tu aimes boire du jus.
+            answers: [trinkst]
+          - id: drinks-08
+            type: translate
+            from: fr
+            prompt: Nous aimons boire de la bière.
+            answers: [Wir trinken gern Bier.]
+          - id: drinks-09
+            type: choose
+            from: fr
+            prompt: un café sans sucre
+            choices: [Kaffee ohne Zucker, Kaffee mit Zucker, Tee ohne Zucker]
+            answer: Kaffee ohne Zucker
+          - id: drinks-10
+            type: translate
+            from: de
+            prompt: Mein Vater trinkt gern Wein.
+            answers: ['Mon père aime [boire du vin|le vin|bien le vin|bien boire du vin].']
+          - {
+                id: drinks-11,
+                type: speak,
+                text: Ich trinke gern Tee mit Milch.,
+                translation: J’aime boire du thé avec du lait.,
+            }
+    - id: eat
+      title: Qu’est-ce que tu aimes manger ?
+      tip: 'Certains verbes changent de voyelle après du et er : essen, du isst, er isst. On pose la question avec was, « quoi » : Was isst du gern?, « qu’est-ce que tu aimes manger ? ». Oder propose un choix : Fisch oder Fleisch? Obst, « les fruits », et Gemüse, « les légumes », sont des singuliers en allemand.'
+      words:
+          [essen, Essen, esse, isst, Brot, Käse, Apfel, Äpfel, Fleisch, Fisch, Salat, Kuchen, Obst, Gemüse, was, oder]
+      exercises:
+          - id: eat-01
+            type: choose
+            prompt: Was isst du gern?
+            choices: ['Qu’est-ce que tu aimes manger ?', 'Qu’est-ce que tu aimes boire ?', 'Tu aimes manger ?']
+            answer: Qu’est-ce que tu aimes manger ?
+          - id: eat-02
+            type: match
+            pairs:
+                - [Brot, le pain]
+                - [Käse, le fromage]
+                - [Apfel, la pomme]
+                - [Fisch, le poisson]
+                - [Kuchen, le gâteau]
+          - id: eat-03
+            type: gap
+            text: Er ___ gern Fisch.
+            translation: Il aime manger du poisson.
+            choices: [isst, esse, essen]
+            answers: [isst]
+          - id: eat-04
+            type: translate
+            from: de
+            prompt: Ich esse Brot mit Käse.
+            answers: [Je mange du pain avec du fromage.]
+          - id: eat-05
+            type: build
+            from: fr
+            prompt: Tu manges de la viande ou du poisson ?
+            answer: Isst du Fleisch oder Fisch?
+            distractors: [esse, und]
+          - {
+                id: eat-06,
+                type: listen,
+                mode: type,
+                text: Wir essen gern Obst und Gemüse.,
+                translation: Nous aimons manger des fruits et des légumes.,
+            }
+          - id: eat-07
+            type: translate
+            from: fr
+            prompt: Qu’est-ce que tu manges ?
+            answers: ['Was isst du?']
+          - id: eat-08
+            type: choose
+            from: fr
+            prompt: des pommes
+            choices: [Äpfel, Apfel, Kuchen]
+            answer: Äpfel
+          - id: eat-09
+            type: gap
+            text: Ich ___ gern Salat.
+            translation: J’aime manger de la salade.
+            answers: [esse]
+          - id: eat-10
+            type: translate
+            from: fr
+            prompt: Le gâteau est très bon.
+            answers: [Der Kuchen ist sehr gut.]
+          - id: eat-11
+            type: translate
+            from: de
+            prompt: Isst Anna Fleisch?
+            answers: ['[Anna mange|Est-ce qu’Anna mange|Anna mange-t-elle] de la viande ?']
+          - {
+                id: eat-12,
+                type: speak,
+                text: 'Ich esse gern Äpfel, aber ich esse nicht gern Fisch.',
+                translation: 'J’aime manger des pommes, mais je n’aime pas manger de poisson.',
+            }
+    - id: order
+      title: Un café, s’il vous plaît
+      tip: 'Ce qu’on a, prend ou veut est à l’accusatif, le cas du complément d’objet direct. Seuls les mots en der changent : der Kaffee devient den Kaffee, et ein Kaffee devient einen Kaffee, un peu comme il devient le en français. Die, das et les pluriels ne bougent pas : Ich möchte eine Suppe und ein Wasser. Nehmen change de voyelle : du nimmst, er nimmt.'
+      words: [möchten, möchte, möchtest, einen, den, nehmen, nehme, nimmst, nimmt, Glas, Tasse, Suppe, Cola]
+      exercises:
+          - id: order-01
+            type: gap
+            text: Ich möchte ___ Kaffee.
+            translation: Je voudrais un café.
+            choices: [einen, ein, eine]
+            answers: [einen]
+          - id: order-02
+            type: choose
+            prompt: Ich nehme den Fisch.
+            choices: [Je prends le poisson., Je prends la viande., J’aime le poisson.]
+            answer: Je prends le poisson.
+          - id: order-03
+            type: match
+            pairs:
+                - [das Glas, le verre]
+                - [die Tasse, la tasse]
+                - [die Suppe, la soupe]
+                - [möchten, voudrais]
+                - [nehmen, prendre]
+          - id: order-04
+            type: translate
+            from: fr
+            prompt: Je voudrais un verre d’eau.
+            answers: [Ich möchte ein Glas Wasser.]
+          - id: order-05
+            type: build
+            from: fr
+            prompt: Tu veux une tasse de thé ?
+            answer: Möchtest du eine Tasse Tee?
+            distractors: [einen, möchte]
+          - id: order-06
+            type: gap
+            text: Er ___ den Salat.
+            translation: Il prend la salade.
+            choices: [nimmt, nehme, nimmst]
+            answers: [nimmt]
+          - id: order-07
+            type: listen
+            mode: pick
+            text: Ich nehme einen Tee und einen Kuchen.
+            translation: Je prends un thé et un gâteau.
+            choices:
+                [
+                    Ich nehme einen Tee und einen Kuchen.,
+                    Ich nehme einen Kaffee und einen Kuchen.,
+                    Ich nehme einen Tee und eine Suppe.,
+                ]
+          - id: order-08
+            type: translate
+            from: de
+            prompt: Was möchten Sie?
+            answers:
+                [
+                    'Qu’est-ce que vous [voulez|voudriez|désirez|prenez] ?',
+                    'Que [voulez|voudriez|désirez|prenez]-vous ?',
+                    'Vous [voulez|voudriez|désirez|prenez] quoi ?',
+                ]
+          - id: order-09
+            type: gap
+            text: Ich möchte ___ Salat, bitte.
+            translation: Je voudrais la salade, s’il vous plaît.
+            answers: [den]
+          - id: order-10
+            type: translate
+            from: fr
+            prompt: Elle voudrait une soupe.
+            answers: [Sie möchte eine Suppe.]
+          - id: order-11
+            type: choose
+            from: fr
+            prompt: Je prends le gâteau.
+            choices: [Ich nehme den Kuchen., Ich nehme der Kuchen., Ich nehme das Kuchen.]
+            answer: Ich nehme den Kuchen.
+          - id: order-12
+            type: translate
+            from: fr
+            prompt: Qu’est-ce que tu prends ?
+            answers: ['Was nimmst du?']
+          - {
+                id: order-13,
+                type: speak,
+                text: 'Ich möchte einen Kaffee mit Milch, bitte.',
+                translation: 'Je voudrais un café avec du lait, s’il vous plaît.',
+            }
+    - id: none
+      title: Pas de viande, merci
+      tip: 'Kein est la négation de ein et prend les mêmes terminaisons : kein Fleisch, keine Milch, keinen Kaffee. C’est le « pas de » du français : Ich habe keine Milch, « je n’ai pas de lait ». Pour le reste, nicht : Der Kuchen ist nicht lecker. Comme en français, on « a » faim et soif : Ich habe Hunger, Ich habe Durst.'
+      words: [kein, keine, keinen, Hunger, Durst, mögen, mag, magst, lecker, Vegetarier, Vegetarierin]
+      exercises:
+          - id: none-01
+            type: choose
+            prompt: Ich habe Hunger.
+            choices: [J’ai faim., J’ai soif., Je n’ai pas faim.]
+            answer: J’ai faim.
+          - id: none-02
+            type: gap
+            text: Ich habe ___ Hunger.
+            translation: Je n’ai pas faim.
+            choices: [keinen, keine, kein]
+            answers: [keinen]
+          - id: none-03
+            type: gap
+            text: Wir haben ___ Milch.
+            translation: Nous n’avons pas de lait.
+            choices: [keine, keinen, kein]
+            answers: [keine]
+          - id: none-04
+            type: translate
+            from: de
+            prompt: Ich esse kein Fleisch. Ich bin Vegetarierin.
+            answers: [Je ne mange pas de viande. Je suis végétarienne.]
+          - id: none-05
+            type: match
+            pairs:
+                - [Hunger, la faim]
+                - [Durst, la soif]
+                - [lecker, délicieux]
+                - [mögen, aimer]
+          - id: none-06
+            type: build
+            from: fr
+            prompt: Tu aimes le poisson ?
+            answer: Magst du Fisch?
+            distractors: [mag, keinen]
+          - {
+                id: none-07,
+                type: listen,
+                mode: type,
+                text: Der Kuchen ist sehr lecker.,
+                translation: Le gâteau est délicieux.,
+            }
+          - id: none-08
+            type: translate
+            from: fr
+            prompt: Je n’aime pas le café.
+            answers: [Ich mag keinen Kaffee., Ich mag Kaffee nicht., Ich trinke nicht gern Kaffee.]
+          - id: none-09
+            type: gap
+            text: Hast du Durst? Nein, ich habe ___ Durst.
+            translation: Tu as soif ? Non, je n’ai pas soif.
+            answers: [keinen]
+          - id: none-10
+            type: choose
+            from: fr
+            prompt: Il n’est pas végétarien.
+            choices: [Er ist kein Vegetarier., Er ist keine Vegetarier., Er ist keinen Vegetarier.]
+            answer: Er ist kein Vegetarier.
+          - id: none-11
+            type: translate
+            from: de
+            prompt: Magst du Käse?
+            answers: ['Tu aimes le fromage ?', '[Est-ce que tu aimes|Aimes-tu] le fromage ?']
+          - {
+                id: none-12,
+                type: speak,
+                text: Ich habe Durst. Ich möchte ein Glas Wasser.,
+                translation: J’ai soif. Je voudrais un verre d’eau.,
+            }
+    - id: cafe
+      title: Au café
+      tip: 'Pour commander, Ich hätte gern… ou Ich möchte…, avec bitte, comme « je voudrais…, s’il vous plaît ». On vouvoie le serveur et il vous vouvoie. Pour payer : Die Rechnung, bitte, « l’addition, s’il vous plaît », ou Wir möchten zahlen ; on vous demandera Zusammen oder getrennt?, une seule addition ou chacun la sienne. Die Speisekarte, c’est la carte ; das Menü, comme en français, est un menu à prix fixe.'
+      words:
+          [
+              Café,
+              Kellner,
+              Kellnerin,
+              Speisekarte,
+              Rechnung,
+              zahlen,
+              ich hätte gern,
+              hätte,
+              Entschuldigung,
+              noch,
+              etwas,
+              zusammen,
+              getrennt,
+              Moment,
+              guten Appetit,
+              Appetit,
+              natürlich,
+              sofort,
+              wirklich,
+          ]
+      exercises:
+          - id: cafe-01
+            type: choose
+            prompt: Die Rechnung, bitte.
+            choices: ['L’addition, s’il vous plaît.', 'La carte, s’il vous plaît.', 'Un café, s’il vous plaît.']
+            answer: L’addition, s’il vous plaît.
+          - id: cafe-02
+            type: match
+            pairs:
+                - [Speisekarte, la carte]
+                - [Rechnung, l’addition]
+                - [zusammen, ensemble]
+                - [getrennt, séparément]
+                - [sofort, tout de suite]
+          - id: cafe-03
+            type: translate
+            from: de
+            prompt: Entschuldigung, wir möchten zahlen.
+            answers:
+                [
+                    '[Excusez-moi|Pardon], nous [voudrions|voulons|aimerions] payer.',
+                    '[Excusez-moi|Pardon], on [voudrait|veut|aimerait] payer.',
+                ]
+          - id: cafe-04
+            type: gap
+            text: Ich hätte ___ einen Tee.
+            translation: Je voudrais un thé.
+            choices: [gern, gut]
+            answers: [gern]
+          - id: cafe-05
+            type: build
+            from: fr
+            prompt: Encore un café, s’il vous plaît.
+            answer: Noch einen Kaffee, bitte.
+            distractors: [ein, kein]
+          - id: cafe-06
+            type: listen
+            mode: pick
+            text: Zusammen oder getrennt?
+            translation: Ensemble ou séparément ?
+            choices: ['Zusammen oder getrennt?', 'Die Speisekarte, bitte.', 'Einen Moment, bitte.']
+          - id: cafe-07
+            type: translate
+            from: fr
+            prompt: La carte, s’il vous plaît.
+            answers: ['Die Speisekarte, bitte.']
+          - id: cafe-08
+            type: gap
+            text: Guten ___!
+            translation: Bon appétit !
+            answers: [Appetit]
+          - id: cafe-09
+            type: translate
+            from: fr
+            prompt: Je voudrais une soupe, s’il vous plaît.
+            answers: ['[Ich hätte gern|Ich hätte gerne|Ich möchte|Ich nehme] eine Suppe, bitte.', 'Eine Suppe, bitte.']
+          - id: cafe-10
+            type: choose
+            from: fr
+            prompt: Un moment, s’il vous plaît.
+            choices: ['Einen Moment, bitte.', 'Ein Moment, bitte.', 'Einen Moment, danke.']
+            answer: Einen Moment, bitte.
+          - id: cafe-11
+            type: translate
+            from: de
+            prompt: Natürlich, sofort.
+            answers: ['[Bien sûr|Naturellement], tout de suite.']
+          - id: cafe-12
+            type: translate
+            from: fr
+            prompt: Vous voulez aussi manger quelque chose ? (poli)
+            answers: ['Möchten Sie auch etwas essen?', 'Möchten Sie etwas essen?']
+          - {
+                id: cafe-13,
+                type: speak,
+                text: 'Entschuldigung, die Rechnung, bitte.',
+                translation: 'Excusez-moi, l’addition, s’il vous plaît.',
+            }
+reading:
+    title: Kaffee und Kuchen
+    text: |
+        Kellner: Guten Tag! Was möchten Sie trinken?
+        Sophie: Ich hätte gern einen Kaffee mit Milch, bitte.
+        Jonas: Und ich nehme einen Tee ohne Zucker.
+        Kellner: Möchten Sie auch etwas essen?
+        Sophie: Ja. Haben Sie Kuchen?
+        Kellner: Natürlich. Der Kuchen hier ist sehr lecker.
+        Sophie: Gut, ich nehme den Kuchen.
+        Jonas: Ich habe keinen Hunger, aber ich habe Durst. Ein Glas Wasser, bitte.
+        Kellner: Sofort. … Bitte, ein Kaffee, ein Tee, ein Wasser und ein Kuchen. Guten Appetit!
+        Sophie: Danke! Der Kuchen ist wirklich lecker.
+        Jonas: Entschuldigung, wir möchten zahlen.
+        Kellner: Zusammen oder getrennt?
+        Sophie: Zusammen, bitte.
+        Kellner: Einen Moment, bitte. … Danke und auf Wiedersehen!
+test:
+    - id: food-test-01
+      type: gap
+      text: Ich nehme ___ Salat.
+      translation: Je prends une salade.
+      choices: [einen, ein, eine]
+      answers: [einen]
+    - id: food-test-02
+      type: translate
+      from: fr
+      prompt: Je ne mange pas de poisson.
+      answers: [Ich esse keinen Fisch., Ich esse Fisch nicht.]
+    - id: food-test-03
+      type: choose
+      prompt: Was trinkst du gern?
+      choices: ['Qu’est-ce que tu aimes boire ?', 'Qu’est-ce que tu aimes manger ?', 'Qu’est-ce que tu prends ?']
+      answer: Qu’est-ce que tu aimes boire ?
+    - id: food-test-04
+      type: gap
+      text: Mein Bruder ___ gern Kuchen.
+      translation: Mon frère aime manger du gâteau.
+      choices: [isst, esse, essen]
+      answers: [isst]
+    - id: food-test-05
+      type: build
+      from: fr
+      prompt: Nous voudrions l’addition, s’il vous plaît.
+      answer: Wir möchten die Rechnung, bitte.
+      distractors: [möchte, den]
+    - id: food-test-06
+      type: translate
+      from: de
+      prompt: Ich habe keinen Durst.
+      answers: [Je n’ai pas soif.]
+    - {
+          id: food-test-07,
+          type: listen,
+          mode: type,
+          text: Ich hätte gern ein Glas Wein.,
+          translation: Je voudrais un verre de vin.,
+      }
+    - id: food-test-08
+      type: gap
+      text: Wir haben ___ Brot.
+      translation: Nous n’avons pas de pain.
+      choices: [kein, keine, keinen]
+      answers: [kein]
+    - id: food-test-09
+      type: translate
+      from: fr
+      prompt: Vous aimez le thé ? (poli)
+      answers: ['Mögen Sie Tee?', 'Trinken Sie gern Tee?']
+    - id: food-test-10
+      type: choose
+      from: fr
+      prompt: Je prends la soupe.
+      choices: [Ich nehme die Suppe., Ich nehme den Suppe., Ich nehme der Suppe.]
+      answer: Ich nehme die Suppe.
