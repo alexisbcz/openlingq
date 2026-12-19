@@ -1,0 +1,908 @@
+id: guesses
+title: Technologie et suppositions
+description: 'Régler les problèmes de téléphone et d’ordinateur, deviner ce qui se passe ou ce qui s’est passé avec le futur et le conditionnel de probabilité, peser les probabilités et parler de la vie en ligne.'
+cefr: B2
+
+words:
+    # Lesson gadgets
+    - { text: colgado, gloss: planté (se ha colgado) ; raccroché, lemma: colgarse }
+    - { text: se me ha colgado, gloss: '(mon ordinateur, mon téléphone) a planté' }
+    - { text: contraseña, gloss: mot de passe }
+    - { text: contraseñas, gloss: mots de passe, lemma: contraseña }
+    - { text: cargador, gloss: chargeur }
+    - { text: aplicación, gloss: application ; appli }
+    - { text: archivo, gloss: fichier }
+    - { text: portátil, gloss: ordinateur portable ; portable }
+    - { text: cargar, gloss: recharger ; charger }
+    - { text: guardar, gloss: enregistrer ; garder ; ranger }
+    - { text: guarda, gloss: 'enregistre ! ; il garde', lemma: guardar }
+    - { text: guardas, gloss: tu enregistres ; tu gardes, lemma: guardar }
+    - { text: descargar, gloss: télécharger }
+    - { text: descargarme, gloss: télécharger (pour moi), lemma: descargar }
+    - { text: reiniciar, gloss: redémarrer }
+    - { text: wifi, gloss: wifi }
+    - { text: olvidada, gloss: oubliée, lemma: olvidar }
+    - { text: programa, gloss: programme ; logiciel ; émission }
+    - { text: actualizar, gloss: mettre à jour }
+    - { text: dejas, gloss: 'tu prêtes (me dejas : tu me prêtes) ; tu laisses', lemma: dejar }
+    - { text: dejado, gloss: laissé ; prêté, lemma: dejar }
+    - { text: mío, gloss: le mien }
+    - { text: cambios, gloss: changements ; modifications, lemma: cambio }
+    - { text: perderás, gloss: tu perdras, lemma: perder }
+
+    # Lesson conjecture
+    - { text: tendrá, gloss: 'il aura ; il doit avoir (supposition : tendrá cuarenta años)', lemma: tener }
+    - { text: supongo, gloss: je suppose, lemma: suponer }
+    - { text: estarán, gloss: ils seront ; ils doivent être (supposition), lemma: estar }
+    - { text: costará, gloss: il coûtera ; combien peut-il coûter (supposition), lemma: costar }
+    - { text: debe de, gloss: 'il doit (supposition : debe de estar enfermo)' }
+
+    # Lesson past-guesses
+    - { text: serían, gloss: ils seraient ; il devait être (serían las diez), lemma: ser }
+    - { text: habrá salido, gloss: elle a dû sortir ; elle sera sortie }
+    - { text: contestado, gloss: répondu, lemma: contestar }
+    - { text: haberse, gloss: s’être (debe de haberse olvidado), lemma: haber }
+    - { text: exactamente, gloss: exactement }
+    - { text: habrán, gloss: ils auront ; ils ont dû (se habrán ido), lemma: haber }
+    - { text: paquete, gloss: colis ; paquet }
+    - { text: podido, gloss: pu, lemma: poder }
+    - { text: se habrá olvidado, gloss: il a dû oublier }
+    - { text: serían las diez, gloss: il devait être dix heures }
+
+    # Lesson maybe
+    - { text: vengan, gloss: qu’ils viennent (que vengan), lemma: venir }
+    - { text: encendidas, gloss: allumées, lemma: encendido }
+    - { text: lleguemos, gloss: que nous arrivions (que lleguemos), lemma: llegar }
+    - { text: es probable que, gloss: il est probable que }
+    - { text: es poco probable que, gloss: il est peu probable que }
+
+    # Lesson online-life
+    - { text: colgarse, gloss: planter (un ordinateur) }
+    - { text: aplicaciones, gloss: applications ; applis, lemma: aplicación }
+    - { text: cargarlo, gloss: le recharger, lemma: cargar }
+    - { text: guarde, gloss: 'enregistrez ! (usted)', lemma: guardar }
+    - { text: actualizarlo, gloss: le mettre à jour, lemma: actualizar }
+    - { text: suponer, gloss: supposer }
+    - { text: encendido, gloss: allumé }
+    - { text: enganchado, gloss: accro, lemma: enganchar }
+    - { text: enganchada, gloss: accro (au féminin), lemma: enganchar }
+    - { text: privacidad, gloss: vie privée ; confidentialité }
+    - { text: datos, gloss: données, lemma: dato }
+    - { text: dato, gloss: donnée ; information }
+    - { text: datos personales, gloss: données personnelles }
+    - { text: personales, gloss: personnels ; personnelles, lemma: personal }
+    - { text: desconexión, gloss: 'déconnexion (desconexión digital : détox numérique)' }
+    - { text: digital, gloss: numérique }
+    - { text: seguidores, gloss: abonnés ; followers, lemma: seguidor }
+    - { text: seguidor, gloss: abonné ; supporter }
+    - { text: seguidoras, gloss: abonnées, lemma: seguidor }
+    - { text: temo, gloss: 'je crains (me temo que : j’ai bien peur que)', lemma: temer }
+    - { text: temer, gloss: craindre }
+    - { text: me temo que, gloss: j’ai bien peur que ; je crains que }
+    - { text: recogen, gloss: ils recueillent ; ils ramassent, lemma: recoger }
+    - { text: solución, gloss: solution }
+    - { text: demasiadas, gloss: trop de (au féminin), lemma: demasiado }
+    - { text: frente, gloss: 'front (frente a : face à ; devant)' }
+    - { text: preocupo, gloss: je m’inquiète (me preocupo), lemma: preocupar }
+    - { text: preocupan, gloss: ils inquiètent (me preocupan), lemma: preocupar }
+    - { text: sube, gloss: elle publie ; elle met en ligne ; il monte, lemma: subir }
+    - { text: pedirme, gloss: me demander, lemma: pedir }
+    - { text: ayudarte, gloss: t’aider, lemma: ayudar }
+    - { text: ayudarle, gloss: vous aider (usted) ; l’aider, lemma: ayudar }
+    - { text: comentarios, gloss: commentaires, lemma: comentario }
+    - { text: enfadar, gloss: 'fâcher ; énerver (enfadarse : s’énerver)' }
+    - { text: gimnasio, gloss: salle de sport }
+    - { text: mandado, gloss: envoyé, lemma: mandar }
+    - { text: respondía, gloss: elle répondait, lemma: responder }
+    - { text: emoticonos, gloss: émojis, lemma: emoticono }
+    - { text: emoticono, gloss: émoji }
+    - { text: audios, gloss: messages vocaux, lemma: audio }
+    - {
+          text: saltó,
+          gloss: 'il s’est déclenché (saltó el contestador : je suis tombé sur le répondeur) ; il a sauté',
+          lemma: saltar,
+      }
+    - { text: saltar, gloss: sauter ; se déclencher }
+    - { text: contestador, gloss: répondeur ; messagerie }
+    - { text: cenando, gloss: en train de dîner, lemma: cenar }
+    - { text: oye, gloss: 'elle entend ; écoute !', lemma: oír }
+    - { text: esperaron, gloss: ils ont attendu, lemma: esperar }
+    - { text: acuerda, gloss: elle se souvient (se acuerda), lemma: acordarse }
+    - { text: contestaba, gloss: elle ne répondait pas ; elle répondait, lemma: contestar }
+    - { text: tranquilizó, gloss: ça l’a rassurée, lemma: tranquilizar }
+    - { text: tranquilizar, gloss: rassurer ; calmer }
+    - { text: ilocalizables, gloss: injoignables, lemma: ilocalizable }
+    - { text: ilocalizable, gloss: injoignable }
+    - { text: decidió, gloss: elle a décidé, lemma: decidir }
+    - { text: oía, gloss: on entendait (se oía), lemma: oír }
+    - { text: timbre, gloss: sonnette }
+    - { text: sorprendida, gloss: surprise, lemma: sorprendido }
+    - { text: sorprendido, gloss: surpris }
+    - { text: delantal, gloss: tablier }
+    - { text: llenas, gloss: pleines, lemma: lleno }
+    - { text: harina, gloss: farine }
+    - { text: miró, gloss: elle a regardé, lemma: mirar }
+    - { text: hacia, gloss: vers }
+    - { text: conectado, gloss: branché ; connecté, lemma: conectar }
+    - { text: conectar, gloss: brancher ; connecter }
+    - { text: ay, gloss: 'oh ! ; aïe !' }
+    - { text: encenderlo, gloss: l’allumer, lemma: encender }
+    - { text: traído, gloss: apporté, lemma: traer }
+    - { text: recetas, gloss: recettes, lemma: receta }
+    - { text: galletas, gloss: biscuits ; gâteaux secs, lemma: galleta }
+    - { text: galleta, gloss: biscuit }
+    - { text: echó, gloss: elle a éclaté (se echó a reír) ; il a jeté, lemma: echar }
+    - { text: echarse a reír, gloss: éclater de rire }
+    - { text: quitándose, gloss: en enlevant ; en ôtant, lemma: quitarse }
+    - { text: quitarse, gloss: enlever ; retirer (un vêtement) }
+    - { text: prométeme, gloss: 'promets-moi !', lemma: prometer }
+    - { text: dejarás, gloss: tu laisseras, lemma: dejar }
+    - { text: acordarse, gloss: se souvenir }
+
+lessons:
+    - id: gadgets
+      title: Soucis techniques
+      tip: >-
+          Les verbes de l’informatique sont presque tous réguliers : descargar una aplicación, « télécharger
+          une application », actualizar el móvil, « mettre à jour le téléphone », guardar un archivo,
+          « enregistrer un fichier », reiniciar el ordenador, « redémarrer l’ordinateur ». Un ordinateur ou
+          une application qui plante se cuelga : se me ha colgado el ordenador. Cargar el móvil, c’est
+          « recharger le téléphone », avec el cargador.
+      words:
+          [
+              colgado,
+              se me ha colgado,
+              contraseña,
+              contraseñas,
+              cargador,
+              aplicación,
+              archivo,
+              portátil,
+              cargar,
+              guardar,
+              guarda,
+              guardas,
+              descargar,
+              descargarme,
+              reiniciar,
+              wifi,
+              olvidada,
+              programa,
+              actualizar,
+              dejas,
+              dejado,
+              mío,
+              cambios,
+              perderás,
+          ]
+      exercises:
+          - id: gadgets-01
+            type: choose
+            prompt: Se me ha colgado el ordenador.
+            choices:
+                - Mon ordinateur a planté.
+                - J’ai raccroché l’ordinateur.
+                - J’ai perdu mon ordinateur.
+            answer: Mon ordinateur a planté.
+
+          - id: gadgets-02
+            type: match
+            pairs:
+                - [contraseña, mot de passe]
+                - [cargador, chargeur]
+                - [aplicación, application]
+                - [archivo, fichier]
+                - [portátil, ordinateur portable]
+
+          - id: gadgets-03
+            type: gap
+            text: 'Tengo que ___ el móvil, que tiene poca batería.'
+            translation: 'Je dois recharger mon téléphone, il n’a presque plus de batterie.'
+            choices: [cargar, guardar, descargar]
+            answers: [cargar]
+
+          - id: gadgets-04
+            type: translate
+            from: es
+            prompt: '¿Has probado a reiniciar el ordenador?'
+            answers:
+                - '[As-tu essayé|Tu as essayé|Est-ce que tu as essayé|Avez-vous essayé|Vous avez essayé] de [redémarrer|relancer] l’ordinateur ?'
+                - '[As-tu essayé|Tu as essayé|Est-ce que tu as essayé|Avez-vous essayé|Vous avez essayé] d’éteindre et de rallumer l’ordinateur ?'
+
+          - id: gadgets-05
+            type: build
+            from: fr
+            prompt: J’ai oublié le mot de passe du wifi.
+            answer: He olvidado la contraseña del wifi.
+            distractors: [olvidada, contraseñas]
+
+          - id: gadgets-06
+            type: listen
+            mode: type
+            text: Guarda el archivo antes de cerrar el programa.
+            translation: Enregistre le fichier avant de fermer le programme.
+
+          - id: gadgets-07
+            type: translate
+            from: fr
+            prompt: Je vais télécharger l’application.
+            answers:
+                - Voy a descargar la aplicación.
+                - Voy a descargarme la aplicación.
+                - Me voy a descargar la aplicación.
+
+          - id: gadgets-08
+            type: choose
+            from: fr
+            prompt: Il faut mettre à jour le téléphone.
+            choices:
+                - Hay que actualizar el móvil.
+                - Hay que cargar el móvil.
+                - Hay que apagar el móvil.
+            answer: Hay que actualizar el móvil.
+
+          - id: gadgets-09
+            type: translate
+            from: es
+            prompt: Esta aplicación no funciona sin conexión a internet.
+            answers:
+                - 'Cette [application|appli] ne [fonctionne|marche] pas [sans connexion internet|sans connexion à internet|sans internet|hors ligne].'
+
+          - id: gadgets-10
+            type: gap
+            text: '¿Me dejas tu ___? Me he dejado el mío en casa.'
+            translation: 'Tu me prêtes ton chargeur ? J’ai laissé le mien à la maison.'
+            answers: [cargador]
+
+          - id: gadgets-11
+            type: translate
+            from: fr
+            prompt: L’écran de mon ordinateur portable est cassé.
+            answers:
+                - La pantalla de mi portátil está rota.
+                - Se me ha roto la pantalla del portátil.
+                - Tengo la pantalla del portátil rota.
+
+          - id: gadgets-12
+            type: translate
+            from: es
+            prompt: 'Si no guardas los cambios, los perderás.'
+            answers:
+                - 'Si tu [n’enregistres|ne sauvegardes] pas [les modifications|tes modifications|les changements], [tu les perdras|tu vas les perdre].'
+
+          - id: gadgets-13
+            type: speak
+            text: Se me ha colgado el móvil y no puedo llamar.
+            translation: Mon téléphone a planté et je ne peux pas appeler.
+
+    - id: conjecture
+      title: Il doit être chez lui
+      tip: >-
+          Le français connaît ce futur (« il sera malade, sans doute »), mais l’espagnol l’emploie bien plus
+          souvent pour faire une supposition sur le présent, là où nous disons « devoir » : ¿Dónde está Diego?
+          —Estará en casa, « Il doit être chez lui ». ¿Qué hora será? veut dire « Quelle heure peut-il bien
+          être ? ». Ir a suivi d’un infinitif n’exprime jamais une supposition.
+      words: [tendrá, supongo, estarán, costará, debe de]
+      exercises:
+          - id: conjecture-01
+            type: choose
+            prompt: No contesta. Estará en una reunión.
+            choices:
+                - Elle ne répond pas. Elle doit être en réunion.
+                - Elle ne répond pas. Elle ira à une réunion.
+                - Elle n’a pas répondu. Elle était en réunion.
+            answer: Elle ne répond pas. Elle doit être en réunion.
+
+          - id: conjecture-02
+            type: match
+            pairs:
+                - [estará, il doit être]
+                - [tendrá, il doit avoir]
+                - ['¿qué hora será?', 'quelle heure peut-il être ?']
+                - [supongo, je suppose]
+                - [conexión, connexion]
+
+          - id: conjecture-03
+            type: gap
+            text: '¿Quién ___ a estas horas? Son las once de la noche.'
+            translation: 'Qui ça peut bien être, à cette heure-ci ? Il est onze heures du soir.'
+            choices: [será, es, fue]
+            answers: [será]
+
+          - id: conjecture-04
+            type: translate
+            from: es
+            prompt: Tendrá unos cuarenta años.
+            answers:
+                - '[Il|Elle] doit avoir [environ|à peu près] quarante ans.'
+                - '[Il|Elle] a sans doute [environ|à peu près] quarante ans.'
+                - '[Il|Elle] [doit avoir|a sans doute] la quarantaine.'
+
+          - id: conjecture-05
+            type: build
+            from: fr
+            prompt: Il doit dormir.
+            answer: Estará dormido.
+            distractors: [estaba, dormida]
+
+          - id: conjecture-06
+            type: listen
+            mode: type
+            text: Lucía no ha llegado todavía. Habrá mucho tráfico.
+            translation: Lucía n’est pas encore arrivée. Il doit y avoir beaucoup de circulation.
+
+          - id: conjecture-07
+            type: translate
+            from: fr
+            prompt: 'Où peuvent bien être mes clés ?'
+            answers: ['¿Dónde estarán mis llaves?']
+
+          - id: conjecture-08
+            type: choose
+            from: fr
+            prompt: Le téléphone ne marche pas. Ça doit être la batterie.
+            choices:
+                - El móvil no funciona. Será la batería.
+                - El móvil no funciona. Va a ser la batería.
+                - El móvil no funciona. Fue la batería.
+            answer: El móvil no funciona. Será la batería.
+
+          - id: conjecture-09
+            type: translate
+            from: es
+            prompt: '¿Por qué no contesta Marta? —No sé, tendrá el móvil sin batería.'
+            answers:
+                - '[Pourquoi Marta ne répond pas|Pourquoi est-ce que Marta ne répond pas|Pourquoi Marta ne répond-elle pas] ? — Je ne sais pas, [son portable doit être déchargé|son téléphone doit être déchargé|elle n’a sans doute plus de batterie|elle ne doit plus avoir de batterie].'
+
+          - id: conjecture-10
+            type: gap
+            text: Supongo que ___ cansados después del viaje.
+            translation: Je suppose qu’ils sont fatigués après le voyage.
+            answers: [estarán]
+
+          - id: conjecture-11
+            type: translate
+            from: fr
+            prompt: Elle doit être très occupée.
+            answers: [Estará muy ocupada., Debe de estar muy ocupada.]
+
+          - id: conjecture-12
+            type: translate
+            from: es
+            prompt: '¿Cuánto costará un portátil como este?'
+            answers:
+                - 'Combien peut [bien |]coûter un [ordinateur |]portable comme celui-ci ?'
+                - 'Je me demande combien coûte un [ordinateur |]portable comme celui-ci.'
+
+          - id: conjecture-13
+            type: speak
+            text: No sé qué hora es. Serán las cinco.
+            translation: Je ne sais pas quelle heure il est. Il doit être cinq heures.
+
+    - id: past-guesses
+      title: Elle a dû sortir
+      tip: >-
+          Pour une supposition sur le passé, l’espagnol recule d’un temps. Le futur antérieur suppose ce qui
+          s’est passé : habrá salido, « elle a dû sortir ». Le conditionnel suppose à propos d’un moment
+          passé : serían las diez, « il devait être dix heures » ; tendría veinte años, « elle devait avoir
+          vingt ans ». Habrá et habría servent ici d’auxiliaires devant un participe. Attention : ce
+          conditionnel n’est pas celui de la rumeur journalistique.
+      words:
+          [
+              serían,
+              habrá salido,
+              contestado,
+              haberse,
+              exactamente,
+              habrán,
+              paquete,
+              podido,
+              se habrá olvidado,
+              serían las diez,
+          ]
+      exercises:
+          - id: past-guesses-01
+            type: choose
+            prompt: No está en su mesa. Habrá salido a comer.
+            choices:
+                - Elle n’est pas à son bureau. Elle a dû sortir déjeuner.
+                - Elle n’est pas à son bureau. Elle sortira déjeuner.
+                - Elle n’est pas à son bureau. Elle serait sortie déjeuner.
+            answer: Elle n’est pas à son bureau. Elle a dû sortir déjeuner.
+
+          - id: past-guesses-02
+            type: match
+            pairs:
+                - [habrá salido, elle a dû sortir]
+                - [serían las diez, il devait être dix heures]
+                - [se habrá olvidado, il a dû oublier]
+                - [tendría, il devait avoir (à l’époque)]
+                - [estaría, elle devait être (à l’époque)]
+
+          - id: past-guesses-03
+            type: gap
+            text: Cuando llegué a casa ___ las doce.
+            translation: 'Quand je suis rentré, il devait être minuit.'
+            choices: [serían, serán, eran]
+            answers: [serían]
+
+          - id: past-guesses-04
+            type: translate
+            from: es
+            prompt: No me ha contestado. No habrá visto el mensaje.
+            answers:
+                - '[Il|Elle] ne m’a pas répondu. [Il|Elle] [n’a pas dû voir|n’a sans doute pas vu|n’a sûrement pas vu] le message.'
+
+          - id: past-guesses-05
+            type: build
+            from: fr
+            prompt: Le train a déjà dû partir.
+            answer: El tren ya habrá salido.
+            distractors: [habría, sale]
+
+          - id: past-guesses-06
+            type: listen
+            mode: type
+            text: Mi abuela tendría veinte años cuando se fue a Madrid.
+            translation: Ma grand-mère devait avoir vingt ans quand elle est partie à Madrid.
+
+          - id: past-guesses-07
+            type: translate
+            from: fr
+            prompt: Il a dû oublier.
+            answers:
+                - Se le habrá olvidado.
+                - Se habrá olvidado.
+                - Lo habrá olvidado.
+                - Debe de haberse olvidado.
+
+          - id: past-guesses-08
+            type: choose
+            from: fr
+            prompt: Il devait y avoir une cinquantaine de personnes à la fête.
+            choices:
+                - Habría unas cincuenta personas en la fiesta.
+                - Habrá unas cincuenta personas en la fiesta mañana.
+                - Había exactamente cincuenta personas en la fiesta.
+            answer: Habría unas cincuenta personas en la fiesta.
+
+          - id: past-guesses-09
+            type: translate
+            from: es
+            prompt: No vino a la reunión. Estaría enfermo.
+            answers:
+                - 'Il n’est pas venu à la réunion. Il [devait être|a dû être|était sans doute] malade.'
+
+          - id: past-guesses-10
+            type: gap
+            text: Las luces están apagadas. Se ___ ido a dormir.
+            translation: Les lumières sont éteintes. Ils ont dû aller se coucher.
+            answers: [habrán]
+
+          - id: past-guesses-11
+            type: translate
+            from: fr
+            prompt: Il devait être dix heures quand il a appelé.
+            answers:
+                - Serían las diez cuando llamó.
+                - Serían más o menos las diez cuando llamó.
+                - Serían como las diez cuando llamó.
+
+          - id: past-guesses-12
+            type: translate
+            from: es
+            prompt: El paquete no ha llegado. Se habrá perdido.
+            answers:
+                - 'Le colis n’est pas arrivé. Il [a dû se perdre|a dû être perdu|s’est sans doute perdu|a sûrement été perdu].'
+
+          - id: past-guesses-13
+            type: speak
+            text: Se habrá quedado sin batería y no habrá podido llamar.
+            translation: Elle a dû tomber en panne de batterie et n’a pas pu appeler.
+
+    - id: maybe
+      title: 'Peut-être que oui, peut-être que non'
+      tip: >-
+          Bonne nouvelle : ici l’espagnol suit souvent le français. A lo mejor se construit avec l’indicatif,
+          comme « peut-être que » : a lo mejor viene. Puede que et es probable que prennent le subjonctif,
+          comme « il se peut que » et « il est probable que » : puede que venga. Quizás et tal vez acceptent
+          les deux, et le subjonctif rend la phrase moins sûre. Deber de suivi d’un infinitif exprime une
+          supposition, « devoir » au sens de « sans doute » : debe de estar enfermo ; deber seul exprime
+          plutôt une obligation.
+      words: [vengan, encendidas, lleguemos, es probable que, es poco probable que]
+      exercises:
+          - id: maybe-01
+            type: choose
+            prompt: Es probable que llueva esta tarde.
+            choices:
+                - Il est probable qu’il pleuve cet après-midi.
+                - Il pleut cet après-midi.
+                - Il a sans doute plu cet après-midi.
+            answer: Il est probable qu’il pleuve cet après-midi.
+
+          - id: maybe-02
+            type: match
+            pairs:
+                - [a lo mejor, peut-être que (+ indicatif)]
+                - [puede que, il se peut que]
+                - [es probable que, il est probable que]
+                - [es poco probable que, il est peu probable que]
+                - [debe de, devoir (supposition)]
+
+          - id: maybe-03
+            type: gap
+            text: 'A lo mejor ___ mañana, no lo sé.'
+            translation: 'Peut-être que j’irai demain, je ne sais pas.'
+            choices: [voy, vaya, iría]
+            answers: [voy]
+
+          - id: maybe-04
+            type: translate
+            from: es
+            prompt: 'Puede que no tenga razón, pero no lo creo.'
+            answers:
+                - 'Il se peut qu’[il|elle] [n’ait pas raison|ait tort], mais je ne [crois|pense] pas.'
+                - 'Peut-être qu’[il|elle] [n’a pas raison|a tort], mais je ne [crois|pense] pas.'
+
+          - id: maybe-05
+            type: build
+            from: fr
+            prompt: Il est peu probable qu’ils viennent.
+            answer: Es poco probable que vengan.
+            distractors: [vienen, mucho]
+
+          - id: maybe-06
+            type: listen
+            mode: type
+            text: Quizás tenga que trabajar el sábado.
+            translation: Il se peut que je doive travailler samedi.
+
+          - id: maybe-07
+            type: translate
+            from: fr
+            prompt: 'Il doit être chez lui, les lumières sont allumées.'
+            answers:
+                - 'Debe de estar en casa, las luces están encendidas.'
+                - 'Estará en casa, las luces están encendidas.'
+                - 'Debe estar en casa, las luces están encendidas.'
+
+          - id: maybe-08
+            type: choose
+            from: fr
+            prompt: Il se peut qu’elle ait raison.
+            choices:
+                - Puede que tenga razón.
+                - Puede que tiene razón.
+                - Puede tener la razón que tenga.
+            answer: Puede que tenga razón.
+
+          - id: maybe-09
+            type: translate
+            from: es
+            prompt: Tal vez sea mejor esperar un poco.
+            answers:
+                - '[Il vaut peut-être mieux|Peut-être qu’il vaut mieux|Il vaudrait peut-être mieux|Peut-être qu’il vaudrait mieux] attendre un peu.'
+
+          - id: maybe-10
+            type: gap
+            text: Puede que el paquete ___ mañana.
+            translation: Il se peut que le colis arrive demain.
+            answers: [llegue]
+
+          - id: maybe-11
+            type: translate
+            from: fr
+            prompt: Peut-être qu’ils sont déjà partis.
+            answers:
+                - A lo mejor ya se han ido.
+                - 'Quizás ya se [han|hayan] ido.'
+                - 'Tal vez ya se [han|hayan] ido.'
+                - Puede que ya se hayan ido.
+
+          - id: maybe-12
+            type: translate
+            from: es
+            prompt: Debe de ser difícil vivir sin internet.
+            answers:
+                - '[Ça doit être|Il doit être] [difficile|dur] de vivre sans internet.'
+                - 'Vivre sans internet doit être [difficile|dur].'
+
+          - id: maybe-13
+            type: speak
+            text: Es poco probable que lleguemos a tiempo.
+            translation: Il est peu probable que nous arrivions à l’heure.
+
+    - id: online-life
+      title: La vie en ligne
+      tip: >-
+          Estar enganchado al móvil, c’est être accro à son téléphone, et una desconexión digital, une détox
+          numérique. Vos datos personales et votre privacidad, votre vie privée, sont ce que les applications
+          recueillent. Me temo que, « j’ai bien peur que », se construit avec l’indicatif, contrairement au
+          français : me temo que no hay solución, « je crains qu’il n’y ait pas de solution ». Faux ami : un
+          seguidor est un abonné, pas un « suiveur ».
+      words:
+          [
+              colgarse,
+              aplicaciones,
+              cargarlo,
+              guarde,
+              actualizarlo,
+              suponer,
+              encendido,
+              enganchado,
+              enganchada,
+              privacidad,
+              datos,
+              dato,
+              datos personales,
+              personales,
+              desconexión,
+              digital,
+              seguidores,
+              seguidor,
+              seguidoras,
+              temo,
+              temer,
+              me temo que,
+              recogen,
+              solución,
+              demasiadas,
+              frente,
+              preocupo,
+              preocupan,
+              sube,
+              pedirme,
+              ayudarte,
+              ayudarle,
+              comentarios,
+              enfadar,
+              gimnasio,
+              mandado,
+              respondía,
+              emoticonos,
+              emoticono,
+              audios,
+              saltó,
+              saltar,
+              contestador,
+              cenando,
+              oye,
+              esperaron,
+              acuerda,
+              contestaba,
+              tranquilizó,
+              tranquilizar,
+              ilocalizables,
+              ilocalizable,
+              decidió,
+              oía,
+              timbre,
+              sorprendida,
+              sorprendido,
+              delantal,
+              llenas,
+              harina,
+              miró,
+              hacia,
+              conectado,
+              conectar,
+              ay,
+              encenderlo,
+              traído,
+              recetas,
+              galletas,
+              galleta,
+              echó,
+              echarse a reír,
+              quitándose,
+              quitarse,
+              prométeme,
+              dejarás,
+              acordarse,
+          ]
+      exercises:
+          - id: online-life-01
+            type: choose
+            prompt: Estoy enganchado al móvil.
+            choices:
+                - Je suis accro à mon téléphone.
+                - Je suis au téléphone.
+                - J’ai raccroché mon téléphone.
+            answer: Je suis accro à mon téléphone.
+
+          - id: online-life-02
+            type: match
+            pairs:
+                - [privacidad, vie privée]
+                - [datos personales, données personnelles]
+                - [desconexión, déconnexion]
+                - [seguidores, abonnés]
+                - [me temo que, j’ai bien peur que]
+
+          - id: online-life-03
+            type: gap
+            text: Las aplicaciones recogen nuestros ___ personales.
+            translation: Les applications recueillent nos données personnelles.
+            choices: [datos, fotos, mensajes]
+            answers: [datos]
+
+          - id: online-life-04
+            type: translate
+            from: es
+            prompt: Me temo que no hay solución.
+            answers:
+                - '[Je crains|J’ai bien peur|J’ai peur] qu’il n’y ait [pas de|aucune] solution.'
+
+          - id: online-life-05
+            type: build
+            from: fr
+            prompt: Elle a des milliers d’abonnés.
+            answer: Tiene miles de seguidores.
+            distractors: [mil, seguidoras]
+
+          - id: online-life-06
+            type: listen
+            mode: type
+            text: Este verano voy a hacer una desconexión digital.
+            translation: 'Cet été, je vais faire une détox numérique.'
+
+          - id: online-life-07
+            type: translate
+            from: fr
+            prompt: Je passe trop d’heures devant l’écran.
+            answers:
+                - Paso demasiadas horas delante de la pantalla.
+                - Paso demasiadas horas frente a la pantalla.
+
+          - id: online-life-08
+            type: choose
+            from: fr
+            prompt: Ma vie privée m’inquiète.
+            choices:
+                - Me preocupa mi privacidad.
+                - Me preocupo mi privacidad.
+                - Me preocupan mi privacidad.
+            answer: Me preocupa mi privacidad.
+
+          - id: online-life-09
+            type: translate
+            from: es
+            prompt: Mi hija no sube fotos sin pedirme permiso.
+            answers:
+                - 'Ma fille ne [publie|poste|met en ligne] pas de photos sans me demander [la permission|l’autorisation|mon avis].'
+                - 'Ma fille ne [publie|poste|met en ligne] pas de photos sans [ma permission|mon autorisation].'
+
+          - id: online-life-10
+            type: gap
+            text: 'Desde que dejé las redes sociales, ___ mejor.'
+            translation: 'Depuis que j’ai quitté les réseaux sociaux, je dors mieux.'
+            answers: [duermo]
+
+          - id: online-life-11
+            type: translate
+            from: fr
+            prompt: Je crains de ne pas pouvoir t’aider.
+            answers:
+                - 'Me temo que no [te|le|os|les] puedo ayudar.'
+                - 'Me temo que no puedo [ayudarte|ayudarle].'
+
+          - id: online-life-12
+            type: translate
+            from: es
+            prompt: 'No leas los comentarios, que te vas a enfadar.'
+            answers:
+                - 'Ne lis pas les commentaires, [tu vas t’énerver|ça va t’énerver|tu vas te fâcher|tu vas te mettre en colère].'
+                - 'Ne lis pas les commentaires, sinon [tu vas t’énerver|ça va t’énerver|tu vas te fâcher|tu vas te mettre en colère].'
+
+          - id: online-life-13
+            type: speak
+            text: Me temo que paso demasiado tiempo enganchada al móvil.
+            translation: J’ai bien peur de passer trop de temps accro à mon téléphone.
+
+reading:
+    title: '¿Dónde estará la abuela?'
+    text: |
+        Eran las nueve de la noche del domingo cuando Lucía se dio cuenta de que su abuela no había contestado al mensaje que le había mandado por la mañana. No era normal. Desde que Marta le había enseñado a usar el móvil el año anterior, su abuela respondía a todo, con muchos emoticonos y a veces con audios de cinco minutos.
+        Lucía la llamó. Nada. Volvió a llamar, y el teléfono sonó hasta que saltó el contestador.
+        —Estará viendo la tele con el volumen alto —dijo Marta, que estaba cenando con ella—. Ya sabes que no oye bien.
+        —A estas horas siempre está despierta, pero tienes razón, estará con su programa de los domingos.
+        Esperaron media hora y volvieron a llamar. Tampoco contestó. Lucía empezó a ponerse nerviosa.
+        —Se habrá quedado sin batería —dijo Marta—. Nunca se acuerda de cargar el móvil. La semana pasada estuvo dos días sin teléfono porque había dejado el cargador en casa de su amiga.
+        —Puede que sí. O a lo mejor ha salido. Los domingos a veces va al cine con la vecina.
+        —¿A las diez de la noche? Lo dudo. Además, si hubiera salido, te habría avisado.
+        Lucía llamó entonces a la vecina, que tampoco contestaba. Eso la tranquilizó un poco: si las dos estaban ilocalizables, lo más probable era que estuvieran juntas. Aun así, decidió ir a casa de su abuela, que vivía a veinte minutos en coche.
+        Cuando llegó, serían las once. Las luces estaban encendidas y se oía música. Lucía llamó al timbre y le abrió la abuela, muy sorprendida, con un delantal y las manos llenas de harina.
+        —¡Hija! ¿Qué haces aquí a estas horas? ¿Ha pasado algo?
+        —¡Eso digo yo! Te he llamado diez veces.
+        La abuela miró hacia la mesa del salón, donde estaba el móvil, apagado y conectado al cargador.
+        —Ay, se me habrá olvidado encenderlo después de cargarlo. Es que la vecina me ha traído unos libros de recetas y me he puesto a hacer galletas para el lunes. Ya ves, no me he dado cuenta de la hora.
+        Lucía se echó a reír, más tranquila. Su abuela tenía ochenta y dos años, pero tenía más energía que ella.
+        —Pues ya que estoy aquí, te ayudo con las galletas —dijo, quitándose el abrigo—. Pero prométeme que la próxima vez dejarás el móvil encendido.
+        —Te lo prometo. Aunque, si quieres que te diga la verdad, se vive muy bien sin él.
+
+test:
+    - id: guesses-test-01
+      type: choose
+      prompt: '¿Dónde estará Diego? —Estará en el gimnasio.'
+      choices:
+          - 'Où peut bien être Diego ? — Il doit être à la salle de sport.'
+          - 'Où sera Diego ? — Il sera à la salle de sport demain.'
+          - 'Où était Diego ? — Il était à la salle de sport.'
+      answer: 'Où peut bien être Diego ? — Il doit être à la salle de sport.'
+
+    - id: guesses-test-02
+      type: gap
+      text: No contesta. Se ___ quedado sin batería.
+      translation: Il ne répond pas. Il a dû tomber en panne de batterie.
+      choices: [habrá, haya, había]
+      answers: [habrá]
+
+    - id: guesses-test-03
+      type: translate
+      from: fr
+      prompt: 'Quelle heure peut-il bien être ?'
+      answers: ['¿Qué hora será?']
+
+    - id: guesses-test-04
+      type: translate
+      from: es
+      prompt: Serían las tres cuando se fue la luz.
+      answers:
+          - 'Il devait être [environ|à peu près|vers] trois heures quand [il y a eu une coupure de courant|le courant a été coupé|l’électricité a été coupée|la lumière s’est éteinte].'
+
+    - id: guesses-test-05
+      type: build
+      from: fr
+      prompt: Peut-être qu’elle a oublié le mot de passe.
+      answer: A lo mejor ha olvidado la contraseña.
+      distractors: [haya, contraseñas]
+
+    - id: guesses-test-06
+      type: listen
+      mode: type
+      text: Es poco probable que el ordenador funcione sin actualizarlo.
+      translation: Il est peu probable que l’ordinateur fonctionne si on ne le met pas à jour.
+
+    - id: guesses-test-07
+      type: choose
+      from: fr
+      prompt: Il se peut qu’il pleuve demain.
+      choices:
+          - Puede que llueva mañana.
+          - Puede que llueve mañana.
+          - A lo mejor llueva mañana.
+      answer: Puede que llueva mañana.
+
+    - id: guesses-test-08
+      type: gap
+      text: 'Debe ___ estar muy cansada, ha trabajado doce horas.'
+      translation: 'Elle doit être très fatiguée, elle a travaillé douze heures.'
+      answers: [de]
+
+    - id: guesses-test-09
+      type: translate
+      from: fr
+      prompt: Enregistre le fichier avant de redémarrer l’ordinateur.
+      answers:
+          - Guarda el archivo antes de reiniciar el ordenador.
+          - Guarde el archivo antes de reiniciar el ordenador.
+
+    - id: guesses-test-10
+      type: translate
+      from: es
+      prompt: Me temo que estoy demasiado enganchado al móvil.
+      answers:
+          - '[J’ai bien peur|Je crains|J’ai peur] d’être trop [accro à|dépendant de] mon [téléphone|portable].'
+
+    - id: guesses-test-11
+      type: match
+      pairs:
+          - [contraseña, mot de passe]
+          - [cargador, chargeur]
+          - [privacidad, vie privée]
+          - [seguidores, abonnés]
+
+    - id: guesses-test-12
+      type: speak
+      text: No habrá visto el mensaje. Estará ocupada.
+      translation: Elle n’a pas dû voir le message. Elle doit être occupée.
