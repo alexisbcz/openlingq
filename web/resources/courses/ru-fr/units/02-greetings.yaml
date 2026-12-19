@@ -1,0 +1,466 @@
+id: greetings
+title: Bonjour et présentations
+description: Saluer, donner son nom, demander comment ça va, dire d’où l’on vient, et choisir entre ты et вы.
+cefr: A1
+words:
+    - { text: здра́вствуйте, gloss: 'bonjour (poli, ou à plusieurs personnes)' }
+    - { text: приве́т, gloss: salut (à un ami) }
+    - { text: до свида́ния, gloss: au revoir }
+    - { text: пока́, gloss: 'salut ; à plus (pour partir, à un ami)' }
+    - { text: спаси́бо, gloss: merci }
+    - { text: пожа́луйста, gloss: s’il te plaît ; s’il vous plaît ; de rien ; je vous en prie }
+    - { text: до́брое у́тро, gloss: bonjour (le matin) }
+    - { text: до́брый день, gloss: bonjour (dans la journée) }
+    - { text: до́брый ве́чер, gloss: bonsoir }
+    - { text: до́брый, gloss: bon ; gentil }
+    - { text: у́тро, gloss: matin }
+    - { text: ве́чер, gloss: soir }
+    - { text: меня́ зову́т, gloss: 'je m’appelle (mot à mot : on m’appelle)' }
+    - { text: меня́, gloss: me ; moi }
+    - { text: зову́т, gloss: '(ils) appellent ; dans меня́ зову́т : je m’appelle' }
+    - { text: как, gloss: comment }
+    - { text: тебя́, gloss: te ; toi (à un ami) }
+    - { text: вас, gloss: 'vous (poli, ou à plusieurs)' }
+    - { text: о́чень прия́тно, gloss: enchanté ; ravi de vous connaître }
+    - { text: о́чень, gloss: très ; beaucoup }
+    - { text: прия́тно, gloss: agréable ; c’est agréable }
+    - { text: как дела́, gloss: 'comment ça va ?' }
+    - { text: дела́, gloss: 'les affaires ; dans как дела́ : comment ça va' }
+    - { text: у, gloss: 'chez ; près de (у вас : chez vous)' }
+    - { text: норма́льно, gloss: ça va ; pas mal }
+    - { text: отли́чно, gloss: très bien ; excellent ; super }
+    - { text: пло́хо, gloss: mal ; pas bien }
+    - { text: то́же, gloss: aussi }
+    - { text: ты, gloss: 'tu ; toi (à un ami, un enfant, la famille)' }
+    - { text: вы, gloss: 'vous (poli, à une personne ; ou à plusieurs)' }
+    - { text: мы, gloss: nous ; on }
+    - { text: они́, gloss: ils ; elles }
+    - { text: извини́те, gloss: excusez-moi ; pardon (poli) }
+    - { text: извини́, gloss: excuse-moi ; pardon (à un ami) }
+    - { text: учи́тель, gloss: enseignant ; professeur (un homme) }
+    - { text: учи́тельница, gloss: enseignante ; professeure (une femme) }
+    - { text: студе́нт, gloss: étudiant }
+    - { text: студе́нтка, gloss: étudiante }
+    - { text: студе́нты, gloss: étudiants, lemma: студе́нт }
+    - { text: отку́да, gloss: d’où }
+    - { text: из, gloss: de (le lieu d’où l’on vient) ; hors de }
+    - { text: Москва́, gloss: Moscou }
+    - { text: Москвы́, gloss: de Moscou (après из), lemma: Москва́ }
+    - { text: Росси́я, gloss: la Russie }
+    - { text: Росси́и, gloss: de Russie (après из) ; en Russie, lemma: Росси́я }
+    - { text: Ло́ндон, gloss: Londres }
+    - { text: Ло́ндона, gloss: de Londres (après из), lemma: Ло́ндон }
+    - { text: ру́сский, gloss: 'russe (un homme, ou un mot masculin)' }
+    - { text: ру́сская, gloss: 'russe (une femme, ou un mot féminin)' }
+    - { text: англича́нин, gloss: Anglais (un homme) }
+    - { text: англича́нка, gloss: Anglaise (une femme) }
+    - { text: америка́нец, gloss: Américain (un homme) }
+    - { text: америка́нка, gloss: Américaine (une femme) }
+lessons:
+    - id: hello
+      title: Bonjour et au revoir
+      tip: 'Здра́вствуйте est le bonjour qui convient à tout le monde, le bonjour poli : son premier в ne se prononce pas, « ZDRAST-vouï-tié ». Приве́т, « salut », et пока́, « à plus », se disent aux amis et à la famille, comme « salut » en français. До свида́ния, mot à mot « jusqu’au revoir », est un au revoir pour tout le monde.'
+      words:
+          [
+              здра́вствуйте,
+              приве́т,
+              до свида́ния,
+              пока́,
+              спаси́бо,
+              пожа́луйста,
+              до́брое у́тро,
+              до́брый день,
+              до́брый ве́чер,
+              до́брый,
+              у́тро,
+              ве́чер,
+          ]
+      exercises:
+          - id: hello-01
+            type: match
+            pairs:
+                - [приве́т, salut]
+                - [пока́, à plus]
+                - [спаси́бо, merci]
+                - [у́тро, matin]
+                - [ве́чер, soir]
+          - id: hello-02
+            type: choose
+            prompt: Здра́вствуйте!
+            choices: [Bonjour !, Au revoir !, Merci !]
+            answer: Bonjour !
+          - id: hello-03
+            type: choose
+            from: fr
+            prompt: Au revoir
+            choices: [До свида́ния, Приве́т, Пожа́луйста]
+            answer: До свида́ния
+          - id: hello-04
+            type: listen
+            mode: pick
+            text: До́брое у́тро!
+            translation: Bonjour ! (le matin)
+            choices: [До́брое у́тро!, До́брый ве́чер!, До́брый день!]
+          - id: hello-05
+            type: gap
+            text: До́брый ___!
+            translation: Bonsoir !
+            choices: [ве́чер, у́тро]
+            answers: [ве́чер]
+          - id: hello-06
+            type: translate
+            prompt: Спаси́бо! Пока́!
+            answers: ['Merci ! [Salut|À plus|À plus tard|À bientôt|Ciao|Tchao|Au revoir] !']
+          - id: hello-07
+            type: translate
+            prompt: Пожа́луйста.
+            answers: ['[S’il te plaît|S’il vous plaît|De rien|Je vous en prie|Je t’en prie|Tenez|Tiens|Voilà].']
+          - id: hello-08
+            type: build
+            from: fr
+            prompt: Salut, maman !
+            answer: Приве́т, ма́ма!
+            distractors: [пока́, па́па]
+          - id: hello-09
+            type: translate
+            from: fr
+            prompt: Bonjour ! (l’après-midi)
+            answers: [До́брый день!, Здра́вствуйте!]
+          - { id: hello-10, type: listen, mode: type, text: Здра́вствуйте!, translation: Bonjour ! }
+          - id: hello-11
+            type: choose
+            from: fr
+            prompt: Salut (à un ami)
+            choices: [Приве́т!, Здра́вствуйте!, Пока́!]
+            answer: Приве́т!
+          - { id: hello-12, type: speak, text: До свида́ния!, translation: Au revoir ! }
+    - id: names
+      title: Comment tu t’appelles ?
+      tip: 'Меня́ зову́т А́нна veut dire mot à mot « on m’appelle Anna ». On demande à un ami ou à un enfant Как тебя́ зову́т?, « comment tu t’appelles ? », et à un adulte qu’on connaît peu Как вас зову́т?, « comment vous appelez-vous ? ». En français, on écrit les prénoms russes à la française : Ми́ша s’écrit Micha.'
+      words: [меня́ зову́т, меня́, зову́т, как, тебя́, вас, о́чень прия́тно, о́чень, прия́тно]
+      exercises:
+          - id: names-01
+            type: choose
+            prompt: Как тебя́ зову́т?
+            choices: ['Comment tu t’appelles ?', 'Comment ça va ?', 'D’où viens-tu ?']
+            answer: Comment tu t’appelles ?
+          - id: names-02
+            type: gap
+            text: Как ___ зову́т?
+            translation: Comment vous appelez-vous ?
+            choices: [вас, я]
+            answers: [вас]
+          - id: names-03
+            type: translate
+            prompt: Меня́ зову́т А́нна.
+            answers: [Je m’appelle Anna., 'Moi, c’est Anna.', Je suis Anna., Mon nom est Anna., On m’appelle Anna.]
+          - id: names-04
+            type: build
+            from: fr
+            prompt: Je m’appelle Ivan.
+            answer: Меня́ зову́т Ива́н.
+            distractors: [тебя́, вас]
+          - id: names-05
+            type: match
+            pairs:
+                - [меня́, me]
+                - [тебя́, te (à un ami)]
+                - [как, comment]
+                - [о́чень, très]
+          - id: names-06
+            type: listen
+            mode: pick
+            text: О́чень прия́тно!
+            translation: Enchanté !
+            choices: [О́чень прия́тно!, 'Как вас зову́т?', До свида́ния!]
+          - id: names-07
+            type: translate
+            from: fr
+            prompt: Comment vous appelez-vous ?
+            answers: ['Как вас зову́т?', 'Как зову́т вас?']
+          - { id: names-08, type: listen, mode: type, text: 'Как тебя́ зову́т?', translation: 'Comment tu t’appelles ?' }
+          - id: names-09
+            type: translate
+            prompt: Приве́т! Меня́ зову́т Ми́ша. А тебя́?
+            answers:
+                [
+                    'Salut ! [Je m’appelle|Moi, c’est|Je suis] [Micha|Misha]. Et [toi|tu t’appelles comment|comment tu t’appelles|comment t’appelles-tu] ?',
+                ]
+          - id: names-10
+            type: choose
+            from: fr
+            prompt: Enchanté.
+            choices: [О́чень прия́тно., О́чень хорошо́., До свида́ния.]
+            answer: О́чень прия́тно.
+          - {
+                id: names-11,
+                type: speak,
+                text: Меня́ зову́т Том. О́чень прия́тно.,
+                translation: Je m’appelle Tom. Enchanté.,
+            }
+    - id: how
+      title: Comment ça va ?
+      tip: 'Как дела́? veut dire « comment ça va ? », entre amis. À quelqu’un qu’on vouvoie, on dit Как у вас дела́?, « comment allez-vous ? ». On répond Хорошо́, спаси́бо, et on retourne la question avec А ты? ou А вы?, « et toi ? », « et vous ? ». Les Russes y répondent souvent franchement : ce n’est pas qu’une formule, comme « ça va ? » en passant.'
+      words: [как дела́, дела́, у, норма́льно, отли́чно, пло́хо, то́же, ты, вы]
+      exercises:
+          - id: how-01
+            type: match
+            pairs:
+                - [хорошо́, bien]
+                - [пло́хо, mal]
+                - [отли́чно, très bien]
+                - [норма́льно, ça va]
+          - id: how-02
+            type: choose
+            prompt: Как дела́?
+            choices: ['Comment ça va ?', 'Comment tu t’appelles ?', 'Où es-tu ?']
+            answer: Comment ça va ?
+          - id: how-03
+            type: listen
+            mode: pick
+            text: Отли́чно, спаси́бо!
+            translation: Très bien, merci !
+            choices: ['Отли́чно, спаси́бо!', 'Пло́хо, спаси́бо.', 'Хорошо́, спаси́бо!']
+          - id: how-04
+            type: gap
+            text: Как у ___ дела́?
+            translation: Comment allez-vous ?
+            choices: [вас, тебя́, меня́]
+            answers: [вас]
+          - id: how-05
+            type: translate
+            prompt: Хорошо́, а ты?
+            answers: ['[Bien|Ça va|Ça va bien|Très bien|Je vais bien], et toi ?']
+          - id: how-06
+            type: build
+            from: fr
+            prompt: Moi aussi, ça va bien, merci.
+            answer: У меня́ то́же хорошо́, спаси́бо.
+            answers: ['Спаси́бо, у меня́ то́же хорошо́.']
+            distractors: [пло́хо, тебя́]
+          - id: how-07
+            type: translate
+            from: fr
+            prompt: Comment vas-tu ?
+            answers: ['Как дела́?', 'Как у тебя́ дела́?', 'Как ты?']
+          - { id: how-08, type: listen, mode: type, text: 'Спаси́бо, норма́льно.', translation: 'Ça va, merci.' }
+          - id: how-09
+            type: translate
+            prompt: Спаси́бо, отли́чно. А вы?
+            answers:
+                [
+                    '[Très bien|Excellent|Super|Parfait], merci. Et [vous|vous-même] ?',
+                    'Merci, [très bien|excellent|super]. Et [vous|vous-même] ?',
+                ]
+          - id: how-10
+            type: choose
+            from: fr
+            prompt: Pas bien.
+            choices: [Пло́хо., Отли́чно., Хорошо́.]
+            answer: Пло́хо.
+          - { id: how-11, type: speak, text: 'Как у вас дела́?', translation: 'Comment allez-vous ?' }
+    - id: polite
+      title: Tu et vous
+      tip: 'Ici, le français vous aide : ты est « tu », pour un ami, un parent ou un enfant, et вы est « vous », pour tous les autres et pour plusieurs personnes. Ce qui change, c’est le nom : le вы poli va avec le prénom et le patronyme, formé sur le prénom du père, А́нна Петро́вна, Ива́н Петро́вич, là où l’on dirait « madame » ou « monsieur ». Comme en français, on ne passe au ты que lorsque l’autre le propose.'
+      words: [мы, они́, извини́те, извини́, учи́тель, учи́тельница, студе́нт, студе́нтка, студе́нты]
+      exercises:
+          - id: polite-01
+            type: match
+            pairs:
+                - [мы, nous]
+                - [они́, ils]
+                - [учи́тель, enseignant]
+                - [студе́нтка, étudiante]
+          - id: polite-02
+            type: choose
+            from: fr
+            prompt: Excusez-moi
+            choices: [Извини́те, Извини́, Приве́т]
+            answer: Извини́те
+          - id: polite-03
+            type: gap
+            text: А́нна Петро́вна, ___ учи́тельница?
+            translation: Anna Petrovna, vous êtes enseignante ?
+            choices: [вы, ты]
+            answers: [вы]
+          - id: polite-04
+            type: gap
+            text: Ми́ша, ___ студе́нт?
+            translation: '[Micha|Misha], tu es étudiant ?'
+            choices: [ты, вы]
+            answers: [ты]
+          - id: polite-05
+            type: translate
+            prompt: Мы студе́нты.
+            answers: ['[Nous sommes|On est] [des |][étudiants|étudiantes].']
+          - id: polite-06
+            type: translate
+            prompt: Извини́те, вы А́нна Петро́вна?
+            answers: ['[Excusez-moi|Pardon], [vous êtes|êtes-vous|c’est vous] Anna Petrovna ?']
+          - id: polite-07
+            type: build
+            from: fr
+            prompt: Bonjour, Ivan Petrovitch !
+            answer: Здра́вствуйте, Ива́н Петро́вич!
+            distractors: [приве́т, пока́]
+          - id: polite-08
+            type: listen
+            mode: pick
+            text: Они́ студе́нты.
+            translation: Ils sont étudiants.
+            choices: [Они́ студе́нты., Мы студе́нты., Вы студе́нты.]
+          - id: polite-09
+            type: translate
+            from: fr
+            prompt: Tu es étudiant ?
+            answers: ['Ты студе́нт?']
+          - { id: polite-10, type: listen, mode: type, text: 'Извини́, Ди́ма!', translation: 'Pardon, Dima !' }
+          - id: polite-11
+            type: choose
+            prompt: Здра́вствуйте, Ива́н Петро́вич! Как у вас дела́?
+            choices:
+                [
+                    'Bonjour, Ivan Petrovitch ! Comment allez-vous ?',
+                    'Salut, Ivan ! Comment tu t’appelles ?',
+                    'Au revoir, Ivan Petrovitch ! Merci !',
+                ]
+            answer: Bonjour, Ivan Petrovitch ! Comment allez-vous ?
+          - { id: polite-12, type: speak, text: 'Извини́те, пожа́луйста.', translation: 'Excusez-moi, s’il vous plaît.' }
+    - id: where-from
+      title: D’où venez-vous ?
+      tip: 'Отку́да вы? veut dire « d’où venez-vous ? ». On répond Я из Москвы́, « je viens de Moscou » : après из, un nom change de terminaison, et vous verrez pourquoi dans une unité suivante. Comme en français, les mots de nationalité ont une forme pour un homme et une pour une femme, comme « anglais » et « anglaise » : англича́нин, англича́нка. Mais ру́сский et ру́сская se distinguent, là où le français dit « russe » pour les deux.'
+      words:
+          [
+              отку́да,
+              из,
+              Москва́,
+              Москвы́,
+              Росси́я,
+              Росси́и,
+              Ло́ндон,
+              Ло́ндона,
+              ру́сский,
+              ру́сская,
+              англича́нин,
+              англича́нка,
+              америка́нец,
+              америка́нка,
+          ]
+      exercises:
+          - id: where-from-01
+            type: choose
+            prompt: Отку́да ты?
+            choices: ['D’où viens-tu ?', 'Où es-tu ?', 'Qui es-tu ?']
+            answer: D’où viens-tu ?
+          - id: where-from-02
+            type: match
+            pairs:
+                - [Москва́, Moscou]
+                - [Росси́я, Russie]
+                - [Ло́ндон, Londres]
+                - [отку́да, d’où]
+          - id: where-from-03
+            type: gap
+            text: Я из ___.
+            translation: Je viens de Londres.
+            choices: [Ло́ндона, Ло́ндон]
+            answers: [Ло́ндона]
+          - id: where-from-04
+            type: translate
+            prompt: А́нна ру́сская. Она́ из Москвы́.
+            answers: ['Anna est russe. Elle [vient de|est de|est originaire de] Moscou.']
+          - id: where-from-05
+            type: build
+            from: fr
+            prompt: Il est anglais, de Londres.
+            answer: Он англича́нин, из Ло́ндона.
+            distractors: [Ло́ндон, англича́нка]
+          - id: where-from-06
+            type: listen
+            mode: pick
+            text: Вы америка́нка?
+            translation: Vous êtes américaine ?
+            choices: ['Вы америка́нка?', 'Вы англича́нка?', 'Вы ру́сская?']
+          - id: where-from-07
+            type: translate
+            from: fr
+            prompt: D’où venez-vous ?
+            answers: ['Отку́да вы?', 'Вы отку́да?']
+          - id: where-from-08
+            type: choose
+            from: fr
+            prompt: Il est russe.
+            choices: [Он ру́сский., Он ру́сская., Она́ ру́сский.]
+            answer: Он ру́сский.
+          - { id: where-from-09, type: listen, mode: type, text: Я из Росси́и., translation: Je viens de Russie. }
+          - id: where-from-10
+            type: translate
+            prompt: Том не америка́нец, он англича́нин.
+            answers: ['Tom n’est pas [américain|un Américain], [il est anglais|c’est un Anglais].']
+          - {
+                id: where-from-11,
+                type: speak,
+                text: 'Я из Ло́ндона. А вы?',
+                translation: 'Je viens de Londres. Et vous ?',
+            }
+reading:
+    title: Здра́вствуйте!
+    text: |
+        У́тро. Шко́ла.
+        А́нна Петро́вна: Здра́вствуйте! Я учи́тельница. Меня́ зову́т А́нна Петро́вна.
+        Том: Здра́вствуйте, А́нна Петро́вна! Меня́ зову́т Том.
+        А́нна Петро́вна: О́чень прия́тно, Том. Отку́да вы?
+        Том: Я из Ло́ндона. Я англича́нин.
+        А́нна Петро́вна: А вы? Как вас зову́т?
+        Кейт: Меня́ зову́т Кейт. Я америка́нка.
+        А́нна Петро́вна: О́чень прия́тно. А э́то Ми́ша. Он ру́сский, он из Москвы́.
+        Ми́ша: Приве́т! Как дела́?
+        Том: Спаси́бо, хорошо́. А у тебя́?
+        Ми́ша: То́же хорошо́. Мы студе́нты, а А́нна Петро́вна — учи́тельница.
+        Кейт: Извини́те, А́нна Петро́вна, вы то́же из Москвы́?
+        А́нна Петро́вна: Нет, я не из Москвы́.
+        Ве́чер. Том: До свида́ния, А́нна Петро́вна! Пока́, Ми́ша!
+test:
+    - id: greetings-test-01
+      type: choose
+      prompt: Пока́!
+      choices: [À plus !, Bonjour !, S’il te plaît !]
+      answer: À plus !
+    - id: greetings-test-02
+      type: choose
+      from: fr
+      prompt: Bonsoir !
+      choices: [До́брый ве́чер!, До́брое у́тро!, До́брый день!]
+      answer: До́брый ве́чер!
+    - id: greetings-test-03
+      type: listen
+      mode: pick
+      text: Как у вас дела́?
+      translation: Comment allez-vous ?
+      choices: ['Как у вас дела́?', 'Как вас зову́т?', 'Отку́да вы?']
+    - id: greetings-test-04
+      type: gap
+      text: ___ зову́т Ле́на.
+      translation: Je m’appelle Léna.
+      choices: [Меня́, Я]
+      answers: [Меня́]
+    - id: greetings-test-05
+      type: translate
+      prompt: Извини́, как тебя́ зову́т?
+      answers: ['[Pardon|Excuse-moi|Désolé], [comment tu t’appelles|comment t’appelles-tu|tu t’appelles comment] ?']
+    - id: greetings-test-06
+      type: build
+      from: fr
+      prompt: Vous venez de Moscou ?
+      answer: Вы из Москвы́?
+      distractors: [ты, Москва́]
+    - id: greetings-test-07
+      type: translate
+      from: fr
+      prompt: Merci, ça va bien.
+      answers: ['Спаси́бо, хорошо́.', 'Спаси́бо, у меня́ хорошо́.', 'Хорошо́, спаси́бо.', 'Спаси́бо, норма́льно.']
+    - { id: greetings-test-08, type: listen, mode: type, text: Они́ из Ло́ндона., translation: Ils viennent de Londres. }
+    - id: greetings-test-09
+      type: translate
+      prompt: Она́ не ру́сская, она́ америка́нка.
+      answers: ['Elle n’est pas russe, [elle est américaine|c’est une Américaine].']
