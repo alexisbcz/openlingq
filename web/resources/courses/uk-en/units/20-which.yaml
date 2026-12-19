@@ -1,0 +1,891 @@
+id: which
+title: 'The city that I love'
+description: 'Join sentences with який, яка, яке and які, say "the one who" and "what" with той, хто and те, що, and take a walk through Kyiv.'
+cefr: B1
+
+words:
+    # Lesson who-which
+    - { text: 'приві́тні', gloss: 'friendly (plural)', lemma: 'приві́тний' }
+    - { text: 'приві́тний', gloss: 'friendly; welcoming' }
+    - { text: 'кни́га', gloss: 'book' }
+    - { text: 'ті', gloss: 'those; the (plural)', lemma: 'той' }
+    - { text: 'зміни́ла', gloss: 'changed (a woman; a feminine thing)', lemma: 'зміни́ти' }
+    - { text: 'зміни́ти', gloss: 'to change' }
+    - { text: 'допомогла́', gloss: 'helped (a woman)', lemma: 'допомогти́' }
+    # Lesson that-i-saw
+    - { text: 'яку́', gloss: 'which; whom (with a feminine word, as the object)', lemma: 'яки́й' }
+    - { text: 'давно́', gloss: 'for a long time; long ago' }
+    - { text: 'ку́пили', gloss: 'bought (several people)', lemma: 'купи́ти' }
+    - { text: 'порекомендува́ти', gloss: 'to recommend' }
+    - { text: 'порекомендува́ла', gloss: 'recommended (a woman)', lemma: 'порекомендува́ти' }
+    - { text: 'рестора́н', gloss: 'restaurant' }
+    - { text: 'подарува́ли', gloss: 'gave (as a present; several people)', lemma: 'подарува́ти' }
+    - { text: 'сподо́бався', gloss: 'liked (it pleased; with a masculine thing)', lemma: 'сподо́батися' }
+    - { text: 'сподо́батися', gloss: 'to like (to come to like; it pleases)' }
+    - { text: 'пі́сня', gloss: 'song' }
+    - { text: 'пі́сню', gloss: 'song (as the object)', lemma: 'пі́сня' }
+    # Lesson where-which
+    - { text: 'яко́му', gloss: 'which (after в, на: with a masculine or neuter word)', lemma: 'яки́й' }
+    - { text: 'які́й', gloss: 'which (after в, на: with a feminine word)', lemma: 'яки́й' }
+    - { text: 'яки́х', gloss: 'which (after в, на: plural)', lemma: 'яки́й' }
+    - { text: 'яки́м', gloss: 'whom; which (after з: with a masculine word)', lemma: 'яки́й' }
+    - { text: 'якою́', gloss: 'whom; which (after з: with a feminine word)', lemma: 'яки́й' }
+    - { text: 'народи́лася', gloss: 'was born (a woman)', lemma: 'народи́тися' }
+    - { text: 'показа́в', gloss: 'showed (a man)', lemma: 'показа́ти' }
+    - { text: 'показа́ти', gloss: 'to show' }
+    # Lesson the-one-who
+    - { text: 'те', gloss: 'that; what (in те, що)', lemma: 'той' }
+    - { text: 'ко́жен', gloss: 'each; every; everyone' }
+    - { text: 'ро́бить', gloss: 'does; makes (he; she)', lemma: 'роби́ти' }
+    - { text: 'ніщо́', gloss: 'nothing' }
+    - { text: 'спра́вді', gloss: 'really; indeed' }
+    - { text: 'ціка́вить', gloss: 'interests (it)', lemma: 'ціка́вити' }
+    - { text: 'ціка́вити', gloss: 'to interest' }
+    - { text: 'ка́жеш', gloss: 'you say (to a friend)', lemma: 'каза́ти' }
+    - { text: 'пла́тить', gloss: 'pays (he; she)', lemma: 'плати́ти' }
+    - { text: 'плати́ти', gloss: 'to pay' }
+    - { text: 'са́ме', gloss: 'exactly; just; precisely' }
+    - { text: 'то́го', gloss: 'that (genitive: з то́го, що, of what)', lemma: 'той' }
+    # Lesson kyiv-walk
+    - { text: 'собо́р', gloss: 'cathedral' }
+    - { text: 'Софі́йський собо́р', gloss: "Saint Sophia's Cathedral (in Kyiv)" }
+    - { text: 'побудува́ли', gloss: 'built (several people; people built: it was built)', lemma: 'побудува́ти' }
+    - { text: 'побудува́ти', gloss: 'to build' }
+    - { text: 'столі́тті', gloss: 'century (after в)', lemma: 'столі́ття' }
+    - { text: 'столі́ття', gloss: 'century' }
+    - { text: 'одина́дцятому', gloss: 'eleventh (after в, на)', lemma: 'одина́дцятий' }
+    - { text: 'одина́дцятий', gloss: 'eleventh' }
+    - { text: 'Золоті́ воро́та', gloss: 'the Golden Gate (in Kyiv)' }
+    - { text: 'узві́з', gloss: 'steep street; descent' }
+    - { text: 'Андрі́ївський узві́з', gloss: 'Andriivskyi Descent (a street in Kyiv)' }
+    - { text: 'письме́нник', gloss: 'writer' }
+    - { text: 'екскурсово́д', gloss: 'tour guide' }
+    - { text: 'па́мʼятник', gloss: 'monument; statue' }
+    - { text: 'міст', gloss: 'bridge' }
+    - { text: 'Дніпро́', gloss: 'the Dnipro (river)' }
+    - { text: 'Дніпра́', gloss: 'the Dnipro (genitive)', lemma: 'Дніпро́' }
+    - { text: 'бе́рег', gloss: 'bank; shore' }
+    - { text: 'бе́резі', gloss: 'bank; shore (after на)', lemma: 'бе́рег' }
+    - { text: 'найстарі́ша', gloss: 'the oldest (with a feminine word)', lemma: 'найстарі́ший' }
+    - { text: 'бра́ма', gloss: 'gate' }
+    - { text: 'мі́сту', gloss: 'city (after по)', lemma: 'мі́сто' }
+    - { text: 'мо́сту', gloss: 'bridge (after з)', lemma: 'мі́ст' }
+    - { text: 'перейшли́', gloss: 'crossed (several people)', lemma: 'перейти́' }
+    - { text: 'ви́дно', gloss: 'can be seen; you can see' }
+    - { text: 'порекомендува́ли', gloss: 'recommended (several people; formal)', lemma: 'порекомендува́ти' }
+    - { text: 'Бог', gloss: 'God' }
+    - { text: 'встає́', gloss: 'gets up (he; she)', lemma: 'встава́ти' }
+    - { text: 'дає́', gloss: 'gives (he; she)', lemma: 'дава́ти' }
+    - { text: 'зеле́не', gloss: 'green (with a neuter word)', lemma: 'зеле́ний' }
+    - { text: 'екску́рсію', gloss: 'guided tour (as the object)', lemma: 'екску́рсія' }
+    - { text: 'істори́чного', gloss: 'history (adjective, genitive: of the history faculty)', lemma: 'істори́чний' }
+    - { text: 'істори́чний', gloss: 'historical; history (adjective)' }
+    - { text: 'факульте́ту', gloss: 'faculty; department (genitive)', lemma: 'факульте́т' }
+    - { text: 'факульте́т', gloss: 'faculty; department (at a university)' }
+    - { text: 'моза́їки', gloss: 'mosaics', lemma: 'моза́їка' }
+    - { text: 'моза́їка', gloss: 'mosaic' }
+    - { text: 'Андрі́ївським', gloss: 'Andriivskyi (after a verb of motion: down Andriivskyi Descent)' }
+    - { text: 'ціє́ю', gloss: 'this (with a feminine word: along this, by this)', lemma: 'цей' }
+    - { text: 'познайо́милася', gloss: 'met; got to know (a woman)', lemma: 'познайо́митися' }
+    - { text: 'приї́жджає', gloss: 'comes; arrives (he; she)', lemma: 'приї́жджати' }
+    - { text: 'приї́жджати', gloss: 'to come; to arrive (by transport)' }
+    - { text: 'показува́в', gloss: 'showed; was showing (a man)', lemma: 'показува́ти' }
+    - { text: 'показува́ти', gloss: 'to show (again and again; to be showing)' }
+    - { text: 'зва́ли', gloss: 'was called; they called (його́ зва́ли, his name was)', lemma: 'зва́ти' }
+    - { text: 'Софі́йського', gloss: "Saint Sophia's (genitive)", lemma: 'Софі́йський собо́р' }
+    - { text: 'собо́ру', gloss: 'cathedral (genitive)', lemma: 'собо́р' }
+    - { text: 'кня́зя', gloss: 'prince (genitive)', lemma: 'князь' }
+    - { text: 'князь', gloss: 'prince (a ruler)' }
+    - { text: 'всере́дині', gloss: 'inside' }
+    - { text: 'ма́ють', gloss: 'they have', lemma: 'ма́ти' }
+    - { text: 'золоти́х', gloss: 'golden (genitive plural)', lemma: 'золоти́й' }
+    - { text: 'золоти́й', gloss: 'golden; gold' }
+    - { text: 'воро́т', gloss: 'gate (genitive; воро́та has only a plural)', lemma: 'воро́та' }
+    - { text: 'воро́та', gloss: 'gate' }
+    - { text: 'поясни́в', gloss: 'explained (a man)', lemma: 'поясни́ти' }
+    - { text: 'головна́', gloss: 'main (with a feminine word)', lemma: 'головни́й' }
+    - { text: 'головни́й', gloss: 'main; chief' }
+    - { text: 'прихо́дили', gloss: 'came; used to come (several people, on foot)', lemma: 'прихо́дити' }
+    - { text: 'спусти́лася', gloss: 'went down (a woman; a group)', lemma: 'спусти́тися' }
+    - { text: 'спусти́тися', gloss: 'to go down; to descend' }
+    - { text: 'узво́зом', gloss: 'descent (instrumental: along the descent)', lemma: 'узві́з' }
+    - { text: 'мале́ньких', gloss: 'small (genitive plural)', lemma: 'мале́нький' }
+    - { text: 'галере́й', gloss: 'galleries (genitive)', lemma: 'галере́я' }
+    - { text: 'галере́я', gloss: 'gallery' }
+    - { text: 'му́сить', gloss: 'must; has to (he; she)', lemma: 'му́сити' }
+    - { text: 'му́сити', gloss: 'to have to; must' }
+    - { text: 'пройти́', gloss: 'to go through; to walk along' }
+    - { text: 'ву́лицею', gloss: 'street (instrumental: along the street)', lemma: 'ву́лиця' }
+    - { text: 'екску́рсія', gloss: 'guided tour; excursion' }
+    - { text: 'екску́рсії', gloss: 'tour (genitive)', lemma: 'екску́рсія' }
+    - { text: 'со́нце', gloss: 'sun' }
+    - { text: 'сіда́ло', gloss: 'was setting (the sun)', lemma: 'сіда́ти' }
+    - { text: 'люби́ла', gloss: 'loved (a woman)', lemma: 'люби́ти' }
+    - { text: 'особли́во', gloss: 'especially; particularly' }
+    - { text: 'га́рним', gloss: 'beautiful (instrumental: бу́ти га́рним)', lemma: 'га́рний' }
+    - { text: 'кни́жках', gloss: 'books (after в)', lemma: 'кни́жка' }
+    - { text: 'яки́ми', gloss: 'whom; which (after з: plural)', lemma: 'яки́й' }
+
+lessons:
+    - id: who-which
+      title: 'The man who…'
+      tip: >-
+          Яки́й, "who, which, that", agrees with the word it refers to: чолові́к, яки́й тут живе́; жі́нка, яка́ тут
+          живе́; мі́сто, яке́ мені́ подо́бається; лю́ди, які́ тут живу́ть. It is used for people and things alike, and
+          the clause always has a comma before it. English can drop "that"; Ukrainian never drops яки́й.
+      words: ['приві́тні', 'приві́тний', 'кни́га', 'ті', 'зміни́ла', 'зміни́ти', 'допомогла́']
+      exercises:
+          - id: who-which-01
+            type: choose
+            prompt: 'Це жі́нка, яка́ живе́ по́руч.'
+            choices:
+                [
+                    'This is the woman who lives next door.',
+                    'This woman lives next door.',
+                    'Which woman lives next door?',
+                ]
+            answer: 'This is the woman who lives next door.'
+
+          - id: who-which-02
+            type: gap
+            text: 'Це хло́пець, ___ гра́є на гіта́рі.'
+            translation: 'This is the boy who plays the guitar.'
+            choices: ['яка́', 'яки́й', 'які́']
+            answers: ['яки́й']
+
+          - id: who-which-03
+            type: gap
+            text: 'Мені́ подо́бається мі́сто, ___ стої́ть на рі́чці.'
+            translation: 'I like the city that stands on the river.'
+            choices: ['яки́й', 'яка́', 'яке́']
+            answers: ['яке́']
+
+          - id: who-which-04
+            type: match
+            pairs:
+                - ['яки́й', 'who (a man)']
+                - ['яка́', 'who (a woman)']
+                - ['яке́', 'which (neuter)']
+                - ['які́', 'who (plural)']
+                - ['ді́вчина', 'girl']
+
+          - id: who-which-05
+            type: translate
+            from: uk
+            prompt: 'Лю́ди, які́ тут живу́ть, ду́же приві́тні.'
+            answers:
+                [
+                    'The people who live here are very friendly.',
+                    'People who live here are very friendly.',
+                    'The people that live here are very friendly.',
+                    'The people living here are very friendly.',
+                ]
+
+          - id: who-which-06
+            type: translate
+            from: en
+            prompt: 'This is the man who works with me.'
+            answers: ['Це чолові́к, яки́й працю́є зі мно́ю.', 'Це той чолові́к, яки́й працю́є зі мно́ю.']
+
+          - id: who-which-07
+            type: listen
+            mode: pick
+            text: 'Ді́вчина, яка́ співа́є, — моя́ сестра́.'
+            translation: 'The girl who is singing is my sister.'
+            choices:
+                [
+                    'Ді́вчина, яка́ співа́є, — моя́ сестра́.',
+                    'Ді́вчина, яка́ співа́є, — моя́ по́друга.',
+                    'Хло́пець, яки́й співа́є, — мій брат.',
+                ]
+
+          - id: who-which-08
+            type: build
+            from: en
+            prompt: 'I have a friend who lives in Odesa.'
+            answer: 'У ме́не є друг, яки́й живе́ в Оде́сі.'
+            answers: ['У ме́не є друг, яки́й в Оде́сі живе́.']
+            distractors: ['яка́', 'живу́ть']
+
+          - id: who-which-09
+            type: translate
+            from: en
+            prompt: 'Where is the bus that goes to the centre?'
+            answers: ['Де авто́бус, яки́й ї́де в центр?', 'Де авто́бус, яки́й ї́де до це́нтру?']
+
+          - id: who-which-10
+            type: translate
+            from: uk
+            prompt: 'Це кни́га, яка́ зміни́ла моє́ життя́.'
+            answers:
+                [
+                    'This is the book that changed my life.',
+                    'This is a book that changed my life.',
+                    "It's the book that changed my life.",
+                    'This is the book which changed my life.',
+                ]
+
+          - id: who-which-11
+            type: choose
+            from: en
+            prompt: 'the children who work'
+            choices: ['ді́ти, яки́й працю́є', 'ді́ти, які́ працю́ють', 'ді́ти, які́ працю́є']
+            answer: 'ді́ти, які́ працю́ють'
+
+          - id: who-which-12
+            type: speak
+            text: 'Це жі́нка, яка́ мені́ допомогла́.'
+            translation: 'This is the woman who helped me.'
+
+    - id: that-i-saw
+      title: 'The film that I saw'
+      tip: >-
+          Яки́й takes the case of its own clause, like any adjective. As the object it is яко́го (for a man or other
+          living thing), яки́й (a masculine thing), яку́ (feminine) and які́ (plural things): фільм, яки́й я поба́чила;
+          кни́га, яку́ я чита́ю; друг, яко́го я давно́ не ба́чив.
+      words:
+          [
+              'яку́',
+              'давно́',
+              'ку́пили',
+              'порекомендува́ти',
+              'порекомендува́ла',
+              'рестора́н',
+              'подарува́ли',
+              'сподо́бався',
+              'сподо́батися',
+              'пі́сня',
+              'пі́сню',
+          ]
+      exercises:
+          - id: that-i-saw-01
+            type: choose
+            prompt: 'Це фільм, яки́й я поба́чила вчо́ра.'
+            choices:
+                ['I saw this film yesterday.', 'Which film did you see yesterday?', 'This is the film I saw yesterday.']
+            answer: 'This is the film I saw yesterday.'
+
+          - id: that-i-saw-02
+            type: gap
+            text: 'Кни́га, ___ я чита́ю, ду́же ціка́ва.'
+            translation: "The book I'm reading is very interesting."
+            choices: ['яку́', 'яка́', 'яко́го']
+            answers: ['яку́']
+
+          - id: that-i-saw-03
+            type: gap
+            text: 'Це друг, ___ я давно́ не ба́чив.'
+            translation: "This is a friend I haven't seen for a long time."
+            choices: ['яки́й', 'яко́го', 'яку́']
+            answers: ['яко́го']
+
+          - id: that-i-saw-04
+            type: match
+            pairs:
+                - ['яко́го', 'whom']
+                - ['яку́', 'which (a feminine thing)']
+                - ['давно́', 'for a long time']
+                - ['знайти́', 'to find']
+                - ['порекомендува́ти', 'to recommend']
+
+          - id: that-i-saw-05
+            type: translate
+            from: uk
+            prompt: 'Мені́ подо́бається кварти́ра, яку́ ми ку́пили.'
+            answers:
+                [
+                    'I like the flat we bought.',
+                    'I like the flat that we bought.',
+                    'I like the apartment we bought.',
+                    'I like the apartment that we bought.',
+                    'I like the flat which we bought.',
+                ]
+
+          - id: that-i-saw-06
+            type: translate
+            from: en
+            prompt: 'Where are the keys that I found? (a man speaking)'
+            answers: ['Де ключі́, які́ я знайшо́в?', 'Де ті ключі́, які́ я знайшо́в?']
+
+          - id: that-i-saw-07
+            type: listen
+            mode: pick
+            text: 'Це рестора́н, яки́й нам порекомендува́ла Оле́на.'
+            translation: 'This is the restaurant Olena recommended to us.'
+            choices:
+                [
+                    'Це рестора́н, яки́й нам сподо́бався.',
+                    'Це кафе́, яке́ нам порекомендува́ла Оле́на.',
+                    'Це рестора́н, яки́й нам порекомендува́ла Оле́на.',
+                ]
+
+          - id: that-i-saw-08
+            type: build
+            from: en
+            prompt: 'This is the dress that I bought. (a woman speaking)'
+            answer: 'Це су́кня, яку́ я купи́ла.'
+            distractors: ['яка́', 'купи́в']
+
+          - id: that-i-saw-09
+            type: translate
+            from: en
+            prompt: 'The man I saw was very tall. (a woman speaking)'
+            answers: ['Чолові́к, яко́го я ба́чила, був ду́же висо́кий.', 'Чолові́к, яко́го я поба́чила, був ду́же висо́кий.']
+
+          - id: that-i-saw-10
+            type: translate
+            from: uk
+            prompt: 'Це подару́нок, яки́й мені́ подарува́ли батьки́.'
+            answers:
+                [
+                    'This is the present my parents gave me.',
+                    'This is the present that my parents gave me.',
+                    'This is the gift my parents gave me.',
+                    'This is the gift that my parents gave me.',
+                ]
+
+          - id: that-i-saw-11
+            type: choose
+            from: en
+            prompt: 'the girl whom I know'
+            choices: ['ді́вчина, яку́ я зна́ю', 'ді́вчина, яка́ я зна́ю', 'ді́вчина, яко́го я зна́ю']
+            answer: 'ді́вчина, яку́ я зна́ю'
+
+          - id: that-i-saw-12
+            type: speak
+            text: 'Це пі́сня, яку́ я люблю́.'
+            translation: 'This is the song I love.'
+
+    - id: where-which
+      title: 'The house where…'
+      tip: >-
+          After на and в, яки́й goes в яко́му (masculine and neuter), в які́й (feminine) and в яки́х (plural): буди́нок,
+          в яко́му я живу́. Де and куди́ work too, as in English: мі́сто, де я народи́вся, "the city where I was born".
+          With other prepositions: друг, з яки́м я працю́ю; люди́на, про яку́ я розповіда́в.
+      words: ['яко́му', 'які́й', 'яки́х', 'яки́м', 'якою́', 'народи́лася', 'показа́в', 'показа́ти']
+      exercises:
+          - id: where-which-01
+            type: choose
+            prompt: 'Це буди́нок, в яко́му я живу́.'
+            choices: ['I live in this house.', 'This is the house I live in.', 'Which house do you live in?']
+            answer: 'This is the house I live in.'
+
+          - id: where-which-02
+            type: gap
+            text: 'Це мі́сто, ___ я народи́лася.'
+            translation: 'This is the city where I was born.'
+            choices: ['куди́', 'яке́', 'де']
+            answers: ['де']
+
+          - id: where-which-03
+            type: gap
+            text: 'Ми ї́демо в мі́сто, ___ ще не були́.'
+            translation: "We're going to a city we haven't been to yet."
+            choices: ['в яко́му', 'яке́', 'куди́']
+            answers: ['в яко́му']
+
+          - id: where-which-04
+            type: match
+            pairs:
+                - ['в яко́му', 'in which']
+                - ['де', 'where']
+                - ['з яки́м', 'with whom']
+                - ['ву́лиця', 'street']
+                - ['розповіда́ти', 'to tell']
+
+          - id: where-which-05
+            type: translate
+            from: uk
+            prompt: 'Ось кафе́, де ми впе́рше зустрі́лися.'
+            answers:
+                [
+                    "Here's the café where we first met.",
+                    'Here is the café where we first met.',
+                    'This is the café where we first met.',
+                    "Here's the café where we met for the first time.",
+                ]
+
+          - id: where-which-06
+            type: translate
+            from: en
+            prompt: 'This is the street I live on.'
+            answers: ['Це ву́лиця, на які́й я живу́.', 'Це ву́лиця, де я живу́.']
+
+          - id: where-which-07
+            type: listen
+            mode: pick
+            text: 'Це люди́на, про яку́ я тобі́ розповіда́в.'
+            translation: 'This is the person I told you about.'
+            choices:
+                [
+                    'Це люди́на, з якою́ я працю́ю.',
+                    'Це люди́на, про яку́ я тобі́ розповіда́в.',
+                    'Це люди́на, яку́ я тобі́ показа́в.',
+                ]
+
+          - id: where-which-08
+            type: build
+            from: en
+            prompt: 'This is a friend I work with.'
+            answer: 'Це друг, з яки́м я працю́ю.'
+            distractors: ['яко́го', 'працю́є']
+
+          - id: where-which-09
+            type: translate
+            from: en
+            prompt: 'I remember the day we met.'
+            answers:
+                [
+                    'Я памʼята́ю день, коли́ ми познайо́милися.',
+                    'Я памʼята́ю той день, коли́ ми познайо́милися.',
+                    'Я памʼята́ю день, коли́ ми зустрі́лися.',
+                    'Я памʼята́ю той день, коли́ ми зустрі́лися.',
+                ]
+
+          - id: where-which-10
+            type: translate
+            from: uk
+            prompt: 'Карпа́ти — це мі́сце, куди́ я хо́чу пої́хати влі́тку.'
+            answers:
+                [
+                    'The Carpathians are the place where I want to go in summer.',
+                    'The Carpathians are the place I want to go to in summer.',
+                    'The Carpathians are where I want to go in summer.',
+                    'The Carpathians are a place I want to go to in the summer.',
+                    'The Carpathians are the place I want to go in summer.',
+                ]
+
+          - id: where-which-11
+            type: choose
+            from: en
+            prompt: "the girl I'm going with"
+            choices: ['ді́вчина, з яки́м я йду', 'ді́вчина, яку́ я йду', 'ді́вчина, з якою́ я йду']
+            answer: 'ді́вчина, з якою́ я йду'
+
+          - id: where-which-12
+            type: speak
+            text: 'Це мі́сто, де я народи́вся.'
+            translation: 'This is the city where I was born.'
+            answers: ['Це мі́сто, де я народи́лася.']
+
+    - id: the-one-who
+      title: 'The one who, what'
+      tip: >-
+          "The one who" is той, хто, and "whoever, everyone who" is усі́, хто or ко́жен, хто. "What" as in "what I said"
+          is те, що: Я не розумі́ю те, що він ка́же. "Everything that" is все, що: Це все, що я зна́ю. The verb after
+          хто is in the singular: Хто хо́че, той мо́же.
+      words:
+          [
+              'те',
+              'ко́жен',
+              'ро́бить',
+              'ніщо́',
+              'спра́вді',
+              'ціка́вить',
+              'ціка́вити',
+              'ка́жеш',
+              'пла́тить',
+              'плати́ти',
+              'са́ме',
+              'то́го',
+          ]
+      exercises:
+          - id: the-one-who-01
+            type: choose
+            prompt: 'Хто хо́че, той мо́же.'
+            choices:
+                ["Where there's a will, there's a way.", "Who wants it can't do it.", 'He wants it, so he can do it.']
+            answer: "Where there's a will, there's a way."
+
+          - id: the-one-who-02
+            type: gap
+            text: 'Я не розумі́ю ___, що він ка́же.'
+            translation: "I don't understand what he's saying."
+            choices: ['той', 'те', 'хто']
+            answers: ['те']
+
+          - id: the-one-who-03
+            type: gap
+            text: 'Це все, ___ я зна́ю.'
+            translation: "That's all I know."
+            choices: ['хто', 'яки́й', 'що']
+            answers: ['що']
+
+          - id: the-one-who-04
+            type: match
+            pairs:
+                - ['той, хто', 'the one who']
+                - ['те, що', 'what']
+                - ['все, що', 'everything that']
+                - ['ко́жен', 'everyone']
+                - ['нічо́го', 'nothing']
+
+          - id: the-one-who-05
+            type: translate
+            from: uk
+            prompt: 'Той, хто запізни́вся, пла́тить за ка́ву.'
+            answers:
+                [
+                    '[The one|Anyone] who [is|was] late pays for the coffee.',
+                    'Whoever is late pays for coffee.',
+                    'Whoever was late pays for coffee.',
+                    "Whoever's late pays for coffee.",
+                    'Whoever comes late pays for the coffee.',
+                    'Whoever comes late pays for coffee.',
+                ]
+
+          - id: the-one-who-06
+            type: translate
+            from: en
+            prompt: 'Thank you for everything you did. (to a friend, a man)'
+            answers:
+                [
+                    'Дя́кую за все, що ти зроби́в.',
+                    'Дя́кую тобі́ за все, що ти зроби́в.',
+                    'Дя́кую за все, що ти для ме́не зроби́в.',
+                ]
+
+          - id: the-one-who-07
+            type: listen
+            mode: pick
+            text: 'Ко́жен, хто був у Ки́єві, зна́є Хреща́тик.'
+            translation: 'Everyone who has been to Kyiv knows Khreshchatyk.'
+            choices:
+                [
+                    'Ко́жен, хто був у Ки́єві, зна́є Хреща́тик.',
+                    'Ко́жен, хто живе́ у Ки́єві, зна́є Хреща́тик.',
+                    'Ко́жен, хто був у Ки́єві, лю́бить Хреща́тик.',
+                ]
+
+          - id: the-one-who-08
+            type: build
+            from: en
+            prompt: 'That is exactly what interests me.'
+            answer: 'Це са́ме те, що мене́ ціка́вить.'
+            distractors: ['той', 'хто']
+
+          - id: the-one-who-09
+            type: translate
+            from: en
+            prompt: "I didn't understand anything he said. (a woman speaking)"
+            answers: ['Я нічо́го не зрозумі́ла з то́го, що він сказа́в.', 'Я не зрозумі́ла нічо́го з то́го, що він сказа́в.']
+
+          - id: the-one-who-10
+            type: translate
+            from: uk
+            prompt: 'Те, що ти ка́жеш, спра́вді ціка́во.'
+            answers:
+                [
+                    "What you're saying is really interesting.",
+                    'What you say is really interesting.',
+                    'What you say is truly interesting.',
+                ]
+
+          - id: the-one-who-11
+            type: choose
+            from: en
+            prompt: 'everything that I have'
+            choices: ['все, хто в ме́не є', 'все, що в ме́не є', 'все, яки́й в ме́не є']
+            answer: 'все, що в ме́не є'
+
+          - id: the-one-who-12
+            type: speak
+            text: 'Це все, що я хоті́ла сказа́ти.'
+            translation: "That's all I wanted to say."
+            answers: ['Це все, що я хоті́в сказа́ти.']
+
+    - id: kyiv-walk
+      title: 'A walk through Kyiv'
+      tip: >-
+          Kyiv's sights are good practice for яки́й. Софі́йський собо́р, яки́й побудува́ли в одина́дцятому столі́тті, is
+          the city's oldest church still standing; Золоті́ воро́та were its main gate; Андрі́ївський узві́з is the steep
+          street where the writer Михаи́л Булга́ков lived. Побудува́ли, "they built", is how Ukrainian often says "was
+          built".
+      words:
+          [
+              'собо́р',
+              'Софі́йський собо́р',
+              'побудува́ли',
+              'побудува́ти',
+              'столі́тті',
+              'столі́ття',
+              'одина́дцятому',
+              'одина́дцятий',
+              'Золоті́ воро́та',
+              'узві́з',
+              'Андрі́ївський узві́з',
+              'письме́нник',
+              'екскурсово́д',
+              'па́мʼятник',
+              'міст',
+              'Дніпро́',
+              'Дніпра́',
+              'бе́рег',
+              'бе́резі',
+              'найстарі́ша',
+              'бра́ма',
+              'мі́сту',
+              'мо́сту',
+              'перейшли́',
+              'ви́дно',
+              'порекомендува́ли',
+              'Бог',
+              'встає́',
+              'дає́',
+              'зеле́не',
+              'екску́рсію',
+              'істори́чного',
+              'істори́чний',
+              'факульте́ту',
+              'факульте́т',
+              'моза́їки',
+              'моза́їка',
+              'Андрі́ївським',
+              'ціє́ю',
+              'познайо́милася',
+              'приї́жджає',
+              'приї́жджати',
+              'показува́в',
+              'показува́ти',
+              'зва́ли',
+              'Софі́йського',
+              'собо́ру',
+              'кня́зя',
+              'князь',
+              'всере́дині',
+              'ма́ють',
+              'золоти́х',
+              'золоти́й',
+              'воро́т',
+              'воро́та',
+              'поясни́в',
+              'головна́',
+              'головни́й',
+              'прихо́дили',
+              'спусти́лася',
+              'спусти́тися',
+              'узво́зом',
+              'мале́ньких',
+              'галере́й',
+              'галере́я',
+              'му́сить',
+              'му́сити',
+              'пройти́',
+              'ву́лицею',
+              'екску́рсія',
+              'екску́рсії',
+              'со́нце',
+              'сіда́ло',
+              'люби́ла',
+              'особли́во',
+              'га́рним',
+              'кни́жках',
+              'яки́ми',
+          ]
+      exercises:
+          - id: kyiv-walk-01
+            type: choose
+            prompt: 'Це собо́р, яки́й побудува́ли в одина́дцятому столі́тті.'
+            choices:
+                [
+                    'This cathedral will be built in the eleventh century.',
+                    'This is the eleventh cathedral in the city.',
+                    'This is a cathedral that was built in the eleventh century.',
+                ]
+            answer: 'This is a cathedral that was built in the eleventh century.'
+
+          - id: kyiv-walk-02
+            type: gap
+            text: 'Це ву́лиця, на які́й ___ письме́нник Булга́ков.'
+            translation: 'This is the street where the writer Bulgakov lived.'
+            choices: ['жив', 'живе́', 'жила́']
+            answers: ['жив']
+
+          - id: kyiv-walk-03
+            type: gap
+            text: 'Ки́їв стої́ть на бе́резі ___.'
+            translation: 'Kyiv stands on the bank of the Dnipro.'
+            choices: ['Дніпра́', 'Дніпро́']
+            answers: ['Дніпра́']
+
+          - id: kyiv-walk-04
+            type: match
+            pairs:
+                - ['собо́р', 'cathedral']
+                - ['столі́ття', 'century']
+                - ['письме́нник', 'writer']
+                - ['міст', 'bridge']
+                - ['екскурсово́д', 'tour guide']
+
+          - id: kyiv-walk-05
+            type: translate
+            from: uk
+            prompt: 'Екскурсово́д, яки́й нам показа́в мі́сто, ду́же ціка́во розповіда́в.'
+            answers:
+                [
+                    'The guide who showed us the city told us about it in a very interesting way.',
+                    'The guide who showed us the city was very interesting to listen to.',
+                    'The tour guide who showed us the city talked in a very interesting way.',
+                    'The guide who showed us around the city was very interesting.',
+                ]
+
+          - id: kyiv-walk-06
+            type: translate
+            from: en
+            prompt: 'This is the oldest church in Kyiv.'
+            answers: ['Це найстарі́ша це́рква в Ки́єві.', 'Це найстарі́ша це́рква Ки́єва.', 'Це найстарі́ша це́рква у Ки́єві.']
+
+          - id: kyiv-walk-07
+            type: listen
+            mode: pick
+            text: 'Золоті́ воро́та — це стара́ бра́ма мі́ста.'
+            translation: "The Golden Gate is the city's old gate."
+            choices:
+                [
+                    'Золоті́ воро́та — це стари́й собо́р мі́ста.',
+                    'Золоті́ воро́та — це стари́й па́мʼятник мі́ста.',
+                    'Золоті́ воро́та — це стара́ бра́ма мі́ста.',
+                ]
+
+          - id: kyiv-walk-08
+            type: build
+            from: en
+            prompt: 'We went on a tour of the city.'
+            answer: 'Ми ходи́ли на екску́рсію по мі́сту.'
+            distractors: ['екску́рсія', 'мі́сто']
+
+          - id: kyiv-walk-09
+            type: translate
+            from: en
+            prompt: 'Is there a museum you would recommend? (formal)'
+            answers:
+                [
+                    'Чи є музе́й, яки́й ви б порекомендува́ли?',
+                    'Є музе́й, яки́й ви б порекомендува́ли?',
+                    'Чи є музе́й, яки́й ви порекомендува́ли б?',
+                ]
+
+          - id: kyiv-walk-10
+            type: translate
+            from: uk
+            prompt: 'З мо́сту, яки́й ми перейшли́, ви́дно весь Дніпро́.'
+            answers:
+                [
+                    'From the bridge we crossed you can see the whole Dnipro.',
+                    'From the bridge that we crossed you can see the whole Dnipro.',
+                    'You can see the whole Dnipro from the bridge we crossed.',
+                    'You can see the whole Dnipro from the bridge that we crossed.',
+                ]
+
+          - id: kyiv-walk-11
+            type: choose
+            from: en
+            prompt: 'the oldest monument'
+            choices: ['найстарі́ший па́мʼятник', 'найстарі́ша па́мʼятник', 'старі́ший па́мʼятник']
+            answer: 'найстарі́ший па́мʼятник'
+
+          - id: kyiv-walk-12
+            type: speak
+            text: 'Це собо́р, яки́й я хоті́ла поба́чити.'
+            translation: 'This is the cathedral I wanted to see.'
+            answers: ['Це собо́р, яки́й я хоті́в поба́чити.']
+
+reading:
+    title: 'Екску́рсія Ки́євом'
+    text: |
+        У неді́лю Е́мма ходи́ла на екску́рсію по Ки́єву. Екскурсово́д, яки́й показува́в мі́сто, — студе́нт істори́чного факульте́ту. Його́ зва́ли Дмитро́.
+        Спо́чатку вони́ пішли́ до Софі́йського собо́ру. Це собо́р, яки́й побудува́ли в одина́дцятому столі́тті, за кня́зя Яросла́ва Му́дрого. Всере́дині Е́мма поба́чила старі́ моза́їки, які́ ма́ють ма́йже ти́сячу ро́ків.
+        — Це те, що я давно́ хоті́ла поба́чити! — сказа́ла вона́.
+        По́тім вони́ пішли́ до Золоти́х воро́т. Дмитро́ поясни́в, що це була́ головна́ бра́ма мі́ста, че́рез яку́ лю́ди прихо́дили до Ки́єва.
+        Пі́сля обі́ду гру́па спусти́лася Андрі́ївським узво́зом. Це стара́ ву́лиця, на які́й є бага́то мале́ньких галере́й і кафе́. Тут жив письме́нник Михаи́л Булга́ков, і тепе́р у буди́нку, де він жив, є музе́й.
+        — Ко́жен, хто приї́жджає до Ки́єва, му́сить пройти́ ціє́ю ву́лицею, — сказа́в Дмитро́.
+        Наприкінці́ екску́рсії вони́ ви́йшли на бе́рег Дніпра́. Со́нце сіда́ло, і мі́сто, яке́ Е́мма вже́ так люби́ла, бу́ло особли́во га́рним.
+        Уве́чері вона́ написа́ла ма́мі: «Сього́дні я поба́чила все, про що чита́ла в кни́жках. Але́ найкра́ще — це лю́ди, з яки́ми я тут познайо́милася».
+
+test:
+    - id: which-test-01
+      type: choose
+      prompt: 'Це ді́вчина, яка́ мені́ допомогла́.'
+      choices: ['This girl helped me.', 'This is the girl who helped me.', 'Which girl helped me?']
+      answer: 'This is the girl who helped me.'
+
+    - id: which-test-02
+      type: gap
+      text: 'Це фільм, ___ я тобі́ порекомендува́ла.'
+      translation: 'This is the film I recommended to you.'
+      choices: ['яка́', 'яко́го', 'яки́й']
+      answers: ['яки́й']
+
+    - id: which-test-03
+      type: translate
+      from: uk
+      prompt: 'Мі́сто, в яко́му я живу́, ду́же зеле́не.'
+      answers:
+          [
+              'The city I live in is very green.',
+              'The city where I live is very green.',
+              'The city that I live in is very green.',
+              'The city in which I live is very green.',
+          ]
+
+    - id: which-test-04
+      type: translate
+      from: en
+      prompt: "I don't know what he wants."
+      answers: ['Я не зна́ю, що він хо́че.']
+
+    - id: which-test-05
+      type: gap
+      text: 'Це друг, з ___ я працю́ю.'
+      translation: 'This is the friend I work with.'
+      choices: ['яки́м', 'яко́го', 'яки́й']
+      answers: ['яки́м']
+
+    - id: which-test-06
+      type: listen
+      mode: pick
+      text: 'Ко́жен, хто приї́жджає до Ки́єва, хо́че поба́чити Софі́йський собо́р.'
+      translation: "Everyone who comes to Kyiv wants to see Saint Sophia's Cathedral."
+      choices:
+          [
+              'Ко́жен, хто приї́жджає до Ки́єва, хо́че поба́чити Золоті́ воро́та.',
+              'Ко́жен, хто приї́жджає до Ки́єва, хо́че поба́чити Софі́йський собо́р.',
+              'Ко́жен, хто живе́ в Ки́єві, ба́чив Софі́йський собо́р.',
+          ]
+
+    - id: which-test-07
+      type: build
+      from: en
+      prompt: "This is the book that I'm reading."
+      answer: 'Це кни́га, яку́ я чита́ю.'
+      distractors: ['яка́', 'чита́є']
+
+    - id: which-test-08
+      type: choose
+      from: en
+      prompt: 'the people who live here'
+      choices: ['лю́ди, яки́й тут живе́', 'лю́ди, яка́ тут живу́ть', 'лю́ди, які́ тут живу́ть']
+      answer: 'лю́ди, які́ тут живу́ть'
+
+    - id: which-test-09
+      type: translate
+      from: uk
+      prompt: 'Це все, що я хоті́в тобі́ сказа́ти.'
+      answers:
+          [
+              "That's all I wanted to tell you.",
+              "That's everything I wanted to tell you.",
+              'This is all I wanted to tell you.',
+          ]
+
+    - id: which-test-10
+      type: listen
+      mode: type
+      text: 'Хто ра́но встає́, тому́ Бог дає́.'
+      translation: 'The early bird catches the worm.'
+
+    - id: which-test-11
+      type: translate
+      from: en
+      prompt: 'This is the street where I was born. (a woman speaking)'
+      answers: ['Це ву́лиця, на які́й я народи́лася.', 'Це ву́лиця, де я народи́лася.']
