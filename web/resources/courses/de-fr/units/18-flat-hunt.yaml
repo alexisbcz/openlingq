@@ -1,0 +1,639 @@
+id: flat-hunt
+title: Trouver un appartement
+description: Préciser de quelle personne ou de quelle chose on parle avec les relatives, lire des annonces de logement et appeler un propriétaire.
+cefr: B1
+words:
+    - { text: oben, gloss: en haut; au-dessus }
+    - { text: unten, gloss: en bas; au-dessous }
+    - { text: Internet, gloss: 'das Internet : Internet (im Internet : sur Internet)' }
+    - { text: anbieten, gloss: proposer; offrir }
+    - { text: anbietet, gloss: '(er, sie, es) propose', lemma: anbieten }
+    - { text: denen, gloss: 'qui; lesquels, lesquelles (après une préposition, au pluriel : mit denen)' }
+    - { text: Ort, gloss: 'der Ort : le lieu; l’endroit; la petite ville' }
+    - { text: Anzeige, gloss: 'die Anzeige : l’annonce' }
+    - { text: Miete, gloss: 'die Miete : le loyer' }
+    - { text: Nebenkosten, gloss: 'die Nebenkosten (pluriel) : les charges (chauffage, eau…)' }
+    - { text: Quadratmeter, gloss: 'der Quadratmeter : le mètre carré' }
+    - { text: Vermieter, gloss: 'der Vermieter : le propriétaire (qui loue)' }
+    - { text: Vermieterin, gloss: 'die Vermieterin : la propriétaire (qui loue)' }
+    - { text: Kaution, gloss: 'die Kaution : la caution; le dépôt de garantie' }
+    - { text: Monatsmieten, gloss: 'mois de loyer (die Monatsmiete : un mois de loyer)' }
+    - { text: möbliert, gloss: meublé }
+    - { text: einziehen, gloss: emménager }
+    - { text: ausziehen, gloss: déménager (quitter un logement); enlever (un vêtement) }
+    - { text: ziehst, gloss: '(du) tires; (ziehst du ein? ziehst du aus?) emménages, déménages', lemma: ziehen }
+    - { text: besichtigen, gloss: 'visiter (un appartement, un monument)' }
+    - { text: besichtigt, gloss: visité (besichtigen), lemma: besichtigen }
+    - { text: wollt, gloss: (ihr) voulez, lemma: wollen }
+    - { text: Mitbewohner, gloss: 'der Mitbewohner : le colocataire' }
+    - { text: Mitbewohnerin, gloss: 'die Mitbewohnerin : la colocataire' }
+    - { text: WG, gloss: 'die WG (Wohngemeinschaft) : la colocation' }
+    - { text: Altbau, gloss: 'der Altbau : l’immeuble ancien (en général d’avant 1949)' }
+    - { text: Aufzug, gloss: 'der Aufzug : l’ascenseur' }
+    - { text: inklusive, gloss: compris; inclus }
+    - { text: helle, gloss: clair; lumineux (avec une terminaison), lemma: hell }
+    - { text: zweiter, gloss: deuxième (avec un mot en der), lemma: zweite }
+    - { text: Keller, gloss: 'der Keller : la cave; le sous-sol' }
+    - { text: Fahrräder, gloss: vélos, lemma: Fahrrad }
+    - { text: erlaubt, gloss: autorisé; permis }
+    - { text: verboten, gloss: interdit }
+    - { text: Haustier, gloss: 'das Haustier : l’animal de compagnie' }
+    - { text: Haustiere, gloss: animaux de compagnie, lemma: Haustier }
+    - { text: ab sofort, gloss: dès maintenant; disponible tout de suite }
+    - { text: Lage, gloss: 'die Lage : la situation; l’emplacement' }
+    - { text: gefällt, gloss: '(er, sie, es) plaît (es gefällt mir : ça me plaît)', lemma: gefallen }
+    - { text: melden, gloss: 'signaler (sich melden : donner des nouvelles; se manifester)' }
+    - { text: zurückrufen, gloss: rappeler (au téléphone) }
+    - { text: zeigt, gloss: '(er, sie, es) montre', lemma: zeigen }
+    - { text: fragt, gloss: '(er, sie, es) demande', lemma: fragen }
+    - { text: jede, gloss: chaque (avec un mot en die), lemma: jeden }
+    - { text: antworten, gloss: répondre }
+    - { text: antwortet, gloss: '(er, sie, es) répond', lemma: antworten }
+    - { text: lacht, gloss: '(er, sie, es) rit', lemma: lachen }
+    - { text: jemanden, gloss: quelqu’un (à l’accusatif), lemma: jemand }
+    - { text: beiden, gloss: 'deux (die beiden : les deux)' }
+lessons:
+    - id: who
+      title: L’homme qui habite en haut
+      tip: 'Une relative précise de quelle personne ou de quelle chose on parle. En allemand, elle commence par der, die ou das, toujours après une virgule, et elle envoie le verbe à la fin : Das ist der Mann, der oben wohnt, « c’est l’homme qui habite en haut ». Là où le français dit toujours « qui », le pronom allemand prend le genre du nom : die Frau, die … ; das Kind, das … ; et die pour tous les pluriels : die Leute, die ….'
+      words: [oben, unten]
+      exercises:
+          - id: who-01
+            type: choose
+            prompt: Das ist der Mann, der oben wohnt.
+            choices:
+                [C’est l’homme qui habite en haut., C’est l’homme qui habite en bas., C’est l’homme avec qui j’habite.]
+            answer: C’est l’homme qui habite en haut.
+          - id: who-02
+            type: gap
+            text: Die Frau, ___ dort steht, ist meine Chefin.
+            translation: La femme qui est là-bas est ma cheffe.
+            choices: [die, der, das]
+            answers: [die]
+          - id: who-03
+            type: gap
+            text: Das Kind, ___ im Garten spielt, ist mein Sohn.
+            translation: L’enfant qui joue dans le jardin est mon fils.
+            choices: [das, der, die]
+            answers: [das]
+          - id: who-04
+            type: translate
+            from: fr
+            prompt: J’ai un ami qui parle espagnol.
+            answers: ['Ich habe einen Freund, der Spanisch spricht.', 'Ich habe eine Freundin, die Spanisch spricht.']
+          - id: who-05
+            type: translate
+            from: de
+            prompt: Wo ist der Zug, der nach Wien fährt?
+            answers: ['Où est le train qui va à Vienne ?', 'Où est le train pour Vienne ?']
+          - id: who-06
+            type: build
+            from: fr
+            prompt: L’appartement qui a un balcon est plus cher.
+            answer: Die Wohnung, die einen Balkon hat, ist teurer.
+            distractors: [das, haben]
+          - {
+                id: who-07,
+                type: listen,
+                mode: type,
+                text: 'Die Leute, die unten wohnen, sind sehr nett.',
+                translation: Les gens qui habitent en bas sont très sympathiques.,
+            }
+          - id: who-08
+            type: choose
+            from: fr
+            prompt: le bus qui arrive à huit heures
+            choices: ['der Bus, der um acht kommt', 'der Bus, der kommt um acht', 'der Bus, das um acht kommt']
+            answer: der Bus, der um acht kommt
+          - id: who-09
+            type: gap
+            text: Ich suche eine Wohnung, ___ im Zentrum liegt.
+            translation: Je cherche un appartement qui se trouve dans le centre.
+            answers: [die]
+          - id: who-10
+            type: translate
+            from: fr
+            prompt: Qui est l’homme qui parle avec Anna ?
+            answers: ['Wer ist der Mann, der mit Anna spricht?']
+          - id: who-11
+            type: gap
+            text: Kennst du die Kinder, ___ dort spielen?
+            translation: Tu connais les enfants qui jouent là-bas ?
+            choices: [die, der, das]
+            answers: [die]
+          - {
+                id: who-12,
+                type: speak,
+                text: 'Das ist der Kollege, der aus Kanada kommt.',
+                translation: C’est le collègue qui vient du Canada.,
+            }
+    - id: whom
+      title: Le film que j’ai vu
+      tip: 'Quand le pronom relatif est complément d’objet, comme « que » en français, il se met à l’accusatif, et seul der change : der Film, den ich gesehen habe, « le film que j’ai vu ». Die et das restent pareils : die Jacke, die du trägst ; das Buch, das ich lese. Comme « que », le pronom ne disparaît jamais. Attention à l’ordre : dans la relative, le Perfekt met haben tout à la fin, après le participe.'
+      words: [Internet, anbieten, anbietet]
+      exercises:
+          - id: whom-01
+            type: choose
+            prompt: Das ist der Film, den ich gestern gesehen habe.
+            choices:
+                [
+                    C’est le film que j’ai vu hier.,
+                    C’est le film que je vais voir demain.,
+                    C’est le film qui passait hier.,
+                ]
+            answer: C’est le film que j’ai vu hier.
+          - id: whom-02
+            type: gap
+            text: Der Pullover, ___ ich gekauft habe, ist zu klein.
+            translation: Le pull que j’ai acheté est trop petit.
+            choices: [den, der, dem]
+            answers: [den]
+          - id: whom-03
+            type: gap
+            text: Die Jacke, ___ du trägst, ist sehr schön.
+            translation: La veste que tu portes est très jolie.
+            choices: [die, den, der]
+            answers: [die]
+          - id: whom-04
+            type: translate
+            from: fr
+            prompt: Le livre que je lis est très intéressant.
+            answers: ['Das Buch, das ich lese, ist sehr interessant.']
+          - id: whom-05
+            type: translate
+            from: de
+            prompt: Wie heißt die Frau, die du kennengelernt hast?
+            answers:
+                [
+                    'Comment s’appelle la femme que tu as rencontrée ?',
+                    'La femme que tu as rencontrée s’appelle comment ?',
+                    'Comment s’appelle la femme dont tu as fait la connaissance ?',
+                ]
+          - id: whom-06
+            type: build
+            from: fr
+            prompt: C’est l’homme que j’aime.
+            answer: Das ist der Mann, den ich liebe.
+            distractors: [dem, die]
+          - id: whom-07
+            type: listen
+            mode: pick
+            text: Ist das der Schlüssel, den du suchst?
+            translation: C’est la clé que tu cherches ?
+            choices:
+                [
+                    'Ist das der Schlüssel, den du suchst?',
+                    'Ist das der Schlüssel, den du brauchst?',
+                    'Ist das die Tasche, die du suchst?',
+                ]
+          - id: whom-08
+            type: gap
+            text: Das ist das Hotel, ___ wir gebucht haben.
+            translation: C’est l’hôtel que nous avons réservé.
+            answers: [das]
+          - id: whom-09
+            type: choose
+            from: fr
+            prompt: les gens que j’ai rencontrés
+            choices:
+                [
+                    'die Leute, die ich getroffen habe',
+                    'die Leute, die ich habe getroffen',
+                    'die Leute, den ich getroffen habe',
+                ]
+            answer: die Leute, die ich getroffen habe
+          - id: whom-10
+            type: translate
+            from: fr
+            prompt: L’appartement que nous avons vu hier était trop cher.
+            answers: ['Die Wohnung, die wir gestern gesehen haben, war zu teuer.']
+          - id: whom-11
+            type: translate
+            from: de
+            prompt: Die Wohnung, die er im Internet anbietet, ist sehr klein.
+            answers:
+                [
+                    'L’appartement qu’il [propose|met en location|loue] sur Internet est très petit.',
+                    L’appartement qu’il propose en ligne est très petit.,
+                ]
+          - {
+                id: whom-12,
+                type: speak,
+                text: 'Das ist die Stadt, die ich am schönsten finde.',
+                translation: C’est la ville que je trouve la plus belle.,
+            }
+    - id: with-whom
+      title: Les gens avec qui je travaille
+      tip: 'Après une préposition ou un verbe qui demande le datif, le pronom relatif est dem (mots en der et das), der (mots en die) ou denen (pluriels) : der Kollege, dem ich helfe ; die Stadt, in der ich wohne ; die Leute, mit denen ich arbeite. Comme en français, la préposition vient en premier : « avec qui », mit denen. Pour un lieu, on peut dire wo, comme « où » : die Stadt, wo ich wohne.'
+      words: [denen, Ort]
+      exercises:
+          - id: with-whom-01
+            type: choose
+            prompt: Das ist die Freundin, mit der ich in Urlaub fahre.
+            choices:
+                [
+                    C’est l’amie avec qui je pars en vacances.,
+                    C’est l’amie qui part en vacances.,
+                    C’est l’amie avec qui je suis parti en vacances.,
+                ]
+            answer: C’est l’amie avec qui je pars en vacances.
+          - id: with-whom-02
+            type: gap
+            text: Der Kollege, ___ ich helfe, ist neu.
+            translation: Le collègue que j’aide est nouveau.
+            choices: [dem, den, der]
+            answers: [dem]
+          - id: with-whom-03
+            type: gap
+            text: Die Stadt, in ___ ich wohne, ist sehr schön.
+            translation: La ville où j’habite est très belle.
+            choices: [der, die, dem]
+            answers: [der]
+          - id: with-whom-04
+            type: gap
+            text: Die Leute, mit ___ ich arbeite, sind sehr nett.
+            translation: Les gens avec qui je travaille sont très sympathiques.
+            choices: [denen, die, den]
+            answers: [denen]
+          - id: with-whom-05
+            type: translate
+            from: fr
+            prompt: C’est le restaurant où nous avons mangé.
+            answers: ['Das ist das Restaurant, [in dem|wo] wir gegessen haben.']
+          - id: with-whom-06
+            type: translate
+            from: de
+            prompt: Wie heißt der Mann, bei dem du wohnst?
+            answers:
+                [
+                    'Comment s’appelle l’homme chez qui tu habites ?',
+                    'L’homme chez qui tu habites s’appelle comment ?',
+                    'Comment s’appelle l’homme chez lequel tu habites ?',
+                    'Comment s’appelle le monsieur chez qui tu habites ?',
+                    'Comment s’appelle l’homme chez qui tu loges ?',
+                ]
+          - id: with-whom-07
+            type: build
+            from: fr
+            prompt: La maison où j’ai grandi est vieille.
+            answer: Das Haus, in dem ich aufgewachsen bin, ist alt.
+            distractors: [den, habe]
+          - {
+                id: with-whom-08,
+                type: listen,
+                mode: type,
+                text: 'Das ist der Park, in dem wir als Kinder gespielt haben.',
+                translation: C’est le parc où nous jouions quand nous étions enfants.,
+            }
+          - id: with-whom-09
+            type: gap
+            text: Die Kinder, mit ___ ich spiele, sind sehr lustig.
+            translation: Les enfants avec qui je joue sont très drôles.
+            answers: [denen]
+          - id: with-whom-10
+            type: choose
+            from: fr
+            prompt: la femme à qui j’ai parlé
+            choices:
+                [
+                    'die Frau, mit der ich gesprochen habe',
+                    'die Frau, mit die ich gesprochen habe',
+                    'die Frau, der ich gesprochen habe',
+                ]
+            answer: die Frau, mit der ich gesprochen habe
+          - id: with-whom-11
+            type: translate
+            from: fr
+            prompt: Le village où habite ma grand-mère est très petit.
+            answers: ['Das Dorf, [in dem|wo] meine Oma [wohnt|lebt], ist sehr klein.']
+          - {
+                id: with-whom-12,
+                type: speak,
+                text: 'Das ist der Ort, in dem ich geboren bin.',
+                translation: C’est l’endroit où je suis né.,
+            }
+    - id: the-ad
+      title: Appartement à louer
+      tip: Les annonces allemandes donnent la surface en Quadratmeter et la Miete, le loyer, souvent kalt, hors chauffage et charges, plus les Nebenkosten ; warm veut dire « charges comprises ». Le propriétaire demande en général une Kaution, une caution, souvent de trois mois de loyer. Beaucoup d’étudiants vivent en WG, en colocation. Einziehen, c’est « emménager », ausziehen « quitter un logement » et umziehen « déménager ».
+      words:
+          [
+              Anzeige,
+              Miete,
+              Nebenkosten,
+              Quadratmeter,
+              Vermieter,
+              Vermieterin,
+              Kaution,
+              Monatsmieten,
+              möbliert,
+              einziehen,
+              ausziehen,
+              ziehst,
+              besichtigen,
+              besichtigt,
+              wollt,
+              Mitbewohner,
+              Mitbewohnerin,
+              WG,
+              Altbau,
+              Aufzug,
+              inklusive,
+              helle,
+              zweiter,
+              Keller,
+              Fahrräder,
+          ]
+      exercises:
+          - id: the-ad-01
+            type: choose
+            prompt: Wie hoch ist die Miete?
+            choices:
+                [
+                    'Le loyer est de combien ?',
+                    'L’appartement fait combien de mètres carrés ?',
+                    'L’appartement est à quel étage ?',
+                ]
+            answer: Le loyer est de combien ?
+          - id: the-ad-02
+            type: match
+            pairs:
+                - [Miete, le loyer]
+                - [Vermieter, le propriétaire]
+                - [Anzeige, l’annonce]
+                - [Kaution, la caution]
+                - [Aufzug, l’ascenseur]
+          - id: the-ad-03
+            type: gap
+            text: Die Wohnung hat sechzig ___.
+            translation: L’appartement fait soixante mètres carrés.
+            choices: [Quadratmeter, Kilometer]
+            answers: [Quadratmeter]
+          - id: the-ad-04
+            type: translate
+            from: de
+            prompt: Wann kann ich die Wohnung besichtigen?
+            answers:
+                [
+                    'Quand est-ce que je peux visiter l’appartement ?',
+                    'Quand puis-je visiter l’appartement ?',
+                    'Je peux visiter l’appartement quand ?',
+                    'Quand est-ce que je pourrais visiter l’appartement ?',
+                    'Quand pourrais-je visiter l’appartement ?',
+                    'Quand est-ce que je peux voir l’appartement ?',
+                    'Quand puis-je voir l’appartement ?',
+                ]
+          - id: the-ad-05
+            type: translate
+            from: fr
+            prompt: Nous voulons emménager en mai.
+            answers: [Wir wollen im Mai einziehen., Im Mai wollen wir einziehen.]
+          - id: the-ad-06
+            type: build
+            from: fr
+            prompt: L’appartement est meublé.
+            answer: Die Wohnung ist möbliert.
+            distractors: [hat, Möbel]
+          - {
+                id: the-ad-07,
+                type: listen,
+                mode: type,
+                text: Ich suche ein Zimmer in einer WG.,
+                translation: Je cherche une chambre en colocation.,
+            }
+          - id: the-ad-08
+            type: gap
+            text: Die Wohnung liegt im dritten Stock, aber es gibt einen ___.
+            translation: L’appartement est au troisième étage, mais il y a un ascenseur.
+            answers: [Aufzug]
+          - id: the-ad-09
+            type: choose
+            from: fr
+            prompt: Quand est-ce que tu quittes ton logement ?
+            choices: ['Wann ziehst du aus?', 'Wann ziehst du ein?', 'Wann ziehst du um?']
+            answer: Wann ziehst du aus?
+          - id: the-ad-10
+            type: translate
+            from: fr
+            prompt: Combien coûte le loyer ?
+            answers: ['Wie hoch ist die Miete?', 'Wie viel kostet die Miete?', 'Was kostet die Miete?']
+          - id: the-ad-11
+            type: translate
+            from: de
+            prompt: Mein Mitbewohner kocht jeden Abend.
+            answers:
+                [
+                    Mon colocataire fait à manger tous les soirs.,
+                    Mon colocataire cuisine tous les soirs.,
+                    'Tous les soirs, mon colocataire [fait à manger|cuisine|fait la cuisine].',
+                    Mon colocataire fait la cuisine tous les soirs.,
+                ]
+          - id: the-ad-12
+            type: gap
+            text: Die Nebenkosten sind ___.
+            translation: Les charges sont comprises.
+            answers: [inklusive]
+          - {
+                id: the-ad-13,
+                type: speak,
+                text: 'Die Wohnung hat zwei Zimmer, eine Küche und ein Bad.',
+                translation: 'L’appartement a deux pièces, une cuisine et une salle de bains.',
+            }
+    - id: the-call
+      title: L’appartement est-il encore libre ?
+      tip: 'Après alles, etwas, nichts et das Beste, le pronom relatif est was : Das ist alles, was ich brauche, « c’est tout ce dont j’ai besoin ». Pour un lieu, wo convient aussi : die Stadt, wo ich geboren bin. Gefallen se construit exactement comme « plaire » : ce qui plaît est le sujet, et la personne est au datif : Die Wohnung gefällt mir, « l’appartement me plaît ».'
+      words:
+          [
+              erlaubt,
+              verboten,
+              Haustier,
+              Haustiere,
+              ab sofort,
+              Lage,
+              gefällt,
+              melden,
+              zurückrufen,
+              zeigt,
+              fragt,
+              jede,
+              antworten,
+              antwortet,
+              lacht,
+              jemanden,
+              beiden,
+          ]
+      exercises:
+          - id: the-call-01
+            type: choose
+            prompt: Ist die Wohnung noch frei?
+            choices:
+                ['L’appartement est encore libre ?', 'L’appartement est gratuit ?', 'L’appartement est encore calme ?']
+            answer: L’appartement est encore libre ?
+          - id: the-call-02
+            type: gap
+            text: Das ist alles, ___ ich brauche.
+            translation: C’est tout ce dont j’ai besoin.
+            choices: [was, das, die]
+            answers: [was]
+          - id: the-call-03
+            type: gap
+            text: Leipzig ist die Stadt, ___ ich geboren bin.
+            translation: Leipzig est la ville où je suis né.
+            choices: [wo, was, wer]
+            answers: [wo]
+          - id: the-call-04
+            type: match
+            pairs:
+                - [erlaubt, autorisé]
+                - [verboten, interdit]
+                - [Haustier, l’animal de compagnie]
+                - [Lage, l’emplacement]
+                - [ab sofort, dès maintenant]
+          - id: the-call-05
+            type: translate
+            from: fr
+            prompt: Les animaux de compagnie sont-ils autorisés ?
+            answers: ['Sind Haustiere erlaubt?']
+          - id: the-call-06
+            type: translate
+            from: de
+            prompt: Rauchen ist in der Wohnung verboten.
+            answers:
+                [
+                    Il est interdit de fumer dans l’appartement.,
+                    Fumer est interdit dans l’appartement.,
+                    'Dans l’appartement, il est interdit de fumer.',
+                    Il est interdit de fumer dans l’appart.,
+                ]
+          - id: the-call-07
+            type: build
+            from: fr
+            prompt: L’appartement m’intéresse.
+            answer: Ich interessiere mich für die Wohnung.
+            distractors: [an, mir]
+          - {
+                id: the-call-08,
+                type: listen,
+                mode: type,
+                text: Die Wohnung ist ab sofort frei.,
+                translation: L’appartement est libre dès maintenant.,
+            }
+          - id: the-call-09
+            type: gap
+            text: Gibt es etwas, ___ dir nicht gefällt?
+            translation: Il y a quelque chose qui ne te plaît pas ?
+            answers: [was]
+          - id: the-call-10
+            type: choose
+            from: fr
+            prompt: Pouvez-vous me rappeler ? (poli)
+            choices: ['Können Sie mich zurückrufen?', 'Können Sie mir zurückrufen?', 'Kannst du mich zurückrufen?']
+            answer: Können Sie mich zurückrufen?
+          - id: the-call-11
+            type: translate
+            from: fr
+            prompt: L’emplacement me plaît.
+            answers: [Die Lage gefällt mir., Mir gefällt die Lage., Ich finde die Lage gut., Ich mag die Lage.]
+          - id: the-call-12
+            type: translate
+            from: de
+            prompt: Melden Sie sich bitte bis Freitag.
+            answers:
+                [
+                    Merci de me contacter avant vendredi.,
+                    Merci de me recontacter avant vendredi.,
+                    'Contactez-moi avant vendredi, s’il vous plaît.',
+                    Veuillez me contacter avant vendredi.,
+                    'Donnez-moi des nouvelles d’ici vendredi, s’il vous plaît.',
+                    Merci de me contacter d’ici vendredi.,
+                    'Contactez-moi d’ici vendredi, s’il vous plaît.',
+                ]
+          - {
+                id: the-call-13,
+                type: speak,
+                text: Das Beste an der Wohnung ist der große Balkon.,
+                translation: 'Ce qu’il y a de mieux dans cet appartement, c’est le grand balcon.',
+            }
+reading:
+    title: Eine Wohnung für zwei
+    text: |
+        Mia sucht eine Wohnung in Leipzig, in der sie mit Felix wohnen kann. Im Internet findet sie eine Anzeige:
+        Helle 3-Zimmer-Wohnung im Altbau, 75 Quadratmeter, zweiter Stock, Balkon. Miete 750 Euro, Nebenkosten 150 Euro. Ab sofort frei. Haustiere sind leider nicht erlaubt.
+        Mia ruft die Vermieterin an, die Frau Schmidt heißt.
+        Mia: Guten Tag, ich interessiere mich für die Wohnung, die Sie im Internet anbieten. Ist sie noch frei?
+        Frau Schmidt: Ja, aber es gibt viele Leute, die sich dafür interessieren. Können Sie morgen um fünf kommen?
+        Am nächsten Tag besichtigen Mia und Felix die Wohnung. Frau Schmidt zeigt ihnen alles. Die Zimmer sind groß und hell, und die Fenster sind sehr hoch. Die Küche, die ganz neu ist, gefällt Mia am besten. Felix findet den Balkon toll, auf dem man in der Sonne frühstücken kann.
+        Felix: Gibt es auch einen Keller?
+        Frau Schmidt: Ja, jede Wohnung hat einen Keller, in dem Platz für Fahrräder ist.
+        Mia: Und wie hoch ist die Kaution?
+        Frau Schmidt: Drei Monatsmieten.
+        Mia und Felix sehen sich an. Das ist genau die Wohnung, die sie suchen!
+        Mia: Wir nehmen sie. Wann können wir einziehen?
+        Frau Schmidt: Am ersten März.
+        Am Abend sitzen die beiden in einem Café. "Jetzt brauchen wir nur noch Möbel", sagt Felix und lacht. "Und jemanden, der uns beim Umzug hilft!"
+test:
+    - id: flat-hunt-test-01
+      type: gap
+      text: Das ist die Frau, ___ neben uns wohnt.
+      translation: C’est la femme qui habite à côté de chez nous.
+      choices: [die, der, den]
+      answers: [die]
+    - id: flat-hunt-test-02
+      type: gap
+      text: Der Mann, ___ du gestern gesehen hast, ist mein Vater.
+      translation: L’homme que tu as vu hier est mon père.
+      choices: [den, der, dem]
+      answers: [den]
+    - id: flat-hunt-test-03
+      type: translate
+      from: fr
+      prompt: Les gens avec qui j’habite sont très sympathiques.
+      answers:
+          [
+              'Die Leute, mit denen ich wohne, sind sehr nett.',
+              'Die Leute, mit denen ich zusammen wohne, sind sehr nett.',
+          ]
+    - id: flat-hunt-test-04
+      type: choose
+      prompt: Die Miete ist zu hoch.
+      choices: [Le loyer est trop élevé., L’appartement est trop grand., La caution est trop élevée.]
+      answer: Le loyer est trop élevé.
+    - id: flat-hunt-test-05
+      type: translate
+      from: de
+      prompt: Wann wollt ihr einziehen?
+      answers:
+          ['Quand voulez-vous emménager ?', 'Vous voulez emménager quand ?', 'Quand est-ce que vous voulez emménager ?']
+    - id: flat-hunt-test-06
+      type: build
+      from: fr
+      prompt: C’est tout ce que j’ai.
+      answer: Das ist alles, was ich habe.
+      distractors: [die, hat]
+    - {
+          id: flat-hunt-test-07,
+          type: listen,
+          mode: type,
+          text: Wir haben die Wohnung gestern besichtigt.,
+          translation: Nous avons visité l’appartement hier.,
+      }
+    - id: flat-hunt-test-08
+      type: choose
+      from: fr
+      prompt: la ville où j’ai grandi
+      choices:
+          [
+              'die Stadt, in der ich aufgewachsen bin',
+              'die Stadt, in die ich aufgewachsen bin',
+              'die Stadt, der ich aufgewachsen bin',
+          ]
+      answer: die Stadt, in der ich aufgewachsen bin
+    - id: flat-hunt-test-09
+      type: translate
+      from: fr
+      prompt: L’appartement me plaît.
+      answers: [Die Wohnung gefällt mir., Mir gefällt die Wohnung.]
+    - id: flat-hunt-test-10
+      type: gap
+      text: Haustiere sind in der Wohnung nicht ___.
+      translation: Les animaux de compagnie ne sont pas autorisés dans l’appartement.
+      answers: [erlaubt]
