@@ -1,0 +1,612 @@
+id: home-and-town
+title: La maison et la ville
+description: Décrire son logement et dire où sont les choses, trouver les lieux en ville, suivre un itinéraire et prendre le bus ou le train.
+cefr: A1
+
+words:
+    # Lesson home
+    - { text: appartamento, gloss: appartement }
+    - { text: cucina, gloss: cuisine }
+    - { text: bagno, gloss: salle de bains ; bain }
+    - { text: camera, gloss: chambre ; pièce (pas une caméra) }
+    - { text: camere, gloss: chambres, lemma: camera }
+    - { text: camera da letto, gloss: chambre à coucher }
+    - { text: soggiorno, gloss: salon ; séjour }
+    - { text: stanza, gloss: pièce }
+    - { text: stanze, gloss: pièces, lemma: stanza }
+    - { text: finestra, gloss: fenêtre }
+    - { text: finestre, gloss: fenêtres, lemma: finestra }
+    - { text: giardino, gloss: jardin }
+    - { text: piano, gloss: étage ; piano ; lentement }
+    - { text: terzo, gloss: troisième }
+
+    # Lesson where
+    - { text: su, gloss: sur ; en haut }
+    - { text: nel, gloss: dans le (in + il) }
+    - { text: nella, gloss: dans la (in + la) }
+    - { text: nell', gloss: "dans l’ (in + l')" }
+    - { text: sul, gloss: sur le (su + il) }
+    - { text: sulla, gloss: sur la (su + la) }
+    - { text: sotto, gloss: sous ; en dessous }
+    - { text: sopra, gloss: sur ; au-dessus }
+    - { text: accanto, gloss: 'à côté (accanto a, à côté de)' }
+    - { text: davanti, gloss: devant (davanti a) }
+    - { text: dietro, gloss: derrière }
+    - { text: sedia, gloss: chaise }
+    - { text: divano, gloss: canapé }
+    - { text: chiave, gloss: clé }
+    - { text: chiavi, gloss: clés, lemma: chiave }
+    - { text: armadio, gloss: armoire ; placard }
+
+    # Lesson town
+    - { text: città, gloss: ville (invariable au pluriel) }
+    - { text: centro, gloss: centre ; centre-ville }
+    - { text: piazza, gloss: place }
+    - { text: via, gloss: 'rue ; loin (andare via, s’en aller)' }
+    - { text: stazione, gloss: gare }
+    - { text: chiesa, gloss: église }
+    - { text: museo, gloss: musée }
+    - { text: farmacia, gloss: pharmacie }
+    - { text: supermercato, gloss: supermarché }
+    - { text: ristorante, gloss: restaurant }
+    - { text: ristoranti, gloss: restaurants, lemma: ristorante }
+    - { text: vicino, gloss: 'près ; proche (vicino a, près de)' }
+    - { text: qui vicino, gloss: près d’ici ; tout près }
+    - { text: lontano, gloss: 'loin (lontano da, loin de)' }
+    - { text: dal, gloss: du (da + il) }
+    - { text: dalla, gloss: de la (da + la) }
+
+    # Lesson directions
+    - { text: vada, gloss: allez (à quelqu’un que l’on vouvoie), lemma: andare }
+    - { text: girare, gloss: tourner }
+    - { text: giri, gloss: tournez (vouvoiement) ; tu tournes, lemma: girare }
+    - { text: giro, gloss: je tourne ; un tour, lemma: girare }
+    - { text: gira, gloss: il tourne ; elle tourne, lemma: girare }
+    - { text: lì, gloss: là ; là-bas }
+    - { text: prenda, gloss: prenez (à quelqu’un que l’on vouvoie), lemma: prendere }
+    - { text: destra, gloss: droite (le côté) }
+    - { text: a destra, gloss: à droite }
+    - { text: sinistra, gloss: gauche (le côté) }
+    - { text: a sinistra, gloss: à gauche }
+    - { text: dritto, gloss: droit ; tout droit }
+    - { text: sempre dritto, gloss: tout droit }
+    - { text: seconda, gloss: deuxième ; seconde, lemma: secondo }
+    - { text: metri, gloss: mètres }
+    - { text: strada, gloss: route ; rue ; chemin }
+    - { text: fino a, gloss: jusqu’à }
+    - { text: fino, gloss: jusque (dans fino a) }
+
+    # Lesson transport
+    - { text: autobus, gloss: bus ; autobus (invariable au pluriel) }
+    - { text: metro, gloss: métro }
+    - { text: biglietto, gloss: billet ; ticket }
+    - { text: biglietti, gloss: billets ; tickets, lemma: biglietto }
+    - { text: fermata, gloss: 'arrêt (de bus, de tram)' }
+    - { text: arrivo, gloss: j’arrive ; l’arrivée, lemma: arrivare }
+    - { text: arrivano, gloss: ils arrivent ; elles arrivent, lemma: arrivare }
+    - { text: arrivi, gloss: tu arrives, lemma: arrivare }
+    - { text: tempo, gloss: 'temps (qui passe, qu’il fait)' }
+    - { text: ritardo, gloss: retard }
+    - { text: in ritardo, gloss: en retard }
+    - { text: andata, gloss: aller (le trajet) ; allée (participe de andare) }
+    - { text: ritorno, gloss: retour }
+
+lessons:
+    - id: home
+      title: Mon appartement
+      tip: >-
+          Faux ami : camera est une chambre, pas une caméra. Camera da letto, c’est
+          « chambre à coucher » : da dit à quoi sert la chose. Les étages se comptent
+          comme en France : le rez-de-chaussée est le piano terra, et « au premier
+          étage » se dit al primo piano, al secondo piano, al terzo piano.
+      words:
+          [
+              appartamento,
+              cucina,
+              bagno,
+              camera,
+              camere,
+              camera da letto,
+              soggiorno,
+              stanza,
+              stanze,
+              finestra,
+              finestre,
+              giardino,
+              piano,
+              terzo,
+          ]
+      exercises:
+          - {
+                id: home-01,
+                type: choose,
+                prompt: la cucina,
+                choices: [la cuisine, la salle de bains, la chambre],
+                answer: la cuisine,
+            }
+          - id: home-02
+            type: match
+            pairs: [[bagno, salle de bains], [soggiorno, salon], [finestra, fenêtre], [giardino, jardin]]
+          - id: home-03
+            type: gap
+            text: Abito al terzo ___.
+            translation: J’habite au troisième étage.
+            choices: [piano, stanza]
+            answers: [piano]
+          - id: home-04
+            type: translate
+            from: it
+            prompt: "L'appartamento ha tre stanze e un bagno."
+            answers: ['L’appartement a trois pièces et une salle de [bains|bain].']
+          - id: home-05
+            type: build
+            from: fr
+            prompt: La maison a deux chambres.
+            answer: La casa ha due camere da letto.
+            distractors: [camera, hanno]
+          - id: home-06
+            type: listen
+            mode: pick
+            text: La cucina è piccola ma bella.
+            translation: La cuisine est petite mais jolie.
+            choices: [La cucina è piccola ma bella., La camera è piccola ma bella., La cucina è grande e bella.]
+          - { id: home-07, type: translate, from: fr, prompt: 'Il y a un jardin ?', answers: ["C'è un giardino?"] }
+          - {
+                id: home-08,
+                type: gap,
+                text: Il soggiorno ha due ___.,
+                translation: Le salon a deux fenêtres.,
+                answers: [finestre],
+            }
+          - id: home-09
+            type: choose
+            from: fr
+            prompt: un nouvel appartement
+            choices: [un appartamento nuovo, un'appartamento nuovo, uno appartamento nuova]
+            answer: un appartamento nuovo
+          - id: home-10
+            type: translate
+            from: fr
+            prompt: Ma chambre est au deuxième étage.
+            answers: [La mia camera da letto è al secondo piano., La mia camera è al secondo piano.]
+          - {
+                id: home-11,
+                type: speak,
+                text: 'Il bagno è al primo piano.',
+                translation: La salle de bains est au premier étage.,
+            }
+
+    - id: where
+      title: Sur la table, sous le lit
+      tip: >-
+          In et su se soudent à l’article comme a et di : nel soggiorno, « dans le
+          salon » (in + il) ; nella cucina, nell'armadio, sul tavolo (su + il), sulla
+          sedia. Accanto a, c’est « à côté de », et davanti a « devant », qui en
+          italien prend a : davanti alla casa. Sotto et dietro n’ont besoin de rien :
+          sotto il letto, « sous le lit ».
+      words:
+          [
+              su,
+              nel,
+              nella,
+              nell',
+              sul,
+              sulla,
+              sotto,
+              sopra,
+              accanto,
+              davanti,
+              dietro,
+              sedia,
+              divano,
+              chiave,
+              chiavi,
+              armadio,
+          ]
+      exercises:
+          - id: where-01
+            type: choose
+            prompt: Il gatto è sotto il letto.
+            choices: [Le chat est sous le lit., Le chat est sur le lit., Le chat est derrière le lit.]
+            answer: Le chat est sous le lit.
+          - { id: where-02, type: match, pairs: [[sotto, sous], [dietro, derrière], [sedia, chaise], [divano, canapé]] }
+          - id: where-03
+            type: gap
+            text: Le chiavi sono ___ tavolo.
+            translation: Les clés sont sur la table.
+            choices: [sul, sulla, nel]
+            answers: [sul]
+          - id: where-04
+            type: gap
+            text: Il libro è ___ cucina.
+            translation: Le livre est dans la cuisine.
+            choices: [nella, nel, sulla]
+            answers: [nella]
+          - id: where-05
+            type: translate
+            from: it
+            prompt: "Dov'è il telefono? È sul divano."
+            answers: ['Où est le téléphone ? Il est sur le canapé.']
+          - id: where-06
+            type: build
+            from: fr
+            prompt: La chaise est à côté de la fenêtre.
+            answer: La sedia è accanto alla finestra.
+            distractors: [al, sulla]
+          - id: where-07
+            type: listen
+            mode: type
+            text: "Le penne sono nell'armadio."
+            translation: Les stylos sont dans l’armoire.
+          - id: where-08
+            type: translate
+            from: fr
+            prompt: Le chien est devant la maison.
+            answers: [Il cane è davanti alla casa., Il cane è davanti a casa.]
+          - {
+                id: where-09,
+                type: choose,
+                from: fr,
+                prompt: dans la salle de bains,
+                choices: [nel bagno, nella bagno, sul bagno],
+                answer: nel bagno,
+            }
+          - {
+                id: where-10,
+                type: translate,
+                from: fr,
+                prompt: 'Où sont les clés ?',
+                answers: ['Dove sono le chiavi?', 'Le chiavi dove sono?'],
+            }
+          - { id: where-11, type: speak, text: La chiave è sulla sedia., translation: La clé est sur la chaise. }
+
+    - id: town
+      title: En ville
+      tip: >-
+          C'è… qui vicino? demande s’il y a quelque chose près d’ici. Città finit par
+          une voyelle accentuée : elle ne change pas au pluriel, due città. Vicino a,
+          « près de », et lontano da, « loin de », se soudent à l’article : vicino
+          alla stazione, lontano dal centro. Retenez que la stazione est la gare, et
+          que « sur la place » se dit in piazza.
+      words:
+          [
+              città,
+              centro,
+              piazza,
+              via,
+              stazione,
+              chiesa,
+              museo,
+              farmacia,
+              supermercato,
+              ristorante,
+              ristoranti,
+              vicino,
+              qui vicino,
+              lontano,
+              dal,
+              dalla,
+          ]
+      exercises:
+          - id: town-01
+            type: choose
+            prompt: "Scusi, c'è una farmacia qui vicino?"
+            choices:
+                [
+                    'Excusez-moi, il y a une pharmacie près d’ici ?',
+                    'Excusez-moi, où est la pharmacie ?',
+                    'Excusez-moi, la pharmacie est loin ?',
+                ]
+            answer: 'Excusez-moi, il y a une pharmacie près d’ici ?'
+          - { id: town-02, type: match, pairs: [[stazione, gare], [chiesa, église], [piazza, place], [via, rue]] }
+          - id: town-03
+            type: gap
+            text: Il museo è ___ alla stazione.
+            translation: Le musée est près de la gare.
+            choices: [vicino, lontano]
+            answers: [vicino]
+          - id: town-04
+            type: translate
+            from: it
+            prompt: Il supermercato è lontano dal centro.
+            answers: ['Le supermarché est loin du [centre|centre-ville].']
+          - id: town-05
+            type: build
+            from: fr
+            prompt: Il y a un restaurant près d’ici ?
+            answer: "C'è un ristorante qui vicino?"
+            distractors: [ci, lontano]
+          - id: town-06
+            type: listen
+            mode: pick
+            text: Abito in centro.
+            translation: J’habite dans le centre.
+            choices: [Abito in centro., Abito in città., Abito lontano.]
+          - {
+                id: town-07,
+                type: translate,
+                from: fr,
+                prompt: 'Excusez-moi, où est la gare ?',
+                answers: ["Scusi, dov'è la stazione?"],
+            }
+          - id: town-08
+            type: gap
+            text: Ci sono tre ___ in piazza.
+            translation: Il y a trois restaurants sur la place.
+            answers: [ristoranti]
+          - id: town-09
+            type: choose
+            from: fr
+            prompt: près de la gare
+            choices: [vicino alla stazione, vicino la stazione, vicino al stazione]
+            answer: vicino alla stazione
+          - {
+                id: town-10,
+                type: translate,
+                from: fr,
+                prompt: L’église est sur la place.,
+                answers: [La chiesa è in piazza., La chiesa è nella piazza.],
+            }
+          - {
+                id: town-11,
+                type: speak,
+                text: 'Il museo è vicino alla piazza.',
+                translation: Le musée est près de la place.,
+            }
+
+    - id: directions
+      title: Tournez à gauche
+      tip: >-
+          Pour indiquer le chemin à quelqu’un que l’on vouvoie, l’italien a des formes
+          à part : vada, « allez », giri, « tournez », prenda, « prenez ». Sempre
+          dritto, c’est « tout droit » ; a destra et a sinistra, « à droite » et « à
+          gauche » : prenda la seconda a destra. Fino a veut dire « jusqu’à ».
+      words:
+          [
+              vada,
+              girare,
+              giri,
+              giro,
+              gira,
+              lì,
+              prenda,
+              destra,
+              a destra,
+              sinistra,
+              a sinistra,
+              dritto,
+              sempre dritto,
+              seconda,
+              metri,
+              strada,
+              fino a,
+              fino,
+          ]
+      exercises:
+          - {
+                id: directions-01,
+                type: choose,
+                prompt: Giri a destra.,
+                choices: [Tournez à droite., Tournez à gauche., Allez tout droit.],
+                answer: Tournez à droite.,
+            }
+          - id: directions-02
+            type: match
+            pairs: [[a destra, à droite], [a sinistra, à gauche], [sempre dritto, tout droit], [strada, route]]
+          - id: directions-03
+            type: gap
+            text: Vada sempre ___ fino alla piazza.
+            translation: Allez tout droit jusqu’à la place.
+            choices: [dritto, destra]
+            answers: [dritto]
+          - id: directions-04
+            type: translate
+            from: it
+            prompt: Prenda la seconda a sinistra.
+            answers: ['Prenez la [deuxième|seconde] [à gauche|rue à gauche].']
+          - {
+                id: directions-05,
+                type: build,
+                from: fr,
+                prompt: La gare est à droite.,
+                answer: La stazione è a destra.,
+                distractors: [sinistra, alla],
+            }
+          - id: directions-06
+            type: listen
+            mode: type
+            text: 'Poi giri a sinistra e la farmacia è lì.'
+            translation: Puis tournez à gauche, et la pharmacie est là.
+          - id: directions-07
+            type: translate
+            from: fr
+            prompt: Allez tout droit, puis tournez à droite.
+            answers: ['Vada [sempre |]dritto e poi giri a destra.']
+          - {
+                id: directions-08,
+                type: gap,
+                text: Il museo è a cento ___.,
+                translation: Le musée est à cent mètres.,
+                answers: [metri],
+            }
+          - id: directions-09
+            type: choose
+            from: fr
+            prompt: Prenez la première rue à gauche.
+            choices:
+                [
+                    Prenda la prima strada a sinistra.,
+                    Prendi la prima strada a sinistra.,
+                    Prenda la prima strada a destra.,
+                ]
+            answer: Prenda la prima strada a sinistra.
+          - id: directions-10
+            type: translate
+            from: it
+            prompt: Giro qui a destra?
+            answers: ['[Est-ce que |]je tourne à droite [ici|là] ?', 'Je tourne [ici|là] à droite ?']
+          - id: directions-11
+            type: speak
+            text: 'Vada sempre dritto fino alla stazione.'
+            translation: Allez tout droit jusqu’à la gare.
+
+    - id: transport
+      title: En bus, en train
+      tip: >-
+          Comme le français dit « en train », l’italien dit in sans article : in
+          treno, in autobus, in macchina, et même in bicicletta, « à vélo » ; mais a
+          piedi, « à pied ». On « prend » le bus comme en français : prendo
+          l'autobus. In ritardo veut dire « en retard », et un aller-retour se dit
+          andata e ritorno.
+      words:
+          [
+              autobus,
+              metro,
+              biglietto,
+              biglietti,
+              fermata,
+              arrivo,
+              arrivano,
+              arrivi,
+              tempo,
+              ritardo,
+              in ritardo,
+              andata,
+              ritorno,
+          ]
+      exercises:
+          - id: transport-01
+            type: choose
+            prompt: Vado al lavoro in autobus.
+            choices: [Je vais au travail en bus., Je vais au travail à pied., Je vais au travail en train.]
+            answer: Je vais au travail en bus.
+          - id: transport-02
+            type: match
+            pairs: [[biglietto, billet], [fermata, arrêt], [ritorno, retour], [autobus, bus]]
+          - id: transport-03
+            type: gap
+            text: Andiamo a Firenze ___ treno.
+            translation: Nous allons à Florence en train.
+            choices: [in, con, al]
+            answers: [in]
+          - id: transport-04
+            type: translate
+            from: it
+            prompt: Il treno è in ritardo.
+            answers: [Le train est en retard., Le train a du retard.]
+          - id: transport-05
+            type: build
+            from: fr
+            prompt: Je prends le bus tous les jours.
+            answer: Prendo l'autobus ogni giorno.
+            answers: [Ogni giorno prendo l'autobus.]
+            distractors: [prende, al]
+          - id: transport-06
+            type: listen
+            mode: pick
+            text: Un biglietto di andata e ritorno, per favore.
+            translation: Un aller-retour, s’il vous plaît.
+            choices:
+                [
+                    'Un biglietto di andata e ritorno, per favore.',
+                    'Due biglietti di andata e ritorno, per favore.',
+                    'Un biglietto di andata, per favore.',
+                ]
+          - id: transport-07
+            type: translate
+            from: fr
+            prompt: Où est l’arrêt de bus ?
+            answers: ["Dov'è la fermata dell'autobus?", "Dov'è la fermata?"]
+          - id: transport-08
+            type: gap
+            text: 'A che ora ___ a Roma?'
+            translation: À quelle heure tu arrives à Rome ?
+            answers: [arrivi]
+          - id: transport-09
+            type: choose
+            from: fr
+            prompt: Je vais à vélo.
+            choices: [Vado in bicicletta., Vado con bicicletta., Vado alla bicicletta.]
+            answer: Vado in bicicletta.
+          - id: transport-10
+            type: translate
+            from: fr
+            prompt: Deux billets pour Milan, s’il vous plaît.
+            answers: ['Due biglietti per Milano, per favore.']
+          - id: transport-11
+            type: speak
+            text: 'Prendo la metro e arrivo in centro in dieci minuti.'
+            translation: Je prends le métro et j’arrive dans le centre en dix minutes.
+
+reading:
+    title: Una casa in centro
+    text: |
+        Mi chiamo Anna e abito in un appartamento in centro, a Bologna. L'appartamento è al secondo piano.
+        Ha una cucina, un soggiorno, un bagno e due camere da letto. Nel soggiorno c'è un divano grande, e sul tavolo della cucina ci sono sempre dei libri. E le chiavi? Sono sempre sotto il giornale!
+        La casa è vicino alla stazione e alla piazza. Qui vicino ci sono una farmacia, un supermercato e un ristorante molto buono.
+        Per andare al lavoro prendo l'autobus. La fermata è davanti a casa. Ma l'autobus arriva spesso in ritardo, e allora vado a piedi: vado sempre dritto fino alla piazza, poi giro a sinistra in via Roma.
+        L'ufficio è accanto al museo, a cento metri dalla chiesa. Arrivo in dieci minuti.
+
+test:
+    - id: home-and-town-test-01
+      type: choose
+      prompt: La farmacia è a sinistra.
+      choices: [La pharmacie est à gauche., La pharmacie est à droite., La pharmacie est tout droit.]
+      answer: La pharmacie est à gauche.
+    - id: home-and-town-test-02
+      type: gap
+      text: Il gatto dorme ___ divano.
+      translation: Le chat dort sur le canapé.
+      choices: [sul, sulla, nel]
+      answers: [sul]
+    - {
+          id: home-and-town-test-03,
+          type: translate,
+          from: fr,
+          prompt: 'Il y a un supermarché près d’ici ?',
+          answers: ["C'è un supermercato qui vicino?"],
+      }
+    - id: home-and-town-test-04
+      type: build
+      from: fr
+      prompt: Tournez à gauche à l’église.
+      answer: Giri a sinistra alla chiesa.
+      distractors: [destra, gira]
+    - id: home-and-town-test-05
+      type: translate
+      from: it
+      prompt: 'La stazione è lontano da qui?'
+      answers: ['[Est-ce que |]la gare est loin d’ici ?']
+    - id: home-and-town-test-06
+      type: listen
+      mode: pick
+      text: Andiamo in macchina.
+      translation: Nous y allons en voiture.
+      choices: [Andiamo in macchina., Andiamo a piedi., Andiamo in treno.]
+    - {
+          id: home-and-town-test-07,
+          type: gap,
+          text: Le chiavi sono ___ cucina.,
+          translation: Les clés sont dans la cuisine.,
+          answers: [nella, in],
+      }
+    - {
+          id: home-and-town-test-08,
+          type: choose,
+          from: fr,
+          prompt: en train,
+          choices: [in treno, nel treno, a treno],
+          answer: in treno,
+      }
+    - {
+          id: home-and-town-test-09,
+          type: translate,
+          from: fr,
+          prompt: Mon appartement est au premier étage.,
+          answers: ['Il mio appartamento è al primo piano.'],
+      }
+    - id: home-and-town-test-10
+      type: listen
+      mode: type
+      text: Il ristorante è accanto alla farmacia.
+      translation: Le restaurant est à côté de la pharmacie.
