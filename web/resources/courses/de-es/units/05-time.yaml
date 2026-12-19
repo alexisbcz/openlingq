@@ -1,0 +1,654 @@
+id: time
+title: La hora y las fechas
+description: Decir la hora, los días y los meses, cuándo pasan las cosas y con qué frecuencia.
+cefr: A1
+
+words:
+    # Lesson clock
+    - { text: Uhr, gloss: 'die Uhr: el reloj; (con la hora) drei Uhr: las tres' }
+    - { text: wie spät, gloss: qué hora (en wie spät ist es) }
+    - { text: spät, gloss: tarde }
+    - { text: früh, gloss: temprano }
+    - { text: halb, gloss: 'media (halb vier: las tres y media)' }
+    - { text: Viertel, gloss: 'das Viertel: el cuarto' }
+    - { text: nach, gloss: y (con la hora); después de; a (un país o una ciudad) }
+    - { text: vor, gloss: menos (con la hora); antes de; delante de }
+    - { text: genau, gloss: exactamente; justo }
+    - { text: schon, gloss: ya }
+
+    # Lesson when
+    - { text: um, gloss: a (con la hora) }
+    - { text: wann, gloss: cuándo }
+    - { text: von, gloss: de; desde }
+    - { text: bis, gloss: hasta }
+    - { text: heute, gloss: hoy }
+    - { text: arbeiten, gloss: 'trabajar; (wir, sie, Sie) trabajan' }
+    - { text: arbeite, gloss: (ich) trabajo, lemma: arbeiten }
+    - { text: arbeitest, gloss: (du) trabajas, lemma: arbeiten }
+    - { text: arbeitet, gloss: '(er, sie, es) trabaja; (ihr) trabajáis', lemma: arbeiten }
+    - { text: beginnen, gloss: 'empezar; comenzar; (wir, sie, Sie) empiezan' }
+    - { text: beginnt, gloss: '(er, sie, es) empieza', lemma: beginnen }
+    - { text: Kurs, gloss: 'der Kurs: el curso; la clase' }
+    - { text: Film, gloss: 'der Film: la película' }
+
+    # Lesson days
+    - { text: Montag, gloss: 'der Montag: el lunes' }
+    - { text: Dienstag, gloss: 'der Dienstag: el martes' }
+    - { text: Mittwoch, gloss: 'der Mittwoch: el miércoles' }
+    - { text: Donnerstag, gloss: 'der Donnerstag: el jueves' }
+    - { text: Freitag, gloss: 'der Freitag: el viernes' }
+    - { text: Samstag, gloss: 'der Samstag: el sábado' }
+    - { text: Sonntag, gloss: 'der Sonntag: el domingo' }
+    - { text: Woche, gloss: 'die Woche: la semana' }
+    - { text: Wochenende, gloss: 'das Wochenende: el fin de semana' }
+    - { text: Tage, gloss: días, lemma: Tag }
+    - { text: am, gloss: 'el (con días y fechas: am Montag, el lunes); en el (an dem)' }
+    - { text: frei, gloss: 'libre (frei haben: tener el día libre)' }
+    - { text: Zeit, gloss: 'die Zeit: el tiempo (Zeit haben: tener tiempo)' }
+
+    # Lesson months
+    - { text: Januar, gloss: 'der Januar: enero' }
+    - { text: Februar, gloss: 'der Februar: febrero' }
+    - { text: März, gloss: 'der März: marzo' }
+    - { text: April, gloss: 'der April: abril' }
+    - { text: Mai, gloss: 'der Mai: mayo' }
+    - { text: Juni, gloss: 'der Juni: junio' }
+    - { text: Juli, gloss: 'der Juli: julio' }
+    - { text: August, gloss: 'der August: agosto' }
+    - { text: September, gloss: 'der September: septiembre' }
+    - { text: Oktober, gloss: 'der Oktober: octubre' }
+    - { text: November, gloss: 'der November: noviembre' }
+    - { text: Dezember, gloss: 'der Dezember: diciembre' }
+    - { text: Monat, gloss: 'der Monat: el mes' }
+    - { text: Monate, gloss: meses, lemma: Monat }
+    - { text: im, gloss: en el (in dem); en (con meses y estaciones) }
+    - { text: Geburtstag, gloss: 'der Geburtstag: el cumpleaños' }
+    - { text: ersten, gloss: 'primero (en am ersten: el día uno)' }
+    - { text: zweiten, gloss: 'segundo (en am zweiten: el día dos)' }
+    - { text: dritten, gloss: 'tercero (en am dritten: el día tres)' }
+    - { text: zehnten, gloss: 'décimo (en am zehnten: el día diez)' }
+    - { text: zwanzigsten, gloss: 'vigésimo (en am zwanzigsten: el día veinte)' }
+
+    # Lesson often
+    - { text: immer, gloss: siempre }
+    - { text: oft, gloss: a menudo; muchas veces }
+    - { text: manchmal, gloss: a veces }
+    - { text: nie, gloss: nunca }
+    - { text: leider, gloss: por desgracia; lo siento }
+    - { text: vielleicht, gloss: quizás; tal vez }
+    - { text: morgens, gloss: por la mañana; todas las mañanas }
+    - { text: abends, gloss: por la tarde-noche; todas las noches }
+    - { text: heute Abend, gloss: esta tarde; esta noche }
+    - { text: gehe, gloss: (ich) voy, lemma: gehen }
+    - { text: gehst, gloss: (du) vas, lemma: gehen }
+    - { text: ins, gloss: al; a la (in das) }
+    - { text: Kino, gloss: 'das Kino: el cine' }
+    - { text: Party, gloss: 'die Party: la fiesta' }
+
+lessons:
+    - id: clock
+      title: ¿Qué hora es?
+      tip: >-
+          Halb mira a la hora siguiente: halb vier son las tres y media, no las cuatro y media.
+          Viertel nach drei son las tres y cuarto; Viertel vor vier, las cuatro menos cuarto; zehn
+          nach sechs, las seis y diez. Donde decimos «son las tres», el alemán dice Es ist drei Uhr,
+          en singular y sin artículo, y Uhr no lleva plural.
+      words: [Uhr, wie spät, spät, früh, halb, Viertel, nach, vor, genau, schon]
+      exercises:
+          - id: clock-01
+            type: choose
+            prompt: Wie spät ist es?
+            choices: ['¿Qué hora es?', '¿Cuántos años tienes?', '¿Es tarde?']
+            answer: ¿Qué hora es?
+
+          - id: clock-02
+            type: translate
+            from: de
+            prompt: Es ist drei Uhr.
+            answers: ['Son las tres[ en punto|].']
+
+          - id: clock-03
+            type: match
+            pairs:
+                - [halb vier, las tres y media]
+                - [Viertel nach drei, las tres y cuarto]
+                - [Viertel vor vier, las cuatro menos cuarto]
+                - [drei Uhr, las tres]
+
+          - id: clock-04
+            type: gap
+            text: Es ist ___ acht.
+            translation: Son las siete y media.
+            choices: [halb, Viertel]
+            answers: [halb]
+
+          - id: clock-05
+            type: listen
+            mode: pick
+            text: Es ist Viertel nach zehn.
+            translation: Son las diez y cuarto.
+            choices: [Es ist Viertel nach zehn., Es ist Viertel vor zehn., Es ist halb zehn.]
+
+          - id: clock-06
+            type: build
+            from: es
+            prompt: Son las nueve menos cuarto.
+            answer: Es ist Viertel vor neun.
+            distractors: [nach, halb]
+
+          - id: clock-07
+            type: translate
+            from: es
+            prompt: Son las cuatro y media.
+            answers: [Es ist halb fünf., Es ist vier Uhr dreißig., Halb fünf.]
+
+          - id: clock-08
+            type: gap
+            text: Es ist schon ___.
+            translation: Ya es tarde.
+            answers: [spät]
+
+          - id: clock-09
+            type: choose
+            from: es
+            prompt: Son las doce en punto.
+            choices: [Es ist genau zwölf Uhr., Es ist halb zwölf., Es ist schon zwölf Uhr.]
+            answer: Es ist genau zwölf Uhr.
+
+          - id: clock-10
+            type: translate
+            from: de
+            prompt: Es ist zehn nach sechs.
+            answers: ['Son las seis y diez.']
+
+          - id: clock-11
+            type: translate
+            from: es
+            prompt: Todavía es temprano.
+            answers: [Es ist noch früh.]
+
+          - id: clock-12
+            type: speak
+            text: Es ist halb neun. Es ist schon spät!
+            translation: Son las ocho y media. ¡Ya es tarde!
+
+    - id: when
+      title: ¿Cuándo empieza?
+      tip: >-
+          Con la hora se usa um: um acht Uhr, «a las ocho». En una frase alemana, el verbo va
+          siempre en segundo lugar. Si empiezas por un complemento de tiempo, el sujeto pasa detrás
+          del verbo: Ich arbeite heute se convierte en Heute arbeite ich. En español el orden es
+          libre; en alemán, no: Heute ich arbeite es un error.
+      words: [um, wann, von, bis, heute, arbeiten, arbeite, arbeitest, arbeitet, beginnen, beginnt, Kurs, Film]
+      exercises:
+          - id: when-01
+            type: choose
+            prompt: Wann beginnt der Kurs?
+            choices: ['¿Cuándo empieza el curso?', '¿Dónde es el curso?', '¿Cuándo empieza la película?']
+            answer: ¿Cuándo empieza el curso?
+
+          - id: when-02
+            type: gap
+            text: Der Film beginnt ___ acht Uhr.
+            translation: La película empieza a las ocho.
+            choices: [um, für]
+            answers: [um]
+
+          - id: when-03
+            type: translate
+            from: de
+            prompt: Heute arbeite ich bis fünf.
+            answers:
+                [
+                    'Hoy [trabajo|yo trabajo|estoy trabajando] hasta las cinco.',
+                    '[Trabajo|Yo trabajo] hasta las cinco hoy.',
+                ]
+
+          - id: when-04
+            type: build
+            from: es
+            prompt: Hoy trabajo de nueve a cinco.
+            answer: Heute arbeite ich von neun bis fünf.
+            answers: [Ich arbeite heute von neun bis fünf.]
+            distractors: [arbeitest, um]
+
+          - id: when-05
+            type: match
+            pairs:
+                - [heute, hoy]
+                - [morgen, mañana]
+                - [wann, cuándo]
+                - [bis, hasta]
+                - [von, desde]
+
+          - id: when-06
+            type: listen
+            mode: type
+            text: Morgen arbeite ich nicht.
+            translation: Mañana no trabajo.
+
+          - id: when-07
+            type: gap
+            text: Morgen ___ ich um acht Uhr.
+            translation: Mañana trabajo a las ocho.
+            choices: [arbeite, arbeitet, arbeitest]
+            answers: [arbeite]
+
+          - id: when-08
+            type: translate
+            from: es
+            prompt: ¿Cuándo trabajas mañana?
+            answers: ['Wann arbeitest du morgen?']
+
+          - id: when-09
+            type: choose
+            from: es
+            prompt: Mañana trabajo.
+            choices: [Morgen arbeite ich., Morgen ich arbeite., Ich morgen arbeite.]
+            answer: Morgen arbeite ich.
+
+          - id: when-10
+            type: gap
+            text: Er ___ heute von acht bis vier.
+            translation: Hoy él trabaja de ocho a cuatro.
+            answers: [arbeitet]
+
+          - id: when-11
+            type: translate
+            from: de
+            prompt: Der Kurs beginnt um halb sieben.
+            answers: ['[El curso|La clase] [empieza|comienza] a las seis y media.']
+
+          - id: when-12
+            type: translate
+            from: es
+            prompt: La película empieza a las nueve.
+            answers: ['Der Film beginnt um [neun|9][ Uhr|].']
+
+          - id: when-13
+            type: speak
+            text: Heute arbeite ich von acht bis vier.
+            translation: Hoy trabajo de ocho a cuatro.
+
+    - id: days
+      title: Los días de la semana
+      tip: >-
+          Todos los días son palabras der, y llevan am donde nosotros ponemos el artículo: am
+          Montag, «el lunes»; am Wochenende, «el fin de semana». El verbo sigue en segundo lugar: Am
+          Samstag habe ich frei. Zeit haben es «tener tiempo», como en español, y frei haben,
+          «tener el día libre».
+      words:
+          [Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag, Woche, Wochenende, Tage, am, frei, Zeit]
+      exercises:
+          - id: days-01
+            type: match
+            pairs:
+                - [Montag, lunes]
+                - [Dienstag, martes]
+                - [Mittwoch, miércoles]
+                - [Donnerstag, jueves]
+                - [Freitag, viernes]
+
+          - id: days-02
+            type: match
+            pairs:
+                - [Samstag, sábado]
+                - [Sonntag, domingo]
+                - [Woche, semana]
+                - [Wochenende, fin de semana]
+                - [Zeit, tiempo]
+
+          - id: days-03
+            type: gap
+            text: ___ Montag arbeite ich.
+            translation: El lunes trabajo.
+            choices: [Am, Um]
+            answers: [Am]
+
+          - id: days-04
+            type: translate
+            from: de
+            prompt: Am Wochenende habe ich frei.
+            answers:
+                - 'El fin de semana [estoy libre|tengo libre|no trabajo|libro].'
+                - '[Estoy libre|Tengo libre|No trabajo|Libro] el fin de semana.'
+
+          - id: days-05
+            type: build
+            from: es
+            prompt: El sábado tengo tiempo.
+            answer: Am Samstag habe ich Zeit.
+            answers: [Ich habe am Samstag Zeit.]
+            distractors: [hat, um]
+
+          - id: days-06
+            type: listen
+            mode: pick
+            text: Hast du am Freitag Zeit?
+            translation: ¿Tienes tiempo el viernes?
+            choices: ['Hast du am Freitag Zeit?', 'Hast du am Donnerstag Zeit?', 'Hast du am Samstag Zeit?']
+
+          - id: days-07
+            type: choose
+            prompt: Heute ist Mittwoch.
+            choices: [Hoy es miércoles., Hoy es lunes., Mañana es miércoles.]
+            answer: Hoy es miércoles.
+
+          - id: days-08
+            type: translate
+            from: es
+            prompt: El domingo no trabajo.
+            answers: [Am Sonntag arbeite ich nicht., Ich arbeite am Sonntag nicht.]
+
+          - id: days-09
+            type: gap
+            text: Heute ist Dienstag. Morgen ist ___.
+            translation: Hoy es martes. Mañana es miércoles.
+            answers: [Mittwoch]
+
+          - id: days-10
+            type: choose
+            from: es
+            prompt: El martes tengo el día libre.
+            choices: [Am Dienstag habe ich frei., Am Dienstag ich habe frei., Um Dienstag habe ich frei.]
+            answer: Am Dienstag habe ich frei.
+
+          - id: days-11
+            type: translate
+            from: de
+            prompt: Die Woche hat sieben Tage.
+            answers: ['[La|Una] semana tiene siete días.']
+
+          - id: days-12
+            type: speak
+            text: Am Wochenende habe ich Zeit.
+            translation: El fin de semana tengo tiempo.
+
+    - id: months
+      title: Los meses y los cumpleaños
+      tip: >-
+          Los meses son palabras der y llevan im: im Mai, «en mayo». Las fechas se dicen con
+          ordinales y sin «de»: am zweiten Mai, palabra por palabra «el segundo mayo». Terminan en
+          -ten hasta el 19 y en -sten desde el 20: am zwanzigsten Juni. El primero y el tercero son
+          irregulares: am ersten, am dritten. «Mi cumpleaños es en junio» se dice Ich habe im Juni
+          Geburtstag, «tengo cumpleaños en junio».
+      words:
+          [
+              Januar,
+              Februar,
+              März,
+              April,
+              Mai,
+              Juni,
+              Juli,
+              August,
+              September,
+              Oktober,
+              November,
+              Dezember,
+              Monat,
+              Monate,
+              im,
+              Geburtstag,
+              ersten,
+              zweiten,
+              dritten,
+              zehnten,
+              zwanzigsten,
+          ]
+      exercises:
+          - id: months-01
+            type: match
+            pairs:
+                - [Januar, enero]
+                - [März, marzo]
+                - [Mai, mayo]
+                - [Juli, julio]
+                - [Oktober, octubre]
+
+          - id: months-02
+            type: choose
+            prompt: Wann hast du Geburtstag?
+            choices: ['¿Cuándo es tu cumpleaños?', '¿Cuántos años tienes?', '¿Cuándo tienes tiempo?']
+            answer: ¿Cuándo es tu cumpleaños?
+
+          - id: months-03
+            type: gap
+            text: Mein Geburtstag ist ___ Juni.
+            translation: Mi cumpleaños es en junio.
+            choices: [im, am, um]
+            answers: [im]
+
+          - id: months-04
+            type: translate
+            from: de
+            prompt: Ich habe am ersten April Geburtstag.
+            answers: ['Mi cumpleaños es el [uno|primero] de abril.', 'Cumplo años el [uno|primero] de abril.']
+
+          - id: months-05
+            type: build
+            from: es
+            prompt: El curso empieza el tres de mayo.
+            answer: Der Kurs beginnt am dritten Mai.
+            distractors: [im, ersten]
+
+          - id: months-06
+            type: listen
+            mode: type
+            text: Im Dezember habe ich frei.
+            translation: En diciembre tengo libre.
+
+          - id: months-07
+            type: match
+            pairs:
+                - [ersten, primero]
+                - [zweiten, segundo]
+                - [dritten, tercero]
+                - [zehnten, décimo]
+                - [zwanzigsten, vigésimo]
+
+          - id: months-08
+            type: translate
+            from: es
+            prompt: En agosto no trabajo.
+            answers: [Im August arbeite ich nicht., Ich arbeite im August nicht.]
+
+          - id: months-09
+            type: gap
+            text: Ein Jahr hat zwölf ___.
+            translation: Un año tiene doce meses.
+            answers: [Monate]
+
+          - id: months-10
+            type: choose
+            from: es
+            prompt: el veinte de julio
+            choices: [am zwanzigsten Juli, im zwanzigsten Juli, am zwanzig Juli]
+            answer: am zwanzigsten Juli
+
+          - id: months-11
+            type: translate
+            from: es
+            prompt: ¿Cuándo es su cumpleaños, señor Weber?
+            answers: ['Wann haben Sie Geburtstag, Herr Weber?', 'Wann ist Ihr Geburtstag, Herr Weber?']
+
+          - id: months-12
+            type: speak
+            text: Ich habe im September Geburtstag.
+            translation: Mi cumpleaños es en septiembre.
+
+    - id: often
+      title: Siempre, a menudo, nunca
+      tip: >-
+          Immer, oft, manchmal y nie suelen ir detrás del verbo: Ich gehe oft ins Kino. Si pones uno
+          delante, el verbo va justo después: Manchmal gehe ich ins Kino. Con nie no hace falta un
+          segundo «no», como en «no trabajo nunca»: Ich arbeite nie. Leider, «por desgracia», es la
+          forma cortés de decir que no: Leider nicht, «lo siento, no».
+      words:
+          [immer, oft, manchmal, nie, leider, vielleicht, morgens, abends, heute Abend, gehe, gehst, ins, Kino, Party]
+      exercises:
+          - id: often-01
+            type: choose
+            prompt: Ich gehe oft ins Kino.
+            choices: [Voy a menudo al cine., Nunca voy al cine., A veces voy al cine.]
+            answer: Voy a menudo al cine.
+
+          - id: often-02
+            type: match
+            pairs:
+                - [immer, siempre]
+                - [oft, a menudo]
+                - [manchmal, a veces]
+                - [nie, nunca]
+                - [leider, por desgracia]
+
+          - id: often-03
+            type: gap
+            text: Manchmal ___ ich ins Kino.
+            translation: A veces voy al cine.
+            choices: [gehe, gehen, geht]
+            answers: [gehe]
+
+          - id: often-04
+            type: translate
+            from: de
+            prompt: Hast du heute Abend Zeit?
+            answers:
+                [
+                    '¿[Tienes tiempo|Estás libre] esta [noche|tarde]?',
+                    '¿[Tienes tiempo|Estás libre] hoy por la [noche|tarde]?',
+                ]
+
+          - id: often-05
+            type: translate
+            from: de
+            prompt: Leider nicht. Vielleicht am Samstag?
+            answers:
+                - '[Lo siento, no|Por desgracia, no|Desgraciadamente, no|Lamentablemente, no|Me temo que no]. ¿[Quizás|Quizá|Tal vez|A lo mejor] el sábado?'
+
+          - id: often-06
+            type: build
+            from: es
+            prompt: Por la mañana siempre tomo café.
+            answer: Morgens trinke ich immer Kaffee.
+            answers: [Ich trinke morgens immer Kaffee., Ich trinke immer morgens Kaffee.]
+            distractors: [trinkt, nie]
+
+          - id: often-07
+            type: listen
+            mode: pick
+            text: Gehst du heute Abend ins Kino?
+            translation: ¿Vas al cine esta noche?
+            choices:
+                ['Gehst du heute Abend ins Kino?', 'Gehst du morgen Abend ins Kino?', 'Gehen Sie heute Abend ins Kino?']
+
+          - id: often-08
+            type: translate
+            from: es
+            prompt: Nunca trabajo el domingo.
+            answers: [Ich arbeite nie am Sonntag., Am Sonntag arbeite ich nie., Ich arbeite am Sonntag nie.]
+
+          - id: often-09
+            type: gap
+            text: Wir ___ heute Abend ins Kino.
+            translation: Esta noche vamos al cine.
+            answers: [gehen]
+
+          - id: often-10
+            type: choose
+            from: es
+            prompt: Quizás mañana.
+            choices: [Vielleicht morgen., Leider morgen., Immer morgen.]
+            answer: Vielleicht morgen.
+
+          - id: often-11
+            type: translate
+            from: es
+            prompt: Por la noche voy a menudo al cine.
+            answers: [Abends gehe ich oft ins Kino., Ich gehe abends oft ins Kino., Am Abend gehe ich oft ins Kino.]
+
+          - id: often-12
+            type: speak
+            text: Leider habe ich heute keine Zeit.
+            translation: Por desgracia, hoy no tengo tiempo.
+
+reading:
+    title: Eine Woche mit Sophie
+    text: |
+        Ich heiße Sophie und ich wohne in Wien. Am Montag, am Dienstag und am Mittwoch arbeite ich von acht bis vier.
+        Am Donnerstag arbeite ich bis halb eins. Abends um sieben Uhr beginnt mein Kurs.
+        Am Freitag gehe ich abends oft ins Kino, manchmal mit Lukas. Der Film beginnt um Viertel nach acht, aber Lukas kommt immer zu spät.
+        Am Wochenende habe ich frei. Am Samstag ist eine Party. Die Party beginnt um neun.
+        Am Sonntag habe ich Zeit für meine Familie. Mein Bruder hat am dritten Mai Geburtstag. Er ist zwanzig.
+        Und du? Wann arbeitest du? Wann hast du Zeit?
+
+test:
+    - id: time-test-01
+      type: gap
+      text: Es ist ___ drei.
+      translation: Son las dos y media.
+      choices: [halb, Viertel, nach]
+      answers: [halb]
+
+    - id: time-test-02
+      type: translate
+      from: es
+      prompt: Hoy trabajo hasta las seis.
+      answers:
+          [
+              Heute arbeite ich bis sechs.,
+              Ich arbeite heute bis sechs.,
+              'Heute arbeite ich bis sechs Uhr.',
+              'Ich arbeite heute bis sechs Uhr.',
+          ]
+
+    - id: time-test-03
+      type: choose
+      from: es
+      prompt: El viernes voy al cine.
+      choices: [Am Freitag gehe ich ins Kino., Am Freitag ich gehe ins Kino., Im Freitag gehe ich ins Kino.]
+      answer: Am Freitag gehe ich ins Kino.
+
+    - id: time-test-04
+      type: build
+      from: es
+      prompt: ¿Cuándo empieza la película?
+      answer: Wann beginnt der Film?
+      distractors: [beginnen, um]
+
+    - id: time-test-05
+      type: translate
+      from: de
+      prompt: Ich habe im Juli Geburtstag.
+      answers: ['Mi cumpleaños es en julio.', 'Cumplo años en julio.']
+
+    - id: time-test-06
+      type: gap
+      text: Der Kurs beginnt ___ zehnten Oktober.
+      translation: El curso empieza el diez de octubre.
+      choices: [am, im, um]
+      answers: [am]
+
+    - id: time-test-07
+      type: listen
+      mode: type
+      text: Es ist Viertel vor elf.
+      translation: Son las once menos cuarto.
+
+    - id: time-test-08
+      type: translate
+      from: es
+      prompt: Nunca tengo tiempo.
+      answers: [Ich habe nie Zeit.]
+
+    - id: time-test-09
+      type: choose
+      prompt: Leider nicht.
+      choices: ['Lo siento, no.', 'Quizás no.', 'Nunca.']
+      answer: Lo siento, no.
+
+    - id: time-test-10
+      type: gap
+      text: Am Samstag ___ ich frei.
+      translation: El sábado tengo el día libre.
+      answers: [habe]
