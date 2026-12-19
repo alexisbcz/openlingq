@@ -1,0 +1,789 @@
+id: advice
+title: Peticiones y consejos
+description: 'Pedir, decir e invitar a hacer cosas, advertir, proponer hacer algo juntos y dar consejos de salud: el imperativo.'
+cefr: B1
+words:
+    - { text: чита́й, gloss: lee (tú), lemma: чита́ть }
+    - { text: чита́йте, gloss: 'lea; lean; leed (usted, ustedes, vosotros)', lemma: чита́ть }
+    - { text: слу́шай, gloss: escucha (tú), lemma: слу́шать }
+    - { text: слу́шайте, gloss: escuche; escuchen; escuchad, lemma: слу́шать }
+    - { text: пиши́, gloss: escribe (tú), lemma: писа́ть }
+    - { text: пиши́те, gloss: escriba; escriban; escribid, lemma: писа́ть }
+    - { text: смотри́, gloss: mira (tú), lemma: смотре́ть }
+    - { text: смотри́те, gloss: mire; miren; mirad, lemma: смотре́ть }
+    - { text: иди́, gloss: ve; ven (tú), lemma: идти́ }
+    - { text: сюда́, gloss: aquí; acá (hacia este lugar) }
+    - { text: отвеча́ть, gloss: contestar; responder }
+    - { text: отвеча́йте, gloss: conteste; contesten; contestad, lemma: отвеча́ть }
+    - { text: занима́йся, gloss: estudia; practica (tú), lemma: занима́ться }
+    - { text: занима́йтесь, gloss: estudie; estudien; estudiad, lemma: занима́ться }
+    - { text: повторя́ть, gloss: repetir (una y otra vez) }
+    - { text: повторя́йте, gloss: repita; repitan; repetid, lemma: повторя́ть }
+    - { text: текст, gloss: texto }
+    - { text: вопро́с, gloss: pregunta }
+    - { text: вопро́сы, gloss: preguntas, lemma: вопро́с }
+    - { text: упражне́ние, gloss: ejercicio (de una lección) }
+    - { text: упражне́ния, gloss: ejercicios, lemma: упражне́ние }
+    - { text: гро́мко, gloss: alto; en voz alta }
+    - { text: внима́тельно, gloss: con atención; atentamente }
+    - { text: ребя́та, gloss: chicos; niños (al hablar a un grupo) }
+    - { text: де́лайте, gloss: haga; hagan; haced, lemma: де́лать }
+    - { text: позвони́, gloss: llama (tú; una vez), lemma: позвони́ть }
+    - { text: позвони́те, gloss: llame; llamen; llamad (una vez), lemma: позвони́ть }
+    - { text: купи́, gloss: compra (tú), lemma: купи́ть }
+    - { text: купи́те, gloss: compre; compren; comprad, lemma: купи́ть }
+    - { text: скажи́, gloss: di; dime (tú), lemma: сказа́ть }
+    - { text: скажи́те, gloss: 'diga; dígame (скажи́те, пожа́луйста: ¿me podría decir…?)', lemma: сказа́ть }
+    - { text: напиши́, gloss: escribe (tú; una vez), lemma: написа́ть }
+    - { text: напиши́те, gloss: escriba; escriban (una vez), lemma: написа́ть }
+    - { text: взять, gloss: tomar; coger; llevarse }
+    - { text: возьми́, gloss: toma; coge; llévate (tú), lemma: взять }
+    - { text: возьми́те, gloss: tome; coja; llévese (usted), lemma: взять }
+    - { text: дай, gloss: da; dame (tú), lemma: дать }
+    - { text: сади́ться, gloss: sentarse }
+    - { text: сади́тесь, gloss: siéntese; siéntense; sentaos, lemma: сади́ться }
+    - { text: проходи́ть, gloss: pasar; atravesar }
+    - { text: проходи́те, gloss: pase; pasen; pasad, lemma: проходи́ть }
+    - { text: посмотри́, gloss: mira (tú; una vez), lemma: посмотре́ть }
+    - { text: зонт, gloss: paraguas }
+    - { text: компью́тер, gloss: ordenador; computadora }
+    - { text: вы́ключи, gloss: apaga (tú), lemma: вы́ключить }
+    - { text: волнова́ться, gloss: preocuparse; estar nervioso }
+    - { text: волну́йся, gloss: 'preocúpate (tú: не волну́йся, no te preocupes)', lemma: волнова́ться }
+    - { text: волну́йтесь, gloss: 'preocúpese (не волну́йтесь, no se preocupe; no os preocupéis)', lemma: волнова́ться }
+    - { text: волну́юсь, gloss: estoy preocupado; estoy nervioso, lemma: волнова́ться }
+    - { text: опа́здывать, gloss: llegar tarde; retrasarse }
+    - { text: опа́здывай, gloss: 'llega tarde (tú: не опа́здывай, no llegues tarde)', lemma: опа́здывать }
+    - { text: опа́здываю, gloss: llego tarde; voy con retraso, lemma: опа́здывать }
+    - { text: опозда́ть, gloss: llegar tarde (una vez); perder (un tren) }
+    - { text: опозда́л, gloss: llegó tarde; perdió (el tren) (un hombre), lemma: опозда́ть }
+    - { text: опозда́ю, gloss: llegaré tarde, lemma: опозда́ть }
+    - { text: забу́дь, gloss: 'olvida (tú: не забу́дь, no te olvides)', lemma: забы́ть }
+    - { text: забыва́ть, gloss: olvidar (a menudo) }
+    - { text: забыва́й, gloss: 'olvida (tú: не забыва́й, no te olvides)', lemma: забыва́ть }
+    - { text: упа́сть, gloss: caerse }
+    - { text: упади́, gloss: 'cáete (tú: не упади́, no te caigas)', lemma: упа́сть }
+    - { text: кури́ть, gloss: fumar }
+    - { text: кури́те, gloss: fume; fumen; fumad, lemma: кури́ть }
+    - { text: боя́ться, gloss: tener miedo }
+    - { text: бо́йся, gloss: 'ten miedo (tú: не бо́йся, no tengas miedo)', lemma: боя́ться }
+    - { text: шуме́ть, gloss: hacer ruido }
+    - { text: шуми́те, gloss: hagan ruido; haced ruido, lemma: шуме́ть }
+    - { text: звони́, gloss: 'llama (tú; en general, cuando sea)', lemma: звони́ть }
+    - { text: всё бу́дет хорошо́, gloss: todo saldrá bien; todo irá bien }
+    - { text: до́брая, gloss: buena; bondadosa (femenino), lemma: до́брый }
+    - { text: дава́й, gloss: vamos a; venga (tú), lemma: дава́ть }
+    - { text: дава́йте, gloss: 'vamos a; venga (usted, ustedes, vosotros)', lemma: дава́ть }
+    - { text: пойдём, gloss: vamos; iremos (a pie), lemma: пойти́ }
+    - { text: пойду́т, gloss: irán (a pie), lemma: пойти́ }
+    - { text: посмо́трим, gloss: veamos; vamos a ver; veremos, lemma: посмотре́ть }
+    - { text: познако́миться, gloss: conocerse; presentarse (por primera vez) }
+    - { text: познако́мимся, gloss: presentémonos; nos conoceremos, lemma: познако́миться }
+    - { text: пусть, gloss: 'que (пусть он позвони́т: que llame él)' }
+    - { text: позвони́т, gloss: llamará, lemma: позвони́ть }
+    - { text: на ты, gloss: 'de tú (дава́й на ты: ¿nos tuteamos?)' }
+    - { text: отдохну́ть, gloss: descansar }
+    - { text: отдохнём, gloss: descansemos; descansaremos, lemma: отдохну́ть }
+    - { text: встре́титься, gloss: quedar; verse; encontrarse }
+    - { text: встре́тимся, gloss: quedemos; nos veremos, lemma: встре́титься }
+    - { text: попро́бовать, gloss: probar; intentar (una vez) }
+    - { text: попро́буем, gloss: probemos; probaremos, lemma: попро́бовать }
+    - { text: поу́жинать, gloss: cenar (y terminar) }
+    - { text: поу́жинаем, gloss: cenemos; cenaremos, lemma: поу́жинать }
+    - { text: сове́товать, gloss: aconsejar }
+    - { text: сове́тую, gloss: aconsejo; recomiendo, lemma: сове́товать }
+    - { text: сове́тует, gloss: 'aconseja (él, ella)', lemma: сове́товать }
+    - { text: сове́туете, gloss: aconseja usted; aconsejáis, lemma: сове́товать }
+    - { text: бо́льше, gloss: más; mayor }
+    - { text: ме́ньше, gloss: menos; menor }
+    - { text: поле́зно, gloss: sano; bueno para la salud; útil }
+    - { text: вре́дно, gloss: malo para la salud; perjudicial }
+    - { text: фру́кты, gloss: fruta; frutas }
+    - { text: фру́ктов, gloss: 'fruta (después de мно́го, бо́льше)', lemma: фру́кты }
+    - { text: о́вощи, gloss: verduras; hortalizas }
+    - { text: овоще́й, gloss: 'verdura (después de мно́го, бо́льше)', lemma: о́вощи }
+    - { text: здоро́вье, gloss: salud }
+    - { text: здоро́вый, gloss: sano }
+    - { text: береги́ себя́, gloss: cuídate }
+    - { text: е́шьте, gloss: coma; coman; comed, lemma: есть }
+    - { text: пе́йте, gloss: beba; beban; bebed, lemma: пить }
+    - { text: пей, gloss: bebe (tú), lemma: пить }
+    - { text: спи́те, gloss: duerma; duerman; dormid, lemma: спать }
+    - { text: спи, gloss: duerme (tú), lemma: спать }
+    - { text: гуля́йте, gloss: pasee; paseen; pasead, lemma: гуля́ть }
+    - { text: отдыха́йте, gloss: descanse; descansen; descansad, lemma: отдыха́ть }
+    - { text: ложи́тесь, gloss: acuéstese; túmbese (usted), lemma: ложи́ться }
+    - { text: сове́т, gloss: consejo }
+    - { text: сове́ты, gloss: consejos, lemma: сове́т }
+    - { text: врача́, gloss: 'médico (después de у, нет; del médico)', lemma: врач }
+    - { text: ско́ро, gloss: pronto }
+    - { text: экза́мен, gloss: examen }
+    - { text: экза́мены, gloss: exámenes, lemma: экза́мен }
+    - { text: сдать, gloss: aprobar (un examen) }
+    - { text: сдал, gloss: aprobó (un hombre), lemma: сдать }
+    - { text: но́чи, gloss: 'noche (два часа́ но́чи: las dos de la madrugada); noches', lemma: ночь }
+    - { text: почти́, gloss: 'casi (почти́ не: apenas)' }
+    - { text: гуля́ет, gloss: 'pasea (él, ella)', lemma: гуля́ть }
+    - { text: поу́жинал, gloss: cenó (un hombre), lemma: поу́жинать }
+    - { text: лечь, gloss: acostarse; tumbarse }
+    - { text: лёг, gloss: se acostó (un hombre), lemma: лечь }
+    - { text: опозда́ем, gloss: llegaremos tarde, lemma: опозда́ть }
+    - { text: сове́туют, gloss: aconsejan, lemma: сове́товать }
+    - { text: игра́ют, gloss: juegan, lemma: игра́ть }
+lessons:
+    - id: commands
+      title: Lee y contesta
+      tip: 'El ruso tiene, como el español, un imperativo para tú y otro para usted o vosotros: чита́й, «lee», y чита́йте, «lea, leed». Para formarlo, toma la forma они́ del presente y quítale la terminación: чита́-ют da чита́й, говор-я́т da говори́, пи́ш-ут da пиши́. Después de vocal se añade -й; después de consonante, -и. Para вы se añade -те: чита́йте, пиши́те. Los verbos reflexivos conservan -ся después de -й (занима́йся) y toman -сь después de -те (занима́йтесь).'
+      words:
+          [
+              чита́й,
+              чита́йте,
+              слу́шай,
+              слу́шайте,
+              пиши́,
+              пиши́те,
+              смотри́,
+              смотри́те,
+              иди́,
+              сюда́,
+              отвеча́ть,
+              отвеча́йте,
+              занима́йся,
+              занима́йтесь,
+              повторя́ть,
+              повторя́йте,
+              текст,
+              вопро́с,
+              вопро́сы,
+              упражне́ние,
+              упражне́ния,
+              гро́мко,
+              внима́тельно,
+              ребя́та,
+              де́лайте,
+          ]
+      exercises:
+          - id: commands-01
+            type: match
+            pairs:
+                - [текст, texto]
+                - [вопро́с, pregunta]
+                - [упражне́ние, ejercicio]
+                - [гро́мко, en voz alta]
+                - [внима́тельно, con atención]
+          - id: commands-02
+            type: choose
+            prompt: Чита́йте текст и отвеча́йте на вопро́сы.
+            choices:
+                [
+                    Lean el texto y contesten las preguntas.,
+                    Leen el texto y contestan las preguntas.,
+                    Lean las preguntas y escriban el texto.,
+                ]
+            answer: Lean el texto y contesten las preguntas.
+          - id: commands-03
+            type: gap
+            text: ___ внима́тельно!
+            translation: ¡Escucha con atención!
+            choices: [Слу́шай, Слу́шает, Слу́шать]
+            answers: [Слу́шай]
+          - id: commands-04
+            type: gap
+            text: Пиши́те ___, пожа́луйста.
+            translation: Escriba despacio, por favor.
+            choices: [ме́дленно, гро́мко]
+            answers: [ме́дленно]
+          - id: commands-05
+            type: translate
+            prompt: Чита́й гро́мко, пожа́луйста.
+            answers: ['Lee [en voz alta|alto|más alto], por favor.', 'Por favor, lee [en voz alta|alto|más alto].']
+          - id: commands-06
+            type: translate
+            from: es
+            prompt: Escuchen y repitan. (de usted o a varias personas)
+            answers: [Слу́шайте и повторя́йте., Слу́шайте и повтори́те.]
+          - id: commands-07
+            type: build
+            from: es
+            prompt: ¡Mira, aquí está nuestra casa!
+            answer: Смотри́, вот наш дом!
+            distractors: [смо́трит, смотри́те]
+          - id: commands-08
+            type: listen
+            mode: pick
+            text: Иди́ сюда́!
+            translation: ¡Ven aquí! (tú)
+            choices: [Иди́ сюда́!, Иди́ домо́й!, Иди́те сюда́!]
+          - id: commands-09
+            type: listen
+            mode: type
+            text: Занима́йся ка́ждый день.
+            translation: Estudia todos los días. (tú)
+          - id: commands-10
+            type: translate
+            from: es
+            prompt: ¡Escríbeme a menudo!
+            answers: [Пиши́ мне ча́сто!, Ча́сто пиши́ мне!]
+          - id: commands-11
+            type: translate
+            prompt: Ребя́та, слу́шайте внима́тельно!
+            answers:
+                [
+                    '¡Chicos, escuchen con atención!',
+                    '¡[Chicos|Niños|Chavales], [escuchen|escuchad] [con atención|atentamente|bien]!',
+                ]
+          - id: commands-12
+            type: choose
+            from: es
+            prompt: Hagan los ejercicios en casa. (de usted o a varias personas)
+            choices: [Де́лайте упражне́ния до́ма., Вы де́лаете упражне́ния до́ма., Де́лать упражне́ния до́ма.]
+            answer: Де́лайте упражне́ния до́ма.
+          - id: commands-13
+            type: speak
+            text: Чита́йте текст и отвеча́йте на вопро́сы.
+            translation: Lean el texto y contesten las preguntas.
+    - id: once-please
+      title: Llámame mañana
+      tip: 'Para una petición puntual, que se hace una vez, se suele usar el imperativo perfectivo: Позвони́ мне за́втра!, Купи́ хлеб, Скажи́те, пожа́луйста, где метро́? El imperfectivo invita o insiste: Сади́тесь!, «siéntese, por favor», Проходи́те!, «pase». Возьми́, «toma», viene de взять, y дай, «da», de дать: Дай мне ключи́.'
+      words:
+          [
+              позвони́,
+              позвони́те,
+              купи́,
+              купи́те,
+              скажи́,
+              скажи́те,
+              напиши́,
+              напиши́те,
+              взять,
+              возьми́,
+              возьми́те,
+              дай,
+              сади́ться,
+              сади́тесь,
+              проходи́ть,
+              проходи́те,
+              посмотри́,
+              зонт,
+              компью́тер,
+              вы́ключи,
+          ]
+      exercises:
+          - id: once-please-01
+            type: match
+            pairs:
+                - [позвони́, llama (una vez)]
+                - [возьми́, toma]
+                - [скажи́те, diga]
+                - [сади́тесь, siéntese]
+                - [зонт, paraguas]
+          - id: once-please-02
+            type: choose
+            prompt: Скажи́те, пожа́луйста, где здесь по́чта?
+            choices:
+                [
+                    '¿Me podría decir dónde está correos?',
+                    '¿Le han dicho dónde está correos?',
+                    'Vaya a correos, por favor.',
+                ]
+            answer: ¿Me podría decir dónde está correos?
+          - id: once-please-03
+            type: gap
+            text: ___ мне за́втра!
+            translation: ¡Llámame mañana! (tú)
+            choices: [Позвони́, Позвони́те, Позвоню́]
+            answers: [Позвони́]
+          - id: once-please-04
+            type: gap
+            text: ___, пожа́луйста, хлеб и молоко́.
+            translation: Compre pan y leche, por favor. (usted)
+            choices: [Купи́те, Купи́, Куплю́]
+            answers: [Купи́те]
+          - id: once-please-05
+            type: translate
+            prompt: Возьми́ зонт, идёт дождь.
+            answers:
+                [
+                    '[Llévate|Coge|Toma|Lleva] [el|un|tu] paraguas, [que está lloviendo|está lloviendo|que llueve|llueve].',
+                    '[Coge|Toma|Llévate|Lleva] [el|un|tu] paraguas porque [está lloviendo|llueve].',
+                ]
+          - id: once-please-06
+            type: translate
+            from: es
+            prompt: ¡Pase y siéntese!
+            answers: ['Проходи́те, сади́тесь!', Проходи́те и сади́тесь!]
+          - id: once-please-07
+            type: build
+            from: es
+            prompt: Dame las llaves, por favor.
+            answer: Дай мне ключи́, пожа́луйста.
+            answers: ['Пожа́луйста, дай мне ключи́.', 'Дай мне, пожа́луйста, ключи́.']
+            distractors: [да́йте, даю́]
+          - id: once-please-08
+            type: listen
+            mode: pick
+            text: Посмотри́, како́й краси́вый дом!
+            translation: ¡Mira qué casa tan bonita!
+            choices:
+                ['Посмотри́, како́й краси́вый дом!', 'Посмотри́, како́й большо́й дом!', 'Посмотри́, кака́я краси́вая у́лица!']
+          - id: once-please-09
+            type: listen
+            mode: type
+            text: Напиши́те ва́ше и́мя, пожа́луйста.
+            translation: Escriba su nombre, por favor.
+          - id: once-please-10
+            type: translate
+            from: es
+            prompt: ¿Me podría decir dónde está la estación? (de usted)
+            answers:
+                ['Скажи́те, пожа́луйста, где вокза́л?', 'Скажи́те, пожа́луйста, где здесь вокза́л?', 'Скажи́те, где вокза́л?']
+          - id: once-please-11
+            type: translate
+            prompt: Вы́ключи, пожа́луйста, компью́тер.
+            answers:
+                [
+                    'Apaga el ordenador, por favor.',
+                    '[Apaga|Por favor, apaga] [el ordenador|el computador|la computadora].',
+                    'Apaga [el ordenador|el computador|la computadora], por favor.',
+                    'Apágame [el ordenador|el computador|la computadora], por favor.',
+                ]
+          - id: once-please-12
+            type: speak
+            text: Возьми́те, пожа́луйста.
+            translation: Aquí tiene. (Tómelo, por favor.)
+    - id: dont
+      title: ¡No te preocupes!
+      tip: 'Para prohibir, el español cambia de forma («lee», pero «no leas»); el ruso no: basta con poner не delante del imperativo imperfectivo. Не волну́йся!, «¡no te preocupes!»; Не опа́здывай!, «¡no llegues tarde!»; Не звони́ мне так по́здно. Una advertencia contra un descuido lleva el perfectivo: Не забу́дь!, «¡no te olvides!»; Не упади́!, «¡no te caigas!». Волнова́ться se conjuga como интересова́ться: я волну́юсь, ты волну́ешься.'
+      words:
+          [
+              волнова́ться,
+              волну́йся,
+              волну́йтесь,
+              волну́юсь,
+              опа́здывать,
+              опа́здывай,
+              опа́здываю,
+              опозда́ть,
+              опозда́л,
+              опозда́ю,
+              забу́дь,
+              забыва́ть,
+              забыва́й,
+              упа́сть,
+              упади́,
+              кури́ть,
+              кури́те,
+              боя́ться,
+              бо́йся,
+              шуме́ть,
+              шуми́те,
+              звони́,
+              всё бу́дет хорошо́,
+              до́брая,
+          ]
+      exercises:
+          - id: dont-01
+            type: match
+            pairs:
+                - [не волну́йся, no te preocupes]
+                - [не забу́дь, no te olvides]
+                - [не бо́йся, no tengas miedo]
+                - [кури́ть, fumar]
+                - [опа́здывать, llegar tarde]
+          - id: dont-02
+            type: choose
+            prompt: Не волну́йся, всё бу́дет хорошо́.
+            choices:
+                [
+                    'No te preocupes, todo saldrá bien.',
+                    'No te preocupes, todo salió bien.',
+                    'No estoy preocupado, todo va bien.',
+                ]
+            answer: No te preocupes, todo saldrá bien.
+          - id: dont-03
+            type: gap
+            text: Не ___ на рабо́ту!
+            translation: ¡No llegues tarde al trabajo!
+            choices: [опа́здывай, опа́здываю]
+            answers: [опа́здывай]
+          - id: dont-04
+            type: gap
+            text: Не ___ ключи́!
+            translation: ¡No te olvides las llaves!
+            choices: [забу́дь, забы́л, забы́ть]
+            answers: [забу́дь]
+          - id: dont-05
+            type: gap
+            text: Здесь не ___, пожа́луйста.
+            translation: No fume aquí, por favor.
+            answers: [кури́те]
+          - id: dont-06
+            type: translate
+            prompt: Не бо́йся, соба́ка до́брая.
+            answers:
+                [
+                    'No tengas miedo, el perro es bueno.',
+                    'No tengas miedo, [el perro es bueno|la perra es buena|el perro no hace nada|el perro es manso|el perro es bonachón].',
+                    'No te asustes, [el perro es bueno|la perra es buena|el perro no hace nada|el perro es manso].',
+                ]
+          - id: dont-07
+            type: translate
+            from: es
+            prompt: ¡No se preocupe!
+            answers: [Не волну́йтесь!]
+          - id: dont-08
+            type: build
+            from: es
+            prompt: Llego tarde al trabajo.
+            answer: Я опа́здываю на рабо́ту.
+            distractors: [опозда́л, опа́здывай]
+          - id: dont-09
+            type: listen
+            mode: pick
+            text: Не шуми́те, ребёнок спит.
+            translation: No hagan ruido, el bebé está durmiendo.
+            choices: ['Не шуми́те, ребёнок спит.', 'Не шуми́те, ба́бушка спит.', 'Не кури́те, ребёнок спит.']
+          - id: dont-10
+            type: listen
+            mode: type
+            text: Не звони́ мне так по́здно.
+            translation: No me llames tan tarde.
+          - id: dont-11
+            type: translate
+            from: es
+            prompt: ¡No te olvides de llamar a mamá!
+            answers: [Не забу́дь позвони́ть ма́ме!, Не забыва́й звони́ть ма́ме!]
+          - id: dont-12
+            type: translate
+            prompt: Он опозда́л на по́езд.
+            answers: [Perdió el tren., '[Perdió|Ha perdido|Él perdió|Él ha perdido] el tren.']
+          - id: dont-13
+            type: speak
+            text: Не волну́йся, я не опозда́ю.
+            translation: No te preocupes, no llegaré tarde.
+    - id: lets
+      title: ¡Vamos!
+      tip: 'Дава́й, o дава́йте para вы, con la forma мы de un verbo perfectivo, equivale a «vamos a…» o al imperativo en «-emos»: Дава́й пойдём в кино́!, «¡vamos al cine!»; Дава́йте познако́мимся, «presentémonos». Con un infinitivo imperfectivo es «a partir de ahora, hagamos…»: Дава́й говори́ть по-ру́сски. Como en español, pasar de usted a tú se propone: Дава́й на ты?, «¿nos tuteamos?». Пусть con la forma он u они́ equivale a «que» con subjuntivo: Пусть он позвони́т, «que llame él».'
+      words:
+          [
+              дава́й,
+              дава́йте,
+              пойдём,
+              пойду́т,
+              посмо́трим,
+              познако́миться,
+              познако́мимся,
+              пусть,
+              позвони́т,
+              на ты,
+              отдохну́ть,
+              отдохнём,
+              встре́титься,
+              встре́тимся,
+              попро́бовать,
+              попро́буем,
+              поу́жинать,
+              поу́жинаем,
+          ]
+      exercises:
+          - id: lets-01
+            type: match
+            pairs:
+                - [дава́й, vamos a]
+                - [пусть, 'que (él, ellos)']
+                - [встре́титься, quedar]
+                - [отдохну́ть, descansar]
+          - id: lets-02
+            type: choose
+            prompt: Дава́й пойдём в кино́!
+            choices: [¡Vamos al cine!, ¡Vamos a casa!, '¿Voy al cine?']
+            answer: ¡Vamos al cine!
+          - id: lets-03
+            type: gap
+            text: Дава́йте ___! Меня́ зову́т Ива́н.
+            translation: ¡Presentémonos! Me llamo Iván.
+            answers: [познако́мимся, познако́миться]
+          - id: lets-04
+            type: gap
+            text: Дава́й ___ фильм.
+            translation: Vamos a ver una película.
+            choices: [посмо́трим, смотрю́, смо́трит]
+            answers: [посмо́трим]
+          - id: lets-05
+            type: gap
+            text: Пусть он ___ мне за́втра.
+            translation: Que me llame él mañana.
+            choices: [позвони́т, позвони́л, позвоню́]
+            answers: [позвони́т]
+          - id: lets-06
+            type: translate
+            prompt: Дава́йте встре́тимся в суббо́ту.
+            answers:
+                [
+                    Quedemos el sábado.,
+                    '[Quedemos|Veámonos|Vamos a quedar|Vamos a vernos|Nos vemos] el sábado.',
+                    '¿Quedamos el sábado?',
+                ]
+          - id: lets-07
+            type: translate
+            from: es
+            prompt: ¡Vamos a cenar a un restaurante! (tú)
+            answers: [Дава́й поу́жинаем в рестора́не!]
+          - id: lets-08
+            type: build
+            from: es
+            prompt: ¡Hablemos en ruso! (tú)
+            answer: Дава́й говори́ть по-ру́сски!
+            distractors: [дава́йте, говорю́]
+          - id: lets-09
+            type: listen
+            mode: pick
+            text: Дава́й на ты?
+            translation: ¿Nos tuteamos?
+            choices: ['Дава́й на ты?', 'Дава́йте на вы?', 'Дава́й пойдём?']
+          - id: lets-10
+            type: listen
+            mode: type
+            text: Дава́йте отдохнём.
+            translation: Vamos a descansar.
+          - id: lets-11
+            type: translate
+            prompt: Дава́й попро́буем!
+            answers: [¡Probemos!, '¡[Probemos|Vamos a probar|Intentémoslo|Vamos a intentarlo|Probémoslo]!']
+          - id: lets-12
+            type: translate
+            from: es
+            prompt: Que vayan ellos al cine.
+            answers: [Пусть они́ иду́т в кино́., Пусть они́ пойду́т в кино́.]
+          - id: lets-13
+            type: speak
+            text: Дава́йте познако́мимся. Меня́ зову́т А́нна.
+            translation: Presentémonos. Me llamo Anna.
+    - id: healthy
+      title: Una vida sana
+      tip: 'Сове́товать, «aconsejar», lleva la persona en dativo y un infinitivo, como en español: Врач сове́тует мне бо́льше гуля́ть, «el médico me aconseja caminar más». Бо́льше y ме́ньше son «más» y «menos», y llevan genitivo: бо́льше овоще́й, «más verdura». Поле́зно es «bueno para la salud», y вре́дно, «malo para la salud»: Кури́ть вре́дно. Береги́ себя́! significa «¡cuídate!».'
+      words:
+          [
+              сове́товать,
+              сове́тую,
+              сове́тует,
+              сове́туете,
+              бо́льше,
+              ме́ньше,
+              поле́зно,
+              вре́дно,
+              фру́кты,
+              фру́ктов,
+              о́вощи,
+              овоще́й,
+              здоро́вье,
+              здоро́вый,
+              береги́ себя́,
+              е́шьте,
+              пе́йте,
+              пей,
+              спи́те,
+              спи,
+              гуля́йте,
+              отдыха́йте,
+              ложи́тесь,
+              сове́т,
+              сове́ты,
+              врача́,
+              ско́ро,
+              экза́мен,
+              экза́мены,
+              сдать,
+              сдал,
+              но́чи,
+              почти́,
+              гуля́ет,
+              поу́жинал,
+              лечь,
+              лёг,
+              опозда́ем,
+              сове́туют,
+              игра́ют,
+          ]
+      exercises:
+          - id: healthy-01
+            type: listen
+            mode: type
+            text: Ско́ро у меня́ экза́мены.
+            translation: Pronto tengo exámenes.
+          - id: healthy-02
+            type: translate
+            prompt: Он почти́ не спит и ма́ло гуля́ет.
+            answers:
+                [
+                    Casi no duerme y pasea poco.,
+                    '[Casi no duerme|Apenas duerme|Él casi no duerme|Él apenas duerme] y [pasea poco|sale poco a pasear|camina poco|apenas pasea].',
+                ]
+          - id: healthy-03
+            type: choose
+            from: es
+            prompt: Aprobó el examen. (él)
+            choices: [Он сдал экза́мен., Он сдал экза́мены., Он опозда́л на экза́мен.]
+            answer: Он сдал экза́мен.
+          - id: healthy-04
+            type: match
+            pairs:
+                - [фру́кты, fruta]
+                - [о́вощи, verdura]
+                - [поле́зно, sano]
+                - [вре́дно, malo para la salud]
+                - [здоро́вье, salud]
+          - id: healthy-05
+            type: choose
+            prompt: Врач сове́тует мне бо́льше гуля́ть.
+            choices:
+                [El médico me aconseja caminar más., El médico me aconseja trabajar menos., El médico camina mucho.]
+            answer: El médico me aconseja caminar más.
+          - id: healthy-06
+            type: gap
+            text: Е́шьте ___ фру́ктов и овоще́й.
+            translation: Coma más fruta y verdura.
+            choices: [бо́льше, ме́ньше]
+            answers: [бо́льше]
+          - id: healthy-07
+            type: gap
+            text: Кури́ть ___.
+            translation: Fumar es malo para la salud.
+            choices: [вре́дно, поле́зно]
+            answers: [вре́дно]
+          - id: healthy-08
+            type: translate
+            prompt: Спи́те бо́льше и пе́йте ме́ньше ко́фе.
+            answers:
+                [
+                    Duerma más y beba menos café.,
+                    '[Duerma|Duerman|Dormid] más y [beba|beban|bebed|tome|tomen|tomad] menos café.',
+                ]
+          - id: healthy-09
+            type: translate
+            from: es
+            prompt: ¿Qué me aconseja? (de usted)
+            answers: ['Что вы мне сове́туете?', 'Что вы сове́туете мне?', 'Что вы мне сове́туете де́лать?']
+          - id: healthy-10
+            type: build
+            from: es
+            prompt: Caminar todos los días es sano.
+            answer: Гуля́ть ка́ждый день поле́зно.
+            answers: [Ка́ждый день гуля́ть поле́зно., Поле́зно гуля́ть ка́ждый день.]
+            distractors: [вре́дно, гуля́ю]
+          - id: healthy-11
+            type: listen
+            mode: pick
+            text: Береги́ себя́!
+            translation: ¡Cuídate!
+            choices: [Береги́ себя́!, Спи бо́льше!, Пей бо́льше воды́!]
+          - id: healthy-12
+            type: listen
+            mode: type
+            text: Отдыха́йте и пе́йте чай.
+            translation: Descanse y beba té.
+          - id: healthy-13
+            type: translate
+            prompt: Я сове́тую тебе́ занима́ться спо́ртом.
+            answers:
+                [
+                    Te aconsejo hacer deporte.,
+                    '[Te aconsejo|Te recomiendo|Yo te aconsejo|Yo te recomiendo] [hacer|practicar] deporte.',
+                    '[Te aconsejo|Te recomiendo|Yo te aconsejo|Yo te recomiendo] que [hagas|practiques] deporte.',
+                ]
+          - id: healthy-14
+            type: translate
+            from: es
+            prompt: ¡Coma más verdura! (usted)
+            answers: [Е́шьте бо́льше овоще́й!]
+          - id: healthy-15
+            type: gap
+            text: Ложи́тесь спать ___.
+            translation: Acuéstese temprano.
+            choices: [ра́но, по́здно]
+            answers: [ра́но]
+          - id: healthy-16
+            type: speak
+            text: Пей бо́льше воды́.
+            translation: Bebe más agua.
+reading:
+    title: Сове́ты врача́
+    text: |
+        Ми́ша — студе́нт. Ско́ро у него́ экза́мены, и он мно́го занима́ется. Он ложи́тся спать в два часа́ но́чи, пьёт мно́го ко́фе и почти́ не гуля́ет. Сего́дня у него́ боли́т голова́, и он пошёл к врачу́.
+        Врач: Здра́вствуйте! Проходи́те, сади́тесь. Что у вас боли́т?
+        Ми́ша: Голова́. И я пло́хо сплю.
+        Врач: Ско́лько часо́в вы спи́те?
+        Ми́ша: Пять часо́в. Я мно́го занима́юсь, у меня́ экза́мены.
+        Врач: Э́то о́чень ма́ло. Слу́шайте внима́тельно. Ложи́тесь спать ра́но, в оди́ннадцать часо́в. Не пе́йте ко́фе ве́чером, пе́йте бо́льше воды́ и ча́я. Е́шьте бо́льше фру́ктов и овоще́й. И ка́ждый день гуля́йте в па́рке.
+        Ми́ша: А занима́ться?
+        Врач: Занима́йтесь, коне́чно! Но не всю ночь. И не волну́йтесь: всё бу́дет хорошо́.
+        Ве́чером Ми́ша позвони́л ма́ме.
+        Ма́ма: Что сказа́л врач?
+        Ми́ша: Он сказа́л: «Спи́те бо́льше, пе́йте ме́ньше ко́фе и гуля́йте».
+        Ма́ма: Вот ви́дишь! Я тебе́ всегда́ э́то говорю́. Береги́ себя́!
+        Ми́ша: Хорошо́, ма́ма, не волну́йся. Я тебе́ за́втра позвоню́.
+        Пото́м Ми́ша вы́ключил компью́тер и пошёл гуля́ть. На у́лице бы́ло тепло́. Он позвони́л дру́гу Ди́ме, и они́ вме́сте до́лго гуля́ли в па́рке, а ве́чером поу́жинал и лёг спать в оди́ннадцать часо́в. В э́ту ночь он спал хорошо́. У́тром он сказа́л Ди́ме: «Дава́й ка́ждый ве́чер гуля́ть вме́сте!»
+        Че́рез неде́лю Ми́ша сдал все экза́мены. Ма́ма была́ о́чень ра́да!
+test:
+    - id: advice-test-01
+      type: choose
+      prompt: Не забу́дь купи́ть хлеб!
+      choices: [¡No te olvides de comprar pan!, ¡No compres pan!, ¡Se me olvidó comprar pan!]
+      answer: ¡No te olvides de comprar pan!
+    - id: advice-test-02
+      type: gap
+      text: ___ сюда́, пожа́луйста.
+      translation: Venga aquí, por favor.
+      choices: [Иди́те, Иди́, Иду́]
+      answers: [Иди́те]
+    - id: advice-test-03
+      type: translate
+      from: es
+      prompt: ¡Llámeme mañana!
+      answers: [Позвони́те мне за́втра!, За́втра позвони́те мне!, За́втра мне позвони́те!]
+    - id: advice-test-04
+      type: listen
+      mode: pick
+      text: Дава́й встре́тимся в суббо́ту.
+      translation: Quedemos el sábado. (tú)
+      choices: [Дава́й встре́тимся в суббо́ту., Дава́й встре́тимся в пя́тницу., Дава́йте встре́тимся в суббо́ту.]
+    - id: advice-test-05
+      type: translate
+      prompt: Не волну́йтесь, мы не опозда́ем.
+      answers:
+          [
+              'No se preocupe, no llegaremos tarde.',
+              '[No se preocupe|No se preocupen|No os preocupéis], no [llegaremos|vamos a llegar] tarde.',
+          ]
+    - id: advice-test-06
+      type: build
+      from: es
+      prompt: Lea el texto en voz alta, por favor.
+      answer: Чита́йте текст гро́мко, пожа́луйста.
+      answers: ['Пожа́луйста, чита́йте текст гро́мко.', 'Чита́йте, пожа́луйста, текст гро́мко.']
+      distractors: [чита́й, чита́ете]
+    - id: advice-test-07
+      type: gap
+      text: Мне сове́туют ___ ме́ньше ко́фе.
+      translation: Me aconsejan beber menos café.
+      answers: [пить]
+    - id: advice-test-08
+      type: listen
+      mode: type
+      text: Возьми́ зонт, на у́лице дождь.
+      translation: Llévate el paraguas, que está lloviendo.
+    - id: advice-test-09
+      type: translate
+      from: es
+      prompt: ¡Vamos al parque! (tú)
+      answers: [Дава́й пойдём в парк!, Пойдём в парк!]
+    - id: advice-test-10
+      type: translate
+      prompt: Пусть де́ти игра́ют на у́лице.
+      answers:
+          [
+              Que los niños jueguen fuera.,
+              'Que los niños jueguen [fuera|afuera|en la calle].',
+              '[Deja|Dejad|Deje|Dejen] que los niños jueguen [fuera|afuera|en la calle].',
+              '[Deja|Dejad|Deje|Dejen] a los niños jugar [fuera|afuera|en la calle].',
+          ]
