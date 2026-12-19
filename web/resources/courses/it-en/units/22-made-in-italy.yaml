@@ -1,0 +1,793 @@
+id: made-in-italy
+title: Made in Italy
+description: Say how things are made and what is done with the passive, with venire and with si, and talk about the regions of Italy and their famous products.
+cefr: B1
+
+words:
+    # Lesson is-made
+    - { text: produrre, gloss: to produce; to make }
+    - { text: prodotto, gloss: product; produced (past of produrre), lemma: produrre }
+    - { text: prodotta, gloss: produced (feminine), lemma: produrre }
+    - { text: prodotti, gloss: products; produced (masculine plural), lemma: produrre }
+    - { text: prodotte, gloss: produced (feminine plural), lemma: produrre }
+    - { text: costruire, gloss: to build }
+    - { text: costruito, gloss: built (past of costruire), lemma: costruire }
+    - { text: costruita, gloss: built (feminine), lemma: costruire }
+    - { text: costruite, gloss: built (feminine plural), lemma: costruire }
+    - { text: inventare, gloss: to invent }
+    - { text: inventata, gloss: invented (feminine), lemma: inventare }
+    - { text: dipingere, gloss: to paint (a picture) }
+    - { text: dipinti, gloss: painted (masculine plural); paintings, lemma: dipingere }
+    - { text: vendere, gloss: to sell }
+    - { text: venduti, gloss: sold (masculine plural), lemma: vendere }
+    - { text: famoso, gloss: famous }
+    - { text: famosa, gloss: famous (feminine), lemma: famoso }
+    - { text: secolo, gloss: century }
+    - { text: secoli, gloss: centuries, lemma: secolo }
+    - { text: quadri, gloss: paintings; pictures, lemma: quadro }
+    - { text: quadro, gloss: painting; picture }
+    - { text: artista, gloss: artist }
+    - { text: romani, gloss: Romans; Roman (plural) }
+    - { text: margherita, gloss: 'daisy; margherita (a pizza with tomato, mozzarella and basil)' }
+    - { text: parmigiano, gloss: parmesan (cheese) }
+    - { text: nord, gloss: north }
+    - { text: costruiti, gloss: built (masculine plural), lemma: costruire }
+    - { text: dipinto, gloss: painted (past of dipingere); painting, lemma: dipingere }
+    - { text: dipinte, gloss: painted (feminine plural), lemma: dipingere }
+    - { text: vini, gloss: wines, lemma: vino }
+
+    # Lesson venire-passive
+    - { text: raccogliere, gloss: to pick; to gather; to collect }
+    - { text: raccolta, gloss: picked; gathered (feminine), lemma: raccogliere }
+    - { text: uva, gloss: grapes (singular in Italian) }
+    - { text: vendemmia, gloss: grape harvest }
+    - { text: mucca, gloss: cow }
+    - { text: conservare, gloss: to keep; to preserve }
+    - { text: conservata, gloss: kept; preserved (feminine), lemma: conservare }
+    - { text: stagionato, gloss: 'aged; matured (cheese, ham)' }
+    - { text: formaggi, gloss: cheeses, lemma: formaggio }
+    - { text: fatti, gloss: made; done (masculine plural); facts, lemma: fare }
+    - { text: prosciutto, gloss: ham (prosciutto crudo is cured ham) }
+    - { text: tagliato, gloss: cut; sliced (past of tagliare), lemma: tagliare }
+    - { text: sottili, gloss: thin (plural), lemma: sottile }
+    - { text: sottile, gloss: thin }
+    - { text: frigorifero, gloss: fridge; refrigerator }
+    - { text: frigo, gloss: fridge }
+    - { text: mangiata, gloss: eaten (feminine), lemma: mangiare }
+    - { text: fresca, gloss: fresh; cool (feminine), lemma: fresco }
+    - { text: mozzarella, gloss: mozzarella }
+    - { text: a mano, gloss: by hand }
+
+    # Lesson one-says
+    - { text: si dice, gloss: people say; they say; you say }
+    - { text: come si dice, gloss: how do you say }
+    - { text: vendono, gloss: they sell (si vendono is are sold), lemma: vendere }
+    - { text: vende, gloss: he sells; she sells (si vende is is sold), lemma: vendere }
+    - { text: venduto, gloss: sold (past of vendere), lemma: vendere }
+    - { text: riviste, gloss: magazines, lemma: rivista }
+    - { text: rivista, gloss: magazine }
+    - { text: usa, gloss: he uses (si usa is it's usual; people use), lemma: usare }
+    - { text: mancia, gloss: tip (money for service) }
+    - { text: coperto, gloss: cover charge (in a restaurant); covered }
+    - { text: spende, gloss: he spends (si spende poco is it's cheap), lemma: spendere }
+    - { text: spendere, gloss: to spend (money) }
+    - { text: spendi, gloss: you spend (to a friend), lemma: spendere }
+    - { text: pioverà, gloss: it will rain, lemma: piovere }
+    - { text: paga, gloss: he pays; she pays (si paga is you pay); pay, lemma: pagare }
+    - { text: possono, gloss: they can, lemma: potere }
+    - { text: giornali, gloss: newspapers, lemma: giornale }
+    - { text: vede, gloss: he sees (si vede is you can see), lemma: vedere }
+
+    # Lesson regions
+    - { text: regione, gloss: region }
+    - { text: regioni, gloss: regions, lemma: regione }
+    - { text: sud, gloss: south }
+    - { text: isola, gloss: island }
+    - { text: isole, gloss: islands, lemma: isola }
+    - { text: collina, gloss: hill }
+    - { text: colline, gloss: hills, lemma: collina }
+    - { text: fiume, gloss: river }
+    - { text: tradizione, gloss: tradition }
+    - { text: tradizioni, gloss: traditions, lemma: tradizione }
+    - { text: tipico, gloss: typical; traditional (of a place) }
+    - { text: tipica, gloss: typical (feminine), lemma: tipico }
+    - { text: tipici, gloss: typical (masculine plural), lemma: tipico }
+    - { text: piatti, gloss: dishes; plates, lemma: piatto }
+    - { text: dialetto, gloss: dialect }
+    - { text: abitanti, gloss: inhabitants; people living there, lemma: abitante }
+    - { text: abitante, gloss: inhabitant }
+    - { text: turisti, gloss: tourists, lemma: turista }
+    - { text: turista, gloss: tourist }
+    - { text: clima, gloss: climate (il clima) }
+    - { text: mite, gloss: mild }
+    - { text: pochi, gloss: few; not many, lemma: poco }
+    - { text: antiche, gloss: old; ancient (feminine plural), lemma: antico }
+
+    # Lesson cheese
+    - { text: caseificio, gloss: cheese dairy }
+    - { text: forma, gloss: wheel (of cheese); shape; form }
+    - { text: forme, gloss: wheels (of cheese); shapes, lemma: forma }
+    - { text: stagionatura, gloss: 'ageing; maturing (of cheese, ham)' }
+    - { text: esperto, gloss: expert }
+    - { text: controllato, gloss: checked (past of controllare), lemma: controllare }
+    - { text: controllate, gloss: checked (feminine plural), lemma: controllare }
+    - { text: controllare, gloss: to check }
+    - { text: controllata, gloss: checked (feminine), lemma: controllare }
+    - { text: grattugiare, gloss: to grate }
+    - { text: grattugia, gloss: grates (si grattugia is is grated); grater, lemma: grattugiare }
+    - { text: durare, gloss: to last }
+    - { text: dura, gloss: it lasts; hard (feminine), lemma: durare }
+    - { text: durano, gloss: they last, lemma: durare }
+    - { text: litri, gloss: litres, lemma: litro }
+    - { text: litro, gloss: litre }
+    - { text: cinquecento, gloss: 'five hundred, number: 500' }
+    - { text: mille, gloss: 'a thousand, number: 1000' }
+    - { text: chili, gloss: kilos, lemma: chilo }
+    - { text: pesa, gloss: it weighs, lemma: pesare }
+    - { text: pesare, gloss: to weigh }
+    - { text: da solo, gloss: on its own; alone; by himself }
+    - { text: usati, gloss: used (masculine plural), lemma: usare }
+    - { text: usano, gloss: they use (si usano is are used), lemma: usare }
+    - { text: zona, gloss: area; zone }
+    - { text: una volta, gloss: once; in the past }
+    - { text: caglio, gloss: rennet (it makes milk curdle) }
+    - { text: scaldato, gloss: heated; warmed (past of scaldare), lemma: scaldare }
+    - { text: scaldare, gloss: to heat; to warm }
+    - { text: rame, gloss: copper }
+    - { text: messo, gloss: put (past of mettere), lemma: mettere }
+    - { text: rotonde, gloss: round (feminine plural), lemma: rotondo }
+    - { text: rotondo, gloss: round }
+    - { text: alcuni, gloss: some; a few, lemma: alcuno }
+    - { text: alcuno, gloss: any; some (alcuni is a few) }
+    - { text: rimane, gloss: it stays; it remains, lemma: rimanere }
+    - { text: periodo, gloss: period; time }
+    - { text: una per una, gloss: one by one (of feminine things) }
+    - { text: vendute, gloss: sold (feminine plural), lemma: vendere }
+    - { text: oppure, gloss: or; or else }
+    - { text: cotto, gloss: cooked (past of cuocere), lemma: cuocere }
+    - { text: pentole, gloss: pots; saucepans, lemma: pentola }
+    - { text: perfette, gloss: perfect (feminine plural), lemma: perfetto }
+    - { text: settimane, gloss: weeks, lemma: settimana }
+    - { text: esportato, gloss: exported (past of esportare), lemma: esportare }
+    - { text: esportare, gloss: to export }
+    - { text: riconosce, gloss: recognises (si riconosce is can be recognised), lemma: riconoscere }
+    - { text: riconoscere, gloss: to recognise }
+
+lessons:
+    - id: is-made
+      title: It's made in Italy
+      tip: >-
+          The passive is essere and a past participle that agrees with the
+          subject: la pizza è fatta con la mozzarella. Da, joined to the article,
+          says who does it: il quadro è stato dipinto da un artista famoso. In
+          the passato prossimo both participles agree: la chiesa è stata
+          costruita, i libri sono stati scritti.
+      words:
+          [
+              produrre,
+              prodotto,
+              prodotta,
+              prodotti,
+              prodotte,
+              costruire,
+              costruito,
+              costruita,
+              costruite,
+              inventare,
+              inventata,
+              dipingere,
+              dipinti,
+              vendere,
+              venduti,
+              famoso,
+              famosa,
+              secolo,
+              secoli,
+              quadri,
+              quadro,
+              artista,
+              romani,
+              margherita,
+              parmigiano,
+              nord,
+              costruiti,
+              dipinto,
+              dipinte,
+              vini,
+          ]
+      exercises:
+          - id: is-made-01
+            type: choose
+            prompt: Questo formaggio è prodotto in montagna.
+            choices:
+                - This cheese is produced in the mountains.
+                - This cheese produces in the mountains.
+                - This cheese is eaten in the mountains.
+            answer: This cheese is produced in the mountains.
+          - id: is-made-02
+            type: match
+            pairs:
+                - [prodotto, product]
+                - [secolo, century]
+                - [famoso, famous]
+                - [costruire, to build]
+          - id: is-made-03
+            type: gap
+            text: La chiesa è stata ___ molti secoli fa.
+            translation: The church was built many centuries ago.
+            choices: [costruita, costruito, costruite]
+            answers: [costruita]
+          - id: is-made-04
+            type: translate
+            from: it
+            prompt: Il romanzo è stato scritto da una giovane autrice.
+            answers:
+                - The novel [was|has been] written by a young [author|writer].
+          - id: is-made-05
+            type: build
+            from: en
+            prompt: These shoes are made in Italy.
+            answer: Queste scarpe sono prodotte in Italia.
+            distractors: [prodotti, è]
+          - id: is-made-06
+            type: listen
+            mode: type
+            text: La pizza margherita è stata inventata a Napoli.
+            translation: The margherita pizza was invented in Naples.
+          - id: is-made-07
+            type: translate
+            from: en
+            prompt: The pictures were painted by a famous artist.
+            answers:
+                - I quadri sono stati dipinti da un artista famoso.
+                - I quadri sono stati dipinti da un famoso artista.
+          - id: is-made-08
+            type: gap
+            text: Questi prodotti sono ___ in tutto il mondo.
+            translation: These products are sold all over the world.
+            answers: [venduti]
+          - id: is-made-09
+            type: choose
+            from: en
+            prompt: It was built by the Romans.
+            choices: [È stato costruito dai romani., Ha costruito i romani., È stata costruiti dai romani.]
+            answer: È stato costruito dai romani.
+          - id: is-made-10
+            type: translate
+            from: en
+            prompt: The town is known for its wine.
+            answers:
+                - La città è [conosciuta|famosa] per il suo vino.
+          - id: is-made-11
+            type: speak
+            text: Il parmigiano è prodotto nel nord Italia da molti secoli.
+            translation: Parmesan has been made in northern Italy for many centuries.
+
+    - id: venire-passive
+      title: The grapes are picked in September
+      tip: >-
+          In simple tenses, venire can take the place of essere in the passive,
+          to stress the action: il vino viene prodotto in autunno. It never
+          works in compound tenses: è stato prodotto, never è venuto prodotto.
+          Andare and a participle means "must be": la pasta va mangiata subito,
+          "pasta must be eaten straight away".
+      words:
+          [
+              raccogliere,
+              raccolta,
+              uva,
+              vendemmia,
+              mucca,
+              conservare,
+              conservata,
+              stagionato,
+              formaggi,
+              fatti,
+              prosciutto,
+              tagliato,
+              sottili,
+              sottile,
+              frigorifero,
+              frigo,
+              mangiata,
+              fresca,
+              mozzarella,
+              a mano,
+          ]
+      exercises:
+          - id: venire-passive-01
+            type: choose
+            prompt: "L'uva viene raccolta a settembre."
+            choices:
+                - The grapes are picked in September.
+                - The grapes pick in September.
+                - The grapes were picked last September.
+            answer: The grapes are picked in September.
+          - id: venire-passive-02
+            type: match
+            pairs:
+                - [uva, grapes]
+                - [vendemmia, grape harvest]
+                - [mucca, cow]
+                - [conservare, to keep]
+          - id: venire-passive-03
+            type: gap
+            text: Il pane ___ fatto ogni mattina.
+            translation: The bread is made every morning.
+            choices: [viene, vengono, venire]
+            answers: [viene]
+          - id: venire-passive-04
+            type: translate
+            from: it
+            prompt: Questo vino va bevuto fresco.
+            answers:
+                - This wine [should|must|has to|is to] be [drunk|served] [chilled|cool|cold].
+          - id: venire-passive-05
+            type: build
+            from: en
+            prompt: "These cheeses are made with cow's milk."
+            answer: Questi formaggi vengono fatti con latte di mucca.
+            distractors: [viene, fatte]
+          - id: venire-passive-06
+            type: listen
+            mode: pick
+            text: Il prosciutto viene tagliato a fette sottili.
+            translation: The ham is cut into thin slices.
+            choices:
+                - Il prosciutto viene tagliato a fette sottili.
+                - Il prosciutto viene tagliato a fette grandi.
+                - Il prosciutto è tagliato a pezzi.
+          - id: venire-passive-07
+            type: translate
+            from: en
+            prompt: The medicine must be kept in the fridge.
+            answers:
+                - La medicina [va conservata|deve essere conservata] in [frigorifero|frigo].
+          - id: venire-passive-08
+            type: gap
+            text: Il formaggio ___ stagionato per due anni.
+            translation: The cheese is aged for two years.
+            answers: [viene, è]
+          - id: venire-passive-09
+            type: choose
+            from: en
+            prompt: The grapes were picked by hand.
+            choices:
+                - "L'uva è stata raccolta a mano."
+                - "L'uva è venuta raccolta a mano."
+                - "L'uva ha stato raccolta a mano."
+            answer: "L'uva è stata raccolta a mano."
+          - id: venire-passive-10
+            type: translate
+            from: en
+            prompt: Pasta must be eaten straight away.
+            answers:
+                - La pasta [va mangiata|deve essere mangiata] subito.
+          - id: venire-passive-11
+            type: speak
+            text: La mozzarella va mangiata fresca.
+            translation: Mozzarella should be eaten fresh.
+
+    - id: one-says
+      title: How do you say it?
+      tip: >-
+          Si and a verb mean "people", "you" or "one": in Italia si mangia bene,
+          "you eat well in Italy". With a plural noun the verb is plural: si
+          vendono biglietti, "tickets are sold". Si dice is "people say", and
+          come si dice…? asks "how do you say…?". With reflexive verbs it
+          becomes ci si: la domenica ci si alza tardi.
+      words:
+          [
+              si dice,
+              come si dice,
+              vendono,
+              vende,
+              venduto,
+              riviste,
+              rivista,
+              usa,
+              mancia,
+              coperto,
+              spende,
+              spendere,
+              spendi,
+              pioverà,
+              paga,
+              possono,
+              giornali,
+              vede,
+          ]
+      exercises:
+          - id: one-says-01
+            type: choose
+            prompt: In Italia si cena tardi.
+            choices: [In Italy people have dinner late., In Italy I have dinner late., In Italy dinner is early.]
+            answer: In Italy people have dinner late.
+          - id: one-says-02
+            type: match
+            pairs:
+                - [si dice, people say]
+                - [mancia, tip]
+                - [coperto, cover charge]
+                - [rivista, magazine]
+          - id: one-says-03
+            type: gap
+            text: In questo negozio si ___ giornali e riviste.
+            translation: Newspapers and magazines are sold in this shop.
+            choices: [vendono, vende, venduto]
+            answers: [vendono]
+          - id: one-says-04
+            type: translate
+            from: it
+            prompt: In Italia si lascia la mancia?
+            answers:
+                - 'Do [people|you] leave a tip in Italy?'
+                - 'Do [people|you] leave tips in Italy?'
+                - 'In Italy, do [people|you] leave a tip?'
+                - 'Is it usual to leave a tip in Italy?'
+          - id: one-says-05
+            type: build
+            from: en
+            prompt: Here you eat well and spend little.
+            answer: Qui si mangia bene e si spende poco.
+            distractors: [mangiano, spendi]
+          - id: one-says-06
+            type: listen
+            mode: type
+            text: Si dice che domani pioverà.
+            translation: "They say it'll rain tomorrow."
+          - id: one-says-07
+            type: translate
+            from: en
+            prompt: How do you say this in Italian?
+            answers:
+                - 'Come si dice [questo |]in italiano?'
+          - id: one-says-08
+            type: gap
+            text: La domenica ci ___ alza tardi.
+            translation: On Sundays people get up late.
+            answers: [si]
+          - id: one-says-09
+            type: choose
+            from: en
+            prompt: Can you smoke here?
+            choices: ['Si può fumare qui?', 'Si possono fumare qui?', 'Si puoi fumare qui?']
+            answer: Si può fumare qui?
+          - id: one-says-10
+            type: translate
+            from: en
+            prompt: Italian is spoken here.
+            answers:
+                - Qui si parla [l'|]italiano.
+                - Si parla [l'|]italiano qui.
+          - id: one-says-11
+            type: speak
+            text: Al ristorante si paga anche il coperto.
+            translation: At the restaurant you also pay a cover charge.
+
+    - id: regions
+      title: North and south
+      tip: >-
+          Italy has twenty regioni, each with its piatti tipici and often its
+          own dialetto. North and south take the article: il nord, il sud; nel
+          nord or al nord, "in the north", nel sud or al sud. Un'isola is an
+          island, and gli abitanti are the people who live in a place.
+      words:
+          [
+              regione,
+              zona,
+              regioni,
+              sud,
+              isola,
+              isole,
+              collina,
+              colline,
+              fiume,
+              tradizione,
+              tradizioni,
+              tipico,
+              tipica,
+              tipici,
+              piatti,
+              dialetto,
+              abitanti,
+              abitante,
+              turisti,
+              turista,
+              clima,
+              mite,
+              pochi,
+              antiche,
+          ]
+      exercises:
+          - id: regions-01
+            type: choose
+            prompt: Questa regione è famosa per i suoi vini.
+            choices:
+                [
+                    This region is famous for its wines.,
+                    This region is famous for its cheeses.,
+                    This town is famous for its wines.,
+                ]
+            answer: This region is famous for its wines.
+          - id: regions-02
+            type: match
+            pairs:
+                - [isola, island]
+                - [fiume, river]
+                - [collina, hill]
+                - [costa, coast]
+          - id: regions-03
+            type: gap
+            text: "Torino è nel ___ dell'Italia."
+            translation: Turin is in the north of Italy.
+            choices: [nord, sud, isola]
+            answers: [nord]
+          - id: regions-04
+            type: translate
+            from: it
+            prompt: Ogni regione ha i suoi piatti tipici.
+            answers:
+                - '[Every|Each] region has its [own |][typical|traditional] dishes.'
+                - '[Every|Each] region has its own [specialities|specialties].'
+          - id: regions-05
+            type: build
+            from: en
+            prompt: Venice is built on more than a hundred islands.
+            answer: Venezia è costruita su più di cento isole.
+            distractors: [costruito, isola]
+          - id: regions-06
+            type: listen
+            mode: pick
+            text: In estate la costa è piena di turisti.
+            translation: In summer the coast is full of tourists.
+            choices:
+                - In estate la costa è piena di turisti.
+                - In inverno la costa è piena di turisti.
+                - In estate la costa è vuota.
+          - id: regions-07
+            type: translate
+            from: en
+            prompt: My grandparents speak dialect.
+            answers:
+                - I miei nonni parlano [il |]dialetto.
+          - id: regions-08
+            type: gap
+            text: In questa ___ ci sono molte colline e pochi abitanti.
+            translation: In this region there are a lot of hills and few inhabitants.
+            answers: [regione, zona]
+          - id: regions-09
+            type: choose
+            from: en
+            prompt: a typical dish
+            choices: [un piatto tipico, un piatto tipica, una piatto tipico]
+            answer: un piatto tipico
+          - id: regions-10
+            type: translate
+            from: en
+            prompt: The climate in the south is mild.
+            answers:
+                - '[Al|Nel] sud il clima è mite.'
+                - Il clima [al|nel] sud è mite.
+          - id: regions-11
+            type: speak
+            text: Le tradizioni del mio paese sono molto antiche.
+            translation: The traditions of my village are very old.
+
+    - id: cheese
+      title: How parmesan is made
+      tip: >-
+          A description of how something is made mixes the three passives:
+          essere (il latte è scaldato), venire (viene messo nelle forme) and si
+          (si usano tre ingredienti). Alcuni, alcune is "some, a few": alcuni
+          giorni. Oppure is "or", "or else", between two choices.
+      words:
+          [
+              caseificio,
+              forma,
+              forme,
+              stagionatura,
+              esperto,
+              controllato,
+              controllate,
+              controllare,
+              controllata,
+              grattugiare,
+              grattugia,
+              durare,
+              dura,
+              durano,
+              litri,
+              litro,
+              cinquecento,
+              mille,
+              chili,
+              pesa,
+              pesare,
+              da solo,
+              usati,
+              usano,
+              una volta,
+              caglio,
+              scaldato,
+              scaldare,
+              rame,
+              messo,
+              rotonde,
+              rotondo,
+              alcuni,
+              alcuno,
+              rimane,
+              periodo,
+              una per una,
+              vendute,
+              oppure,
+              cotto,
+              pentole,
+              perfette,
+              settimane,
+              esportato,
+              esportare,
+              riconosce,
+              riconoscere,
+          ]
+      exercises:
+          - id: cheese-01
+            type: choose
+            prompt: Il latte viene portato al caseificio ogni mattina.
+            choices:
+                - The milk is taken to the dairy every morning.
+                - The milk takes the dairy every morning.
+                - The milk was taken to the dairy this morning.
+            answer: The milk is taken to the dairy every morning.
+          - id: cheese-02
+            type: match
+            pairs:
+                - [caseificio, cheese dairy]
+                - [forma, wheel of cheese]
+                - [stagionatura, ageing]
+                - [esperto, expert]
+          - id: cheese-03
+            type: gap
+            text: Il formaggio è ___ da un esperto.
+            translation: The cheese is checked by an expert.
+            choices: [controllato, controllata, controllare]
+            answers: [controllato]
+          - id: cheese-04
+            type: translate
+            from: it
+            prompt: Il parmigiano si grattugia sulla pasta.
+            answers:
+                - Parmesan is grated [on|over] [the |]pasta.
+                - You grate parmesan [on|over] [the |]pasta.
+          - id: cheese-05
+            type: build
+            from: en
+            prompt: It lasts at least twelve months.
+            answer: Dura almeno dodici mesi.
+            distractors: [mese, durano]
+          - id: cheese-06
+            type: listen
+            mode: type
+            text: Per un chilo di formaggio ci vogliono molti litri di latte.
+            translation: You need a lot of litres of milk for a kilo of cheese.
+          - id: cheese-07
+            type: translate
+            from: en
+            prompt: This cheese can be eaten on its own.
+            answers:
+                - Questo formaggio si può mangiare da solo.
+                - Questo formaggio può essere mangiato da solo.
+          - id: cheese-08
+            type: gap
+            text: "Le forme ___ lasciate nell'acqua con il sale."
+            translation: The wheels are left in salted water.
+            answers: [vengono, sono]
+          - id: cheese-09
+            type: choose
+            from: en
+            prompt: five hundred litres
+            choices: [cinquecento litri, cinquecento litro, cinque litri]
+            answer: cinquecento litri
+          - id: cheese-10
+            type: translate
+            from: en
+            prompt: Only three ingredients are used.
+            answers:
+                - Si usano solo tre ingredienti.
+                - '[Vengono|Sono] usati solo tre ingredienti.'
+          - id: cheese-11
+            type: speak
+            text: Una forma di parmigiano pesa circa quaranta chili.
+            translation: A wheel of parmesan weighs about forty kilos.
+
+reading:
+    title: Un formaggio famoso nel mondo
+    text: |
+        Il parmigiano è uno dei prodotti italiani più conosciuti nel mondo. È prodotto da quasi mille anni nel nord Italia, in una zona tra il fiume e le colline, e ancora oggi viene fatto quasi come una volta.
+        Per fare il parmigiano si usano solo tre ingredienti: latte, sale e caglio. Non si possono aggiungere altri ingredienti. Il latte viene portato al caseificio ogni mattina e viene scaldato in grandi pentole di rame.
+        Poi il formaggio viene messo in forme rotonde, dove rimane per alcuni giorni. Dopo, le forme vengono lasciate nell'acqua con il sale per circa tre settimane.
+        A questo punto comincia la stagionatura, che dura almeno dodici mesi, ma spesso anche due o tre anni. Durante questo periodo le forme sono controllate una per una da un esperto. Solo quelle perfette possono essere vendute come parmigiano.
+        Oggi il parmigiano viene esportato in tutto il mondo, ma il vero parmigiano si riconosce subito: il suo nome è scritto sulla forma.
+        Una forma pesa circa quaranta chili, e per farla ci vogliono più di cinquecento litri di latte!
+        In Italia il parmigiano si mangia da solo, a pezzi, con un bicchiere di vino rosso, oppure si grattugia sulla pasta. Ma attenzione: secondo molti italiani, non va mai messo sul pesce!
+
+test:
+    - id: made-in-italy-test-01
+      type: choose
+      prompt: Qui si vendono biglietti per il concerto.
+      choices:
+          [
+              Tickets for the concert are sold here.,
+              We sell tickets for the concert.,
+              Tickets for the concert are sold out.,
+          ]
+      answer: Tickets for the concert are sold here.
+    - id: made-in-italy-test-02
+      type: gap
+      text: Questi quadri sono stati ___ da un artista di Firenze.
+      translation: These pictures were painted by an artist from Florence.
+      choices: [dipinti, dipinto, dipinte]
+      answers: [dipinti]
+    - id: made-in-italy-test-03
+      type: translate
+      from: en
+      prompt: How do you say "thank you" in Italian?
+      answers:
+          - Come si dice grazie in italiano?
+    - id: made-in-italy-test-04
+      type: translate
+      from: it
+      prompt: Il vino viene prodotto con l'uva di queste colline.
+      answers:
+          - The wine is [made|produced] [with|from] the grapes [of|from] these hills.
+    - id: made-in-italy-test-05
+      type: build
+      from: en
+      prompt: The pasta must be cooked for ten minutes.
+      answer: La pasta va cotta per dieci minuti.
+      distractors: [viene, cotto]
+    - id: made-in-italy-test-06
+      type: listen
+      mode: pick
+      text: La casa è stata costruita da mio nonno.
+      translation: The house was built by my grandfather.
+      choices:
+          - La casa è stata costruita da mio nonno.
+          - La casa è stata costruita per mio nonno.
+          - Mio nonno ha comprato la casa.
+    - id: made-in-italy-test-07
+      type: gap
+      text: In Italia si ___ molta pasta.
+      translation: People eat a lot of pasta in Italy.
+      answers: [mangia]
+    - id: made-in-italy-test-08
+      type: translate
+      from: en
+      prompt: Mozzarella is made with milk.
+      answers:
+          - La mozzarella [è|viene] fatta con il latte.
+          - La mozzarella si fa con il latte.
+    - id: made-in-italy-test-09
+      type: choose
+      from: en
+      prompt: in the south
+      choices: [al sud, a sud nel, in il sud]
+      answer: al sud
+    - id: made-in-italy-test-10
+      type: translate
+      from: it
+      prompt: Da qui si vede tutta la costa.
+      answers:
+          - From here you can see the whole coast.
+          - You can see the whole coast from here.
+          - The whole coast can be seen from here.
+    - id: made-in-italy-test-11
+      type: listen
+      mode: type
+      text: Il prosciutto è stagionato per almeno un anno.
+      translation: The ham is aged for at least a year.
+    - id: made-in-italy-test-12
+      type: speak
+      text: Questa regione è conosciuta per il suo olio d'oliva.
+      translation: This region is known for its olive oil.
