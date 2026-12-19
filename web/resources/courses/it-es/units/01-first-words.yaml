@@ -1,0 +1,541 @@
+id: first-words
+title: Primeras palabras
+description: Saludar y despedirse, decir tu nombre y de dónde eres, preguntar a alguien cómo está y hablar de usted con Lei.
+cefr: A1
+
+# Every word or phrase the unit's exercises and reading use for the first
+# time, with its meaning in Spanish. Each one is taught by exactly one lesson.
+words:
+    # Lesson hello
+    - { text: ciao, gloss: hola; chao; adiós (con amigos y familia) }
+    - { text: buongiorno, gloss: buenos días; hola (hasta media tarde) }
+    - { text: buonasera, gloss: 'buenas tardes; buenas noches (al llegar o al irse, desde media tarde)' }
+    - { text: buonanotte, gloss: buenas noches (al irse a dormir) }
+    - { text: arrivederci, gloss: adiós; hasta la vista }
+    - { text: salve, gloss: hola (ni formal ni familiar) }
+    - { text: grazie, gloss: gracias }
+    - { text: prego, gloss: de nada; adelante; pase (al ceder el paso) }
+    - { text: a dopo, gloss: hasta luego; hasta después }
+    - { text: a, gloss: a; en (delante de una ciudad) }
+    - { text: dopo, gloss: después; luego }
+    - { text: a presto, gloss: hasta pronto }
+    - { text: presto, gloss: pronto; temprano }
+
+    # Lesson names
+    - { text: mi chiamo, gloss: me llamo }
+    - { text: ti chiami, gloss: te llamas (de tú) }
+    - { text: mi, gloss: me; a mí }
+    - { text: ti, gloss: te; a ti }
+    - { text: chiamo, gloss: llamo, lemma: chiamarsi }
+    - { text: chiami, gloss: llamas (de tú), lemma: chiamarsi }
+    - { text: chiamarsi, gloss: llamarse (chiamare es llamar) }
+    - { text: come, gloss: cómo; como }
+    - { text: io, gloss: yo }
+    - { text: tu, gloss: 'tú (a amigos, familia, niños)' }
+    - { text: e, gloss: y }
+    - { text: piacere, gloss: 'encantado; mucho gusto; placer; gustar (mi piace: me gusta)' }
+
+    # Lesson from
+    - { text: sono, gloss: soy; son, lemma: essere }
+    - { text: sei, gloss: eres (de tú); seis, lemma: essere }
+    - { text: è, gloss: es; usted es; está (en un lugar), lemma: essere }
+    - { text: essere, gloss: ser; estar (en un lugar) }
+    - { text: di, gloss: de }
+    - { text: dove, gloss: dónde; donde }
+    - { text: italiano, gloss: italiano; el italiano (la lengua) }
+    - { text: italiana, gloss: italiana }
+    - { text: inglese, gloss: inglés; inglesa; el inglés (la lengua) }
+    - { text: americano, gloss: estadounidense; americano }
+    - { text: americana, gloss: estadounidense; americana }
+    - { text: sì, gloss: sí }
+    - { text: 'no', gloss: 'no' }
+    - { text: non, gloss: no (delante del verbo) }
+
+    # Lesson how
+    - { text: come stai, gloss: '¿cómo estás? (de tú)' }
+    - { text: stai, gloss: estás (de tú), lemma: stare }
+    - { text: sto, gloss: estoy, lemma: stare }
+    - { text: stare, gloss: estar (cómo se está); quedarse }
+    - { text: bene, gloss: bien }
+    - { text: male, gloss: mal }
+    - { text: molto, gloss: muy; mucho }
+    - { text: così così, gloss: así así; más o menos }
+    - { text: così, gloss: así; tan }
+    - { text: anche, gloss: también }
+    - { text: anch'io, gloss: yo también }
+    - { text: tutto bene, gloss: '¿todo bien?; todo bien' }
+    - { text: tutto, gloss: todo }
+
+    # Lesson formal
+    - { text: lei, gloss: 'ella; usted (escrito Lei)' }
+    - { text: lui, gloss: él }
+    - { text: sta, gloss: está; usted está (cómo se está), lemma: stare }
+    - { text: si chiama, gloss: se llama; usted se llama }
+    - { text: si, gloss: se }
+    - { text: chiama, gloss: llama; usted llama, lemma: chiamarsi }
+    - { text: signore, gloss: señor; caballero }
+    - { text: signor, gloss: señor (delante de un apellido), lemma: signore }
+    - { text: signora, gloss: señora }
+    - { text: questo, gloss: este; esto; este de aquí }
+    - { text: questa, gloss: esta; esta de aquí }
+
+lessons:
+    - id: hello
+      title: Hola y adiós
+      tip: >-
+          Ciao, el chao que el español tomó del italiano, sirve para saludar y para
+          despedirse, con amigos y familia. Buongiorno se dice hasta media tarde
+          y buonasera desde entonces, al llegar y al irse; buonanotte es solo
+          para irse a dormir. Arrivederci es un adiós cortés. Ojo: presto es
+          «pronto» o «temprano», nada que ver con prestar.
+      words:
+          [
+              ciao,
+              buongiorno,
+              buonasera,
+              buonanotte,
+              arrivederci,
+              salve,
+              grazie,
+              prego,
+              a dopo,
+              a,
+              dopo,
+              a presto,
+              presto,
+          ]
+      exercises:
+          - {
+                id: hello-01,
+                type: choose,
+                prompt: Ciao!,
+                choices: ['¡Hola!', '¡Gracias!', '¡Buenas noches!'],
+                answer: '¡Hola!',
+            }
+          - {
+                id: hello-02,
+                type: choose,
+                prompt: Grazie.,
+                choices: [Gracias., Buenas tardes., Adiós.],
+                answer: Gracias.,
+            }
+          - id: hello-03
+            type: match
+            pairs: [[ciao, hola], [grazie, gracias], [arrivederci, adiós], [buonanotte, buenas noches]]
+          - id: hello-04
+            type: listen
+            mode: pick
+            text: Buongiorno.
+            translation: Buenos días.
+            choices: [Buongiorno., Buonasera., Buonanotte.]
+          - id: hello-05
+            type: translate
+            from: it
+            prompt: Arrivederci!
+            answers: ['¡[Adiós|Hasta la vista|Hasta luego|Chao]!']
+          - {
+                id: hello-06,
+                type: choose,
+                from: es,
+                prompt: Buenas tardes,
+                choices: [Buonasera, Buongiorno, Buonanotte],
+                answer: Buonasera,
+            }
+          - id: hello-07
+            type: gap
+            text: Grazie! — ___!
+            translation: ¡Gracias! — ¡De nada!
+            choices: [Prego, Ciao]
+            answers: [Prego]
+          - id: hello-08
+            type: build
+            from: es
+            prompt: ¡Hola, hasta luego!
+            answer: Ciao, a dopo!
+            distractors: [presto, buonanotte]
+          - id: hello-09
+            type: translate
+            from: es
+            prompt: ¡Gracias, hasta pronto!
+            answers: ['Grazie, a presto!']
+          - id: hello-10
+            type: translate
+            from: it
+            prompt: Buongiorno!
+            answers: ['¡[Buenos días|Buen día|Hola|Buenas tardes]!']
+          - id: hello-11
+            type: speak
+            text: Ciao, a presto!
+            translation: ¡Chao, hasta pronto!
+
+    - id: names
+      title: ¿Cómo te llamas?
+      tip: >-
+          Mi chiamo Marco es «me llamo Marco», palabra por palabra. Como en
+          español, el verbo ya dice quién habla, así que io y tu suelen omitirse:
+          sirven para dar énfasis. Tu se usa como el tú español, con amigos,
+          familia, niños y gente de tu edad. Ch delante de i o e suena como una k:
+          chiamo se dice «kiamo».
+      words: [mi chiamo, ti chiami, mi, ti, chiamo, chiami, chiamarsi, come, io, tu, e, piacere]
+      exercises:
+          - id: names-01
+            type: choose
+            prompt: Come ti chiami?
+            choices: ['¿Cómo te llamas?', '¿Cómo estás?', '¿De dónde eres?']
+            answer: '¿Cómo te llamas?'
+          - id: names-02
+            type: translate
+            from: it
+            prompt: Mi chiamo Giulia.
+            answers: ['[Me llamo|Yo me llamo|Soy|Mi nombre es] Giulia.']
+          - {
+                id: names-03,
+                type: build,
+                from: es,
+                prompt: Me llamo Luca.,
+                answer: Mi chiamo Luca.,
+                distractors: [ti, chiami],
+            }
+          - id: names-04
+            type: gap
+            text: Mi ___ Sara.
+            translation: Me llamo Sara.
+            choices: [chiamo, chiami]
+            answers: [chiamo]
+          - { id: names-05, type: match, pairs: [[io, yo], [tu, tú], [e, y], [piacere, encantado]] }
+          - id: names-06
+            type: listen
+            mode: type
+            text: Come ti chiami?
+            translation: ¿Cómo te llamas?
+          - id: names-07
+            type: translate
+            from: es
+            prompt: ¿Y tú? ¿Cómo te llamas?
+            answers: ['E tu? Come ti chiami?', 'Come ti chiami tu?', 'Tu come ti chiami?']
+          - {
+                id: names-08,
+                type: choose,
+                from: es,
+                prompt: Mucho gusto.,
+                choices: [Piacere., Prego., Mi chiamo Marco.],
+                answer: Piacere.,
+            }
+          - id: names-09
+            type: build
+            from: it
+            prompt: Io mi chiamo Marco, e tu?
+            answer: Yo me llamo Marco, ¿y tú?
+            answers: ['¿Y tú? Yo me llamo Marco.']
+            distractors: [te, llamas]
+          - id: names-10
+            type: translate
+            from: it
+            prompt: Piacere, io mi chiamo Paolo.
+            answers: ['[Encantado|Encantada|Mucho gusto|Un placer], [yo me llamo|me llamo|soy|mi nombre es] Paolo.']
+          - id: names-11
+            type: speak
+            text: Ciao, mi chiamo Luca. Piacere.
+            translation: Hola, me llamo Luca. Encantado.
+
+    - id: from
+      title: ¿De dónde eres?
+      tip: >-
+          Essere es ser: sono, sei, è. Ojo con dos formas: sono es «soy» y también
+          «son», y sei es «eres» y también el número seis. È con tilde es «es»;
+          e sin tilde es «y». Di con una ciudad dice de dónde es alguien: Sono di
+          Roma. Los gentilicios cambian en femenino como en español, italiano e
+          italiana, y los que terminan en -e tienen una sola forma: inglese vale
+          para él y para ella. Non va delante del verbo, como nuestro no.
+      words: [sono, sei, è, essere, di, dove, italiano, italiana, inglese, americano, americana, sì, 'no', non]
+      exercises:
+          - id: from-01
+            type: choose
+            prompt: Sono di Roma.
+            choices: [Soy de Roma., Vivo en Roma., Eres de Roma.]
+            answer: Soy de Roma.
+          - { id: from-02, type: match, pairs: [[sono, soy], [sei, eres], [sì, sí], ['no', 'no']] }
+          - id: from-03
+            type: gap
+            text: Di dove ___?
+            translation: ¿De dónde eres?
+            choices: [sei, sono]
+            answers: [sei]
+          - id: from-04
+            type: translate
+            from: it
+            prompt: Giulia è italiana.
+            answers: [Giulia es italiana., Giulia es de Italia.]
+          - {
+                id: from-05,
+                type: build,
+                from: es,
+                prompt: Marco es italiano.,
+                answer: Marco è italiano.,
+                distractors: [italiana, sono],
+            }
+          - id: from-06
+            type: listen
+            mode: pick
+            text: Non sono inglese.
+            translation: No soy inglés.
+            choices: [Non sono inglese., Non sono italiana., 'Sì, sono inglese.']
+          - id: from-07
+            type: translate
+            from: es
+            prompt: ¿De dónde eres?
+            answers: ['Di dove sei?', 'Di dove sei tu?', 'Tu di dove sei?']
+          - id: from-08
+            type: choose
+            from: es
+            prompt: Sí, soy italiano.
+            choices: ['Sì, sono italiano.', 'No, sono italiano.', 'Sì, sei italiano.']
+            answer: 'Sì, sono italiano.'
+          - id: from-09
+            type: translate
+            from: it
+            prompt: 'Sei americano?'
+            answers: ['¿[Eres|Sos|Tú eres|Vos sos] [estadounidense|americano|norteamericano]?']
+          - id: from-10
+            type: translate
+            from: es
+            prompt: No soy estadounidense.
+            answers: ['[Io |]non sono [americano|americana].']
+          - id: from-11
+            type: speak
+            text: Sono di Milano. Sono italiana.
+            translation: Soy de Milán. Soy italiana.
+          # è (is) and e (and) are two words: here the accent counts.
+          - id: from-12
+            type: gap
+            text: Marco ___ italiano.
+            translation: Marco es italiano.
+            answers: [è]
+            strict_accents: true
+
+    - id: how
+      title: ¿Cómo estás?
+      tip: >-
+          Para decir cómo estás, el italiano usa stare, como nosotros estar: Sto
+          bene, «estoy bien»; Come stai?, «¿cómo estás?». Pero stare no cubre
+          todo lo que cubre estar: para decir dónde está algo, el italiano usa
+          essere, como verás pronto. Anche io, «yo también», se suele escribir
+          anch'io.
+      words: [come stai, stai, sto, stare, bene, male, molto, così così, così, anche, anch'io, tutto bene, tutto]
+      exercises:
+          - {
+                id: how-01,
+                type: choose,
+                prompt: 'Come stai?',
+                choices: ['¿Cómo estás?', '¿Cómo te llamas?', '¿De dónde eres?'],
+                answer: '¿Cómo estás?',
+            }
+          - id: how-02
+            type: gap
+            text: Sto molto ___, grazie.
+            translation: Estoy muy bien, gracias.
+            choices: [bene, male]
+            answers: [bene]
+          - id: how-03
+            type: translate
+            from: it
+            prompt: Tutto bene?
+            answers: ['¿Todo bien?', '¿[Estás|Está] bien?', '¿Todo [en orden|OK|okey]?', '¿Va todo bien?']
+          - { id: how-04, type: match, pairs: [[bene, bien], [male, mal], [molto, muy], [anche, también]] }
+          - {
+                id: how-05,
+                type: build,
+                from: es,
+                prompt: 'Estoy bien, ¿y tú?',
+                answer: 'Sto bene, e tu?',
+                distractors: [stai, male],
+            }
+          - id: how-06
+            type: listen
+            mode: type
+            text: Così così.
+            translation: Así así.
+          - id: how-07
+            type: translate
+            from: es
+            prompt: Yo también estoy muy bien.
+            answers: ["[Anch'io|Anche io] sto molto bene.", "Sto molto bene [anch'io|anche io]."]
+          - {
+                id: how-08,
+                type: choose,
+                from: es,
+                prompt: No estoy bien.,
+                choices: [Non sto bene., Non stai bene., Sto molto bene.],
+                answer: Non sto bene.,
+            }
+          - id: how-09
+            type: translate
+            from: it
+            prompt: Ciao, Paolo, come stai?
+            answers: ['Hola, Paolo, ¿[cómo estás|qué tal|cómo te va|cómo andas|cómo va todo]?']
+          - id: how-10
+            type: gap
+            text: Ciao, Anna! Tutto ___?
+            translation: ¡Hola, Anna! ¿Todo bien?
+            answers: [bene]
+          - id: how-11
+            type: speak
+            text: Molto bene, grazie. E tu?
+            translation: Muy bien, gracias. ¿Y tú?
+
+    - id: formal
+      title: Hablar de usted
+      tip: >-
+          Lei es el usted italiano y, como usted, lleva el verbo de él y ella:
+          Lei è, Lei sta, Lei si chiama. Lo raro para un hispanohablante es que
+          Lei es «ella»: se dice Lei también a un hombre, y en lo escrito suele
+          llevar mayúscula. Delante de un apellido, signore pasa a signor:
+          Buongiorno, signor Moretti.
+      words: [lei, lui, sta, si chiama, si, chiama, signore, signor, signora, questo, questa]
+      exercises:
+          - id: formal-01
+            type: choose
+            prompt: Lei come si chiama?
+            choices: ['¿Cómo se llama usted?', '¿De dónde es usted?', '¿Cómo está usted?']
+            answer: '¿Cómo se llama usted?'
+          - { id: formal-02, type: match, pairs: [[lui, él], [lei, ella], [signora, señora], [questo, este]] }
+          - id: formal-03
+            type: gap
+            text: Buonasera, signora. Come ___?
+            translation: Buenas tardes, señora. ¿Cómo está?
+            choices: [sta, stai]
+            answers: [sta]
+          - id: formal-04
+            type: translate
+            from: it
+            prompt: Piacere, signor Esposito.
+            answers: ['[Encantado|Encantada|Mucho gusto|Un placer], señor Esposito.']
+          - {
+                id: formal-05,
+                type: build,
+                from: es,
+                prompt: Ella es italiana.,
+                answer: Lei è italiana.,
+                distractors: [lui, italiano],
+            }
+          - id: formal-06
+            type: listen
+            mode: pick
+            text: Lei è di Roma?
+            translation: ¿Usted es de Roma?
+            choices: ['Lei è di Roma?', 'Lui è di Roma?', 'Lei è di Milano?']
+          - id: formal-07
+            type: translate
+            from: es
+            prompt: ¿Cómo se llama usted?
+            answers: ['Come si chiama?', 'Lei come si chiama?', 'Come si chiama Lei?']
+          - {
+                id: formal-08,
+                type: choose,
+                from: es,
+                prompt: '¿Cómo está usted?',
+                choices: ['Come sta?', 'Come stai?', 'Come ti chiami?'],
+                answer: 'Come sta?',
+            }
+          - id: formal-09
+            type: translate
+            from: it
+            prompt: Questo è Paolo. È inglese.
+            answers: ['[Este|Él] es Paolo. Es inglés.']
+          - id: formal-10
+            type: translate
+            from: es
+            prompt: Él es de Nápoles.
+            answers: ['[Lui |]è di Napoli.']
+          - id: formal-11
+            type: speak
+            text: Buongiorno, signora. Come sta?
+            translation: Buenos días, señora. ¿Cómo está?
+
+# The unit's graded reading, opened in the reader once the lessons are done.
+reading:
+    title: Piacere, Giulia!
+    text: |
+        Marco: Ciao! Buongiorno.
+        Giulia: Ciao, buongiorno. Come ti chiami?
+        Marco: Mi chiamo Marco. E tu?
+        Giulia: Io mi chiamo Giulia. Piacere.
+        Marco: Piacere, Giulia. Di dove sei?
+        Giulia: Sono di Firenze. Sono italiana. E tu?
+        Marco: Anch'io sono italiano. Sono di Napoli. Come stai?
+        Giulia: Sto molto bene, grazie. E tu?
+        Marco: Bene, grazie. Questa è Sara.
+        Sara: Ciao, Marco! Piacere.
+        Marco: Piacere, Sara. Sei di Firenze anche tu?
+        Sara: No, non sono di Firenze. Sono di Roma. E questo è Paolo Moretti.
+        Signor Moretti: Buonasera. Lei è Marco?
+        Marco: Sì, sono Marco. Buonasera, signor Moretti. Come sta?
+        Signor Moretti: Bene, grazie. Lei è di Napoli?
+        Marco: Sì, sono di Napoli. Arrivederci, signor Moretti!
+        Giulia: Ciao, Marco! A presto.
+
+# The unit test: done on the first try with 80% right, it completes the unit.
+test:
+    - {
+          id: first-words-test-01,
+          type: choose,
+          prompt: Buonanotte!,
+          choices: ['¡Buenas noches!', '¡Buenos días!', '¡Hasta pronto!'],
+          answer: '¡Buenas noches!',
+      }
+    - id: first-words-test-02
+      type: translate
+      from: es
+      prompt: Me llamo Chiara.
+      answers: [Mi chiamo Chiara., Io mi chiamo Chiara., Sono Chiara.]
+    - {
+          id: first-words-test-03,
+          type: gap,
+          text: Lui ___ di Torino.,
+          translation: Él es de Turín.,
+          choices: [è, sei, sono],
+          answers: [è],
+      }
+    - {
+          id: first-words-test-04,
+          type: build,
+          from: es,
+          prompt: No soy italiana.,
+          answer: Non sono italiana.,
+          distractors: [italiano, sei],
+      }
+    - id: first-words-test-05
+      type: translate
+      from: it
+      prompt: Come sta, signora?
+      answers: ['¿Cómo está, señora?', '¿Cómo está usted, señora?', '¿Qué tal está, señora?']
+    - {
+          id: first-words-test-06,
+          type: listen,
+          mode: pick,
+          text: Sto bene.,
+          translation: Estoy bien.,
+          choices: [Sto bene., Sto male., Sei bene.],
+      }
+    - {
+          id: first-words-test-07,
+          type: choose,
+          from: es,
+          prompt: '¿Cómo estás?',
+          choices: ['Come stai?', 'Come sta?', 'Come ti chiami?'],
+          answer: 'Come stai?',
+      }
+    - id: first-words-test-08
+      type: translate
+      from: es
+      prompt: ¡Hola, Luca! ¿Cómo estás?
+      answers: ['Ciao, Luca! Come stai?']
+    - { id: first-words-test-09, type: gap, text: ___ chiamo Elena., translation: Me llamo Elena., answers: [Mi] }
+    - {
+          id: first-words-test-10,
+          type: listen,
+          mode: type,
+          text: Anch'io sono di Bologna.,
+          translation: Yo también soy de Bolonia.,
+          answers: [Anche io sono di Bologna.],
+      }
