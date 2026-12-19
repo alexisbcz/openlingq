@@ -1,0 +1,698 @@
+id: weather-health-plans
+title: 'Le temps, la santé et les projets'
+description: 'Parler du temps et des saisons, dire ce qu’on fera avec θα, faire des projets, et dire où l’on a mal chez le médecin.'
+cefr: A2
+
+words:
+    # Lesson weather
+    - { text: καιρός, gloss: 'temps (qu’il fait) ; temps (qui passe)' }
+    - { text: καιρό, gloss: 'temps (après un verbe ou une préposition)', lemma: καιρός }
+    - { text: τι καιρό κάνει, gloss: 'quel temps fait-il ?' }
+    - { text: ζέστη, gloss: 'chaleur (dans κάνει ζέστη : il fait chaud)' }
+    - { text: κρύο, gloss: 'froid (dans κάνει κρύο : il fait froid)' }
+    - { text: βρέχει, gloss: 'il pleut' }
+    - { text: χιονίζει, gloss: 'il neige' }
+    - { text: ήλιος, gloss: 'soleil' }
+    - { text: ήλιο, gloss: 'soleil (après un verbe ou une préposition)', lemma: ήλιος }
+    - { text: συννεφιά, gloss: 'nuages ; temps couvert' }
+    - { text: αέρα, gloss: 'vent (après un verbe) ; air', lemma: αέρας }
+    - { text: αέρας, gloss: 'vent ; air' }
+    - { text: έκανε, gloss: 'il a fait ; elle a fait ; il faisait (pour le temps)', lemma: κάνω }
+
+    # Lesson seasons
+    - { text: άνοιξη, gloss: 'printemps' }
+    - { text: καλοκαίρι, gloss: 'été' }
+    - { text: φθινόπωρο, gloss: 'automne' }
+    - { text: χειμώνας, gloss: 'hiver' }
+    - { text: χειμώνα, gloss: 'hiver ; en hiver (après un verbe, ou pour dire quand)', lemma: χειμώνας }
+    - { text: Αύγουστος, gloss: 'août' }
+    - { text: Αύγουστο, gloss: 'août ; en août (après un verbe, ou pour dire quand)', lemma: Αύγουστος }
+    - { text: μήνας, gloss: 'mois' }
+    - { text: χωριό, gloss: 'village' }
+    - { text: παππού, gloss: 'grand-père (après un verbe ou une préposition)', lemma: παππούς }
+    - { text: νησιά, gloss: 'îles', lemma: νησί }
+    - { text: νησί, gloss: 'île' }
+    - { text: ζεστός, gloss: 'chaud' }
+
+    # Lesson future
+    - { text: έρθω, gloss: 'venir (une fois, après θα ou να)', lemma: έρχομαι }
+    - { text: έρθει, gloss: 'il vient ; elle vient (une fois, après θα ou να)', lemma: έρχομαι }
+    - { text: φάω, gloss: 'manger (une fois, après θα ou να)', lemma: τρώω }
+    - { text: φάμε, gloss: 'nous mangeons (une fois, après θα ou να)', lemma: τρώω }
+    - { text: πιω, gloss: 'boire (une fois, après θα ou να)', lemma: πίνω }
+    - { text: δω, gloss: 'voir (une fois, après θα ou να)', lemma: βλέπω }
+    - { text: δούμε, gloss: 'nous voyons (une fois, après θα ou να)', lemma: βλέπω }
+    - { text: μείνω, gloss: 'rester (une fois, après θα ou να)', lemma: μένω }
+    - { text: μείνουμε, gloss: 'nous restons (une fois, après θα ou να)', lemma: μένω }
+    - { text: αγοράσω, gloss: 'acheter (une fois, après θα ou να)', lemma: αγοράζω }
+    - { text: απόψε, gloss: 'ce soir' }
+    - { text: πιείτε, gloss: 'vous buvez (une fois, après θα ou να)', lemma: πίνω }
+    - { text: έρθεις, gloss: 'tu viens (une fois, après θα ou να)', lemma: έρχομαι }
+    - { text: δει, gloss: 'il voit ; elle voit (une fois, après θα ou να)', lemma: βλέπω }
+    - { text: καλύτερα, gloss: 'mieux' }
+
+    # Lesson plans
+    - { text: ταξιδεύω, gloss: 'je voyage ; voyager' }
+    - { text: ταξίδεψα, gloss: 'j’ai voyagé', lemma: ταξιδεύω }
+    - { text: γιατρό, gloss: 'médecin (après un verbe ou une préposition)', lemma: γιατρός }
+    - { text: θες, gloss: 'tu veux (forme courte de θέλεις)', lemma: θέλω }
+    - { text: ταξιδέψω, gloss: 'voyager (une fois, après θα ou να)', lemma: ταξιδεύω }
+    - { text: παίξει, gloss: 'il joue ; elle joue (une fois, après θα ou να)', lemma: παίζω }
+    - { text: ταξιδέψουμε, gloss: 'nous voyageons (une fois, après θα ou να)', lemma: ταξιδεύω }
+    - { text: δουλέψω, gloss: 'travailler (une fois, après θα ou να)', lemma: δουλεύω }
+    - { text: μιλήσω, gloss: 'parler (une fois, après θα ou να)', lemma: μιλάω }
+    - { text: κολυμπήσουμε, gloss: 'nous nageons (une fois, après θα ou να)', lemma: κολυμπάω }
+    - { text: ίσως, gloss: 'peut-être' }
+    - { text: μάλλον, gloss: 'probablement ; plutôt' }
+    - { text: άλλη, gloss: 'autre ; prochaine (avec les mots féminins)', lemma: άλλος }
+    - { text: άλλος, gloss: 'autre ; prochain' }
+    - { text: του χρόνου, gloss: 'l’an prochain ; l’année prochaine' }
+    - { text: χρόνου, gloss: 'de l’année (dans του χρόνου : l’an prochain)', lemma: χρόνος }
+    - { text: χρόνος, gloss: 'an ; année ; temps' }
+    - { text: μαζί, gloss: 'ensemble ; avec (dans μαζί μας : avec nous)' }
+
+    # Lesson health
+    - { text: πονάει, gloss: 'fait mal', lemma: πονάω }
+    - { text: πονάνε, gloss: 'font mal (plusieurs choses)', lemma: πονάω }
+    - { text: πονάω, gloss: 'j’ai mal ; souffrir' }
+    - { text: κεφάλι, gloss: 'tête' }
+    - { text: στομάχι, gloss: 'estomac ; ventre' }
+    - { text: λαιμός, gloss: 'gorge ; cou' }
+    - { text: άρρωστος, gloss: 'malade' }
+    - { text: άρρωστη, gloss: 'malade (une femme)', lemma: άρρωστος }
+    - { text: κουρασμένος, gloss: 'fatigué' }
+    - { text: κουρασμένη, gloss: 'fatiguée', lemma: κουρασμένος }
+    - { text: φάρμακο, gloss: 'médicament' }
+    - { text: πυρετό, gloss: 'fièvre (après un verbe)', lemma: πυρετός }
+    - { text: πυρετός, gloss: 'fièvre' }
+    - { text: περαστικά, gloss: 'bon rétablissement' }
+    - { text: τι έχετε, gloss: 'qu’est-ce que vous avez ? (qu’est-ce qui ne va pas ?)' }
+
+lessons:
+    - id: weather
+      title: 'Quel temps fait-il ?'
+      tip: >-
+          Pour la météo, le grec emploie « faire », comme le français : τι καιρό κάνει;,
+          « quel temps fait-il ? », κάνει κρύο, « il fait froid ». Mais la chaleur est un
+          nom : κάνει ζέστη, mot à mot « il fait chaleur ». La pluie et la neige sont des
+          verbes, comme « il pleut » et « il neige » : βρέχει, χιονίζει. Pour le soleil et les
+          nuages, on emploie έχει, notre « il y a » : έχει ήλιο, « il y a du soleil », έχει
+          συννεφιά, « c’est nuageux ».
+      words: [καιρός, καιρό, τι καιρό κάνει, ζέστη, κρύο, βρέχει, χιονίζει, ήλιος, ήλιο, συννεφιά, αέρα, αέρας, έκανε]
+      exercises:
+          - id: weather-01
+            type: match
+            pairs:
+                - [ζέστη, 'chaleur']
+                - [κρύο, 'froid']
+                - [βρέχει, 'il pleut']
+                - [χιονίζει, 'il neige']
+                - [ήλιος, 'soleil']
+
+          - id: weather-02
+            type: choose
+            prompt: Τι καιρό κάνει;
+            choices: ['Quel temps fait-il ?', 'Quelle heure est-il ?', 'Qu’est-ce que tu fais ?']
+            answer: 'Quel temps fait-il ?'
+
+          - id: weather-03
+            type: gap
+            text: Σήμερα κάνει πολύ ___.
+            translation: 'Il fait très chaud aujourd’hui.'
+            choices: [ζέστη, ήλιο]
+            answers: [ζέστη]
+
+          - id: weather-04
+            type: gap
+            text: Σήμερα ___ ήλιο.
+            translation: 'Il y a du soleil aujourd’hui.'
+            choices: [έχει, κάνει]
+            answers: [έχει]
+
+          - id: weather-05
+            type: translate
+            prompt: Στην Αθήνα βρέχει.
+            answers: ['Il pleut à Athènes.', 'À Athènes, il pleut.']
+
+          - id: weather-06
+            type: translate
+            from: fr
+            prompt: 'Il fait froid aujourd’hui.'
+            answers: [Σήμερα κάνει κρύο., Κάνει κρύο σήμερα.]
+
+          - id: weather-07
+            type: listen
+            mode: pick
+            text: Έχει συννεφιά και αέρα.
+            translation: 'Il y a des nuages et du vent.'
+            choices: [Έχει συννεφιά και αέρα., Έχει ήλιο και αέρα., Έχει συννεφιά και βρέχει.]
+
+          - id: weather-08
+            type: build
+            from: fr
+            prompt: 'Il neige à Thessalonique.'
+            answer: Χιονίζει στη Θεσσαλονίκη.
+            distractors: [βρέχει, στο]
+
+          - id: weather-09
+            type: listen
+            mode: type
+            text: Ο καιρός είναι πολύ ωραίος.
+            translation: 'Le temps est très beau.'
+
+          - id: weather-10
+            type: translate
+            from: fr
+            prompt: 'Hier, il a fait très chaud.'
+            answers: [Χτες έκανε πολύ ζέστη., Έκανε πολύ ζέστη χτες.]
+
+          - id: weather-11
+            type: choose
+            from: fr
+            prompt: 'Il y a du vent.'
+            choices: [Έχει αέρα., Έχει ήλιο., Κάνει κρύο.]
+            answer: Έχει αέρα.
+
+          - id: weather-12
+            type: speak
+            text: Τι καιρό κάνει σήμερα στην Αθήνα;
+            translation: 'Quel temps fait-il à Athènes aujourd’hui ?'
+
+    - id: seasons
+      title: 'Les saisons'
+      tip: >-
+          Les saisons sont η άνοιξη, το καλοκαίρι, το φθινόπωρο et ο χειμώνας. Pour dire « en
+          été » ou « en août », le grec n’a pas de préposition : il met le nom à la forme de
+          complément, avec l’article : το καλοκαίρι, τον χειμώνα, τον Αύγουστο. Comme en
+          France, août est le mois des vacances : beaucoup de magasins ferment, et tout le
+          monde part dans les îles ou au village.
+      words:
+          [
+              άνοιξη,
+              καλοκαίρι,
+              φθινόπωρο,
+              χειμώνας,
+              χειμώνα,
+              Αύγουστος,
+              Αύγουστο,
+              μήνας,
+              χωριό,
+              παππού,
+              νησιά,
+              νησί,
+              ζεστός,
+          ]
+      exercises:
+          - id: seasons-01
+            type: match
+            pairs:
+                - [άνοιξη, 'printemps']
+                - [καλοκαίρι, 'été']
+                - [φθινόπωρο, 'automne']
+                - [χειμώνας, 'hiver']
+                - [νησί, 'île']
+
+          - id: seasons-02
+            type: choose
+            prompt: Τον χειμώνα κάνει κρύο.
+            choices: ['En hiver, il fait froid.', 'En été, il fait chaud.', 'En hiver, il pleut.']
+            answer: 'En hiver, il fait froid.'
+
+          - id: seasons-03
+            type: gap
+            text: ___ καλοκαίρι πάμε στα νησιά.
+            translation: 'En été, nous allons dans les îles.'
+            choices: [Το, Τον, Τη]
+            answers: [Το]
+
+          - id: seasons-04
+            type: translate
+            prompt: Τον Αύγουστο πάμε στο χωριό.
+            answers: ['En août, [nous allons|on va] au village.', '[Nous allons|On va] au village en août.']
+
+          - id: seasons-05
+            type: translate
+            from: fr
+            prompt: 'J’aime le printemps.'
+            answers: [Μου αρέσει η άνοιξη.]
+
+          - id: seasons-06
+            type: listen
+            mode: pick
+            text: Το φθινόπωρο βρέχει πολύ.
+            translation: 'En automne, il pleut beaucoup.'
+            choices: [Το φθινόπωρο βρέχει πολύ., Τον χειμώνα βρέχει πολύ., Το φθινόπωρο βρέχει λίγο.]
+
+          - id: seasons-07
+            type: build
+            from: fr
+            prompt: 'Août est un mois chaud.'
+            answer: Ο Αύγουστος είναι ένας ζεστός μήνας.
+            distractors: [ζέστη, ένα]
+
+          - id: seasons-08
+            type: listen
+            mode: type
+            text: Αγαπάω το καλοκαίρι.
+            translation: 'J’adore l’été.'
+
+          - id: seasons-09
+            type: translate
+            from: fr
+            prompt: 'Le village est près de la mer.'
+            answers: ['Το χωριό είναι κοντά [στη|στην] θάλασσα.']
+
+          - id: seasons-10
+            type: choose
+            from: fr
+            prompt: 'en hiver'
+            choices: [τον χειμώνα, ο χειμώνας, στο χειμώνα]
+            answer: τον χειμώνα
+
+          - id: seasons-11
+            type: translate
+            prompt: Η Κρήτη είναι ένα μεγάλο νησί.
+            answers: ['La Crète est une grande île.']
+
+          - id: seasons-12
+            type: speak
+            text: Το καλοκαίρι πάμε πάντα στο χωριό.
+            translation: 'En été, nous allons toujours au village.'
+
+    - id: future
+      title: 'J’irai'
+      tip: >-
+          Θα devant un verbe fait le futur. Pour une action unique, le grec prend la forme
+          courte vue après να : θα πληρώσω, « je paierai ». Beaucoup de formes courtes sont le
+          passé sans son ε- : αγόρασα, θα αγοράσω ; δούλεψα, θα δουλέψω. Certaines sont
+          irrégulières : θα πάω, « j’irai », θα έρθω, « je viendrai », θα φάω, θα πιω, θα δω,
+          « je verrai ». Avec la forme du présent, θα dit une action qui dure ou se répète :
+          θα δουλεύω, « je serai en train de travailler ». Θα sert aussi au conditionnel,
+          comme dans θα ήθελα.
+      words: [έρθω, έρθει, φάω, φάμε, πιω, δω, δούμε, μείνω, μείνουμε, αγοράσω, απόψε, πιείτε, έρθεις, δει, καλύτερα]
+      exercises:
+          - id: future-01
+            type: match
+            pairs:
+                - [θα έρθω, 'je viendrai']
+                - [θα φάω, 'je mangerai']
+                - [θα πιω, 'je boirai']
+                - [θα δω, 'je verrai']
+                - [απόψε, 'ce soir']
+
+          - id: future-02
+            type: gap
+            text: Αύριο θα ___ στην Αθήνα.
+            translation: 'Demain, j’irai à Athènes.'
+            choices: [πάω, πήγα]
+            answers: [πάω]
+
+          - id: future-03
+            type: gap
+            text: Απόψε θα ___ ψάρι.
+            translation: 'Ce soir, nous mangerons du poisson.'
+            choices: [φάμε, φάγαμε, τρώμε]
+            answers: [φάμε]
+
+          - id: future-04
+            type: choose
+            prompt: Θα έρθει το Σάββατο.
+            choices: ['Il viendra samedi.', 'Il est venu samedi.', 'Il vient le samedi.']
+            answer: 'Il viendra samedi.'
+
+          - id: future-05
+            type: translate
+            prompt: Θα μείνουμε δύο εβδομάδες στην Κρήτη.
+            answers: ['[Nous resterons|Nous allons rester|On va rester|On restera] deux semaines en Crète.']
+
+          - id: future-06
+            type: translate
+            from: fr
+            prompt: 'J’achèterai les billets.'
+            answers: [Θα αγοράσω τα εισιτήρια.]
+
+          - id: future-07
+            type: listen
+            mode: pick
+            text: Θα σε δω αύριο.
+            translation: 'Je te verrai demain.'
+            choices: [Θα σε δω αύριο., Θα σε δω απόψε., Θα σε δω το βράδυ.]
+
+          - id: future-08
+            type: build
+            from: fr
+            prompt: 'Demain, nous verrons l’Acropole.'
+            answer: Αύριο θα δούμε την Ακρόπολη.
+            answers: [Θα δούμε την Ακρόπολη αύριο.]
+            distractors: [είδαμε, δω]
+
+          - id: future-09
+            type: listen
+            mode: type
+            text: Τι θα πιείτε;
+            translation: 'Qu’est-ce que vous prendrez à boire ?'
+
+          - id: future-10
+            type: translate
+            from: fr
+            prompt: 'Tu viendras ce soir ?'
+            answers: [Θα έρθεις απόψε;, Απόψε θα έρθεις;]
+
+          - id: future-11
+            type: translate
+            prompt: Θα είναι καλύτερα αύριο.
+            answers:
+                [
+                    '[Ça|Ce] sera mieux demain.',
+                    'Demain, [ça|ce] sera mieux.',
+                    'Ça ira mieux demain.',
+                    'Demain, ça ira mieux.',
+                ]
+
+          - id: future-12
+            type: choose
+            from: fr
+            prompt: 'Je boirai un café.'
+            choices: [Θα πιω έναν καφέ., Ήπια έναν καφέ., Πίνω έναν καφέ.]
+            answer: Θα πιω έναν καφέ.
+
+          - id: future-13
+            type: speak
+            text: Θα έρθω αύριο το πρωί.
+            translation: 'Je viendrai demain matin.'
+
+    - id: plans
+      title: 'Les projets'
+      tip: >-
+          Θέλω να et μπορώ να prennent les mêmes formes courtes que θα : θέλω να ταξιδέψω,
+          « je veux voyager » ; δεν μπορώ να έρθω, « je ne peux pas venir ». Ίσως veut dire
+          « peut-être » et μάλλον « probablement ». « Prochain » se dit άλλος : την άλλη
+          εβδομάδα, c’est « la semaine prochaine », et non « l’autre semaine » au sens du
+          passé. Του χρόνου veut dire « l’an prochain ».
+      words:
+          [
+              ταξιδεύω,
+              ταξίδεψα,
+              γιατρό,
+              θες,
+              ταξιδέψω,
+              παίξει,
+              ταξιδέψουμε,
+              δουλέψω,
+              μιλήσω,
+              κολυμπήσουμε,
+              ίσως,
+              μάλλον,
+              άλλη,
+              άλλος,
+              του χρόνου,
+              χρόνου,
+              χρόνος,
+              μαζί,
+          ]
+      exercises:
+          - id: plans-01
+            type: match
+            pairs:
+                - [ταξιδεύω, 'je voyage']
+                - [ίσως, 'peut-être']
+                - [μάλλον, 'probablement']
+                - [άλλος, 'autre']
+                - [του χρόνου, 'l’an prochain']
+
+          - id: plans-02
+            type: gap
+            text: Θέλω να ___ στην Ελλάδα.
+            translation: 'Je veux voyager en Grèce.'
+            choices: [ταξιδέψω, ταξιδεύω, ταξίδεψα]
+            answers: [ταξιδέψω]
+
+          - id: plans-03
+            type: gap
+            text: Δεν μπορώ να ___ σήμερα.
+            translation: 'Je ne peux pas venir aujourd’hui.'
+            choices: [έρθω, έρχομαι]
+            answers: [έρθω]
+
+          - id: plans-04
+            type: choose
+            prompt: Του χρόνου θα ταξιδέψουμε στην Αμερική.
+            choices:
+                [
+                    'L’an prochain, nous voyagerons en Amérique.',
+                    'L’an dernier, nous avons voyagé en Amérique.',
+                    'Chaque année, nous voyageons en Amérique.',
+                ]
+            answer: 'L’an prochain, nous voyagerons en Amérique.'
+
+          - id: plans-05
+            type: translate
+            prompt: Ίσως έρθει την άλλη εβδομάδα.
+            answers:
+                [
+                    '[Il|Elle] viendra peut-être la semaine prochaine.',
+                    'Peut-être qu’[il|elle] viendra la semaine prochaine.',
+                    '[Il|Elle] va peut-être venir la semaine prochaine.',
+                ]
+
+          - id: plans-06
+            type: translate
+            from: fr
+            prompt: 'Je veux parler avec le médecin.'
+            answers: [Θέλω να μιλήσω με τον γιατρό.]
+
+          - id: plans-07
+            type: listen
+            mode: pick
+            text: Μάλλον θα βρέχει αύριο.
+            translation: 'Il va probablement pleuvoir demain.'
+            choices: [Μάλλον θα βρέχει αύριο., Μάλλον θα βρέχει απόψε., Μάλλον θα χιονίζει αύριο.]
+
+          - id: plans-08
+            type: build
+            from: fr
+            prompt: 'On peut nager ici ?'
+            answer: Μπορούμε να κολυμπήσουμε εδώ;
+            distractors: [κολυμπήσαμε, μπορείς]
+
+          - id: plans-09
+            type: listen
+            mode: type
+            text: Θα δουλέψω το Σάββατο.
+            translation: 'Je travaillerai samedi.'
+
+          - id: plans-10
+            type: translate
+            from: fr
+            prompt: 'Tu veux venir avec nous ?'
+            answers: [Θέλεις να έρθεις μαζί μας;, Θες να έρθεις μαζί μας;]
+
+          - id: plans-11
+            type: translate
+            prompt: Την άλλη εβδομάδα πάμε στο χωριό.
+            answers:
+                [
+                    'La semaine prochaine, [nous allons|on va] au village.',
+                    '[Nous allons|On va] au village la semaine prochaine.',
+                ]
+
+          - id: plans-12
+            type: choose
+            from: fr
+            prompt: 'peut-être'
+            choices: [ίσως, μάλλον, ποτέ]
+            answer: ίσως
+
+          - id: plans-13
+            type: speak
+            text: Θέλω να μείνω στην Ελλάδα όλο το καλοκαίρι.
+            translation: 'Je veux rester en Grèce tout l’été.'
+
+    - id: health
+      title: 'Chez le médecin'
+      tip: >-
+          Pour dire où l’on a mal, le grec dit « ça me fait mal » : με πονάει το κεφάλι μου,
+          « j’ai mal à la tête », et με πονάνε τα πόδια μου pour plusieurs choses. Le médecin
+          demande τι έχετε;, exactement « qu’est-ce que vous avez ? ». Άρρωστος, « malade »,
+          et κουρασμένος, « fatigué », s’accordent comme tous les adjectifs : είμαι άρρωστη,
+          dit une femme. À un malade, on dit περαστικά!, « bon rétablissement ! ».
+      words:
+          [
+              πονάει,
+              πονάνε,
+              πονάω,
+              κεφάλι,
+              στομάχι,
+              λαιμός,
+              άρρωστος,
+              άρρωστη,
+              κουρασμένος,
+              κουρασμένη,
+              φάρμακο,
+              πυρετό,
+              πυρετός,
+              περαστικά,
+              τι έχετε,
+          ]
+      exercises:
+          - id: health-01
+            type: match
+            pairs:
+                - [κεφάλι, 'tête']
+                - [στομάχι, 'estomac']
+                - [φάρμακο, 'médicament']
+                - [πυρετός, 'fièvre']
+                - [περαστικά, 'bon rétablissement']
+
+          - id: health-02
+            type: choose
+            prompt: Με πονάει το κεφάλι μου.
+            choices: ['J’ai mal à la tête.', 'J’ai mal au ventre.', 'J’ai mal aux pieds.']
+            answer: 'J’ai mal à la tête.'
+
+          - id: health-03
+            type: gap
+            text: Με ___ τα πόδια μου.
+            translation: 'J’ai mal aux pieds.'
+            choices: [πονάνε, πονάει]
+            answers: [πονάνε]
+
+          - id: health-04
+            type: gap
+            text: Η Μαρία είναι ___.
+            translation: 'Maria est malade.'
+            choices: [άρρωστη, άρρωστος]
+            answers: [άρρωστη]
+
+          - id: health-05
+            type: translate
+            prompt: Έχω πυρετό από χτες.
+            answers: ['J’ai de la fièvre depuis hier.']
+
+          - id: health-06
+            type: translate
+            from: fr
+            prompt: 'Je suis très fatigué.'
+            answers: [Είμαι πολύ κουρασμένος.]
+
+          - id: health-07
+            type: listen
+            mode: pick
+            text: Τι έχετε;
+            translation: 'Qu’est-ce que vous avez ?'
+            choices: [Τι έχετε;, Τι κάνετε;, Τι θέλετε;]
+
+          - id: health-08
+            type: build
+            from: fr
+            prompt: 'J’ai mal à l’estomac.'
+            answer: Με πονάει το στομάχι μου.
+            distractors: [πονάνε, κεφάλι]
+
+          - id: health-09
+            type: listen
+            mode: type
+            text: 'Περαστικά!'
+            translation: 'Bon rétablissement !'
+
+          - id: health-10
+            type: translate
+            from: fr
+            prompt: 'Vous avez quelque chose contre la fièvre ?'
+            answers: [Έχετε κάτι για τον πυρετό;, Έχετε κάτι για πυρετό;]
+
+          - id: health-11
+            type: translate
+            prompt: Ο λαιμός μου πονάει πολύ.
+            answers: ['J’ai [très|vraiment] mal à la gorge.', 'Ma gorge me fait très mal.']
+
+          - id: health-12
+            type: choose
+            from: fr
+            prompt: 'Elle est fatiguée.'
+            choices: [Είναι κουρασμένη., Είναι κουρασμένος., Είμαι κουρασμένη.]
+            answer: Είναι κουρασμένη.
+
+          - id: health-13
+            type: speak
+            text: Με πονάει ο λαιμός και έχω πυρετό.
+            translation: 'J’ai mal à la gorge et j’ai de la fièvre.'
+
+# The unit's graded reading: only words the course has taught so far.
+reading:
+    title: Το καλοκαίρι στην Κρήτη
+    text: |
+        Του χρόνου, τον Αύγουστο, θα πάμε στην Κρήτη. Θα μείνουμε τρεις εβδομάδες στο χωριό της γιαγιάς μου, κοντά στη θάλασσα.
+        Το καλοκαίρι στην Κρήτη κάνει ζέστη και έχει πάντα ήλιο. Δεν βρέχει ποτέ!
+        Θα πάμε με το πλοίο από τον Πειραιά. Εγώ θα αγοράσω τα εισιτήρια.
+        Στο χωριό θα δούμε τη γιαγιά και τον παππού. Η γιαγιά μου μαγειρεύει πολύ ωραία. Θα φάμε ψάρι και σαλάτα στον κήπο, και ο παππούς θα παίξει κιθάρα.
+        Ίσως έρθει και ο φίλος μου ο Νίκος από τη Θεσσαλονίκη. Θέλει να δει την Κρήτη. Θα κολυμπήσουμε στη θάλασσα και θα ταξιδέψουμε στα νησιά με ένα καΐκι.
+        Θα είναι ένα πολύ ωραίο καλοκαίρι!
+
+# The unit test: new sentences from the whole unit.
+test:
+    - id: weather-health-plans-test-01
+      type: choose
+      prompt: Θα ταξιδέψουμε το καλοκαίρι.
+      choices: ['Nous voyagerons en été.', 'Nous avons voyagé en été.', 'Nous voyageons en été.']
+      answer: 'Nous voyagerons en été.'
+
+    - id: weather-health-plans-test-02
+      type: choose
+      from: fr
+      prompt: 'Il fait froid.'
+      choices: [Κάνει κρύο., Έχει κρύο., Είναι κρύο.]
+      answer: Κάνει κρύο.
+
+    - id: weather-health-plans-test-03
+      type: gap
+      text: Αύριο θα ___ την Ακρόπολη.
+      translation: 'Demain, je verrai l’Acropole.'
+      choices: [δω, είδα, βλέπω]
+      answers: [δω]
+
+    - id: weather-health-plans-test-04
+      type: listen
+      mode: pick
+      text: Με πονάει το στομάχι μου.
+      translation: 'J’ai mal à l’estomac.'
+      choices: [Με πονάει το στομάχι μου., Με πονάει το κεφάλι μου., Με πονάνε τα πόδια μου.]
+
+    - id: weather-health-plans-test-05
+      type: listen
+      mode: type
+      text: Τον χειμώνα χιονίζει στο χωριό.
+      translation: 'En hiver, il neige au village.'
+
+    - id: weather-health-plans-test-06
+      type: translate
+      prompt: Θα μείνω στο σπίτι απόψε.
+      answers:
+          ['[Je resterai|Je vais rester] à la maison ce soir.', 'Ce soir, [je resterai|je vais rester] à la maison.']
+
+    - id: weather-health-plans-test-07
+      type: translate
+      from: fr
+      prompt: 'L’an prochain, je voyagerai en Grèce.'
+      answers: [Του χρόνου θα ταξιδέψω στην Ελλάδα., Θα ταξιδέψω στην Ελλάδα του χρόνου.]
+
+    - id: weather-health-plans-test-08
+      type: build
+      from: fr
+      prompt: 'Il va probablement pleuvoir demain.'
+      answer: Μάλλον θα βρέχει αύριο.
+      answers: [Αύριο μάλλον θα βρέχει.]
+      distractors: [ίσως, έχει]
+
+    - id: weather-health-plans-test-09
+      type: translate
+      from: fr
+      prompt: 'Bon rétablissement !'
+      answers: ['Περαστικά!']
+
+    - id: weather-health-plans-test-10
+      type: gap
+      text: Ο Νίκος είναι ___.
+      translation: 'Nikos est fatigué.'
+      choices: [κουρασμένος, κουρασμένη]
+      answers: [κουρασμένος]
