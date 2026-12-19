@@ -1,0 +1,933 @@
+id: what-happened
+title: 'Contar una historia'
+description: 'Decir quién llegó, se fue, entró, salió o cruzó, poner los hechos en orden y contar lo que pasó.'
+cefr: B1
+
+words:
+    - { text: 'прийшо́в', gloss: 'llegó; vino (a pie; un hombre)', lemma: 'прийти́' }
+    - { text: 'прийшла́', gloss: 'llegó; vino (a pie; una mujer)', lemma: 'прийти́' }
+    - { text: 'прийшли́', gloss: 'llegaron; vinieron (a pie; varias personas)', lemma: 'прийти́' }
+    - { text: 'пішо́в', gloss: 'se fue; fue (a pie; un hombre)', lemma: 'піти́' }
+    - { text: 'пішла́', gloss: 'se fue; fue (a pie; una mujer)', lemma: 'піти́' }
+    - { text: 'пішли́', gloss: 'se fueron; fueron (a pie; varias personas)', lemma: 'піти́' }
+    - { text: 'пої́хав', gloss: 'se fue; fue (en vehículo; un hombre)', lemma: 'пої́хати' }
+    - { text: 'пої́хала', gloss: 'se fue; fue (en vehículo; una mujer)', lemma: 'пої́хати' }
+    - { text: 'пої́хали', gloss: 'se fueron; fueron (en vehículo; varias personas)', lemma: 'пої́хати' }
+    - { text: 'ви́йти', gloss: 'salir; bajarse (de un vehículo)' }
+    - { text: 'ви́йшов', gloss: 'salió; se bajó (un hombre)', lemma: 'ви́йти' }
+    - { text: 'ви́йшла', gloss: 'salió; se bajó (una mujer)', lemma: 'ви́йти' }
+    - { text: 'ви́йшли', gloss: 'salieron; se bajaron (varias personas)', lemma: 'ви́йти' }
+    - { text: 'ви́йду', gloss: '(yo) saldré; me bajaré', lemma: 'ви́йти' }
+    - { text: 'до́му', gloss: 'casa (genitivo: з до́му, de casa)', lemma: 'дім' }
+    - { text: 'авто́буса', gloss: 'autobús (genitivo)', lemma: 'авто́бус' }
+    - {
+          text: 'насту́пній',
+          gloss: 'siguiente; próxima (después de на, у; con una palabra femenina)',
+          lemma: 'насту́пний',
+      }
+    - { text: 'насту́пний', gloss: 'siguiente; próximo' }
+    - { text: 'зупи́нці', gloss: 'parada (después de на)', lemma: 'зупи́нка' }
+    - { text: 'приї́хали', gloss: 'llegaron; vinieron (en vehículo; varias personas)', lemma: 'приї́хати' }
+    - { text: 'зайти́', gloss: 'pasar (por un sitio, de camino); entrar' }
+    - { text: 'зайшла́', gloss: 'pasó; entró (una mujer)', lemma: 'зайти́' }
+    - { text: 'зайшо́в', gloss: 'pasó; entró (un hombre)', lemma: 'зайти́' }
+    - { text: 'перейти́', gloss: 'cruzar (a pie)' }
+    - { text: 'перейшла́', gloss: 'cruzó (una mujer)', lemma: 'перейти́' }
+    - { text: 'перейшо́в', gloss: 'cruzó (un hombre)', lemma: 'перейти́' }
+    - { text: 'ву́лицю', gloss: 'calle (como complemento)', lemma: 'ву́лиця' }
+    - { text: 'дійшла́', gloss: 'llegó hasta (a pie; una mujer)', lemma: 'дійти́' }
+    - { text: 'дійшли́', gloss: 'llegaron hasta (a pie; varias personas)', lemma: 'дійти́' }
+    - { text: 'підійти́', gloss: 'acercarse (a)' }
+    - { text: 'підійшо́в', gloss: 'se acercó (a) (un hombre)', lemma: 'підійти́' }
+    - { text: 'підійшла́', gloss: 'se acercó (a) (una mujer)', lemma: 'підійти́' }
+    - { text: 'переї́хати', gloss: 'mudarse; cruzar (en vehículo)' }
+    - { text: 'переї́хала', gloss: 'se mudó (una mujer)', lemma: 'переї́хати' }
+    - { text: 'переї́хали', gloss: 'se mudaron (varias personas)', lemma: 'переї́хати' }
+    - { text: 'ви́їхати', gloss: 'salir; partir (en vehículo)' }
+    - { text: 'ви́їхали', gloss: 'salieron; partieron (en vehículo; varias personas)', lemma: 'ви́їхати' }
+    - { text: 'че́рез', gloss: 'a través de; por; dentro de (con un tiempo futuro: че́рез годи́ну); por culpa de' }
+    - { text: 'по', gloss: 'a por; a buscar (по хліб); por (por la calle, по телефо́ну)' }
+    - { text: 'запита́ти', gloss: 'preguntar' }
+    - { text: 'запита́в', gloss: 'preguntó (un hombre)', lemma: 'запита́ти' }
+    - { text: 'запита́ла', gloss: 'preguntó (una mujer)', lemma: 'запита́ти' }
+    - { text: 'спо́чатку', gloss: 'primero; al principio' }
+    - { text: 'пі́сля', gloss: 'después de' }
+    - { text: 'пе́ред', gloss: 'antes de; delante de' }
+    - { text: 'ра́птом', gloss: 'de repente' }
+    - { text: 'відра́зу', gloss: 'enseguida; en seguida' }
+    - { text: 'робо́ти', gloss: 'trabajo (genitivo)', lemma: 'робо́та' }
+    - { text: 'робо́тою', gloss: 'trabajo (después de з, пе́ред)', lemma: 'робо́та' }
+    - { text: 'обі́ду', gloss: 'almuerzo; comida (genitivo)', lemma: 'обі́д' }
+    - { text: 'вече́рі', gloss: 'cena (genitivo)', lemma: 'вече́ря' }
+    - { text: 'хтось', gloss: 'alguien' }
+    - { text: 'зателефонува́в', gloss: 'llamó (por teléfono; un hombre)', lemma: 'зателефонува́ти' }
+    - { text: 'зателефонува́ла', gloss: 'llamó (por teléfono; una mujer)', lemma: 'зателефонува́ти' }
+    - { text: 'пообі́дати', gloss: 'almorzar; comer (hasta el final)' }
+    - { text: 'пообі́дали', gloss: 'almorzaron; comieron (varias personas)', lemma: 'пообі́дати' }
+    - { text: 'посні́дати', gloss: 'desayunar (hasta el final)' }
+    - { text: 'посні́дала', gloss: 'desayunó (una mujer)', lemma: 'посні́дати' }
+    - { text: 'подиви́лися', gloss: 'vieron (entera; varias personas)', lemma: 'подиви́тися' }
+    - { text: 'поча́тися', gloss: 'empezar; comenzar (algo que empieza solo)' }
+    - { text: 'поча́вся', gloss: 'empezó (con una palabra masculina)', lemma: 'поча́тися' }
+    - { text: 'закі́нчитися', gloss: 'terminar; acabarse' }
+    - { text: 'закі́нчився', gloss: 'terminó (con una palabra masculina)', lemma: 'закі́нчитися' }
+    - { text: 'уве́чері', gloss: 'por la tarde; por la noche' }
+    - { text: 'ста́тися', gloss: 'pasar; ocurrir' }
+    - { text: 'ста́лося', gloss: 'pasó; ocurrió', lemma: 'ста́тися' }
+    - { text: 'ма́ми', gloss: 'mamá (genitivo: до ма́ми, a casa de mamá)', lemma: 'ма́ма' }
+    - { text: 'зайшли́', gloss: 'pasaron; entraron (varias personas)', lemma: 'зайти́' }
+    - { text: 'ста́лася', gloss: 'pasó; ocurrió (con una palabra femenina)', lemma: 'ста́тися' }
+    - { text: 'загуби́ти', gloss: 'perder' }
+    - { text: 'загуби́ла', gloss: 'perdió (una mujer)', lemma: 'загуби́ти' }
+    - { text: 'загуби́в', gloss: 'perdió (un hombre)', lemma: 'загуби́ти' }
+    - { text: 'знайти́', gloss: 'encontrar' }
+    - { text: 'знайшла́', gloss: 'encontró (una mujer)', lemma: 'знайти́' }
+    - { text: 'знайшо́в', gloss: 'encontró (un hombre)', lemma: 'знайти́' }
+    - { text: 'знайшли́', gloss: 'encontraron (varias personas)', lemma: 'знайти́' }
+    - { text: 'забу́ти', gloss: 'olvidar' }
+    - { text: 'забу́ла', gloss: 'olvidó (una mujer)', lemma: 'забу́ти' }
+    - { text: 'забу́в', gloss: 'olvidó (un hombre)', lemma: 'забу́ти' }
+    - { text: 'запізни́тися', gloss: 'llegar tarde; perder (un tren)' }
+    - { text: 'запізни́лася', gloss: 'llegó tarde (una mujer)', lemma: 'запізни́тися' }
+    - { text: 'запізни́вся', gloss: 'llegó tarde (un hombre)', lemma: 'запізни́тися' }
+    - { text: 'ща́стя', gloss: 'felicidad; suerte' }
+    - { text: 'на ща́стя', gloss: 'por suerte; afortunadamente' }
+    - { text: 'гара́зд', gloss: 'bien; de acuerdo; vale' }
+    - { text: 'вибача́йте', gloss: 'perdone; disculpe (de usted o a varios)' }
+    - { text: 'запізни́лися', gloss: 'llegaron tarde; perdieron (un tren; varias personas)', lemma: 'запізни́тися' }
+    - { text: 'удо́ма', gloss: 'en casa (después de consonante; вдо́ма)' }
+    - { text: 'учо́ра', gloss: 'ayer (después de consonante; вчо́ра)' }
+    - { text: 'поча́ти', gloss: 'empezar; comenzar (algo)' }
+    - { text: 'почала́', gloss: 'empezó (una mujer)', lemma: 'поча́ти' }
+    - { text: 'поча́в', gloss: 'empezó (un hombre)', lemma: 'поча́ти' }
+    - { text: 'закі́нчилося', gloss: 'terminó (con una palabra neutra)', lemma: 'закі́нчитися' }
+    - { text: 'вирі́шити', gloss: 'decidir' }
+    - { text: 'вирі́шила', gloss: 'decidió (una mujer)', lemma: 'вирі́шити' }
+    - { text: 'вирі́шив', gloss: 'decidió (un hombre)', lemma: 'вирі́шити' }
+    - { text: 'вирі́шили', gloss: 'decidieron (varias personas)', lemma: 'вирі́шити' }
+    - { text: 'дізна́тися', gloss: 'enterarse; averiguar' }
+    - { text: 'дізна́лася', gloss: 'se enteró (una mujer)', lemma: 'дізна́тися' }
+    - { text: 'зустрі́ти', gloss: 'encontrarse con; ver (por casualidad)' }
+    - { text: 'зустрі́ла', gloss: 'se encontró con (una mujer)', lemma: 'зустрі́ти' }
+    - { text: 'зустрі́в', gloss: 'se encontró con (un hombre)', lemma: 'зустрі́ти' }
+    - { text: 'зрозумі́ти', gloss: 'entender; darse cuenta' }
+    - { text: 'зрозумі́ла', gloss: 'entendió; se dio cuenta (una mujer)', lemma: 'зрозумі́ти' }
+    - { text: 'зрозумі́в', gloss: 'entendió; se dio cuenta (un hombre)', lemma: 'зрозумі́ти' }
+    - { text: 'сі́сти', gloss: 'sentarse; subir (a un autobús, a un tren)' }
+    - { text: 'сі́ла', gloss: 'se sentó; subió (una mujer)', lemma: 'сі́сти' }
+    - { text: 'сів', gloss: 'se sentó; subió (un hombre)', lemma: 'сі́сти' }
+    - { text: 'зали́шитися', gloss: 'quedarse' }
+    - { text: 'поча́лося', gloss: 'empezó (con una palabra neutra)', lemma: 'поча́тися' }
+    - { text: 'засну́в', gloss: 'se durmió (un hombre)', lemma: 'засну́ти' }
+    - { text: 'засну́ти', gloss: 'dormirse' }
+    - { text: 'уро́к', gloss: 'clase; lección' }
+    - { text: 'ціка́ва', gloss: 'interesante (con una palabra femenina)', lemma: 'ціка́вий' }
+    - { text: 'ціка́вий', gloss: 'interesante' }
+    - { text: 'істо́рія', gloss: 'historia' }
+    - { text: 'люде́й', gloss: 'gente; personas (genitivo)', lemma: 'лю́ди' }
+    - { text: 'ста́нція', gloss: 'estación (de metro)' }
+    - { text: 'ста́нції', gloss: 'estación (después de на)', lemma: 'ста́нція' }
+    - { text: 'ста́нцію', gloss: 'estación (hacia dónde, después de на)', lemma: 'ста́нція' }
+    - { text: 'телефо́на', gloss: 'teléfono (genitivo)', lemma: 'телефо́н' }
+    - { text: 'поду́мати', gloss: 'pensar (un momento)' }
+    - { text: 'поду́мала', gloss: 'pensó (una mujer)', lemma: 'поду́мати' }
+    - { text: 'по́друзі', gloss: 'amiga (dativo: a una amiga)', lemma: 'по́друга' }
+    - { text: 'каси́рки', gloss: 'cajera (después de до)', lemma: 'каси́рка' }
+    - { text: 'ваго́ні', gloss: 'vagón (después de в, у)', lemma: 'ваго́н' }
+    - { text: 'трима́ти', gloss: 'sostener; tener; guardar' }
+    - { text: 'трима́ю', gloss: '(yo) tengo; guardo', lemma: 'трима́ти' }
+    - { text: 'су́мці', gloss: 'bolso (después de в, у)', lemma: 'су́мка' }
+    - { text: 'зна́чить', gloss: 'entonces; o sea' }
+    - { text: 'мої́й', gloss: 'mi (después de в, на; con una palabra femenina)', lemma: 'мій' }
+    - { text: 'зустрі́лися', gloss: 'se encontraron; quedaron (varias personas)', lemma: 'зустрі́тися' }
+    - { text: 'зустрі́тися', gloss: 'encontrarse; quedar (dos o más personas)' }
+    - { text: 'пи́ли', gloss: 'bebían; tomaron (varias personas)', lemma: 'пи́ти' }
+    - { text: 'подя́кувати', gloss: 'dar las gracias; agradecer' }
+    - { text: 'подя́кувала', gloss: 'dio las gracias (una mujer)', lemma: 'подя́кувати' }
+
+lessons:
+    - id: came-and-left
+      title: 'Llegar e irse'
+      tip: 'El español tiene verbos distintos para «llegar», «salir», «irse»; el ucraniano pone un prefijo al verbo de movimiento, que le da la dirección y lo hace perfectivo: при- es llegar, ви́- salir, по- ponerse en camino. A pie, el pasado acaba en -йшо́в, -йшла́, -йшли́: Вона́ прийшла́ о шо́стій, «llegó a las seis»; Він пішо́в додо́му, «se fue a casa». En vehículo se forman con ї́хати: приї́хала, пої́хала. Ви́- siempre lleva el acento: ви́йшла.'
+      words:
+          [
+              'прийшо́в',
+              'прийшла́',
+              'прийшли́',
+              'пішо́в',
+              'пішла́',
+              'пішли́',
+              'пої́хав',
+              'пої́хала',
+              'пої́хали',
+              'ви́йти',
+              'ви́йшов',
+              'ви́йшла',
+              'ви́йшли',
+              'ви́йду',
+              'до́му',
+              'авто́буса',
+              'насту́пній',
+              'насту́пний',
+              'зупи́нці',
+              'приї́хали',
+          ]
+      exercises:
+          - id: came-and-left-01
+            type: choose
+            prompt: 'Вона́ прийшла́ о шо́стій.'
+            choices: ['Llegó a las seis.', 'Se fue a las seis.', 'Llegará a las seis.']
+            answer: 'Llegó a las seis.'
+
+          - id: came-and-left-02
+            type: gap
+            text: 'Він ___ додо́му о деся́тій ве́чора.'
+            translation: 'Se fue a casa a las diez de la noche.'
+            choices: ['пішла́', 'пішо́в', 'іде́']
+            answers: ['пішо́в']
+
+          - id: came-and-left-03
+            type: gap
+            text: 'Я ___ з до́му о во́сьмій.'
+            translation: 'Salí de casa a las ocho. (habla una mujer)'
+            choices: ['ви́йшов', 'ви́йду', 'ви́йшла']
+            answers: ['ви́йшла']
+
+          - id: came-and-left-04
+            type: match
+            pairs:
+                - ['прийти́', 'venir; llegar']
+                - ['піти́', 'irse']
+                - ['ви́йти', 'salir']
+                - ['пої́хати', 'irse (en vehículo)']
+                - ['додо́му', 'a casa']
+
+          - id: came-and-left-05
+            type: translate
+            from: uk
+            prompt: 'Дру́зі прийшли́ о сьо́мій, а пішли́ пі́зно вночі́.'
+            answers:
+                [
+                    '[Mis |Nuestros |Los |]amigos [llegaron|vinieron] a las siete y se fueron [tarde por la noche|a altas horas de la noche|muy tarde].',
+                    '[Mis |Nuestros |Los |]amigos [llegaron|vinieron] a las siete, pero se fueron [tarde por la noche|a altas horas de la noche|muy tarde].',
+                ]
+
+          - id: came-and-left-06
+            type: translate
+            from: es
+            prompt: 'Él se fue a Leópolis en tren.'
+            answers:
+                [
+                    'Він пої́хав до Льво́ва по́їздом.',
+                    'Він пої́хав у Львів по́їздом.',
+                    'Він пої́хав по́їздом до Льво́ва.',
+                    'Він пої́хав по́їздом у Львів.',
+                    'По́їздом він пої́хав до Льво́ва.',
+                ]
+
+          - id: came-and-left-07
+            type: listen
+            mode: pick
+            text: 'Ми ви́йшли з метро́ в це́нтрі.'
+            translation: 'Salimos del metro en el centro.'
+            choices: ['Ми ви́йшли з метро́ в це́нтрі.', 'Ми ви́йшли з авто́буса в це́нтрі.', 'Ми пішли́ в метро́ в це́нтрі.']
+
+          - id: came-and-left-08
+            type: build
+            from: es
+            prompt: 'Me bajo en la próxima parada.'
+            answer: 'Я ви́йду на насту́пній зупи́нці.'
+            answers: ['На насту́пній зупи́нці я ви́йду.']
+            distractors: ['ви́йшла', 'зупи́нки']
+
+          - id: came-and-left-09
+            type: translate
+            from: es
+            prompt: 'Olena ya se ha ido. (a pie)'
+            answers: ['Оле́на вже пішла́.', 'Оле́на пішла́ вже.']
+
+          - id: came-and-left-10
+            type: choose
+            from: es
+            prompt: 'Llegaron en coche.'
+            choices: ['Вони́ прийшли́ маши́ною.', 'Вони́ приї́хали маши́ною.', 'Вони́ пої́хали маши́ною.']
+            answer: 'Вони́ приї́хали маши́ною.'
+
+          - id: came-and-left-11
+            type: speak
+            text: 'Е́мма прийшла́ додо́му пі́зно.'
+            translation: 'Emma llegó tarde a casa.'
+
+    - id: in-and-across
+      title: 'Entrar, cruzar, acercarse'
+      tip: 'Más prefijos: за- es pasar por un sitio de camino (зайти́ в магази́н, «pasar por la tienda»), пере- cruzar (перейти́ ву́лицю: «cruzar la calle», sin preposición, como en español), ді- llegar hasta (дійти́ до вокза́лу) y під- acercarse a alguien (підійти́ до ме́не). Переї́хати es también «mudarse»: Ми переї́хали в Ки́їв. Че́рез es «a través de», y con un tiempo futuro «dentro de»: че́рез годи́ну, «dentro de una hora». No lo confundas con тому́, «hace».'
+      words:
+          [
+              'зайти́',
+              'зайшла́',
+              'зайшо́в',
+              'перейти́',
+              'перейшла́',
+              'перейшо́в',
+              'ву́лицю',
+              'дійшла́',
+              'дійшли́',
+              'підійти́',
+              'підійшо́в',
+              'підійшла́',
+              'переї́хати',
+              'переї́хала',
+              'переї́хали',
+              'ви́їхати',
+              'ви́їхали',
+              'че́рез',
+              'по',
+              'запита́ти',
+              'запита́в',
+              'запита́ла',
+          ]
+      exercises:
+          - id: in-and-across-01
+            type: choose
+            prompt: 'Я зайшла́ в магази́н по хліб.'
+            choices: ['Salí de la tienda con pan.', 'Voy a la tienda a por pan.', 'Pasé por la tienda a comprar pan.']
+            answer: 'Pasé por la tienda a comprar pan.'
+
+          - id: in-and-across-02
+            type: gap
+            text: 'Він ___ ву́лицю і пішо́в у парк.'
+            translation: 'Cruzó la calle y se fue al parque.'
+            choices: ['перейшо́в', 'перейшла́', 'зайшо́в']
+            answers: ['перейшо́в']
+
+          - id: in-and-across-03
+            type: gap
+            text: 'Ми ___ в Ки́їв два ро́ки тому́.'
+            translation: 'Nos mudamos a Kiev hace dos años.'
+            choices: ['переї́хала', 'переї́хали', 'ви́їхали']
+            answers: ['переї́хали']
+
+          - id: in-and-across-04
+            type: match
+            pairs:
+                - ['зайти́', 'pasar (por un sitio)']
+                - ['перейти́', 'cruzar']
+                - ['дійти́', 'llegar hasta']
+                - ['підійти́', 'acercarse a']
+                - ['переї́хати', 'mudarse']
+
+          - id: in-and-across-05
+            type: translate
+            from: uk
+            prompt: 'До ме́не підійшо́в чолові́к і запита́в, котра́ годи́на.'
+            answers:
+                [
+                    'Un [hombre|señor] se me acercó y me preguntó [qué hora era|la hora].',
+                    'Un [hombre|señor] se acercó a mí y me preguntó [qué hora era|la hora].',
+                    'Se me acercó un [hombre|señor] y me preguntó [qué hora era|la hora].',
+                    'Un [hombre|señor] se me acercó y preguntó [qué hora era|la hora].',
+                ]
+
+          - id: in-and-across-06
+            type: translate
+            from: es
+            prompt: 'Salimos temprano por la mañana. (en coche)'
+            answers:
+                [
+                    'Ми ви́їхали ра́но вра́нці.',
+                    'Ми ви́їхали вра́нці ра́но.',
+                    'Вра́нці ми ви́їхали ра́но.',
+                    'Ми ра́но вра́нці ви́їхали.',
+                ]
+
+          - id: in-and-across-07
+            type: listen
+            mode: pick
+            text: 'Че́рез годи́ну ми бу́демо вдо́ма.'
+            translation: 'Dentro de una hora estaremos en casa.'
+            choices: ['За годи́ну ми бу́демо вдо́ма.', 'Че́рез годи́ну ми були́ вдо́ма.', 'Че́рез годи́ну ми бу́демо вдо́ма.']
+
+          - id: in-and-across-08
+            type: build
+            from: es
+            prompt: 'Llegamos a la estación en diez minutos. (a pie)'
+            answer: 'Ми дійшли́ до вокза́лу за де́сять хвили́н.'
+            answers: ['За де́сять хвили́н ми дійшли́ до вокза́лу.']
+            distractors: ['че́рез', 'вокза́лі']
+
+          - id: in-and-across-09
+            type: translate
+            from: es
+            prompt: 'Ella se mudó a Leópolis hace un año.'
+            answers:
+                [
+                    'Вона́ переї́хала [у|в] Львів рік тому́.',
+                    'Вона́ переї́хала до Льво́ва рік тому́.',
+                    'Рік тому́ вона́ переї́хала [у|в] Львів.',
+                    'Рік тому́ вона́ переї́хала до Льво́ва.',
+                ]
+            reject: ['приї́хала']
+
+          - id: in-and-across-10
+            type: translate
+            from: uk
+            prompt: 'Ти мо́жеш зайти́ до ме́не за́втра?'
+            answers:
+                [
+                    '¿Puedes pasar por mi casa mañana?',
+                    '¿Puedes pasarte [por mi casa |]mañana?',
+                    '¿Puedes venir a mi casa mañana?',
+                    '¿Puedes pasar mañana por mi casa?',
+                    '¿Puedes venir a verme mañana?',
+                    '¿Puedes pasarte mañana por mi casa?',
+                ]
+
+          - id: in-and-across-11
+            type: choose
+            from: es
+            prompt: 'Ella cruzó la calle.'
+            choices: ['Вона́ перейшла́ ву́лицю.', 'Вона́ перейшо́в ву́лицю.', 'Вона́ перейшла́ ву́лиця.']
+            answer: 'Вона́ перейшла́ ву́лицю.'
+
+          - id: in-and-across-12
+            type: speak
+            text: 'Я переї́хала в Ки́їв мі́сяць тому́.'
+            translation: 'Me mudé a Kiev hace un mes.'
+            answers:
+                ['Я переї́хав у Ки́їв мі́сяць тому́.', 'Я переї́хав в Ки́їв мі́сяць тому́.', 'Я переї́хала у Ки́їв мі́сяць тому́.']
+
+    - id: first-then
+      title: 'Primero, luego, de repente'
+      tip: 'Un relato necesita su orden: спо́чатку, «primero»; по́тім, «luego»; пі́сля con genitivo, «después de» (пі́сля робо́ти, пі́сля обі́ду); пе́ред con instrumental, «antes de» (пе́ред робо́тою). Ра́птом es «de repente» y відра́зу «enseguida». El reparto es casi el del español: los hechos que se suceden, que en español van en indefinido, van en perfectivo; el fondo, que en español va en imperfecto, va en imperfectivo: Я чита́ла, і ра́птом хтось зателефонува́в, «estaba leyendo y de repente llamó alguien».'
+      words:
+          [
+              'спо́чатку',
+              'пі́сля',
+              'пе́ред',
+              'ра́птом',
+              'відра́зу',
+              'робо́ти',
+              'робо́тою',
+              'обі́ду',
+              'вече́рі',
+              'хтось',
+              'зателефонува́в',
+              'зателефонува́ла',
+              'пообі́дати',
+              'пообі́дали',
+              'посні́дати',
+              'посні́дала',
+              'подиви́лися',
+              'поча́тися',
+              'поча́вся',
+              'закі́нчитися',
+              'закі́нчився',
+              'уве́чері',
+          ]
+      exercises:
+          - id: first-then-01
+            type: choose
+            prompt: 'Спо́чатку ми пообі́дали, а по́тім пішли́ в парк.'
+            choices:
+                ['Después del parque comimos.', 'Primero comimos y luego fuimos al parque.', 'Comimos en el parque.']
+            answer: 'Primero comimos y luego fuimos al parque.'
+
+          - id: first-then-02
+            type: gap
+            text: '___ робо́ти я зайшла́ в магази́н.'
+            translation: 'Después del trabajo pasé por la tienda.'
+            choices: ['Пе́ред', 'Спо́чатку', 'Пі́сля']
+            answers: ['Пі́сля']
+
+          - id: first-then-03
+            type: gap
+            text: 'Я чита́ла, і ___ хтось зателефонува́в.'
+            translation: 'Estaba leyendo y de repente llamó alguien.'
+            choices: ['ра́птом', 'спо́чатку', 'пі́сля']
+            answers: ['ра́птом']
+
+          - id: first-then-04
+            type: match
+            pairs:
+                - ['спо́чатку', 'primero']
+                - ['по́тім', 'luego']
+                - ['пі́сля', 'después de']
+                - ['пе́ред', 'antes de']
+                - ['ра́птом', 'de repente']
+
+          - id: first-then-05
+            type: translate
+            from: uk
+            prompt: 'Пе́ред робо́тою я за́вжди пʼю ка́ву.'
+            answers:
+                [
+                    'Antes del trabajo siempre [tomo|bebo] [café|un café].',
+                    'Siempre [tomo|bebo] [café|un café] antes del trabajo.',
+                    'Antes de ir a trabajar siempre [tomo|bebo] [café|un café].',
+                    'Siempre [tomo|bebo] [café|un café] antes de ir a trabajar.',
+                    'Antes de trabajar siempre [tomo|bebo] [café|un café].',
+                ]
+
+          - id: first-then-06
+            type: translate
+            from: es
+            prompt: 'Después de comer fuimos a dar un paseo.'
+            answers:
+                [
+                    'Пі́сля обі́ду ми гуля́ли.',
+                    'Пі́сля обі́ду ми пішли́ гуля́ти.',
+                    'Ми гуля́ли пі́сля обі́ду.',
+                    'Ми пішли́ гуля́ти пі́сля обі́ду.',
+                ]
+
+          - id: first-then-07
+            type: listen
+            mode: pick
+            text: 'Він відра́зу зателефонува́в ма́мі.'
+            translation: 'Llamó a su madre enseguida.'
+            choices:
+                [
+                    'Він по́тім зателефонува́в ма́мі.',
+                    'Він відра́зу зателефонува́в ма́мі.',
+                    'Він відра́зу зателефонува́в та́тові.',
+                ]
+
+          - id: first-then-08
+            type: build
+            from: es
+            prompt: 'Primero desayuné y luego me fui a trabajar. (habla una mujer)'
+            answer: 'Спо́чатку я посні́дала, по́тім пішла́ на робо́ту.'
+            distractors: ['пішо́в', 'робо́ти']
+
+          - id: first-then-09
+            type: translate
+            from: es
+            prompt: 'Alguien llamó por la tarde.'
+            answers: ['Вве́чері хтось зателефонува́в.', 'Хтось зателефонува́в уве́чері.', 'Хтось зателефонува́в вве́чері.']
+
+          - id: first-then-10
+            type: translate
+            from: uk
+            prompt: 'Пі́сля вече́рі ми ра́зом подиви́лися фільм.'
+            answers:
+                [
+                    'Después de cenar vimos una película juntos.',
+                    'Después de la cena vimos una película juntos.',
+                    'Vimos una película juntos después de [cenar|la cena].',
+                    'Después de [cenar|la cena] vimos juntos una película.',
+                ]
+
+          - id: first-then-11
+            type: choose
+            from: es
+            prompt: 'De repente empezó a llover.'
+            choices: ['Спо́чатку поча́вся дощ.', 'Ра́птом закі́нчився дощ.', 'Ра́птом поча́вся дощ.']
+            answer: 'Ра́птом поча́вся дощ.'
+
+          - id: first-then-12
+            type: speak
+            text: 'Спо́чатку ми пішли́ в музе́й, а по́тім в кафе́.'
+            translation: 'Primero fuimos al museo y luego a una cafetería.'
+
+    - id: lost-and-found
+      title: '¿Qué pasó?'
+      tip: 'Що ста́лося? es «¿Qué ha pasado?» o «¿Qué pasó?», y la respuesta suele ir en perfectivo: Я загуби́ла ключі́, «he perdido las llaves»; Я забу́в па́спорт, «se me olvidó el pasaporte». El ucraniano no tiene ese «se me» del español: quien olvida o pierde es el sujeto, я. Encontrar, perder y llegar tarde: знайти́, загуби́ти, запізни́тися; запізни́тися на по́їзд es «perder el tren». На ща́стя es «por suerte», на жаль «por desgracia», y Все гара́зд «todo está bien».'
+      words:
+          [
+              'ста́тися',
+              'ста́лося',
+              'ма́ми',
+              'зайшли́',
+              'ста́лася',
+              'загуби́ти',
+              'загуби́ла',
+              'загуби́в',
+              'знайти́',
+              'знайшла́',
+              'знайшо́в',
+              'знайшли́',
+              'забу́ти',
+              'забу́ла',
+              'забу́в',
+              'запізни́тися',
+              'запізни́лася',
+              'запізни́вся',
+              'ща́стя',
+              'на ща́стя',
+              'гара́зд',
+              'вибача́йте',
+              'запізни́лися',
+              'удо́ма',
+              'учо́ра',
+          ]
+      exercises:
+          - id: lost-and-found-01
+            type: choose
+            prompt: 'Що ста́лося?'
+            choices: ['¿Qué ha pasado?', '¿Qué va a pasar?', '¿Quién es?']
+            answer: '¿Qué ha pasado?'
+
+          - id: lost-and-found-02
+            type: gap
+            text: 'Я ___ ключі́! Де вони́?'
+            translation: '¡He perdido las llaves! ¿Dónde están? (habla una mujer)'
+            choices: ['знайшла́', 'загуби́ла', 'загуби́в']
+            answers: ['загуби́ла']
+
+          - id: lost-and-found-03
+            type: gap
+            text: '___, я знайшо́в па́спорт.'
+            translation: 'Por suerte, encontré el pasaporte.'
+            choices: ['На жаль', 'На ща́стя']
+            answers: ['На ща́стя']
+
+          - id: lost-and-found-04
+            type: match
+            pairs:
+                - ['загуби́ти', 'perder']
+                - ['знайти́', 'encontrar']
+                - ['забу́ти', 'olvidar']
+                - ['запізни́тися', 'llegar tarde']
+                - ['на ща́стя', 'por suerte']
+
+          - id: lost-and-found-05
+            type: translate
+            from: uk
+            prompt: 'Вибача́йте, я запізни́лася.'
+            answers:
+                [
+                    '[Perdón|Disculpe|Perdone|Lo siento], llego tarde.',
+                    '[Perdón|Disculpe|Perdone|Lo siento], he llegado tarde.',
+                    '[Perdón|Disculpe|Perdone|Lo siento], llegué tarde.',
+                    '[Perdón|Disculpe|Perdone] por llegar tarde.',
+                    'Siento llegar tarde.',
+                    '[Perdón|Disculpe|Perdone] por el retraso.',
+                ]
+
+          - id: lost-and-found-06
+            type: translate
+            from: es
+            prompt: 'Él olvidó el pasaporte en casa.'
+            answers:
+                [
+                    'Він забу́в па́спорт удо́ма.',
+                    'Він забу́в па́спорт вдо́ма.',
+                    'Він забу́в свій па́спорт удо́ма.',
+                    'Він забу́в свій па́спорт вдо́ма.',
+                    'Па́спорт він забу́в удо́ма.',
+                    'Па́спорт він забу́в вдо́ма.',
+                ]
+
+          - id: lost-and-found-07
+            type: listen
+            mode: pick
+            text: 'Ми запізни́лися на по́їзд.'
+            translation: 'Perdimos el tren.'
+            choices: ['Ми запізни́лися на по́їзд.', 'Ми запізни́лися на авто́бус.', 'Ми приї́хали на по́їзд.']
+
+          - id: lost-and-found-08
+            type: build
+            from: es
+            prompt: 'Por suerte, todo está bien.'
+            answer: 'На ща́стя, все гара́зд.'
+            answers: ['Все гара́зд, на ща́стя.']
+            distractors: ['жаль', 'ста́лося']
+
+          - id: lost-and-found-09
+            type: translate
+            from: es
+            prompt: '¿Qué pasó ayer?'
+            answers: ['Що ста́лося вчо́ра?', 'Що вчо́ра ста́лося?', 'Вчо́ра що ста́лося?', 'Що ста́лося учо́ра?']
+
+          - id: lost-and-found-10
+            type: translate
+            from: uk
+            prompt: 'Окса́на знайшла́ мій телефо́н у кафе́.'
+            answers:
+                [
+                    'Oksana encontró mi [teléfono|móvil|celular] en la cafetería.',
+                    'Oksana encontró mi [teléfono|móvil|celular] en el café.',
+                    'Oksana ha encontrado mi [teléfono|móvil|celular] en [la cafetería|el café].',
+                ]
+
+          - id: lost-and-found-11
+            type: choose
+            from: es
+            prompt: '¡Se me olvidó! (habla una mujer)'
+            choices: ['Я забу́в!', 'Я забу́ла!', 'Я загуби́ла!']
+            answer: 'Я забу́ла!'
+
+          - id: lost-and-found-12
+            type: speak
+            text: 'На жаль, я загуби́в квито́к.'
+            translation: 'Por desgracia, he perdido el billete.'
+            answers: ['На жаль, я загуби́ла квито́к.']
+
+    - id: the-story
+      title: 'Cómo terminó todo'
+      tip: 'Unos pocos verbos sostienen un relato: поча́ти, «empezar algo», y поча́тися, закі́нчитися para lo que empieza y acaba solo (Фільм поча́вся о во́сьмій, «la película empezó a las ocho»); вирі́шити, «decidir»; дізна́тися, «enterarse»; зустрі́ти, «encontrarse con alguien»; y зрозумі́ти, «darse cuenta». El -ся de поча́тися se parece al «se» de «se acabó»: el pasado lo conserva, поча́вся, почала́ся, поча́лося, y concuerda con lo que empieza.'
+      words:
+          [
+              'поча́ти',
+              'почала́',
+              'поча́в',
+              'закі́нчилося',
+              'вирі́шити',
+              'вирі́шила',
+              'вирі́шив',
+              'вирі́шили',
+              'дізна́тися',
+              'дізна́лася',
+              'зустрі́ти',
+              'зустрі́ла',
+              'зустрі́в',
+              'зрозумі́ти',
+              'зрозумі́ла',
+              'зрозумі́в',
+              'сі́сти',
+              'сі́ла',
+              'сів',
+              'зали́шитися',
+              'поча́лося',
+              'засну́в',
+              'засну́ти',
+              'уро́к',
+              'ціка́ва',
+              'ціка́вий',
+              'істо́рія',
+              'люде́й',
+              'ста́нція',
+              'ста́нції',
+              'ста́нцію',
+              'телефо́на',
+              'поду́мати',
+              'поду́мала',
+              'по́друзі',
+              'каси́рки',
+              'ваго́ні',
+              'трима́ти',
+              'трима́ю',
+              'су́мці',
+              'зна́чить',
+              'мої́й',
+              'зустрі́лися',
+              'зустрі́тися',
+              'пи́ли',
+              'подя́кувати',
+              'подя́кувала',
+          ]
+      exercises:
+          - id: the-story-01
+            type: choose
+            prompt: 'Фільм поча́вся о во́сьмій.'
+            choices:
+                [
+                    'La película terminó a las ocho.',
+                    'Mañana la película empieza a las ocho.',
+                    'La película empezó a las ocho.',
+                ]
+            answer: 'La película empezó a las ocho.'
+
+          - id: the-story-02
+            type: gap
+            text: 'Я сі́ла в авто́бус і ___ чита́ти.'
+            translation: 'Me subí al autobús y empecé a leer.'
+            choices: ['почала́', 'поча́в', 'поча́вся']
+            answers: ['почала́']
+
+          - id: the-story-03
+            type: gap
+            text: 'Учо́ра я ___ Тара́са в метро́.'
+            translation: 'Ayer me encontré con Taras en el metro. (habla una mujer)'
+            choices: ['зустрі́в', 'зустрі́ла', 'знайшла́']
+            answers: ['зустрі́ла']
+
+          - id: the-story-04
+            type: match
+            pairs:
+                - ['поча́ти', 'empezar']
+                - ['закі́нчитися', 'terminar']
+                - ['вирі́шити', 'decidir']
+                - ['дізна́тися', 'enterarse']
+                - ['зустрі́ти', 'encontrarse con']
+
+          - id: the-story-05
+            type: translate
+            from: uk
+            prompt: 'Ми вирі́шили пої́хати в Карпа́ти.'
+            answers:
+                [
+                    '[Decidimos|Hemos decidido] ir a los Cárpatos.',
+                    '[Decidimos|Hemos decidido] irnos a los Cárpatos.',
+                    '[Decidimos|Hemos decidido] hacer un viaje a los Cárpatos.',
+                ]
+
+          - id: the-story-06
+            type: translate
+            from: es
+            prompt: 'Entonces me di cuenta de que ya era tarde. (habla una mujer)'
+            answers:
+                [
+                    '[Тоді́|По́тім] я зрозумі́ла, що вже пі́зно.',
+                    '[Тоді́|По́тім] я зрозумі́ла, що було́ пі́зно.',
+                    '[Тоді́|По́тім] я зрозумі́ла, що вже було́ пі́зно.',
+                ]
+
+          - id: the-story-07
+            type: listen
+            mode: pick
+            text: 'Він ви́йшов з авто́буса і пішо́в додо́му.'
+            translation: 'Se bajó del autobús y se fue a casa.'
+            choices:
+                [
+                    'Він сів в авто́бус і пої́хав додо́му.',
+                    'Вона́ ви́йшла з авто́буса і пішла́ додо́му.',
+                    'Він ви́йшов з авто́буса і пішо́в додо́му.',
+                ]
+
+          - id: the-story-08
+            type: build
+            from: es
+            prompt: '¿Cómo terminó todo?'
+            answer: 'Як все закі́нчилося?'
+            answers: ['Як закі́нчилося все?']
+            distractors: ['закі́нчився', 'поча́лося']
+
+          - id: the-story-09
+            type: translate
+            from: es
+            prompt: 'Ella se enteró de eso ayer.'
+            answers:
+                [
+                    'Вона́ дізна́лася про це вчо́ра.',
+                    'Вона́ дізна́лася про це учо́ра.',
+                    'Вчо́ра вона́ дізна́лася про це.',
+                    'Про це вона́ дізна́лася вчо́ра.',
+                ]
+
+          - id: the-story-10
+            type: translate
+            from: uk
+            prompt: 'Він сів у по́їзд і відра́зу засну́в.'
+            answers:
+                [
+                    'Se subió al tren y se durmió [enseguida|en seguida|inmediatamente|en el acto].',
+                    'Se subió al tren y [enseguida|en seguida|inmediatamente] se durmió.',
+                    '[Él |]subió al tren y se durmió [enseguida|en seguida|inmediatamente].',
+                    'Se subió al tren y se quedó dormido [enseguida|en seguida|inmediatamente].',
+                ]
+
+          - id: the-story-11
+            type: choose
+            from: es
+            prompt: 'La clase terminó.'
+            choices: ['Уро́к закі́нчився.', 'Уро́к закі́нчилося.', 'Уро́к поча́вся.']
+            answer: 'Уро́к закі́нчився.'
+
+          - id: the-story-12
+            type: speak
+            text: 'На ща́стя, все закі́нчилося до́бре.'
+            translation: 'Por suerte, todo terminó bien.'
+
+reading:
+    title: 'Телефо́н у метро́'
+    text: |
+        Учо́ра зі мно́ю ста́лася ціка́ва істо́рія.
+        Вра́нці я ви́йшла з до́му о во́сьмій і пішла́ до метро́. У метро́ було́ бага́то люде́й. Я сі́ла у ваго́н і почала́ писа́ти по́друзі. На ста́нції «Хреща́тик» я ви́йшла, перейшла́ ву́лицю і зайшла́ в кафе́ по ка́ву.
+        Там я ра́птом зрозумі́ла, що в ме́не нема́є телефо́на! Спо́чатку я поду́мала, що забу́ла телефо́н удо́ма. Але́ ні: в метро́ я ще писа́ла по́друзі. Зна́чить, я загуби́ла телефо́н у ваго́ні.
+        Я відра́зу пішла́ наза́д на ста́нцію і підійшла́ до каси́рки.
+        — До́брий день! Я загуби́ла телефо́н. Він чо́рний і ду́же стари́й.
+        — Чо́рний? Ось він! Одна́ жі́нка знайшла́ телефо́н у ваго́ні пʼять хвили́н тому́.
+        Я була́ ду́же ра́да і подя́кувала їй. А по́тім я дізна́лася, що ця жі́нка — вчи́телька, і вона́ живе́ на мої́й ву́лиці. Ми вже зустрі́лися ще раз, у па́рку, і ра́зом пи́ли ка́ву.
+        На ща́стя, все закі́нчилося до́бре. Тепе́р у метро́ я за́вжди трима́ю телефо́н у су́мці. А на робо́ту я, звича́йно, запізни́лася.
+
+test:
+    - id: what-happened-test-01
+      type: choose
+      prompt: 'Вона́ вже пішла́ додо́му.'
+      choices: ['Ahora se va a casa.', 'Ya se ha ido a casa.', 'Acaba de llegar a casa.']
+      answer: 'Ya se ha ido a casa.'
+
+    - id: what-happened-test-02
+      type: gap
+      text: 'Він ___ ву́лицю і зайшо́в у банк.'
+      translation: 'Cruzó la calle y entró en el banco.'
+      choices: ['перейшла́', 'прийшо́в', 'перейшо́в']
+      answers: ['перейшо́в']
+
+    - id: what-happened-test-03
+      type: translate
+      from: uk
+      prompt: 'Пі́сля робо́ти я зайшла́ до ма́ми.'
+      answers:
+          [
+              'Después del trabajo pasé por casa de [mi madre|mi mamá|mamá].',
+              'Después del trabajo fui a ver a [mi madre|mi mamá|mamá].',
+              'Después del trabajo me pasé por casa de [mi madre|mi mamá|mamá].',
+              'Después del trabajo visité a [mi madre|mi mamá|mamá].',
+              'Después de trabajar pasé por casa de [mi madre|mi mamá|mamá].',
+          ]
+
+    - id: what-happened-test-04
+      type: translate
+      from: es
+      prompt: 'Nos mudamos a Kiev hace un año.'
+      answers:
+          [
+              'Ми переї́хали [в|у] Ки́їв рік тому́.',
+              'Ми переї́хали до Ки́єва рік тому́.',
+              'Рік тому́ ми переї́хали [в|у] Ки́їв.',
+              'Рік тому́ ми переї́хали до Ки́єва.',
+          ]
+
+    - id: what-happened-test-05
+      type: gap
+      text: '___ я поду́мала, що забу́ла ключі́.'
+      translation: 'Al principio pensé que había olvidado las llaves.'
+      choices: ['Спо́чатку', 'Пі́сля', 'Пе́ред']
+      answers: ['Спо́чатку']
+
+    - id: what-happened-test-06
+      type: listen
+      mode: pick
+      text: 'Що ста́лося в метро́?'
+      translation: '¿Qué ha pasado en el metro?'
+      choices: ['Що ста́лося в кафе́?', 'Що ста́лося в метро́?', 'Хто прийшо́в у метро́?']
+
+    - id: what-happened-test-07
+      type: build
+      from: es
+      prompt: 'Por suerte, Oksana encontró mis llaves.'
+      answer: 'На ща́стя, Окса́на знайшла́ мої́ ключі́.'
+      answers: ['Окса́на, на ща́стя, знайшла́ мої́ ключі́.']
+      distractors: ['знайшо́в', 'загуби́ла']
+
+    - id: what-happened-test-08
+      type: choose
+      from: es
+      prompt: 'Llegué tarde al trabajo. (habla un hombre)'
+      choices: ['Я запізни́лася на робо́ту.', 'Я ви́йшов на робо́ту.', 'Я запізни́вся на робо́ту.']
+      answer: 'Я запізни́вся на робо́ту.'
+
+    - id: what-happened-test-09
+      type: translate
+      from: uk
+      prompt: 'Ра́птом поча́вся дощ, і ми зайшли́ в кафе́.'
+      answers:
+          [
+              'De repente empezó a llover y [entramos|nos metimos] en una cafetería.',
+              'De repente empezó a llover y [entramos|nos metimos] en un café.',
+              'De repente se puso a llover y [entramos|nos metimos] en [una cafetería|un café].',
+          ]
+
+    - id: what-happened-test-10
+      type: listen
+      mode: type
+      text: 'Я ви́йду на насту́пній зупи́нці.'
+      translation: 'Me bajo en la próxima parada.'
+
+    - id: what-happened-test-11
+      type: translate
+      from: es
+      prompt: 'Ella decidió quedarse en casa.'
+      answers: ['Вона́ вирі́шила зали́шитися вдо́ма.', 'Вона́ вирі́шила зали́шитися удо́ма.']
