@@ -1,0 +1,685 @@
+id: flat-hunt
+title: Buscar piso
+description: Decir exactamente a qué persona o cosa te refieres con las oraciones de relativo, leer anuncios de pisos y llamar a un casero.
+cefr: B1
+
+words:
+    # Lesson who
+    - { text: oben, gloss: arriba; en el piso de arriba }
+    - { text: unten, gloss: abajo; en el piso de abajo }
+
+    # Lesson whom
+    - { text: Internet, gloss: 'das Internet: internet (im Internet: en internet)' }
+    - { text: anbieten, gloss: ofrecer }
+    - { text: anbietet, gloss: '(er, sie, es) ofrece', lemma: anbieten }
+
+    # Lesson with-whom
+    - { text: denen, gloss: 'los que; las que; quienes (tras preposición, en plural: mit denen)' }
+    - { text: Ort, gloss: 'der Ort: el lugar; el pueblo' }
+
+    # Lesson the-ad
+    - { text: Anzeige, gloss: 'die Anzeige: el anuncio' }
+    - { text: Miete, gloss: 'die Miete: el alquiler' }
+    - { text: Nebenkosten, gloss: 'die Nebenkosten (plural): los gastos (calefacción, agua…)' }
+    - { text: Quadratmeter, gloss: 'der Quadratmeter: el metro cuadrado' }
+    - { text: Vermieter, gloss: 'der Vermieter: el casero; el arrendador' }
+    - { text: Vermieterin, gloss: 'die Vermieterin: la casera; la arrendadora' }
+    - { text: Kaution, gloss: 'die Kaution: la fianza' }
+    - { text: Monatsmieten, gloss: 'meses de alquiler (die Monatsmiete: un mes de alquiler)' }
+    - { text: möbliert, gloss: amueblado }
+    - { text: einziehen, gloss: entrar a vivir; instalarse }
+    - { text: ausziehen, gloss: dejar el piso; mudarse (de un sitio); quitarse (la ropa) }
+    - { text: ziehst, gloss: '(du) tiras; te mudas (ziehst du ein? ziehst du aus?)', lemma: ziehen }
+    - { text: besichtigen, gloss: visitar; ver (un piso o un monumento) }
+    - { text: besichtigt, gloss: visitado; visto (besichtigen), lemma: besichtigen }
+    - { text: wollt, gloss: (ihr) queréis, lemma: wollen }
+    - { text: Mitbewohner, gloss: 'der Mitbewohner: el compañero de piso' }
+    - { text: Mitbewohnerin, gloss: 'die Mitbewohnerin: la compañera de piso' }
+    - { text: WG, gloss: 'die WG (Wohngemeinschaft): el piso compartido' }
+    - { text: Altbau, gloss: 'der Altbau: el edificio antiguo (normalmente de antes de 1949)' }
+    - { text: Aufzug, gloss: 'der Aufzug: el ascensor' }
+    - { text: inklusive, gloss: incluido }
+    - { text: helle, gloss: luminoso; claro (con terminación), lemma: hell }
+    - { text: zweiter, gloss: segundo (con palabras der), lemma: zweite }
+    - { text: Keller, gloss: 'der Keller: el sótano; el trastero' }
+    - { text: Fahrräder, gloss: bicicletas, lemma: Fahrrad }
+
+    # Lesson the-call
+    - { text: erlaubt, gloss: permitido }
+    - { text: verboten, gloss: prohibido }
+    - { text: Haustier, gloss: 'das Haustier: la mascota; el animal doméstico' }
+    - { text: Haustiere, gloss: mascotas, lemma: Haustier }
+    - { text: ab sofort, gloss: desde ya; a partir de ahora }
+    - { text: Lage, gloss: 'die Lage: la ubicación; la situación' }
+    - { text: gefällt, gloss: '(er, sie, es) gusta (es gefällt mir: me gusta)', lemma: gefallen }
+    - { text: melden, gloss: 'avisar; informar (sich melden: ponerse en contacto)' }
+    - { text: zurückrufen, gloss: devolver la llamada; volver a llamar }
+    - { text: zeigt, gloss: '(er, sie, es) enseña; muestra', lemma: zeigen }
+    - { text: fragt, gloss: '(er, sie, es) pregunta', lemma: fragen }
+    - { text: jede, gloss: cada; toda (con palabras die), lemma: jeden }
+    - { text: antworten, gloss: responder; contestar }
+    - { text: antwortet, gloss: '(er, sie, es) responde; contesta', lemma: antworten }
+    - { text: lacht, gloss: '(er, sie, es) se ríe', lemma: lachen }
+    - { text: jemanden, gloss: a alguien (en acusativo), lemma: jemand }
+    - { text: beiden, gloss: 'ambos; los dos (die beiden: los dos)' }
+
+lessons:
+    - id: who
+      title: El hombre que vive arriba
+      tip: >-
+          El que del español no cambia nunca; el pronombre relativo alemán sí. Toma el género alemán
+          del sustantivo al que sustituye: der Mann, der …; die Frau, die …; das Kind, das …; y die
+          para todos los plurales: die Leute, die …. Va siempre después de una coma y manda el verbo
+          al final: Das ist der Mann, der oben wohnt, es el hombre que vive arriba. Ojo con el
+          género: die Wohnung, die …, aunque sea el piso que….
+      words: [oben, unten]
+      exercises:
+          - id: who-01
+            type: choose
+            prompt: Das ist der Mann, der oben wohnt.
+            choices: [Es el hombre que vive arriba., Es el hombre que vive abajo., Es el hombre con el que vivo.]
+            answer: Es el hombre que vive arriba.
+
+          - id: who-02
+            type: gap
+            text: Die Frau, ___ dort steht, ist meine Chefin.
+            translation: La mujer que está allí de pie es mi jefa.
+            choices: [die, der, das]
+            answers: [die]
+
+          - id: who-03
+            type: gap
+            text: Das Kind, ___ im Garten spielt, ist mein Sohn.
+            translation: El niño que juega en el jardín es mi hijo.
+            choices: [das, der, die]
+            answers: [das]
+
+          - id: who-04
+            type: translate
+            from: es
+            prompt: Tengo un amigo que habla español.
+            answers: ['Ich habe einen Freund, der Spanisch spricht.']
+
+          - id: who-05
+            type: translate
+            from: de
+            prompt: Wo ist der Zug, der nach Wien fährt?
+            answers:
+                - ¿Dónde está el tren [que va a|que va para|que sale para|a|para] Viena?
+
+          - id: who-06
+            type: build
+            from: es
+            prompt: El piso que tiene balcón es más caro.
+            answer: Die Wohnung, die einen Balkon hat, ist teurer.
+            distractors: [das, haben]
+
+          - id: who-07
+            type: listen
+            mode: type
+            text: Die Leute, die unten wohnen, sind sehr nett.
+            translation: La gente que vive abajo es muy simpática.
+
+          - id: who-08
+            type: choose
+            from: es
+            prompt: el autobús que llega a las ocho
+            choices: ['der Bus, der um acht kommt', 'der Bus, der kommt um acht', 'der Bus, das um acht kommt']
+            answer: der Bus, der um acht kommt
+
+          - id: who-09
+            type: gap
+            text: Ich suche eine Wohnung, ___ im Zentrum liegt.
+            translation: Busco un piso que esté en el centro.
+            answers: [die]
+
+          - id: who-10
+            type: translate
+            from: es
+            prompt: ¿Quién es el hombre que está hablando con Anna?
+            answers: ['Wer ist der Mann, der mit Anna spricht?']
+
+          - id: who-11
+            type: gap
+            text: Kennst du die Kinder, ___ dort spielen?
+            translation: ¿Conoces a los niños que juegan allí?
+            choices: [die, der, das]
+            answers: [die]
+
+          - id: who-12
+            type: speak
+            text: Das ist der Kollege, der aus Kanada kommt.
+            translation: Es el compañero que es de Canadá.
+
+    - id: whom
+      title: La película que vi
+      tip: >-
+          Cuando el relativo es el complemento directo, va en acusativo, y solo cambia der: der
+          Film, den ich gesehen habe. Die y das quedan igual: die Jacke, die du trägst; das Buch,
+          das ich lese. Te ayudará pensar en el que y al que del español: der Mann, den ich liebe es
+          el hombre al que quiero. Y como en español, el relativo no se omite nunca.
+      words: [Internet, anbieten, anbietet]
+      exercises:
+          - id: whom-01
+            type: choose
+            prompt: Das ist der Film, den ich gestern gesehen habe.
+            choices:
+                [Es la película que vi ayer., Es la película que voy a ver mañana., Es la película que pusieron ayer.]
+            answer: Es la película que vi ayer.
+
+          - id: whom-02
+            type: gap
+            text: Der Pullover, ___ ich gekauft habe, ist zu klein.
+            translation: El jersey que me compré es demasiado pequeño.
+            choices: [den, der, dem]
+            answers: [den]
+
+          - id: whom-03
+            type: gap
+            text: Die Jacke, ___ du trägst, ist sehr schön.
+            translation: La chaqueta que llevas es muy bonita.
+            choices: [die, den, der]
+            answers: [die]
+
+          - id: whom-04
+            type: translate
+            from: es
+            prompt: El libro que estoy leyendo es muy interesante.
+            answers: ['Das Buch, das ich lese, ist sehr interessant.']
+
+          - id: whom-05
+            type: translate
+            from: de
+            prompt: Wie heißt die Frau, die du kennengelernt hast?
+            answers:
+                - ¿Cómo se llama la [mujer|chica|señora] [que|a la que] [has conocido|conociste]?
+
+          - id: whom-06
+            type: build
+            from: es
+            prompt: Es el hombre al que quiero.
+            answer: Das ist der Mann, den ich liebe.
+            distractors: [dem, die]
+
+          - id: whom-07
+            type: listen
+            mode: pick
+            text: Ist das der Schlüssel, den du suchst?
+            translation: ¿Es esa la llave que buscas?
+            choices:
+                [
+                    'Ist das der Schlüssel, den du suchst?',
+                    'Ist das der Schlüssel, den du brauchst?',
+                    'Ist das die Tasche, die du suchst?',
+                ]
+
+          - id: whom-08
+            type: gap
+            text: Das ist das Hotel, ___ wir gebucht haben.
+            translation: Es el hotel que hemos reservado.
+            answers: [das]
+
+          - id: whom-09
+            type: choose
+            from: es
+            prompt: la gente que vi
+            choices:
+                [
+                    'die Leute, die ich getroffen habe',
+                    'die Leute, die ich habe getroffen',
+                    'die Leute, den ich getroffen habe',
+                ]
+            answer: die Leute, die ich getroffen habe
+
+          - id: whom-10
+            type: translate
+            from: es
+            prompt: El piso que vimos ayer era demasiado caro.
+            answers: ['Die Wohnung, die wir gestern gesehen haben, war zu teuer.']
+
+          - id: whom-11
+            type: translate
+            from: de
+            prompt: Die Wohnung, die er im Internet anbietet, ist sehr klein.
+            answers:
+                - '[El piso|El apartamento|El departamento] que [ofrece|anuncia|alquila|está ofreciendo|está anunciando] en internet es muy pequeño.'
+
+          - id: whom-12
+            type: speak
+            text: Das ist die Stadt, die ich am schönsten finde.
+            translation: Es la ciudad que me parece más bonita.
+
+    - id: with-whom
+      title: La gente con la que trabajo
+      tip: >-
+          Esto se parece mucho al español en la que o con los que: la preposición va delante y el
+          pronombre en dativo es dem (palabras der y das), der (palabras die) o denen (plurales):
+          die Stadt, in der ich wohne, la ciudad en la que vivo; die Leute, mit denen ich arbeite.
+          También se usa dativo con los verbos que lo piden: der Kollege, dem ich helfe. Para
+          lugares se dice mucho wo, donde: die Stadt, wo ich wohne.
+      words: [denen, Ort]
+      exercises:
+          - id: with-whom-01
+            type: choose
+            prompt: Das ist die Freundin, mit der ich in Urlaub fahre.
+            choices:
+                [
+                    Es la amiga con la que me voy de vacaciones.,
+                    Es la amiga que se va de vacaciones.,
+                    Es la amiga con la que me fui de vacaciones.,
+                ]
+            answer: Es la amiga con la que me voy de vacaciones.
+
+          - id: with-whom-02
+            type: gap
+            text: Der Kollege, ___ ich helfe, ist neu.
+            translation: El compañero al que ayudo es nuevo.
+            choices: [dem, den, der]
+            answers: [dem]
+
+          - id: with-whom-03
+            type: gap
+            text: Die Stadt, in ___ ich wohne, ist sehr schön.
+            translation: La ciudad en la que vivo es muy bonita.
+            choices: [der, die, dem]
+            answers: [der]
+
+          - id: with-whom-04
+            type: gap
+            text: Die Leute, mit ___ ich arbeite, sind sehr nett.
+            translation: La gente con la que trabajo es muy simpática.
+            choices: [denen, die, den]
+            answers: [denen]
+
+          - id: with-whom-05
+            type: translate
+            from: es
+            prompt: Es el restaurante donde comimos.
+            answers: ['Das ist das Restaurant, [in dem|wo] wir gegessen haben.']
+
+          - id: with-whom-06
+            type: translate
+            from: de
+            prompt: Wie heißt der Mann, bei dem du wohnst?
+            answers:
+                - ¿Cómo se llama el [hombre|señor] [con el que|con quien|en cuya casa] [vives|estás viviendo]?
+
+          - id: with-whom-07
+            type: build
+            from: es
+            prompt: La casa en la que crecí es vieja.
+            answer: Das Haus, in dem ich aufgewachsen bin, ist alt.
+            distractors: [den, habe]
+
+          - id: with-whom-08
+            type: listen
+            mode: type
+            text: Das ist der Park, in dem wir als Kinder gespielt haben.
+            translation: Es el parque en el que jugábamos de niños.
+
+          - id: with-whom-09
+            type: gap
+            text: Die Kinder, mit ___ ich spiele, sind sehr lustig.
+            translation: Los niños con los que juego son muy graciosos.
+            answers: [denen]
+
+          - id: with-whom-10
+            type: choose
+            from: es
+            prompt: la mujer con la que hablé
+            choices:
+                [
+                    'die Frau, mit der ich gesprochen habe',
+                    'die Frau, mit die ich gesprochen habe',
+                    'die Frau, der ich gesprochen habe',
+                ]
+            answer: die Frau, mit der ich gesprochen habe
+
+          - id: with-whom-11
+            type: translate
+            from: es
+            prompt: El pueblo donde vive mi abuela es muy pequeño.
+            answers:
+                - Das Dorf, [in dem|wo] meine Oma [wohnt|lebt], ist sehr klein.
+
+          - id: with-whom-12
+            type: speak
+            text: Das ist der Ort, in dem ich geboren bin.
+            translation: Es el lugar donde nací.
+
+    - id: the-ad
+      title: Se alquila piso
+      tip: >-
+          Los anuncios alemanes dan la superficie en Quadratmeter y la Miete, el alquiler, a menudo
+          kalt, sin calefacción ni gastos, más los Nebenkosten; warm quiere decir con todo incluido.
+          El casero suele pedir una Kaution, una fianza, de hasta tres meses de alquiler. Muchos
+          estudiantes viven en una WG, un piso compartido. Einziehen es entrar a vivir, ausziehen
+          dejar el piso y umziehen mudarse.
+      words:
+          [
+              Anzeige,
+              Miete,
+              Nebenkosten,
+              Quadratmeter,
+              Vermieter,
+              Vermieterin,
+              Kaution,
+              Monatsmieten,
+              möbliert,
+              einziehen,
+              ausziehen,
+              ziehst,
+              besichtigen,
+              besichtigt,
+              wollt,
+              Mitbewohner,
+              Mitbewohnerin,
+              WG,
+              Altbau,
+              Aufzug,
+              inklusive,
+              helle,
+              zweiter,
+              Keller,
+              Fahrräder,
+          ]
+      exercises:
+          - id: the-ad-01
+            type: choose
+            prompt: Wie hoch ist die Miete?
+            choices: ['¿Cuánto es el alquiler?', '¿Qué tamaño tiene el piso?', '¿En qué planta está el piso?']
+            answer: ¿Cuánto es el alquiler?
+
+          - id: the-ad-02
+            type: match
+            pairs:
+                - [Miete, el alquiler]
+                - [Vermieter, el casero]
+                - [Anzeige, el anuncio]
+                - [Kaution, la fianza]
+                - [Aufzug, el ascensor]
+
+          - id: the-ad-03
+            type: gap
+            text: Die Wohnung hat sechzig ___.
+            translation: El piso tiene sesenta metros cuadrados.
+            choices: [Quadratmeter, Kilometer]
+            answers: [Quadratmeter]
+
+          - id: the-ad-04
+            type: translate
+            from: de
+            prompt: Wann kann ich die Wohnung besichtigen?
+            answers:
+                - ¿Cuándo puedo [ver|visitar|ir a ver] el [piso|apartamento|departamento]?
+
+          - id: the-ad-05
+            type: translate
+            from: es
+            prompt: Queremos entrar a vivir en mayo.
+            answers: [Wir wollen im Mai einziehen., Im Mai wollen wir einziehen.]
+
+          - id: the-ad-06
+            type: build
+            from: es
+            prompt: El piso está amueblado.
+            answer: Die Wohnung ist möbliert.
+            distractors: [hat, Möbel]
+
+          - id: the-ad-07
+            type: listen
+            mode: type
+            text: Ich suche ein Zimmer in einer WG.
+            translation: Busco una habitación en un piso compartido.
+
+          - id: the-ad-08
+            type: gap
+            text: Die Wohnung liegt im dritten Stock, aber es gibt einen ___.
+            translation: El piso está en la tercera planta, pero hay ascensor.
+            answers: [Aufzug]
+
+          - id: the-ad-09
+            type: choose
+            from: es
+            prompt: ¿Cuándo te vas del piso?
+            choices: ['Wann ziehst du aus?', 'Wann ziehst du ein?', 'Wann ziehst du um?']
+            answer: Wann ziehst du aus?
+
+          - id: the-ad-10
+            type: translate
+            from: es
+            prompt: ¿Cuánto es el alquiler?
+            answers: ['Wie hoch ist die Miete?', 'Wie viel kostet die Miete?', 'Was kostet die Miete?']
+
+          - id: the-ad-11
+            type: translate
+            from: de
+            prompt: Mein Mitbewohner kocht jeden Abend.
+            answers:
+                - Mi compañero de [piso|casa|apartamento|cuarto] cocina [todas las noches|cada noche].
+                - '[Todas las noches|Cada noche] mi compañero de [piso|casa|apartamento|cuarto] cocina.'
+
+          - id: the-ad-12
+            type: gap
+            text: Die Nebenkosten sind ___.
+            translation: Los gastos están incluidos.
+            answers: [inklusive]
+
+          - id: the-ad-13
+            type: speak
+            text: Die Wohnung hat zwei Zimmer, eine Küche und ein Bad.
+            translation: El piso tiene dos habitaciones, una cocina y un baño.
+
+    - id: the-call
+      title: ¿Sigue libre el piso?
+      tip: >-
+          Después de alles, etwas, nichts y das Beste, el relativo es was, como lo que: Das ist
+          alles, was ich brauche, es todo lo que necesito. Para un lugar también sirve wo: die
+          Stadt, wo ich geboren bin. Y recuerda que gefallen funciona como gustar: Die Wohnung
+          gefällt mir, me gusta el piso. Fíjate en que el español pone subjuntivo en un piso que
+          esté en el centro; el alemán, no: eine Wohnung, die im Zentrum liegt.
+      words:
+          [
+              erlaubt,
+              verboten,
+              Haustier,
+              Haustiere,
+              ab sofort,
+              Lage,
+              gefällt,
+              melden,
+              zurückrufen,
+              zeigt,
+              fragt,
+              jede,
+              antworten,
+              antwortet,
+              lacht,
+              jemanden,
+              beiden,
+          ]
+      exercises:
+          - id: the-call-01
+            type: choose
+            prompt: Ist die Wohnung noch frei?
+            choices: ['¿Sigue libre el piso?', '¿El piso es gratis?', '¿Sigue siendo tranquilo el piso?']
+            answer: ¿Sigue libre el piso?
+
+          - id: the-call-02
+            type: gap
+            text: Das ist alles, ___ ich brauche.
+            translation: Es todo lo que necesito.
+            choices: [was, das, die]
+            answers: [was]
+
+          - id: the-call-03
+            type: gap
+            text: Leipzig ist die Stadt, ___ ich geboren bin.
+            translation: Leipzig es la ciudad donde nací.
+            choices: [wo, was, wer]
+            answers: [wo]
+
+          - id: the-call-04
+            type: match
+            pairs:
+                - [erlaubt, permitido]
+                - [verboten, prohibido]
+                - [Haustier, la mascota]
+                - [Lage, la ubicación]
+                - [ab sofort, desde ya]
+
+          - id: the-call-05
+            type: translate
+            from: es
+            prompt: ¿Se admiten mascotas?
+            answers: ['Sind Haustiere erlaubt?']
+
+          - id: the-call-06
+            type: translate
+            from: de
+            prompt: Rauchen ist in der Wohnung verboten.
+            answers:
+                - '[Está prohibido fumar|No se puede fumar|No está permitido fumar] en el [piso|apartamento|departamento].'
+                - En el [piso|apartamento|departamento] [está prohibido fumar|no se puede fumar|no está permitido fumar].
+                - Fumar está prohibido en el [piso|apartamento|departamento].
+
+          - id: the-call-07
+            type: build
+            from: es
+            prompt: Me interesa el piso.
+            answer: Ich interessiere mich für die Wohnung.
+            distractors: [an, mir]
+
+          - id: the-call-08
+            type: listen
+            mode: type
+            text: Die Wohnung ist ab sofort frei.
+            translation: El piso está libre desde ya.
+
+          - id: the-call-09
+            type: gap
+            text: Gibt es etwas, ___ dir nicht gefällt?
+            translation: ¿Hay algo que no te guste?
+            answers: [was]
+
+          - id: the-call-10
+            type: choose
+            from: es
+            prompt: ¿Puede volver a llamarme?
+            choices: ['Können Sie mich zurückrufen?', 'Können Sie mir zurückrufen?', 'Kannst du mich zurückrufen?']
+            answer: Können Sie mich zurückrufen?
+
+          - id: the-call-11
+            type: translate
+            from: es
+            prompt: Me gusta la ubicación.
+            answers: [Die Lage gefällt mir., Mir gefällt die Lage., Ich finde die Lage gut., Ich mag die Lage.]
+
+          - id: the-call-12
+            type: translate
+            from: de
+            prompt: Melden Sie sich bitte bis Freitag.
+            answers:
+                - Por favor, [póngase|pónganse] en contacto [conmigo|] [antes del viernes|el viernes como muy tarde|a más tardar el viernes].
+                - '[Póngase|Pónganse] en contacto [conmigo|] [antes del viernes|el viernes como muy tarde|a más tardar el viernes], por favor.'
+                - Por favor, [avíseme|llámeme|contácteme] [antes del viernes|el viernes como muy tarde|a más tardar el viernes].
+                - '[Avíseme|Llámeme|Contácteme] [antes del viernes|el viernes como muy tarde|a más tardar el viernes], por favor.'
+
+          - id: the-call-13
+            type: speak
+            text: Das Beste an der Wohnung ist der große Balkon.
+            translation: Lo mejor del piso es el balcón grande.
+
+reading:
+    title: Eine Wohnung für zwei
+    text: |
+        Mia sucht eine Wohnung in Leipzig, in der sie mit Felix wohnen kann. Im Internet findet sie eine Anzeige:
+        Helle 3-Zimmer-Wohnung im Altbau, 75 Quadratmeter, zweiter Stock, Balkon. Miete 750 Euro, Nebenkosten 150 Euro. Ab sofort frei. Haustiere sind leider nicht erlaubt.
+        Mia ruft die Vermieterin an, die Frau Schmidt heißt.
+        Mia: Guten Tag, ich interessiere mich für die Wohnung, die Sie im Internet anbieten. Ist sie noch frei?
+        Frau Schmidt: Ja, aber es gibt viele Leute, die sich dafür interessieren. Können Sie morgen um fünf kommen?
+        Am nächsten Tag besichtigen Mia und Felix die Wohnung. Frau Schmidt zeigt ihnen alles. Die Zimmer sind groß und hell, und die Fenster sind sehr hoch. Die Küche, die ganz neu ist, gefällt Mia am besten. Felix findet den Balkon toll, auf dem man in der Sonne frühstücken kann.
+        Felix: Gibt es auch einen Keller?
+        Frau Schmidt: Ja, jede Wohnung hat einen Keller, in dem Platz für Fahrräder ist.
+        Mia: Und wie hoch ist die Kaution?
+        Frau Schmidt: Drei Monatsmieten.
+        Mia und Felix sehen sich an. Das ist genau die Wohnung, die sie suchen!
+        Mia: Wir nehmen sie. Wann können wir einziehen?
+        Frau Schmidt: Am ersten März.
+        Am Abend sitzen die beiden in einem Café. "Jetzt brauchen wir nur noch Möbel", sagt Felix und lacht. "Und jemanden, der uns beim Umzug hilft!"
+
+test:
+    - id: flat-hunt-test-01
+      type: gap
+      text: Das ist die Frau, ___ neben uns wohnt.
+      translation: Es la mujer que vive a nuestro lado.
+      choices: [die, der, den]
+      answers: [die]
+
+    - id: flat-hunt-test-02
+      type: gap
+      text: Der Mann, ___ du gestern gesehen hast, ist mein Vater.
+      translation: El hombre al que viste ayer es mi padre.
+      choices: [den, der, dem]
+      answers: [den]
+
+    - id: flat-hunt-test-03
+      type: translate
+      from: es
+      prompt: La gente con la que vivo es muy simpática.
+      answers:
+          [
+              'Die Leute, mit denen ich wohne, sind sehr nett.',
+              'Die Leute, mit denen ich zusammen wohne, sind sehr nett.',
+          ]
+
+    - id: flat-hunt-test-04
+      type: choose
+      prompt: Die Miete ist zu hoch.
+      choices: [El alquiler es demasiado alto., El piso es demasiado grande., La fianza es demasiado alta.]
+      answer: El alquiler es demasiado alto.
+
+    - id: flat-hunt-test-05
+      type: translate
+      from: de
+      prompt: Wann wollt ihr einziehen?
+      answers:
+          - ¿Cuándo [queréis entrar a vivir|queréis mudaros|queréis instalaros|os queréis mudar]?
+          - ¿Cuándo [quieren entrar a vivir|quieren mudarse|quieren instalarse|se quieren mudar]?
+
+    - id: flat-hunt-test-06
+      type: build
+      from: es
+      prompt: Es todo lo que tengo.
+      answer: Das ist alles, was ich habe.
+      distractors: [die, hat]
+
+    - id: flat-hunt-test-07
+      type: listen
+      mode: type
+      text: Wir haben die Wohnung gestern besichtigt.
+      translation: Ayer vimos el piso.
+
+    - id: flat-hunt-test-08
+      type: choose
+      from: es
+      prompt: la ciudad en la que crecí
+      choices:
+          [
+              'die Stadt, in der ich aufgewachsen bin',
+              'die Stadt, in die ich aufgewachsen bin',
+              'die Stadt, der ich aufgewachsen bin',
+          ]
+      answer: die Stadt, in der ich aufgewachsen bin
+
+    - id: flat-hunt-test-09
+      type: translate
+      from: es
+      prompt: Me gusta el piso.
+      answers: [Die Wohnung gefällt mir., Mir gefällt die Wohnung.]
+
+    - id: flat-hunt-test-10
+      type: gap
+      text: Haustiere sind in der Wohnung nicht ___.
+      translation: En el piso no se admiten mascotas.
+      answers: [erlaubt]
