@@ -1,0 +1,854 @@
+id: stories
+title: Raconter une histoire
+description: 'Dire ce qui se passe et ce qui se passait, raconter une histoire avec le pretérito et l’imparfait, et réagir aux histoires des autres.'
+cefr: B1
+
+words:
+    # Lesson right-now
+    - { text: estamos, gloss: nous sommes, lemma: estar }
+    - { text: escribir, gloss: écrire }
+    - { text: escribo, gloss: j’écris, lemma: escribir }
+    - { text: escribes, gloss: tu écris, lemma: escribir }
+    - { text: mirar, gloss: regarder }
+    - { text: juegan, gloss: ils jouent ; elles jouent ; vous jouez (ustedes), lemma: jugar }
+    - { text: vemos, gloss: nous voyons ; nous regardons, lemma: ver }
+    - { text: hacías, gloss: tu faisais, lemma: hacer }
+    - { text: mensaje, gloss: message }
+    - { text: hablando, gloss: en train de parler (estar hablando), lemma: hablar }
+    - { text: comiendo, gloss: en train de manger (estar comiendo), lemma: comer }
+    - { text: haciendo, gloss: en train de faire (estar haciendo), lemma: hacer }
+    - { text: viendo, gloss: en train de voir ; en train de regarder, lemma: ver }
+    - { text: jugando, gloss: en train de jouer, lemma: jugar }
+    - { text: trabajando, gloss: en train de travailler, lemma: trabajar }
+    - { text: estudiando, gloss: en train d’étudier ; en train de réviser, lemma: estudiar }
+    - { text: esperando, gloss: en train d’attendre, lemma: esperar }
+    - { text: mirando, gloss: en train de regarder, lemma: mirar }
+    - { text: leyendo, gloss: en train de lire, lemma: leer }
+    - { text: durmiendo, gloss: en train de dormir, lemma: dormir }
+    - { text: escribiendo, gloss: en train d’écrire, lemma: escribir }
+    - { text: ahora mismo, gloss: en ce moment même ; tout de suite }
+    - { text: mismo, gloss: 'même (ahora mismo : en ce moment même)' }
+    - { text: momento, gloss: moment }
+
+    # Lesson was-doing
+    - { text: mientras, gloss: pendant que }
+    - { text: sonar, gloss: sonner }
+    - { text: sonó, gloss: a sonné, lemma: sonar }
+    - { text: llamé, gloss: j’ai appelé ; j’ai téléphoné, lemma: llamar }
+    - { text: llamaste, gloss: tu as appelé, lemma: llamar }
+    - { text: llamó, gloss: il a appelé ; elle a téléphoné ; vous avez appelé (usted), lemma: llamar }
+    - { text: entrar, gloss: entrer }
+    - { text: entré, gloss: je suis entré ; je suis entrée, lemma: entrar }
+    - { text: entró, gloss: il est entré ; elle est entrée, lemma: entrar }
+    - { text: empezó, gloss: il a commencé ; elle a commencé ; ça a commencé, lemma: empezar }
+    - { text: empezaron, gloss: ils ont commencé ; elles ont commencé, lemma: empezar }
+    - { text: dejar, gloss: 'laisser ; prêter (dejar de : arrêter de)' }
+    - { text: dejó, gloss: il a laissé ; elle a arrêté (dejó de), lemma: dejar }
+    - { text: de repente, gloss: tout à coup ; soudain }
+    - { text: llovía, gloss: il pleuvait, lemma: llover }
+    - { text: dormía, gloss: je dormais ; il dormait ; elle dormait, lemma: dormir }
+    - { text: leía, gloss: je lisais ; il lisait ; elle lisait, lemma: leer }
+    - { text: bailando, gloss: en train de danser, lemma: bailar }
+    - { text: leyó, gloss: il a lu ; elle a lu, lemma: leer }
+    - { text: duchando, gloss: en train de se doucher (me estaba duchando), lemma: ducharse }
+    - { text: duchándome, gloss: en train de me doucher, lemma: ducharse }
+    - { text: periódico, gloss: journal }
+    - { text: puerta, gloss: porte }
+
+    # Lesson background
+    - { text: vi, gloss: j’ai vu, lemma: ver }
+    - { text: viste, gloss: tu as vu, lemma: ver }
+    - { text: vio, gloss: il a vu ; elle a vu ; vous avez vu (usted), lemma: ver }
+    - { text: vimos, gloss: nous avons vu, lemma: ver }
+    - { text: vieron, gloss: ils ont vu ; vous avez vu (ustedes), lemma: ver }
+    - { text: perder, gloss: 'perdre ; rater (un train, un bus)' }
+    - { text: perdí, gloss: j’ai perdu ; j’ai raté, lemma: perder }
+    - { text: perdió, gloss: il a perdu ; elle a raté, lemma: perder }
+    - { text: encontrar, gloss: trouver }
+    - { text: encontré, gloss: j’ai trouvé, lemma: encontrar }
+    - { text: encontró, gloss: il a trouvé ; elle a trouvé ; vous avez trouvé (usted), lemma: encontrar }
+    - { text: pasó, gloss: ça s’est passé ; il est arrivé (quelque chose) ; il a passé (du temps), lemma: pasar }
+    - { text: nadie, gloss: personne }
+    - { text: cartera, gloss: portefeuille }
+    - { text: bolso, gloss: sac ; sac à main }
+    - { text: móvil, gloss: portable (en Espagne) }
+    - { text: celular, gloss: portable (en Amérique latine) }
+    - { text: asiento, gloss: siège ; place }
+    - { text: suelo, gloss: sol ; par terre }
+
+    # Lesson then
+    - { text: entonces, gloss: alors ; à ce moment-là }
+    - { text: al final, gloss: finalement ; à la fin }
+    - { text: final, gloss: fin ; final }
+    - { text: por fin, gloss: enfin }
+    - { text: más tarde, gloss: plus tard }
+    - { text: rato, gloss: moment }
+    - { text: un rato, gloss: un moment ; un petit moment }
+    - { text: decir, gloss: dire }
+    - { text: dije, gloss: j’ai dit, lemma: decir }
+    - { text: dijiste, gloss: tu as dit, lemma: decir }
+    - { text: dijo, gloss: il a dit ; elle a dit ; vous avez dit (usted), lemma: decir }
+    - { text: dijeron, gloss: ils ont dit ; elles ont dit ; vous avez dit (ustedes), lemma: decir }
+    - { text: pude, gloss: j’ai pu ; j’ai réussi à, lemma: poder }
+    - { text: pudo, gloss: il a pu ; elle a réussi à, lemma: poder }
+    - { text: pudimos, gloss: nous avons pu ; nous avons réussi à, lemma: poder }
+    - { text: decidir, gloss: décider }
+    - { text: decidí, gloss: j’ai décidé, lemma: decidir }
+    - { text: decidimos, gloss: nous décidons ; nous avons décidé, lemma: decidir }
+    - { text: terminar, gloss: finir ; terminer }
+    - { text: terminó, gloss: ça s’est terminé ; il a fini ; elle a terminé, lemma: terminar }
+    - { text: esperamos, gloss: nous attendons ; nous avons attendu, lemma: esperar }
+    - { text: esperé, gloss: j’ai attendu, lemma: esperar }
+    - { text: cenamos, gloss: nous dînons ; nous avons dîné, lemma: cenar }
+    - { text: película, gloss: film }
+    - { text: otros, gloss: autres (au masculin pluriel), lemma: otro }
+
+    # Lesson react
+    - { text: qué susto, gloss: 'quelle peur ! ; tu m’as fait peur !' }
+    - { text: susto, gloss: peur ; frayeur }
+    - { text: qué suerte, gloss: 'quelle chance !' }
+    - { text: suerte, gloss: chance }
+    - { text: mala, gloss: mauvaise, lemma: malo }
+    - { text: tomé, gloss: 'j’ai pris (un bus, un train)', lemma: tomar }
+    - { text: qué mala suerte, gloss: 'pas de chance ! ; quelle malchance !' }
+    - { text: no me digas, gloss: 'sans blague ! ; c’est pas vrai !' }
+    - { text: en serio, gloss: 'sérieusement ; c’est vrai ?' }
+    - { text: menos mal, gloss: heureusement ; encore heureux }
+    - { text: qué pena, gloss: 'quel dommage !' }
+    - { text: pena, gloss: dommage ; peine ; chagrin }
+    - { text: qué bien, gloss: 'super ! ; c’est bien !' }
+    - { text: contar, gloss: raconter ; compter }
+    - { text: cuéntame, gloss: raconte-moi, lemma: contar }
+    - { text: historia, gloss: histoire }
+    - { text: historias, gloss: histoires, lemma: historia }
+    - { text: fiesta, gloss: fête ; soirée }
+    - { text: especial, gloss: spécial }
+    - { text: tan, gloss: 'si ; tellement (tan cansado que : si fatigué que)' }
+    - { text: me dormí, gloss: je me suis endormi }
+    - { text: dormí, gloss: j’ai dormi, lemma: dormir }
+
+lessons:
+    - id: right-now
+      title: 'Qu’est-ce que tu fais ?'
+      tip: >-
+          Le français n’a pas de forme progressive et dit « je suis en train de manger ». L’espagnol, lui, dit
+          estar et le gerundio : estoy comiendo. Le gerundio se termine en -ando pour les verbes en -ar et en
+          -iendo pour les verbes en -er et en -ir ; leer donne leyendo et dormir durmiendo. Ce n’est pas notre
+          gérondif « en mangeant » : il ne prend jamais de en devant. Et pour un projet, le présent suffit,
+          comme en français : mañana trabajo.
+      words:
+          [
+              estamos,
+              escribir,
+              escribo,
+              escribes,
+              mirar,
+              juegan,
+              vemos,
+              hacías,
+              mensaje,
+              hablando,
+              comiendo,
+              haciendo,
+              viendo,
+              jugando,
+              trabajando,
+              estudiando,
+              esperando,
+              mirando,
+              leyendo,
+              durmiendo,
+              escribiendo,
+              ahora mismo,
+              mismo,
+              momento,
+          ]
+      exercises:
+          - id: right-now-01
+            type: choose
+            prompt: Estoy escribiendo un mensaje.
+            choices:
+                - Je suis en train d’écrire un message.
+                - J’ai écrit un message.
+                - J’écris beaucoup de messages.
+            answer: Je suis en train d’écrire un message.
+
+          - id: right-now-02
+            type: match
+            pairs:
+                - [hablando, en train de parler]
+                - [comiendo, en train de manger]
+                - [leyendo, en train de lire]
+                - [durmiendo, en train de dormir]
+                - [escribiendo, en train d’écrire]
+
+          - id: right-now-03
+            type: gap
+            text: Mis hijos están ___ en el jardín.
+            translation: Mes enfants sont en train de jouer dans le jardin.
+            choices: [jugando, jugar, juegan]
+            answers: [jugando]
+
+          - id: right-now-04
+            type: translate
+            from: es
+            prompt: '¿Qué estás haciendo?'
+            answers:
+                - '[Qu’est-ce que tu fais|Qu’est-ce que tu es en train de faire|Tu fais quoi|Que fais-tu] ?'
+
+          - id: right-now-05
+            type: build
+            from: fr
+            prompt: Nous sommes en train de regarder la télé.
+            answer: Estamos viendo la tele.
+            distractors: [están, vemos]
+
+          - id: right-now-06
+            type: listen
+            mode: type
+            text: Ahora mismo estoy trabajando.
+            translation: 'En ce moment même, je suis en train de travailler.'
+
+          - id: right-now-07
+            type: translate
+            from: fr
+            prompt: Ma sœur est en train de dormir.
+            answers: [Mi hermana está durmiendo.]
+
+          - id: right-now-08
+            type: choose
+            from: fr
+            prompt: 'Tu es en train de réviser ?'
+            choices: ['¿Estás estudiando?', '¿Está estudiando?', '¿Estoy estudiando?']
+            answer: '¿Estás estudiando?'
+
+          - id: right-now-09
+            type: translate
+            from: es
+            prompt: Ana está leyendo un libro en el salón.
+            answers: ['Ana [lit|est en train de lire] un livre dans le salon.']
+
+          - id: right-now-10
+            type: gap
+            text: Estoy ___ a mi amiga. Llega a las seis.
+            translation: J’attends mon amie. Elle arrive à six heures.
+            answers: [esperando]
+
+          - id: right-now-11
+            type: translate
+            from: fr
+            prompt: 'Qu’est-ce que tu es en train de manger ?'
+            answers: ['¿Qué [estás comiendo|comes]?']
+
+          - id: right-now-12
+            type: translate
+            from: es
+            prompt: En este momento no estamos trabajando.
+            answers:
+                - '[En ce moment|Pour l’instant|Là], [nous ne travaillons pas|on ne travaille pas|nous ne sommes pas en train de travailler].'
+                - '[Nous ne travaillons pas|On ne travaille pas] [en ce moment|pour l’instant].'
+
+          - id: right-now-13
+            type: speak
+            text: No puedo hablar ahora. Estoy trabajando.
+            translation: Je ne peux pas parler maintenant. Je suis en train de travailler.
+
+    - id: was-doing
+      title: Je lisais quand le téléphone a sonné
+      tip: >-
+          Ici, l’espagnol fonctionne comme le français : l’action en cours est à l’imparfait, celle qui
+          l’interrompt au passé. « Je lisais quand le téléphone a sonné » se dit leía ou estaba leyendo cuando
+          sonó el teléfono. Estaba et le gerundio, c’est « j’étais en train de ». Seule différence : le passé
+          composé français devient un pretérito, sonó. Mientras, « pendant que », relie deux actions en cours,
+          toutes deux à l’imparfait : mientras yo cocinaba, él leía.
+      words:
+          [
+              mientras,
+              sonar,
+              sonó,
+              llamé,
+              llamaste,
+              llamó,
+              entrar,
+              entré,
+              entró,
+              empezó,
+              empezaron,
+              dejar,
+              dejó,
+              de repente,
+              llovía,
+              dormía,
+              leía,
+              bailando,
+              leyó,
+              duchando,
+              duchándome,
+              periódico,
+              puerta,
+          ]
+      exercises:
+          - id: was-doing-01
+            type: choose
+            prompt: Estaba durmiendo cuando sonó el teléfono.
+            choices:
+                - Je dormais quand le téléphone a sonné.
+                - J’ai dormi jusqu’à ce que le téléphone sonne.
+                - Je dors et le téléphone sonne.
+            answer: Je dormais quand le téléphone a sonné.
+
+          - id: was-doing-02
+            type: match
+            pairs:
+                - [mientras, pendant que]
+                - [sonó, a sonné]
+                - [entró, est entré]
+                - [de repente, tout à coup]
+                - [empezó, a commencé]
+
+          - id: was-doing-03
+            type: gap
+            text: Estábamos comiendo cuando ___ mi padre.
+            translation: Nous étions en train de manger quand mon père est arrivé.
+            choices: [llegó, llega, llegué]
+            answers: [llegó]
+
+          - id: was-doing-04
+            type: translate
+            from: es
+            prompt: 'Mientras yo cocinaba, él leía el periódico.'
+            answers:
+                - 'Pendant que je [cuisinais|faisais la cuisine|préparais à manger], il lisait le journal.'
+
+          - id: was-doing-05
+            type: build
+            from: fr
+            prompt: Il pleuvait quand nous sommes sortis.
+            answer: Llovía cuando salimos.
+            answers: ['Cuando salimos, llovía.']
+            distractors: [llueve, salíamos]
+
+          - id: was-doing-06
+            type: listen
+            mode: pick
+            text: '¿Qué estabas haciendo?'
+            translation: 'Qu’est-ce que tu étais en train de faire ?'
+            choices:
+                - '¿Qué estabas haciendo?'
+                - '¿Qué estás haciendo?'
+                - '¿Qué estaba haciendo?'
+
+          - id: was-doing-07
+            type: translate
+            from: fr
+            prompt: J’étais en train de me doucher quand tu m’as appelé.
+            answers:
+                - '[Me estaba duchando|Estaba duchándome] cuando [tú |]me llamaste.'
+                - 'Cuando [tú |]me llamaste, [me estaba duchando|estaba duchándome].'
+
+          - id: was-doing-08
+            type: choose
+            from: fr
+            prompt: 'Tout à coup, il a commencé à pleuvoir.'
+            choices:
+                - 'De repente, empezó a llover.'
+                - 'De repente, dejó de llover.'
+                - 'De repente, llueve.'
+            answer: 'De repente, empezó a llover.'
+
+          - id: was-doing-09
+            type: translate
+            from: es
+            prompt: 'Cuando entré, todos estaban bailando.'
+            answers:
+                - 'Quand je suis [entré|entrée], tout le monde [dansait|était en train de danser].'
+
+          - id: was-doing-10
+            type: gap
+            text: 'Mientras ella ___, yo leía.'
+            translation: 'Pendant qu’elle chantait, je lisais.'
+            answers: [cantaba]
+
+          - id: was-doing-11
+            type: translate
+            from: fr
+            prompt: Le téléphone a sonné pendant que je travaillais.
+            answers:
+                - '[El teléfono sonó|Sonó el teléfono] mientras [yo |][estaba trabajando|trabajaba].'
+
+          - id: was-doing-12
+            type: translate
+            from: es
+            prompt: Mi padre me llamó y dejó un mensaje.
+            answers:
+                - 'Mon père m’a [appelé|appelée|téléphoné] et [il |]a laissé un message.'
+
+          - id: was-doing-13
+            type: speak
+            text: Estábamos en la playa cuando empezó a llover.
+            translation: Nous étions à la plage quand il a commencé à pleuvoir.
+
+    - id: background
+      title: C’était une journée ensoleillée
+      tip: >-
+          Dans un récit, l’imparfait plante le décor (l’heure, le temps, comment étaient les gens et ce qu’ils
+          faisaient) et le pretérito fait avancer l’histoire, exactement comme le passé composé ou le passé
+          simple en français : era sábado, hacía sol y había mucha gente en la playa. De repente, vi a Pablo.
+          Remarquez le a de vi a Pablo : l’espagnol met a devant une personne complément d’objet, ce que le
+          français ne fait jamais. « Qu’est-ce qui s’est passé ? » se dit ¿Qué pasó?
+      words:
+          [
+              vi,
+              viste,
+              vio,
+              vimos,
+              vieron,
+              perder,
+              perdí,
+              perdió,
+              encontrar,
+              encontré,
+              encontró,
+              pasó,
+              nadie,
+              cartera,
+              bolso,
+              móvil,
+              celular,
+              asiento,
+              suelo,
+          ]
+      exercises:
+          - id: background-01
+            type: choose
+            prompt: Hacía sol y había mucha gente en la calle.
+            choices:
+                - Il faisait beau et il y avait beaucoup de monde dans la rue.
+                - Il fait beau et il y a beaucoup de monde dans la rue.
+                - 'Il faisait beau, mais il n’y avait personne dans la rue.'
+            answer: Il faisait beau et il y avait beaucoup de monde dans la rue.
+
+          - id: background-02
+            type: match
+            pairs:
+                - [vi, j’ai vu]
+                - [perdí, j’ai perdu]
+                - [encontré, j’ai trouvé]
+                - [nadie, personne]
+                - [cartera, portefeuille]
+
+          - id: background-03
+            type: gap
+            text: Era tarde y yo ___ muy cansada.
+            translation: Il était tard et j’étais très fatiguée.
+            choices: [estaba, estoy, estuvieron]
+            answers: [estaba]
+
+          - id: background-04
+            type: translate
+            from: es
+            prompt: '¿Qué pasó anoche?'
+            answers:
+                - '[Qu’est-ce qui s’est passé|Que s’est-il passé|Il s’est passé quoi] hier soir ?'
+
+          - id: background-05
+            type: build
+            from: fr
+            prompt: J’ai perdu mon portefeuille dans le bus.
+            answer: Perdí mi cartera en el autobús.
+            distractors: [perdió, encontré]
+
+          - id: background-06
+            type: listen
+            mode: type
+            text: Era de noche y no había nadie en la calle.
+            translation: Il faisait nuit et il n’y avait personne dans la rue.
+
+          - id: background-07
+            type: translate
+            from: fr
+            prompt: 'Hier, j’ai vu Pablo à la gare.'
+            answers:
+                - 'Ayer [yo |]vi a Pablo en la estación.'
+                - '[Yo |]vi a Pablo en la estación ayer.'
+
+          - id: background-08
+            type: choose
+            from: fr
+            prompt: 'Tu as vu Ana hier ?'
+            choices: ['¿Viste a Ana ayer?', '¿Vio a Ana ayer?', '¿Vi a Ana ayer?']
+            answer: '¿Viste a Ana ayer?'
+
+          - id: background-09
+            type: translate
+            from: es
+            prompt: Mi hermano encontró un perro en el parque.
+            answers: [Mon frère a trouvé un chien dans le parc.]
+
+          - id: background-10
+            type: gap
+            text: 'Cuando llegamos, ___ mucha gente en la playa.'
+            translation: 'Quand nous sommes arrivés, il y avait beaucoup de monde à la plage.'
+            answers: [había]
+
+          - id: background-11
+            type: translate
+            from: fr
+            prompt: J’ai trouvé mon portable sous le canapé.
+            answers: ['[Yo |]encontré mi [móvil|celular|teléfono] debajo del sofá.']
+
+          - id: background-12
+            type: translate
+            from: es
+            prompt: Era sábado y hacía mucho calor.
+            answers: ['[C’était|On était] samedi et il faisait très chaud.']
+
+          - id: background-13
+            type: speak
+            text: 'Era domingo, hacía sol y no había nadie en la playa.'
+            translation: 'C’était dimanche, il faisait beau et il n’y avait personne à la plage.'
+
+    - id: then
+      title: 'D’abord, ensuite, à la fin'
+      tip: >-
+          Primero, luego, entonces, más tarde et al final mettent un récit dans l’ordre : d’abord, ensuite,
+          alors, plus tard, à la fin. Luego n’a rien à voir avec « lieu » : c’est « ensuite ». Por fin, c’est
+          « enfin », quand on a attendu. Decir est irrégulier au pretérito : dije, dijiste, dijo, dijimos,
+          dijeron. Et poder au pretérito dit si l’on a réussi, comme « j’ai pu » : no pude dormir, « je n’ai
+          pas pu dormir ».
+      words:
+          [
+              entonces,
+              al final,
+              final,
+              por fin,
+              más tarde,
+              rato,
+              un rato,
+              decir,
+              dije,
+              dijiste,
+              dijo,
+              dijeron,
+              pude,
+              pudo,
+              pudimos,
+              decidir,
+              decidí,
+              decidimos,
+              terminar,
+              terminó,
+              esperamos,
+              esperé,
+              cenamos,
+              película,
+              otros,
+          ]
+      exercises:
+          - id: then-01
+            type: choose
+            prompt: 'Al final, no pudimos ir a la playa.'
+            choices:
+                - 'Finalement, nous n’avons pas pu aller à la plage.'
+                - 'Finalement, nous n’avons pas voulu aller à la plage.'
+                - 'Enfin, nous sommes allés à la plage.'
+            answer: 'Finalement, nous n’avons pas pu aller à la plage.'
+
+          - id: then-02
+            type: match
+            pairs:
+                - [entonces, alors]
+                - [al final, à la fin]
+                - [por fin, enfin]
+                - [más tarde, plus tard]
+                - [un rato, un moment]
+
+          - id: then-03
+            type: gap
+            text: Mi madre me ___ que no.
+            translation: Ma mère m’a dit que non.
+            choices: [dijo, dije, dijeron]
+            answers: [dijo]
+
+          - id: then-04
+            type: translate
+            from: es
+            prompt: 'Esperamos un rato y, por fin, llegó el autobús.'
+            answers:
+                - '[Nous avons attendu|On a attendu] un [moment|petit moment|peu] et [enfin|finalement], le bus est arrivé.'
+
+          - id: then-05
+            type: build
+            from: fr
+            prompt: 'D’abord, nous avons dîné, puis nous sommes allés au cinéma.'
+            answer: Primero cenamos y luego fuimos al cine.
+            distractors: [cenábamos, íbamos]
+
+          - id: then-06
+            type: listen
+            mode: type
+            text: Anoche no pude dormir.
+            translation: 'Hier soir, je n’ai pas pu dormir.'
+
+          - id: then-07
+            type: translate
+            from: fr
+            prompt: 'Qu’est-ce que tu as dit ?'
+            answers: ['¿Qué [me |]dijiste?']
+
+          - id: then-08
+            type: choose
+            from: fr
+            prompt: Nous avons décidé d’y aller en train.
+            choices: [Decidimos ir en tren., Decidimos ir en avión., Decidí ir en tren.]
+            answer: Decidimos ir en tren.
+
+          - id: then-09
+            type: translate
+            from: es
+            prompt: La película terminó a las once.
+            answers: ['Le film [s’est terminé|a fini|s’est fini|a terminé] à onze heures.']
+
+          - id: then-10
+            type: gap
+            text: Ellos me ___ que la tienda estaba cerrada.
+            translation: Ils m’ont dit que le magasin était fermé.
+            answers: [dijeron]
+
+          - id: then-11
+            type: translate
+            from: fr
+            prompt: 'Ensuite, nous avons décidé de rentrer à la maison.'
+            answers: ['[Entonces|Luego|Después] decidimos [volver|ir] a casa.']
+
+          - id: then-12
+            type: translate
+            from: es
+            prompt: 'Más tarde, los otros llegaron al restaurante.'
+            answers: ['Plus tard, les autres sont arrivés au restaurant.']
+
+          - id: then-13
+            type: speak
+            text: Primero esperamos un rato y luego decidimos tomar un taxi.
+            translation: 'D’abord, nous avons attendu un moment, puis nous avons décidé de prendre un taxi.'
+
+    - id: react
+      title: 'Sans blague !'
+      tip: >-
+          ¡Qué…! suivi d’un nom ou d’un adjectif fait une exclamation, comme « quel… ! » : ¡Qué susto!,
+          « quelle peur ! », ¡Qué suerte!, « quelle chance ! ». Attention, ¡Qué pena! n’a rien de triste :
+          c’est « quel dommage ! ». ¿En serio? et ¡No me digas!, « sérieux ? » et « sans blague ! », marquent
+          la surprise, et ¡Menos mal!, « heureusement ! », le soulagement. Pour en savoir plus : ¿Y qué pasó
+          después? ou Cuéntame. Contar, c’est à la fois « raconter » et « compter ».
+      words:
+          [
+              qué susto,
+              susto,
+              qué suerte,
+              suerte,
+              mala,
+              tomé,
+              qué mala suerte,
+              no me digas,
+              en serio,
+              menos mal,
+              qué pena,
+              pena,
+              qué bien,
+              contar,
+              cuéntame,
+              historia,
+              historias,
+              fiesta,
+              especial,
+              tan,
+              me dormí,
+              dormí,
+          ]
+      exercises:
+          - id: react-01
+            type: choose
+            prompt: '¡Qué susto!'
+            choices: ['Quelle peur !', 'Quelle chance !', 'Quel dommage !']
+            answer: 'Quelle peur !'
+
+          - id: react-02
+            type: match
+            pairs:
+                - [qué suerte, quelle chance]
+                - [qué pena, quel dommage]
+                - [menos mal, heureusement]
+                - [en serio, sérieusement]
+                - [qué susto, quelle peur]
+
+          - id: react-03
+            type: gap
+            text: 'Perdí el tren. ¡Qué mala ___!'
+            translation: 'J’ai raté le train. Pas de chance !'
+            choices: [suerte, pena, susto]
+            answers: [suerte]
+
+          - id: react-04
+            type: translate
+            from: es
+            prompt: '¿En serio? ¡No me digas!'
+            answers:
+                - '[Sérieux|Sérieusement|C’est vrai|Vraiment] ? [Sans blague|C’est pas vrai|Ce n’est pas vrai|Non|Pas possible] !'
+
+          - id: react-05
+            type: build
+            from: fr
+            prompt: Raconte-moi ce qui s’est passé.
+            answer: Cuéntame qué pasó.
+            distractors: [cuenta, pasa]
+
+          - id: react-06
+            type: listen
+            mode: pick
+            text: '¡Menos mal!'
+            translation: 'Heureusement !'
+            choices: ['¡Menos mal!', '¡Más o menos!', '¡Qué mal!']
+
+          - id: react-07
+            type: translate
+            from: fr
+            prompt: 'Quel dommage ! Et qu’est-ce qui s’est passé ensuite ?'
+            answers: ['¡Qué pena! ¿Y qué pasó [después|luego]?']
+
+          - id: react-08
+            type: choose
+            from: fr
+            prompt: 'Quelle chance !'
+            choices: ['¡Qué suerte!', '¡Qué susto!', '¡Qué pena!']
+            answer: '¡Qué suerte!'
+
+          - id: react-09
+            type: translate
+            from: es
+            prompt: Me encantan las historias de mi abuelo.
+            answers:
+                - J’adore les histoires de mon grand-père.
+                - J’adore les histoires que raconte mon grand-père.
+                - J’adore les histoires que mon grand-père raconte.
+
+          - id: react-10
+            type: gap
+            text: 'Encontré mi cartera. ¡Menos ___!'
+            translation: 'J’ai retrouvé mon portefeuille. Heureusement !'
+            answers: [mal]
+
+          - id: react-11
+            type: translate
+            from: fr
+            prompt: 'C’est vrai ? C’est super !'
+            answers: ['¿En serio? ¡Qué [bien|bueno]!']
+
+          - id: react-12
+            type: translate
+            from: es
+            prompt: Estaba tan cansado que me dormí en el tren.
+            answers:
+                - 'J’étais [tellement|si] fatigué que je me suis endormi dans le train.'
+
+          - id: react-13
+            type: speak
+            text: '¿En serio? ¡Qué susto! ¿Y qué pasó después?'
+            translation: 'Sérieux ? Quelle peur ! Et qu’est-ce qui s’est passé ensuite ?'
+
+reading:
+    title: Un día de mala suerte
+    text: |
+        El sábado pasado fui a Valencia para ver a mi amigo Mateo. Era muy temprano y hacía mucho frío. Llegué a la estación a las siete, pero el tren ya no estaba allí: ¡lo perdí por dos minutos!
+        Esperé una hora en la estación y por fin tomé otro tren. Estaba muy cansado, así que me dormí.
+        Cuando llegué a Valencia, quería llamar a Mateo, pero no encontré mi móvil. No estaba en mi chaqueta ni en mi maleta. ¡Qué susto! Entonces vi a una señora con un teléfono en la mano. ¡Era mi móvil! La señora me dijo: «Estaba en el suelo, debajo de su asiento». Yo le dije: «¡Muchas gracias, señora! ¡Qué suerte!».
+        Llamé a Mateo y fui a su restaurante a pie. Mientras estaba en la calle, empezó a llover, y llegué al restaurante tarde, cansado y con mucho frío.
+        Cuando entré, todo estaba muy tranquilo y no había nadie. De repente, mis amigos empezaron a cantar: ¡era mi cumpleaños y Mateo hizo una fiesta para mí!
+        Después comimos y hablamos hasta muy tarde. Para mis amigos, la historia del autobús era muy divertida.
+        Al final fue un día de mala suerte, pero también un día muy especial.
+        ¿Y tú? ¿Qué hiciste el sábado?
+
+test:
+    - id: stories-test-01
+      type: choose
+      prompt: Estábamos viendo la tele cuando llegó Ana.
+      choices:
+          - Nous étions en train de regarder la télé quand Ana est arrivée.
+          - Nous avons regardé la télé après l’arrivée d’Ana.
+          - Nous regardons la télé et Ana arrive.
+      answer: Nous étions en train de regarder la télé quand Ana est arrivée.
+
+    - id: stories-test-02
+      type: gap
+      text: Mi hermano está ___ un libro.
+      translation: Mon frère est en train de lire un livre.
+      choices: [leyendo, leía, leyó]
+      answers: [leyendo]
+
+    - id: stories-test-03
+      type: translate
+      from: fr
+      prompt: Je dormais quand le téléphone a sonné.
+      answers:
+          - '[Yo |][estaba durmiendo|dormía] cuando [sonó el teléfono|el teléfono sonó].'
+          - 'Cuando [sonó el teléfono|el teléfono sonó], [yo |][estaba durmiendo|dormía].'
+
+    - id: stories-test-04
+      type: translate
+      from: es
+      prompt: Hacía mucho frío y no había nadie en la calle.
+      answers: [Il faisait très froid et il n’y avait personne dans la rue.]
+
+    - id: stories-test-05
+      type: build
+      from: fr
+      prompt: 'Finalement, nous avons décidé de prendre un taxi.'
+      answer: 'Al final, decidimos tomar un taxi.'
+      distractors: [decidí, por]
+
+    - id: stories-test-06
+      type: listen
+      mode: type
+      text: 'De repente, vi a mi profesor en la calle.'
+      translation: 'Tout à coup, j’ai vu mon professeur dans la rue.'
+
+    - id: stories-test-07
+      type: choose
+      from: fr
+      prompt: Elle m’a dit qu’elle était fatiguée.
+      choices:
+          - Me dijo que estaba cansada.
+          - Me dijo que está cansado.
+          - Le dije que estaba cansada.
+      answer: Me dijo que estaba cansada.
+
+    - id: stories-test-08
+      type: gap
+      text: 'Ayer ___ mi cartera, pero hoy la encontré.'
+      translation: 'Hier, j’ai perdu mon portefeuille, mais aujourd’hui je l’ai retrouvé.'
+      answers: [perdí]
+
+    - id: stories-test-09
+      type: translate
+      from: fr
+      prompt: 'Qu’est-ce que tu faisais à dix heures ?'
+      answers: ['¿Qué estabas haciendo a las diez?', '¿Qué hacías a las diez?']
+
+    - id: stories-test-10
+      type: translate
+      from: es
+      prompt: '¿En serio? ¡Qué mala suerte!'
+      answers:
+          - '[Sérieux|Sérieusement|C’est vrai|Vraiment] ? [Pas de chance|Quelle malchance|Quelle poisse] !'
+
+    - id: stories-test-11
+      type: match
+      pairs:
+          - [mientras, pendant que]
+          - [entonces, alors]
+          - [por fin, enfin]
+          - [de repente, tout à coup]
+
+    - id: stories-test-12
+      type: speak
+      text: 'Mientras yo cocinaba, mi hermana estaba estudiando.'
+      translation: 'Pendant que je cuisinais, ma sœur était en train de réviser.'
