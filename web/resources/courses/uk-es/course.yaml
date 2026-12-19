@@ -1,0 +1,90 @@
+# Ukrainian for complete beginners, taught from Spanish.
+# Modern standard Ukrainian, current orthography. Stress marks (U+0301) are
+# written on every word of two syllables or more; the engine ignores them when
+# matching, and the apostrophe is written ʼ (U+02BC), matched as ' or ’.
+# The cases come in this order: nominative (unit 3), vocative (unit 2),
+# accusative (unit 5), locative (unit 6), genitive (unit 7), instrumental
+# (unit 9) and dative (unit 10).
+# The format is described in docs/contributing/writing-courses
+# (web/resources/docs/contributing/writing-courses.mdx). Check it with
+# `go run . courses:validate uk-es` from web/.
+id: uk-es
+language: uk
+from: es
+title: Ucraniano
+description: De las letras cirílicas a las conversaciones de todos los días en ucraniano. Para principiantes absolutos, hasta el nivel A2.
+cefr: A1–A2
+
+# People and places that need no gloss, with the case forms the course uses:
+# the validator skips them, and they don't go into the learner's vocabulary.
+names:
+    - Оле́на
+    - Оле́но
+    - Оле́ни
+    - Оле́ні
+    - Оле́ною
+    - Тара́с
+    - Тара́се
+    - Тара́са
+    - Тара́сові
+    - Тара́сом
+    - Андрі́й
+    - Андрі́ю
+    - Андрі́я
+    - Окса́на
+    - Окса́но
+    - Окса́ною
+    - Іва́н
+    - Іва́не
+    - Марі́я
+    - Марі́є
+    - Мико́ла
+    - Мико́ло
+    - Петре́нко
+    - Кова́ль
+    - Е́мма
+    - Е́ммо
+    - Джон
+    - Джо́не
+    - Украї́на
+    - Украї́ні
+    - Украї́ни
+    - Украї́ну
+    - Ки́їв
+    - Ки́єві
+    - Ки́єва
+    - Львів
+    - Льво́ві
+    - Льво́ва
+    - Оде́са
+    - Оде́сі
+    - Оде́си
+    - Оде́су
+    - Ха́рків
+    - Ха́ркові
+    - Ха́ркова
+    - Полта́ва
+    - Полта́ві
+    - Полта́ви
+    - Карпа́ти
+    - Карпа́тах
+    - Ло́ндон
+    - Ло́ндона
+    - Ло́ндоні
+    - Кана́да
+    - Кана́ди
+    - Кана́ді
+    - Дніпро́
+    - Хреща́тик
+    - Іри́на
+    - Марк
+    - Софі́я
+    - Іспа́нії
+    - Япо́нії
+    - Брази́лії
+    - Софі́йка
+    - Софі́йко
+
+# The unit files in units/, in the order of the path.
+units:
+    - 01-letters
