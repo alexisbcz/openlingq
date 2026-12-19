@@ -1,0 +1,683 @@
+id: news
+title: What did they say?
+description: Ask and answer indirect questions, report what other people say, follow the news and pass on a message.
+cefr: B1
+
+words:
+    # Lesson whether
+    - { text: ob, gloss: whether; if }
+    - { text: frage, gloss: '(ich) ask (ich frage mich: I wonder)', lemma: fragen }
+    - { text: Ahnung, gloss: 'die Ahnung: idea; notion (keine Ahnung: no idea)' }
+    - { text: keine Ahnung, gloss: no idea }
+    - { text: offen, gloss: open }
+    - { text: mitkommst, gloss: '(du) come along (ob du mitkommst)', lemma: mitkommen }
+    - { text: kennt, gloss: '(er, sie, es) knows', lemma: kennen }
+
+    # Lesson indirect-w
+    - { text: beschreiben, gloss: to describe }
+    - { text: verraten, gloss: to tell (a secret); to give away; told }
+    - { text: egal, gloss: "all the same (es ist mir egal: I don't mind; I don't care)" }
+    - { text: abfährt, gloss: '(er, sie, es) leaves; departs (abfahren at the end of a clause)', lemma: abfahren }
+    - { text: sag, gloss: say! tell! (to a friend), lemma: sagen }
+
+    # Lesson reported
+    - { text: sei, gloss: '(er, sie, es) is (in reported speech: er sagt, er sei krank)', lemma: sein }
+    - { text: könne, gloss: '(er, sie, es) can (in reported speech)', lemma: können }
+    - { text: müsse, gloss: '(er, sie, es) must (in reported speech)', lemma: müssen }
+    - { text: solle, gloss: '(er, sie, es) should (in reported speech)', lemma: sollen }
+    - { text: behaupten, gloss: to claim }
+    - { text: behauptet, gloss: '(er, sie, es) claims; claimed', lemma: behaupten }
+    - { text: angeblich, gloss: supposedly; allegedly }
+    - { text: Projekt, gloss: 'das Projekt: project' }
+    - { text: fertig, gloss: ready; finished; done }
+
+    # Lesson media
+    - { text: Zeitung, gloss: 'die Zeitung: newspaper' }
+    - { text: Nachrichten, gloss: 'die Nachrichten (plural): news; messages', lemma: Nachricht }
+    - { text: Artikel, gloss: 'der Artikel: article' }
+    - { text: Sendung, gloss: 'die Sendung: programme; program; show' }
+    - { text: berichten, gloss: to report }
+    - { text: berichtet, gloss: '(er, sie, es) reports; reported', lemma: berichten }
+    - { text: Journalistin, gloss: 'die Journalistin: journalist (a woman)' }
+    - { text: Journalist, gloss: 'der Journalist: journalist' }
+    - { text: Radio, gloss: 'das Radio: radio' }
+    - { text: Unfall, gloss: 'der Unfall: accident' }
+    - { text: Wetterbericht, gloss: 'der Wetterbericht: weather forecast' }
+    - { text: Stadtfest, gloss: 'das Stadtfest: town festival; street festival' }
+    - { text: Fest, gloss: 'das Fest: festival; party; celebration' }
+    - { text: Erfolg, gloss: 'der Erfolg: success' }
+    - { text: Besucher, gloss: 'der Besucher: visitor (die Besucher: visitors)' }
+    - { text: Bürgermeisterin, gloss: 'die Bürgermeisterin: mayor (a woman)' }
+    - { text: mitgeholfen, gloss: helped (mithelfen), lemma: mithelfen }
+    - { text: mithelfen, gloss: to help; to lend a hand }
+    - { text: allen, gloss: all; everyone (in the dative), lemma: alle }
+    - { text: Bühne, gloss: 'die Bühne: stage' }
+    - { text: Bühnen, gloss: stages, lemma: Bühne }
+    - { text: Band, gloss: 'die Band: band (music)' }
+    - { text: Bands, gloss: bands, lemma: Band }
+    - { text: fragten, gloss: '(wir, sie, Sie) asked', lemma: fragen }
+    - { text: sogar, gloss: even }
+    - { text: zufrieden, gloss: satisfied; happy; content }
+    - { text: Anwohner, gloss: 'der Anwohner: resident; local' }
+    - { text: unserer, gloss: 'our (in the dative, with die words)', lemma: unser }
+    - { text: Nächte, gloss: nights, lemma: Nacht }
+    - { text: andere, gloss: other; others }
+    - { text: beschweren, gloss: 'to complain (sich beschweren über)' }
+    - { text: beschwerten, gloss: '(wir, sie, Sie) complained', lemma: beschweren }
+    - { text: Probleme, gloss: problems, lemma: Problem }
+    - { text: verletzt, gloss: hurt; injured }
+    - { text: Müll, gloss: 'der Müll: rubbish; garbage; waste' }
+    - { text: Straßen, gloss: streets; roads, lemma: Straße }
+    - { text: gegeben, gloss: 'given (geben; es hat … gegeben: there was)', lemma: geben }
+    - { text: Samstagabend, gloss: 'der Samstagabend: Saturday evening' }
+    - { text: stattfinden, gloss: to take place }
+    - { text: stattfindet, gloss: '(er, sie, es) takes place', lemma: stattfinden }
+
+    # Lesson messages
+    - { text: Nachricht, gloss: 'die Nachricht: message; piece of news' }
+    - { text: ausrichten, gloss: to pass on (a message) }
+    - { text: Bescheid, gloss: 'der Bescheid: word; notice (Bescheid sagen: to let someone know)' }
+    - { text: Bescheid sagen, gloss: to let someone know }
+    - { text: hinterlassen, gloss: to leave (a message); left }
+    - { text: erreichen, gloss: to reach; to get hold of }
+    - { text: ankommst, gloss: '(du) arrive (at the end of a clause)', lemma: ankommen }
+
+lessons:
+    - id: whether
+      title: I wonder whether…
+      tip: >-
+          A yes or no question becomes indirect with ob, whether or if, and the verb goes to the
+          end: Kommt Tom heute? Weißt du, ob Tom heute kommt? Don't use wenn here: wenn is if in a
+          condition, ob is if in the sense of whether. Ich frage mich, ob … means I wonder
+          whether ….
+      words: [ob, frage, Ahnung, keine Ahnung, offen, mitkommst, kennt]
+      exercises:
+          - id: whether-01
+            type: choose
+            prompt: Weißt du, ob Tom heute kommt?
+            choices:
+                [
+                    'Do you know if Tom is coming today?',
+                    'Do you know when Tom is coming today?',
+                    'Do you know that Tom is coming today?',
+                ]
+            answer: Do you know if Tom is coming today?
+
+          - id: whether-02
+            type: gap
+            text: Ich frage mich, ___ das stimmt.
+            translation: I wonder whether that's true.
+            choices: [ob, dass, wenn]
+            answers: [ob]
+
+          - id: whether-03
+            type: gap
+            text: Sie hat gefragt, ___ wir morgen Zeit haben.
+            translation: She asked whether we have time tomorrow.
+            choices: [ob, dass, wenn]
+            answers: [ob]
+
+          - id: whether-04
+            type: match
+            pairs:
+                - [ob, whether]
+                - [keine Ahnung, no idea]
+                - [offen, open]
+                - [vielleicht, maybe]
+                - [sicher, sure]
+
+          - id: whether-05
+            type: translate
+            from: en
+            prompt: I'm not sure if he's at home.
+            answers: ['Ich bin [mir |]nicht sicher, ob er zu Hause ist.']
+
+          - id: whether-06
+            type: translate
+            from: de
+            prompt: Kannst du mir sagen, ob der Laden offen ist?
+            answers: ['Can you tell me [if|whether] the [shop|store] is open?']
+
+          - id: whether-07
+            type: build
+            from: en
+            prompt: I'm asking whether you're coming along.
+            answer: Ich frage, ob du mitkommst.
+            distractors: [dass, wenn]
+
+          - id: whether-08
+            type: listen
+            mode: type
+            text: Ich habe keine Ahnung, ob das richtig ist.
+            translation: I have no idea whether that's right.
+
+          - id: whether-09
+            type: gap
+            text: Ich frage den Kellner, ___ es noch Kuchen gibt.
+            translation: I'm asking the waiter whether there's any cake left.
+            answers: [ob]
+
+          - id: whether-10
+            type: choose
+            from: en
+            prompt: Do you know if the train is on time? (to a friend)
+            choices:
+                [
+                    'Weißt du, ob der Zug pünktlich ist?',
+                    'Weißt du, ob der Zug ist pünktlich?',
+                    'Weißt du, dass der Zug pünktlich ist?',
+                ]
+            answer: Weißt du, ob der Zug pünktlich ist?
+
+          - id: whether-11
+            type: translate
+            from: en
+            prompt: She asked me if I was tired.
+            answers: ['Sie hat mich gefragt, ob ich müde [bin|war].', 'Sie fragte mich, ob ich müde [bin|war].']
+
+          - id: whether-12
+            type: speak
+            text: Ich frage mich, ob sie mich noch kennt.
+            translation: I wonder whether she still knows me.
+
+    - id: indirect-w
+      title: Can you tell me where…?
+      tip: >-
+          A question with a question word keeps the word but sends the verb to the end: Wo ist die
+          Post? Können Sie mir sagen, wo die Post ist? Indirect questions sound more polite, so
+          they are useful with strangers. A separable verb joins up again at the end: Wann fährt
+          der Zug ab? Weißt du, wann der Zug abfährt?
+      words: [beschreiben, verraten, egal, abfährt, sag]
+      exercises:
+          - id: indirect-w-01
+            type: choose
+            prompt: Können Sie mir sagen, wo die Post ist?
+            choices:
+                [
+                    'Can you tell me where the post office is?',
+                    'Can you tell me when the post office opens?',
+                    'Can you show me the post office?',
+                ]
+            answer: Can you tell me where the post office is?
+
+          - id: indirect-w-02
+            type: gap
+            text: Weißt du, wann ___?
+            translation: Do you know when the film starts?
+            choices: [der Film beginnt, beginnt der Film]
+            answers: [der Film beginnt]
+
+          - id: indirect-w-03
+            type: gap
+            text: Ich möchte wissen, ___ du so spät kommst.
+            translation: I'd like to know why you're so late.
+            choices: [warum, ob, dass]
+            answers: [warum]
+
+          - id: indirect-w-04
+            type: translate
+            from: en
+            prompt: Can you tell me how much this costs? (polite)
+            answers: ['[Können|Könnten] Sie mir sagen, [wie viel|was] das kostet?']
+
+          - id: indirect-w-05
+            type: translate
+            from: de
+            prompt: Er hat mir nicht verraten, wie alt er ist.
+            answers: ["He [didn't tell|hasn't told|wouldn't tell] me how old he [is|was]."]
+
+          - id: indirect-w-06
+            type: build
+            from: en
+            prompt: Do you know where she lives? (to a friend)
+            answer: Weißt du, wo sie wohnt?
+            distractors: [ob, wer]
+
+          - id: indirect-w-07
+            type: listen
+            mode: type
+            text: Können Sie mir den Weg zum Bahnhof beschreiben?
+            translation: Can you describe the way to the station?
+
+          - id: indirect-w-08
+            type: gap
+            text: Es ist mir egal, ___ er kommt oder nicht.
+            translation: I don't care whether he comes or not.
+            answers: [ob]
+
+          - id: indirect-w-09
+            type: choose
+            from: en
+            prompt: I'd like to know when the train leaves.
+            choices:
+                [
+                    'Ich möchte wissen, wann der Zug abfährt.',
+                    'Ich möchte wissen, wann fährt der Zug ab.',
+                    'Ich möchte wissen, ob der Zug abfährt.',
+                ]
+            answer: Ich möchte wissen, wann der Zug abfährt.
+
+          - id: indirect-w-10
+            type: translate
+            from: en
+            prompt: Do you know who that is? (to a friend)
+            answers: ['Weißt du, wer das ist?']
+
+          - id: indirect-w-11
+            type: translate
+            from: de
+            prompt: Sag mir bitte, was du denkst.
+            answers: ['Please tell me what you think.', 'Tell me what you think, please.']
+
+          - id: indirect-w-12
+            type: speak
+            text: Wissen Sie, wie lange das dauert?
+            translation: Do you know how long it takes?
+
+    - id: reported
+      title: He says he's ill
+      tip: >-
+          In speech, people report with dass or a plain clause: Er sagt, dass er krank ist. Er
+          sagt, er ist krank. News reports use the Konjunktiv I, which shows that it's someone
+          else's words: Er sagt, er sei krank. You need to recognise its common forms: sei, is;
+          habe, has; könne, can; müsse, must; werde, will.
+      words: [sei, könne, müsse, solle, behaupten, behauptet, angeblich, Projekt, fertig]
+      exercises:
+          - id: reported-01
+            type: choose
+            prompt: Er sagt, er sei krank.
+            choices: ["He says he's ill.", 'He said he was tired.', "He says he's never ill."]
+            answer: He says he's ill.
+
+          - id: reported-02
+            type: gap
+            text: Sie sagt, dass sie keine Zeit ___.
+            translation: She says she has no time.
+            choices: [hat, haben, habt]
+            answers: [hat]
+
+          - id: reported-03
+            type: match
+            pairs:
+                - [sei, is (reported)]
+                - [könne, can (reported)]
+                - [müsse, must (reported)]
+                - [behaupten, to claim]
+                - [angeblich, supposedly]
+
+          - id: reported-04
+            type: translate
+            from: de
+            prompt: Der Chef sagt, das Projekt müsse bis Freitag fertig sein.
+            answers: ['The boss says [that |]the project [has to|must|needs to] be [finished|ready|done] by Friday.']
+
+          - id: reported-05
+            type: translate
+            from: en
+            prompt: He says that he can't come.
+            answers:
+                [
+                    'Er sagt, dass er nicht kommen kann.',
+                    'Er sagt, er kann nicht kommen.',
+                    'Er sagt, er könne nicht kommen.',
+                ]
+
+          - id: reported-06
+            type: build
+            from: en
+            prompt: She claims she was at home.
+            answer: Sie behauptet, sie sei zu Hause gewesen.
+            distractors: [hat, seid]
+
+          - id: reported-07
+            type: listen
+            mode: type
+            text: Er hat gesagt, dass er später kommt.
+            translation: He said that he's coming later.
+
+          - id: reported-08
+            type: gap
+            text: Der Arzt sagt, ich ___ viel Wasser trinken.
+            translation: The doctor says I should drink a lot of water.
+            answers: [soll, solle]
+
+          - id: reported-09
+            type: choose
+            from: en
+            prompt: She said that she's coming tomorrow.
+            choices:
+                [
+                    'Sie hat gesagt, dass sie morgen kommt.',
+                    'Sie hat gesagt, ob sie morgen kommt.',
+                    'Sie hat gesagt, dass sie morgen kommen.',
+                ]
+            answer: Sie hat gesagt, dass sie morgen kommt.
+
+          - id: reported-10
+            type: translate
+            from: en
+            prompt: My brother says he has no money.
+            answers: ['Mein Bruder sagt, er [hat|habe] kein Geld.', 'Mein Bruder sagt, dass er kein Geld hat.']
+
+          - id: reported-11
+            type: translate
+            from: de
+            prompt: Angeblich ist er sehr reich.
+            answers:
+                - "[Supposedly|Apparently|Allegedly] he's very rich."
+                - "He's [supposedly|apparently|allegedly] very rich."
+                - 'He is said to be very rich.'
+
+          - id: reported-12
+            type: speak
+            text: Sie sagt, das Wetter werde morgen besser.
+            translation: She says the weather will be better tomorrow.
+
+    - id: media
+      title: In the news
+      tip: >-
+          Im Fernsehen, im Radio, in der Zeitung, im Internet: German takes in for all the media.
+          Was kommt heute im Fernsehen? asks what's on TV. Die Nachrichten, the news, is plural,
+          and so are its verbs: Die Nachrichten beginnen um acht.
+      words:
+          [
+              Zeitung,
+              Nachrichten,
+              Artikel,
+              Sendung,
+              berichten,
+              berichtet,
+              Journalistin,
+              Journalist,
+              Radio,
+              Unfall,
+              Wetterbericht,
+              Stadtfest,
+              Fest,
+              Erfolg,
+              Besucher,
+              Bürgermeisterin,
+              mitgeholfen,
+              mithelfen,
+              allen,
+              Bühne,
+              Bühnen,
+              Band,
+              Bands,
+              fragten,
+              sogar,
+              zufrieden,
+              Anwohner,
+              unserer,
+              Nächte,
+              andere,
+              beschweren,
+              beschwerten,
+              Probleme,
+              verletzt,
+              Müll,
+              Straßen,
+              gegeben,
+              Samstagabend,
+              stattfinden,
+              stattfindet,
+          ]
+      exercises:
+          - id: media-01
+            type: choose
+            prompt: Hast du heute schon die Nachrichten gehört?
+            choices:
+                [
+                    'Have you heard the news today?',
+                    'Have you read the newspaper today?',
+                    'Have you watched the film today?',
+                ]
+            answer: Have you heard the news today?
+
+          - id: media-02
+            type: match
+            pairs:
+                - [Zeitung, newspaper]
+                - [Nachrichten, news]
+                - [Artikel, article]
+                - [Sendung, programme]
+                - [Unfall, accident]
+
+          - id: media-03
+            type: gap
+            text: Im Radio wurde über den Unfall ___.
+            translation: The accident was reported on the radio.
+            choices: [berichtet, berichten]
+            answers: [berichtet]
+
+          - id: media-04
+            type: translate
+            from: en
+            prompt: I read the newspaper every morning.
+            answers: ['Ich lese jeden Morgen die Zeitung.', 'Jeden Morgen lese ich die Zeitung.']
+
+          - id: media-05
+            type: translate
+            from: de
+            prompt: Im Fernsehen kommt heute ein interessanter Film.
+            answers:
+                - "There's an interesting film on [TV|television] today."
+                - "Today there's an interesting film on [TV|television]."
+                - 'An interesting film is on [TV|television] today.'
+
+          - id: media-06
+            type: build
+            from: en
+            prompt: The article was written by a young journalist. (a woman)
+            answer: Der Artikel wurde von einer jungen Journalistin geschrieben.
+            distractors: [wird, eine]
+
+          - id: media-07
+            type: listen
+            mode: type
+            text: Der Wetterbericht sagt, dass es morgen regnet.
+            translation: The weather forecast says it will rain tomorrow.
+
+          - id: media-08
+            type: gap
+            text: Was kommt heute Abend im ___?
+            translation: What's on TV tonight?
+            answers: [Fernsehen]
+
+          - id: media-09
+            type: choose
+            from: en
+            prompt: I read it online.
+            choices:
+                [Ich habe es im Internet gelesen., Ich habe es in Internet gelesen., Ich bin es im Internet gelesen.]
+            answer: Ich habe es im Internet gelesen.
+
+          - id: media-10
+            type: translate
+            from: en
+            prompt: Did you hear about the accident? (to a friend)
+            answers: ['Hast du [von dem|vom] Unfall gehört?']
+
+          - id: media-11
+            type: translate
+            from: de
+            prompt: Die Sendung beginnt um acht Uhr.
+            answers: ["The [programme|program|show] [starts|begins] at eight[ o'clock|]."]
+
+          - id: media-12
+            type: speak
+            text: Ich höre jeden Morgen die Nachrichten im Radio.
+            translation: I listen to the news on the radio every morning.
+
+    - id: messages
+      title: Can I take a message?
+      tip: >-
+          On the phone, Kann ich etwas ausrichten? offers to take a message. To pass on a request,
+          use sollen: Sagen Sie ihm bitte, er soll mich zurückrufen. Bescheid sagen is to let
+          someone know: Sag mir Bescheid, wenn du ankommst.
+      words: [Nachricht, ausrichten, Bescheid, Bescheid sagen, hinterlassen, erreichen, ankommst]
+      exercises:
+          - id: messages-01
+            type: choose
+            prompt: Kann ich etwas ausrichten?
+            choices: ['Can I take a message?', 'Can I help you?', 'Can I call you back?']
+            answer: Can I take a message?
+
+          - id: messages-02
+            type: gap
+            text: Sag mir bitte ___, wenn du ankommst.
+            translation: Please let me know when you arrive.
+            choices: [Bescheid, Nachricht]
+            answers: [Bescheid]
+
+          - id: messages-03
+            type: match
+            pairs:
+                - [Nachricht, message]
+                - [ausrichten, to pass on]
+                - [erreichen, to reach]
+                - [hinterlassen, to leave]
+                - [Bescheid sagen, to let someone know]
+
+          - id: messages-04
+            type: translate
+            from: en
+            prompt: I can't reach him.
+            answers: [Ich kann ihn nicht erreichen.]
+
+          - id: messages-05
+            type: translate
+            from: de
+            prompt: Ich habe dir eine Nachricht geschickt.
+            answers: ['I [sent|have sent] you a message.']
+
+          - id: messages-06
+            type: build
+            from: en
+            prompt: Please tell him he should call me back. (polite)
+            answer: Sagen Sie ihm bitte, er soll mich zurückrufen.
+            distractors: [mir, ihn]
+
+          - id: messages-07
+            type: listen
+            mode: type
+            text: Frau Weber ist gerade nicht da. Kann ich etwas ausrichten?
+            translation: Ms Weber isn't here at the moment. Can I take a message?
+
+          - id: messages-08
+            type: gap
+            text: Ich habe ihm eine Nachricht auf dem Handy ___.
+            translation: I left him a message on his phone.
+            answers: [hinterlassen]
+
+          - id: messages-09
+            type: choose
+            from: en
+            prompt: Please tell her that I'll be late. (to a friend)
+            choices:
+                [
+                    'Sag ihr bitte, dass ich später komme.',
+                    'Sag sie bitte, dass ich später komme.',
+                    'Sag ihr bitte, ob ich später komme.',
+                ]
+            answer: Sag ihr bitte, dass ich später komme.
+
+          - id: messages-10
+            type: translate
+            from: en
+            prompt: Can you let me know? (to a friend)
+            answers: ['Kannst du mir Bescheid sagen?', 'Kannst du mir Bescheid geben?']
+
+          - id: messages-11
+            type: translate
+            from: de
+            prompt: Er will wissen, ob du heute Zeit hast.
+            answers:
+                [
+                    'He wants to know [if|whether] you have time today.',
+                    'He wants to know [if|whether] you are free today.',
+                ]
+
+          - id: messages-12
+            type: speak
+            text: Ich rufe später noch einmal an.
+            translation: I'll call again later.
+
+reading:
+    title: Stadtfest in Köln
+    text: |
+        Am Wochenende haben mehr als 200 000 Menschen das Stadtfest in Köln besucht. Das berichtet die Stadt.
+        Die Bürgermeisterin sagte am Sonntag, das Fest sei ein großer Erfolg gewesen. Sie habe noch nie so viele Besucher gesehen. "Ich danke allen, die mitgeholfen haben", sagte sie.
+        Auf drei Bühnen spielten Bands aus der ganzen Region. Viele Besucher fragten, ob es das Fest auch nächstes Jahr gibt. Die Antwort der Stadt: Ja, und es soll sogar noch größer werden.
+        Nicht alle waren zufrieden. Ein Anwohner erzählte unserer Zeitung, er habe zwei Nächte nicht schlafen können, weil die Musik so laut gewesen sei. Andere beschwerten sich über den Müll in den Straßen.
+        Die Polizei berichtet, es habe keine großen Probleme gegeben. Nur am Samstagabend habe es einen kleinen Unfall gegeben.
+        Wann genau das Fest nächstes Jahr stattfindet, will die Stadt im Frühling sagen.
+
+test:
+    - id: news-test-01
+      type: gap
+      text: Weißt du, ___ sie verheiratet ist?
+      translation: Do you know whether she's married?
+      choices: [ob, wenn, dass]
+      answers: [ob]
+
+    - id: news-test-02
+      type: choose
+      prompt: Können Sie mir sagen, wann der Bus kommt?
+      choices:
+          [
+              'Can you tell me when the bus is coming?',
+              'Can you tell me where the bus stop is?',
+              'Can you tell me if the bus is coming?',
+          ]
+      answer: Can you tell me when the bus is coming?
+
+    - id: news-test-03
+      type: translate
+      from: en
+      prompt: I'd like to know where you live. (to a friend)
+      answers: ['Ich möchte wissen, wo du wohnst.', 'Ich würde gern wissen, wo du wohnst.']
+
+    - id: news-test-04
+      type: gap
+      text: Er sagt, er ___ keine Zeit.
+      translation: He says he has no time.
+      answers: [habe, hat]
+
+    - id: news-test-05
+      type: translate
+      from: de
+      prompt: Was kommt heute im Fernsehen?
+      answers: ["What's on [TV|television] today?"]
+
+    - id: news-test-06
+      type: build
+      from: en
+      prompt: Do you know when the train leaves? (to a friend)
+      answer: Weißt du, wann der Zug abfährt?
+      distractors: [ob, fährt]
+
+    - id: news-test-07
+      type: listen
+      mode: type
+      text: Die Polizei sagt, niemand sei verletzt.
+      translation: The police say nobody is hurt.
+
+    - id: news-test-08
+      type: choose
+      from: en
+      prompt: Can I take a message?
+      choices: ['Kann ich etwas ausrichten?', 'Kann ich etwas erreichen?', 'Kann ich etwas berichten?']
+      answer: Kann ich etwas ausrichten?
+
+    - id: news-test-09
+      type: translate
+      from: en
+      prompt: Please let me know! (to a friend)
+      answers: ['Sag mir bitte Bescheid!', 'Bitte sag mir Bescheid!', 'Sag mir Bescheid, bitte!']
+
+    - id: news-test-10
+      type: gap
+      text: Ich habe ihr eine ___ geschickt.
+      translation: I sent her a message.
+      answers: [Nachricht]
