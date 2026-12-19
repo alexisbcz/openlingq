@@ -1,0 +1,504 @@
+id: first-words
+title: Premiers mots
+description: Dire bonjour et au revoir, donner son nom, dire d’où l’on vient et où l’on habite, et demander comment ça va.
+cefr: A1
+words:
+    - { text: hallo, gloss: salut; bonjour }
+    - { text: guten Morgen, gloss: bonjour (le matin) }
+    - { text: guten Tag, gloss: bonjour (de la fin de matinée au soir) }
+    - { text: guten Abend, gloss: bonsoir }
+    - { text: gute Nacht, gloss: bonne nuit (en allant se coucher) }
+    - { text: guten, gloss: 'bon (dans les salutations, avec un mot en der)', lemma: gut }
+    - { text: gute, gloss: bonne (avec un mot en die et au pluriel), lemma: gut }
+    - { text: Morgen, gloss: 'der Morgen : le matin; morgen : demain' }
+    - { text: Tag, gloss: 'der Tag : le jour; la journée' }
+    - { text: Abend, gloss: 'der Abend : le soir' }
+    - { text: Nacht, gloss: 'die Nacht : la nuit' }
+    - { text: tschüss, gloss: 'salut; ciao (pour partir, familier)' }
+    - { text: tschüs, gloss: salut (pour partir; autre orthographe de tschüss), lemma: tschüss }
+    - { text: auf Wiedersehen, gloss: au revoir (poli) }
+    - { text: auf, gloss: sur; vers le haut }
+    - { text: Wiedersehen, gloss: 'das Wiedersehen : le fait de se revoir' }
+    - { text: danke, gloss: merci }
+    - { text: bitte, gloss: 's’il te plaît; s’il vous plaît; de rien; voilà, tenez' }
+    - { text: ich, gloss: je; moi }
+    - { text: du, gloss: 'tu; toi (à un ami, à la famille, à un enfant)' }
+    - { text: Sie, gloss: 'vous (poli, à un ou plusieurs adultes)', case_sensitive: true }
+    - { text: heißen, gloss: 's’appeler; (wir, sie, Sie) s’appellent, nous nous appelons' }
+    - { text: heiße, gloss: (ich) m’appelle, lemma: heißen }
+    - { text: heißt, gloss: '(du) t’appelles; (er, sie, es) s’appelle', lemma: heißen }
+    - { text: wie, gloss: comment }
+    - { text: und, gloss: et }
+    - { text: freut mich, gloss: 'enchanté (mot à mot : ça me réjouit)' }
+    - { text: freut, gloss: réjouit; fait plaisir }
+    - { text: mich, gloss: me; moi }
+    - { text: woher, gloss: d’où }
+    - { text: kommen, gloss: 'venir; (wir, sie, Sie) viennent, venons' }
+    - { text: komme, gloss: (ich) viens, lemma: kommen }
+    - { text: kommst, gloss: (du) viens, lemma: kommen }
+    - { text: aus, gloss: de (le lieu d’où l’on vient); hors de }
+    - { text: ja, gloss: oui }
+    - { text: nein, gloss: non }
+    - { text: Herr, gloss: 'der Herr : monsieur' }
+    - { text: Frau, gloss: 'die Frau : madame; la femme; l’épouse' }
+    - { text: wo, gloss: où }
+    - { text: wohnen, gloss: 'habiter; (wir, sie, Sie) habitent, habitons' }
+    - { text: wohne, gloss: (ich) habite, lemma: wohnen }
+    - { text: wohnst, gloss: (du) habites, lemma: wohnen }
+    - { text: in, gloss: à; dans; en }
+    - { text: auch, gloss: aussi }
+    - { text: aber, gloss: mais }
+    - { text: jetzt, gloss: maintenant }
+    - { text: nicht, gloss: ne… pas }
+    - { text: wie geht's, gloss: 'comment ça va ? (familier)' }
+    - text: geht's
+      gloss: ça va (dans wie geht’s)
+      also: [gehts]
+    - { text: wie geht es Ihnen, gloss: 'comment allez-vous ? (poli)' }
+    - { text: geht, gloss: va, lemma: gehen }
+    - { text: gehen, gloss: aller; aller à pied }
+    - { text: es, gloss: il; elle; ça (pour un mot en das) }
+    - { text: Ihnen, gloss: '(à) vous (poli); ihnen : (à) eux, leur' }
+    - { text: dir, gloss: (à) toi; te (familier) }
+    - { text: mir, gloss: (à) moi; me }
+    - { text: gut, gloss: bon; bien }
+    - { text: sehr, gloss: très }
+    - { text: schlecht, gloss: mauvais; mal }
+    - { text: so, gloss: si; comme ça; ainsi }
+    - { text: es geht, gloss: 'comme ci, comme ça; ça peut aller' }
+lessons:
+    - id: hello
+      title: Bonjour et au revoir
+      tip: 'En allemand, tous les noms prennent une majuscule : der Morgen, der Tag, die Nacht. On dit guten Morgen jusque vers dix heures, guten Tag dans la journée et guten Abend le soir ; gute Nacht se dit en allant se coucher. Tschüss est familier, comme « salut », et auf Wiedersehen poli, comme « au revoir ».'
+      words:
+          [
+              hallo,
+              guten Morgen,
+              guten Tag,
+              guten Abend,
+              gute Nacht,
+              guten,
+              gute,
+              Morgen,
+              Tag,
+              Abend,
+              Nacht,
+              tschüss,
+              tschüs,
+              auf Wiedersehen,
+              auf,
+              Wiedersehen,
+              danke,
+              bitte,
+          ]
+      exercises:
+          - id: hello-01
+            type: choose
+            prompt: Hallo!
+            choices: [Salut !, Merci !, Au revoir !]
+            answer: Salut !
+          - id: hello-02
+            type: choose
+            prompt: Danke.
+            choices: [Merci., S’il te plaît., Bonne nuit.]
+            answer: Merci.
+          - id: hello-03
+            type: match
+            pairs:
+                - [hallo, salut]
+                - [tschüss, salut (pour partir)]
+                - [danke, merci]
+                - [gute Nacht, bonne nuit]
+          - id: hello-04
+            type: listen
+            mode: pick
+            text: Guten Morgen!
+            translation: Bonjour ! (le matin)
+            choices: [Guten Morgen!, Guten Abend!, Gute Nacht!]
+          - id: hello-05
+            type: translate
+            from: de
+            prompt: Auf Wiedersehen!
+            answers: [Au revoir !]
+          - id: hello-06
+            type: choose
+            from: fr
+            prompt: Bonsoir !
+            choices: [Guten Abend!, Guten Morgen!, Gute Nacht!]
+            answer: Guten Abend!
+          - id: hello-07
+            type: gap
+            text: Guten ___!
+            translation: Bonjour ! (dans la journée)
+            choices: [Tag, Nacht]
+            answers: [Tag]
+          - id: hello-08
+            type: build
+            from: fr
+            prompt: Salut, bonjour. (le matin)
+            answer: Hallo, guten Morgen.
+            distractors: [gute, Abend]
+          - id: hello-09
+            type: translate
+            from: fr
+            prompt: Merci, salut ! (pour partir)
+            answers: ['Danke, [tschüss|tschüs]!']
+          - id: hello-10
+            type: gap
+            text: ___ Nacht!
+            translation: Bonne nuit !
+            choices: [Gute, Guten]
+            answers: [Gute]
+          - { id: hello-11, type: speak, text: 'Hallo, guten Tag!', translation: 'Salut, bonjour !' }
+    - id: names
+      title: Comment tu t’appelles ?
+      tip: 'Comme en français, on tutoie ou on vouvoie : du se dit aux amis, à la famille et aux enfants, Sie, toujours avec une majuscule, aux adultes qu’on ne connaît pas. La terminaison du verbe change avec la personne : ich heiße, du heißt, Sie heißen. La lettre ß se prononce comme ss, et vous pouvez taper ss à la place.'
+      words: [ich, du, Sie, heißen, heiße, heißt, wie, und, freut mich, freut, mich]
+      exercises:
+          - id: names-01
+            type: choose
+            prompt: Wie heißt du?
+            choices: ['Comment tu t’appelles ?', 'Comment ça va ?', 'Tu viens d’où ?']
+            answer: Comment tu t’appelles ?
+          - id: names-02
+            type: translate
+            from: de
+            prompt: Ich heiße Anna.
+            answers: ['[Je m’appelle|Je suis|Moi, c’est] Anna.']
+          - id: names-03
+            type: build
+            from: fr
+            prompt: Je m’appelle Lukas.
+            answer: Ich heiße Lukas.
+            distractors: [heißt, du]
+          - id: names-04
+            type: gap
+            text: Wie ___ du?
+            translation: Comment tu t’appelles ?
+            choices: [heißt, heiße, heißen]
+            answers: [heißt]
+          - id: names-05
+            type: match
+            pairs:
+                - [ich, je]
+                - [du, tu (à un ami)]
+                - [und, et]
+                - [freut mich, enchanté]
+          - {
+                id: names-06,
+                type: listen,
+                mode: type,
+                text: 'Wie heißen Sie?',
+                translation: 'Comment vous appelez-vous ?',
+            }
+          - id: names-07
+            type: translate
+            from: fr
+            prompt: Et toi, comment tu t’appelles ?
+            answers: ['Und wie heißt du?', 'Und du? Wie heißt du?']
+          - id: names-08
+            type: choose
+            from: fr
+            prompt: Comment vous appelez-vous ?
+            choices: ['Wie heißen Sie?', 'Wie heißt du?', 'Wie heiße ich?']
+            answer: Wie heißen Sie?
+          - id: names-09
+            type: gap
+            text: Ich ___ Paul.
+            translation: Je m’appelle Paul.
+            answers: [heiße]
+          - id: names-10
+            type: translate
+            from: fr
+            prompt: Enchanté.
+            answers: [Freut mich.]
+          - id: names-11
+            type: build
+            from: de
+            prompt: Hallo, ich heiße Lena. Und du?
+            answer: Salut, je m’appelle Lena. Et toi ?
+            distractors: [vous, suis]
+          - {
+                id: names-12,
+                type: speak,
+                text: 'Hallo, ich heiße Jonas. Freut mich!',
+                translation: 'Salut, je m’appelle Jonas. Enchanté !',
+            }
+    - id: from
+      title: Tu viens d’où ?
+      tip: 'La plupart des verbes prennent les mêmes terminaisons : ich komme, du kommst, Sie kommen. Aus donne le pays ou la ville d’où l’on vient : Ich komme aus Österreich, « je viens d’Autriche ». Herr et Frau se mettent devant le nom de famille, comme monsieur et madame : Woher kommen Sie, Frau Weber?'
+      words: [woher, kommen, komme, kommst, aus, ja, nein, Herr, Frau]
+      exercises:
+          - id: from-01
+            type: choose
+            prompt: Woher kommst du?
+            choices: ['Tu viens d’où ?', 'Tu habites où ?', 'Comment tu t’appelles ?']
+            answer: Tu viens d’où ?
+          - id: from-02
+            type: match
+            pairs:
+                - [ja, oui]
+                - [nein, non]
+                - [woher, d’où]
+                - [aus, de]
+          - id: from-03
+            type: gap
+            text: Ich ___ aus Deutschland.
+            translation: Je viens d’Allemagne.
+            choices: [komme, kommst, kommen]
+            answers: [komme]
+          - id: from-04
+            type: translate
+            from: de
+            prompt: Ich komme aus Wien.
+            answers: ['Je [viens|suis] de Vienne.']
+          - id: from-05
+            type: build
+            from: fr
+            prompt: D’où venez-vous, monsieur Müller ?
+            answer: Woher kommen Sie, Herr Müller?
+            distractors: [kommst, Frau]
+          - id: from-06
+            type: listen
+            mode: pick
+            text: Ja, ich komme aus Berlin.
+            translation: Oui, je viens de Berlin.
+            choices: ['Ja, ich komme aus Berlin.', 'Nein, ich komme aus Berlin.', 'Ja, ich komme aus Hamburg.']
+          - id: from-07
+            type: translate
+            from: fr
+            prompt: Tu viens d’où ? (à un ami)
+            answers: ['Woher kommst du?']
+          - id: from-08
+            type: choose
+            from: fr
+            prompt: D’où venez-vous, madame Schmidt ?
+            choices:
+                ['Woher kommen Sie, Frau Schmidt?', 'Woher kommst du, Frau Schmidt?', 'Woher kommen Sie, Herr Schmidt?']
+            answer: Woher kommen Sie, Frau Schmidt?
+          - id: from-09
+            type: gap
+            text: Woher ___ du, Lena?
+            translation: D’où viens-tu, Lena ?
+            answers: [kommst]
+          - id: from-10
+            type: translate
+            from: de
+            prompt: Nein, ich komme aus Österreich.
+            answers: ['Non, je [viens|suis] d’Autriche.']
+          - { id: from-11, type: speak, text: Ich komme aus England., translation: Je viens d’Angleterre. }
+    - id: live
+      title: Tu habites où ?
+      tip: 'Wohnen, c’est habiter, et se construit avec in : Ich wohne in Köln. La négation tient en un seul mot, nicht, qui se place après le verbe : Ich wohne nicht in Köln, « je n’habite pas à Cologne ». Auch, « aussi », se place lui aussi après le verbe : Ich wohne auch in Köln.'
+      words: [wo, wohnen, wohne, wohnst, in, auch, aber, jetzt, nicht]
+      exercises:
+          - id: live-01
+            type: choose
+            prompt: Wo wohnst du?
+            choices: ['Tu habites où ?', 'Tu viens d’où ?', 'Comment ça va ?']
+            answer: Tu habites où ?
+          - id: live-02
+            type: match
+            pairs:
+                - [wo, où]
+                - [auch, aussi]
+                - [aber, mais]
+                - [jetzt, maintenant]
+                - [nicht, ne… pas]
+          - id: live-03
+            type: gap
+            text: Ich ___ in Hamburg.
+            translation: J’habite à Hambourg.
+            choices: [wohne, wohnst]
+            answers: [wohne]
+          - id: live-04
+            type: translate
+            from: de
+            prompt: Ich wohne jetzt in München.
+            answers:
+                [
+                    '[J’habite|Je vis] à [Munich|München] maintenant.',
+                    'Maintenant, [j’habite|je vis] à [Munich|München].',
+                ]
+          - id: live-05
+            type: build
+            from: fr
+            prompt: Je viens d’Italie, mais j’habite à Berlin.
+            answer: Ich komme aus Italien, aber ich wohne in Berlin.
+            distractors: [wohnst, und]
+          - { id: live-06, type: listen, mode: type, text: 'Wo wohnen Sie?', translation: 'Où habitez-vous ?' }
+          - id: live-07
+            type: translate
+            from: fr
+            prompt: Je n’habite pas à Leipzig.
+            answers: [Ich wohne nicht in Leipzig.]
+          - id: live-08
+            type: choose
+            from: fr
+            prompt: J’habite aussi à Zurich.
+            choices: [Ich wohne auch in Zürich., Ich wohne nicht in Zürich., Ich komme auch aus Zürich.]
+            answer: Ich wohne auch in Zürich.
+          - id: live-09
+            type: gap
+            text: Wo ___ du jetzt?
+            translation: Tu habites où maintenant ?
+            answers: [wohnst]
+          - id: live-10
+            type: translate
+            from: fr
+            prompt: Où habitez-vous, madame Weber ?
+            answers: ['Wo wohnen Sie, Frau Weber?']
+          - {
+                id: live-11,
+                type: speak,
+                text: 'Ich wohne in Köln, aber ich komme aus Leipzig.',
+                translation: 'J’habite à Cologne, mais je viens de Leipzig.',
+            }
+    - id: how
+      title: Comment ça va ?
+      tip: 'À un ami, on demande Wie geht’s? ou Wie geht es dir?, et à quelqu’un qu’on vouvoie Wie geht es Ihnen? La réponse commence par mir, « à moi » : Mir geht es gut, ou simplement Gut, danke. Es geht veut dire « comme ci, comme ça ».'
+      words: [wie geht's, geht's, wie geht es Ihnen, geht, gehen, es, Ihnen, dir, mir, gut, sehr, schlecht, so, es geht]
+      exercises:
+          - id: how-01
+            type: choose
+            prompt: Wie geht's?
+            choices: ['Comment ça va ?', 'Comment tu t’appelles ?', 'Tu habites où ?']
+            answer: Comment ça va ?
+          - id: how-02
+            type: gap
+            text: Mir geht es sehr ___, danke.
+            translation: Je vais très bien, merci.
+            choices: [gut, schlecht]
+            answers: [gut]
+          - id: how-03
+            type: translate
+            from: de
+            prompt: Wie geht es dir?
+            answers: ['[Comment ça va|Ça va|Comment vas-tu|Comment tu vas|Tu vas bien] ?']
+          - id: how-04
+            type: match
+            pairs:
+                - [gut, bon]
+                - [schlecht, mauvais]
+                - [sehr, très]
+                - [es geht, 'comme ci, comme ça']
+          - id: how-05
+            type: build
+            from: fr
+            prompt: Bien, merci. Et toi ?
+            answer: Gut, danke. Und dir?
+            distractors: [Ihnen, mich]
+          - id: how-06
+            type: listen
+            mode: pick
+            text: Wie geht es Ihnen?
+            translation: Comment allez-vous ?
+            choices: ['Wie geht es Ihnen?', 'Wie geht es dir?', 'Wie heißen Sie?']
+          - id: how-07
+            type: translate
+            from: fr
+            prompt: Comment allez-vous, monsieur Becker ?
+            answers: ['Wie geht es Ihnen, Herr Becker?']
+          - id: how-08
+            type: choose
+            from: fr
+            prompt: Je ne vais pas très bien.
+            choices: [Mir geht es nicht so gut., Mir geht es sehr gut., Ich heiße nicht so gut.]
+            answer: Mir geht es nicht so gut.
+          - id: how-09
+            type: gap
+            text: Gut, danke. Und ___, Frau Müller?
+            translation: Bien, merci. Et vous, madame Müller ?
+            choices: [Ihnen, dir]
+            answers: [Ihnen]
+          - id: how-10
+            type: translate
+            from: de
+            prompt: Es geht.
+            answers: ['Comme ci, comme ça.', '[Ça va|Ça peut aller|Pas mal|Bof].', Couci-couça.]
+          - id: how-11
+            type: translate
+            from: fr
+            prompt: Je vais bien aussi.
+            answers: [Mir geht es auch gut., Mir geht's auch gut., Auch gut.]
+          - { id: how-12, type: speak, text: 'Sehr gut, danke. Und Ihnen?', translation: 'Très bien, merci. Et vous ?' }
+reading:
+    title: Guten Morgen, Anna!
+    text: |
+        Lukas: Guten Morgen! Ich heiße Lukas. Und wie heißt du?
+        Anna: Hallo, Lukas! Ich heiße Anna. Freut mich.
+        Lukas: Freut mich auch. Woher kommst du, Anna?
+        Anna: Ich komme aus Österreich, aus Salzburg. Und du?
+        Lukas: Ich komme aus Hamburg, aber ich wohne jetzt in Berlin. Wo wohnst du?
+        Anna: Ich wohne auch in Berlin.
+        Lukas: Wie geht's, Anna?
+        Anna: Gut, danke. Und dir?
+        Lukas: Es geht. Guten Tag, Frau Weber!
+        Frau Weber: Guten Tag! Wie geht es Ihnen?
+        Anna: Danke, sehr gut. Woher kommen Sie, Frau Weber?
+        Frau Weber: Ich komme aus Köln.
+        Anna: Auf Wiedersehen, Frau Weber! Tschüss, Lukas!
+        Lukas: Tschüss, Anna!
+test:
+    - id: first-words-test-01
+      type: choose
+      from: fr
+      prompt: Bonjour ! (le matin)
+      choices: [Guten Morgen!, Gute Nacht!, Guten Abend!]
+      answer: Guten Morgen!
+    - id: first-words-test-02
+      type: translate
+      from: de
+      prompt: Wie heißen Sie?
+      answers:
+          [
+              'Comment vous appelez-vous ?',
+              'Vous vous appelez comment ?',
+              'Comment [vous vous appelez|tu t’appelles|t’appelles-tu] ?',
+              'Tu t’appelles comment ?',
+          ]
+    - id: first-words-test-03
+      type: gap
+      text: Woher ___ Sie?
+      translation: D’où venez-vous ?
+      choices: [kommen, kommst, komme]
+      answers: [kommen]
+    - id: first-words-test-04
+      type: build
+      from: fr
+      prompt: J’habite à Vienne maintenant.
+      answer: Ich wohne jetzt in Wien.
+      distractors: [wohnst, aus]
+    - id: first-words-test-05
+      type: translate
+      from: fr
+      prompt: Je m’appelle Emma et je viens du Canada.
+      answers: [Ich heiße Emma und ich komme aus Kanada., Ich heiße Emma und komme aus Kanada.]
+    - id: first-words-test-06
+      type: choose
+      prompt: Mir geht es nicht so gut.
+      choices: [Je ne vais pas très bien., Je vais très bien., Je n’habite pas ici.]
+      answer: Je ne vais pas très bien.
+    - id: first-words-test-07
+      type: gap
+      text: Wo ___ du?
+      translation: Tu habites où ?
+      answers: [wohnst]
+    - {
+          id: first-words-test-08,
+          type: listen,
+          mode: type,
+          text: 'Auf Wiedersehen, Herr Schmidt!',
+          translation: 'Au revoir, monsieur Schmidt !',
+      }
+    - id: first-words-test-09
+      type: translate
+      from: de
+      prompt: Ich wohne nicht in Berlin.
+      answers: [Je n’habite pas à Berlin., Je ne vis pas à Berlin.]
+    - id: first-words-test-10
+      type: choose
+      from: fr
+      prompt: Comment ça va ? (à un ami)
+      choices: ['Wie geht es dir?', 'Wie geht es Ihnen?', 'Wie heißt du?']
+      answer: Wie geht es dir?
