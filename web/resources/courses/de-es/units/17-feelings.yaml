@@ -1,0 +1,725 @@
+id: feelings
+title: Sentimientos y relaciones
+description: Hablar de sentimientos, intereses y relaciones con los verbos reflexivos y los verbos con preposición, y preguntar en qué piensa alguien.
+cefr: B1
+
+words:
+    # Lesson myself
+    - { text: uns, gloss: nos; a nosotros; el uno al otro }
+    - { text: euch, gloss: os; a vosotros (a dos o más amigos) }
+    - { text: freuen, gloss: 'alegrar (sich freuen: alegrarse)' }
+    - { text: freue, gloss: (ich) me alegro (ich freue mich), lemma: freuen }
+    - { text: freust, gloss: (du) te alegras (du freust dich), lemma: freuen }
+    - { text: ärgern, gloss: 'molestar; fastidiar (sich ärgern: enfadarse)' }
+    - { text: ärgere, gloss: (ich) me enfado (ich ärgere mich), lemma: ärgern }
+    - { text: ärgert, gloss: '(er, sie, es) molesta; (sich ärgert) se enfada', lemma: ärgern }
+    - { text: beeilen, gloss: darse prisa (sich beeilen) }
+    - { text: beeil, gloss: ¡date prisa! (beeil dich), lemma: beeilen }
+    - { text: langweilen, gloss: 'aburrir (sich langweilen: aburrirse)' }
+    - { text: langweilst, gloss: (du) aburres; (du langweilst dich) te aburres, lemma: langweilen }
+    - { text: setzt, gloss: '(er, sie, es) pone; se sienta (sich setzen); ¡sentaos! (setzt euch)', lemma: setzen }
+    - { text: setze, gloss: (ich) pongo; me siento (mich setzen), lemma: setzen }
+
+    # Lesson my-hands
+    - { text: waschen, gloss: lavar }
+    - { text: wasche, gloss: (ich) lavo, lemma: waschen }
+    - { text: wäscht, gloss: '(er, sie, es) lava', lemma: waschen }
+    - { text: putzen, gloss: limpiar; cepillarse (los dientes) }
+    - { text: putze, gloss: (ich) limpio; me cepillo, lemma: putzen }
+    - { text: anziehen, gloss: ponerse (ropa); vestir }
+    - { text: ziehe, gloss: (ich) tiro; me pongo (ich ziehe … an), lemma: ziehen }
+    - { text: wünschen, gloss: 'desear (sich etwas wünschen: querer algo de regalo)' }
+    - { text: wünsche, gloss: (ich) deseo, lemma: wünschen }
+    - { text: wünschst, gloss: (du) deseas, lemma: wünschen }
+    - { text: vorstellen, gloss: presentar; imaginarse (sich etwas vorstellen) }
+    - { text: stellen, gloss: poner (de pie); colocar }
+
+    # Lesson looking-forward
+    - { text: interessieren, gloss: 'interesar (sich interessieren für: interesarse por)' }
+    - { text: interessiere, gloss: (ich) me intereso (ich interessiere mich für), lemma: interessieren }
+    - { text: interessierst, gloss: (du) te interesas (du interessierst dich für), lemma: interessieren }
+    - {
+          text: interessiert,
+          gloss: '(er, sie, es) se interesa (interessiert sich für); interesado',
+          lemma: interessieren,
+      }
+    - { text: erinnern, gloss: 'recordar (a alguien) (sich erinnern an: acordarse de)' }
+    - { text: erinnere, gloss: (ich) me acuerdo (ich erinnere mich an), lemma: erinnern }
+    - { text: erinnerst, gloss: (du) te acuerdas (du erinnerst dich an), lemma: erinnern }
+    - { text: Angst, gloss: 'die Angst: el miedo (Angst haben vor: tener miedo de)' }
+    - { text: Hunden, gloss: perros (en dativo), lemma: Hund }
+    - { text: kümmern, gloss: 'importar (sich kümmern um: cuidar de; ocuparse de)' }
+    - { text: kümmere, gloss: (ich) cuido; me ocupo (ich kümmere mich um), lemma: kümmern }
+    - { text: kümmert, gloss: '(er, sie, es) cuida; se ocupa (kümmert sich um)', lemma: kümmern }
+    - { text: träumen, gloss: 'soñar (träumen von: soñar con)' }
+    - { text: träume, gloss: (ich) sueño, lemma: träumen }
+    - { text: träumst, gloss: (du) sueñas, lemma: träumen }
+    - { text: warte, gloss: (ich) espero; ¡espera! (a un amigo), lemma: warten }
+    - { text: wartest, gloss: (du) esperas, lemma: warten }
+    - { text: wartet, gloss: '(er, sie, es) espera; (ihr) esperáis', lemma: warten }
+    - { text: nachdenken, gloss: pensar (en algo); reflexionar (nachdenken über) }
+
+    # Lesson what-about
+    - { text: worauf, gloss: '(a) qué; en qué (worauf wartest du: qué estás esperando)' }
+    - { text: wofür, gloss: 'para qué; por qué (wofür interessierst du dich: qué te interesa)' }
+    - { text: woran, gloss: 'en qué; de qué (woran denkst du: en qué piensas)' }
+    - { text: worüber, gloss: de qué; sobre qué }
+    - { text: wovon, gloss: 'de qué; con qué (wovon träumst du: con qué sueñas)' }
+    - { text: wen, gloss: a quién (en acusativo) }
+    - { text: darauf, gloss: 'en eso; sobre eso; encima (ich freue mich darauf: tengo ganas)' }
+    - { text: dafür, gloss: para eso; a favor }
+    - { text: daran, gloss: 'en eso; de eso (ich denke daran: pienso en eso)' }
+    - { text: darüber, gloss: de eso; sobre eso; encima }
+    - { text: davon, gloss: de eso; con eso }
+    - { text: dagegen, gloss: en contra }
+    - { text: dazu, gloss: 'para eso; con eso (keine Lust dazu: no me apetece)' }
+    - { text: gedacht, gloss: pensado (denken), lemma: denken }
+
+    # Lesson together
+    - { text: neugierig, gloss: curioso }
+    - { text: verliebt, gloss: enamorado (sich verlieben), lemma: verlieben }
+    - { text: verlieben, gloss: enamorarse (sich verlieben in) }
+    - { text: Paar, gloss: 'das Paar: la pareja; el par' }
+    - { text: lieben, gloss: querer; amar }
+    - { text: streiten, gloss: discutir; pelearse (sich streiten) }
+    - { text: gestritten, gloss: discutido (streiten), lemma: streiten }
+    - { text: Streit, gloss: 'der Streit: la discusión; la pelea' }
+    - { text: trennen, gloss: 'separar (sich trennen: separarse; romper)' }
+    - { text: Beziehung, gloss: 'die Beziehung: la relación' }
+    - { text: Hochzeit, gloss: 'die Hochzeit: la boda' }
+    - { text: verheiratet, gloss: casado }
+    - { text: entschuldigen, gloss: 'disculpar (sich entschuldigen: disculparse; pedir perdón)' }
+    - { text: wunderbar, gloss: maravilloso; de maravilla }
+    - { text: Beispiel, gloss: 'das Beispiel: el ejemplo' }
+    - { text: zum Beispiel, gloss: por ejemplo }
+    - { text: aufräume, gloss: (ich) ordeno (ich räume auf; aufräume al final de una oración), lemma: aufräumen }
+    - { text: telefonieren, gloss: hablar por teléfono }
+    - { text: telefoniert, gloss: '(er, sie, es) habla por teléfono; hablado por teléfono', lemma: telefonieren }
+    - { text: Familien, gloss: familias, lemma: Familie }
+    - { text: Traum, gloss: 'der Traum: el sueño' }
+    - { text: Träume, gloss: sueños, lemma: Traum, case_sensitive: true }
+    - { text: gezeigt, gloss: enseñado; mostrado (zeigen), lemma: zeigen }
+    - { text: zusammenziehen, gloss: irse a vivir juntos }
+    - { text: Stelle, gloss: 'die Stelle: el puesto (de trabajo); el sitio' }
+    - { text: ihrem, gloss: 'su (de ella, de ellos); Ihrem: su (de usted) (palabras der y das en dativo)', lemma: ihr }
+
+lessons:
+    - id: myself
+      title: Yo mismo y el uno al otro
+      tip: >-
+          Los verbos reflexivos no te van a costar: casi todos los de esta lección lo son también en
+          español. Sich freuen es alegrarse; sich ärgern, enfadarse; sich beeilen, darse prisa; sich
+          langweilen, aburrirse. El pronombre va detrás del verbo conjugado: ich freue mich, me
+          alegro; du freust dich, er freut sich, wir freuen uns, ihr freut euch, sie freuen sich.
+          Como nos en español, uns y euch también son el uno al otro: Wir treffen uns um acht,
+          quedamos a las ocho.
+      words:
+          [
+              uns,
+              euch,
+              freuen,
+              freue,
+              freust,
+              ärgern,
+              ärgere,
+              ärgert,
+              beeilen,
+              beeil,
+              langweilen,
+              langweilst,
+              setzt,
+              setze,
+          ]
+      exercises:
+          - id: myself-01
+            type: choose
+            prompt: Ich freue mich sehr.
+            choices: [Me alegro mucho., Estoy muy enfadado., Me aburro mucho.]
+            answer: Me alegro mucho.
+
+          - id: myself-02
+            type: gap
+            text: Wir treffen ___ um acht am Bahnhof.
+            translation: Quedamos a las ocho en la estación.
+            choices: [uns, euch, sich]
+            answers: [uns]
+
+          - id: myself-03
+            type: gap
+            text: Beeil ___, der Zug fährt gleich ab!
+            translation: ¡Date prisa, que el tren sale ya!
+            choices: [dich, dir, mich]
+            answers: [dich]
+
+          - id: myself-04
+            type: match
+            pairs:
+                - [sich freuen, alegrarse]
+                - [sich ärgern, enfadarse]
+                - [sich beeilen, darse prisa]
+                - [sich langweilen, aburrirse]
+                - [sich setzen, sentarse]
+
+          - id: myself-05
+            type: translate
+            from: es
+            prompt: ¿Te aburres?
+            answers: ['Langweilst du dich?', 'Ist dir langweilig?']
+
+          - id: myself-06
+            type: translate
+            from: de
+            prompt: Ich ärgere mich oft.
+            answers:
+                - '[A menudo|Muchas veces|Con frecuencia] me [enfado|enojo|molesto].'
+                - Me [enfado|enojo|molesto] [a menudo|mucho|muchas veces|con frecuencia].
+
+          - id: myself-07
+            type: build
+            from: es
+            prompt: Tenemos que darnos prisa.
+            answer: Wir müssen uns beeilen.
+            distractors: [euch, muss]
+
+          - id: myself-08
+            type: listen
+            mode: type
+            text: Wo treffen wir uns morgen?
+            translation: ¿Dónde quedamos mañana?
+
+          - id: myself-09
+            type: gap
+            text: Sie setzt ___ neben mich.
+            translation: Se sienta a mi lado.
+            answers: [sich]
+
+          - id: myself-10
+            type: choose
+            from: es
+            prompt: ¡Sentaos, por favor! (a dos amigos)
+            choices: ['Setzt euch, bitte!', 'Setzt dich, bitte!', 'Setzen euch, bitte!']
+            answer: Setzt euch, bitte!
+
+          - id: myself-11
+            type: translate
+            from: es
+            prompt: Me alegro de verdad.
+            answers: [Ich freue mich wirklich., Ich bin wirklich froh.]
+
+          - id: myself-12
+            type: speak
+            text: Wir müssen uns beeilen, sonst kommen wir zu spät.
+            translation: Tenemos que darnos prisa o llegaremos tarde.
+
+    - id: my-hands
+      title: Me lavo los dientes
+      tip: >-
+          Esto funciona exactamente como en español: Ich wasche mir die Hände es me lavo las manos,
+          con el artículo y no con mein. Cuando la frase ya tiene un complemento, el pronombre
+          reflexivo va en dativo: Ich wasche mich, me lavo, pero Ich wasche mir die Hände. Solo
+          cambian ich y du: mir y dir. Sich vorstellen es presentarse, y sich etwas vorstellen, con
+          mir, imaginarse algo: Das kann ich mir nicht vorstellen.
+      words: [waschen, wasche, wäscht, putzen, putze, anziehen, ziehe, wünschen, wünsche, wünschst, vorstellen, stellen]
+      exercises:
+          - id: my-hands-01
+            type: choose
+            prompt: Ich wasche mir die Hände.
+            choices: [Me lavo las manos., Lavo los platos., Me lavo el pelo.]
+            answer: Me lavo las manos.
+
+          - id: my-hands-02
+            type: gap
+            text: Ich putze ___ die Zähne.
+            translation: Me cepillo los dientes.
+            choices: [mir, mich]
+            answers: [mir]
+
+          - id: my-hands-03
+            type: gap
+            text: Du musst ___ eine Jacke anziehen, es ist kalt.
+            translation: Tienes que ponerte una chaqueta, hace frío.
+            choices: [dir, dich]
+            answers: [dir]
+
+          - id: my-hands-04
+            type: translate
+            from: de
+            prompt: Was wünschst du dir zum Geburtstag?
+            answers:
+                [
+                    '¿Qué [quieres|te gustaría|deseas] [por|para] tu cumpleaños?',
+                    '¿Qué quieres que te regalen [por|para] tu cumpleaños?',
+                ]
+
+          - id: my-hands-05
+            type: translate
+            from: es
+            prompt: Me estoy vistiendo.
+            answers: [Ich ziehe mich an.]
+
+          - id: my-hands-06
+            type: build
+            from: es
+            prompt: No me lo puedo imaginar.
+            answer: Das kann ich mir nicht vorstellen.
+            answers: [Ich kann mir das nicht vorstellen.]
+            distractors: [mich, stellen]
+
+          - id: my-hands-07
+            type: listen
+            mode: type
+            text: Er wäscht sich die Haare.
+            translation: Se lava el pelo.
+
+          - id: my-hands-08
+            type: match
+            pairs:
+                - [waschen, lavar]
+                - [putzen, limpiar]
+                - [anziehen, ponerse (ropa)]
+                - [wünschen, desear]
+                - [vorstellen, presentar]
+
+          - id: my-hands-09
+            type: gap
+            text: Ich ___ mir ein neues Fahrrad.
+            translation: Me gustaría que me regalaran una bici nueva.
+            answers: [wünsche]
+
+          - id: my-hands-10
+            type: choose
+            from: es
+            prompt: ¿Te lo puedes imaginar?
+            choices: ['Kannst du dir das vorstellen?', 'Kannst du dich das vorstellen?', 'Kannst du dir das stellen?']
+            answer: Kannst du dir das vorstellen?
+
+          - id: my-hands-11
+            type: translate
+            from: es
+            prompt: Me he comprado una chaqueta nueva.
+            answers: [Ich habe mir eine neue Jacke gekauft., Ich kaufte mir eine neue Jacke.]
+
+          - id: my-hands-12
+            type: speak
+            text: Darf ich mich vorstellen? Ich heiße Sara.
+            translation: ¿Puedo presentarme? Me llamo Sara.
+
+    - id: looking-forward
+      title: Con muchas ganas
+      tip: >-
+          Muchos verbos llevan una preposición fija, y casi nunca es la del español, así que
+          apréndela con el verbo: warten auf, esperar algo (sin preposición en español); denken an,
+          pensar en; träumen von, soñar con; sich interessieren für, interesarse por; sich erinnern
+          an, acordarse de; Angst haben vor, tener miedo de; sich kümmern um, cuidar de. Sich freuen
+          auf es tener ganas de algo que va a llegar, y sich freuen über, alegrarse de algo que ya
+          ha pasado.
+      words:
+          [
+              interessieren,
+              interessiere,
+              interessierst,
+              interessiert,
+              erinnern,
+              erinnere,
+              erinnerst,
+              Angst,
+              Hunden,
+              kümmern,
+              kümmere,
+              kümmert,
+              träumen,
+              träume,
+              träumst,
+              warte,
+              wartest,
+              wartet,
+              nachdenken,
+          ]
+      exercises:
+          - id: looking-forward-01
+            type: choose
+            prompt: Ich freue mich auf das Wochenende.
+            choices:
+                [
+                    Tengo ganas de que llegue el fin de semana.,
+                    Estoy contento por el fin de semana.,
+                    Pienso en el fin de semana.,
+                ]
+            answer: Tengo ganas de que llegue el fin de semana.
+
+          - id: looking-forward-02
+            type: gap
+            text: Interessierst du dich ___ Musik?
+            translation: ¿Te interesa la música?
+            choices: [für, auf, an]
+            answers: [für]
+
+          - id: looking-forward-03
+            type: gap
+            text: Ich denke oft ___ dich.
+            translation: Pienso mucho en ti.
+            choices: [an, auf, für]
+            answers: [an]
+
+          - id: looking-forward-04
+            type: match
+            pairs:
+                - [sich freuen auf, tener ganas de]
+                - [sich interessieren für, interesarse por]
+                - [sich erinnern an, acordarse de]
+                - [Angst haben vor, tener miedo de]
+                - [sich kümmern um, cuidar de]
+
+          - id: looking-forward-05
+            type: translate
+            from: es
+            prompt: ¿Te acuerdas de mí?
+            answers: ['Erinnerst du dich an mich?']
+
+          - id: looking-forward-06
+            type: translate
+            from: de
+            prompt: Meine Schwester kümmert sich um die Kinder.
+            answers:
+                - Mi hermana [cuida a|cuida de|se ocupa de|se encarga de|está cuidando a|está cuidando de] los niños.
+
+          - id: looking-forward-07
+            type: build
+            from: es
+            prompt: Tengo miedo a los perros.
+            answer: Ich habe Angst vor Hunden.
+            distractors: [bin, für]
+
+          - id: looking-forward-08
+            type: listen
+            mode: type
+            text: Wir warten schon lange auf dich.
+            translation: Llevamos mucho tiempo esperándote.
+
+          - id: looking-forward-09
+            type: gap
+            text: Er ärgert sich ___ den Verkehr.
+            translation: Se enfada por el tráfico.
+            answers: [über]
+
+          - id: looking-forward-10
+            type: choose
+            from: es
+            prompt: Me interesa la historia.
+            choices:
+                [
+                    Ich interessiere mich für Geschichte.,
+                    Ich interessiere mich an Geschichte.,
+                    Ich interessiere für Geschichte.,
+                ]
+            answer: Ich interessiere mich für Geschichte.
+
+          - id: looking-forward-11
+            type: translate
+            from: es
+            prompt: Tenemos muchas ganas de que lleguen las vacaciones.
+            answers: ['Wir freuen uns auf [die Ferien|den Urlaub].']
+
+          - id: looking-forward-12
+            type: translate
+            from: de
+            prompt: Ich träume von einem Haus am Meer.
+            answers:
+                - '[Yo |]sueño con una casa [junto al mar|frente al mar|cerca del mar|en la playa|en la costa].'
+
+          - id: looking-forward-13
+            type: speak
+            text: Ich erinnere mich gut an meine Kindheit.
+            translation: Me acuerdo bien de mi infancia.
+
+    - id: what-about
+      title: ¿En qué piensas?
+      tip: >-
+          En español la preposición va delante de qué: ¿en qué piensas? El alemán la une a wo- en la
+          pregunta y a da- en la respuesta, con una r delante de vocal: Woran denkst du? Ich denke
+          daran, pienso en eso. Worauf wartest du? Ich warte darauf. Para las personas se mantienen
+          la preposición y el pronombre, como en español: Auf wen wartest du?, ¿a quién esperas? Ich
+          warte auf ihn.
+      words: [worauf, wofür, woran, worüber, wovon, wen, darauf, dafür, daran, darüber, davon, dagegen, dazu, gedacht]
+      exercises:
+          - id: what-about-01
+            type: choose
+            prompt: Worauf wartest du?
+            choices: ['¿Qué estás esperando?', '¿A quién estás esperando?', '¿Por qué esperas?']
+            answer: ¿Qué estás esperando?
+
+          - id: what-about-02
+            type: gap
+            text: Ich freue mich schon ___.
+            translation: Ya tengo muchas ganas.
+            choices: [darauf, dafür, daran]
+            answers: [darauf]
+
+          - id: what-about-03
+            type: gap
+            text: ___ interessierst du dich?
+            translation: ¿Qué te interesa?
+            choices: [Wofür, Worauf, Woran]
+            answers: [Wofür]
+
+          - id: what-about-04
+            type: match
+            pairs:
+                - [darauf, encima de eso]
+                - [dafür, a favor]
+                - [daran, en eso]
+                - [darüber, de eso]
+                - [dagegen, en contra]
+
+          - id: what-about-05
+            type: translate
+            from: de
+            prompt: Daran habe ich nicht gedacht.
+            answers: ['No [he pensado|pensé|había pensado] en eso.', 'En eso no [he pensado|pensé|había pensado].']
+
+          - id: what-about-06
+            type: translate
+            from: es
+            prompt: ¿En qué piensas?
+            answers: ['Woran denkst du?', 'Worüber denkst du nach?']
+
+          - id: what-about-07
+            type: build
+            from: es
+            prompt: Hemos hablado de eso.
+            answer: Wir haben darüber gesprochen.
+            distractors: [davon, sprechen]
+
+          - id: what-about-08
+            type: listen
+            mode: pick
+            text: Bist du dafür oder dagegen?
+            translation: ¿Estás a favor o en contra?
+            choices: ['Bist du dafür oder dagegen?', 'Bist du dafür oder nicht?', 'Sind Sie dafür oder dagegen?']
+
+          - id: what-about-09
+            type: gap
+            text: Ich habe keine Lust ___.
+            translation: No me apetece.
+            answers: [dazu]
+
+          - id: what-about-10
+            type: choose
+            from: es
+            prompt: ¿A quién estás esperando?
+            choices: ['Auf wen wartest du?', 'Worauf wartest du?', 'Wen wartest du?']
+            answer: Auf wen wartest du?
+
+          - id: what-about-11
+            type: translate
+            from: de
+            prompt: Wovon träumst du?
+            answers: ['¿Con qué [sueñas|estás soñando]?']
+
+          - id: what-about-12
+            type: translate
+            from: es
+            prompt: Estoy en contra.
+            answers: [Ich bin dagegen.]
+
+          - id: what-about-13
+            type: speak
+            text: Darüber muss ich noch nachdenken.
+            translation: Todavía tengo que pensarlo.
+
+    - id: together
+      title: Juntos
+      tip: >-
+          Las relaciones también se cuentan con verbos reflexivos: sich verlieben in, enamorarse de
+          (con in, no von); sich verstehen, llevarse bien; sich streiten, discutir; sich trennen,
+          separarse; sich entschuldigen, disculparse. Su Perfekt se forma con haben: Wir haben uns
+          gestritten. Sie hat sich in ihn verliebt. Ojo con casarse: heiraten no es reflexivo, Wir
+          wollen heiraten, queremos casarnos. Y te quiero es Ich liebe dich.
+      words:
+          [
+              neugierig,
+              verliebt,
+              verlieben,
+              Paar,
+              lieben,
+              streiten,
+              gestritten,
+              Streit,
+              trennen,
+              Beziehung,
+              Hochzeit,
+              verheiratet,
+              entschuldigen,
+              wunderbar,
+              Beispiel,
+              zum Beispiel,
+              aufräume,
+              telefonieren,
+              telefoniert,
+              Familien,
+              Traum,
+              Träume,
+              gezeigt,
+              zusammenziehen,
+              Stelle,
+              ihrem,
+          ]
+      exercises:
+          - id: together-01
+            type: choose
+            prompt: Sie sind seit drei Jahren ein Paar.
+            choices: [Son pareja desde hace tres años., Se casaron hace tres años., Se conocen desde hace tres años.]
+            answer: Son pareja desde hace tres años.
+
+          - id: together-02
+            type: match
+            pairs:
+                - [verliebt, enamorado]
+                - [verheiratet, casado]
+                - [Hochzeit, la boda]
+                - [Streit, la discusión]
+                - [Beziehung, la relación]
+
+          - id: together-03
+            type: gap
+            text: Er hat sich in seine Kollegin ___.
+            translation: Se enamoró de su compañera.
+            choices: [verliebt, verheiratet]
+            answers: [verliebt]
+
+          - id: together-04
+            type: translate
+            from: de
+            prompt: Wir verstehen uns sehr gut.
+            answers: [Nos llevamos muy bien., Nos entendemos muy bien.]
+
+          - id: together-05
+            type: translate
+            from: es
+            prompt: Discuten mucho.
+            answers: ['Sie streiten [sich |][oft|viel].']
+
+          - id: together-06
+            type: build
+            from: es
+            prompt: Quisiera disculparme.
+            answer: Ich möchte mich entschuldigen.
+            distractors: [mir, will]
+
+          - id: together-07
+            type: listen
+            mode: type
+            text: Wir wollen nächstes Jahr heiraten.
+            translation: Queremos casarnos el año que viene.
+
+          - id: together-08
+            type: gap
+            text: Meine Eltern sind seit dreißig Jahren ___.
+            translation: Mis padres llevan treinta años casados.
+            answers: [verheiratet]
+
+          - id: together-09
+            type: choose
+            from: es
+            prompt: Te quiero.
+            choices: [Ich liebe dich., Ich liebe dir., Ich lieben dich.]
+            answer: Ich liebe dich.
+
+          - id: together-10
+            type: translate
+            from: es
+            prompt: Queremos irnos a vivir juntos.
+            answers: [Wir wollen zusammenziehen.]
+
+          - id: together-11
+            type: translate
+            from: de
+            prompt: Sie telefoniert jeden Abend mit ihrem Freund.
+            answers:
+                - '[Ella |]habla por teléfono con su [novio|amigo] [todas las noches|cada noche].'
+                - '[Todas las noches|Cada noche] habla por teléfono con su [novio|amigo].'
+                - '[Ella |]llama a su [novio|amigo] [todas las noches|cada noche].'
+                - '[Todas las noches|Cada noche] llama a su [novio|amigo].'
+
+          - id: together-12
+            type: speak
+            text: Wir haben uns gestritten, aber jetzt ist alles wieder gut.
+            translation: Discutimos, pero ahora todo vuelve a estar bien.
+
+reading:
+    title: Liebe Lena!
+    text: |
+        Liebe Lena,
+        wie geht es dir? Ich muss dir etwas erzählen: Ich habe mich verliebt! Erinnerst du dich an Felix? Er hat mir letztes Jahr in Berlin seine Wohnung gezeigt. Im Frühling haben wir uns wieder getroffen, und seitdem sind wir ein Paar.
+        Felix interessiert sich sehr für Musik und Geschichte, und er kann wunderbar kochen. Wir verstehen uns sehr gut. Natürlich streiten wir uns auch manchmal. Ich ärgere mich zum Beispiel, wenn er zu spät kommt. Und er ärgert sich, wenn ich mein Zimmer nicht aufräume. Aber dann entschuldigen wir uns, und alles ist wieder gut.
+        Leider wohnt Felix in Berlin und ich in Leipzig. Das ist nicht so weit, aber ich vermisse ihn oft. Jeden Abend telefonieren wir und sprechen über alles: über die Arbeit, über unsere Familien und über unsere Träume.
+        Jetzt haben wir einen Plan: Wir wollen zusammenziehen! Darüber denke ich schon seit Wochen nach. Felix sucht eine Stelle in Leipzig, und ich kümmere mich um die Wohnung. Ich freue mich schon sehr darauf!
+        Unsere Familien kennen sich noch nicht. Im Sommer wollen wir zuerst meine Eltern in München besuchen. Meine Mutter ist schon sehr neugierig, und mein Vater hat ein bisschen Angst, glaube ich. Aber ich bin sicher, dass sie Felix mögen werden. Er ist so freundlich und lustig.
+        Und du? Freust du dich auf deinen Urlaub? Ich warte auf deine Antwort!
+        Liebe Grüße
+        deine Mia
+
+test:
+    - id: feelings-test-01
+      type: gap
+      text: Ich freue ___ auf die Ferien.
+      translation: Tengo muchas ganas de que lleguen las vacaciones.
+      choices: [mich, mir, sich]
+      answers: [mich]
+
+    - id: feelings-test-02
+      type: choose
+      prompt: Wofür interessierst du dich?
+      choices: ['¿Qué te interesa?', '¿Quién te interesa?', '¿Por qué te interesa?']
+      answer: ¿Qué te interesa?
+
+    - id: feelings-test-03
+      type: translate
+      from: es
+      prompt: Quedamos en la cafetería.
+      answers: [Wir treffen uns im Café.]
+
+    - id: feelings-test-04
+      type: gap
+      text: Er wäscht ___ die Hände.
+      translation: Se lava las manos.
+      choices: [sich, ihm]
+      answers: [sich]
+
+    - id: feelings-test-05
+      type: translate
+      from: de
+      prompt: Ich erinnere mich nicht daran.
+      answers: ['No me acuerdo [de eso|].', 'No [lo recuerdo|recuerdo eso].']
+
+    - id: feelings-test-06
+      type: build
+      from: es
+      prompt: Está esperando el autobús.
+      answer: Er wartet auf den Bus.
+      distractors: [für, dem]
+
+    - id: feelings-test-07
+      type: listen
+      mode: type
+      text: Sie kümmert sich um ihre Oma.
+      translation: Cuida de su abuela.
+
+    - id: feelings-test-08
+      type: choose
+      from: es
+      prompt: ¿Te acuerdas?
+      choices: ['Erinnerst du dich?', 'Erinnerst du dir?', 'Erinnerst dich du?']
+      answer: Erinnerst du dich?
+
+    - id: feelings-test-09
+      type: translate
+      from: es
+      prompt: ¿Estás a favor o en contra?
+      answers: ['Bist du dafür oder dagegen?']
+
+    - id: feelings-test-10
+      type: gap
+      text: Wir haben uns gestern ___, aber jetzt ist alles gut.
+      translation: Ayer discutimos, pero ahora todo está bien.
+      answers: [gestritten]
