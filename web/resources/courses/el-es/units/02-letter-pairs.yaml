@@ -1,0 +1,491 @@
+id: letter-pairs
+title: 'Leer griego: los grupos de letras'
+description: >-
+    Leer los grupos de letras que forman un solo sonido, la diéresis y los carteles en mayúsculas, con
+    tus primeras palabras útiles.
+cefr: A1
+words:
+    - { text: και, gloss: y }
+    - { text: κουζίνα, gloss: cocina }
+    - { text: παιδί, gloss: niño; niña; hijo (de alguien) }
+    - { text: γυναίκα, gloss: mujer; esposa }
+    - { text: ούζο, gloss: ouzo (aguardiente de anís) }
+    - { text: μουσική, gloss: música }
+    - { text: είναι, gloss: es; está; son; están }
+    - { text: γεια, gloss: 'hola; adiós (literalmente, salud)' }
+    - { text: γεια σου, gloss: hola; adiós (a quien tratas de tú) }
+    - { text: σου, gloss: te; tu; tus (a quien tratas de tú) }
+    - { text: εκεί, gloss: allí; ahí; allá }
+    - { text: οικογένεια, gloss: familia }
+    - { text: ρολόι, gloss: reloj }
+    - { text: λαϊκή, gloss: mercadillo (mercado semanal al aire libre) }
+    - { text: καΐκι, gloss: caique (barca de madera) }
+    - text: μια
+      gloss: 'un, una; uno, una (con palabras femeninas; también se escribe μία: είναι μία, es la una)'
+      also: [μία]
+    - { text: μπύρα, gloss: cerveza }
+    - { text: μπαμπάς, gloss: papá }
+    - { text: μπλε, gloss: azul }
+    - { text: γκρι, gloss: gris }
+    - { text: ντομάτα, gloss: tomate }
+    - { text: πέντε, gloss: cinco, number: 5 }
+    - { text: εντάξει, gloss: vale; de acuerdo; está bien }
+    - { text: Αγγλία, gloss: Inglaterra }
+    - { text: αγγλικά, gloss: inglés (el idioma); en inglés }
+    - { text: ή, gloss: o }
+    - { text: συγγνώμη, gloss: perdón; disculpe; lo siento }
+    - { text: τσάι, gloss: té }
+    - { text: τσάντα, gloss: bolso; bolsa }
+    - { text: τζατζίκι, gloss: 'tzatziki (salsa de yogur, pepino y ajo)' }
+    - { text: αυτό, gloss: esto; eso; ello (neutro) }
+    - { text: αύριο, gloss: mañana (el día siguiente) }
+    - { text: ευρώ, gloss: euro; euros }
+    - { text: ευχαριστώ, gloss: gracias }
+    - { text: αυτοκίνητο, gloss: coche; carro; auto }
+    - { text: αυγό, gloss: huevo }
+    - { text: ο, gloss: el (con palabras masculinas) }
+    - { text: η, gloss: la (con palabras femeninas) }
+    - { text: το, gloss: 'el, la (con palabras neutras); lo (neutro)' }
+    - { text: έξοδος, gloss: salida }
+    - { text: είσοδος, gloss: entrada }
+    - { text: φαρμακείο, gloss: farmacia }
+    - { text: τουαλέτα, gloss: baño; servicio; aseo }
+    - { text: ανοιχτό, gloss: abierto (con palabras neutras) }
+    - { text: κλειστό, gloss: cerrado (con palabras neutras) }
+    - { text: στάση, gloss: parada (de autobús o tranvía) }
+    - { text: ταμείο, gloss: caja; taquilla }
+    - { text: περίπτερο, gloss: 'quiosco (de prensa, bebidas y chucherías)' }
+    - { text: φούρνος, gloss: panadería; horno }
+lessons:
+    - id: pairs-ou-ai
+      title: ου y αι
+      tip: >-
+          Algunos sonidos se escriben con dos letras. ου se lee u, como en «luna»: ούζο se dice Ú-zo. αι
+          se lee e, como en «mesa»: ya conoces ναι. Así que και, «y», se dice «ke».
+      words: [και, κουζίνα, παιδί, γυναίκα, ούζο, μουσική]
+      exercises:
+          - id: pairs-ou-ai-01
+            type: match
+            pairs:
+                - [και, y]
+                - [παιδί, niño]
+                - [γυναίκα, mujer]
+                - [κουζίνα, cocina]
+                - [μουσική, música]
+          - id: pairs-ou-ai-02
+            type: choose
+            prompt: Παιδί
+            choices: [Niño, Mujer, Cocina]
+            answer: Niño
+          - id: pairs-ou-ai-03
+            type: choose
+            from: es
+            prompt: Y
+            choices: [Και, Ναι, Μόνο]
+            answer: Και
+          - id: pairs-ou-ai-04
+            type: listen
+            mode: pick
+            text: Ψωμί και τυρί.
+            translation: Pan y queso.
+            choices: [Ψωμί και τυρί., Ψάρι και τυρί., Ψωμί και λάδι.]
+          - { id: pairs-ou-ai-05, type: listen, mode: type, text: Ούζο και νερό., translation: Ouzo y agua. }
+          - id: pairs-ou-ai-06
+            type: translate
+            from: es
+            prompt: música
+            answers: [μουσική]
+          - id: pairs-ou-ai-07
+            type: gap
+            text: Ψωμί ___ τυρί.
+            translation: Pan y queso.
+            choices: [και, ναι]
+            answers: [και]
+          - id: pairs-ou-ai-08
+            type: translate
+            prompt: Γάλα και ζάχαρη.
+            answers: [Leche y azúcar.]
+          - id: pairs-ou-ai-09
+            type: build
+            from: es
+            prompt: Pescado y limón, por favor.
+            answer: Ψάρι και λεμόνι, παρακαλώ.
+            distractors: [ναι, ψωμί]
+          - id: pairs-ou-ai-10
+            type: translate
+            from: es
+            prompt: un niño
+            answers: [ένα παιδί]
+          - id: pairs-ou-ai-11
+            type: choose
+            prompt: Γυναίκα
+            choices: [Mujer, Niño, Música]
+            answer: Mujer
+          - { id: pairs-ou-ai-12, type: speak, text: 'Ένα ούζο, παρακαλώ.', translation: 'Un ouzo, por favor.' }
+    - id: pairs-i
+      title: ει, οι y la diéresis
+      tip: >-
+          El sonido i tiene cinco grafías: ι, η, υ, ει y οι. Ojo, οι nunca se lee «oi»: οικογένεια, «familia»,
+          se dice i-ko-YÉ-ni-a. Delante del sonido i, γ suena como nuestra y, así que γεια, «hola» o «adiós»,
+          se dice «ya». εκεί, «allí», se lee e-KÍ. La diéresis hace lo mismo que en «pingüino»: obliga a
+          leer las dos vocales por separado. λαϊκή se lee la-i-KÍ, y no le-KÍ. El tonos también lo hace:
+          en ρολόι, la ό muestra que ο e ι van separadas.
+      words: [είναι, γεια, γεια σου, σου, εκεί, οικογένεια, ρολόι, λαϊκή, καΐκι]
+      exercises:
+          - id: pairs-i-01
+            type: match
+            pairs:
+                - [είναι, es]
+                - [εκεί, allí]
+                - [οικογένεια, familia]
+                - [ρολόι, reloj]
+                - [καΐκι, barca de madera]
+          - id: pairs-i-02
+            type: choose
+            prompt: Γεια σου!
+            choices: [¡Hola!, ¡Buenas noches!, Por favor.]
+            answer: ¡Hola!
+          - id: pairs-i-03
+            type: choose
+            from: es
+            prompt: ¿Dónde está?
+            choices: [Πού είναι;, Τι είναι;, Πότε είναι;]
+            answer: Πού είναι;
+          - id: pairs-i-04
+            type: listen
+            mode: pick
+            text: Τι είναι;
+            translation: ¿Qué es?
+            choices: [Τι είναι;, Πού είναι;, Πώς είναι;]
+          - { id: pairs-i-05, type: listen, mode: type, text: 'Γεια σου, μαμά!', translation: '¡Hola, mamá!' }
+          - id: pairs-i-06
+            type: translate
+            prompt: Πού είναι;
+            answers: ['¿Dónde [está|están|es]?']
+          - id: pairs-i-07
+            type: gap
+            text: Τι ___;
+            translation: ¿Qué es?
+            choices: [είναι, ξέρω]
+            answers: [είναι]
+          - id: pairs-i-08
+            type: translate
+            from: es
+            prompt: familia
+            answers: [οικογένεια]
+          - id: pairs-i-09
+            type: build
+            from: es
+            prompt: ¡Hola, abuela!
+            answer: Γεια σου, γιαγιά!
+            distractors: [καλημέρα, μαμά]
+          - id: pairs-i-10
+            type: translate
+            prompt: Εκεί είναι.
+            answers: ['[Está|Están|Es] [allí|ahí|allá].', '[Allí|Ahí|Allá] [está|están].']
+          - id: pairs-i-11
+            type: choose
+            from: es
+            prompt: Un mercadillo
+            choices: [Λαϊκή, Λάδι, Ρολόι]
+            answer: Λαϊκή
+          - id: pairs-i-12
+            type: translate
+            from: es
+            prompt: ¿Qué es?
+            answers: [Τι είναι;]
+          - { id: pairs-i-13, type: listen, mode: type, text: Ρολόι., translation: Reloj. }
+          - { id: pairs-i-14, type: speak, text: Γεια σου! Τι είναι;, translation: '¡Hola! ¿Qué es?' }
+    - id: pairs-b-d-g
+      title: μπ, ντ, γκ y γγ
+      tip: >-
+          El griego no tiene letra para nuestras b, d y g de «gato»: escribe μπ, ντ y γκ. A principio de
+          palabra son una b, una d y una g simples: μπύρα se lee BI-ra. Dentro de una palabra suelen sonar
+          como en «ambos», «andar» y «tengo»: πέντε se dice PÉN-de, y γγ suena ng, como en Αγγλία, ang-LÍ-a.
+          μια es «un» o «una» con las palabras femeninas, como ένα con las neutras: μια μπύρα, ένα νερό.
+          Fíjate: νερό es neutro, aunque «agua» sea femenina en español.
+      words: [μια, μπύρα, μπαμπάς, μπλε, γκρι, ντομάτα, πέντε, εντάξει, Αγγλία, αγγλικά, ή, συγγνώμη]
+      exercises:
+          - id: pairs-b-d-g-01
+            type: match
+            pairs:
+                - [μπύρα, cerveza]
+                - [μπαμπάς, papá]
+                - [ντομάτα, tomate]
+                - [πέντε, cinco]
+                - [εντάξει, vale]
+          - id: pairs-b-d-g-02
+            type: choose
+            prompt: Πέντε
+            choices: [Cinco, Seis, Diez]
+            answer: Cinco
+          - id: pairs-b-d-g-03
+            type: choose
+            from: es
+            prompt: Cerveza
+            choices: [Μπύρα, Μέρα, Βροχή]
+            answer: Μπύρα
+          - id: pairs-b-d-g-04
+            type: listen
+            mode: pick
+            text: Μια μπύρα, παρακαλώ.
+            translation: Una cerveza, por favor.
+            choices: ['Μια μπύρα, παρακαλώ.', 'Μια ντομάτα, παρακαλώ.', 'Ένα ούζο, παρακαλώ.']
+          - { id: pairs-b-d-g-05, type: listen, mode: type, text: Εντάξει., translation: De acuerdo. }
+          - id: pairs-b-d-g-06
+            type: translate
+            from: es
+            prompt: cinco
+            answers: [πέντε]
+          - id: pairs-b-d-g-07
+            type: gap
+            text: ___ μπύρα, παρακαλώ.
+            translation: Una cerveza, por favor.
+            choices: [Μια, Ένα]
+            answers: [Μια]
+          - id: pairs-b-d-g-08
+            type: translate
+            prompt: Ξέρω αγγλικά.
+            answers: ['[Sé|Hablo] inglés.']
+          - id: pairs-b-d-g-09
+            type: build
+            from: es
+            prompt: Vale, una cerveza y un agua.
+            answer: Εντάξει, μια μπύρα και ένα νερό.
+            distractors: [μπαμπάς, ναι]
+          - id: pairs-b-d-g-10
+            type: translate
+            from: es
+            prompt: ¿Gris o azul?
+            answers: [Γκρι ή μπλε;]
+          - id: pairs-b-d-g-11
+            type: choose
+            prompt: Αγγλία
+            choices: [Inglaterra, Grecia, Inglés]
+            answer: Inglaterra
+          - id: pairs-b-d-g-12
+            type: translate
+            prompt: Συγγνώμη!
+            answers: ['¡[Perdón|Perdona|Perdone|Disculpa|Disculpe|Lo siento]!']
+          - { id: pairs-b-d-g-13, type: speak, text: 'Συγγνώμη, μια μπύρα, παρακαλώ.', translation: 'Disculpe,
+                    una cerveza, por favor.' }
+    - id: pairs-ts-dz-av
+      title: τσ, τζ, αυ y ευ
+      tip: >-
+          τσ se dice ts, como en «tsunami», y τζ dz: τσάι, τζατζίκι. En τσάι el tonos va sobre la α, así
+          que α e ι son dos sonidos: tsa-i. αυ y ευ se leen av y ev delante de una vocal o de β γ δ ζ λ
+          μ ν ρ, y af y ef delante de las demás letras: αύριο se dice ÁV-rio, αυτό af-TÓ y ευχαριστώ ef-ja-ris-TÓ.
+          Cuidado con un falso amigo: αύριο es «mañana» en el sentido de «el día siguiente», nunca «por
+          la mañana».
+      words: [τσάι, τσάντα, τζατζίκι, αυτό, αύριο, ευρώ, ευχαριστώ, αυτοκίνητο, αυγό]
+      exercises:
+          - id: pairs-ts-dz-av-01
+            type: match
+            pairs:
+                - [τσάι, té]
+                - [τσάντα, bolso]
+                - [αύριο, mañana]
+                - [ευρώ, euro]
+                - [αυγό, huevo]
+          - id: pairs-ts-dz-av-02
+            type: choose
+            prompt: Ευχαριστώ!
+            choices: [¡Gracias!, ¡Por favor!, ¡Buenas noches!]
+            answer: ¡Gracias!
+          - id: pairs-ts-dz-av-03
+            type: choose
+            from: es
+            prompt: Mañana
+            choices: [Αύριο, Αυτό, Τώρα]
+            answer: Αύριο
+          - id: pairs-ts-dz-av-04
+            type: listen
+            mode: pick
+            text: Ένα τσάι, παρακαλώ.
+            translation: Un té, por favor.
+            choices: ['Ένα τσάι, παρακαλώ.', 'Ένα τζατζίκι, παρακαλώ.', 'Ένα αυγό, παρακαλώ.']
+          - { id: pairs-ts-dz-av-05, type: listen, mode: type, text: Ευχαριστώ., translation: Gracias. }
+          - id: pairs-ts-dz-av-06
+            type: translate
+            prompt: Τι είναι αυτό;
+            answers: ['¿Qué es [esto|eso]?']
+          - id: pairs-ts-dz-av-07
+            type: gap
+            text: Δέκα ___.
+            translation: Diez euros.
+            choices: [ευρώ, αυγό]
+            answers: [ευρώ]
+          - id: pairs-ts-dz-av-08
+            type: translate
+            from: es
+            prompt: un coche
+            answers: [ένα αυτοκίνητο]
+          - id: pairs-ts-dz-av-09
+            type: build
+            from: es
+            prompt: Es un bolso.
+            answer: Είναι μια τσάντα.
+            distractors: [ένα, αυτό]
+          - id: pairs-ts-dz-av-10
+            type: translate
+            prompt: Ευχαριστώ, γιαγιά!
+            answers: ['¡Gracias, [abuela|abuelita|yaya]!']
+          - id: pairs-ts-dz-av-11
+            type: translate
+            from: es
+            prompt: Cinco euros.
+            answers: [Πέντε ευρώ.]
+          - id: pairs-ts-dz-av-12
+            type: choose
+            from: es
+            prompt: Tzatziki y pan
+            choices: [Τζατζίκι και ψωμί, Τζατζίκι και τυρί, Τσάι και ψωμί]
+            answer: Τζατζίκι και ψωμί
+          - { id: pairs-ts-dz-av-13, type: speak, text: 'Ένα τσάι και ένα αυγό, παρακαλώ.', translation: 'Un
+                    té y un huevo, por favor.' }
+    - id: pairs-signs
+      title: Los carteles y el artículo
+      tip: >-
+          Los carteles y los nombres de tiendas suelen ir en mayúsculas, sin tonos: ΦΑΡΜΑΚΕΙΟ es φαρμακείο,
+          «farmacia». Léelos grupo a grupo: ΦΑΡ-ΜΑ-ΚΕΙ-Ο. ο, η y το significan «el» o «la»: todo sustantivo
+          griego es masculino (ο φούρνος), femenino (η στάση) o neutro (το φαρμακείο), un tercer género
+          que el español no tiene. El género no siempre coincide con el nuestro: la farmacia es neutra,
+          y la panadería, ο φούρνος, masculina. En el teclado griego de un ordenador, la ς está en la tecla
+          W.
+      words: [ο, η, το, έξοδος, είσοδος, φαρμακείο, τουαλέτα, ανοιχτό, κλειστό, στάση, ταμείο, περίπτερο, φούρνος]
+      exercises:
+          - id: pairs-signs-01
+            type: choose
+            from: es
+            prompt: Un cartel dice ΕΞΟΔΟΣ. ¿Qué palabra es?
+            choices: [έξοδος, είσοδος, στάση]
+            answer: έξοδος
+          - id: pairs-signs-02
+            type: match
+            pairs:
+                - [έξοδος, salida]
+                - [είσοδος, entrada]
+                - [τουαλέτα, baño]
+                - [στάση, parada]
+                - [ταμείο, caja]
+          - id: pairs-signs-03
+            type: choose
+            prompt: Ανοιχτό
+            choices: [Abierto, Cerrado, Salida]
+            answer: Abierto
+          - id: pairs-signs-04
+            type: choose
+            from: es
+            prompt: Un cartel dice ΦΑΡΜΑΚΕΙΟ. ¿Qué palabra es?
+            choices: [φαρμακείο, φούρνος, περίπτερο]
+            answer: φαρμακείο
+          - id: pairs-signs-05
+            type: translate
+            from: es
+            prompt: Escribe ΚΛΕΙΣΤΟ en minúsculas, con su tonos.
+            answers: [κλειστό]
+          - id: pairs-signs-06
+            type: listen
+            mode: pick
+            text: Πού είναι η τουαλέτα;
+            translation: ¿Dónde está el baño?
+            choices: [Πού είναι η τουαλέτα;, Πού είναι η στάση;, Πού είναι η είσοδος;]
+          - id: pairs-signs-07
+            type: gap
+            text: Πού είναι ___ φαρμακείο;
+            translation: ¿Dónde está la farmacia?
+            choices: [το, η]
+            answers: [το]
+          - id: pairs-signs-08
+            type: translate
+            prompt: Το περίπτερο είναι κλειστό.
+            answers: ['El [quiosco|kiosco] está cerrado.']
+          - id: pairs-signs-09
+            type: translate
+            from: es
+            prompt: ¿Dónde está la panadería?
+            answers: [Πού είναι ο φούρνος;]
+          - id: pairs-signs-10
+            type: build
+            from: es
+            prompt: La farmacia está abierta.
+            answer: Το φαρμακείο είναι ανοιχτό.
+            distractors: [κλειστό, η]
+          - id: pairs-signs-11
+            type: choose
+            prompt: ΤΑΜΕΙΟ
+            choices: [Caja, Baño, Parada de autobús]
+            answer: Caja
+          - { id: pairs-signs-12, type: listen, mode: type, text: Η έξοδος είναι εδώ., translation: La salida
+                    está aquí. }
+          - { id: pairs-signs-13, type: speak, text: 'Συγγνώμη, πού είναι η στάση;', translation: 'Disculpe,
+                    ¿dónde está la parada?' }
+reading:
+    title: Το περίπτερο
+    text: |
+        Σάρα: Συγγνώμη! Καλημέρα!
+        Κώστας: Καλημέρα! Ορίστε;
+        Σάρα: Ένα νερό, παρακαλώ.
+        Κώστας: Μικρό;
+        Σάρα: Ναι, μικρό. Πόσο;
+        Κώστας: Ένα ευρώ.
+        Σάρα: Ορίστε. Πού είναι η στάση;
+        Κώστας: Η στάση είναι εκεί. Αλλά το μετρό είναι εδώ.
+        Σάρα: Και το φαρμακείο;
+        Κώστας: Το φαρμακείο είναι εκεί, αλλά τώρα είναι κλειστό.
+        Σάρα: Εντάξει. Ευχαριστώ!
+        Κώστας: Παρακαλώ. Γεια σου!
+        Σάρα: Γεια!
+test:
+    - id: letter-pairs-test-01
+      type: choose
+      prompt: Οικογένεια
+      choices: [Familia, Cocina, Mujer]
+      answer: Familia
+    - id: letter-pairs-test-02
+      type: choose
+      from: es
+      prompt: Gracias
+      choices: [Ευχαριστώ, Παρακαλώ, Συγγνώμη]
+      answer: Ευχαριστώ
+    - id: letter-pairs-test-03
+      type: listen
+      mode: pick
+      text: Μια ντομάτα και ένα αυγό.
+      translation: Un tomate y un huevo.
+      choices: [Μια ντομάτα και ένα αυγό., Μια μπύρα και ένα αυγό., Μια ντομάτα και ένα ψωμί.]
+    - { id: letter-pairs-test-04, type: listen, mode: type, text: Πού είναι η είσοδος;, translation: '¿Dónde
+              está la entrada?' }
+    - id: letter-pairs-test-05
+      type: gap
+      text: Είναι ___ τσάντα.
+      translation: Es un bolso.
+      choices: [μια, ένα]
+      answers: [μια]
+    - id: letter-pairs-test-06
+      type: translate
+      prompt: Το ταμείο είναι εκεί.
+      answers:
+          ['La [caja|taquilla|boletería] está [allí|ahí|allá].', '[Allí|Ahí|Allá] está la [caja|taquilla|boletería].']
+    - id: letter-pairs-test-07
+      type: translate
+      from: es
+      prompt: ¿Té o cerveza?
+      answers: [Τσάι ή μπύρα;]
+    - id: letter-pairs-test-08
+      type: build
+      from: es
+      prompt: La cocina está allí.
+      answer: Η κουζίνα είναι εκεί.
+      distractors: [το, εδώ]
+    - id: letter-pairs-test-09
+      type: choose
+      from: es
+      prompt: Un cartel dice ΕΙΣΟΔΟΣ. ¿Qué palabra es?
+      choices: [είσοδος, έξοδος, οικογένεια]
+      answer: είσοδος
+    - id: letter-pairs-test-10
+      type: translate
+      from: es
+      prompt: Vale, mañana.
+      answers: ['Εντάξει, αύριο.']
