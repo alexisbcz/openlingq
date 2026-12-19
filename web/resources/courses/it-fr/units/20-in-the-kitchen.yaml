@@ -1,0 +1,745 @@
+id: in-the-kitchen
+title: 'Fais ceci, ne fais pas cela'
+description: 'Dire aux autres ce qu’ils doivent faire ou ne pas faire avec l’impératif, à un ami, à plusieurs personnes et à quelqu’un que l’on vouvoie, y ajouter des pronoms et suivre une recette.'
+cefr: B1
+
+words:
+    # Lesson do-it
+    - { text: aspetta, gloss: attends (à un ami) ; il attend, lemma: aspettare }
+    - { text: ascolta, gloss: écoute (à un ami) ; il écoute, lemma: ascoltare }
+    - { text: senti, gloss: écoute ; dis donc (à un ami) ; tu entends, lemma: sentire }
+    - { text: apri, gloss: ouvre (à un ami) ; tu ouvres, lemma: aprire }
+    - { text: chiudi, gloss: ferme (à un ami) ; tu fermes, lemma: chiudere }
+    - { text: venite, gloss: venez (à plusieurs) ; vous venez, lemma: venire }
+    - { text: fate, gloss: faites (à plusieurs) ; vous faites, lemma: fare }
+    - { text: sii, gloss: sois (impératif d’essere), lemma: essere }
+    - { text: abbi, gloss: aie (impératif d’avere), lemma: avere }
+    - { text: pazienza, gloss: patience }
+    - { text: lentamente, gloss: lentement }
+    - { text: ombrello, gloss: parapluie }
+
+    # Lesson dont
+    - { text: toccare, gloss: toucher }
+    - { text: piangere, gloss: pleurer }
+    - { text: correte, gloss: courez (à plusieurs) ; vous courez, lemma: correre }
+    - { text: bevete, gloss: buvez (à plusieurs) ; vous buvez, lemma: bere }
+    - { text: dimentica, gloss: oublie (à un ami) ; il oublie, lemma: dimenticare }
+    - { text: in fretta, gloss: vite ; à la hâte }
+    - { text: fretta, gloss: 'hâte (avere fretta, être pressé)' }
+    - { text: velocemente, gloss: vite ; rapidement }
+    - { text: arrabbiarsi, gloss: se fâcher ; se mettre en colère }
+    - { text: arrabbiare, gloss: 'fâcher (non ti arrabbiare, ne te fâche pas)', lemma: arrabbiarsi }
+    - { text: gridi, gloss: tu cries, lemma: gridare }
+    - { text: grida, gloss: il crie ; elle crie, lemma: gridare }
+    - { text: preoccupare, gloss: 'inquiéter (non ti preoccupare, ne t’inquiète pas)', lemma: preoccuparsi }
+
+    # Lesson with-pronouns
+    - { text: dimmi, gloss: dis-moi, lemma: dire }
+    - { text: dimmelo, gloss: dis-le-moi, lemma: dire }
+    - { text: dammi, gloss: donne-moi, lemma: dare }
+    - { text: fammi, gloss: 'fais-moi ; laisse-moi (fammi sapere, tiens-moi au courant)', lemma: fare }
+    - { text: fammi sapere, gloss: tiens-moi au courant ; fais-moi savoir }
+    - { text: fammi vedere, gloss: montre-moi ; fais voir }
+    - { text: farlo, gloss: le faire, lemma: fare }
+    - { text: aspettami, gloss: attends-moi, lemma: aspettare }
+    - { text: aiutami, gloss: aide-moi, lemma: aiutare }
+    - { text: chiamami, gloss: appelle-moi, lemma: chiamare }
+    - { text: chiamarmi, gloss: m’appeler, lemma: chiamare }
+    - { text: scrivimi, gloss: écris-moi, lemma: scrivere }
+    - { text: dille, gloss: dis-lui (à elle), lemma: dire }
+    - { text: aspettaci, gloss: attends-nous, lemma: aspettare }
+    - { text: aspettateci, gloss: attendez-nous (à plusieurs), lemma: aspettare }
+    - { text: assaggiare, gloss: goûter }
+    - { text: assaggiala, gloss: goûte-la, lemma: assaggiare }
+    - { text: assaggialo, gloss: goûte-le, lemma: assaggiare }
+    - { text: assaggiale, gloss: goûte-les (au féminin), lemma: assaggiare }
+    - { text: buonissima, gloss: délicieuse ; très bonne, lemma: buono }
+    - { text: aiuta, gloss: il aide ; aide (à un ami), lemma: aiutare }
+
+    # Lesson formal-imperative
+    - { text: mi dica, gloss: je vous écoute ; que puis-je faire pour vous (vouvoiement) }
+    - { text: accomodarsi, gloss: s’asseoir ; entrer ; se mettre à l’aise }
+    - { text: si accomodi, gloss: asseyez-vous ; entrez (vouvoiement) }
+    - { text: aspetti, gloss: attendez (vouvoiement) ; tu attends, lemma: aspettare }
+    - { text: entri, gloss: entrez (vouvoiement), lemma: entrare }
+    - { text: avanti, gloss: entrez ; en avant ; allez-y }
+    - { text: sedersi, gloss: s’asseoir }
+    - { text: sieda, gloss: 'asseyez-vous (si sieda, vouvoiement)', lemma: sedersi }
+    - { text: attraversare, gloss: traverser }
+    - { text: attraversi, gloss: traversez (vouvoiement), lemma: attraversare }
+    - { text: attraversa, gloss: traverse (à un ami) ; il traverse, lemma: attraversare }
+    - { text: compilare, gloss: remplir (un formulaire) }
+    - { text: compili, gloss: remplissez (vouvoiement), lemma: compilare }
+    - { text: firmare, gloss: signer }
+    - { text: firmi, gloss: signez (vouvoiement), lemma: firmare }
+    - { text: modulo, gloss: formulaire }
+    - { text: accomoda, gloss: 'assieds-toi (accomodati, à un ami)', lemma: accomodarsi }
+    - { text: accomodo, gloss: je m’assieds ; je m’installe, lemma: accomodarsi }
+    - { text: accomodi, gloss: 'asseyez-vous (si accomodi, vouvoiement)', lemma: accomodarsi }
+
+    # Lesson recipe
+    - { text: tagliare, gloss: couper }
+    - { text: tagliali, gloss: coupe-les, lemma: tagliare }
+    - { text: aggiungere, gloss: ajouter }
+    - { text: aggiungi, gloss: ajoute (à un ami), lemma: aggiungere }
+    - { text: aggiunge, gloss: il ajoute ; elle ajoute, lemma: aggiungere }
+    - { text: mescolare, gloss: mélanger ; remuer }
+    - { text: mescola, gloss: mélange ; remue (à un ami), lemma: mescolare }
+    - { text: cuocere, gloss: cuire ; faire cuire }
+    - { text: cuoci, gloss: fais cuire (à un ami), lemma: cuocere }
+    - { text: cuocila, gloss: fais-la cuire, lemma: cuocere }
+    - { text: cotta, gloss: cuite, lemma: cuocere }
+    - { text: bollire, gloss: bouillir }
+    - { text: bolle, gloss: ça bout, lemma: bollire }
+    - { text: buttare, gloss: jeter ; mettre (les pâtes dans l’eau) }
+    - { text: butta, gloss: jette ; mets (à un ami), lemma: buttare }
+    - { text: scolala, gloss: égoutte-la, lemma: scolare }
+    - { text: scolare, gloss: égoutter }
+    - { text: versala, gloss: verse-la, lemma: versare }
+    - { text: versare, gloss: verser }
+    - { text: servi, gloss: sers (à un ami), lemma: servire }
+    - { text: servire, gloss: servir ; être utile }
+    - { text: metti, gloss: mets (à un ami) ; tu mets, lemma: mettere }
+    - { text: mettila, gloss: mets-la, lemma: mettere }
+    - { text: lascia, gloss: laisse (à un ami), lemma: lasciare }
+    - { text: ricetta, gloss: recette ; ordonnance }
+    - { text: ingredienti, gloss: ingrédients, lemma: ingrediente }
+    - { text: ingrediente, gloss: ingrédient }
+    - { text: cipolla, gloss: oignon }
+    - { text: aglio, gloss: ail }
+    - { text: olio, gloss: huile }
+    - { text: oliva, gloss: olive }
+    - { text: burro, gloss: beurre }
+    - { text: pepe, gloss: poivre }
+    - { text: basilico, gloss: basilic }
+    - { text: sugo, gloss: sauce (pour les pâtes) }
+    - { text: pentola, gloss: casserole ; marmite }
+    - { text: padella, gloss: poêle }
+    - { text: cucchiaio, gloss: cuillère ; cuillerée }
+    - { text: cucchiai, gloss: cuillères ; cuillerées, lemma: cucchiaio }
+    - { text: fuoco, gloss: 'feu (a fuoco basso, à feu doux)' }
+    - { text: grammi, gloss: grammes, lemma: grammo }
+    - { text: grammo, gloss: gramme }
+    - { text: quattrocento, gloss: quatre cents, number: 400 }
+    - { text: maturi, gloss: mûrs, lemma: maturo }
+    - { text: maturo, gloss: mûr }
+    - { text: pezzi, gloss: 'morceaux (a pezzi, en morceaux)', lemma: pezzo }
+    - { text: pezzo, gloss: morceau }
+    - { text: semplice, gloss: simple }
+    - { text: usare, gloss: utiliser }
+    - { text: provala, gloss: essaie-la ; goûte-la, lemma: provare }
+    - { text: ci vogliono, gloss: il faut (devant un pluriel) }
+    - { text: farla, gloss: 'la faire (non farla bruciare, ne la laisse pas brûler)', lemma: fare }
+    - { text: bruciare, gloss: brûler }
+    - { text: intanto, gloss: pendant ce temps }
+    - { text: ogni tanto, gloss: de temps en temps }
+    - { text: ricordati, gloss: souviens-toi ; n’oublie pas, lemma: ricordarsi }
+    - { text: aspettano, gloss: ils attendent ; elles attendent, lemma: aspettare }
+    - { text: aggiungete, gloss: ajoutez (à plusieurs), lemma: aggiungere }
+    - { text: calda, gloss: chaude, lemma: caldo }
+    - { text: mettili, gloss: mets-les, lemma: mettere }
+    - { text: buoni, gloss: bons, lemma: buono }
+    - { text: preparava, gloss: elle préparait ; il préparait, lemma: preparare }
+    - { text: piatto, gloss: plat ; assiette }
+
+lessons:
+    - id: do-it
+      title: 'Attends un moment !'
+      tip: >-
+          À l’impératif avec tu, les verbes en -are se terminent en -a : parla!, aspetta!, comme
+          « parle, attends » ; pour les verbes en -ere et -ire, c’est la forme du présent :
+          prendi!, senti!, finisci! Les formes noi et voi sont celles du présent : andiamo!,
+          venite! Essere et avere donnent sii et abbi, « sois » et « aie ». Andare, fare, dare
+          et stare ont des formes courtes à côté de vai, fai, dai, stai : va', fa', da', sta'.
+      words: [aspetta, ascolta, senti, apri, chiudi, venite, fate, sii, abbi, pazienza, lentamente, ombrello]
+      exercises:
+          - id: do-it-01
+            type: choose
+            prompt: 'Aspetta un momento!'
+            choices: ['Attends un moment !', 'J’attends un moment !', 'Attends-moi !']
+            answer: 'Attends un moment !'
+          - id: do-it-02
+            type: match
+            pairs:
+                - [apri, ouvre]
+                - [chiudi, ferme]
+                - [aspetta, attends]
+                - [ascolta, écoute]
+          - id: do-it-03
+            type: gap
+            text: 'Marco, ___ la porta, per favore!'
+            translation: 'Marco, ferme la porte, s’il te plaît !'
+            choices: [chiudi, chiude, chiudere]
+            answers: [chiudi]
+          - id: do-it-04
+            type: translate
+            from: it
+            prompt: 'Venite a cena da noi sabato!'
+            answers:
+                - 'Venez dîner chez nous samedi !'
+                - 'Venez dîner à la maison samedi !'
+                - 'Samedi, venez dîner chez nous !'
+          - id: do-it-05
+            type: build
+            from: fr
+            prompt: 'Allons à la plage !'
+            answer: 'Andiamo in spiaggia!'
+            distractors: [andate, al]
+          - id: do-it-06
+            type: listen
+            mode: type
+            text: 'Abbi pazienza!'
+            translation: 'Sois patient !'
+          - id: do-it-07
+            type: translate
+            from: fr
+            prompt: 'Parle plus lentement, s’il te plaît !'
+            answers:
+                - 'Parla più [piano|lentamente], per favore!'
+                - 'Per favore, parla più [piano|lentamente]!'
+          - id: do-it-08
+            type: gap
+            text: 'Ragazzi, ___ attenzione!'
+            translation: 'Faites attention, tout le monde !'
+            answers: [fate]
+          - id: do-it-09
+            type: choose
+            from: fr
+            prompt: 'Sois sage ! (à un enfant)'
+            choices: ['Sii buono!', 'Sei buono!', 'Essere buono!']
+            answer: 'Sii buono!'
+          - id: do-it-10
+            type: translate
+            from: fr
+            prompt: 'Prends un parapluie, il pleut !'
+            answers:
+                - "Prendi [l'|un ]ombrello, piove!"
+                - "Piove, prendi [l'|un ]ombrello!"
+          - id: do-it-11
+            type: speak
+            text: 'Dai, vieni con noi!'
+            translation: 'Allez, viens avec nous !'
+
+    - id: dont
+      title: 'Ne touche pas !'
+      tip: >-
+          Ici, l’italien ne fait pas comme le français : pour dire à un ami de ne pas faire
+          quelque chose, on emploie non et l’infinitif. Non parlare!, « ne parle pas ! » ; non
+          toccare!, « ne touche pas ! ». Avec noi et voi, on met simplement non devant
+          l’impératif : non andiamo!, non correte! Un pronom réfléchi peut s’accrocher à
+          l’infinitif ou se placer devant : non preoccuparti ou non ti preoccupare, « ne
+          t’inquiète pas ».
+      words:
+          [
+              toccare,
+              piangere,
+              correte,
+              bevete,
+              dimentica,
+              in fretta,
+              fretta,
+              velocemente,
+              arrabbiarsi,
+              arrabbiare,
+              gridi,
+              grida,
+              preoccupare,
+          ]
+      exercises:
+          - id: dont-01
+            type: choose
+            prompt: 'Non toccare, è caldo!'
+            choices:
+                - 'Ne touche pas, c’est chaud !'
+                - 'Je ne touche pas, c’est chaud !'
+                - 'Touche, c’est chaud !'
+            answer: 'Ne touche pas, c’est chaud !'
+          - id: dont-02
+            type: match
+            pairs:
+                - [non toccare, ne touche pas]
+                - [non piangere, ne pleure pas]
+                - [non correte, ne courez pas (à plusieurs)]
+                - [non dimenticare, n’oublie pas]
+          - id: dont-03
+            type: gap
+            text: 'Non ___ così, ti sento benissimo!'
+            translation: 'Ne crie pas comme ça, je t’entends très bien !'
+            choices: [gridare, gridi, grida]
+            answers: [gridare]
+          - id: dont-04
+            type: translate
+            from: it
+            prompt: 'Non preoccuparti, va tutto bene.'
+            answers:
+                - 'Ne t’inquiète pas, tout va bien.'
+                - 'Ne t’en fais pas, tout va bien.'
+          - id: dont-05
+            type: build
+            from: fr
+            prompt: 'N’oublie pas les clés !'
+            answer: 'Non dimenticare le chiavi!'
+            distractors: [dimentica, dimenticato]
+          - id: dont-06
+            type: listen
+            mode: pick
+            text: 'Non bevete troppo caffè!'
+            translation: 'Ne buvez pas trop de café ! (à plusieurs)'
+            choices:
+                - 'Non bevete troppo caffè!'
+                - 'Non bere troppo caffè!'
+                - 'Non beviamo troppo caffè!'
+          - id: dont-07
+            type: translate
+            from: fr
+            prompt: 'Ne mange pas si vite !'
+            answers: ['Non mangiare così [in fretta|velocemente]!']
+          - id: dont-08
+            type: gap
+            text: 'Non ___ arrabbiare, non è niente.'
+            translation: 'Ne te fâche pas, ce n’est rien.'
+            answers: [ti]
+          - id: dont-09
+            type: choose
+            from: fr
+            prompt: Ne sortons pas ce soir.
+            choices: [Non usciamo stasera., Non uscire stasera., Non usciremo stasera.]
+            answer: Non usciamo stasera.
+          - id: dont-10
+            type: translate
+            from: fr
+            prompt: 'Ne pleure pas !'
+            answers: ['Non piangere!']
+          - id: dont-11
+            type: speak
+            text: 'Non perdere tempo, comincia subito!'
+            translation: 'Ne perds pas de temps, commence tout de suite !'
+
+    - id: with-pronouns
+      title: 'Dis-moi !'
+      tip: >-
+          Les pronoms s’accrochent à la fin de l’impératif avec tu, noi et voi, comme dans
+          « dis-moi », mais sans trait d’union : aspettami!, chiamami!, aspettateci! Après les
+          formes courtes da', di', fa', sta' et va', la consonne double : dammi, dimmi, fammi,
+          dille. À la forme négative, ils vont avant ou après l’infinitif : non farlo ou non lo
+          fare, « ne le fais pas ». Fammi sapere, c’est « tiens-moi au courant ».
+      words:
+          [
+              dimmi,
+              dimmelo,
+              dammi,
+              fammi,
+              fammi sapere,
+              fammi vedere,
+              farlo,
+              aspettami,
+              aiutami,
+              chiamami,
+              chiamarmi,
+              scrivimi,
+              dille,
+              aspettaci,
+              aspettateci,
+              assaggiare,
+              assaggiala,
+              assaggialo,
+              assaggiale,
+              buonissima,
+              aiuta,
+          ]
+      exercises:
+          - id: with-pronouns-01
+            type: choose
+            prompt: 'Dimmi la verità!'
+            choices:
+                - 'Dis-moi la vérité !'
+                - 'Dis-lui la vérité !'
+                - 'Je te dis la vérité !'
+            answer: 'Dis-moi la vérité !'
+          - id: with-pronouns-02
+            type: match
+            pairs:
+                - [dammi, donne-moi]
+                - [fammi vedere, montre-moi]
+                - [aspettami, attends-moi]
+                - [aiutami, aide-moi]
+          - id: with-pronouns-03
+            type: gap
+            text: 'Questa torta è buonissima, ___!'
+            translation: 'Ce gâteau est délicieux, goûte-le !'
+            choices: [assaggiala, assaggialo, assaggiale]
+            answers: [assaggiala]
+          - id: with-pronouns-04
+            type: translate
+            from: it
+            prompt: Fammi sapere quando arrivi.
+            answers:
+                - '[Tiens-moi au courant|Fais-moi savoir|Dis-moi|Préviens-moi] quand tu arrives.'
+                - '[Tiens-moi au courant|Préviens-moi] quand tu seras arrivé.'
+          - id: with-pronouns-05
+            type: build
+            from: fr
+            prompt: 'Appelle-moi demain !'
+            answer: 'Chiamami domani!'
+            answers: ['Domani chiamami!']
+            distractors: [mi, chiama]
+          - id: with-pronouns-06
+            type: listen
+            mode: type
+            text: 'Non farlo, per favore!'
+            translation: 'Ne fais pas ça, s’il te plaît !'
+          - id: with-pronouns-07
+            type: translate
+            from: fr
+            prompt: 'Donne-moi ton numéro !'
+            answers: ['Dammi il tuo numero!']
+          - id: with-pronouns-08
+            type: gap
+            text: 'Se vedi Anna, ___ di chiamarmi.'
+            translation: 'Si tu vois Anna, dis-lui de m’appeler.'
+            answers: [dille]
+          - id: with-pronouns-09
+            type: choose
+            from: fr
+            prompt: 'Attendez-nous ! (à plusieurs)'
+            choices: ['Aspettateci!', 'Aspettaci!', 'Aspettami!']
+            answer: 'Aspettateci!'
+          - id: with-pronouns-10
+            type: translate
+            from: fr
+            prompt: 'Dis-moi !'
+            answers: ['Dimmi!', 'Dimmelo!']
+          - id: with-pronouns-11
+            type: speak
+            text: Scrivimi quando arrivi a casa.
+            translation: Écris-moi quand tu arrives à la maison.
+
+    - id: formal-imperative
+      title: 'Asseyez-vous, je vous en prie'
+      tip: >-
+          À quelqu’un que l’on vouvoie avec Lei, l’impératif est le congiuntivo, à la troisième
+          personne : aspetti!, « attendez ! » ; venga!, prenda!, scusi! Les pronoms se placent
+          devant : mi dica, mot à mot « qu’il me dise », est ce que disent un vendeur ou un
+          serveur pour « je vous écoute ». Si accomodi, c’est « asseyez-vous » ou « entrez » ;
+          si sieda, « asseyez-vous ». À plusieurs personnes, on emploie simplement voi : venite!
+      words:
+          [
+              mi dica,
+              accomodarsi,
+              si accomodi,
+              aspetti,
+              entri,
+              avanti,
+              sedersi,
+              sieda,
+              attraversare,
+              attraversi,
+              attraversa,
+              compilare,
+              compili,
+              firmare,
+              firmi,
+              modulo,
+              accomoda,
+              accomodo,
+              accomodi,
+          ]
+      exercises:
+          - id: formal-imperative-01
+            type: choose
+            prompt: 'Prego, si accomodi.'
+            choices:
+                - 'Entrez et asseyez-vous, je vous en prie.'
+                - 'Partez maintenant, s’il vous plaît.'
+                - 'Merci, je vais m’asseoir.'
+            answer: 'Entrez et asseyez-vous, je vous en prie.'
+          - id: formal-imperative-02
+            type: match
+            pairs:
+                - [mi dica, je vous écoute]
+                - [si accomodi, asseyez-vous]
+                - [modulo, formulaire]
+                - [firmi, signez (vouvoiement)]
+          - id: formal-imperative-03
+            type: gap
+            text: 'Signora, ___ un momento, per favore.'
+            translation: 'Madame, attendez un moment, s’il vous plaît.'
+            choices: [aspetti, aspetta, aspettare]
+            answers: [aspetti]
+          - id: formal-imperative-04
+            type: translate
+            from: it
+            prompt: Compili questo modulo e firmi qui.
+            answers: [Remplissez ce formulaire et signez ici.]
+          - id: formal-imperative-05
+            type: build
+            from: fr
+            prompt: 'Tournez à droite et traversez la rue. (vouvoiement, à une personne)'
+            answer: Giri a destra e attraversi la strada.
+            distractors: [gira, attraversa]
+          - id: formal-imperative-06
+            type: listen
+            mode: pick
+            text: 'Mi porti il conto, per favore.'
+            translation: 'Apportez-moi l’addition, s’il vous plaît.'
+            choices:
+                - 'Mi porti il conto, per favore.'
+                - 'Ci porti il conto, per favore.'
+                - 'Mi porti il menù, per favore.'
+          - id: formal-imperative-07
+            type: translate
+            from: fr
+            prompt: 'Entrez ! (vouvoiement, à une personne)'
+            answers: ['[Prego, |]entri!', 'Avanti!', '[Prego, |]si accomodi!']
+          - id: formal-imperative-08
+            type: gap
+            text: 'Buongiorno, mi ___!'
+            translation: 'Bonjour, je vous écoute !'
+            answers: [dica]
+          - id: formal-imperative-09
+            type: choose
+            from: fr
+            prompt: 'Soyez patient, s’il vous plaît. (vouvoiement, à une personne)'
+            choices:
+                - 'Abbia pazienza, per favore.'
+                - 'Abbi pazienza, per favore.'
+                - 'Ha pazienza, per favore.'
+            answer: 'Abbia pazienza, per favore.'
+          - id: formal-imperative-10
+            type: translate
+            from: fr
+            prompt: 'Asseyez-vous, je vous en prie. (vouvoiement, à une personne)'
+            answers: ['Si [sieda|accomodi], per favore.', 'Prego, si [sieda|accomodi].']
+          - id: formal-imperative-11
+            type: speak
+            text: 'Scusi, mi può aiutare?'
+            translation: 'Excusez-moi, vous pouvez m’aider ?'
+
+    - id: recipe
+      title: La recette de grand-mère
+      tip: >-
+          Les recettes tutoient avec tu ou s’adressent à tous avec voi : taglia la cipolla,
+          aggiungete il sale. Cuocere, « cuire », a pour participe cotto, et aggiungere,
+          « ajouter », aggiunto. Ci vuole et ci vogliono disent ce qu’il faut : ci vogliono tre
+          uova, « il faut trois œufs ». Attention aux faux amis : il sugo est la sauce, pas le
+          sucre (lo zucchero), et la pentola est une casserole.
+      words:
+          [
+              tagliare,
+              tagliali,
+              aggiungere,
+              aggiungi,
+              aggiunge,
+              mescolare,
+              mescola,
+              cuocere,
+              cuoci,
+              cuocila,
+              cotta,
+              bollire,
+              bolle,
+              buttare,
+              butta,
+              scolala,
+              scolare,
+              versala,
+              versare,
+              servi,
+              servire,
+              metti,
+              mettila,
+              lascia,
+              ricetta,
+              ingredienti,
+              ingrediente,
+              cipolla,
+              aglio,
+              olio,
+              oliva,
+              burro,
+              pepe,
+              basilico,
+              sugo,
+              pentola,
+              padella,
+              cucchiaio,
+              cucchiai,
+              fuoco,
+              grammi,
+              grammo,
+              quattrocento,
+              maturi,
+              maturo,
+              pezzi,
+              pezzo,
+              semplice,
+              usare,
+              provala,
+              ci vogliono,
+              farla,
+              bruciare,
+              intanto,
+              ogni tanto,
+              ricordati,
+              aspettano,
+              aggiungete,
+              calda,
+              mettili,
+              buoni,
+              preparava,
+              piatto,
+          ]
+      exercises:
+          - id: recipe-01
+            type: choose
+            prompt: Taglia la cipolla e mettila nella padella.
+            choices:
+                - Coupe l’oignon et mets-le dans la poêle.
+                - Je coupe l’oignon et je le mets dans la poêle.
+                - Coupe l’oignon et sors-le de la poêle.
+            answer: Coupe l’oignon et mets-le dans la poêle.
+          - id: recipe-02
+            type: match
+            pairs:
+                - [cipolla, oignon]
+                - [aglio, ail]
+                - [pentola, casserole]
+                - [burro, beurre]
+          - id: recipe-03
+            type: gap
+            text: "___ un po' di sale e mescola bene."
+            translation: Ajoute un peu de sel et mélange bien.
+            choices: [Aggiungi, Aggiunge, Aggiungere]
+            answers: [Aggiungi]
+          - id: recipe-04
+            type: translate
+            from: it
+            prompt: Cuoci la pasta per dieci minuti.
+            answers:
+                - 'Fais cuire les pâtes [pendant |]dix minutes.'
+                - 'Cuis les pâtes [pendant |]dix minutes.'
+          - id: recipe-05
+            type: build
+            from: fr
+            prompt: Remue la sauce à feu doux.
+            answer: Mescola il sugo a fuoco basso.
+            distractors: [mescolare, alto]
+          - id: recipe-06
+            type: listen
+            mode: type
+            text: "Quando l'acqua bolle, butta la pasta."
+            translation: 'Quand l’eau bout, mets les pâtes.'
+          - id: recipe-07
+            type: translate
+            from: fr
+            prompt: Ajoute deux cuillerées d’huile.
+            answers: ["Aggiungi due cucchiai [d'|di ]olio."]
+          - id: recipe-08
+            type: gap
+            text: Per questa ricetta ci ___ tre uova.
+            translation: 'Pour cette recette, il faut trois œufs.'
+            answers: [vogliono]
+          - id: recipe-09
+            type: choose
+            from: fr
+            prompt: l’huile d’olive
+            choices: ["l'olio d'oliva", "il olio d'oliva", "lo olio d'oliva"]
+            answer: "l'olio d'oliva"
+          - id: recipe-10
+            type: translate
+            from: fr
+            prompt: 'Ne mets pas de fromage sur le poisson !'
+            answers: ['Non mettere il formaggio sul pesce!']
+          - id: recipe-11
+            type: speak
+            text: "Servi la pasta subito, con un po' di basilico."
+            translation: 'Sers les pâtes tout de suite, avec un peu de basilic.'
+
+reading:
+    title: La pasta al pomodoro della nonna
+    text: |
+        Mia nonna Anna dice sempre: «La cucina italiana è semplice, ma bisogna usare ingredienti buoni.» Quando ero piccola, la domenica andavo sempre a pranzo dai nonni, e lei preparava questa pasta per tutta la famiglia. Ecco la sua ricetta. È facile e veloce: provala!
+        Per quattro persone ci vogliono quattrocento grammi di pasta, un chilo di pomodori maturi, una cipolla, due cucchiai d'olio d'oliva, un po' di basilico, sale e pepe.
+        Prima lava i pomodori e tagliali a pezzi. Poi taglia la cipolla molto fine.
+        Metti l'olio in una padella e aggiungi la cipolla. Cuocila a fuoco basso per cinque minuti, ma non farla bruciare! Aggiungi i pomodori, un po' di sale e un po' di pepe, e mescola bene. Lascia cuocere il sugo per venti minuti.
+        Intanto metti sul fuoco una pentola con tanta acqua. Quando l'acqua bolle, aggiungi il sale e butta la pasta. Non dimenticare di mescolare ogni tanto!
+        Quando la pasta è cotta, scolala e versala nella padella con il sugo. Aggiungi il basilico e mescola per un minuto.
+        Servi subito, e ricordati quello che dice la nonna: «Non è la pasta che aspetta gli ospiti, sono gli ospiti che aspettano la pasta!»
+        È il piatto preferito di tutti i miei amici. Buon appetito!
+
+test:
+    - id: in-the-kitchen-test-01
+      type: choose
+      prompt: 'Non dimenticare di chiamarmi!'
+      choices:
+          - 'N’oublie pas de m’appeler !'
+          - 'Je n’oublierai pas de t’appeler !'
+          - 'N’oublie pas de l’appeler !'
+      answer: 'N’oublie pas de m’appeler !'
+    - id: in-the-kitchen-test-02
+      type: gap
+      text: 'Prego, signor Moretti, si ___!'
+      translation: 'Je vous en prie, monsieur Moretti, asseyez-vous !'
+      choices: [accomodi, accomoda, accomodo]
+      answers: [accomodi]
+    - id: in-the-kitchen-test-03
+      type: translate
+      from: fr
+      prompt: 'Ne t’inquiète pas !'
+      answers: ['Non preoccuparti!', 'Non ti preoccupare!']
+    - id: in-the-kitchen-test-04
+      type: translate
+      from: it
+      prompt: "Aggiungete il sale quando l'acqua bolle."
+      answers:
+          - Ajoutez le sel quand l’eau bout.
+          - 'Quand l’eau bout, ajoutez le sel.'
+          - Salez quand l’eau bout.
+    - id: in-the-kitchen-test-05
+      type: build
+      from: fr
+      prompt: 'Aide-moi, s’il te plaît !'
+      answer: 'Aiutami, per favore!'
+      answers: ['Per favore, aiutami!']
+      distractors: [aiuta, mi]
+    - id: in-the-kitchen-test-06
+      type: listen
+      mode: pick
+      text: "Scusi, mi dica dov'è la stazione."
+      translation: 'Excusez-moi, dites-moi où est la gare.'
+      choices:
+          - "Scusi, mi dica dov'è la stazione."
+          - "Scusa, dimmi dov'è la stazione."
+          - "Scusi, mi dica dov'è la fermata."
+    - id: in-the-kitchen-test-07
+      type: gap
+      text: 'Non ___ la finestra, fa freddo!'
+      translation: 'N’ouvre pas la fenêtre, il fait froid !'
+      answers: [aprire]
+    - id: in-the-kitchen-test-08
+      type: translate
+      from: fr
+      prompt: 'Attends-moi !'
+      answers: ['Aspettami!']
+    - id: in-the-kitchen-test-09
+      type: choose
+      from: fr
+      prompt: 'Entrez ! (vouvoiement, à une personne)'
+      choices: ['Entri!', 'Entra!', 'Entrare!']
+      answer: 'Entri!'
+    - id: in-the-kitchen-test-10
+      type: translate
+      from: it
+      prompt: 'Fate attenzione, la pentola è calda!'
+      answers:
+          - 'Faites attention, la [casserole|marmite] est chaude !'
+          - 'Attention, la [casserole|marmite] est chaude !'
+    - id: in-the-kitchen-test-11
+      type: listen
+      mode: type
+      text: Taglia i pomodori e mettili nella pentola.
+      translation: Coupe les tomates et mets-les dans la casserole.
+    - id: in-the-kitchen-test-12
+      type: speak
+      text: 'Fammi vedere come si fa!'
+      translation: 'Montre-moi comment on fait !'
