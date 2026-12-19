@@ -1,0 +1,595 @@
+id: health
+title: Le corps et la santé
+description: >-
+    Nommer les parties du corps, dire où l’on a mal, et donner des conseils et des ordres avec l’impératif,
+    à la maison et chez le médecin.
+cefr: A2
+words:
+    - { text: corpus, gloss: corps }
+    - { text: caput, gloss: tête }
+    - { text: oculus, gloss: œil }
+    - { text: oculī, gloss: yeux; de l’œil, lemma: oculus }
+    - { text: pēs, gloss: pied }
+    - { text: pedēs, gloss: pieds, lemma: pēs }
+    - { text: dēns, gloss: dent }
+    - { text: dentēs, gloss: dents, lemma: dēns }
+    - { text: venter, gloss: ventre; estomac }
+    - { text: bracchium, gloss: bras }
+    - { text: duōs, gloss: 'deux (avec un nom masculin, complément d’objet)', lemma: duo, number: 2 }
+    - { text: oculōs, gloss: yeux (complément d’objet), lemma: oculus }
+    - { text: magnōs, gloss: 'grands (avec un nom masculin pluriel, complément d’objet)', lemma: magnus }
+    - { text: multōs, gloss: 'beaucoup de; nombreux (avec un nom masculin, complément d’objet)', lemma: multus }
+    - { text: homō, gloss: être humain; personne (homme ou femme) }
+    - { text: hominēs, gloss: les gens; les êtres humains, lemma: homō }
+    - { text: forte, gloss: fort (avec un nom neutre), lemma: fortis }
+    - { text: fuscus, gloss: foncé; brun }
+    - { text: fuscōs, gloss: 'foncés; bruns (avec un nom masculin pluriel, complément d’objet)', lemma: fuscus }
+    - { text: caeruleus, gloss: bleu }
+    - { text: caeruleī, gloss: bleus (avec un nom masculin pluriel), lemma: caeruleus }
+    - { text: meum, gloss: mon (avec un nom neutre; ou complément d’objet), lemma: meus }
+    - { text: dolet, gloss: ça fait mal (caput mihi dolet = j’ai mal à la tête), lemma: dolēre }
+    - { text: dolent, gloss: ils font mal, lemma: dolēre }
+    - { text: dolēre, gloss: faire mal; avoir mal }
+    - { text: aeger, gloss: malade }
+    - { text: aegra, gloss: malade (avec un nom féminin), lemma: aeger }
+    - { text: aegrī, gloss: malades (au masculin pluriel), lemma: aeger }
+    - { text: febris, gloss: fièvre }
+    - { text: febrem, gloss: fièvre (complément d’objet), lemma: febris }
+    - { text: medicus, gloss: médecin (un homme) }
+    - { text: medica, gloss: médecin (une femme) }
+    - { text: medicum, gloss: médecin (complément d’objet), lemma: medicus }
+    - { text: itaque, gloss: c’est pourquoi; donc }
+    - { text: vocāmus, gloss: nous appelons, lemma: vocāre }
+    - { text: aegrōs, gloss: les malades (complément d’objet); malades (avec un nom masculin pluriel), lemma: aeger }
+    - { text: venī, gloss: viens ! (à une personne); (vēnī) je suis venu, lemma: venīre }
+    - { text: bibe, gloss: bois ! (à une personne), lemma: bibere }
+    - { text: dormī, gloss: dors ! (à une personne), lemma: dormīre }
+    - { text: audī, gloss: écoute ! (à une personne), lemma: audīre }
+    - { text: cavē, gloss: attention !; prends garde ! (à une personne), lemma: cavēre }
+    - { text: cavēre, gloss: prendre garde; faire attention }
+    - { text: sedē, gloss: assieds-toi ! (à une personne), lemma: sedēre }
+    - { text: ambulā, gloss: marche ! (à une personne), lemma: ambulāre }
+    - { text: specta, gloss: regarde ! (à une personne), lemma: spectāre }
+    - { text: fac, gloss: fais ! (à une personne), lemma: facere }
+    - { text: dīc, gloss: dis ! (à une personne), lemma: dīcere }
+    - { text: dīcere, gloss: dire }
+    - { text: hūc, gloss: ici (vers ici) }
+    - { text: tuum, gloss: ton (avec un nom neutre; ou complément d’objet), lemma: tuus }
+    - { text: fīlī, gloss: mon fils ! (pour l’appeler), lemma: fīlius }
+    - { text: venīte, gloss: venez ! (à plusieurs), lemma: venīre }
+    - { text: bibite, gloss: buvez ! (à plusieurs), lemma: bibere }
+    - { text: dormīte, gloss: dormez ! (à plusieurs), lemma: dormīre }
+    - { text: audīte, gloss: écoutez ! (à plusieurs), lemma: audīre }
+    - { text: cavēte, gloss: attention !; prenez garde ! (à plusieurs), lemma: cavēre }
+    - { text: sedēte, gloss: asseyez-vous ! (à plusieurs), lemma: sedēre }
+    - { text: spectāte, gloss: regardez ! (à plusieurs), lemma: spectāre }
+    - { text: nōlī, gloss: 'ne … pas (à une personne, avec un infinitif)', lemma: nōlle }
+    - { text: nōlīte, gloss: 'ne … pas (à plusieurs, avec un infinitif)', lemma: nōlle }
+    - { text: nōlle, gloss: ne pas vouloir }
+    - { text: tacēte, gloss: taisez-vous ! (à plusieurs), lemma: tacēre }
+    - { text: tacē, gloss: tais-toi ! (à une personne), lemma: tacēre }
+    - { text: tacēre, gloss: se taire }
+    - { text: surgite, gloss: levez-vous ! (à plusieurs), lemma: surgere }
+    - { text: tē, gloss: te; toi (complément d’objet) }
+    - { text: mē, gloss: me; moi (complément d’objet) }
+    - { text: cūrā, gloss: soigne !; prends soin de ! (à une personne), lemma: cūrāre }
+    - { text: cūrat, gloss: il soigne; elle prend soin de, lemma: cūrāre }
+    - { text: cūrāre, gloss: soigner; prendre soin de }
+    - { text: melius, gloss: mieux }
+    - { text: mox, gloss: bientôt }
+    - { text: quiēte, gloss: (par le) repos, lemma: quiēs }
+    - { text: quiēs, gloss: repos; calme }
+    - { text: valēs, gloss: tu vas bien, lemma: valēre }
+    - { text: valet, gloss: il va bien; elle va bien, lemma: valēre }
+    - { text: valēre, gloss: aller bien; être en bonne santé; être fort }
+    - { text: valēsne, gloss: 'est-ce que tu vas bien ?', lemma: valēre }
+    - { text: somnus, gloss: sommeil }
+    - { text: somnō, gloss: (par le) sommeil, lemma: somnus }
+    - { text: aegrum, gloss: 'malade (avec un nom masculin, complément d’objet)', lemma: aeger }
+    - { text: dīcit, gloss: il dit; elle dit, lemma: dīcere }
+    - { text: mōnstrā, gloss: montre ! (à une personne), lemma: mōnstrāre }
+    - { text: mōnstrat, gloss: il montre; elle montre, lemma: mōnstrāre }
+    - { text: mōnstrāre, gloss: montrer }
+    - { text: lectus, gloss: lit }
+    - { text: lectō, gloss: (dans le) lit, lemma: lectus }
+    - { text: dā, gloss: donne ! (à une personne), lemma: dare }
+lessons:
+    - id: body
+      title: La tête, les yeux, les pieds
+      tip: >-
+          Corpus, « le corps », et caput, « la tête », sont des noms neutres de la troisième déclinaison,
+          comme tempus. Pēs, « le pied », donne pedēs, « les pieds » (d’où « pédestre »), et dēns, « la
+          dent », dentēs. Duo s’accorde avec ce qu’il compte : duōs oculōs, duās manūs. Attention : homō,
+          qui a donné « homme », désigne l’être humain, homme ou femme ; l’homme par opposition à la femme,
+          c’est vir.
+      words:
+          [
+              corpus,
+              caput,
+              oculus,
+              oculī,
+              pēs,
+              pedēs,
+              dēns,
+              dentēs,
+              venter,
+              bracchium,
+              duōs,
+              oculōs,
+              magnōs,
+              multōs,
+              homō,
+              hominēs,
+              forte,
+              fuscus,
+              fuscōs,
+              caeruleus,
+              caeruleī,
+              meum,
+          ]
+      exercises:
+          - id: body-01
+            type: match
+            pairs:
+                - [caput, tête]
+                - [oculus, œil]
+                - [pēs, pied]
+                - [dēns, dent]
+                - [bracchium, bras]
+          - id: body-02
+            type: choose
+            prompt: Puella oculōs magnōs habet.
+            choices: [La fille a de grands yeux., La fille a de grands pieds., La fille a une grosse tête.]
+            answer: La fille a de grands yeux.
+          - id: body-03
+            type: gap
+            text: Hominēs duōs ___ habent.
+            translation: Les gens ont deux pieds.
+            choices: [pedēs, pēs]
+            answers: [pedēs]
+          - id: body-04
+            type: gap
+            text: Avus nōn multōs ___ habet.
+            translation: Le grand-père n’a pas beaucoup de dents.
+            choices: [dentēs, dēns]
+            answers: [dentēs]
+          - id: body-05
+            type: translate
+            from: la
+            prompt: Corpus magnum et forte habet.
+            answers:
+                [
+                    Il a un corps grand et fort.,
+                    Elle a un corps grand et fort.,
+                    Il a un grand corps fort.,
+                    Il a un corps grand et robuste.,
+                    Elle a un corps grand et robuste.,
+                ]
+          - id: body-06
+            type: listen
+            mode: pick
+            text: Caput et venter.
+            translation: La tête et le ventre.
+            choices: [Caput et venter., Caput et bracchium., Corpus et venter.]
+          - id: body-07
+            type: build
+            from: fr
+            prompt: Le garçon a deux yeux bruns.
+            answer: Puer duōs oculōs fuscōs habet.
+            answers: [Puer oculōs fuscōs duōs habet., Puer habet duōs oculōs fuscōs.]
+            distractors: [duo, oculī]
+          - id: body-08
+            type: translate
+            from: fr
+            prompt: Les yeux sont bleus.
+            answers:
+                [
+                    Oculī caeruleī sunt.,
+                    Oculī sunt caeruleī.,
+                    Caeruleī oculī sunt.,
+                    Caeruleī sunt oculī.,
+                    Sunt oculī caeruleī.,
+                    Sunt caeruleī oculī.,
+                ]
+          - id: body-09
+            type: choose
+            from: fr
+            prompt: Mon bras est fort.
+            choices: [Bracchium meum forte est., Bracchium meus fortis est., Caput meum forte est.]
+            answer: Bracchium meum forte est.
+          - id: body-10
+            type: translate
+            from: la
+            prompt: Oculī Iūliae caeruleī sunt.
+            answers: [Les yeux de Julia sont bleus., Julia a les yeux bleus.]
+    - id: pain
+      title: Qu’est-ce qui ne va pas ?
+      tip: >-
+          En latin, ce qui fait mal est le sujet de dolet, « ça fait mal », et la personne qui a mal se
+          met au datif : caput mihi dolet, « j’ai mal à la tête », mot à mot « la tête me fait mal » ; pedēs
+          mihi dolent, « j’ai mal aux pieds ». Quid tibi est?, mot à mot « qu’y a-t-il à toi ? », est notre
+          « qu’est-ce que tu as ? ». Aeger, « malade », perd son e comme liber : aegra, aegrī.
+      words:
+          [
+              dolet,
+              dolent,
+              dolēre,
+              aeger,
+              aegra,
+              aegrī,
+              febris,
+              febrem,
+              medicus,
+              medica,
+              medicum,
+              itaque,
+              vocāmus,
+              aegrōs,
+              cūrat,
+              cūrāre,
+          ]
+      exercises:
+          - id: pain-01
+            type: choose
+            prompt: Caput mihi dolet.
+            choices: [J’ai mal à la tête., J’ai mal au ventre., Tu as mal à la tête.]
+            answer: J’ai mal à la tête.
+          - id: pain-02
+            type: match
+            pairs:
+                - [aeger, malade]
+                - [febris, fièvre]
+                - [medicus, médecin]
+                - [dolet, ça fait mal]
+          - id: pain-03
+            type: gap
+            text: Pedēs mihi ___.
+            translation: J’ai mal aux pieds.
+            choices: [dolent, dolet]
+            answers: [dolent]
+          - id: pain-04
+            type: gap
+            text: Māter ___ est et febrem habet.
+            translation: Maman est malade et elle a de la fièvre.
+            choices: [aegra, aeger]
+            answers: [aegra]
+          - id: pain-05
+            type: translate
+            from: la
+            prompt: Quid tibi est, Sexte? Venter mihi dolet.
+            answers: [
+                    'Qu’est-ce que tu as, Sextus ? J’ai mal au ventre.',
+                    'Qu’as-tu, Sextus ? J’ai mal au
+                    ventre.',
+                    'Qu’est-ce qui ne va pas, Sextus ? J’ai mal au ventre.',
+                    'Qu’est-ce qui t’arrive,
+                    Sextus ? J’ai mal au ventre.',
+                    'Qu’est-ce que tu as, Sextus ? Mon ventre me fait mal.',
+                    'Qu’est-ce
+                    qui ne va pas, Sextus ? Mon ventre me fait mal.',
+                    'Qu’est-ce que tu as, Sextus ? J’ai mal
+                    à l’estomac.',
+                ]
+          - { id: pain-06, type: listen, mode: type, text: Febrem habeō., translation: J’ai de la fièvre. }
+          - id: pain-07
+            type: build
+            from: fr
+            prompt: Les enfants sont malades, c’est pourquoi nous appelons le médecin.
+            answer: Puerī aegrī sunt, itaque medicum vocāmus.
+            answers: ['Puerī sunt aegrī, itaque medicum vocāmus.', 'Puerī aegrī sunt, itaque vocāmus medicum.']
+            distractors: [medicus, aeger]
+          - id: pain-08
+            type: translate
+            from: fr
+            prompt: J’ai mal à une dent.
+            answers: [Dēns mihi dolet., Mihi dēns dolet., Dēns meus dolet., Dolet mihi dēns.]
+          - id: pain-09
+            type: choose
+            from: fr
+            prompt: Le médecin vient.
+            choices: [Medicus venit., Medicum venit., Medicus veniunt.]
+            answer: Medicus venit.
+          - id: pain-10
+            type: translate
+            from: la
+            prompt: Medica aegrōs cūrat, et omnēs gaudent.
+            answers: [
+                    '[La médecin|Le médecin|La doctoresse] soigne les malades, et tout le monde est content.',
+                    '[La médecin|Le médecin|La doctoresse] soigne les malades, et tous sont contents.',
+                    '[La médecin|Le
+                    médecin|La doctoresse] soigne les malades, et tout le monde se réjouit.',
+                    '[La médecin|Le
+                    médecin|La doctoresse] soigne les malades, et tous se réjouissent.',
+                ]
+    - id: do-this
+      title: Viens ici !
+      tip: >-
+          Comme en français, l’impératif se passe de sujet. Pour demander à une personne de faire quelque
+          chose, on emploie le radical seul du verbe : ambulā!, « marche ! » ; sedē!, « assieds-toi ! » ;
+          audī!, « écoute ! » ; et à la troisième conjugaison, -e : bibe!, « bois ! ». Quatre verbes courants
+          perdent ce e : dīc!, « dis ! » ; fac!, « fais ! » ; dūc!, « conduis ! » ; fer!, « porte ! ». Écrit
+          sans macron, venī s’écrit aussi vēnī, « je suis venu » : dans le lecteur, c’est un seul mot.
+      words: [tuum, venī, bibe, dormī, audī, cavē, cavēre, sedē, ambulā, specta, fac, dīc, dīcere, hūc, fīlī]
+      exercises:
+          - id: do-this-01
+            type: choose
+            prompt: Venī hūc!
+            choices: [Viens ici !, Va-t’en !, Assieds-toi ici !]
+            answer: Viens ici !
+          - id: do-this-02
+            type: match
+            pairs:
+                - [bibe, bois !]
+                - [dormī, dors !]
+                - [audī, écoute !]
+                - [cavē, attention !]
+                - [sedē, assieds-toi !]
+          - id: do-this-03
+            type: gap
+            text: Sexte, ___ aquam!
+            translation: Sextus, bois de l’eau !
+            choices: [bibe, bibit]
+            answers: [bibe]
+          - id: do-this-04
+            type: gap
+            text: Iūlia, ___ mihi nōmen tuum!
+            translation: Julia, dis-moi ton nom !
+            choices: [dīc, dīcere]
+            answers: [dīc]
+          - id: do-this-05
+            type: translate
+            from: la
+            prompt: Cavē, Marce! Equus venit!
+            answers: [
+                    'Attention, Marcus ! Un cheval arrive !',
+                    'Attention, Marcus ! Il y a un cheval qui
+                    vient !',
+                    'Attention, Marcus ! Un cheval vient !',
+                    'Prends garde, Marcus ! Un cheval arrive !',
+                    'Fais attention, Marcus ! Un cheval arrive !',
+                    'Attention, Marcus ! Le cheval arrive !',
+                ]
+          - id: do-this-06
+            type: listen
+            mode: pick
+            text: Specta, avia!
+            translation: Regarde, grand-mère !
+            choices: ['Specta, avia!', 'Sedē, avia!', Spectat avia.]
+          - id: do-this-07
+            type: build
+            from: fr
+            prompt: Fais tes devoirs, puis dors !
+            answer: Fac pēnsum, deinde dormī!
+            answers: ['Pēnsum fac, deinde dormī!']
+            distractors: [facit, dormit]
+          - id: do-this-08
+            type: translate
+            from: fr
+            prompt: Assieds-toi ici, Quintus !
+            answers: ['Sedē hīc, Quīnte!', 'Quīnte, sedē hīc!', 'Hīc sedē, Quīnte!', 'Quīnte, hīc sedē!']
+          - id: do-this-09
+            type: choose
+            from: fr
+            prompt: Va à pied au forum !
+            choices: [Ambulā ad forum!, Ambulat ad forum!, Ambulāre ad forum!]
+            answer: Ambulā ad forum!
+          - id: do-this-10
+            type: translate
+            from: la
+            prompt: Audī, fīlī!
+            answers: ['Écoute, mon fils !', 'Écoute, fils !', 'Écoute, mon garçon !']
+    - id: all-of-you
+      title: Écoutez, tous !
+      tip: >-
+          Quand on parle à plusieurs personnes, on ajoute -te, comme le -ez du français : venīte!, « venez ! » ;
+          audīte!, « écoutez ! » ; et à la troisième conjugaison -ite : bibite!, « buvez ! ». Ce pluriel
+          ne sert jamais à vouvoyer une seule personne. Pour dire « ne… pas », on emploie nōlī (à une personne)
+          ou nōlīte (à plusieurs), « ne veuille pas », avec un infinitif : nōlī clāmāre!, « ne crie pas ! » ;
+          nōlīte timēre!, « n’ayez pas peur ! ».
+      words:
+          [
+              venīte,
+              bibite,
+              dormīte,
+              audīte,
+              cavēte,
+              sedēte,
+              spectāte,
+              nōlī,
+              nōlīte,
+              nōlle,
+              tacēte,
+              tacē,
+              tacēre,
+              surgite,
+          ]
+      exercises:
+          - id: all-of-you-01
+            type: choose
+            prompt: Audīte, discipulī!
+            choices: ['Écoutez, les élèves !', 'Regardez, les élèves !', 'Venez, les élèves !']
+            answer: Écoutez, les élèves !
+          - id: all-of-you-02
+            type: match
+            pairs:
+                - [venīte, venez !]
+                - [tacēte, taisez-vous !]
+                - [sedēte, asseyez-vous !]
+                - [nōlī, ne … pas (à une personne)]
+          - id: all-of-you-03
+            type: gap
+            text: Puerī, ___ clāmāre!
+            translation: Les garçons, ne criez pas !
+            choices: [nōlīte, nōlī]
+            answers: [nōlīte]
+          - id: all-of-you-04
+            type: gap
+            text: Marce, nōlī ___!
+            translation: Marcus, n’aie pas peur !
+            choices: [timēre, timent]
+            answers: [timēre]
+          - id: all-of-you-05
+            type: translate
+            from: la
+            prompt: Tacēte et dormīte, puerī!
+            answers: [
+                    'Taisez-vous et dormez, les enfants !',
+                    'Taisez-vous et dormez, les garçons !',
+                    'Les
+                    enfants, taisez-vous et dormez !',
+                    'Les garçons, taisez-vous et dormez !',
+                ]
+          - id: all-of-you-06
+            type: listen
+            mode: pick
+            text: Venīte hūc, amīcī!
+            translation: Venez ici, les amis !
+            choices: ['Venīte hūc, amīcī!', 'Venī hūc, amīce!', 'Sedēte hīc, amīcī!']
+          - id: all-of-you-07
+            type: build
+            from: fr
+            prompt: Attention, les garçons ! Ne courez pas dans la rue !
+            answer: Cavēte, puerī! Nōlīte in viā currere!
+            answers: ['Cavēte, puerī! Nōlīte currere in viā!']
+            distractors: [cavē, nōlī]
+          - id: all-of-you-08
+            type: translate
+            from: fr
+            prompt: Tais-toi, Sextus !
+            answers: ['Tacē, Sexte!', 'Sexte, tacē!']
+          - id: all-of-you-09
+            type: choose
+            from: fr
+            prompt: Buvez le lait, les filles !
+            choices: ['Bibite lac, puellae!', 'Bibe lac, puella!', 'Bibunt lac, puellae.']
+            answer: Bibite lac, puellae!
+          - id: all-of-you-10
+            type: translate
+            from: la
+            prompt: Spectāte! Nōlīte sedēre, sed surgite!
+            answers: [
+                    'Regardez ! Ne vous asseyez pas, mais levez-vous !',
+                    'Regardez ! Ne restez pas assis,
+                    levez-vous !',
+                    'Regardez ! Ne vous asseyez pas, levez-vous !',
+                    'Regardez ! Ne restez pas assis,
+                    mais levez-vous !',
+                ]
+    - id: doctor
+      title: Chez le médecin
+      tip: >-
+          Mē et tē sont les formes de complément de ego et tū, et le français les a gardées : medicus mē
+          cūrat, « le médecin me soigne » ; cūrā tē!, « soigne-toi ! ». Valē, « au revoir », est l’impératif
+          de valēre, « être en bonne santé » : un au revoir romain veut dire « porte-toi bien ». Les médecins
+          romains étaient souvent grecs, et ils prescrivaient le repos, un régime, des bains et de l’exercice.
+      words:
+          [
+              tē,
+              mē,
+              cūrā,
+              melius,
+              mox,
+              quiēte,
+              quiēs,
+              valēs,
+              valet,
+              valēre,
+              valēsne,
+              somnus,
+              somnō,
+              aegrum,
+              dīcit,
+              mōnstrā,
+              mōnstrat,
+              mōnstrāre,
+              lectus,
+              lectō,
+              dā,
+          ]
+      exercises:
+          - id: doctor-01
+            type: choose
+            prompt: Medicus mē cūrat.
+            choices: [Le médecin me soigne., Le médecin m’appelle., Je soigne le médecin.]
+            answer: Le médecin me soigne.
+          - id: doctor-02
+            type: match
+            pairs:
+                - [tē, te]
+                - [mē, me]
+                - [melius, mieux]
+                - [mox, bientôt]
+                - [quiēs, repos]
+          - id: doctor-03
+            type: gap
+            text: Hodiē ___ valeō, grātiās.
+            translation: Aujourd’hui, je vais mieux, merci.
+            choices: [melius, male]
+            answers: [melius]
+          - id: doctor-04
+            type: gap
+            text: Cūrā ___, amīce!
+            translation: Prends soin de toi, mon ami !
+            choices: [tē, mē]
+            answers: [tē]
+          - id: doctor-05
+            type: translate
+            from: la
+            prompt: Bibe aquam et dormī multum!
+            answers: [
+                    Bois de l’eau et dors beaucoup !,
+                    Bois de l’eau et dors bien !,
+                    Bois de l’eau et dors
+                    longtemps !,
+                ]
+          - id: doctor-06
+            type: listen
+            mode: pick
+            text: Quiēte et somnō tē cūrā.
+            translation: Soigne-toi par le repos et le sommeil.
+            choices: [Quiēte et somnō tē cūrā., Quiēte et somnō mē cūrā., Vīnō et somnō tē cūrā.]
+          - id: doctor-07
+            type: build
+            from: fr
+            prompt: Le médecin soigne le garçon malade.
+            answer: Medicus puerum aegrum cūrat.
+            answers:
+                [
+                    Medicus cūrat puerum aegrum.,
+                    Puerum aegrum medicus cūrat.,
+                    Puerum aegrum cūrat medicus.,
+                    Cūrat medicus puerum aegrum.,
+                    Cūrat puerum aegrum medicus.,
+                ]
+            distractors: [aeger, cūrā]
+          - id: doctor-08
+            type: translate
+            from: fr
+            prompt: Est-ce que tu vas bien, grand-mère ?
+            answers: ['Valēsne, avia?', 'Avia, valēsne?', 'Bene valēs, avia?', 'Valēs, avia?']
+          - id: doctor-09
+            type: choose
+            from: fr
+            prompt: Sextus va bien maintenant.
+            choices: [Sextus nunc bene valet., Sextus nunc aeger est., Sextus nunc male valet.]
+            answer: Sextus nunc bene valet.
+          - id: doctor-10
+            type: translate
+            from: la
+            prompt: Nōlī vīnum bibere, sed aquam!
+            answers: [
+                    'Ne bois pas de vin, mais de l’eau !',
+                    'Ne bois pas de vin, bois de l’eau !',
+                    'Ne bois
+                    pas le vin, mais l’eau !',
+                    'Ne bois pas de vin, bois plutôt de l’eau !',
+                ]
+reading:
+    title: Sextus aeger
+    text: |
+        Hodiē Sextus in lūdum nōn venit, quia aeger est. Febrem habet, et caput dolet.
+        Māter medicum vocat. Medicus Graecus est. Intrat et Sextum spectat.
+        "Quid tibi est, puer?" "Caput mihi dolet, et venter quoque." "Mōnstrā mihi linguam!" Sextus linguam mōnstrat.
+        "Nōlī timēre," medicus dīcit. "Nōn magna rēs est. Bibe aquam, nōlī vīnum bibere, et dormī. Hodiē in lectō dormī, nōlī lūdere!"
+        Deinde medicus mātrī dīcit: "Dā puerō pānem et lac, nōn piscem."
+        Post trēs diēs Sextus bene valet. Laetus in lūdum currit. Magister rīdet: "Salvē, Sexte! Valēsne?" "Optimē, magister!"
