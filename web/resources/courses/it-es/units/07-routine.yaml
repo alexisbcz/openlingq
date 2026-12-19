@@ -1,0 +1,660 @@
+id: routine
+title: Mi día
+description: Contar tu día desde que te despiertas hasta que te acuestas, decir adónde vas y cada cuánto haces las cosas.
+cefr: A1
+
+words:
+    # Lesson wake
+    - { text: svegliarsi, gloss: despertarse }
+    - { text: sveglio, gloss: 'me despierto (mi sveglio); despierto (adjetivo)', lemma: svegliarsi }
+    - { text: svegli, gloss: te despiertas (ti svegli), lemma: svegliarsi }
+    - { text: sveglia, gloss: se despierta; usted se despierta; despertador, lemma: svegliarsi }
+    - { text: svegliamo, gloss: nos despertamos (ci svegliamo), lemma: svegliarsi }
+    - { text: svegliano, gloss: se despiertan (si svegliano), lemma: svegliarsi }
+    - { text: alzarsi, gloss: levantarse }
+    - { text: alzo, gloss: me levanto (mi alzo), lemma: alzarsi }
+    - { text: alzi, gloss: te levantas (ti alzi), lemma: alzarsi }
+    - { text: alza, gloss: se levanta; usted se levanta (si alza), lemma: alzarsi }
+    - { text: alziamo, gloss: nos levantamos (ci alziamo), lemma: alzarsi }
+    - { text: alzano, gloss: se levantan (si alzano), lemma: alzarsi }
+    - { text: vi, gloss: os; a vosotros; les (a ustedes) }
+    - { text: di solito, gloss: normalmente; por lo general }
+    - { text: solito, gloss: habitual; de siempre }
+    - { text: subito, gloss: enseguida; ahora mismo }
+
+    # Lesson ready
+    - { text: faccio, gloss: hago, lemma: fare }
+    - { text: facciamo, gloss: hacemos, lemma: fare }
+    - { text: fanno, gloss: hacen, lemma: fare }
+    - { text: colazione, gloss: desayuno }
+    - { text: fare colazione, gloss: desayunar }
+    - { text: doccia, gloss: ducha }
+    - { text: lavarsi, gloss: lavarse }
+    - { text: lavo, gloss: 'lavo (mi lavo: me lavo)', lemma: lavarsi }
+    - { text: lava, gloss: lava; usted lava, lemma: lavarsi }
+    - { text: denti, gloss: dientes }
+    - { text: vestirsi, gloss: vestirse }
+    - { text: vesto, gloss: me visto (mi vesto), lemma: vestirsi }
+    - { text: veste, gloss: se viste (si veste), lemma: vestirsi }
+    - { text: prima, gloss: primero; antes }
+    - { text: insieme, gloss: juntos; juntas }
+
+    # Lesson go
+    - { text: andare, gloss: ir }
+    - { text: vado, gloss: voy, lemma: andare }
+    - { text: vai, gloss: vas (de tú), lemma: andare }
+    - { text: va, gloss: va; usted va, lemma: andare }
+    - { text: andiamo, gloss: vamos, lemma: andare }
+    - { text: andate, gloss: vais; ustedes van; idas (participio femenino plural de andare), lemma: andare }
+    - { text: vanno, gloss: van, lemma: andare }
+    - { text: al, gloss: al; en el (a + il) }
+    - { text: alla, gloss: a la; en la (a + la) }
+    - { text: palestra, gloss: gimnasio }
+    - { text: università, gloss: universidad (igual en plural) }
+    - { text: mercato, gloss: mercado }
+    - { text: bar, gloss: bar; cafetería }
+    - { text: a piedi, gloss: a pie; andando; caminando }
+    - { text: piedi, gloss: pies }
+
+    # Lesson often
+    - { text: sempre, gloss: siempre }
+    - { text: spesso, gloss: a menudo; seguido; con frecuencia }
+    - { text: a volte, gloss: a veces }
+    - { text: volte, gloss: veces, lemma: volta }
+    - { text: qualche volta, gloss: algunas veces; a veces }
+    - { text: qualche, gloss: algún; alguna (siempre con singular) }
+    - { text: volta, gloss: vez }
+    - { text: mai, gloss: nunca (non… mai); alguna vez }
+    - { text: ogni, gloss: cada }
+
+    # Lesson evening
+    - { text: guardare, gloss: mirar; ver (no «guardar») }
+    - { text: guardo, gloss: miro; veo, lemma: guardare }
+    - { text: guarda, gloss: mira; ve; usted mira; ¡mira!, lemma: guardare }
+    - { text: guardiamo, gloss: miramos; vemos, lemma: guardare }
+    - { text: televisione, gloss: televisión; tele }
+    - { text: leggere, gloss: leer }
+    - { text: leggo, gloss: leo, lemma: leggere }
+    - { text: leggi, gloss: lees (de tú), lemma: leggere }
+    - { text: legge, gloss: lee; usted lee, lemma: leggere }
+    - { text: giornale, gloss: periódico; diario }
+    - { text: pranzo, gloss: comida; almuerzo; como (a mediodía), lemma: pranzare }
+    - { text: pranzare, gloss: comer; almorzar (a mediodía) }
+    - { text: pranza, gloss: come; almuerza, lemma: pranzare }
+    - { text: cena, gloss: cena; cena (del verbo cenar), lemma: cenare }
+    - { text: cenare, gloss: cenar }
+    - { text: ceno, gloss: ceno, lemma: cenare }
+    - { text: ceniamo, gloss: cenamos, lemma: cenare }
+    - { text: giornata, gloss: día; jornada }
+    - { text: letto, gloss: cama; leído (participio de leggere) }
+    - { text: a letto, gloss: a la cama; en la cama }
+    - { text: film, gloss: película (igual en plural) }
+
+lessons:
+    - id: wake
+      title: Me despierto, me levanto
+      tip: >-
+          Los verbos reflexivos funcionan como en español, con el pronombre
+          delante: mi sveglio, ti svegli, si sveglia, ci svegliamo, vi svegliate,
+          si svegliano. Solo cambian dos pronombres: ci es «nos» y vi es «os».
+          Non va delante del pronombre: non mi alzo, «no me levanto». Di solito
+          es «normalmente».
+      words:
+          [
+              svegliarsi,
+              sveglio,
+              svegli,
+              sveglia,
+              svegliamo,
+              svegliano,
+              alzarsi,
+              alzo,
+              alzi,
+              alza,
+              alziamo,
+              alzano,
+              vi,
+              di solito,
+              solito,
+              subito,
+          ]
+      exercises:
+          - {
+                id: wake-01,
+                type: choose,
+                prompt: Mi sveglio alle sette.,
+                choices: [Me despierto a las siete., Me levanto a las siete., Me acuesto a las siete.],
+                answer: Me despierto a las siete.,
+            }
+          - {
+                id: wake-02,
+                type: match,
+                pairs:
+                    [[mi sveglio, me despierto], [mi alzo, me levanto], [di solito, normalmente], [subito, enseguida]],
+            }
+          - {
+                id: wake-03,
+                type: gap,
+                text: Di solito Marco ___ sveglia alle sei.,
+                translation: Normalmente Marco se despierta a las seis.,
+                choices: [si, mi, ti],
+                answers: [si],
+            }
+          - id: wake-04
+            type: translate
+            from: it
+            prompt: Ci alziamo presto.
+            answers: ['[Nosotros |Nosotras |]nos levantamos [temprano|pronto].']
+          - {
+                id: wake-05,
+                type: build,
+                from: es,
+                prompt: No me levanto enseguida.,
+                answer: Non mi alzo subito.,
+                distractors: [si, alza],
+            }
+          - id: wake-06
+            type: listen
+            mode: pick
+            text: A che ora ti svegli?
+            translation: ¿A qué hora te despiertas?
+            choices: ['A che ora ti svegli?', 'A che ora ti alzi?', 'A che ora si sveglia?']
+          - id: wake-07
+            type: translate
+            from: es
+            prompt: ¿A qué hora te levantas?
+            answers: ['A che ora ti alzi?', 'Tu a che ora ti alzi?']
+          - {
+                id: wake-08,
+                type: gap,
+                text: I bambini si ___ alle sette.,
+                translation: Los niños se despiertan a las siete.,
+                answers: [svegliano],
+            }
+          - id: wake-09
+            type: choose
+            from: es
+            prompt: Ella se levanta a las ocho.
+            choices: [Si alza alle otto., Mi alzo alle otto., Si alzo alle otto.]
+            answer: Si alza alle otto.
+          - id: wake-10
+            type: translate
+            from: es
+            prompt: Normalmente me despierto a las seis y media.
+            answers:
+                [
+                    'Di solito mi sveglio alle sei e mezza.',
+                    'Mi sveglio di solito alle sei e mezza.',
+                    'Di solito io mi sveglio alle sei e mezza.',
+                ]
+          - {
+                id: wake-11,
+                type: speak,
+                text: Di solito mi alzo alle sette.,
+                translation: Normalmente me levanto a las siete.,
+            }
+
+    - id: ready
+      title: El desayuno y la ducha
+      tip: >-
+          Fare es irregular: faccio, fai, fa, facciamo, fate, fanno. Muchas cosas
+          de cada día se dicen con él: fare colazione, «desayunar»; fare la
+          doccia, «ducharse». Como en español, con un verbo reflexivo la parte
+          del cuerpo lleva artículo, no posesivo: mi lavo i denti, «me lavo los
+          dientes».
+      words:
+          [
+              faccio,
+              facciamo,
+              fanno,
+              colazione,
+              fare colazione,
+              doccia,
+              lavarsi,
+              lavo,
+              lava,
+              denti,
+              vestirsi,
+              vesto,
+              veste,
+              prima,
+              insieme,
+          ]
+      exercises:
+          - {
+                id: ready-01,
+                type: choose,
+                prompt: Faccio colazione alle otto.,
+                choices: [Desayuno a las ocho., Me ducho a las ocho., Como a las ocho.],
+                answer: Desayuno a las ocho.,
+            }
+          - {
+                id: ready-02,
+                type: match,
+                pairs: [[colazione, desayuno], [doccia, ducha], [denti, dientes], [prima, primero]],
+            }
+          - {
+                id: ready-03,
+                type: gap,
+                text: Noi ___ colazione insieme.,
+                translation: Desayunamos juntos.,
+                choices: [facciamo, fanno, faccio],
+                answers: [facciamo],
+            }
+          - id: ready-04
+            type: translate
+            from: it
+            prompt: Prima faccio la doccia e poi mi vesto.
+            answers: ['Primero [me ducho|me doy una ducha|tomo una ducha] y [luego|después] me visto.']
+          - {
+                id: ready-05,
+                type: build,
+                from: es,
+                prompt: Me lavo los dientes.,
+                answer: Mi lavo i denti.,
+                distractors: [miei, si],
+            }
+          - {
+                id: ready-06,
+                type: listen,
+                mode: type,
+                text: Mia figlia si veste in cinque minuti.,
+                translation: Mi hija se viste en cinco minutos.,
+            }
+          - id: ready-07
+            type: translate
+            from: es
+            prompt: '¿Desayunas en casa?'
+            answers: ['Fai colazione a casa?', 'Tu fai colazione a casa?']
+          - {
+                id: ready-08,
+                type: gap,
+                text: I miei genitori ___ colazione a casa.,
+                translation: Mis padres desayunan en casa.,
+                answers: [fanno],
+            }
+          - id: ready-09
+            type: choose
+            from: es
+            prompt: Él se ducha.
+            choices: [Fa la doccia., Faccio la doccia., Fa il doccia.]
+            answer: Fa la doccia.
+          - {
+                id: ready-10,
+                type: translate,
+                from: it,
+                prompt: Luca si lava e si veste.,
+                answers: [Luca se lava y se viste.],
+            }
+          - {
+                id: ready-11,
+                type: speak,
+                text: Prima faccio colazione e poi mi lavo i denti.,
+                translation: 'Primero desayuno y luego me lavo los dientes.',
+            }
+
+    - id: go
+      title: ¿Adónde vas?
+      tip: >-
+          Andare es irregular: vado, vai, va, andiamo, andate, vanno; andiamo es
+          también «¡vamos!». A una ciudad se va a: vado a Roma. A los lugares se va
+          a o in, y a se une al artículo, como nuestro al: al mercato, alla
+          banca, all'università; sin artículo, a casa, a scuola. Muchos lugares
+          llevan in, donde el español dice «al» o «a la»: in ufficio, in
+          palestra, in banca.
+      words:
+          [andare, vado, vai, va, andiamo, andate, vanno, al, alla, palestra, università, mercato, bar, a piedi, piedi]
+      exercises:
+          - {
+                id: go-01,
+                type: choose,
+                prompt: 'Dove vai?',
+                choices: ['¿Adónde vas?', '¿Dónde vives?', '¿De dónde eres?'],
+                answer: '¿Adónde vas?',
+            }
+          - { id: go-02, type: match, pairs: [[vado, voy], [vai, vas], [andiamo, vamos], [vanno, van]] }
+          - {
+                id: go-03,
+                type: gap,
+                text: Il sabato vado ___ mercato.,
+                translation: Los sábados voy al mercado.,
+                choices: [al, alla, a],
+                answers: [al],
+            }
+          - id: go-04
+            type: translate
+            from: it
+            prompt: Mia sorella va all'università a piedi.
+            answers:
+                [
+                    'Mi hermana va a la universidad [a pie|andando|caminando].',
+                    'Mi hermana va [andando|caminando] a la universidad.',
+                ]
+          - {
+                id: go-05,
+                type: build,
+                from: es,
+                prompt: Los lunes vamos al gimnasio.,
+                answer: Il lunedì andiamo in palestra.,
+                answers: [Andiamo in palestra il lunedì.],
+                distractors: [vanno, alla],
+            }
+          - id: go-06
+            type: listen
+            mode: pick
+            text: Vanno a scuola alle otto.
+            translation: Van a la escuela a las ocho.
+            choices: [Vanno a scuola alle otto., Vado a scuola alle otto., Vanno a casa alle otto.]
+          - id: go-07
+            type: translate
+            from: es
+            prompt: Voy al trabajo a pie.
+            answers: [Vado al lavoro a piedi., Vado a lavorare a piedi., Vado in ufficio a piedi.]
+          - {
+                id: go-08,
+                type: gap,
+                text: 'Voi ___ a Napoli domani?',
+                translation: '¿Vais a Nápoles mañana?',
+                answers: [andate],
+            }
+          - id: go-09
+            type: choose
+            from: es
+            prompt: Él va a casa a las cinco.
+            choices: [Va a casa alle cinque., Va alla casa alle cinque., Vai a casa alle cinque.]
+            answer: Va a casa alle cinque.
+          - {
+                id: go-10,
+                type: translate,
+                from: es,
+                prompt: ¡Vamos al banco!,
+                answers: [Andiamo in banca!, Andiamo alla banca!],
+            }
+          - {
+                id: go-11,
+                type: speak,
+                text: Oggi vado in palestra e poi al mercato.,
+                translation: Hoy voy al gimnasio y luego al mercado.,
+            }
+
+    - id: often
+      title: Siempre, a menudo, nunca
+      tip: >-
+          Non… mai es «no… nunca», con non delante del verbo y mai detrás: non
+          bevo mai caffè, «no bebo nunca café». En la frase de todos los días mai
+          va detrás del verbo, no delante como nuestro «nunca bebo». Sempre es
+          «siempre», spesso «a menudo», a volte o qualche volta «a veces».
+          Qualche va siempre con singular, aunque hable de varias: qualche volta.
+          Ogni, «cada», no cambia: ogni giorno, ogni settimana.
+      words: [sempre, spesso, a volte, volte, qualche volta, qualche, volta, mai, ogni]
+      exercises:
+          - {
+                id: often-01,
+                type: choose,
+                prompt: Non bevo mai caffè.,
+                choices: [No bebo nunca café., Siempre bebo café., Bebo café a menudo.],
+                answer: No bebo nunca café.,
+            }
+          - { id: often-02, type: match, pairs: [[sempre, siempre], [spesso, a menudo], [mai, nunca], [ogni, cada]] }
+          - {
+                id: often-03,
+                type: gap,
+                text: Non mangio ___ carne.,
+                translation: No como nunca carne.,
+                choices: [mai, sempre, spesso],
+                answers: [mai],
+            }
+          - id: often-04
+            type: translate
+            from: it
+            prompt: Vado spesso al mercato.
+            answers:
+                [
+                    'Voy [a menudo|seguido|mucho|con frecuencia] al mercado.',
+                    'Voy al mercado [a menudo|seguido|con frecuencia].',
+                    '[A menudo|Con frecuencia] voy al mercado.',
+                ]
+          - {
+                id: often-05,
+                type: build,
+                from: es,
+                prompt: 'Ella no se levanta nunca temprano.',
+                answer: Non si alza mai presto.,
+                distractors: [sempre, mi],
+            }
+          - id: often-06
+            type: listen
+            mode: type
+            text: Faccio la doccia ogni mattina.
+            translation: Me ducho cada mañana.
+          - id: often-07
+            type: translate
+            from: es
+            prompt: Siempre desayuno en casa.
+            answers: [Faccio sempre colazione a casa., Faccio colazione sempre a casa.]
+          - {
+                id: often-08,
+                type: gap,
+                text: A ___ vado in palestra.,
+                translation: A veces voy al gimnasio.,
+                choices: [volte, volta],
+                answers: [volte],
+            }
+          - id: often-09
+            type: choose
+            from: es
+            prompt: No vamos nunca al gimnasio.
+            choices: [Non andiamo mai in palestra., Andiamo mai in palestra., Non andiamo sempre in palestra.]
+            answer: Non andiamo mai in palestra.
+          - id: often-10
+            type: translate
+            from: es
+            prompt: A veces trabajo los sábados.
+            answers:
+                [
+                    '[A volte|Qualche volta] lavoro il sabato.',
+                    'Lavoro [a volte|qualche volta] il sabato.',
+                    'Il sabato [a volte|qualche volta] lavoro.',
+                ]
+          - {
+                id: often-11,
+                type: speak,
+                text: Non bevo mai caffè la sera.,
+                translation: No bebo nunca café por la noche.,
+            }
+
+    - id: evening
+      title: Por la noche
+      tip: >-
+          Pranzo y cena son «la comida» o «el almuerzo» y «la cena», y pranzare y
+          cenare son los verbos: ceno alle otto. Andare a letto es «acostarse»,
+          «irse a la cama». Leggere tiene la g dura en leggo y leggono, y suave,
+          como la j del inglés John, en leggi y legge. Y un falso amigo muy
+          traicionero: guardare es «mirar» o «ver», no guardar.
+      words:
+          [
+              guardare,
+              guardo,
+              guarda,
+              guardiamo,
+              televisione,
+              leggere,
+              leggo,
+              leggi,
+              legge,
+              giornale,
+              pranzo,
+              pranzare,
+              pranza,
+              cena,
+              cenare,
+              ceno,
+              letto,
+              a letto,
+              film,
+              ceniamo,
+              giornata,
+          ]
+      exercises:
+          - {
+                id: evening-01,
+                type: choose,
+                prompt: La sera guardo la televisione.,
+                choices:
+                    [Por la noche veo la televisión., Por la mañana veo la televisión., Por la noche leo el periódico.],
+                answer: Por la noche veo la televisión.,
+            }
+          - {
+                id: evening-02,
+                type: match,
+                pairs: [[pranzo, almuerzo], [cena, cena], [giornale, periódico], [letto, cama]],
+            }
+          - {
+                id: evening-03,
+                type: gap,
+                text: Mio padre ___ il giornale ogni mattina.,
+                translation: Mi padre lee el periódico cada mañana.,
+                choices: [legge, leggo, leggi],
+                answers: [legge],
+            }
+          - id: evening-04
+            type: translate
+            from: it
+            prompt: Ceniamo insieme alle otto.
+            answers: ['Cenamos [juntos|juntas] a las ocho.']
+          - {
+                id: evening-05,
+                type: build,
+                from: es,
+                prompt: '¿A qué hora te acuestas?',
+                answer: 'A che ora vai a letto?',
+                distractors: [va, al],
+            }
+          - id: evening-06
+            type: listen
+            mode: pick
+            text: Leggo un libro a letto.
+            translation: Leo un libro en la cama.
+            choices: [Leggo un libro a letto., Leggi un libro a letto., Leggo il giornale a letto.]
+          - id: evening-07
+            type: translate
+            from: es
+            prompt: Ceno en casa.
+            answers: [Ceno a casa., Io ceno a casa.]
+          - {
+                id: evening-08,
+                type: gap,
+                text: Sara ___ in ufficio a mezzogiorno.,
+                translation: Sara come en la oficina a mediodía.,
+                answers: [pranza],
+            }
+          - id: evening-09
+            type: choose
+            from: es
+            prompt: Vemos una película juntos.
+            choices: [Guardiamo un film insieme., Guardo un film insieme., Guardiamo un film sempre.]
+            answer: Guardiamo un film insieme.
+          - {
+                id: evening-10,
+                type: translate,
+                from: es,
+                prompt: 'Mis hijos se acuestan a las nueve.',
+                answers: [I miei figli vanno a letto alle nove.],
+            }
+          - {
+                id: evening-11,
+                type: speak,
+                text: La sera leggo e poi vado a letto.,
+                translation: Por la noche leo y luego me acuesto.,
+            }
+
+reading:
+    title: La giornata di Luca
+    text: |
+        Luca è uno studente di Bologna. Di solito si sveglia alle sette, ma non si alza subito.
+        Alle sette e mezza fa la doccia, si lava i denti e si veste. Poi fa colazione: un caffè e un cornetto.
+        Va all'università a piedi. Le lezioni sono dalle nove all'una.
+        A mezzogiorno pranza con gli amici. Il pomeriggio va spesso in palestra, ma il venerdì va al mercato con sua madre.
+        La sera cena a casa alle otto. Dopo cena guarda la televisione o legge un libro. Non guarda mai la televisione a letto!
+        Il sabato Luca non si sveglia mai presto.
+        Va a letto a mezzanotte. E tu? A che ora vai a letto?
+
+test:
+    - {
+          id: routine-test-01,
+          type: choose,
+          prompt: Non mi alzo mai tardi.,
+          choices: [No me levanto nunca tarde., Siempre me levanto tarde., No me acuesto nunca tarde.],
+          answer: No me levanto nunca tarde.,
+      }
+    - {
+          id: routine-test-02,
+          type: gap,
+          text: Loro ___ al mercato il sabato.,
+          translation: Ellos van al mercado los sábados.,
+          choices: [vanno, vado, andate],
+          answers: [vanno],
+      }
+    - {
+          id: routine-test-03,
+          type: translate,
+          from: es,
+          prompt: Me despierto a las seis.,
+          answers: ['[Io |]mi sveglio alle sei.'],
+      }
+    - {
+          id: routine-test-04,
+          type: build,
+          from: es,
+          prompt: Desayunamos en el bar.,
+          answer: Facciamo colazione al bar.,
+          distractors: [fanno, alla],
+      }
+    - {
+          id: routine-test-05,
+          type: translate,
+          from: it,
+          prompt: Spesso leggo il giornale a colazione.,
+          answers:
+              [
+                  '[A menudo|Muchas veces|Con frecuencia] leo el periódico [en el desayuno|mientras desayuno].',
+                  'Leo [a menudo|seguido|con frecuencia] el periódico [en el desayuno|mientras desayuno].',
+              ],
+      }
+    - {
+          id: routine-test-06,
+          type: listen,
+          mode: pick,
+          text: Si alzano presto.,
+          translation: Se levantan temprano.,
+          choices: [Si alzano presto., Ci alziamo presto., Si alza presto.],
+      }
+    - {
+          id: routine-test-07,
+          type: gap,
+          text: Il pomeriggio Anna va ___ palestra.,
+          translation: Por la tarde Anna va al gimnasio.,
+          answers: [in],
+      }
+    - {
+          id: routine-test-08,
+          type: choose,
+          from: es,
+          prompt: cada día,
+          choices: [ogni giorno, ogni giorni, tutti giorno],
+          answer: ogni giorno,
+      }
+    - {
+          id: routine-test-09,
+          type: translate,
+          from: es,
+          prompt: '¿Adónde vais?',
+          answers: ['Dove andate?', 'Voi dove andate?'],
+      }
+    - {
+          id: routine-test-10,
+          type: listen,
+          mode: type,
+          text: Mi vesto e vado al lavoro.,
+          translation: Me visto y voy al trabajo.,
+      }
