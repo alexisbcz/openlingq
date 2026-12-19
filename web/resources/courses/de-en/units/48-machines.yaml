@@ -1,0 +1,951 @@
+id: machines
+title: Can a machine decide?
+description: Frame the question of an essay with inwieweit, set positions against each other with wohingegen and demgegenüber, draw conclusions with somit and mithin, stress a point with nicht zuletzt and insbesondere, talk about artificial intelligence, and read an essay on whether machines should make decisions about people.
+cefr: C1
+
+words:
+    # Lesson the-question-arises
+    - { text: inwieweit, gloss: to what extent; how far }
+    - { text: berechtigt, gloss: justified; entitled }
+    - { text: soweit, gloss: as far as; so far }
+    - { text: erörtert, gloss: discussed (erörtern), lemma: erörtern }
+    - { text: erörtern, gloss: to discuss (in depth) }
+    - { text: Entscheidungen, gloss: decisions, lemma: Entscheidung }
+    - { text: unterscheiden, gloss: to distinguish; to differ (sich unterscheiden) }
+    - { text: Ausgangspunkt, gloss: 'der Ausgangspunkt: starting point' }
+    - { text: Überlegungen, gloss: reflections; considerations, lemma: Überlegung }
+    - { text: Überlegung, gloss: 'die Überlegung: reflection; consideration' }
+    - { text: Essays, gloss: of the essay; essays, lemma: Essay }
+    - { text: Essay, gloss: 'der Essay: essay' }
+    - { text: Aufsatzes, gloss: of the essay, lemma: Aufsatz }
+    - { text: Textes, gloss: of the text, lemma: Text }
+
+    # Lesson whereas
+    - { text: wohingegen, gloss: whereas }
+    - { text: Gegensatz, gloss: 'der Gegensatz: contrast; opposite (im Gegensatz zu: unlike)' }
+    - { text: Mitleid, gloss: 'das Mitleid: compassion; pity' }
+    - { text: Befürworter, gloss: 'der Befürworter: supporter; supporters' }
+    - { text: Vorteile, gloss: advantages, lemma: Vorteil }
+    - { text: demgegenüber, gloss: by contrast; on the other hand }
+    - { text: verweisen, gloss: to refer; to point (verweisen auf) }
+    - { text: verweist, gloss: '(er, sie, es) refers; points', lemma: verweisen }
+    - { text: urteilt, gloss: '(er, sie, es) judges', lemma: urteilen }
+    - { text: urteilen, gloss: to judge }
+    - { text: Richter, gloss: 'der Richter: judge; judges' }
+    - { text: skeptisch, gloss: sceptical }
+
+    # Lesson hence
+    - { text: somit, gloss: thus; hence }
+    - { text: demnach, gloss: accordingly; according to this }
+    - { text: getragen, gloss: carried; worn; borne (tragen), lemma: tragen }
+    - { text: infolgedessen, gloss: as a consequence; consequently }
+    - { text: neutral, gloss: neutral }
+    - { text: mithin, gloss: thus; hence (formal) }
+    - { text: überprüft, gloss: checked (überprüfen), lemma: überprüfen }
+    - { text: haftet, gloss: '(er, sie, es) is liable (haften)', lemma: haften }
+    - { text: haften, gloss: to be liable; to stick }
+
+    # Lesson not-least
+    - { text: scheiterte, gloss: '(ich, er, sie, es) failed', lemma: scheitern }
+    - { text: zuletzt, gloss: 'last; finally (nicht zuletzt: not least)' }
+    - { text: hierzu, gloss: on this; to this }
+    - { text: insbesondere, gloss: in particular; especially }
+    - { text: fair, gloss: fair }
+    - { text: ausmacht, gloss: '(er, sie, es) makes up; matters (ausmachen)', lemma: ausmachen }
+
+    # Lesson algorithms
+    - { text: nachvollziehbar, gloss: comprehensible; understandable }
+    - { text: selbstfahrendes, gloss: self-driving (with an ending), lemma: selbstfahrend }
+    - { text: selbstfahrend, gloss: self-driving }
+    - { text: verursacht, gloss: '(er, sie, es) causes; caused (verursachen)', lemma: verursachen }
+    - { text: verursachen, gloss: to cause }
+    - { text: hält, gloss: '(er, sie, es) holds; stops; keeps', lemma: halten }
+    - { text: heftet, gloss: '(er, sie, es) staples; pins (heften)', lemma: heften }
+    - { text: heften, gloss: to staple; to pin }
+    - { text: Vorurteile, gloss: biases; prejudices, lemma: Vorurteil }
+    - { text: Vorurteil, gloss: 'das Vorurteil: prejudice; bias' }
+    - { text: diskriminiert, gloss: '(er, sie, es) discriminates', lemma: diskriminieren }
+    - { text: diskriminieren, gloss: to discriminate }
+    - { text: Datenschutz, gloss: 'der Datenschutz: data protection; privacy' }
+    - { text: trainiert, gloss: trained (trainieren), lemma: trainieren }
+    - { text: verständlich, gloss: understandable; comprehensible }
+    - { text: transparent, gloss: transparent }
+    - { text: trainieren, gloss: to train }
+
+    # Reading
+    - { text: nachvollziehen, gloss: to understand; to follow (a line of thought) }
+    - { text: nachvollzogen, gloss: understood; followed (nachvollziehen), lemma: nachvollziehen }
+    - { text: schickt, gloss: '(er, sie, es) sends', lemma: schicken }
+    - { text: erhält, gloss: '(er, sie, es) receives', lemma: erhalten }
+    - { text: Absage, gloss: 'die Absage: rejection; cancellation' }
+    - { text: aussortiert, gloss: sorted out; rejected (aussortieren), lemma: aussortieren }
+    - { text: aussortieren, gloss: to sort out; to weed out }
+    - { text: Science-Fiction, gloss: 'die Science-Fiction: science fiction' }
+    - { text: Bereichen, gloss: areas; fields (in the dative), lemma: Bereich }
+    - { text: Algorithmen, gloss: algorithms, lemma: Algorithmus }
+    - { text: angezeigt, gloss: shown; displayed (anzeigen), lemma: anzeigen }
+    - { text: anzeigen, gloss: to show; to display; to report (to the police) }
+    - { text: vorzeitig, gloss: early; premature }
+    - { text: entlassen, gloss: released; dismissed; to release }
+    - { text: künstlicher, gloss: artificial (with an ending), lemma: künstlich }
+    - { text: künstlich, gloss: artificial }
+    - { text: Effizienz, gloss: 'die Effizienz: efficiency' }
+    - { text: bearbeiten, gloss: to deal with; to process; to work on }
+    - { text: bräuchte, gloss: '(ich, er, sie, es) would need', lemma: brauchen }
+    - { text: schlechte, gloss: bad (with an ending), lemma: schlecht }
+    - { text: Laune, gloss: 'die Laune: mood (schlechte Laune: a bad mood)' }
+    - { text: Freitagabend, gloss: 'der Freitagabend: Friday evening' }
+    - { text: trivial, gloss: trivial }
+    - { text: erfahrene, gloss: experienced (with an ending), lemma: erfahren }
+    - { text: Tageszeit, gloss: 'die Tageszeit: time of day' }
+    - { text: Fälle, gloss: cases, lemma: Fall }
+    - { text: argumentieren, gloss: to argue }
+    - { text: gerechter, gloss: fairer; more just, lemma: gerecht }
+    - { text: schlicht, gloss: simply; plain }
+    - { text: Programme, gloss: programs; programmes, lemma: Programm }
+    - { text: Röntgenbildern, gloss: X-ray images (in the dative), lemma: Röntgenbild }
+    - { text: Röntgenbild, gloss: 'das Röntgenbild: X-ray (image)' }
+    - { text: Fachärzte, gloss: specialists, lemma: Facharzt }
+    - { text: Kauf, gloss: 'der Kauf: purchase (in Kauf nehmen: to accept)' }
+    - { text: gravierender, gloss: serious (with an ending), lemma: gravierend }
+    - { text: gravierend, gloss: serious; grave }
+    - { text: eingestellt, gloss: hired; set; stopped (einstellen), lemma: einstellen }
+    - { text: lediglich, gloss: merely; only }
+    - { text: unsichtbar, gloss: invisible }
+    - { text: schwerer, gloss: heavier; more serious, lemma: schwer }
+    - { text: wiegt, gloss: '(er, sie, es) weighs (schwerer wiegen: to matter more)', lemma: wiegen }
+    - { text: wiegen, gloss: to weigh }
+    - { text: objektiv, gloss: objective; objectively }
+    - { text: ungerechte, gloss: unfair; unjust (with an ending), lemma: ungerecht }
+    - { text: ungerecht, gloss: unfair; unjust }
+    - { text: mangelnde, gloss: lacking; insufficient (with an ending), lemma: mangeln }
+    - { text: mangeln, gloss: 'to be lacking (es mangelt an: there is a lack of)' }
+    - { text: Transparenz, gloss: 'die Transparenz: transparency' }
+    - { text: Systeme, gloss: systems, lemma: System }
+    - { text: komplex, gloss: complex }
+    - { text: Entwickler, gloss: 'der Entwickler: developer; developers' }
+    - { text: zustande, gloss: 'zustande kommen: to come about' }
+    - { text: Betroffenen, gloss: the person affected; those affected, lemma: Betroffene }
+    - { text: Betroffene, gloss: 'der/die Betroffene: person affected' }
+    - { text: Ärgernis, gloss: 'das Ärgernis: nuisance; annoyance' }
+    - { text: Rechtsstaat, gloss: 'der Rechtsstaat: state under the rule of law' }
+    - { text: vorzugehen, gloss: 'to take action (vorgehen, with zu)', lemma: vorgehen }
+    - { text: vorgehen, gloss: to take action; to proceed; to be fast (of a clock) }
+    - { text: anfechten, gloss: to challenge; to contest }
+    - { text: Rechenschaft, gloss: 'die Rechenschaft: account (zur Rechenschaft ziehen: to hold to account)' }
+    - { text: übersieht, gloss: '(er, sie, es) overlooks; misses', lemma: übersehen }
+    - { text: Unrecht, gloss: 'das Unrecht: wrong; injustice (zu Unrecht: wrongly)' }
+    - { text: verweigert, gloss: '(er, sie, es) refuses; refused (verweigern)', lemma: verweigern }
+    - { text: verweigern, gloss: to refuse; to deny }
+    - { text: Hersteller, gloss: 'der Hersteller: manufacturer' }
+    - { text: einsetzt, gloss: '(er, sie, es) uses; deploys (einsetzen)', lemma: einsetzen }
+    - { text: vertraut, gloss: trusted; familiar (vertrauen), lemma: vertrauen }
+    - { text: geklärt, gloss: clarified; settled (klären), lemma: klären }
+    - { text: droht, gloss: '(er, sie, es) threatens', lemma: drohen }
+    - { text: drohen, gloss: to threaten }
+    - { text: Situation, gloss: 'die Situation: situation' }
+    - { text: Gesetzgeber, gloss: 'der Gesetzgeber: legislator; lawmakers' }
+    - { text: Europäischen, gloss: European (with an ending), lemma: europäisch }
+    - { text: europäisch, gloss: European }
+    - { text: Union, gloss: 'die Union: union (die Europäische Union: the European Union)' }
+    - { text: riskante, gloss: risky (with an ending), lemma: riskant }
+    - { text: Anwendungen, gloss: applications; uses, lemma: Anwendung }
+    - { text: strengere, gloss: stricter (with an ending), lemma: streng }
+    - { text: auszuwählen, gloss: 'to select (auswählen, with zu)', lemma: auswählen }
+    - { text: ausreichen, gloss: to be enough; to suffice }
+    - { text: Gesetze, gloss: laws, lemma: Gesetz }
+    - { text: Bewerbungen, gloss: applications, lemma: Bewerbung }
+    - { text: sortieren, gloss: to sort }
+    - { text: Europa, gloss: 'Europa: Europe' }
+    - { text: wägt, gloss: '(er, sie, es) weighs (abwägen: to weigh up)', lemma: wägen }
+    - { text: wägen, gloss: 'to weigh (abwägen: to weigh up)' }
+    - { text: gegeneinander, gloss: against each other }
+    - { text: pauschal, gloss: across the board; in general terms }
+    - { text: unterstützt, gloss: '(er, sie, es) supports', lemma: unterstützen }
+    - { text: menschliche, gloss: human (with an ending), lemma: menschlich }
+    - { text: nachweislich, gloss: demonstrably; provably }
+    - { text: liefert, gloss: '(er, sie, es) delivers; provides', lemma: liefern }
+    - { text: berufliche, gloss: professional; career (with an ending), lemma: beruflich }
+    - { text: Empfehlung, gloss: 'die Empfehlung: recommendation' }
+    - { text: rechtfertigen, gloss: to justify }
+    - { text: Gesellschaft, gloss: 'die Gesellschaft: society; company' }
+    - { text: schwierigsten, gloss: most difficult (with an ending), lemma: schwierig }
+    - { text: abgibt, gloss: '(er, sie, es) hands over; gives up (abgeben)', lemma: abgeben }
+    - { text: womöglich, gloss: possibly; perhaps }
+    - { text: Wichtigeres, gloss: something more important, lemma: wichtig }
+    - { text: Bereich, gloss: 'der Bereich: area; field' }
+    - { text: einstellen, gloss: to hire; to adjust; to stop }
+    - { text: einsetzen, gloss: 'to use; to deploy (sich einsetzen für: to campaign for)' }
+    - { text: vertrauen, gloss: to trust }
+    - { text: auswählen, gloss: to choose; to select }
+    - { text: menschlich, gloss: human }
+    - { text: beruflich, gloss: professional; career; for work }
+lessons:
+    - id: the-question-arises
+      title: The question arises
+      tip: >-
+          An Erörterung, a discursive essay, opens by framing its question. Es stellt sich die Frage,
+          ob … or inwieweit …, the question arises whether or to what extent. Inwieweit asks how far
+          something is true, like inwiefern. Im Folgenden soll erörtert werden, … announces the plan,
+          and dabei ist zwischen … und … zu unterscheiden draws a distinction. Ausgangspunkt, the
+          starting point, and Gegenstand, the subject, name what the essay is about.
+      words:
+          [
+              inwieweit,
+              berechtigt,
+              soweit,
+              erörtert,
+              erörtern,
+              Entscheidungen,
+              unterscheiden,
+              Ausgangspunkt,
+              Überlegungen,
+              Überlegung,
+              Essays,
+              Essay,
+              Aufsatzes,
+              Textes,
+          ]
+      exercises:
+          - id: the-question-arises-01
+            type: choose
+            prompt: Es stellt sich die Frage, inwieweit Maschinen Verantwortung tragen können.
+            choices:
+                [
+                    'The question arises to what extent machines can bear responsibility.',
+                    'The question is whether machines can carry heavy loads.',
+                    'Machines ask the question of responsibility.',
+                ]
+            answer: The question arises to what extent machines can bear responsibility.
+
+          - id: the-question-arises-02
+            type: gap
+            text: Es ___ sich die Frage, ob das gerecht ist.
+            translation: The question arises whether that is fair.
+            choices: [stellt, steht, stellen]
+            answers: [stellt]
+
+          - id: the-question-arises-03
+            type: gap
+            text: ___ ist diese Kritik berechtigt?
+            translation: To what extent is this criticism justified?
+            choices: [Inwieweit, Insoweit, Soweit]
+            answers: [Inwieweit]
+
+          - id: the-question-arises-04
+            type: translate
+            from: de
+            prompt: Im Folgenden soll erörtert werden, ob Computer bessere Entscheidungen treffen.
+            answers:
+                [
+                    'In the following, [we will discuss|I will discuss|it will be discussed] whether computers make better decisions.',
+                    'Below, [we will discuss|I will discuss|it will be discussed] whether computers make better decisions.',
+                    'What follows [discusses|will discuss] whether computers make better decisions.',
+                ]
+
+          - id: the-question-arises-05
+            type: translate
+            from: en
+            prompt: To what extent is that true?
+            answers:
+                ['Inwieweit stimmt das?', 'Inwiefern stimmt das?', 'Inwieweit ist das wahr?', 'Inwiefern ist das wahr?']
+
+          - id: the-question-arises-06
+            type: choose
+            from: en
+            prompt: A distinction must be made between data and decisions.
+            choices:
+                [
+                    'Dabei ist zwischen Daten und Entscheidungen zu unterscheiden.',
+                    'Dabei ist zwischen Daten und Entscheidungen unterscheiden.',
+                    'Dabei ist zu zwischen Daten und Entscheidungen unterscheiden.',
+                ]
+            answer: Dabei ist zwischen Daten und Entscheidungen zu unterscheiden.
+
+          - id: the-question-arises-07
+            type: build
+            from: en
+            prompt: The question arises whether that is fair.
+            answer: Es stellt sich die Frage, ob das gerecht ist.
+            distractors: [steht, dass]
+
+          - id: the-question-arises-08
+            type: listen
+            mode: type
+            text: Ausgangspunkt dieser Überlegungen ist ein Fall aus den Niederlanden.
+            translation: The starting point of these reflections is a case from the Netherlands.
+
+          - id: the-question-arises-09
+            type: gap
+            text: Im ___ soll diese Frage genauer untersucht werden.
+            translation: In the following, this question will be examined more closely.
+            answers: [Folgenden]
+
+          - id: the-question-arises-10
+            type: translate
+            from: en
+            prompt: The subject of this essay is artificial intelligence.
+            answers:
+                [
+                    'Gegenstand dieses [Essays|Aufsatzes|Textes] ist die künstliche Intelligenz.',
+                    'Gegenstand dieses [Essays|Aufsatzes|Textes] ist künstliche Intelligenz.',
+                    'Der Gegenstand dieses [Essays|Aufsatzes|Textes] ist [die künstliche|künstliche] Intelligenz.',
+                ]
+
+          - id: the-question-arises-11
+            type: speak
+            text: Es stellt sich die Frage, wer am Ende die Verantwortung trägt.
+            translation: The question arises who bears the responsibility in the end.
+
+    - id: whereas
+      title: Whereas others
+      tip: >-
+          To set two positions against each other within one sentence, wohingegen and während
+          introduce a clause with the verb at the end: Manche sehen darin eine Chance, wohingegen
+          andere vor den Risiken warnen. Demgegenüber, by contrast, starts a new main clause: Die
+          Befürworter betonen die Effizienz. Demgegenüber verweisen die Kritiker auf die Fehler. Im
+          Gegensatz zu takes the dative: im Gegensatz zu einem Menschen.
+      words:
+          [
+              wohingegen,
+              Gegensatz,
+              Mitleid,
+              Befürworter,
+              Vorteile,
+              demgegenüber,
+              verweisen,
+              verweist,
+              urteilt,
+              urteilen,
+              Richter,
+              skeptisch,
+          ]
+      exercises:
+          - id: whereas-01
+            type: choose
+            prompt: Ein Mensch wird müde, wohingegen eine Maschine nie müde wird.
+            choices:
+                [
+                    'A person gets tired, whereas a machine never gets tired.',
+                    'A person gets tired because a machine never gets tired.',
+                    'A person gets tired when a machine gets tired.',
+                ]
+            answer: A person gets tired, whereas a machine never gets tired.
+
+          - id: whereas-02
+            type: gap
+            text: Im Gegensatz ___ einem Menschen kennt ein Computer kein Mitleid.
+            translation: Unlike a human being, a computer knows no compassion.
+            choices: [zu, von, mit]
+            answers: [zu]
+
+          - id: whereas-03
+            type: gap
+            text: Die Befürworter betonen die Vorteile. ___ verweisen die Kritiker auf die Risiken.
+            translation: The supporters stress the advantages. By contrast, the critics point to the risks.
+            choices: [Demgegenüber, Wohingegen, Während]
+            answers: [Demgegenüber]
+
+          - id: whereas-04
+            type: translate
+            from: de
+            prompt: Manche sehen darin eine Chance, während andere davor warnen.
+            answers:
+                [
+                    'Some see [it as|this as] an opportunity, [while|whereas] others warn against it.',
+                    'Some see an opportunity in [it|this], [while|whereas] others warn against it.',
+                ]
+
+          - id: whereas-05
+            type: translate
+            from: en
+            prompt: Unlike humans, machines don't get tired.
+            answers:
+                [
+                    'Im Gegensatz zu Menschen werden Maschinen nicht müde.',
+                    'Im Gegensatz zum Menschen werden Maschinen nicht müde.',
+                    'Anders als Menschen werden Maschinen nicht müde.',
+                ]
+
+          - id: whereas-06
+            type: choose
+            from: en
+            prompt: She wants to wait, whereas he wants to decide now.
+            choices:
+                [
+                    'Sie will warten, wohingegen er jetzt entscheiden will.',
+                    'Sie will warten, wohingegen will er jetzt entscheiden.',
+                    'Sie will warten, wohingegen er will jetzt entscheiden.',
+                ]
+            answer: Sie will warten, wohingegen er jetzt entscheiden will.
+
+          - id: whereas-07
+            type: build
+            from: en
+            prompt: By contrast, the critics point to the risks.
+            answer: Demgegenüber verweisen die Kritiker auf die Risiken.
+            distractors: [verweist, Risiko]
+
+          - id: whereas-08
+            type: listen
+            mode: type
+            text: Ein Algorithmus urteilt schnell, wohingegen ein Richter Zeit braucht.
+            translation: An algorithm judges quickly, whereas a judge needs time.
+
+          - id: whereas-09
+            type: gap
+            text: Die Kritiker ___ auf die vielen Fehler.
+            translation: The critics point to the many mistakes.
+            answers: [verweisen, hinweisen]
+
+          - id: whereas-10
+            type: translate
+            from: en
+            prompt: The young are optimistic, whereas the old are sceptical.
+            answers:
+                [
+                    'Die Jungen sind optimistisch, [wohingegen|während] die Alten skeptisch sind.',
+                    'Die jungen Leute sind optimistisch, [wohingegen|während] die alten Leute skeptisch sind.',
+                    'Junge Menschen sind optimistisch, [wohingegen|während] ältere Menschen skeptisch sind.',
+                ]
+
+          - id: whereas-11
+            type: speak
+            text: Im Gegensatz zu einem Menschen kann ein Computer keine Verantwortung übernehmen.
+            translation: Unlike a human being, a computer can't take responsibility.
+
+    - id: hence
+      title: Hence
+      tip: >-
+          Somit and mithin, hence or thus, draw a conclusion, and mithin is the more formal. Demnach
+          means accordingly, according to this; infolgedessen, as a consequence. In first place they
+          are followed by the verb: Somit ist die Frage beantwortet. They can also stand inside the
+          clause: Die Frage ist somit beantwortet. Folglich, daher and deshalb work the same way.
+      words: [somit, demnach, getragen, infolgedessen, neutral, mithin, überprüft, haftet, haften]
+      exercises:
+          - id: hence-01
+            type: choose
+            prompt: Die Daten waren fehlerhaft. Somit war auch das Ergebnis falsch.
+            choices:
+                [
+                    'The data were faulty. Hence the result was wrong too.',
+                    'The data were faulty, although the result was right.',
+                    'The data were faulty, so they were deleted.',
+                ]
+            answer: The data were faulty. Hence the result was wrong too.
+
+          - id: hence-02
+            type: gap
+            text: Demnach ___ die Maschine keine Schuld.
+            translation: Accordingly, the machine is not to blame.
+            choices: [trägt, tragen, getragen]
+            answers: [trägt]
+
+          - id: hence-03
+            type: gap
+            text: Die Frage ist ___ beantwortet.
+            translation: The question is thus answered.
+            choices: [somit, sodass, sowie]
+            answers: [somit]
+
+          - id: hence-04
+            type: translate
+            from: de
+            prompt: Infolgedessen verloren viele Menschen ihre Arbeit.
+            answers:
+                [
+                    'As a [consequence|result], many people lost their [jobs|work].',
+                    'Consequently, many people lost their [jobs|work].',
+                ]
+
+          - id: hence-05
+            type: translate
+            from: en
+            prompt: The decision is thus not neutral.
+            answers:
+                [
+                    'Die Entscheidung ist [somit|mithin|folglich|also] nicht neutral.',
+                    '[Somit|Mithin|Folglich] ist die Entscheidung nicht neutral.',
+                ]
+
+          - id: hence-06
+            type: choose
+            from: en
+            prompt: Hence the problem is solved.
+            choices: [Somit ist das Problem gelöst., Somit das Problem ist gelöst., Somit gelöst ist das Problem.]
+            answer: Somit ist das Problem gelöst.
+
+          - id: hence-07
+            type: build
+            from: en
+            prompt: Accordingly, the machine must be checked.
+            answer: Demnach muss die Maschine überprüft werden.
+            distractors: [musste, geprüft]
+
+          - id: hence-08
+            type: listen
+            mode: type
+            text: Der Mensch trägt mithin die Verantwortung für die Maschine.
+            translation: The human being thus bears responsibility for the machine.
+
+          - id: hence-09
+            type: gap
+            text: Es gab keine Kontrolle. ___ wurde der Fehler erst spät entdeckt.
+            translation: There was no check. As a consequence, the mistake was only discovered late.
+            answers: [Infolgedessen, Folglich, Deshalb, Daher]
+
+          - id: hence-10
+            type: translate
+            from: en
+            prompt: The result is therefore clear.
+            answers:
+                [
+                    'Das Ergebnis ist [somit|mithin|folglich|also|daher|deshalb] klar.',
+                    '[Somit|Mithin|Folglich|Daher|Deshalb] ist das Ergebnis klar.',
+                ]
+
+          - id: hence-11
+            type: speak
+            text: Somit stellt sich die Frage, wer für den Fehler haftet.
+            translation: Hence the question arises who is liable for the mistake.
+
+    - id: not-least
+      title: Not least
+      tip: >-
+          Some phrases mark the point that matters most. Nicht zuletzt, not least, brings in a
+          reason you should not forget: nicht zuletzt wegen der Kosten. Insbesondere, in particular,
+          and vor allem, above all, pick out one case from many. Hinzu kommt, dass …, added to this,
+          adds a further argument. Gerade means precisely, and ausgerechnet, of all things or people,
+          adds surprise: Ausgerechnet die Maschine sollte gerecht sein?
+      words: [scheiterte, zuletzt, hierzu, insbesondere, fair, ausmacht]
+      exercises:
+          - id: not-least-01
+            type: choose
+            prompt: Das Projekt scheiterte nicht zuletzt an den Kosten.
+            choices:
+                [
+                    'The project failed not least because of the costs.',
+                    'The project failed at the last minute because of the costs.',
+                    'The project did not fail because of the costs.',
+                ]
+            answer: The project failed not least because of the costs.
+
+          - id: not-least-02
+            type: gap
+            text: ___ kommt, dass niemand die Entscheidung erklären kann.
+            translation: Added to this, nobody can explain the decision.
+            choices: [Hinzu, Dazu, Hierzu]
+            answers: [Hinzu]
+
+          - id: not-least-03
+            type: gap
+            text: Das gilt ___ für ältere Menschen.
+            translation: That applies in particular to older people.
+            choices: [insbesondere, insgesamt, inzwischen]
+            answers: [insbesondere]
+
+          - id: not-least-04
+            type: translate
+            from: de
+            prompt: Ausgerechnet heute ist der Computer kaputt.
+            answers:
+                [
+                    'Today of all days the computer is broken.',
+                    'The computer is broken today of all days.',
+                    'Of all days, the computer [is broken|has broken down] today.',
+                ]
+
+          - id: not-least-05
+            type: translate
+            from: en
+            prompt: Above all, the decision must be fair.
+            answers:
+                [
+                    'Vor allem muss die Entscheidung gerecht sein.',
+                    'Die Entscheidung muss vor allem gerecht sein.',
+                    'Vor allem muss die Entscheidung fair sein.',
+                    'Die Entscheidung muss vor allem fair sein.',
+                ]
+
+          - id: not-least-06
+            type: choose
+            from: en
+            prompt: Added to this, the system is expensive.
+            choices:
+                [
+                    'Hinzu kommt, dass das System teuer ist.',
+                    'Hinzu kommt, dass das System ist teuer.',
+                    'Hinzu kommt, das System teuer ist.',
+                ]
+            answer: 'Hinzu kommt, dass das System teuer ist.'
+
+          - id: not-least-07
+            type: build
+            from: en
+            prompt: That applies in particular to children.
+            answer: Das gilt insbesondere für Kinder.
+            answers: [Insbesondere für Kinder gilt das.]
+            distractors: [galt, Kind]
+
+          - id: not-least-08
+            type: listen
+            mode: type
+            text: Gerade bei schweren Entscheidungen brauchen wir Menschen.
+            translation: It is precisely with difficult decisions that we need people.
+
+          - id: not-least-09
+            type: gap
+            text: Wir haben uns nicht ___ wegen der Kosten dagegen entschieden.
+            translation: We decided against it not least because of the costs.
+            answers: [zuletzt]
+
+          - id: not-least-10
+            type: translate
+            from: en
+            prompt: The machine of all things is supposed to be fair?
+            answers:
+                [
+                    'Ausgerechnet die Maschine soll gerecht sein?',
+                    'Ausgerechnet die Maschine soll fair sein?',
+                    'Ausgerechnet die Maschine sollte gerecht sein?',
+                ]
+
+          - id: not-least-11
+            type: speak
+            text: Nicht zuletzt geht es um die Frage, was uns als Menschen ausmacht.
+            translation: Not least, it is about the question of what makes us human.
+
+    - id: algorithms
+      title: Algorithms and responsibility
+      tip: >-
+          The debate on artificial intelligence, künstliche Intelligenz or KI, has its own words.
+          Ein Algorithmus is trained with Daten and can have Vorurteile, biases, which lead it to
+          diskriminieren, to discriminate. A decision should be nachvollziehbar, comprehensible, and
+          transparent. If something goes wrong, someone must haften, be liable, and die Haftung,
+          liability, must be clear. Der Datenschutz is data protection.
+      words:
+          [
+              nachvollziehbar,
+              selbstfahrendes,
+              selbstfahrend,
+              verursacht,
+              verursachen,
+              hält,
+              heftet,
+              heften,
+              Vorurteile,
+              Vorurteil,
+              diskriminiert,
+              diskriminieren,
+              Datenschutz,
+              trainiert,
+              verständlich,
+              transparent,
+              trainieren,
+              nachvollziehen,
+              nachvollzogen,
+              schickt,
+              erhält,
+              Absage,
+              aussortiert,
+              aussortieren,
+              Science-Fiction,
+              Bereichen,
+              Algorithmen,
+              angezeigt,
+              anzeigen,
+              vorzeitig,
+              entlassen,
+              künstlicher,
+              künstlich,
+              Effizienz,
+              bearbeiten,
+              bräuchte,
+              schlechte,
+              Laune,
+              Freitagabend,
+              trivial,
+              erfahrene,
+              Tageszeit,
+              Fälle,
+              argumentieren,
+              gerechter,
+              schlicht,
+              Programme,
+              Röntgenbildern,
+              Röntgenbild,
+              Fachärzte,
+              Kauf,
+              gravierender,
+              gravierend,
+              eingestellt,
+              lediglich,
+              unsichtbar,
+              schwerer,
+              wiegt,
+              wiegen,
+              objektiv,
+              ungerechte,
+              ungerecht,
+              mangelnde,
+              mangeln,
+              Transparenz,
+              Systeme,
+              komplex,
+              Entwickler,
+              zustande,
+              Betroffenen,
+              Betroffene,
+              Ärgernis,
+              Rechtsstaat,
+              vorzugehen,
+              vorgehen,
+              anfechten,
+              Rechenschaft,
+              übersieht,
+              Unrecht,
+              verweigert,
+              verweigern,
+              Hersteller,
+              einsetzt,
+              vertraut,
+              geklärt,
+              droht,
+              drohen,
+              Situation,
+              Gesetzgeber,
+              Europäischen,
+              europäisch,
+              Union,
+              riskante,
+              Anwendungen,
+              strengere,
+              auszuwählen,
+              ausreichen,
+              Gesetze,
+              Bewerbungen,
+              sortieren,
+              Europa,
+              wägt,
+              wägen,
+              gegeneinander,
+              pauschal,
+              unterstützt,
+              menschliche,
+              nachweislich,
+              liefert,
+              berufliche,
+              Empfehlung,
+              rechtfertigen,
+              Gesellschaft,
+              schwierigsten,
+              abgibt,
+              womöglich,
+              Wichtigeres,
+              Bereich,
+              einstellen,
+              einsetzen,
+              vertrauen,
+              auswählen,
+              menschlich,
+              beruflich,
+          ]
+      exercises:
+          - id: algorithms-01
+            type: choose
+            prompt: Die Entscheidung des Algorithmus war nicht nachvollziehbar.
+            choices:
+                [
+                    "The algorithm's decision could not be understood.",
+                    "The algorithm's decision was not followed.",
+                    'The algorithm decided not to follow it.',
+                ]
+            answer: "The algorithm's decision could not be understood."
+
+          - id: algorithms-02
+            type: gap
+            text: Wer ___, wenn ein selbstfahrendes Auto einen Unfall verursacht?
+            translation: Who is liable if a self-driving car causes an accident?
+            choices: [haftet, hält, heftet]
+            answers: [haftet]
+
+          - id: algorithms-03
+            type: gap
+            text: Wenn die Daten ___ enthalten, diskriminiert auch das Programm.
+            translation: If the data contain biases, the program discriminates too.
+            choices: [Vorurteile, Vorteile, Urteile]
+            answers: [Vorurteile]
+
+          - id: algorithms-04
+            type: match
+            pairs:
+                - [haften, to be liable]
+                - [Vorurteil, bias]
+                - [nachvollziehbar, comprehensible]
+                - [Datenschutz, data protection]
+                - [diskriminieren, to discriminate]
+
+          - id: algorithms-05
+            type: translate
+            from: de
+            prompt: Künstliche Intelligenz kann Menschen bei Entscheidungen helfen.
+            answers:
+                [
+                    'Artificial intelligence can help people [make decisions|with decisions|to make decisions].',
+                    'Artificial intelligence can help humans [make decisions|with decisions|to make decisions].',
+                ]
+
+          - id: algorithms-06
+            type: translate
+            from: en
+            prompt: The program was trained with old data.
+            answers:
+                ['Das Programm wurde mit alten Daten trainiert.', 'Das Programm ist mit alten Daten trainiert worden.']
+
+          - id: algorithms-07
+            type: build
+            from: en
+            prompt: A human must check the decision.
+            answer: Ein Mensch muss die Entscheidung überprüfen.
+            answers: [Die Entscheidung muss ein Mensch überprüfen.]
+            distractors: [Menschen, überprüft]
+
+          - id: algorithms-08
+            type: listen
+            mode: type
+            text: Der Datenschutz spielt bei dieser Frage eine wichtige Rolle.
+            translation: Data protection plays an important part in this question.
+
+          - id: algorithms-09
+            type: gap
+            text: Die Entscheidung muss für alle ___ sein.
+            translation: The decision must be comprehensible to everyone.
+            answers: [nachvollziehbar, verständlich, transparent]
+
+          - id: algorithms-10
+            type: translate
+            from: en
+            prompt: Who bears the responsibility?
+            answers: ['Wer trägt die Verantwortung?', 'Wer übernimmt die Verantwortung?']
+
+          - id: algorithms-11
+            type: speak
+            text: Ein Algorithmus ist nur so gerecht wie die Daten, mit denen er trainiert wurde.
+            translation: An algorithm is only as fair as the data it was trained on.
+
+reading:
+    title: Darf eine Maschine entscheiden?
+    text: |
+        Ein Bewerber schickt seine Unterlagen an ein großes Unternehmen und erhält zwei Tage später eine Absage. Gelesen hat seine Bewerbung kein Mensch: Ein Programm hat sie mit Tausenden anderen verglichen und aussortiert. Was vor zwanzig Jahren wie Science-Fiction klang, ist heute in vielen Bereichen Alltag. Algorithmen entscheiden mit, wer einen Kredit bekommt, welche Wohnung uns angezeigt wird und, in manchen Ländern, sogar, wer vorzeitig aus dem Gefängnis entlassen wird. Es stellt sich somit die Frage, inwieweit wir Maschinen Entscheidungen über Menschen überlassen dürfen. Im Folgenden sollen zunächst die Argumente der Befürworter, anschließend die der Kritiker erörtert werden.
+        Für den Einsatz von künstlicher Intelligenz spricht zunächst ihre Effizienz. Ein Programm kann in wenigen Sekunden Tausende von Fällen bearbeiten, wofür ein Mensch Wochen bräuchte. Es wird nicht müde, hat keine schlechte Laune und urteilt am Montagmorgen genauso wie am Freitagabend. Gerade dieser letzte Punkt ist keineswegs trivial. Studien legen nahe, dass auch erfahrene Richter oder Ärzte je nach Tageszeit, Hunger oder Stimmung unterschiedlich entscheiden. Ein Algorithmus hingegen behandelt gleiche Fälle gleich. Befürworter argumentieren daher, dass Maschinen in bestimmten Bereichen sogar gerechter sein könnten als Menschen.
+        Hinzu kommt, dass Maschinen in manchen Aufgaben schlicht besser sind. In der Medizin erkennen Programme auf Röntgenbildern bestimmte Krankheiten inzwischen mindestens so zuverlässig wie erfahrene Fachärzte. Wer sich in einem solchen Fall gegen die Technik entscheidet, nimmt mithin in Kauf, dass Krankheiten später erkannt werden, als es möglich wäre.
+        Demgegenüber verweisen die Kritiker auf eine Reihe gravierender Probleme. Das erste betrifft die Daten. Ein Algorithmus lernt aus der Vergangenheit, und die Vergangenheit ist nicht neutral. Hat ein Unternehmen jahrzehntelang vor allem Männer eingestellt, lernt ein Programm, das mit diesen Daten trainiert wurde, dass Männer die besseren Bewerber seien. Die Vorurteile der Menschen verschwinden folglich nicht, sie werden lediglich unsichtbar, und, was schwerer wiegt, sie erscheinen plötzlich objektiv. Wer sich bei einem Menschen über eine ungerechte Entscheidung beschweren kann, steht bei einer Maschine oft vor einer Wand.
+        Das zweite Problem ist die mangelnde Transparenz. Viele moderne Systeme sind so komplex, dass selbst ihre Entwickler nicht genau erklären können, wie eine bestimmte Entscheidung zustande gekommen ist. Für den Betroffenen ist das mehr als ein Ärgernis. In einem Rechtsstaat hat jeder Mensch das Recht zu erfahren, warum über ihn so und nicht anders entschieden wurde, und die Möglichkeit, dagegen vorzugehen. Eine Entscheidung, die niemand nachvollziehen kann, lässt sich auch nicht anfechten.
+        Nicht zuletzt stellt sich die Frage der Verantwortung. Wenn ein Arzt einen Fehler macht, kann man ihn zur Rechenschaft ziehen. Wer aber haftet, wenn ein Programm eine Krankheit übersieht oder einem Menschen zu Unrecht einen Kredit verweigert? Der Hersteller, der das System gebaut hat? Das Unternehmen, das es einsetzt? Oder der Mitarbeiter, der dem Ergebnis vertraut hat? Solange diese Frage nicht geklärt ist, droht eine Situation, in der am Ende niemand verantwortlich ist.
+        Der Gesetzgeber hat auf diese Probleme inzwischen reagiert. In der Europäischen Union gelten für besonders riskante Anwendungen strengere Regeln: Wer etwa Programme einsetzt, um Bewerber auszuwählen, muss erklären können, wie sie funktionieren, und dafür sorgen, dass ein Mensch die Ergebnisse überprüft. Ob solche Regeln in der Praxis ausreichen, bleibt allerdings abzuwarten. Die Technik entwickelt sich schneller, als Gesetze geschrieben werden können, und nicht jedes Unternehmen, das Bewerbungen sortieren lässt, sitzt in Europa.
+        Wägt man die Argumente gegeneinander ab, so zeigt sich, dass die Frage nicht pauschal beantwortet werden kann. Es ist zu unterscheiden zwischen Bereichen, in denen eine Maschine den Menschen unterstützt, und solchen, in denen sie ihn ersetzt. Ein Programm, das einem Arzt einen Hinweis auf eine mögliche Krankheit gibt, ist etwas grundlegend anderes als eines, das ohne menschliche Kontrolle darüber entscheidet, wer behandelt wird.
+        Meiner Ansicht nach sollte eine Maschine daher dort helfen dürfen, wo sie nachweislich bessere Ergebnisse liefert, die letzte Entscheidung über das Leben eines Menschen aber nie allein treffen. Insbesondere dort, wo es um Freiheit, Gesundheit oder die berufliche Zukunft geht, muss ein Mensch die Verantwortung tragen, und zwar einer, der die Empfehlung der Maschine auch ablehnen darf, ohne sich dafür rechtfertigen zu müssen. Denn eine Gesellschaft, die ihre schwierigsten Entscheidungen an Programme abgibt, gewinnt zwar an Effizienz, verliert aber womöglich etwas Wichtigeres: das Gefühl, dass hinter jeder Entscheidung jemand steht, den man ansprechen, überzeugen und notfalls auch zur Verantwortung ziehen kann.
+
+test:
+    - id: machines-test-01
+      type: gap
+      text: Es ___ sich die Frage, wer die Verantwortung trägt.
+      translation: The question arises who bears the responsibility.
+      choices: [stellt, steht, liegt]
+      answers: [stellt]
+
+    - id: machines-test-02
+      type: choose
+      prompt: Ein Mensch wird müde, wohingegen eine Maschine immer gleich arbeitet.
+      choices:
+          [
+              'A person gets tired, whereas a machine always works the same way.',
+              'A person gets tired because a machine always works the same way.',
+              'A person and a machine both get tired.',
+          ]
+      answer: A person gets tired, whereas a machine always works the same way.
+
+    - id: machines-test-03
+      type: translate
+      from: en
+      prompt: To what extent is that fair?
+      answers:
+          [
+              'Inwieweit ist das gerecht?',
+              'Inwiefern ist das gerecht?',
+              'Inwieweit ist das fair?',
+              'Inwiefern ist das fair?',
+          ]
+
+    - id: machines-test-04
+      type: gap
+      text: Die Frage ist ___ beantwortet.
+      translation: The question is thus answered.
+      choices: [somit, sowie, sodass]
+      answers: [somit]
+
+    - id: machines-test-05
+      type: translate
+      from: de
+      prompt: Das gilt insbesondere für Kinder.
+      answers:
+          [
+              'That applies [in particular|particularly|especially] to children.',
+              'That is [particularly|especially] true for children.',
+              'That is true of children in particular.',
+          ]
+
+    - id: machines-test-06
+      type: build
+      from: en
+      prompt: By contrast, the critics point to the risks.
+      answer: Demgegenüber verweisen die Kritiker auf die Risiken.
+      distractors: [Wohingegen, verweist]
+
+    - id: machines-test-07
+      type: listen
+      mode: type
+      text: Nicht zuletzt stellt sich die Frage der Verantwortung.
+      translation: Not least, there is the question of responsibility.
+
+    - id: machines-test-08
+      type: choose
+      from: en
+      prompt: Unlike a human being, a computer doesn't get tired.
+      choices:
+          [
+              'Im Gegensatz zu einem Menschen wird ein Computer nicht müde.',
+              'Im Gegensatz zu einen Menschen wird ein Computer nicht müde.',
+              'Im Gegensatz von einem Menschen wird ein Computer nicht müde.',
+          ]
+      answer: Im Gegensatz zu einem Menschen wird ein Computer nicht müde.
+
+    - id: machines-test-09
+      type: gap
+      text: Wer ___, wenn das Programm einen Fehler macht?
+      translation: Who is liable if the program makes a mistake?
+      answers: [haftet]
+
+    - id: machines-test-10
+      type: translate
+      from: en
+      prompt: Added to this, the decision cannot be understood.
+      answers:
+          [
+              'Hinzu kommt, dass die Entscheidung nicht nachvollziehbar ist.',
+              'Hinzu kommt, dass man die Entscheidung nicht nachvollziehen kann.',
+              'Hinzu kommt, dass die Entscheidung nicht [verstanden|nachvollzogen] werden kann.',
+          ]
+
+    - id: machines-test-11
+      type: translate
+      from: de
+      prompt: Die Daten enthalten oft Vorurteile.
+      answers: ['The data often [contain|contains] [biases|prejudices|bias].']
+
+    - id: machines-test-12
+      type: gap
+      text: Die Daten waren fehlerhaft. ___ war auch das Ergebnis falsch.
+      translation: The data were faulty. As a consequence, the result was wrong too.
+      choices: [Infolgedessen, Wohingegen, Insbesondere]
+      answers: [Infolgedessen]
