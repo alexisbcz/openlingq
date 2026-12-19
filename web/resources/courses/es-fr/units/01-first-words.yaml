@@ -1,0 +1,542 @@
+id: first-words
+title: Premiers mots
+description: Dire bonjour et au revoir, donner son nom, dire d’où l’on vient et demander comment ça va.
+cefr: A1
+
+# Every word or phrase the unit's exercises and reading use for the first
+# time, with its meaning. Each one is taught by exactly one lesson below.
+words:
+    # Lesson hello
+    - { text: hola, gloss: bonjour ; salut }
+    - { text: adiós, gloss: au revoir ; salut }
+    - { text: buenos días, gloss: bonjour (jusqu’au déjeuner environ) }
+    - { text: buenas tardes, gloss: 'bonjour ; bonsoir (l’après-midi, jusqu’à la nuit)' }
+    - { text: buenas noches, gloss: bonsoir ; bonne nuit (une fois la nuit tombée) }
+    - { text: buenos, gloss: bons (avec un nom masculin pluriel) }
+    - { text: buenas, gloss: bonnes (avec un nom féminin pluriel) }
+    - { text: días, gloss: jours }
+    - { text: tardes, gloss: après-midi ; soirées }
+    - { text: noches, gloss: nuits }
+    - { text: gracias, gloss: merci }
+    - { text: hasta luego, gloss: à plus tard ; à tout à l’heure }
+    - { text: hasta, gloss: jusqu’à }
+    - { text: luego, gloss: plus tard ; ensuite }
+
+    # Lesson names
+    - { text: me llamo, gloss: je m’appelle }
+    - { text: te llamas, gloss: tu t’appelles }
+    - { text: me, gloss: me ; moi }
+    - { text: te, gloss: te ; toi (en tutoyant) }
+    - { text: llamo, gloss: j’appelle, lemma: llamar }
+    - { text: llamas, gloss: tu appelles, lemma: llamar }
+    - { text: llamar, gloss: 'appeler (llamarse : s’appeler)' }
+    - { text: cómo, gloss: comment }
+    - { text: yo, gloss: je ; moi }
+    - { text: tú, gloss: tu ; toi }
+    - { text: y, gloss: et }
+    - { text: mucho gusto, gloss: enchanté ; enchantée }
+    - { text: mucho, gloss: beaucoup ; très }
+    - { text: gusto, gloss: plaisir ; goût }
+
+    # Lesson from
+    - { text: soy, gloss: je suis, lemma: ser }
+    - { text: eres, gloss: tu es, lemma: ser }
+    - { text: es, gloss: il est ; elle est ; c’est ; vous êtes (vouvoiement), lemma: ser }
+    - { text: ser, gloss: 'être (qui l’on est, d’où l’on vient)' }
+    - { text: de, gloss: de }
+    - { text: dónde, gloss: où }
+    - { text: español, gloss: espagnol ; un Espagnol }
+    - { text: española, gloss: espagnole ; une Espagnole }
+    - { text: mexicano, gloss: mexicain ; un Mexicain }
+    - { text: mexicana, gloss: mexicaine ; une Mexicaine }
+    - { text: inglés, gloss: anglais ; un Anglais }
+    - { text: inglesa, gloss: anglaise ; une Anglaise }
+    - { text: sí, gloss: oui ; si }
+    - { text: 'no', gloss: non ; ne… pas }
+
+    # Lesson how
+    - { text: qué tal, gloss: 'ça va ? ; comment ça va ?' }
+    - { text: qué, gloss: que ; quoi ; quel }
+    - { text: tal, gloss: 'tel (dans qué tal : comment)' }
+    - { text: estoy, gloss: je suis ; je vais (comment je vais), lemma: estar }
+    - { text: estás, gloss: tu es ; tu vas (comment tu vas), lemma: estar }
+    - { text: está, gloss: il est ; elle est ; vous êtes (vouvoiement), lemma: estar }
+    - { text: estar, gloss: être (comment ou où l’on est en ce moment) }
+    - { text: bien, gloss: bien }
+    - { text: muy, gloss: très }
+    - { text: mal, gloss: mal }
+    - { text: más o menos, gloss: comme ci comme ça ; plus ou moins }
+    - { text: más, gloss: plus }
+    - { text: o, gloss: ou }
+    - { text: menos, gloss: moins }
+    - { text: también, gloss: aussi }
+
+    # Lesson people
+    - { text: este, gloss: ce ; ceci (avec un nom masculin) }
+    - { text: esta, gloss: cette ; ceci (avec un nom féminin) }
+    - { text: mi, gloss: mon ; ma }
+    - { text: amigo, gloss: ami }
+    - { text: amiga, gloss: amie }
+    - { text: él, gloss: il ; lui }
+    - { text: ella, gloss: elle }
+    - { text: usted, gloss: vous (vouvoiement d’une personne) }
+    - { text: el, gloss: le (avec un nom masculin) }
+    - { text: la, gloss: la (article et pronom) }
+    - { text: señor, gloss: monsieur }
+    - { text: señora, gloss: madame ; dame }
+    - { text: encantado, gloss: enchanté (dit par un homme) }
+    - { text: encantada, gloss: enchantée (dit par une femme) }
+    - { text: profesor, gloss: professeur ; prof }
+    - { text: profesora, gloss: professeure ; prof (une femme) }
+
+lessons:
+    - id: hello
+      title: Bonjour et au revoir
+      tip: >-
+          En espagnol, les questions et les exclamations s’ouvrent par un signe à l’envers :
+          ¿…? et ¡…!. Là où le français dit « bonjour » toute la journée, l’espagnol
+          change selon l’heure : buenos días le matin, buenas tardes l’après-midi et jusqu’à
+          la nuit, buenas noches ensuite. Buenas noches sert aussi bien à saluer qu’à
+          prendre congé : c’est « bonsoir » et « bonne nuit » à la fois.
+      words:
+          [
+              hola,
+              adiós,
+              buenos días,
+              buenas tardes,
+              buenas noches,
+              buenos,
+              buenas,
+              días,
+              tardes,
+              noches,
+              gracias,
+              hasta luego,
+              hasta,
+              luego,
+          ]
+      exercises:
+          - id: hello-01
+            type: choose
+            prompt: Hola
+            choices: [Bonjour, Merci, Au revoir]
+            answer: Bonjour
+
+          - id: hello-02
+            type: choose
+            prompt: Gracias
+            choices: [Bonne nuit, Merci, À plus tard]
+            answer: Merci
+
+          - id: hello-03
+            type: match
+            pairs:
+                - [hola, salut]
+                - [adiós, au revoir]
+                - [gracias, merci]
+                - [buenas noches, bonne nuit]
+
+          - id: hello-04
+            type: listen
+            mode: pick
+            text: Buenos días.
+            translation: Bonjour.
+            choices: [Buenos días., Buenas noches., Buenas tardes.]
+
+          - id: hello-05
+            type: translate
+            from: es
+            prompt: Adiós.
+            answers: [Au revoir., Salut., Ciao., Tchao.]
+
+          - id: hello-06
+            type: choose
+            from: fr
+            prompt: Bonne nuit
+            choices: [Buenas noches, Buenos días, Hasta luego]
+            answer: Buenas noches
+
+          - id: hello-07
+            type: gap
+            text: Buenas ___.
+            translation: Bonjour. (l’après-midi)
+            choices: [tardes, noches]
+            answers: [tardes]
+
+          - id: hello-08
+            type: build
+            from: fr
+            prompt: Salut, bonjour. (le matin)
+            answer: Hola, buenos días.
+            distractors: [buenas, adiós]
+
+          - id: hello-09
+            type: translate
+            from: fr
+            prompt: Merci, à plus tard !
+            answers: ['¡Gracias, hasta luego!']
+
+          - id: hello-10
+            type: speak
+            text: Hola, buenas tardes.
+            translation: Bonjour. (l’après-midi)
+
+    - id: names
+      title: Comment tu t’appelles ?
+      tip: >-
+          Me llamo Ana se construit exactement comme « je m’appelle Ana » : me, puis le
+          verbe llamar, « appeler ». Mais l’espagnol n’a pas besoin du pronom sujet : la
+          terminaison du verbe dit déjà qui parle. Yo et tú servent à insister, comme « moi »
+          et « toi » : Yo me llamo Pablo, ¿y tú? Tú, c’est le tutoiement : amis, famille,
+          enfants, gens de son âge.
+      words: [me llamo, te llamas, me, te, llamo, llamas, llamar, cómo, yo, tú, y, mucho gusto, mucho, gusto]
+      exercises:
+          - id: names-01
+            type: choose
+            prompt: ¿Cómo te llamas?
+            choices: ['Comment tu t’appelles ?', 'Comment ça va ?', 'D’où viens-tu ?']
+            answer: Comment tu t’appelles ?
+
+          - id: names-02
+            type: translate
+            from: es
+            prompt: Me llamo Ana.
+            answers:
+                - Je m’appelle Ana.
+                - Moi, c’est Ana.
+                - Je suis Ana.
+                - Mon nom est Ana.
+
+          - id: names-03
+            type: build
+            from: fr
+            prompt: Je m’appelle Pablo.
+            answer: Me llamo Pablo.
+            distractors: [te, llamas]
+
+          - id: names-04
+            type: gap
+            text: Me ___ Lucía.
+            translation: Je m’appelle Lucía.
+            choices: [llamo, llamas]
+            answers: [llamo]
+
+          - id: names-05
+            type: match
+            pairs:
+                - [yo, moi]
+                - [tú, toi]
+                - ['y', et]
+                - [mucho gusto, enchanté]
+
+          - id: names-06
+            type: listen
+            mode: type
+            text: ¿Cómo te llamas?
+            translation: Comment tu t’appelles ?
+
+          - id: names-07
+            type: translate
+            from: fr
+            prompt: Et toi, comment tu t’appelles ?
+            answers:
+                - ¿Y tú? ¿Cómo te llamas?
+                - ¿Cómo te llamas tú?
+
+          - id: names-08
+            type: choose
+            from: fr
+            prompt: Enchanté.
+            choices: [Mucho gusto., Hasta luego., Me llamo Ana.]
+            answer: Mucho gusto.
+
+          - id: names-09
+            type: build
+            from: es
+            prompt: Yo me llamo Carlos, ¿y tú?
+            answer: Je m’appelle Carlos, et toi ?
+            answers: ['Et toi ? Je m’appelle Carlos.']
+            distractors: [vous, appelles]
+
+          - id: names-10
+            type: speak
+            text: Hola, me llamo Ana. Mucho gusto.
+            translation: Bonjour, je m’appelle Ana. Enchantée.
+
+    - id: from
+      title: D’où viens-tu ?
+      tip: >-
+          Le français n’a qu’un verbe « être », l’espagnol en a deux. Ser dit qui est
+          quelqu’un : son nom, son origine, sa nationalité. Soy de Madrid, « je suis de
+          Madrid ». Les adjectifs de nationalité s’accordent comme en français et
+          s’écrivent aussi avec une minuscule : español, española ; mexicano, mexicana.
+          Attention : inglés perd son accent au féminin, inglesa.
+      words: [soy, eres, es, ser, de, dónde, español, española, mexicano, mexicana, inglés, inglesa, sí, 'no']
+      exercises:
+          - id: from-01
+            type: choose
+            prompt: Soy de Madrid.
+            choices: [Je suis de Madrid., J’habite à Madrid., Tu es de Madrid.]
+            answer: Je suis de Madrid.
+
+          - id: from-02
+            type: match
+            pairs:
+                - [soy, je suis]
+                - [eres, tu es]
+                - [sí, oui]
+                - ['no', non]
+
+          - id: from-03
+            type: gap
+            text: ¿De dónde ___?
+            translation: D’où es-tu ? (à un ami)
+            choices: [eres, soy]
+            answers: [eres]
+
+          - id: from-04
+            type: translate
+            from: es
+            prompt: Ana es española.
+            answers:
+                - Ana est espagnole.
+                - Ana est une Espagnole.
+                - Ana vient d’Espagne.
+
+          - id: from-05
+            type: build
+            from: fr
+            prompt: Pablo est mexicain.
+            answer: Pablo es mexicano.
+            distractors: [mexicana, soy]
+
+          - id: from-06
+            type: listen
+            mode: pick
+            text: No soy inglesa.
+            translation: Je ne suis pas anglaise.
+            choices: [No soy inglesa., No soy española., 'Sí, soy inglesa.']
+
+          - id: from-07
+            type: translate
+            from: fr
+            prompt: D’où es-tu ? (à un ami)
+            answers:
+                - ¿De dónde eres?
+                - ¿De dónde eres tú?
+                - ¿Tú de dónde eres?
+
+          - id: from-08
+            type: choose
+            from: fr
+            prompt: Oui, je suis espagnol.
+            choices: ['Sí, soy español.', 'No, soy español.', 'Sí, eres español.']
+            answer: 'Sí, soy español.'
+
+          - id: from-09
+            type: translate
+            from: es
+            prompt: ¿Eres inglés?
+            answers: ['[Tu es anglais|Es-tu anglais|Est-ce que tu es anglais] ?']
+            reject: [anglaise]
+
+          - id: from-10
+            type: speak
+            text: Soy de España.
+            translation: Je suis d’Espagne.
+
+    - id: how
+      title: Comment ça va ?
+      tip: >-
+          Estar est l’autre « être » : il dit comment va quelqu’un en ce moment. Là où
+          le français dit « je vais bien », l’espagnol dit « je suis bien » avec estar :
+          estoy bien. Et l’on dit soy español, mais estoy bien : l’origine ne change pas,
+          l’humeur si. ¿Qué tal? est le « ça va ? » qu’on dit à tout le monde.
+      words: [qué tal, qué, tal, estoy, estás, está, estar, bien, muy, mal, más o menos, más, o, menos, también]
+      exercises:
+          - id: how-01
+            type: choose
+            prompt: ¿Qué tal?
+            choices: ['Ça va ?', 'Comment tu t’appelles ?', 'À plus tard.']
+            answer: Ça va ?
+
+          - id: how-02
+            type: gap
+            text: Estoy muy ___, gracias.
+            translation: Je vais très bien, merci.
+            choices: [bien, mal]
+            answers: [bien]
+
+          - id: how-03
+            type: translate
+            from: es
+            prompt: ¿Cómo estás?
+            answers: ['[Comment vas-tu|Comment tu vas|Comment ça va|Ça va|Tu vas bien] ?']
+
+          - id: how-04
+            type: match
+            pairs:
+                - [bien, bien]
+                - [mal, mal]
+                - [muy, très]
+                - [también, aussi]
+
+          - id: how-05
+            type: build
+            from: fr
+            prompt: Je vais bien, et toi ?
+            answer: Estoy bien, ¿y tú?
+            distractors: [estás, mal]
+
+          - id: how-06
+            type: listen
+            mode: type
+            text: Más o menos.
+            translation: Comme ci comme ça.
+
+          - id: how-07
+            type: translate
+            from: fr
+            prompt: Moi aussi, je vais très bien.
+            answers:
+                - Yo también estoy muy bien.
+                - También estoy muy bien.
+                - Estoy muy bien también.
+                - Yo estoy muy bien también.
+
+          - id: how-08
+            type: choose
+            from: fr
+            prompt: Je ne vais pas bien.
+            choices: [No estoy bien., No estás bien., No soy bien.]
+            answer: No estoy bien.
+
+          - id: how-09
+            type: translate
+            from: es
+            prompt: Hola, Marta, ¿qué tal?
+            answers:
+                - '[Salut|Bonjour], Marta, [ça va|comment ça va|comment vas-tu|comment tu vas|tu vas bien] ?'
+
+          - id: how-10
+            type: speak
+            text: Muy bien, gracias. ¿Y tú?
+            translation: Très bien, merci. Et toi ?
+
+    - id: people
+      title: Voici mon ami
+      tip: >-
+          Usted, c’est le vouvoiement, mais il se conjugue comme él et ella, à la
+          troisième personne : usted es, usted está, « vous êtes ». Et quand on parle de
+          quelqu’un, señor et señora prennent l’article, là où le français n’en met pas :
+          la señora García es mi profesora, « Madame García est ma prof ».
+      words:
+          [
+              este,
+              esta,
+              mi,
+              amigo,
+              amiga,
+              él,
+              ella,
+              usted,
+              el,
+              la,
+              señor,
+              señora,
+              encantado,
+              encantada,
+              profesor,
+              profesora,
+          ]
+      exercises:
+          - id: people-01
+            type: choose
+            prompt: Este es mi amigo Carlos.
+            choices: [Voici mon ami Carlos., Voici mon professeur Carlos., Je m’appelle Carlos.]
+            answer: Voici mon ami Carlos.
+
+          - id: people-02
+            type: match
+            pairs:
+                - [él, il]
+                - [ella, elle]
+                - [usted, vous (vouvoiement)]
+                - [mi, mon]
+
+          - id: people-03
+            type: gap
+            text: ___ es mi amiga Lucía.
+            translation: Voici mon amie Lucía.
+            choices: [Esta, Este]
+            answers: [Esta]
+
+          - id: people-04
+            type: translate
+            from: es
+            prompt: Encantada, señora García.
+            answers:
+                - '[Enchantée|Ravie de vous rencontrer|Ravie de faire votre connaissance], [Madame|Mme] García.'
+
+          - id: people-05
+            type: build
+            from: fr
+            prompt: Elle, c’est ma professeure.
+            answer: Ella es mi profesora.
+            distractors: [profesor, él]
+
+          - id: people-06
+            type: listen
+            mode: pick
+            text: Usted es de Sevilla.
+            translation: Vous êtes de Séville.
+            choices: [Usted es de Sevilla., Usted es de Madrid., Él es de Sevilla.]
+
+          - id: people-07
+            type: translate
+            from: fr
+            prompt: Lui, c’est mon ami Pablo.
+            answers:
+                - Él es mi amigo Pablo.
+                - Es mi amigo Pablo.
+                - Este es mi amigo Pablo.
+
+          - id: people-08
+            type: choose
+            from: fr
+            prompt: Enchantée. (c’est une femme qui parle)
+            choices: [Encantada., Encantado., Hasta luego.]
+            answer: Encantada.
+
+          - id: people-09
+            type: translate
+            from: fr
+            prompt: Madame García est ma professeure.
+            answers: [La señora García es mi profesora.]
+
+          - id: people-10
+            type: speak
+            text: Encantado. Yo soy Pablo.
+            translation: Enchanté. Moi, c’est Pablo.
+
+# The unit's graded reading, opened in the reader once the lessons are done.
+# It uses only words the lessons taught, and the course's names.
+reading:
+    title: ¡Hola, Lucía!
+    text: |
+        Pablo: ¡Hola! Buenos días.
+        Lucía: Hola, buenos días. ¿Cómo te llamas?
+        Pablo: Me llamo Pablo. ¿Y tú?
+        Lucía: Yo me llamo Lucía. Mucho gusto.
+        Pablo: Encantado. ¿De dónde eres, Lucía?
+        Lucía: Soy de Sevilla. Soy española. ¿Y tú?
+        Pablo: Yo soy mexicano, de Monterrey.
+        Lucía: ¿Qué tal, Pablo? ¿Cómo estás?
+        Pablo: Muy bien, gracias. ¿Y tú?
+        Lucía: Yo también estoy bien. Esta es mi amiga Marta.
+        Marta: Hola, Pablo. Encantada.
+        Pablo: Encantado, Marta. ¿Eres de Sevilla también?
+        Marta: No, no soy de Sevilla. Soy de Madrid.
+        Lucía: Y el señor López es mi profesor. Él es de Madrid también.
+        Pablo: ¡Gracias! Hasta luego.
+        Lucía: ¡Adiós, Pablo!
