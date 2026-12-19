@@ -1,0 +1,850 @@
+id: experiences
+title: 'Experiences and memories'
+description: "Say what you have and haven't done, how long ago and for how long, how many times, and what you remember."
+cefr: B1
+
+words:
+    # Lesson ever
+    - { text: 'коли́сь', gloss: 'ever (in questions); once; at one time; some day' }
+    - { text: 'ба́чити', gloss: 'to see' }
+    - { text: 'ба́чила', gloss: 'saw; have seen (a woman)', lemma: 'ба́чити' }
+    - { text: 'ба́чив', gloss: 'saw; have seen (a man)', lemma: 'ба́чити' }
+    - { text: 'ба́чили', gloss: 'saw; have seen (several people)', lemma: 'ба́чити' }
+    - { text: 'мо́ря', gloss: 'sea (genitive)', lemma: 'мо́ре' }
+    - { text: 'гір', gloss: 'mountains (genitive)', lemma: 'гора́' }
+    - { text: 'ї́ла', gloss: 'ate; have eaten (a woman)', lemma: 'ї́сти' }
+    - { text: 'їв', gloss: 'ate; have eaten (a man)', lemma: 'ї́сти' }
+    - { text: 'борщу́', gloss: 'borscht (genitive)', lemma: 'борщ' }
+    - { text: 'фільм', gloss: 'film; movie' }
+    - { text: 'фі́льму', gloss: 'film (genitive)', lemma: 'фільм' }
+    - { text: 'фі́льми', gloss: 'films', lemma: 'фільм' }
+    - { text: 'цьо́го', gloss: 'this (genitive, with a masculine or neuter word)', lemma: 'цей' }
+    - { text: 'спро́бувати', gloss: 'to try (once; to taste)' }
+    - { text: 'спро́бувала', gloss: 'tried (a woman)', lemma: 'спро́бувати' }
+    - { text: 'спро́бував', gloss: 'tried (a man)', lemma: 'спро́бувати' }
+    - { text: 'са́ло', gloss: 'salo (cured pork fat)' }
+    - { text: 'са́ла', gloss: 'salo (genitive)', lemma: 'са́ло' }
+    # Lesson ago
+    - { text: 'тому́', gloss: "ago (after a time: два ро́ки тому́); that's why; so" }
+    - { text: 'мі́сяць', gloss: 'month; moon' }
+    - { text: 'мі́сяці', gloss: 'months (after 2, 3, 4)', lemma: 'мі́сяць' }
+    - { text: 'мі́сяців', gloss: 'months (after 5 and more)', lemma: 'мі́сяць' }
+    - { text: 'хвили́на', gloss: 'minute' }
+    - { text: 'хвили́ну', gloss: 'minute (as the object)', lemma: 'хвили́на' }
+    - { text: 'хвили́ни', gloss: 'minutes (after 2, 3, 4); minute (genitive)', lemma: 'хвили́на' }
+    - { text: 'хвили́н', gloss: 'minutes (after 5 and more)', lemma: 'хвили́на' }
+    - { text: 'годи́ну', gloss: 'hour (as the object: годи́ну тому́, an hour ago)', lemma: 'годи́на' }
+    - { text: 'годи́ни', gloss: 'hours (after 2, 3, 4); hour (genitive)', lemma: 'годи́на' }
+    - { text: 'відко́ли', gloss: 'since when; how long (until now)' }
+    - { text: 'за', gloss: 'in (the time something takes: за годи́ну); for; behind' }
+    - { text: 'приї́хати', gloss: 'to arrive; to come (by vehicle)' }
+    - { text: 'приї́хала', gloss: 'arrived; came (by vehicle; a woman)', lemma: 'приї́хати' }
+    - { text: 'приї́хав', gloss: 'arrived; came (by vehicle; a man)', lemma: 'приї́хати' }
+    - { text: 'познайо́митися', gloss: 'to meet (for the first time); to get to know' }
+    - { text: 'познайо́милися', gloss: 'met (for the first time; several people)', lemma: 'познайо́митися' }
+    - { text: 'дружи́ти', gloss: 'to be friends' }
+    - { text: 'дру́жимо', gloss: 'we are friends', lemma: 'дружи́ти' }
+    - { text: 'знайо́мі', gloss: 'who know each other; acquaintances' }
+    # Lesson all-day
+    - { text: 'ці́лий', gloss: 'whole; all (ці́лий день, all day)' }
+    - { text: 'ці́лу', gloss: 'whole (with a feminine word, as the object)', lemma: 'ці́лий' }
+    - { text: 'ніч', gloss: 'night' }
+    - { text: 'диви́вся', gloss: 'watched; was watching (a man)', lemma: 'диви́тися' }
+    - { text: 'подиви́тися', gloss: 'to watch; to have a look (once, to the end)' }
+    - { text: 'подиви́лася', gloss: 'watched (to the end); had a look (a woman)', lemma: 'подиви́тися' }
+    - { text: 'подиви́вся', gloss: 'watched (to the end); had a look (a man)', lemma: 'подиви́тися' }
+    - { text: 'готува́ти', gloss: 'to cook; to prepare' }
+    - { text: 'готува́ла', gloss: 'cooked; was cooking (a woman)', lemma: 'готува́ти' }
+    - { text: 'приготува́ти', gloss: 'to cook; to make (a meal; to the end)' }
+    - { text: 'приготува́ла', gloss: 'cooked; made (a meal; a woman)', lemma: 'приготува́ти' }
+    - { text: 'приготува́в', gloss: 'cooked; made (a meal; a man)', lemma: 'приготува́ти' }
+    - { text: 'прибира́ти', gloss: 'to tidy; to clean (a room)' }
+    - { text: 'прибира́в', gloss: 'was tidying; tidied (a man)', lemma: 'прибира́ти' }
+    - { text: 'прибра́ти', gloss: 'to tidy up; to clean up (to the end)' }
+    - { text: 'прибра́ли', gloss: 'tidied up; cleaned up (several people)', lemma: 'прибра́ти' }
+    - { text: 'кімна́ту', gloss: 'room (as the object)', lemma: 'кімна́та' }
+    - { text: 'кварти́ру', gloss: 'flat (as the object)', lemma: 'кварти́ра' }
+    - { text: 'диви́лася', gloss: 'watched; was watching (a woman)', lemma: 'диви́тися' }
+    # Lesson first-time
+    - { text: 'раз', gloss: 'time (once, twice); once' }
+    - { text: 'ра́зи', gloss: 'times (after 2, 3, 4)', lemma: 'раз' }
+    - { text: 'ра́зів', gloss: 'times (after 5 and more, and скі́льки)', lemma: 'раз' }
+    - { text: 'ра́зу', gloss: 'time (genitive: цьо́го ра́зу, this time)', lemma: 'раз' }
+    - { text: 'впе́рше', gloss: 'for the first time' }
+    - { text: 'ще раз', gloss: 'once more; again' }
+    - { text: 'оста́нній', gloss: 'last' }
+    - { text: 'мину́лого', gloss: 'last (in мину́лого ро́ку, last year)' }
+    - { text: 'ката́тися', gloss: 'to ride (for fun); to go (skiing, skating)' }
+    - { text: 'ката́лася', gloss: 'went (skiing); rode (a woman)', lemma: 'ката́тися' }
+    - { text: 'ката́вся', gloss: 'went (skiing); rode (a man)', lemma: 'ката́тися' }
+    - { text: 'ли́жі', gloss: 'skis' }
+    - { text: 'ли́жах', gloss: 'skis (after на: ката́тися на ли́жах, to ski)', lemma: 'ли́жі' }
+    - { text: 'леті́ти', gloss: 'to fly (one trip)' }
+    - { text: 'леті́ла', gloss: 'flew; was flying (a woman)', lemma: 'леті́ти' }
+    # Lesson memories
+    - { text: 'па́мʼятати', gloss: 'to remember' }
+    - { text: 'па́мʼятаю', gloss: 'I remember', lemma: 'па́мʼятати' }
+    - { text: 'па́мʼятаєш', gloss: 'you remember (to a friend)', lemma: 'па́мʼятати' }
+    - { text: 'дити́нство', gloss: 'childhood' }
+    - { text: 'дити́нстві', gloss: 'childhood (after в: в дити́нстві, as a child)', lemma: 'дити́нство' }
+    - { text: 'жила́', gloss: 'lived (a woman)', lemma: 'жи́ти' }
+    - { text: 'жив', gloss: 'lived (a man)', lemma: 'жи́ти' }
+    - { text: 'жили́', gloss: 'lived (several people)', lemma: 'жи́ти' }
+    - { text: 'рі́чка', gloss: 'river' }
+    - { text: 'рі́чці', gloss: 'river (after в, у, на)', lemma: 'рі́чка' }
+    - { text: 'щоро́ку', gloss: 'every year' }
+    - { text: 'купа́тися', gloss: 'to swim; to bathe (in a river, the sea)' }
+    - { text: 'купа́лися', gloss: 'swam; bathed (several people)', lemma: 'купа́тися' }
+    - { text: 'лови́ти', gloss: 'to catch' }
+    - { text: 'лови́ли', gloss: 'caught; were catching (several people)', lemma: 'лови́ти' }
+    - { text: 'щасли́вий', gloss: 'happy' }
+    - { text: 'щасли́ве', gloss: 'happy (with a neuter word)', lemma: 'щасли́вий' }
+    - { text: 'про', gloss: 'about' }
+    - { text: 'розповіда́ти', gloss: 'to tell (about); to talk about' }
+    - { text: 'розповіда́ла', gloss: 'told; used to tell (a woman)', lemma: 'розповіда́ти' }
+    - { text: 'розповісти́', gloss: 'to tell (once, the whole story)' }
+    - { text: 'розкажи́', gloss: 'tell (to a friend)', lemma: 'розповісти́' }
+    - { text: 'свій', gloss: 'my; your; his; her (own: of the subject)' }
+    - { text: 'своє́', gloss: 'my; your; his; her (own; with a neuter word)', lemma: 'свій' }
+    - { text: 'пе́рший', gloss: 'first' }
+    - { text: 'гуля́ла', gloss: 'walked; went for a walk (a woman)', lemma: 'гуля́ти' }
+    - { text: 'ра́ніше', gloss: 'before; earlier; in the past' }
+    - { text: 'тепе́р', gloss: 'now (these days, as things are now)' }
+    - { text: 'бага́то', gloss: 'a lot; much; many' }
+    - { text: 'ма́йже', gloss: 'almost; nearly' }
+    - { text: 'нічо́го', gloss: 'nothing (with не); not bad' }
+    - { text: 'зна́ла', gloss: 'knew (a woman)', lemma: 'зна́ти' }
+    - { text: 'ї́ли', gloss: 'ate (several people)', lemma: 'ї́сти' }
+    - { text: 'улю́блене', gloss: 'favourite (with a neuter word)', lemma: 'улю́блений' }
+    - { text: 'щодня́', gloss: 'every day' }
+    - { text: 'лю́ди', gloss: 'people' }
+    - { text: 'розумі́ють', gloss: 'they understand', lemma: 'розумі́ти' }
+    - { text: 'музе́ї', gloss: 'museums', lemma: 'музе́й' }
+    - { text: 'па́рках', gloss: 'parks (after в, у)', lemma: 'парк' }
+    - { text: 'вдень', gloss: 'in the daytime; by day' }
+    - { text: 'вночі́', gloss: 'at night' }
+    - { text: 'пампу́шки', gloss: 'pampushky (soft garlic buns)' }
+    - { text: 'пампу́шками', gloss: 'pampushky (after з)', lemma: 'пампу́шки' }
+
+lessons:
+    - id: ever
+      title: 'Have you ever been there?'
+      tip: >-
+          Ukrainian has one past tense, so "Have you ever been…?" is the past with коли́сь: Ти коли́сь була́ в Оде́сі?
+          "Never" is ніко́ли не, and "not yet" is ще не. After не, the object often takes the genitive: Я ніко́ли не
+          ба́чила мо́ря, "I've never seen the sea".
+      words:
+          [
+              'коли́сь',
+              'ба́чити',
+              'ба́чила',
+              'ба́чив',
+              'ба́чили',
+              'мо́ря',
+              'гір',
+              'ї́ла',
+              'їв',
+              'борщу́',
+              'фільм',
+              'фі́льму',
+              'фі́льми',
+              'цьо́го',
+              'спро́бувати',
+              'спро́бувала',
+              'спро́бував',
+              'са́ло',
+              'са́ла',
+          ]
+      exercises:
+          - id: ever-01
+            type: choose
+            prompt: 'Ти коли́сь була́ в Оде́сі?'
+            choices: ['Were you in Odesa yesterday?', 'Have you ever been to Odesa?', 'Are you going to Odesa?']
+            answer: 'Have you ever been to Odesa?'
+
+          - id: ever-02
+            type: gap
+            text: 'Я ___ не ба́чила мо́ря.'
+            translation: 'I have never seen the sea. (a woman speaking)'
+            choices: ['коли́сь', 'за́вжди', 'ніко́ли']
+            answers: ['ніко́ли']
+
+          - id: ever-03
+            type: match
+            pairs:
+                - ['коли́сь', 'ever']
+                - ['ніко́ли', 'never']
+                - ['спро́бувати', 'to try']
+                - ['ба́чити', 'to see']
+                - ['фільм', 'film']
+
+          - id: ever-04
+            type: translate
+            from: uk
+            prompt: 'Я ніко́ли не їв борщу́.'
+            answers:
+                ['I have never [eaten|had|tried] borscht.', 'I never ate borscht.', 'I have never had any borscht.']
+
+          - id: ever-05
+            type: translate
+            from: en
+            prompt: 'Have you ever been to Lviv? (to a friend)'
+            answers: ['Ти коли́сь [був|була́] [у|в] Льво́ві?', 'Ти [був|була́] коли́сь [у|в] Льво́ві?']
+
+          - id: ever-06
+            type: listen
+            mode: pick
+            text: 'Ми вже ба́чили цей фільм.'
+            translation: "We've already seen this film."
+            choices: ['Ми вже ба́чили цей фільм.', 'Ми ще не ба́чили цей фільм.', 'Ви вже ба́чили цей фільм.']
+
+          - id: ever-07
+            type: gap
+            text: 'Він ще не ___ цьо́го фі́льму.'
+            translation: "He hasn't seen this film yet."
+            choices: ['ба́чила', 'ба́чив', 'ба́чити']
+            answers: ['ба́чив']
+
+          - id: ever-08
+            type: build
+            from: en
+            prompt: 'She has never seen the mountains.'
+            answer: 'Вона́ ніко́ли не ба́чила гір.'
+            distractors: ['го́ри', 'ба́чив']
+
+          - id: ever-09
+            type: translate
+            from: uk
+            prompt: 'Ти вже спро́бувала варе́ники?'
+            answers:
+                [
+                    'Have you [tried|tasted] [the |]varenyky yet?',
+                    'Have you already [tried|tasted] [the |]varenyky?',
+                    'Did you [try|taste] [the |]varenyky yet?',
+                    'Have you [tried|tasted] [the |]varenyky already?',
+                ]
+
+          - id: ever-10
+            type: translate
+            from: en
+            prompt: "I haven't tried salo yet. (a man speaking)"
+            answers:
+                [
+                    'Я ще не спро́бував са́ла.',
+                    'Я ще не спро́бував са́ло.',
+                    'Са́ла я ще не спро́бував.',
+                    'Ще не спро́бував са́ла.',
+                ]
+
+          - id: ever-11
+            type: choose
+            from: en
+            prompt: 'I have never been to the mountains. (a man speaking)'
+            choices: ['Я ніко́ли не була́ в гора́х.', 'Я вже був у гора́х.', 'Я ніко́ли не був у гора́х.']
+            answer: 'Я ніко́ли не був у гора́х.'
+
+          - id: ever-12
+            type: speak
+            text: 'Я ніко́ли не була́ в Карпа́тах.'
+            translation: "I've never been to the Carpathians."
+            answers: ['Я ніко́ли не був у Карпа́тах.', 'Я ніко́ли не був в Карпа́тах.']
+
+    - id: ago
+      title: 'Two years ago, for two years'
+      tip: >-
+          "Ago" is тому́, after the time: ти́ждень тому́, два ро́ки тому́. For something that began in the past and
+          still goes on, Ukrainian uses the present, often with вже, where English says "have been": Я вже два ро́ки
+          вивча́ю украї́нську, "I've been learning Ukrainian for two years". Відко́ли? asks "since when?".
+      words:
+          [
+              'тому́',
+              'мі́сяць',
+              'мі́сяці',
+              'мі́сяців',
+              'хвили́на',
+              'хвили́ну',
+              'хвили́ни',
+              'хвили́н',
+              'годи́ну',
+              'годи́ни',
+              'відко́ли',
+              'за',
+              'приї́хати',
+              'приї́хала',
+              'приї́хав',
+              'познайо́митися',
+              'познайо́милися',
+              'дружи́ти',
+              'дру́жимо',
+              'знайо́мі',
+          ]
+      exercises:
+          - id: ago-01
+            type: choose
+            prompt: 'Я приї́хала в Ки́їв ти́ждень тому́.'
+            choices: ['I came to Kyiv a week ago.', "I've been in Kyiv for a year.", "I'll come to Kyiv in a week."]
+            answer: 'I came to Kyiv a week ago.'
+
+          - id: ago-02
+            type: gap
+            text: 'Ми познайо́милися два ро́ки ___.'
+            translation: 'We met two years ago.'
+            choices: ['по́тім', 'тому́', 'ще']
+            answers: ['тому́']
+
+          - id: ago-03
+            type: gap
+            text: 'Я вже три ___ вивча́ю украї́нську.'
+            translation: "I've been learning Ukrainian for three months."
+            choices: ['мі́сяців', 'мі́сяць', 'мі́сяці']
+            answers: ['мі́сяці']
+
+          - id: ago-04
+            type: match
+            pairs:
+                - ['мі́сяць', 'month']
+                - ['ти́ждень', 'week']
+                - ['годи́на', 'hour']
+                - ['хвили́на', 'minute']
+                - ['тому́', 'ago']
+
+          - id: ago-05
+            type: translate
+            from: uk
+            prompt: 'Я вже два ро́ки живу́ в Ки́єві.'
+            answers:
+                [
+                    'I have [been living|lived] in Kyiv for two years.',
+                    'For two years I have [been living|lived] in Kyiv.',
+                    'I have been in Kyiv for two years.',
+                ]
+
+          - id: ago-06
+            type: translate
+            from: en
+            prompt: 'She arrived an hour ago.'
+            answers: ['Вона́ приї́хала годи́ну тому́.', 'Годи́ну тому́ вона́ приї́хала.', 'Вона́ годи́ну тому́ приї́хала.']
+
+          - id: ago-07
+            type: listen
+            mode: pick
+            text: 'Ми знайо́мі вже де́сять ро́ків.'
+            translation: "We've known each other for ten years."
+            choices: ['Ми знайо́мі вже де́сять ро́ків.', 'Ми знайо́мі вже два ро́ки.', 'Ми познайо́милися де́сять ро́ків тому́.']
+
+          - id: ago-08
+            type: build
+            from: en
+            prompt: 'We met five minutes ago.'
+            answer: 'Ми познайо́милися пʼять хвили́н тому́.'
+            answers: ['Пʼять хвили́н тому́ ми познайо́милися.']
+            distractors: ['хвили́ни', 'ро́ки']
+
+          - id: ago-09
+            type: translate
+            from: en
+            prompt: 'I have been working here for a month.'
+            answers:
+                [
+                    'Я [вже |]мі́сяць працю́ю тут.',
+                    'Я працю́ю тут [вже |]мі́сяць.',
+                    'Я тут працю́ю [вже |]мі́сяць.',
+                    'Я [вже |]мі́сяць тут працю́ю.',
+                    'Вже мі́сяць я працю́ю тут.',
+                ]
+
+          - id: ago-10
+            type: translate
+            from: uk
+            prompt: 'Відко́ли ти тут живе́ш?'
+            answers: ['How long have you [been living|lived] here?', 'Since when have you [been living|lived] here?']
+
+          - id: ago-11
+            type: choose
+            from: en
+            prompt: 'He came a month ago.'
+            choices: ['Він приї́хав за мі́сяць.', 'Він приї́хав мі́сяць тому́.', 'Вона́ приї́хала мі́сяць тому́.']
+            answer: 'Він приї́хав мі́сяць тому́.'
+
+          - id: ago-12
+            type: speak
+            text: 'Ми дру́жимо вже двана́дцять ро́ків.'
+            translation: "We've been friends for twelve years."
+
+    - id: all-day
+      title: 'All day, or in an hour'
+      tip: >-
+          In the past, the imperfective tells what went on, for how long or how often: Я ці́лий день писа́ла лист, "I
+          was writing the letter all day". The perfective tells what got done: Я написа́ла лист за годи́ну, "I wrote the
+          letter in an hour". За with a length of time says how long it took; ці́лий день is "all day".
+      words:
+          [
+              'ці́лий',
+              'ці́лу',
+              'ніч',
+              'диви́вся',
+              'подиви́тися',
+              'подиви́лася',
+              'подиви́вся',
+              'готува́ти',
+              'готува́ла',
+              'приготува́ти',
+              'приготува́ла',
+              'приготува́в',
+              'прибира́ти',
+              'прибира́в',
+              'прибра́ти',
+              'прибра́ли',
+              'кімна́ту',
+              'кварти́ру',
+              'диви́лася',
+          ]
+      exercises:
+          - id: all-day-01
+            type: choose
+            prompt: 'Я ці́лий день готува́ла.'
+            choices: ['I cooked dinner in an hour.', "I'll be cooking all day.", 'I was cooking all day.']
+            answer: 'I was cooking all day.'
+
+          - id: all-day-02
+            type: gap
+            text: 'Вчо́ра я ___ кни́жку за оди́н ве́чір.'
+            translation: 'Yesterday I read a whole book in one evening. (a woman speaking)'
+            choices: ['прочита́ла', 'чита́ла']
+            answers: ['прочита́ла']
+
+          - id: all-day-03
+            type: gap
+            text: 'Він ці́лу ніч ___ фі́льми.'
+            translation: 'He was watching films all night.'
+            choices: ['подиви́вся', 'диви́вся']
+            answers: ['диви́вся']
+
+          - id: all-day-04
+            type: match
+            pairs:
+                - ['ці́лий день', 'all day']
+                - ['за годи́ну', 'in an hour']
+                - ['готува́ти', 'to cook']
+                - ['прибра́ти', 'to tidy up']
+                - ['ніч', 'night']
+
+          - id: all-day-05
+            type: translate
+            from: uk
+            prompt: 'Ми прибра́ли кварти́ру за дві годи́ни.'
+            answers:
+                [
+                    'We [cleaned|tidied] [the|our] [flat|apartment] in two hours.',
+                    'We [cleaned|tidied] up [the|our] [flat|apartment] in two hours.',
+                    'We [cleaned|tidied] [the|our] [flat|apartment] up in two hours.',
+                    'In two hours we [cleaned|tidied] [the|our] [flat|apartment].',
+                ]
+
+          - id: all-day-06
+            type: translate
+            from: en
+            prompt: 'She cooked dinner in an hour.'
+            answers:
+                [
+                    'Вона́ приготува́ла вече́рю за годи́ну.',
+                    'За годи́ну вона́ приготува́ла вече́рю.',
+                    'Вона́ за годи́ну приготува́ла вече́рю.',
+                ]
+
+          - id: all-day-07
+            type: listen
+            mode: pick
+            text: 'Що ти роби́в ці́лий ве́чір?'
+            translation: 'What were you doing all evening?'
+            choices: ['Що ти зроби́в за ве́чір?', 'Що ти роби́ла ці́лий день?', 'Що ти роби́в ці́лий ве́чір?']
+
+          - id: all-day-08
+            type: build
+            from: en
+            prompt: 'Yesterday I watched a film. (a woman speaking; to the end)'
+            answer: 'Вчо́ра я подиви́лася фільм.'
+            answers: ['Я вчо́ра подиви́лася фільм.', 'Я подиви́лася фільм вчо́ра.']
+            distractors: ['диви́лася', 'подиви́вся']
+
+          - id: all-day-09
+            type: translate
+            from: en
+            prompt: 'He was tidying the room all morning.'
+            answers:
+                [
+                    'Він ці́лий ра́нок прибира́в кімна́ту.',
+                    'Він прибира́в кімна́ту ці́лий ра́нок.',
+                    'Ці́лий ра́нок він прибира́в кімна́ту.',
+                ]
+            reject: ['прибра́в']
+
+          - id: all-day-10
+            type: choose
+            from: en
+            prompt: "I've finally read this book! (a man speaking)"
+            choices: ['Я наре́шті прочита́в цю кни́жку!', 'Я наре́шті прочита́ла цю кни́жку!', 'Я до́вго чита́ла цю кни́жку!']
+            answer: 'Я наре́шті прочита́в цю кни́жку!'
+
+          - id: all-day-11
+            type: speak
+            text: 'Я написа́ла лист за пʼять хвили́н.'
+            translation: 'I wrote the letter in five minutes.'
+            answers: ['Я написа́в лист за пʼять хвили́н.']
+
+    - id: first-time
+      title: 'For the first time'
+      tip: >-
+          Раз is "time" in "once, twice": оди́н раз, два ра́зи, пʼять ра́зів, by the rule of рік, ро́ки, ро́ків. Впе́рше
+          is "for the first time", ще раз "once more", оста́нній раз "the last time", and Скі́льки ра́зів? asks "How
+          many times?".
+      words:
+          [
+              'раз',
+              'ра́зи',
+              'ра́зів',
+              'ра́зу',
+              'впе́рше',
+              'ще раз',
+              'оста́нній',
+              'мину́лого',
+              'ката́тися',
+              'ката́лася',
+              'ката́вся',
+              'ли́жі',
+              'ли́жах',
+              'леті́ти',
+              'леті́ла',
+          ]
+      exercises:
+          - id: first-time-01
+            type: choose
+            prompt: 'Я впе́рше в Ки́єві.'
+            choices: ["I'm in Kyiv once again.", 'This is my first time in Kyiv.', "I've been in Kyiv for a week."]
+            answer: 'This is my first time in Kyiv.'
+
+          - id: first-time-02
+            type: gap
+            text: 'Я була́ у Льво́ві три ___.'
+            translation: "I've been to Lviv three times."
+            choices: ['ра́зів', 'раз', 'ра́зи']
+            answers: ['ра́зи']
+
+          - id: first-time-03
+            type: gap
+            text: 'Скі́льки ___ ти була́ в Оде́сі?'
+            translation: 'How many times have you been to Odesa?'
+            choices: ['ра́зів', 'ра́зи']
+            answers: ['ра́зів']
+
+          - id: first-time-04
+            type: match
+            pairs:
+                - ['впе́рше', 'for the first time']
+                - ['ще раз', 'once more']
+                - ['оста́нній', 'last']
+                - ['раз', 'once']
+                - ['ли́жі', 'skis']
+
+          - id: first-time-05
+            type: translate
+            from: uk
+            prompt: 'Мину́лого ро́ку я впе́рше ката́лася на ли́жах.'
+            answers:
+                [
+                    'Last year I [went skiing|skied] for the first time.',
+                    'I [went skiing|skied] for the first time last year.',
+                    'Last year I went on skis for the first time.',
+                ]
+
+          - id: first-time-06
+            type: translate
+            from: en
+            prompt: 'Say it once more, please. (formal)'
+            answers: ['Скажі́ть ще раз, будь ла́ска.', 'Скажі́ть, будь ла́ска, ще раз.', 'Будь ла́ска, скажі́ть ще раз.']
+
+          - id: first-time-07
+            type: listen
+            mode: pick
+            text: 'Коли́ ти оста́нній раз була́ вдо́ма?'
+            translation: 'When were you last at home?'
+            choices:
+                ['Коли́ ти впе́рше була́ вдо́ма?', 'Коли́ ти оста́нній раз була́ вдо́ма?', 'Коли́ ти оста́нній раз була́ в Оде́сі?']
+
+          - id: first-time-08
+            type: build
+            from: en
+            prompt: 'I flew on a plane for the first time. (a woman speaking)'
+            answer: 'Я впе́рше леті́ла літако́м.'
+            answers: ['Впе́рше я леті́ла літако́м.']
+            distractors: ['ра́зів', 'леті́ти']
+
+          - id: first-time-09
+            type: translate
+            from: en
+            prompt: 'I have been to Odesa five times. (a man speaking)'
+            answers:
+                ['Я був [в|у] Оде́сі пʼять ра́зів.', 'Я пʼять ра́зів був [в|у] Оде́сі.', '[В|У] Оде́сі я був пʼять ра́зів.']
+
+          - id: first-time-10
+            type: translate
+            from: uk
+            prompt: 'Цьо́го ра́зу ми бу́демо в гора́х ці́лий ти́ждень.'
+            answers:
+                [
+                    "This time we'll be in the mountains [for a whole week|all week|for the whole week].",
+                    'This time we will spend [a whole week|the whole week] in the mountains.',
+                ]
+
+          - id: first-time-11
+            type: speak
+            text: 'Я ще ніко́ли не ката́вся на ли́жах.'
+            translation: "I've never been skiing before."
+            answers: ['Я ще ніко́ли не ката́лася на ли́жах.']
+
+    - id: memories
+      title: 'When I was little'
+      tip: >-
+          Па́мʼятати is "to remember" and takes the accusative: Я па́мʼятаю цей день. "As a child" is в дити́нстві, or
+          коли́ я був мале́нький (була́ мале́нька). Коли́сь with the past is "once", "there used to be": Коли́сь тут
+          була́ рі́чка. Свій is "my", "your" or "his own" when it belongs to the subject: Розкажи́ про своє́ дити́нство.
+      words:
+          [
+              'па́мʼятати',
+              'па́мʼятаю',
+              'па́мʼятаєш',
+              'дити́нство',
+              'дити́нстві',
+              'жила́',
+              'жив',
+              'жили́',
+              'рі́чка',
+              'рі́чці',
+              'щоро́ку',
+              'купа́тися',
+              'купа́лися',
+              'лови́ти',
+              'лови́ли',
+              'щасли́вий',
+              'щасли́ве',
+              'про',
+              'розповіда́ти',
+              'розповіда́ла',
+              'розповісти́',
+              'розкажи́',
+              'свій',
+              'своє́',
+              'пе́рший',
+              'гуля́ла',
+              'ра́ніше',
+              'тепе́р',
+              'бага́то',
+              'ма́йже',
+              'нічо́го',
+              'зна́ла',
+              'ї́ли',
+              'улю́блене',
+              'щодня́',
+              'лю́ди',
+              'розумі́ють',
+              'музе́ї',
+              'па́рках',
+              'вдень',
+              'вночі́',
+              'пампу́шки',
+              'пампу́шками',
+          ]
+      exercises:
+          - id: memories-01
+            type: choose
+            prompt: 'Я па́мʼятаю цей день.'
+            choices: ["I'll see you this day.", "I'm telling you about this day.", 'I remember this day.']
+            answer: 'I remember this day.'
+
+          - id: memories-02
+            type: gap
+            text: 'У ___ я жила́ в селі́.'
+            translation: 'As a child I lived in a village.'
+            choices: ['дити́нство', 'дити́нстві']
+            answers: ['дити́нстві']
+
+          - id: memories-03
+            type: gap
+            text: 'Ти ___, як ми ходи́ли в парк?'
+            translation: 'Do you remember how we used to go to the park?'
+            choices: ['па́мʼятаєш', 'па́мʼятаю']
+            answers: ['па́мʼятаєш']
+
+          - id: memories-04
+            type: match
+            pairs:
+                - ['па́мʼятати', 'to remember']
+                - ['дити́нство', 'childhood']
+                - ['рі́чка', 'river']
+                - ['щоро́ку', 'every year']
+                - ['про', 'about']
+
+          - id: memories-05
+            type: translate
+            from: uk
+            prompt: 'Коли́ я був мале́нький, ми щоро́ку ї́здили на мо́ре.'
+            answers:
+                [
+                    'When I was [little|small|a child|a kid], we [went|used to go|would go] to the [sea|seaside] every year.',
+                    'When I was [little|small|a child|a kid], every year we [went|used to go|would go] to the [sea|seaside].',
+                ]
+
+          - id: memories-06
+            type: translate
+            from: en
+            prompt: 'Tell me about your childhood. (to a friend)'
+            answers: ['Розкажи́ [мені́ |]про своє́ дити́нство.', 'Розкажи́ [мені́ |]про твоє́ дити́нство.']
+
+          - id: memories-07
+            type: listen
+            mode: pick
+            text: 'Влі́тку ми купа́лися в рі́чці.'
+            translation: 'In summer we swam in the river.'
+            choices: ['Влі́тку ми лови́ли ри́бу в рі́чці.', 'Взи́мку ми купа́лися в рі́чці.', 'Влі́тку ми купа́лися в рі́чці.']
+
+          - id: memories-08
+            type: build
+            from: en
+            prompt: 'My grandma lived in a village.'
+            answer: 'Моя́ бабу́ся жила́ в селі́.'
+            distractors: ['жив', 'село́']
+
+          - id: memories-09
+            type: translate
+            from: en
+            prompt: "I don't remember."
+            answers: ['[Я |]не па́мʼятаю.']
+
+          - id: memories-10
+            type: translate
+            from: uk
+            prompt: 'Коли́сь тут була́ рі́чка.'
+            answers:
+                [
+                    'There [was|used to be] a river here once.',
+                    'Once there was a river here.',
+                    'There used to be a river here.',
+                    'At one time there was a river here.',
+                ]
+
+          - id: memories-11
+            type: choose
+            from: en
+            prompt: 'My mum used to tell me about Ukraine.'
+            choices:
+                [
+                    'Ма́ма розповіда́ла мені́ про Украї́ну.',
+                    'Ма́ма розповісти́ мені́ про Украї́ну.',
+                    'Ма́ма розповіда́ла мені́ про Ло́ндон.',
+                ]
+            answer: 'Ма́ма розповіда́ла мені́ про Украї́ну.'
+
+          - id: memories-12
+            type: speak
+            text: 'У ме́не було́ щасли́ве дити́нство.'
+            translation: 'I had a happy childhood.'
+
+reading:
+    title: 'Мій пе́рший мі́сяць у Ки́єві'
+    text: |
+        Приві́т! Мене́ звуть Е́мма, я з Ло́ндона. Я вже два ро́ки вивча́ю украї́нську мо́ву, а мі́сяць тому́ я впе́рше приї́хала в Украї́ну.
+        У Ки́єві живу́ть мої́ дру́зі Оле́на і Тара́с. Ми познайо́милися сім ро́ків тому́ в Ло́ндоні, коли́ Тара́с там працюва́в. Ми дру́жимо вже ду́же до́вго, але́ в Ки́єві я ра́ніше ніко́ли не була́. Тепе́р я живу́ тут, у ти́хій кварти́рі в це́нтрі, і працю́ю вдо́ма.
+        За цей мі́сяць я ба́чила ду́же бага́то. Я ходи́ла в музе́ї, гуля́ла в па́рках і ба́чила Дніпро́ вдень і вночі́. Я впе́рше спро́бувала са́ло і борщ з пампу́шками. Борщ я ї́ла і ра́ніше, в Ло́ндоні, а са́ло — ні. Тепе́р я ду́же люблю́ са́ло!
+        Мину́лого ти́жня ми з Оле́ною і Тара́сом ї́здили до Льво́ва. Там живе́ моя́ по́друга Окса́на. Ра́ніше я ма́йже нічо́го не зна́ла про Львів, а тепе́р це моє́ улю́блене мі́сто! Ми ці́лий день гуля́ли в це́нтрі, а вве́чері ї́ли варе́ники в мале́нькому кафе́. Була́ о́сінь, і мі́сто було́ ду́же га́рне.
+        Тут я щодня́ розмовля́ю украї́нською: у кафе́, у магази́ні, на ри́нку. Лю́ди мене́ вже розумі́ють!
+        Я па́мʼятаю, як у дити́нстві ма́ма розповіда́ла мені́ про Украї́ну. Її́ бабу́ся була́ з Полта́ви. Тоді́ я ще не зна́ла, що коли́сь бу́ду жи́ти в Ки́єві.
+        А ви коли́сь були́ в Украї́ні?
+
+test:
+    - id: experiences-test-01
+      type: choose
+      prompt: 'Ти коли́сь ї́ла варе́ники?'
+      choices: ['Are you eating varenyky now?', 'Have you ever eaten varenyky?', 'Will you ever eat varenyky?']
+      answer: 'Have you ever eaten varenyky?'
+
+    - id: experiences-test-02
+      type: gap
+      text: 'Ми познайо́милися пʼять ро́ків ___.'
+      translation: 'We met five years ago.'
+      choices: ['ра́зів', 'ще', 'тому́']
+      answers: ['тому́']
+
+    - id: experiences-test-03
+      type: translate
+      from: uk
+      prompt: 'Я вже рік живу́ у Льво́ві.'
+      answers:
+          [
+              'I have [been living|lived] in Lviv for a year.',
+              'I have been in Lviv for a year.',
+              'For a year I have [been living|lived] in Lviv.',
+          ]
+
+    - id: experiences-test-04
+      type: translate
+      from: en
+      prompt: "I've never seen the sea. (a woman speaking)"
+      answers: ['Я ніко́ли не ба́чила мо́ря.', 'Я ніко́ли не ба́чила мо́ре.', 'Мо́ря я ніко́ли не ба́чила.']
+
+    - id: experiences-test-05
+      type: gap
+      text: 'Вона́ ___ вече́рю за годи́ну.'
+      translation: 'She made dinner in an hour.'
+      choices: ['приготува́ла', 'готува́ла', 'приготува́в']
+      answers: ['приготува́ла']
+
+    - id: experiences-test-06
+      type: listen
+      mode: pick
+      text: 'Скі́льки ра́зів ти був у Ки́єві?'
+      translation: 'How many times have you been to Kyiv?'
+      choices: ['Скі́льки ро́ків ти був у Ки́єві?', 'Скі́льки ра́зів ти був у Ки́єві?', 'Коли́ ти був у Ки́єві?']
+
+    - id: experiences-test-07
+      type: build
+      from: en
+      prompt: 'I remember this day.'
+      answer: 'Я па́мʼятаю цей день.'
+      answers: ['Цей день я па́мʼятаю.']
+      distractors: ['па́мʼятаєш', 'цю']
+
+    - id: experiences-test-08
+      type: choose
+      from: en
+      prompt: 'As a child I lived in Poltava. (a man speaking)'
+      choices: ['У дити́нстві я жила́ в Полта́ві.', 'Тепе́р я живу́ в Полта́ві.', 'У дити́нстві я жив у Полта́ві.']
+      answer: 'У дити́нстві я жив у Полта́ві.'
+
+    - id: experiences-test-09
+      type: translate
+      from: uk
+      prompt: 'Він ці́лий ве́чір диви́вся фі́льми.'
+      answers:
+          [
+              'He [watched|was watching] films all evening.',
+              'He [watched|was watching] films the whole evening.',
+              'All evening he [watched|was watching] films.',
+          ]
+
+    - id: experiences-test-10
+      type: listen
+      mode: type
+      text: 'Я впе́рше в Украї́ні.'
+      translation: "It's my first time in Ukraine."
+
+    - id: experiences-test-11
+      type: translate
+      from: en
+      prompt: 'She came to Kyiv a month ago.'
+      answers:
+          [
+              'Вона́ приї́хала в Ки́їв мі́сяць тому́.',
+              'Вона́ приї́хала до Ки́єва мі́сяць тому́.',
+              'Мі́сяць тому́ вона́ приї́хала в Ки́їв.',
+              'Мі́сяць тому́ вона́ приї́хала до Ки́єва.',
+          ]
