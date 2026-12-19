@@ -1,0 +1,848 @@
+id: if-only
+title: Souhaits et hypothèses
+description: >-
+    Dire ce qu’on voudrait et ce qu’on ferait, demander poliment, et imaginer ce qui se passerait si
+    les choses étaient différentes.
+cefr: B1
+words:
+    - { text: би, gloss: 'particule du conditionnel (avec le passé : я хоті́в би, je voudrais)' }
+    - { text: б, gloss: 'particule du conditionnel (après une voyelle : я б хоті́ла)', lemma: би }
+    - { text: хоті́в, gloss: voulait ; a voulu (un homme), lemma: хоті́ти }
+    - { text: хоті́ла, gloss: voulait ; a voulu (une femme), lemma: хоті́ти }
+    - { text: хоті́ли, gloss: voulaient ; ont voulu (plusieurs personnes), lemma: хоті́ти }
+    - { text: сто́лик, gloss: 'table (au café, au restaurant) ; petite table' }
+    - { text: двох, gloss: 'deux (génitif : на двох, pour deux)' }
+    - { text: ще одну́, gloss: 'encore un ; un autre (avec un mot féminin, complément)' }
+    - { text: бі́ля, gloss: près de ; à côté de }
+    - { text: міг, gloss: pouvait ; a pu (un homme), lemma: могти́ }
+    - { text: могла́, gloss: pouvait ; a pu (une femme), lemma: могти́ }
+    - { text: могли́, gloss: pouvaient ; ont pu (plusieurs personnes ; vouvoiement), lemma: могти́ }
+    - { text: бу́дьте, gloss: soyez, lemma: бу́ти }
+    - { text: ласка́вий, gloss: aimable ; doux ; tendre }
+    - {
+          text: ласка́ві,
+          gloss: 'aimables (avec un mot au pluriel ; бу́дьте ласка́ві, soyez assez aimable)',
+          lemma: ласка́вий,
+      }
+    - { text: відкри́ти, gloss: ouvrir }
+    - { text: зачини́ти, gloss: fermer }
+    - { text: поясни́ти, gloss: expliquer }
+    - { text: повтори́ти, gloss: répéter }
+    - { text: две́рі, gloss: porte ; portes }
+    - { text: зачині́ть, gloss: fermez, lemma: зачини́ти }
+    - { text: повтори́в, gloss: a répété (un homme), lemma: повтори́ти }
+    - { text: повто́рюю, gloss: je répète, lemma: повто́рювати }
+    - { text: повто́рювати, gloss: répéter (plusieurs fois) }
+    - { text: відчини́ти, gloss: 'ouvrir (une porte, une fenêtre)' }
+    - { text: відчині́ть, gloss: 'ouvrez (une porte, une fenêtre)', lemma: відчини́ти }
+    - { text: відкри́йте, gloss: ouvrez, lemma: відкри́ти }
+    - { text: відкри́й, gloss: ouvre, lemma: відкри́ти }
+    - { text: тво́єму, gloss: 'ton (après на, у ; avec un mot masculin ou neutre)', lemma: твій }
+    - { text: мі́сці, gloss: 'place (après на, у : на тво́єму мі́сці, à ta place)', lemma: мі́сце }
+    - { text: із, gloss: avec ; de (entre deux consonnes) }
+    - { text: задово́ленням, gloss: 'plaisir (après з : із задово́ленням, avec plaisir)', lemma: задово́лення }
+    - { text: задово́лення, gloss: plaisir ; satisfaction }
+    - { text: сказа́ла, gloss: a dit (une femme), lemma: сказа́ти }
+    - { text: сказа́в, gloss: a dit (un homme), lemma: сказа́ти }
+    - { text: моє́му, gloss: 'mon (après на, у ; avec un mot masculin ou neutre)', lemma: мій }
+    - { text: піду́, gloss: j’irai (à pied), lemma: піти́ }
+    - { text: пі́деш, gloss: tu iras (à pied), lemma: піти́ }
+    - { text: ска́жеш, gloss: tu diras, lemma: сказа́ти }
+    - { text: допомо́же, gloss: aidera (il ; elle), lemma: допомогти́ }
+    - { text: відпочи́в, gloss: s’est reposé (un homme), lemma: відпочи́ти }
+    - { text: відпочи́ла, gloss: s’est reposée (une femme), lemma: відпочи́ти }
+    - { text: якби́, gloss: 'si (pour ce qui n’est pas réel : якби́ я знав, si je savais)' }
+    - { text: ма́ла, gloss: avait (une femme), lemma: ма́ти }
+    - { text: мав, gloss: avait (un homme), lemma: ма́ти }
+    - { text: ма́ли, gloss: avaient (plusieurs personnes), lemma: ма́ти }
+    - { text: знав, gloss: savait ; connaissait (un homme), lemma: зна́ти }
+    - { text: гро́ші, gloss: argent }
+    - { text: маши́ну, gloss: voiture (complément), lemma: маши́на }
+    - { text: ма́ємо, gloss: nous avons, lemma: ма́ти }
+    - { text: вивча́ла, gloss: étudiait ; apprenait (une femme), lemma: вивча́ти }
+    - { text: зна́є, gloss: sait ; connaît (il ; elle), lemma: зна́ти }
+    - { text: гроше́й, gloss: argent (génitif), lemma: гро́ші }
+    - { text: при́йду, gloss: je viendrai (à pied), lemma: прийти́ }
+    - { text: ска́жу, gloss: je dirai, lemma: сказа́ти }
+    - { text: подорожува́ти, gloss: voyager }
+    - { text: подорожува́ли, gloss: voyageaient ; ont voyagé (plusieurs personnes), lemma: подорожува́ти }
+    - { text: подорожува́в, gloss: voyageait ; a voyagé (un homme), lemma: подорожува́ти }
+    - { text: подорожува́ла, gloss: voyageait ; a voyagé (une femme), lemma: подорожува́ти }
+    - { text: мрі́я, gloss: rêve (un souhait) }
+    - { text: мрі́яти, gloss: rêver (de) }
+    - { text: мрі́ю, gloss: je rêve ; rêve (complément), lemma: мрі́яти }
+    - { text: мрі́єш, gloss: tu rêves, lemma: мрі́яти }
+    - { text: мрі́яла, gloss: rêvait (une femme), lemma: мрі́яти }
+    - { text: ви́грати, gloss: gagner }
+    - { text: ви́грав, gloss: a gagné (un homme), lemma: ви́грати }
+    - { text: ви́грала, gloss: a gagné (une femme), lemma: ви́грати }
+    - { text: мільйо́н, gloss: un million }
+    - { text: лотере́ю, gloss: loterie (complément), lemma: лотере́я }
+    - { text: лотере́я, gloss: loterie }
+    - { text: сві́том, gloss: 'monde (après подорожува́ти : faire le tour du monde)', lemma: світ }
+    - { text: вла́сний, gloss: 'propre (à soi : ma propre maison)' }
+    - { text: вла́сне, gloss: propre (avec un mot neutre), lemma: вла́сний }
+    - { text: ста́ти, gloss: devenir }
+    - { text: ста́ла, gloss: est devenue (une femme), lemma: ста́ти }
+    - { text: ви́граю, gloss: je gagnerai, lemma: ви́грати }
+    - { text: подорожу́ю, gloss: je voyage, lemma: подорожува́ти }
+    - { text: по́дорож, gloss: voyage }
+    - { text: ви́грали, gloss: ont gagné (plusieurs personnes), lemma: ви́грати }
+    - { text: пита́ти, gloss: demander }
+    - { text: пита́є, gloss: demande (il ; elle), lemma: пита́ти }
+    - { text: до́лар, gloss: dollar }
+    - { text: до́ларів, gloss: dollars (génitif), lemma: до́лар }
+    - { text: смія́тися, gloss: rire }
+    - { text: смі́ється, gloss: rit (il ; elle), lemma: смія́тися }
+    - { text: смію́ться, gloss: ils rient ; elles rient, lemma: смія́тися }
+    - { text: напри́клад, gloss: par exemple }
+    - { text: мале́ньку, gloss: 'petite (avec un mot féminin, complément)', lemma: мале́нький }
+    - { text: діте́й, gloss: enfants (génitif), lemma: дити́на }
+    - { text: да́вня, gloss: vieille ; de longue date (avec un mot féminin), lemma: да́вній }
+    - { text: да́вній, gloss: ancien ; de longue date }
+    - { text: украї́нськими, gloss: ukrainiens (instrumental pluriel), lemma: украї́нський }
+    - { text: украї́нський, gloss: ukrainien (des choses) }
+    - { text: англі́йськими, gloss: anglais (instrumental pluriel), lemma: англі́йський }
+    - { text: англі́йський, gloss: anglais (des choses) }
+    - { text: сніда́нками, gloss: petits-déjeuners (après з), lemma: сніда́нок }
+    - { text: сні́дав, gloss: prenait le petit-déjeuner (un homme), lemma: сні́дати }
+    - { text: мільйо́ном, gloss: un million (après з), lemma: мільйо́н }
+    - { text: соба́ку, gloss: chien (complément), lemma: соба́ка }
+    - {
+          text: вели́кого,
+          gloss: 'grand (complément, avec un mot masculin désignant un être vivant ; génitif)',
+          lemma: вели́кий,
+      }
+    - { text: до́брого, gloss: 'gentil ; bon (complément, avec un mot masculin désignant un être vivant ;
+              génitif)', lemma: до́брий }
+    - { text: вигра́вати, gloss: gagner (souvent ; être en train de gagner) }
+    - { text: зали́шилася, gloss: est restée (une femme), lemma: зали́шитися }
+    - { text: зроби́ли, gloss: ont fait (plusieurs personnes), lemma: зроби́ти }
+    - { text: рі́чки, gloss: rivière (génitif), lemma: рі́чка }
+    - { text: відкри́ла, gloss: a ouvert (une femme), lemma: відкри́ти }
+    - { text: вла́сну, gloss: 'propre (avec un mot féminin, complément)', lemma: вла́сний }
+lessons:
+    - id: would-like
+      title: Je voudrais…
+      tip: >-
+          Le conditionnel, c’est tout simplement le passé avec би : Я хоті́ла б ка́ву, « je voudrais un
+          café » (une femme) ; Я б хоті́в забронюва́ти сто́лик, « je voudrais réserver une table » (un homme).
+          Le passé s’accorde donc en genre, même au conditionnel. Би devient б après une voyelle. Il se
+          place après le verbe ou en début de phrase : Я б хоті́ла et Я хоті́ла б veulent dire la même chose.
+      words: [би, б, хоті́в, хоті́ла, хоті́ли, сто́лик, двох, ще одну́, бі́ля]
+      exercises:
+          - id: would-like-01
+            type: choose
+            prompt: Я хоті́ла б ка́ву, будь ла́ска.
+            choices: [
+                    'Je voudrais un café, s’il vous plaît.',
+                    'Hier, je voulais un café.',
+                    'Demain, je prendrai
+                    un café.',
+                ]
+            answer: Je voudrais un café, s’il vous plaît.
+          - id: would-like-02
+            type: gap
+            text: Я б ___ забронюва́ти сто́лик на двох.
+            translation: Je voudrais réserver une table pour deux. (c’est un homme qui parle)
+            choices: [хоті́ла, хоті́в, хо́чу]
+            answers: [хоті́в]
+          - id: would-like-03
+            type: gap
+            text: Ми ___ б поба́чити Карпа́ти.
+            translation: Nous voudrions voir les Carpates.
+            choices: [хоті́в, хо́чемо, хоті́ли]
+            answers: [хоті́ли]
+          - id: would-like-04
+            type: match
+            pairs:
+                - [би, particule du conditionnel]
+                - [хоті́в би, je voudrais]
+                - [сто́лик, table (au café)]
+                - [на двох, pour deux]
+                - [ще одну́, 'encore un, un autre']
+          - id: would-like-05
+            type: translate
+            from: uk
+            prompt: Я хоті́в би ще одну́ ка́ву.
+            answers:
+                [
+                    Je voudrais encore un café.,
+                    Je voudrais un autre café.,
+                    J’aimerais encore un café.,
+                    J’aimerais un autre café.,
+                    Je prendrais bien encore un café.,
+                ]
+          - id: would-like-06
+            type: translate
+            from: fr
+            prompt: Je voudrais réserver un hôtel. (c’est une femme qui parle)
+            answers: [
+                    Я хоті́ла б забронюва́ти готе́ль.,
+                    Я б хоті́ла забронюва́ти готе́ль.,
+                    Хоті́ла б забронюва́ти
+                    готе́ль.,
+                ]
+          - id: would-like-07
+            type: listen
+            mode: pick
+            text: Ми хоті́ли б сто́лик на ву́лиці.
+            translation: Nous voudrions une table en terrasse.
+            choices: [
+                    Ми хоті́ли б сто́лик на ву́лиці.,
+                    Ми хоті́ли сто́лик на ву́лиці.,
+                    Ми хоті́ли б сто́лик
+                    на двох.,
+                ]
+          - id: would-like-08
+            type: build
+            from: fr
+            prompt: Elle aimerait vivre à Lviv.
+            answer: Вона́ хоті́ла б жи́ти у Льво́ві.
+            answers: [Вона́ б хоті́ла жи́ти у Льво́ві.]
+            distractors: [хо́че, хоті́в]
+          - id: would-like-09
+            type: translate
+            from: fr
+            prompt: Que voudriez-vous ? (vouvoiement)
+            answers: ['Що б ви хоті́ли?', 'Що ви хоті́ли б?']
+          - id: would-like-10
+            type: translate
+            from: uk
+            prompt: Я хоті́ла б жи́ти бі́ля мо́ря.
+            answers: [
+                    J’aimerais vivre au bord de la mer.,
+                    '[J’aimerais|Je voudrais] vivre [au bord de la
+                    mer|près de la mer|à côté de la mer].',
+                    '[J’aimerais|Je voudrais] habiter [au bord de la mer|près
+                    de la mer].',
+                ]
+          - id: would-like-11
+            type: choose
+            from: fr
+            prompt: Je voudrais me reposer. (c’est un homme qui parle)
+            choices: [Я хоті́ла б відпочи́ти., Я хоті́в би відпочи́ти., Я хо́чу відпочива́ти.]
+            answer: Я хоті́в би відпочи́ти.
+          - id: would-like-12
+            type: speak
+            text: Я б хоті́ла поба́чити Оде́су.
+            translation: J’aimerais voir Odessa.
+            answers: [Я б хоті́в поба́чити Оде́су.]
+    - id: could-you
+      title: Pourriez-vous… ?
+      tip: >-
+          Une demande est plus polie sous forme de question avec не et le conditionnel, exactement comme
+          « vous ne pourriez pas… ? » : Ви не могли́ б допомогти́?, « vous ne pourriez pas m’aider ? » ;
+          à un ami, Ти не міг би…? ou Ти не могла́ б…?. Au passé, могти́ fait міг, могла́, могли́. Бу́дьте
+          ласка́ві, « soyez assez aimable », est un « s’il vous plaît » très poli.
+      words:
+          [
+              міг,
+              могла́,
+              могли́,
+              бу́дьте,
+              ласка́вий,
+              ласка́ві,
+              відкри́ти,
+              зачини́ти,
+              поясни́ти,
+              повтори́ти,
+              две́рі,
+              зачині́ть,
+              повтори́в,
+              повто́рюю,
+              повто́рювати,
+              відчини́ти,
+              відчині́ть,
+              відкри́йте,
+              відкри́й,
+          ]
+      exercises:
+          - id: could-you-01
+            type: choose
+            prompt: Ви не могли́ б мені́ допомогти́?
+            choices: ['Vous m’avez aidé ?', 'Je peux vous aider ?', 'Vous pourriez m’aider ?']
+            answer: Vous pourriez m’aider ?
+          - id: could-you-02
+            type: gap
+            text: Ти не ___ б відкри́ти вікно́?
+            translation: Tu pourrais ouvrir la fenêtre ? (à un ami)
+            choices: [міг, могла́, могли́]
+            answers: [міг]
+          - id: could-you-03
+            type: gap
+            text: Ви не могли́ б ___ ще раз?
+            translation: Vous pourriez répéter encore une fois ?
+            choices: [повтори́в, повтори́ти, повто́рюю]
+            answers: [повтори́ти]
+          - id: could-you-04
+            type: match
+            pairs:
+                - [відкри́ти, ouvrir]
+                - [зачини́ти, fermer]
+                - [поясни́ти, expliquer]
+                - [повтори́ти, répéter]
+                - [бу́дьте ласка́ві, soyez assez aimable]
+          - id: could-you-05
+            type: translate
+            from: uk
+            prompt: Бу́дьте ласка́ві, зачині́ть две́рі.
+            answers:
+                [
+                    'Fermez la porte, s’il vous plaît.',
+                    'Auriez-vous l’amabilité de fermer la porte ?',
+                    Soyez assez aimable pour fermer la porte.,
+                    'Pourriez-vous fermer la porte, s’il vous plaît ?',
+                    'Soyez gentil, fermez la porte.',
+                    Ayez l’amabilité de fermer la porte.,
+                ]
+          - id: could-you-06
+            type: translate
+            from: fr
+            prompt: Vous pourriez l’expliquer encore une fois ? (vouvoiement)
+            answers: [
+                    'Ви не могли́ б поясни́ти ще раз?',
+                    'Чи не могли́ б ви поясни́ти ще раз?',
+                    'Ви не могли́
+                    б ще раз поясни́ти?',
+                    'Ви не могли́ б поясни́ти це ще раз?',
+                ]
+          - id: could-you-07
+            type: listen
+            mode: pick
+            text: Ти не могла́ б говори́ти пові́льніше?
+            translation: Tu pourrais parler plus lentement ?
+            choices: [
+                    'Ти не могла́ б говори́ти шви́дше?',
+                    'Ти не міг би говори́ти пові́льніше?',
+                    'Ти не могла́
+                    б говори́ти пові́льніше?',
+                ]
+          - id: could-you-08
+            type: build
+            from: fr
+            prompt: Tu pourrais m’appeler demain ? (à une amie)
+            answer: Ти не могла́ б зателефонува́ти мені́ за́втра?
+            answers:
+                [
+                    'Ти не могла́ б мені́ зателефонува́ти за́втра?',
+                    'Ти не могла́ б за́втра мені́ зателефонува́ти?',
+                    'Ти не могла́ б за́втра зателефонува́ти мені́?',
+                ]
+            distractors: [міг, зателефону́й]
+          - id: could-you-09
+            type: translate
+            from: fr
+            prompt: Pourriez-vous ouvrir la fenêtre, s’il vous plaît ? (vouvoiement)
+            answers: [
+                    'Ви не могли́ б відкри́ти вікно́?',
+                    'Відчині́ть, будь ла́ска, вікно́.',
+                    'Відкри́йте,
+                    будь ла́ска, вікно́.',
+                    'Ви не могли́ б відчини́ти вікно́?',
+                ]
+          - id: could-you-10
+            type: translate
+            from: uk
+            prompt: Вчо́ра я не могла́ прийти́.
+            answers: [
+                    'Hier, je n’ai pas pu venir.',
+                    Je n’ai pas pu venir hier.,
+                    'Hier, je ne pouvais pas
+                    venir.',
+                    'Hier, je n’ai pas pu passer.',
+                ]
+          - id: could-you-11
+            type: choose
+            from: fr
+            prompt: Tu pourrais répéter ? (à un ami)
+            choices: ['Ти не міг би повтори́ти?', 'Ти не могла́ б повтори́ти?', 'Ти не мо́жеш повтори́ти?']
+            answer: Ти не міг би повтори́ти?
+          - { id: could-you-12, type: speak, text: 'Бу́дьте ласка́ві, допоможі́ть мені́.', translation: Soyez
+                    assez aimable pour m’aider. }
+    - id: would-do
+      title: Que ferais-tu ?
+      tip: >-
+          Tout verbe prend би de la même façon : Я б пої́хала в Оде́су, « j’irais à Odessa » ; Що б ти зроби́в?,
+          « que ferais-tu ? ». На тво́єму мі́сці я б…, « à ta place, je… », donne un conseil. Із задово́ленням,
+          « avec plaisir », c’est la façon de dire « volontiers » : Я б із задово́ленням пішо́в, « j’irais
+          volontiers ».
+      words:
+          [
+              тво́єму,
+              мі́сці,
+              із,
+              задово́ленням,
+              задово́лення,
+              сказа́ла,
+              сказа́в,
+              моє́му,
+              піду́,
+              пі́деш,
+              ска́жеш,
+              допомо́же,
+              відпочи́в,
+              відпочи́ла,
+          ]
+      exercises:
+          - id: would-do-01
+            type: choose
+            prompt: Що б ти зроби́в на моє́му мі́сці?
+            choices: [
+                    'Qu’est-ce que tu as fait chez moi ?',
+                    'Qu’est-ce que tu ferais à ma place ?',
+                    'Qu’est-ce
+                    que tu feras à ma place ?',
+                ]
+            answer: Qu’est-ce que tu ferais à ma place ?
+          - id: would-do-02
+            type: gap
+            text: На тво́єму мі́сці я б ___ додо́му.
+            translation: À ta place, je rentrerais à la maison. (c’est une femme qui parle)
+            choices: [піду́, іти́, пішла́]
+            answers: [пішла́]
+          - id: would-do-03
+            type: gap
+            text: Ти пі́деш з на́ми в кіно́? — Із ___!
+            translation: Tu viens au cinéma avec nous ? — Avec plaisir !
+            choices: [задово́ленням, задово́лення]
+            answers: [задово́ленням]
+          - id: would-do-04
+            type: match
+            pairs:
+                - [на тво́єму мі́сці, à ta place]
+                - [із задово́ленням, avec plaisir]
+                - [би, particule du conditionnel]
+                - [сказа́ти, dire]
+                - [мі́сце, place]
+          - id: would-do-05
+            type: translate
+            from: uk
+            prompt: Я б пої́хала в го́ри, але́ в ме́не нема́є ча́су.
+            answers: [
+                    'J’irais bien à la montagne, mais je n’ai pas le temps.',
+                    '[J’irais|J’aimerais aller]
+                    à la montagne, mais je n’ai pas le temps.',
+                    'J’irais à la montagne, mais je n’ai pas de temps.',
+                    'J’irais bien à la montagne, mais je n’ai pas de temps.',
+                ]
+          - id: would-do-06
+            type: translate
+            from: fr
+            prompt: J’achèterais cette robe. (c’est une femme qui parle)
+            answers: [Я б купи́ла цю су́кню., Я купи́ла б цю су́кню., Я б цю су́кню купи́ла.]
+          - id: would-do-07
+            type: listen
+            mode: pick
+            text: Я б із задово́ленням пішо́в.
+            translation: J’irais volontiers.
+            choices: [Я із задово́ленням піду́., Я б із задово́ленням пішо́в., Я б із задово́ленням пої́хав.]
+          - id: would-do-08
+            type: build
+            from: fr
+            prompt: Qu’est-ce que tu dirais ? (à une amie)
+            answer: Що б ти сказа́ла?
+            answers: ['Що ти сказа́ла б?']
+            distractors: [сказа́в, ска́жеш]
+          - id: would-do-09
+            type: translate
+            from: fr
+            prompt: À ta place, je l’appellerais. (c’est un homme qui parle)
+            answers:
+                [
+                    На тво́єму мі́сці я б йому́ зателефонува́в.,
+                    На тво́єму мі́сці я б зателефонува́в йому́.,
+                    Я б на тво́єму мі́сці йому́ зателефонува́в.,
+                ]
+          - id: would-do-10
+            type: translate
+            from: uk
+            prompt: Він сказа́в, що із задово́ленням допомо́же.
+            answers: [
+                    Il a dit qu’il aiderait avec plaisir.,
+                    Il a dit qu’il aiderait volontiers.,
+                    'Il a dit
+                    qu’il [serait ravi|serait content] d’aider.',
+                    Il a dit qu’il nous aiderait avec plaisir.,
+                    'Il a dit qu’il [m’aiderait|nous aiderait] volontiers.',
+                ]
+          - id: would-do-11
+            type: choose
+            from: fr
+            prompt: Nous irions à la mer.
+            choices: [Ми пої́хали на мо́ре., Ми пої́демо на мо́ре., Ми б пої́хали на мо́ре.]
+            answer: Ми б пої́хали на мо́ре.
+          - id: would-do-12
+            type: speak
+            text: На тво́єму мі́сці я б відпочи́в.
+            translation: À ta place, je me reposerais.
+            answers: [На тво́єму мі́сці я б відпочи́ла.]
+    - id: if-i-had
+      title: Si j’avais le temps
+      tip: >-
+          Якби́ (en un mot) veut dire « si » pour ce qui n’est pas réel : Якби́ я ма́ла час, я б бі́льше
+          чита́ла, « si j’avais le temps, je lirais plus ». Là où le français met l’imparfait après « si »
+          et le conditionnel ensuite, l’ukrainien met le passé dans les deux moitiés, et б dans la seconde.
+          La même phrase vaut pour le passé : Якби́ ти сказа́в, я б прийшла́, « si tu me l’avais dit, je
+          serais venue ». Pas de plus-que-parfait à apprendre ! Якщо́ reste pour les conditions réelles.
+      words:
+          [
+              якби́,
+              ма́ла,
+              мав,
+              ма́ли,
+              знав,
+              гро́ші,
+              маши́ну,
+              ма́ємо,
+              вивча́ла,
+              зна́є,
+              гроше́й,
+              при́йду,
+              ска́жу,
+              подорожува́ти,
+              подорожува́ли,
+              подорожува́в,
+              подорожува́ла,
+          ]
+      exercises:
+          - id: if-i-had-01
+            type: choose
+            prompt: Якби́ я мав гро́ші, я б купи́в маши́ну.
+            choices: [
+                    'Si j’avais de l’argent, j’achèterais une voiture.',
+                    'Si j’ai de l’argent, j’achèterai
+                    une voiture.',
+                    'J’avais de l’argent, alors j’ai acheté une voiture.',
+                ]
+            answer: Si j’avais de l’argent, j’achèterais une voiture.
+          - id: if-i-had-02
+            type: gap
+            text: ___ я знав, я б тобі́ сказа́в.
+            translation: Si j’avais su, je te l’aurais dit.
+            choices: [Якщо́, Якби́, Коли́]
+            answers: [Якби́]
+          - id: if-i-had-03
+            type: gap
+            text: Якби́ ми ___ час, ми б пої́хали до вас.
+            translation: Si nous avions le temps, nous viendrions vous voir.
+            choices: [ма́ємо, мав, ма́ли]
+            answers: [ма́ли]
+          - id: if-i-had-04
+            type: match
+            pairs:
+                - [якби́, si (irréel)]
+                - [якщо́, si (réel)]
+                - [гро́ші, argent]
+                - [ма́ти, avoir]
+                - [знав, savait]
+          - id: if-i-had-05
+            type: translate
+            from: uk
+            prompt: Якби́ не дощ, ми б пішли́ гуля́ти.
+            answers: [
+                    'S’il ne pleuvait pas, nous irions nous promener.',
+                    'Sans la pluie, nous irions nous
+                    promener.',
+                    'Sans la pluie, nous serions allés nous promener.',
+                    'S’il n’avait pas plu, nous
+                    serions allés nous promener.',
+                    '[S’il ne pleuvait pas|Sans la pluie], on irait se promener.',
+                    '[S’il n’avait pas plu|Sans la pluie], on serait allés se promener.',
+                ]
+          - id: if-i-had-06
+            type: translate
+            from: fr
+            prompt: Si j’avais le temps, je lirais plus. (c’est une femme qui parle)
+            answers:
+                [
+                    'Якби́ я ма́ла час, я б бі́льше чита́ла.',
+                    'Якби́ в ме́не був час, я б бі́льше чита́ла.',
+                    'Якби́ я ма́ла час, я чита́ла б бі́льше.',
+                    'Якби́ я ма́ла час, я б чита́ла бі́льше.',
+                ]
+          - id: if-i-had-07
+            type: listen
+            mode: pick
+            text: Якби́ ти сказа́в, я б прийшла́.
+            translation: Si tu me l’avais dit, je serais venue.
+            choices: [
+                    'Якби́ ти сказа́в, я б прийшла́.',
+                    'Якщо́ ти ска́жеш, я при́йду.',
+                    'Якби́ ти сказа́ла,
+                    я б прийшо́в.',
+                ]
+          - id: if-i-had-08
+            type: build
+            from: fr
+            prompt: Si je savais, je te le dirais. (c’est un homme qui parle)
+            answer: Якби́ я знав, я б тобі́ сказа́в.
+            answers: ['Якби́ я знав, я б сказа́в тобі́.']
+            distractors: [зна́ю, ска́жу]
+          - id: if-i-had-09
+            type: translate
+            from: fr
+            prompt: Si nous avions de l’argent, nous voyagerions.
+            answers:
+                [
+                    'Якби́ ми ма́ли гро́ші, ми б подорожува́ли.',
+                    'Якби́ в нас були́ гро́ші, ми б подорожува́ли.',
+                    'Якби́ у нас були́ гро́ші, ми б подорожува́ли.',
+                ]
+          - id: if-i-had-10
+            type: translate
+            from: uk
+            prompt: Якби́ в ме́не було́ бі́льше ча́су, я б вивча́ла ще одну́ мо́ву.
+            answers: [
+                    'Si j’avais plus de temps, j’apprendrais une autre langue.',
+                    'Si j’avais plus de temps,
+                    j’apprendrais encore une langue.',
+                    'Si j’avais davantage de temps, j’apprendrais une autre
+                    langue.',
+                    'Si j’avais plus de temps, j’étudierais une autre langue.',
+                ]
+          - id: if-i-had-11
+            type: choose
+            from: fr
+            prompt: S’il savait…
+            choices: [Якщо́ він зна́є…, Якби́ він знав…, Якби́ він зна́є…]
+            answer: Якби́ він знав…
+          - id: if-i-had-12
+            type: speak
+            text: Якби́ я мав гро́ші, я б подорожува́в.
+            translation: Si j’avais de l’argent, je voyagerais.
+            answers: ['Якби́ я ма́ла гро́ші, я б подорожува́ла.']
+    - id: dreams
+      title: Les rêves
+      tip: >-
+          Мрі́яти, « rêver (de) », se conjugue я мрі́ю, ти мрі́єш ; мрі́ю est aussi « le rêve » comme complément :
+          Це моя́ мрі́я. « Rêver de » se dit avec про : Я мрі́ю про вла́сний буди́нок, « je rêve d’avoir
+          ma propre maison ». Мрі́я est le rêve qu’on souhaite ; celui de la nuit, c’est сон. Ста́ти, « devenir »,
+          prend l’instrumental, comme les métiers avec працюва́ти : Вона́ хо́че ста́ти лі́каркою.
+      words:
+          [
+              мрі́я,
+              мрі́яти,
+              мрі́ю,
+              мрі́єш,
+              мрі́яла,
+              ви́грати,
+              ви́грав,
+              ви́грала,
+              мільйо́н,
+              лотере́ю,
+              лотере́я,
+              сві́том,
+              вла́сний,
+              вла́сне,
+              ста́ти,
+              ста́ла,
+              ви́граю,
+              подорожу́ю,
+              по́дорож,
+              ви́грали,
+              пита́ти,
+              пита́є,
+              до́лар,
+              до́ларів,
+              смія́тися,
+              смі́ється,
+              смію́ться,
+              напри́клад,
+              мале́ньку,
+              діте́й,
+              да́вня,
+              да́вній,
+              украї́нськими,
+              украї́нський,
+              англі́йськими,
+              англі́йський,
+              сніда́нками,
+              сні́дав,
+              мільйо́ном,
+              соба́ку,
+              вели́кого,
+              до́брого,
+              вигра́вати,
+              зали́шилася,
+              зроби́ли,
+              рі́чки,
+              відкри́ла,
+              вла́сну,
+          ]
+      exercises:
+          - id: dreams-01
+            type: choose
+            prompt: Це моя́ мрі́я!
+            choices: [C’est mon idée !, C’est ma sœur !, C’est mon rêve !]
+            answer: C’est mon rêve !
+          - id: dreams-02
+            type: gap
+            text: Я ___ про вла́сний буди́нок.
+            translation: Je rêve d’avoir ma propre maison.
+            choices: [мрі́ю, мрі́я, мрі́єш]
+            answers: [мрі́ю]
+          - id: dreams-03
+            type: gap
+            text: Вона́ хо́че ста́ти ___.
+            translation: Elle veut devenir médecin.
+            choices: [лі́карка, лі́каркою, лі́карем]
+            answers: [лі́каркою]
+          - id: dreams-04
+            type: match
+            pairs:
+                - [мрі́я, rêve]
+                - [ви́грати, gagner]
+                - [мільйо́н, un million]
+                - [вла́сний, propre (à soi)]
+                - [ста́ти, devenir]
+          - id: dreams-05
+            type: translate
+            from: uk
+            prompt: У дити́нстві я мрі́яла ста́ти вчи́телькою.
+            answers:
+                - Enfant, je rêvais de devenir institutrice.
+                - >-
+                    [Enfant|Petite|Quand j’étais petite|Quand j’étais enfant], je rêvais de devenir [institutrice|professeure|prof|maîtresse|enseignante].
+                - >-
+                    [Enfant|Petite|Quand j’étais petite|Quand j’étais enfant], je rêvais d’être [institutrice|professeure|maîtresse|enseignante].
+          - id: dreams-06
+            type: translate
+            from: fr
+            prompt: Tu rêves de quoi ?
+            answers: ['Про що ти мрі́єш?', 'А про що ти мрі́єш?']
+          - id: dreams-07
+            type: listen
+            mode: pick
+            text: Якби́ я ви́грав мільйо́н, я б подорожува́в сві́том.
+            translation: Si je gagnais un million, je ferais le tour du monde.
+            choices: [
+                    'Якби́ я ви́грав мільйо́н, я б купи́в буди́нок.',
+                    'Якщо́ я ви́граю мільйо́н, я пої́ду
+                    в Оде́су.',
+                    'Якби́ я ви́грав мільйо́н, я б подорожува́в сві́том.',
+                ]
+          - id: dreams-08
+            type: build
+            from: fr
+            prompt: Elle a gagné au loto.
+            answer: Вона́ ви́грала в лотере́ю.
+            distractors: [ви́грав, лотере́я]
+          - id: dreams-09
+            type: translate
+            from: fr
+            prompt: Nous aimerions avoir notre propre maison.
+            answers: [
+                    Ми хоті́ли б вла́сний буди́нок.,
+                    Ми б хоті́ли вла́сний буди́нок.,
+                    Ми хоті́ли б ма́ти
+                    вла́сний буди́нок.,
+                    Ми б хоті́ли ма́ти вла́сний буди́нок.,
+                ]
+          - id: dreams-10
+            type: translate
+            from: uk
+            prompt: Її́ мрі́я — відкри́ти вла́сне кафе́.
+            answers: [
+                    'Son rêve, c’est d’ouvrir son propre café.',
+                    Son rêve est d’ouvrir son propre café.,
+                    'Son rêve, c’est ouvrir son propre café.',
+                    Elle rêve d’ouvrir son propre café.,
+                    'Son rêve, c’est
+                    d’ouvrir son café à elle.',
+                ]
+          - id: dreams-11
+            type: choose
+            from: fr
+            prompt: Mon rêve, c’est de voyager.
+            choices: [Моя́ мрі́я — подорожува́ти., Моя́ мрі́я — подорожу́ю., Мій мрі́я — подорожува́ти.]
+            answer: Моя́ мрі́я — подорожува́ти.
+          - { id: dreams-12, type: speak, text: Я мрі́ю про по́дорож до Украї́ни., translation: Je rêve d’un
+                    voyage en Ukraine. }
+reading:
+    title: Якби́ я ви́грав мільйо́н…
+    text: |
+        Субо́та, ве́чір. Е́мма вече́ряє в Оле́ни і Тара́са. Пі́сля вече́рі Тара́с ра́птом пита́є:
+        — А що б ви зроби́ли, якби́ ви́грали мільйо́н?
+        — Мільйо́н гри́вень чи до́ларів? — смі́ється Оле́на.
+        — До́ларів, звича́йно! Я, напри́клад, подорожува́в би сві́том. Я б пої́хав до Япо́нії, до Брази́лії, до Кана́ди… А ти, Оле́но?
+        — А я б купи́ла буди́нок у Карпа́тах, бі́ля рі́чки. І відкри́ла б там мале́ньку шко́лу для діте́й. Це моя́ да́вня мрі́я.
+        — Ду́же га́рна мрі́я! А ти, Е́ммо?
+        Е́мма ду́має.
+        — Ра́ніше я б сказа́ла, що хо́чу вла́сну кварти́ру в Ло́ндоні. А тепе́р… мабу́ть, я б зали́шилася в Украї́ні і відкри́ла кафе́ у Льво́ві. З украї́нськими і англі́йськими сніда́нками!
+        — Я б там сні́дав щодня́! — ка́же Тара́с.
+        Тут прихо́дить до́нька Оле́ни і Тара́са, Софі́йка. Їй шість ро́ків.
+        — А ти, Софі́йко? Що б ти зроби́ла з мільйо́ном?
+        — Я б купи́ла соба́ку! Вели́кого і до́брого.
+        Усі́ смію́ться.
+        — Дя́кую, — ка́же Оле́на. — Тепе́р я зна́ю, що подарува́ти тобі́ на день наро́дження. І для цьо́го не тре́ба вигра́вати мільйо́н!
+test:
+    - id: if-only-test-01
+      type: choose
+      prompt: Я хоті́в би ще ча́ю.
+      choices: ['Hier, je voulais du thé.', Je reprendrais bien du thé., Je ne veux plus de thé.]
+      answer: Je reprendrais bien du thé.
+    - id: if-only-test-02
+      type: gap
+      text: Ви не ___ б мені́ допомогти́?
+      translation: Vous pourriez m’aider ?
+      choices: [мо́жете, міг, могли́]
+      answers: [могли́]
+    - id: if-only-test-03
+      type: translate
+      from: uk
+      prompt: Якби́ я зна́ла, я б не прийшла́.
+      answers: ['Si j’avais su, je ne serais pas venue.', 'Si je savais, je ne viendrais pas.']
+    - id: if-only-test-04
+      type: translate
+      from: fr
+      prompt: J’aimerais vivre à Kyiv. (c’est une femme qui parle)
+      answers: [Я хоті́ла б жи́ти в Ки́єві., Я б хоті́ла жи́ти в Ки́єві., Я хоті́ла б жи́ти у Ки́єві., Я б хоті́ла жи́ти у Ки́єві.]
+    - id: if-only-test-05
+      type: gap
+      text: ___ я мав гро́ші, я б купи́в буди́нок.
+      translation: Si j’avais de l’argent, j’achèterais une maison.
+      choices: [Якби́, Якщо́, Коли́]
+      answers: [Якби́]
+    - id: if-only-test-06
+      type: listen
+      mode: pick
+      text: На тво́єму мі́сці я б відпочи́ла.
+      translation: À ta place, je me reposerais.
+      choices: [
+              На тво́єму мі́сці я б пішла́.,
+              На тво́єму мі́сці я б відпочи́ла.,
+              На моє́му мі́сці ти
+              б відпочи́ла.,
+          ]
+    - id: if-only-test-07
+      type: build
+      from: fr
+      prompt: Tu pourrais ouvrir la fenêtre ? (à une amie)
+      answer: Ти не могла́ б відкри́ти вікно́?
+      distractors: [міг, відкри́й]
+    - id: if-only-test-08
+      type: choose
+      from: fr
+      prompt: Avec plaisir !
+      choices: [Із задово́лення!, На жаль!, Із задово́ленням!]
+      answer: Із задово́ленням!
+    - id: if-only-test-09
+      type: translate
+      from: uk
+      prompt: Його́ мрі́я — ста́ти лі́карем.
+      answers: [
+              'Son rêve, c’est de devenir médecin.',
+              Son rêve est de devenir médecin.,
+              'Son rêve, c’est
+              devenir médecin.',
+              Il rêve de devenir médecin.,
+              'Son rêve, c’est d’être médecin.',
+          ]
+    - { id: if-only-test-10, type: listen, mode: type, text: 'Якби́ не дощ, ми б пої́хали на мо́ре.', translation: 'S’il
+              ne pleuvait pas, nous irions à la mer.' }
+    - id: if-only-test-11
+      type: translate
+      from: fr
+      prompt: Qu’est-ce que tu ferais ? (à un ami)
+      answers: ['Що б ти зроби́в?', 'Що ти зроби́в би?', 'А що б ти зроби́в?']
