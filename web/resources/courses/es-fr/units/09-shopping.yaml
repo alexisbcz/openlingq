@@ -1,0 +1,727 @@
+id: shopping
+title: Les courses
+description: Acheter des vêtements, parler de couleurs et de tailles, demander les prix et payer.
+cefr: A1
+
+words:
+    # Lesson clothes
+    - { text: ropa, gloss: vêtements ; habits }
+    - { text: camisa, gloss: chemise }
+    - { text: camiseta, gloss: tee-shirt }
+    - { text: camisetas, gloss: tee-shirts, lemma: camiseta }
+    - { text: pantalones, gloss: pantalon }
+    - { text: falda, gloss: jupe }
+    - { text: vestido, gloss: robe }
+    - { text: zapatos, gloss: chaussures }
+    - { text: chaqueta, gloss: veste }
+    - { text: llevar, gloss: porter ; emporter }
+    - { text: llevo, gloss: je porte ; j’emporte, lemma: llevar }
+    - { text: llevas, gloss: tu portes, lemma: llevar }
+    - { text: lleva, gloss: il porte ; elle porte ; vous portez (usted), lemma: llevar }
+
+    # Lesson colours
+    - { text: color, gloss: 'couleur (masculin, el color)' }
+    - { text: de qué color, gloss: de quelle couleur }
+    - { text: rojo, gloss: rouge }
+    - { text: roja, gloss: rouge (avec un nom féminin), lemma: rojo }
+    - { text: negro, gloss: noir }
+    - { text: negra, gloss: noire, lemma: negro }
+    - { text: negros, gloss: noirs, lemma: negro }
+    - { text: blanco, gloss: blanc }
+    - { text: blanca, gloss: blanche, lemma: blanco }
+    - { text: blancos, gloss: blancs, lemma: blanco }
+    - { text: blancas, gloss: blanches, lemma: blanco }
+    - { text: azul, gloss: bleu ; bleue }
+    - { text: azules, gloss: bleus ; bleues, lemma: azul }
+    - { text: verde, gloss: vert ; verte }
+    - { text: verdes, gloss: verts ; vertes, lemma: verde }
+    - { text: gris, gloss: gris ; grise }
+    - { text: grises, gloss: gris ; grises (pluriel), lemma: gris }
+    - { text: amarillo, gloss: jaune }
+    - { text: amarilla, gloss: jaune (avec un nom féminin), lemma: amarillo }
+    - { text: amarillas, gloss: jaunes (avec un nom féminin), lemma: amarillo }
+
+    # Lesson prices
+    - { text: cuánto, gloss: combien }
+    - { text: cuánto cuesta, gloss: 'combien ça coûte ? ; c’est combien ?' }
+    - { text: costar, gloss: coûter }
+    - { text: cuesta, gloss: il coûte ; elle coûte, lemma: costar }
+    - { text: cuestan, gloss: ils coûtent ; elles coûtent, lemma: costar }
+    - { text: euro, gloss: euro }
+    - { text: euros, gloss: euros, lemma: euro }
+    - { text: peso, gloss: peso (monnaie du Mexique et d’autres pays) ; poids }
+    - { text: pesos, gloss: pesos, lemma: peso }
+    - { text: dólares, gloss: dollars }
+    - { text: caro, gloss: cher }
+    - { text: cara, gloss: chère ; visage, lemma: caro }
+    - { text: caros, gloss: chers, lemma: caro }
+    - { text: barato, gloss: bon marché ; pas cher }
+    - { text: barata, gloss: bon marché (avec un nom féminin), lemma: barato }
+    - { text: baratos, gloss: bon marché (masculin pluriel), lemma: barato }
+    - { text: baratas, gloss: bon marché (féminin pluriel), lemma: barato }
+    - { text: demasiado, gloss: trop }
+    - { text: ciento, gloss: cent (de 101 à 199), number: 100 }
+    - { text: doscientos, gloss: deux cents, number: 200 }
+    - { text: quinientos, gloss: cinq cents, number: 500 }
+    - { text: mil, gloss: mille, number: 1000 }
+
+    # Lesson this-that
+    - { text: estos, gloss: ces…-ci (avec un nom masculin), lemma: este }
+    - { text: estas, gloss: ces…-ci (avec un nom féminin), lemma: esta }
+    - { text: ese, gloss: ce…-là (avec un nom masculin) }
+    - { text: esa, gloss: cette…-là, lemma: ese }
+    - { text: esos, gloss: ces…-là (avec un nom masculin), lemma: ese }
+    - { text: esas, gloss: ces…-là (avec un nom féminin), lemma: ese }
+    - { text: preferir, gloss: préférer }
+    - { text: prefiero, gloss: je préfère, lemma: preferir }
+    - { text: prefieres, gloss: tu préfères, lemma: preferir }
+    - { text: prefiere, gloss: il préfère ; elle préfère ; vous préférez (usted), lemma: preferir }
+    - { text: otro, gloss: autre ; un autre }
+    - { text: otra, gloss: autre ; une autre, lemma: otro }
+    - { text: talla, gloss: taille (d’un vêtement) }
+
+    # Lesson pay
+    - { text: lo, gloss: le (pronom) }
+    - { text: me lo llevo, gloss: je le prends }
+    - { text: lo siento, gloss: je suis désolé ; désolé }
+    - { text: siento, gloss: je sens ; je regrette (dans lo siento), lemma: sentir }
+    - { text: sentir, gloss: sentir ; regretter }
+    - { text: compro, gloss: j’achète, lemma: comprar }
+    - { text: compras, gloss: tu achètes ; courses ; achats, lemma: comprar }
+    - { text: compra, gloss: il achète ; elle achète ; vous achetez (usted), lemma: comprar }
+    - { text: pagar, gloss: payer }
+    - { text: pago, gloss: je paie ; paiement, lemma: pagar }
+    - { text: paga, gloss: il paie ; elle paie ; vous payez (usted), lemma: pagar }
+    - { text: tarjeta, gloss: carte }
+    - { text: efectivo, gloss: espèces ; liquide }
+    - { text: en efectivo, gloss: en espèces ; en liquide }
+    - { text: necesitar, gloss: avoir besoin de }
+    - { text: necesito, gloss: j’ai besoin de, lemma: necesitar }
+    - { text: necesitas, gloss: tu as besoin de, lemma: necesitar }
+    - { text: necesita, gloss: il a besoin de ; vous avez besoin de (usted), lemma: necesitar }
+    - { text: poder, gloss: pouvoir }
+    - { text: puedo, gloss: je peux ; puis-je, lemma: poder }
+
+lessons:
+    - id: clothes
+      title: Qu’est-ce que tu portes ?
+      tip: >-
+          Llevar, comme « porter », sert pour les vêtements comme pour ce qu’on transporte : hoy llevo una
+          camisa blanca. Attention aux faux amis : la ropa, ce sont les vêtements, et une robe se dit un
+          vestido ; la camisa est une chemise. Et le pantalon est au pluriel en espagnol : los pantalones,
+          llevo pantalones.
+      words:
+          [
+              ropa,
+              camisa,
+              camiseta,
+              camisetas,
+              pantalones,
+              falda,
+              vestido,
+              zapatos,
+              chaqueta,
+              llevar,
+              llevo,
+              llevas,
+              lleva,
+          ]
+      exercises:
+          - id: clothes-01
+            type: choose
+            prompt: Llevo una camiseta.
+            choices: [Je porte un tee-shirt., J’achète un tee-shirt., J’ai une chemise.]
+            answer: Je porte un tee-shirt.
+
+          - id: clothes-02
+            type: match
+            pairs:
+                - [camisa, chemise]
+                - [falda, jupe]
+                - [vestido, robe]
+                - [zapatos, chaussures]
+                - [chaqueta, veste]
+
+          - id: clothes-03
+            type: gap
+            text: Hoy Ana ___ un vestido.
+            translation: Aujourd’hui, Ana porte une robe.
+            choices: [lleva, llevo, llevas]
+            answers: [lleva]
+
+          - id: clothes-04
+            type: translate
+            from: es
+            prompt: Mi hermano lleva pantalones y una camisa.
+            answers: ['Mon frère porte un pantalon et une chemise.']
+
+          - id: clothes-05
+            type: build
+            from: fr
+            prompt: Je porte une veste.
+            answer: Llevo una chaqueta.
+            distractors: [lleva, un]
+
+          - id: clothes-06
+            type: listen
+            mode: type
+            text: No me gusta esta ropa.
+            translation: Je n’aime pas ces vêtements.
+
+          - id: clothes-07
+            type: translate
+            from: fr
+            prompt: Qu’est-ce que tu portes ?
+            answers: ['¿Qué llevas[ tú|]?']
+
+          - id: clothes-08
+            type: choose
+            from: fr
+            prompt: une jupe et un tee-shirt
+            choices: [una falda y una camiseta, un falda y una camiseta, una falda y un camiseta]
+            answer: una falda y una camiseta
+
+          - id: clothes-09
+            type: translate
+            from: fr
+            prompt: Elle porte une robe.
+            answers: ['[Ella |]lleva un vestido.']
+            reject: [vestida]
+
+          - id: clothes-10
+            type: gap
+            text: Me gusta tu ___.
+            translation: J’aime ta robe.
+            answers: [vestido]
+            reject: [vestida]
+
+          - id: clothes-11
+            type: translate
+            from: es
+            prompt: La ropa de esta tienda es bonita.
+            answers: ['Les vêtements de [ce magasin|cette boutique] sont [jolis|beaux].']
+
+          - id: clothes-12
+            type: speak
+            text: Llevo pantalones, una camisa y una chaqueta.
+            translation: Je porte un pantalon, une chemise et une veste.
+
+    - id: colours
+      title: Les couleurs
+      tip: >-
+          Les couleurs se placent après le nom et s’accordent, exactement comme en français : una falda roja,
+          zapatos negros. Celles qui finissent par -e ou par une consonne (verde, azul, gris) ne changent
+          qu’au pluriel : verdes, azules, grises. Gare au genre qui change d’une langue à l’autre : los
+          zapatos negros, « les chaussures noires ».
+      words:
+          [
+              color,
+              de qué color,
+              rojo,
+              roja,
+              negro,
+              negra,
+              negros,
+              blanco,
+              blanca,
+              blancos,
+              blancas,
+              azul,
+              azules,
+              verde,
+              verdes,
+              gris,
+              grises,
+              amarillo,
+              amarilla,
+              amarillas,
+          ]
+      exercises:
+          - id: colours-01
+            type: choose
+            prompt: una camisa blanca
+            choices: [une chemise blanche, une chemise noire, une jupe blanche]
+            answer: une chemise blanche
+
+          - id: colours-02
+            type: match
+            pairs:
+                - [rojo, rouge]
+                - [negro, noir]
+                - [blanco, blanc]
+                - [azul, bleu]
+                - [verde, vert]
+                - [amarillo, jaune]
+
+          - id: colours-03
+            type: gap
+            text: Tengo una falda ___.
+            translation: J’ai une jupe rouge.
+            choices: [roja, rojo]
+            answers: [roja]
+
+          - id: colours-04
+            type: gap
+            text: Me gustan los zapatos ___.
+            translation: J’aime les chaussures noires.
+            choices: [negros, negro, negra]
+            answers: [negros]
+
+          - id: colours-05
+            type: translate
+            from: es
+            prompt: ¿De qué color es tu carro?
+            answers:
+                [
+                    '[De quelle couleur est ta voiture|Ta voiture est de quelle couleur|Elle est de quelle couleur, ta voiture] ?',
+                ]
+
+          - id: colours-06
+            type: build
+            from: fr
+            prompt: Ma veste est bleue.
+            answer: Mi chaqueta es azul.
+            distractors: [azules, está]
+
+          - id: colours-07
+            type: listen
+            mode: pick
+            text: Llevo pantalones grises.
+            translation: Je porte un pantalon gris.
+            choices: [Llevo pantalones grises., Llevo pantalones verdes., Llevo pantalones azules.]
+
+          - id: colours-08
+            type: translate
+            from: fr
+            prompt: J’aime la robe verte.
+            answers: [Me gusta el vestido verde.]
+            reject: [vestida]
+
+          - id: colours-09
+            type: choose
+            from: fr
+            prompt: des chaussures blanches
+            choices: [zapatos blancos, zapatos blancas, blancos zapatos]
+            answer: zapatos blancos
+
+          - id: colours-10
+            type: translate
+            from: fr
+            prompt: Ma voiture est rouge.
+            answers: ['Mi [carro|coche|auto] es rojo.']
+
+          - id: colours-11
+            type: gap
+            text: Las camisetas son ___.
+            translation: Les tee-shirts sont jaunes.
+            answers: [amarillas]
+
+          - id: colours-12
+            type: speak
+            text: Me gusta mucho el color verde.
+            translation: J’aime beaucoup le vert.
+
+    - id: prices
+      title: Combien ça coûte ?
+      tip: >-
+          On demande ¿Cuánto cuesta? pour une chose et ¿Cuánto cuestan? pour plusieurs : costar change o en
+          ue, comme volver. Après cien viennent ciento uno, ciento veinte… ; puis doscientos, quinientos, et
+          mil pour « mille », sans un devant, comme en français. Barato, c’est « bon marché » ou « pas cher »,
+          mais il s’accorde : camisetas baratas.
+      words:
+          [
+              cuánto,
+              cuánto cuesta,
+              costar,
+              cuesta,
+              cuestan,
+              euro,
+              euros,
+              peso,
+              pesos,
+              dólares,
+              caro,
+              cara,
+              caros,
+              barato,
+              barata,
+              baratos,
+              baratas,
+              demasiado,
+              ciento,
+              doscientos,
+              quinientos,
+              mil,
+          ]
+      exercises:
+          - id: prices-01
+            type: choose
+            prompt: ¿Cuánto cuesta?
+            choices: ['Combien ça coûte ?', 'Combien y en a-t-il ?', 'Quelle heure est-il ?']
+            answer: Combien ça coûte ?
+
+          - id: prices-02
+            type: match
+            pairs:
+                - [caro, cher]
+                - [barato, bon marché]
+                - [demasiado, trop]
+                - [mil, mille]
+                - [quinientos, cinq cents]
+
+          - id: prices-03
+            type: gap
+            text: ¿Cuánto ___ los zapatos?
+            translation: Combien coûtent les chaussures ?
+            choices: [cuestan, cuesta]
+            answers: [cuestan]
+
+          - id: prices-04
+            type: translate
+            from: es
+            prompt: La camisa cuesta veinte euros.
+            answers: ['La chemise [coûte|fait] vingt euros.']
+
+          - id: prices-05
+            type: build
+            from: fr
+            prompt: Cette robe est trop chère.
+            answer: Este vestido es demasiado caro.
+            distractors: [cara, esta]
+
+          - id: prices-06
+            type: listen
+            mode: type
+            text: Cuesta ciento cincuenta pesos.
+            translation: Ça coûte cent cinquante pesos.
+            answers: [Cuesta 150 pesos.]
+
+          - id: prices-07
+            type: translate
+            from: fr
+            prompt: Combien coûte la veste ?
+            answers: ['¿Cuánto cuesta la chaqueta?']
+
+          - id: prices-08
+            type: choose
+            from: fr
+            prompt: mille euros
+            choices: [mil euros, un mil euros, cien euros]
+            answer: mil euros
+
+          - id: prices-09
+            type: translate
+            from: fr
+            prompt: C’est très bon marché.
+            answers: ['[Es|Está] muy [barato|barata].']
+
+          - id: prices-10
+            type: gap
+            text: Las camisetas son muy ___.
+            translation: Les tee-shirts sont très bon marché.
+            answers: [baratas]
+
+          - id: prices-11
+            type: translate
+            from: es
+            prompt: Doscientos dólares es demasiado.
+            answers: ['Deux cents dollars, c’est trop[ cher|].']
+
+          - id: prices-12
+            type: speak
+            text: ¿Cuánto cuesta la falda roja?
+            translation: Combien coûte la jupe rouge ?
+
+    - id: this-that
+      title: Celui-ci ou celui-là ?
+      tip: >-
+          Le français dit « ce », « cette », et ajoute -ci ou -là pour préciser ; l’espagnol a deux mots. Este
+          et esta, c’est « ce…-ci », pour ce qui est près de vous ; ese et esa, « ce…-là », pour ce qui est
+          plus près de l’autre. Au pluriel : estos, estas, esos, esas. Preferir change e en ie, comme
+          empezar : prefiero. Et « une autre » se dit otra tout seul, sans una : otra talla.
+      words: [estos, estas, ese, esa, esos, esas, preferir, prefiero, prefieres, prefiere, otro, otra, talla]
+      exercises:
+          - id: this-that-01
+            type: choose
+            prompt: Prefiero esa camisa.
+            choices: [Je préfère cette chemise-là., Je préfère cette chemise-ci., Je voudrais cette jupe-là.]
+            answer: Je préfère cette chemise-là.
+
+          - id: this-that-02
+            type: match
+            pairs:
+                - [estos, ces…-ci]
+                - [esos, ces…-là]
+                - [otro, un autre]
+                - [talla, taille]
+                - [prefiero, je préfère]
+
+          - id: this-that-03
+            type: gap
+            text: ¿Te gustan ___ zapatos?
+            translation: Tu aimes ces chaussures ?
+            choices: [estos, estas, este]
+            answers: [estos]
+
+          - id: this-that-04
+            type: gap
+            text: ___ falda es muy bonita.
+            translation: Cette jupe-là est très jolie.
+            choices: [Esa, Ese, Esos]
+            answers: [Esa]
+
+          - id: this-that-05
+            type: translate
+            from: es
+            prompt: ¿Tiene otra talla?
+            answers: ['[Vous avez|Avez-vous|Est-ce que vous avez] une autre taille ?']
+
+          - id: this-that-06
+            type: build
+            from: fr
+            prompt: Je préfère la chemise bleue.
+            answer: Prefiero la camisa azul.
+            distractors: [prefiere, el]
+
+          - id: this-that-07
+            type: listen
+            mode: pick
+            text: Estas camisetas son baratas.
+            translation: Ces tee-shirts sont bon marché.
+            choices: [Estas camisetas son baratas., Esas camisetas son baratas., Estos zapatos son baratos.]
+
+          - id: this-that-08
+            type: translate
+            from: fr
+            prompt: Je préfère ce pantalon-là.
+            answers: ['[Yo |]prefiero esos pantalones.']
+
+          - id: this-that-09
+            type: choose
+            from: fr
+            prompt: Lequel tu préfères ?
+            choices: ['¿Cuál prefieres?', '¿Cuál prefiero?', '¿Cuál prefiere ella?']
+            answer: ¿Cuál prefieres?
+
+          - id: this-that-10
+            type: translate
+            from: fr
+            prompt: Vous avez une taille plus grande ? (vouvoiement)
+            answers: ['¿Tiene [usted |]una talla más grande?', '¿Usted tiene una talla más grande?']
+
+          - id: this-that-11
+            type: gap
+            text: Quiero ___ camiseta, por favor.
+            translation: Je voudrais un autre tee-shirt, s’il vous plaît.
+            answers: [otra]
+
+          - id: this-that-12
+            type: speak
+            text: Esta camisa es bonita, pero prefiero esa.
+            translation: Cette chemise est jolie, mais je préfère celle-là.
+
+    - id: pay
+      title: Je le prends
+      tip: >-
+          Lo et la remplacent une chose déjà nommée et se placent devant le verbe, comme « le » et « la » :
+          ¿El vestido? Lo compro. ¿La camisa? La compro. Mais c’est le genre espagnol qui compte : la robe,
+          el vestido, devient lo. Au magasin, Me lo llevo ou Me la llevo veut dire « je le prends ». Et lo
+          siento, c’est « je suis désolé ».
+      words:
+          [
+              lo,
+              me lo llevo,
+              lo siento,
+              siento,
+              sentir,
+              compro,
+              compras,
+              compra,
+              pagar,
+              pago,
+              paga,
+              tarjeta,
+              efectivo,
+              en efectivo,
+              necesitar,
+              necesito,
+              necesitas,
+              necesita,
+              poder,
+              puedo,
+          ]
+      exercises:
+          - id: pay-01
+            type: choose
+            prompt: Me lo llevo.
+            choices: [Je le prends., Je le porte., Je ne l’aime pas.]
+            answer: Je le prends.
+
+          - id: pay-02
+            type: match
+            pairs:
+                - [compro, j’achète]
+                - [pago, je paie]
+                - [tarjeta, carte]
+                - [efectivo, espèces]
+                - [necesito, j’ai besoin]
+
+          - id: pay-03
+            type: gap
+            text: ¿La falda? ___ compro.
+            translation: La jupe ? Je l’achète.
+            choices: [La, Lo]
+            answers: [La]
+
+          - id: pay-04
+            type: translate
+            from: es
+            prompt: ¿Puedo pagar con tarjeta?
+            answers:
+                [
+                    '[Je peux|Est-ce que je peux|Puis-je] payer [par carte|par carte bancaire|avec la carte|avec ma carte] ?',
+                ]
+
+          - id: pay-05
+            type: build
+            from: fr
+            prompt: J’ai besoin de nouvelles chaussures.
+            answer: Necesito zapatos nuevos.
+            distractors: [nuevas, necesita]
+
+          - id: pay-06
+            type: listen
+            mode: type
+            text: Pago en efectivo.
+            translation: Je paie en espèces.
+
+          - id: pay-07
+            type: translate
+            from: fr
+            prompt: La veste ? Je la prends.
+            answers: ['¿La chaqueta? [Me la llevo|La compro].']
+
+          - id: pay-08
+            type: choose
+            from: fr
+            prompt: La robe ? Je ne la veux pas.
+            choices: ['¿El vestido? No lo quiero.', '¿El vestido? Lo no quiero.', '¿El vestido? No la quiero.']
+            answer: ¿El vestido? No lo quiero.
+
+          - id: pay-09
+            type: translate
+            from: fr
+            prompt: De quoi as-tu besoin ?
+            answers: ['¿Qué necesitas[ tú|]?']
+
+          - id: pay-10
+            type: gap
+            text: ¿Paga usted en ___ o con tarjeta?
+            translation: Vous payez en espèces ou par carte ?
+            answers: [efectivo]
+
+          - id: pay-11
+            type: translate
+            from: es
+            prompt: Mi madre compra la ropa en el mercado.
+            answers: ['Ma mère achète [ses|les] vêtements au marché.']
+
+          - id: pay-12
+            type: translate
+            from: es
+            prompt: Lo siento, no tenemos otra talla.
+            answers:
+                - '[Je suis désolé|Je suis désolée|Désolé|Désolée|Je regrette], [nous n’avons|on n’a] pas d’autre taille.'
+
+          - id: pay-13
+            type: speak
+            text: ¿Puedo pagar con tarjeta?
+            translation: Je peux payer par carte ?
+
+reading:
+    title: Una chaqueta para el trabajo
+    text: |
+        Elena: Buenos días. Necesito una chaqueta para el trabajo.
+        Señor: Claro. ¿De qué color la quiere?
+        Elena: Negra o azul. ¿Cuánto cuesta esta chaqueta negra?
+        Señor: Esa cuesta ciento veinte euros.
+        Elena: ¡Es demasiado cara! ¿Tiene otra más barata?
+        Señor: Sí, esta chaqueta azul cuesta sesenta euros. Es muy bonita y cómoda.
+        Elena: Me gusta. ¿Tiene una talla más pequeña?
+        Señor: Sí, aquí tiene.
+        Elena: Me gusta mucho. Me la llevo. ¿Puedo pagar con tarjeta?
+        Señor: Claro. ¿Algo más?
+        Elena: Sí, también necesito zapatos negros.
+        Señor: Lo siento, no tenemos zapatos.
+        Elena: Gracias. ¡Hasta luego!
+
+test:
+    - id: shopping-test-01
+      type: choose
+      prompt: ¿Cuánto cuestan estas camisetas?
+      choices:
+          [
+              'Combien coûtent ces tee-shirts ?',
+              'Combien coûte ce tee-shirt ?',
+              'De quelle couleur sont ces tee-shirts ?',
+          ]
+      answer: Combien coûtent ces tee-shirts ?
+
+    - id: shopping-test-02
+      type: gap
+      text: Llevo una chaqueta ___.
+      translation: Je porte une veste noire.
+      choices: [negra, negro, negros]
+      answers: [negra]
+
+    - id: shopping-test-03
+      type: translate
+      from: fr
+      prompt: J’ai besoin d’une chemise blanche.
+      answers: ['[Yo |]necesito una camisa blanca.']
+
+    - id: shopping-test-04
+      type: translate
+      from: es
+      prompt: Esos zapatos son demasiado caros.
+      answers: ['Ces chaussures[-là|] sont trop chères.']
+
+    - id: shopping-test-05
+      type: build
+      from: fr
+      prompt: Je préfère cette jupe.
+      answer: Prefiero esta falda.
+      distractors: [este, prefiere]
+
+    - id: shopping-test-06
+      type: listen
+      mode: type
+      text: Cuesta quinientos pesos.
+      translation: Ça coûte cinq cents pesos.
+      answers: [Cuesta 500 pesos.]
+
+    - id: shopping-test-07
+      type: choose
+      from: fr
+      prompt: La chemise ? Je la prends.
+      choices: ['¿La camisa? Me la llevo.', '¿La camisa? Me lo llevo.', '¿La camisa? La me llevo.']
+      answer: ¿La camisa? Me la llevo.
+
+    - id: shopping-test-08
+      type: gap
+      text: ¿Cuánto ___ el vestido verde?
+      translation: Combien coûte la robe verte ?
+      choices: [cuesta, cuestan]
+      answers: [cuesta]
+
+    - id: shopping-test-09
+      type: translate
+      from: fr
+      prompt: Je peux payer en espèces ?
+      answers: ['¿Puedo pagar en efectivo?']
+
+    - id: shopping-test-10
+      type: translate
+      from: es
+      prompt: ¿De qué color es la falda?
+      answers: ['[De quelle couleur est la jupe|La jupe est de quelle couleur] ?']
