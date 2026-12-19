@@ -1,0 +1,694 @@
+id: city
+title: Moverse por la ciudad
+description: Orientarte en la ciudad, preguntar el camino, viajar en autobús y en tren, y decir lo que puedes y tienes que hacer.
+cefr: A1
+
+words:
+    # Lesson places
+    - { text: Bahnhof, gloss: 'der Bahnhof: la estación (de tren)' }
+    - { text: Post, gloss: 'die Post: la oficina de correos; el correo' }
+    - { text: Bank, gloss: 'die Bank: el banco (del dinero y para sentarse)' }
+    - { text: Apotheke, gloss: 'die Apotheke: la farmacia' }
+    - { text: Museum, gloss: 'das Museum: el museo' }
+    - { text: Hotel, gloss: 'das Hotel: el hotel' }
+    - { text: Restaurant, gloss: 'das Restaurant: el restaurante' }
+    - { text: Park, gloss: 'der Park: el parque' }
+    - { text: Kirche, gloss: 'die Kirche: la iglesia' }
+    - { text: Straße, gloss: 'die Straße: la calle; la carretera' }
+    - { text: in der Nähe, gloss: cerca; por aquí cerca }
+    - { text: Nähe, gloss: 'die Nähe: la cercanía (in der Nähe: cerca)' }
+    - { text: weit, gloss: lejos }
+
+    # Lesson directions
+    - { text: links, gloss: izquierda; a la izquierda }
+    - { text: rechts, gloss: derecha; a la derecha }
+    - { text: geradeaus, gloss: todo recto; recto }
+    - { text: erste, gloss: primero; primera }
+    - { text: zweite, gloss: segundo; segunda }
+    - { text: Ecke, gloss: 'die Ecke: la esquina' }
+    - { text: Ampel, gloss: 'die Ampel: el semáforo' }
+    - { text: zum, gloss: al (zu dem) }
+    - { text: zur, gloss: a la (zu der) }
+    - { text: über, gloss: por encima de; a través de; sobre }
+    - { text: gegenüber, gloss: enfrente de }
+
+    # Lesson transport
+    - { text: fahren, gloss: 'ir (en un vehículo); conducir; (wir, sie, Sie) van' }
+    - { text: fahre, gloss: (ich) voy; conduzco, lemma: fahren }
+    - { text: fährst, gloss: (du) vas; conduces, lemma: fahren }
+    - { text: fährt, gloss: '(er, sie, es) va; conduce; sale', lemma: fahren }
+    - { text: Bus, gloss: 'der Bus: el autobús' }
+    - { text: Zug, gloss: 'der Zug: el tren' }
+    - { text: U-Bahn, gloss: 'die U-Bahn: el metro' }
+    - { text: Straßenbahn, gloss: 'die Straßenbahn: el tranvía' }
+    - { text: Auto, gloss: 'das Auto: el coche; el auto' }
+    - { text: Fahrrad, gloss: 'das Fahrrad: la bicicleta' }
+    - { text: Taxi, gloss: 'das Taxi: el taxi' }
+    - { text: Flugzeug, gloss: 'das Flugzeug: el avión' }
+    - { text: fliegen, gloss: volar; ir en avión }
+    - { text: fliegt, gloss: '(er, sie, es) vuela', lemma: fliegen }
+    - { text: zu Fuß, gloss: a pie; andando }
+    - { text: Fuß, gloss: 'der Fuß: el pie' }
+
+    # Lesson must
+    - { text: können, gloss: 'poder; (wir, sie, Sie) pueden' }
+    - { text: kann, gloss: '(ich) puedo; (er, sie, es) puede', lemma: können }
+    - { text: kannst, gloss: (du) puedes, lemma: können }
+    - { text: müssen, gloss: 'tener que; deber; (wir, sie, Sie) tienen que' }
+    - { text: muss, gloss: '(ich) tengo que; (er, sie, es) tiene que', lemma: müssen }
+    - { text: musst, gloss: (du) tienes que, lemma: müssen }
+    - { text: umsteigen, gloss: hacer transbordo; cambiar (de tren o de autobús) }
+    - { text: einsteigen, gloss: subir (a un vehículo) }
+    - { text: aussteigen, gloss: bajar (de un vehículo) }
+    - { text: Fahrkarte, gloss: 'die Fahrkarte: el billete; el boleto (de autobús o de tren)' }
+    - { text: Haltestelle, gloss: 'die Haltestelle: la parada' }
+
+    # Lesson station
+    - { text: ankommen, gloss: llegar (ich komme … an) }
+    - { text: abfahren, gloss: salir; partir (ich fahre … ab) }
+    - { text: ab, gloss: 'desde; (como partícula de un verbo) salir, irse' }
+    - { text: Gleis, gloss: 'das Gleis: el andén; la vía' }
+    - { text: Verspätung, gloss: 'die Verspätung: el retraso (Verspätung haben: llevar retraso)' }
+    - { text: pünktlich, gloss: puntual; a su hora }
+    - { text: Minute, gloss: 'die Minute: el minuto' }
+    - { text: Minuten, gloss: minutos, lemma: Minute }
+    - { text: nächste, gloss: próximo; siguiente }
+    - { text: einfach, gloss: sencillo; fácil; (un billete) de ida }
+    - { text: hin und zurück, gloss: ida y vuelta }
+    - { text: hin, gloss: hacia allí (la ida) }
+    - { text: Reise, gloss: 'die Reise: el viaje' }
+
+lessons:
+    - id: places
+      title: En la ciudad
+      tip: >-
+          Para preguntar el camino, empieza por Entschuldigung y trata de Sie: Entschuldigung, wo
+          ist die Post? In der Nähe es «cerca», y weit, «lejos». Los lugares tienen género como
+          cualquier sustantivo, y no siempre el nuestro: der Bahnhof («la estación»), die Post, das
+          Museum. Como en español, die Bank es el banco del dinero y también el de sentarse.
+      words: [Bahnhof, Post, Bank, Apotheke, Museum, Hotel, Restaurant, Park, Kirche, Straße, in der Nähe, Nähe, weit]
+      exercises:
+          - id: places-01
+            type: match
+            pairs:
+                - [Bahnhof, estación]
+                - [Post, correos]
+                - [Bank, banco]
+                - [Apotheke, farmacia]
+                - [Kirche, iglesia]
+
+          - id: places-02
+            type: choose
+            prompt: Entschuldigung, wo ist der Bahnhof?
+            choices:
+                [
+                    'Perdone, ¿dónde está la estación?',
+                    'Perdone, ¿dónde está el banco?',
+                    'Perdone, ¿está lejos la estación?',
+                ]
+            answer: Perdone, ¿dónde está la estación?
+
+          - id: places-03
+            type: gap
+            text: Gibt es hier ___ Apotheke?
+            translation: ¿Hay una farmacia por aquí?
+            choices: [eine, einen, ein]
+            answers: [eine]
+
+          - id: places-04
+            type: translate
+            from: de
+            prompt: Das Hotel ist hier in der Nähe.
+            answers: ['El hotel está [aquí cerca|cerca de aquí|por aquí cerca|cerca].']
+
+          - id: places-05
+            type: build
+            from: es
+            prompt: ¿Está lejos el museo?
+            answer: Ist das Museum weit?
+            distractors: [der, hier]
+
+          - id: places-06
+            type: listen
+            mode: pick
+            text: Das Restaurant ist neben der Post.
+            translation: El restaurante está al lado de correos.
+            choices:
+                [
+                    Das Restaurant ist neben der Post.,
+                    Das Restaurant ist neben der Bank.,
+                    Das Restaurant ist hinter der Post.,
+                ]
+
+          - id: places-07
+            type: translate
+            from: es
+            prompt: ¿Hay un parque cerca?
+            answers:
+                - 'Gibt es [hier |]in der Nähe einen Park?'
+                - 'Gibt es einen Park [hier |]in der Nähe?'
+                - 'Ist [hier |]in der Nähe ein Park?'
+
+          - id: places-08
+            type: gap
+            text: Der Bahnhof ist nicht ___.
+            translation: La estación no está lejos.
+            answers: [weit]
+
+          - id: places-09
+            type: choose
+            from: es
+            prompt: la calle
+            choices: [die Straße, der Straße, das Straße]
+            answer: die Straße
+
+          - id: places-10
+            type: translate
+            from: es
+            prompt: Perdone, ¿dónde está correos?
+            answers: ['Entschuldigung, wo ist die Post?']
+
+          - id: places-11
+            type: translate
+            from: de
+            prompt: Ist die Bank weit von hier?
+            answers: ['¿Está [lejos de aquí|lejos] el banco?', '¿El banco está lejos[ de aquí|]?']
+
+          - id: places-12
+            type: speak
+            text: Entschuldigung, wo ist das Hotel?
+            translation: Perdone, ¿dónde está el hotel?
+
+    - id: directions
+      title: Izquierda, derecha, todo recto
+      tip: >-
+          Las indicaciones usan la forma de Sie con el verbo delante, como nuestro «siga» o «gire»:
+          Gehen Sie geradeaus, dann links. Zu, «a», lleva dativo y se une al artículo, como nuestro
+          «al»: zu dem es zum, y zu der es zur. Wie komme ich zum Bahnhof? es «¿cómo llego a la
+          estación?».
+      words: [links, rechts, geradeaus, erste, zweite, Ecke, Ampel, zum, zur, über, gegenüber]
+      exercises:
+          - id: directions-01
+            type: match
+            pairs:
+                - [links, izquierda]
+                - [rechts, derecha]
+                - [geradeaus, todo recto]
+                - [Ecke, esquina]
+                - [Ampel, semáforo]
+
+          - id: directions-02
+            type: choose
+            prompt: Wie komme ich zum Bahnhof?
+            choices: ['¿Cómo llego a la estación?', '¿Dónde está la estación?', '¿Está lejos la estación?']
+            answer: ¿Cómo llego a la estación?
+
+          - id: directions-03
+            type: gap
+            text: Wie komme ich ___ Post?
+            translation: ¿Cómo llego a correos?
+            choices: [zur, zum]
+            answers: [zur]
+
+          - id: directions-04
+            type: gap
+            text: Gehen Sie hier ___.
+            translation: Aquí siga todo recto.
+            choices: [geradeaus, gegenüber]
+            answers: [geradeaus]
+
+          - id: directions-05
+            type: translate
+            from: de
+            prompt: Gehen Sie geradeaus und dann die zweite Straße rechts.
+            answers: ['[Siga|Vaya] todo recto y [luego|después] [coja|tome|gire por] la segunda [calle |]a la derecha.']
+
+          - id: directions-06
+            type: build
+            from: es
+            prompt: El banco está en la esquina.
+            answer: Die Bank ist an der Ecke.
+            distractors: [dem, auf]
+
+          - id: directions-07
+            type: listen
+            mode: type
+            text: Das Museum ist gegenüber dem Bahnhof.
+            translation: El museo está enfrente de la estación.
+
+          - id: directions-08
+            type: translate
+            from: es
+            prompt: ¿Cómo llego al museo?
+            answers: ['Wie komme ich zum Museum?']
+
+          - id: directions-09
+            type: gap
+            text: Die Post ist ___, nicht rechts.
+            translation: Correos está a la izquierda, no a la derecha.
+            answers: [links]
+
+          - id: directions-10
+            type: choose
+            from: es
+            prompt: En el semáforo, gire a la izquierda.
+            choices: [Gehen Sie an der Ampel links., Gehen Sie an die Ampel links., Gehen Sie an dem Ampel links.]
+            answer: Gehen Sie an der Ampel links.
+
+          - id: directions-11
+            type: translate
+            from: es
+            prompt: Tome la primera calle a la izquierda.
+            answers: [Nehmen Sie die erste Straße links., Gehen Sie die erste Straße links.]
+
+          - id: directions-12
+            type: translate
+            from: de
+            prompt: Gehen Sie hier über die Straße.
+            answers: ['Cruce la calle aquí.', 'Aquí cruce la calle.', 'Cruce aquí la calle.']
+
+          - id: directions-13
+            type: speak
+            text: Gehen Sie geradeaus und dann an der Ampel rechts.
+            translation: Siga todo recto y luego, en el semáforo, a la derecha.
+
+    - id: transport
+      title: En autobús, en tren
+      tip: >-
+          Donde decimos «ir» para todo, el alemán distingue: fahren es ir en un vehículo, y gehen,
+          ir a pie. Fahren cambia la a en ä con du y er: du fährst, er fährt. Y donde decimos «en
+          autobús», el alemán dice mit, «con», más dativo: mit dem Bus, mit der U-Bahn. A pie es zu
+          Fuß.
+      words:
+          [
+              fahren,
+              fahre,
+              fährst,
+              fährt,
+              Bus,
+              Zug,
+              U-Bahn,
+              Straßenbahn,
+              Auto,
+              Fahrrad,
+              Taxi,
+              Flugzeug,
+              fliegen,
+              fliegt,
+              zu Fuß,
+              Fuß,
+          ]
+      exercises:
+          - id: transport-01
+            type: choose
+            prompt: Ich fahre mit dem Bus.
+            choices: [Voy en autobús., Voy a pie., Voy en tren.]
+            answer: Voy en autobús.
+
+          - id: transport-02
+            type: match
+            pairs:
+                - [Zug, tren]
+                - [Auto, coche]
+                - [Fahrrad, bicicleta]
+                - [Flugzeug, avión]
+                - [Straßenbahn, tranvía]
+
+          - id: transport-03
+            type: gap
+            text: Er ___ mit dem Auto zur Arbeit.
+            translation: Él va al trabajo en coche.
+            choices: [fährt, fahre, fährst]
+            answers: [fährt]
+
+          - id: transport-04
+            type: gap
+            text: Wir fahren mit ___ U-Bahn.
+            translation: Vamos en metro.
+            choices: [der, dem, die]
+            answers: [der]
+
+          - id: transport-05
+            type: translate
+            from: de
+            prompt: Gehst du zu Fuß oder fährst du mit dem Fahrrad?
+            answers: ['¿Vas [a pie|andando|caminando] o en bici[cleta|]?']
+
+          - id: transport-06
+            type: build
+            from: es
+            prompt: Voy andando al trabajo.
+            answer: Ich gehe zu Fuß zur Arbeit.
+            distractors: [fahre, zum]
+
+          - id: transport-07
+            type: listen
+            mode: pick
+            text: Fährst du mit dem Zug nach Wien?
+            translation: ¿Vas a Viena en tren?
+            choices:
+                [
+                    'Fährst du mit dem Zug nach Wien?',
+                    'Fährst du mit dem Auto nach Wien?',
+                    'Fahren Sie mit dem Zug nach Wien?',
+                ]
+
+          - id: transport-08
+            type: translate
+            from: es
+            prompt: Tomamos un taxi.
+            answers: [Wir nehmen ein Taxi., Wir fahren mit dem Taxi.]
+
+          - id: transport-09
+            type: gap
+            text: Wie ___ du zur Schule?
+            translation: ¿Cómo vas al colegio?
+            answers: [kommst, fährst]
+
+          - id: transport-10
+            type: choose
+            from: es
+            prompt: Ella va a Londres en avión.
+            choices: [Sie fliegt nach London., Sie fährt nach London., Sie fliegen nach London.]
+            answer: Sie fliegt nach London.
+
+          - id: transport-11
+            type: translate
+            from: es
+            prompt: ¿Va usted en tranvía?
+            answers: ['Fahren Sie mit der Straßenbahn?']
+
+          - id: transport-12
+            type: translate
+            from: de
+            prompt: Mein Vater fährt nie Auto.
+            answers: ['Mi padre nunca [conduce|maneja|va en coche].', 'Mi padre no [conduce|maneja|va en coche] nunca.']
+
+          - id: transport-13
+            type: speak
+            text: Ich fahre jeden Tag mit der U-Bahn zur Arbeit.
+            translation: Voy al trabajo en metro todos los días.
+
+    - id: must
+      title: Poder y deber
+      tip: >-
+          Können, «poder», y müssen, «tener que», van en segundo lugar y mandan el verbo principal
+          al final, en infinitivo: Ich muss in Köln umsteigen, «tengo que hacer transbordo en
+          Colonia». Ich kann hier eine Fahrkarte kaufen. Con ich y er no llevan terminación: ich
+          kann, er muss. Y müssen no necesita ningún «que».
+      words: [können, kann, kannst, müssen, muss, musst, umsteigen, einsteigen, aussteigen, Fahrkarte, Haltestelle]
+      exercises:
+          - id: must-01
+            type: choose
+            prompt: Wo kann ich eine Fahrkarte kaufen?
+            choices:
+                [
+                    '¿Dónde puedo comprar un billete?',
+                    '¿Dónde tengo que comprar un billete?',
+                    '¿Puedo comprar un billete aquí?',
+                ]
+            answer: ¿Dónde puedo comprar un billete?
+
+          - id: must-02
+            type: gap
+            text: Sie müssen in Köln ___.
+            translation: Tiene que hacer transbordo en Colonia.
+            choices: [umsteigen, einsteigen]
+            answers: [umsteigen]
+
+          - id: must-03
+            type: gap
+            text: Ich ___ heute arbeiten.
+            translation: Hoy tengo que trabajar.
+            choices: [muss, müssen, musst]
+            answers: [muss]
+
+          - id: must-04
+            type: translate
+            from: de
+            prompt: Kannst du mich anrufen?
+            answers: ['¿[Puedes|Podrías] llamarme?', '¿Me [puedes|podrías] llamar?']
+
+          - id: must-05
+            type: build
+            from: es
+            prompt: Tenemos que bajar aquí.
+            answer: Wir müssen hier aussteigen.
+            distractors: [muss, einsteigen]
+
+          - id: must-06
+            type: listen
+            mode: type
+            text: Wo ist die Haltestelle?
+            translation: ¿Dónde está la parada?
+
+          - id: must-07
+            type: match
+            pairs:
+                - [können, poder]
+                - [müssen, tener que]
+                - [umsteigen, hacer transbordo]
+                - [einsteigen, subir]
+                - [aussteigen, bajar]
+
+          - id: must-08
+            type: translate
+            from: es
+            prompt: ¿Dónde tengo que hacer transbordo?
+            answers: ['Wo muss ich umsteigen?']
+
+          - id: must-09
+            type: choose
+            from: es
+            prompt: Hoy no puedo venir.
+            choices: [Ich kann heute nicht kommen., Ich kann heute nicht komme., Ich kann kommen heute nicht.]
+            answer: Ich kann heute nicht kommen.
+
+          - id: must-10
+            type: gap
+            text: Wann ___ wir einsteigen?
+            translation: ¿Cuándo tenemos que subir?
+            answers: [müssen]
+
+          - id: must-11
+            type: translate
+            from: es
+            prompt: Tienes que comprar un billete.
+            answers: [Du musst eine Fahrkarte kaufen.]
+
+          - id: must-12
+            type: translate
+            from: de
+            prompt: Kann ich hier mit Karte zahlen?
+            answers: ['¿[Puedo|Se puede] pagar con tarjeta[ aquí|]?', '¿Aquí [puedo|se puede] pagar con tarjeta?']
+
+          - id: must-13
+            type: speak
+            text: Wir müssen in München umsteigen.
+            translation: Tenemos que hacer transbordo en Múnich.
+
+    - id: station
+      title: En la estación
+      tip: >-
+          Ankommen y abfahren se separan como aufstehen: Der Zug fährt um zehn ab und kommt um zwölf
+          an. Detrás de un verbo modal van enteros, al final: Wir müssen um sechs abfahren. En la
+          taquilla te preguntarán Einfach oder hin und zurück?, «¿ida o ida y vuelta?». Un tren que
+          llega tarde hat Verspätung, «lleva retraso».
+      words:
+          [
+              ankommen,
+              abfahren,
+              ab,
+              Gleis,
+              Verspätung,
+              pünktlich,
+              Minute,
+              Minuten,
+              nächste,
+              einfach,
+              hin und zurück,
+              hin,
+              Reise,
+          ]
+      exercises:
+          - id: station-01
+            type: choose
+            prompt: Der Zug hat zehn Minuten Verspätung.
+            choices:
+                [
+                    El tren lleva diez minutos de retraso.,
+                    El tren llega diez minutos antes.,
+                    El tren sale dentro de diez minutos.,
+                ]
+            answer: El tren lleva diez minutos de retraso.
+
+          - id: station-02
+            type: match
+            pairs:
+                - [einfach, solo ida]
+                - [pünktlich, puntual]
+                - [Verspätung, retraso]
+                - [Gleis, andén]
+                - [Reise, viaje]
+
+          - id: station-03
+            type: gap
+            text: Der Zug fährt um acht Uhr ___.
+            translation: El tren sale a las ocho.
+            choices: [ab, an]
+            answers: [ab]
+
+          - id: station-04
+            type: gap
+            text: Wann kommen wir in Berlin ___?
+            translation: ¿Cuándo llegamos a Berlín?
+            choices: [an, ab]
+            answers: [an]
+
+          - id: station-05
+            type: translate
+            from: es
+            prompt: Un billete a Hamburgo, por favor. De ida y vuelta.
+            answers: ['Eine Fahrkarte nach Hamburg, bitte. Hin und zurück.']
+
+          - id: station-06
+            type: build
+            from: es
+            prompt: El próximo tren sale del andén dos.
+            answer: Der nächste Zug fährt von Gleis zwei ab.
+            distractors: [an, um]
+
+          - id: station-07
+            type: listen
+            mode: pick
+            text: Der Zug ist heute pünktlich.
+            translation: Hoy el tren llega puntual.
+            choices: [Der Zug ist heute pünktlich., Der Zug ist heute nicht pünktlich., Der Bus ist heute pünktlich.]
+
+          - id: station-08
+            type: translate
+            from: de
+            prompt: Einfach oder hin und zurück?
+            answers: ['¿[De ida|Solo ida|Ida] o [de ida y vuelta|ida y vuelta]?']
+
+          - id: station-09
+            type: gap
+            text: Der Bus hat zwanzig Minuten ___.
+            translation: El autobús lleva veinte minutos de retraso.
+            answers: [Verspätung]
+
+          - id: station-10
+            type: choose
+            from: es
+            prompt: ¿Cuándo llega el tren?
+            choices: ['Wann kommt der Zug an?', 'Wann fährt der Zug ab?', 'Wann kommt an der Zug?']
+            answer: Wann kommt der Zug an?
+
+          - id: station-11
+            type: translate
+            from: es
+            prompt: ¡Buen viaje!
+            answers: ['Gute Reise!']
+
+          - id: station-12
+            type: translate
+            from: de
+            prompt: Wir müssen um sechs Uhr abfahren.
+            answers: ['[Tenemos que|Debemos] [salir|irnos|partir] a las seis.']
+
+          - id: station-13
+            type: speak
+            text: Eine Fahrkarte nach Wien, bitte. Einfach.
+            translation: Un billete a Viena, por favor. Solo ida.
+
+reading:
+    title: Tom in Berlin
+    text: |
+        Tom: Entschuldigung, wie komme ich zum Museum?
+        Frau: Das ist nicht weit. Gehen Sie hier geradeaus bis zur Ampel. Dann gehen Sie links. Das Museum ist gegenüber der Post.
+        Tom: Kann ich auch mit dem Bus fahren?
+        Frau: Ja, aber Sie müssen am Bahnhof umsteigen. Zu Fuß dauert es ungefähr zehn Minuten.
+        Tom: Danke! Morgen fahre ich mit dem Zug nach Leipzig. Wo kann ich eine Fahrkarte kaufen?
+        Frau: Am Bahnhof, oder mit dem Handy.
+        Am Morgen ist Tom am Bahnhof.
+        Tom: Eine Fahrkarte nach Leipzig, bitte.
+        Verkäufer: Einfach oder hin und zurück?
+        Tom: Hin und zurück, bitte. Wann fährt der nächste Zug ab?
+        Verkäufer: Um zehn nach neun, von Gleis vier. Er kommt um halb elf in Leipzig an.
+        Tom: Ist er heute pünktlich?
+        Verkäufer: Nein, leider hat er zehn Minuten Verspätung. Gute Reise!
+
+test:
+    - id: city-test-01
+      type: gap
+      text: Wie komme ich ___ Bahnhof?
+      translation: ¿Cómo llego a la estación?
+      choices: [zum, zur]
+      answers: [zum]
+
+    - id: city-test-02
+      type: translate
+      from: es
+      prompt: Voy al trabajo en bicicleta.
+      answers: [Ich fahre mit dem Fahrrad zur Arbeit.]
+
+    - id: city-test-03
+      type: choose
+      prompt: Gehen Sie die erste Straße rechts.
+      choices:
+          [
+              Tome la primera calle a la derecha.,
+              Tome la primera calle a la izquierda.,
+              Tome la segunda calle a la derecha.,
+          ]
+      answer: Tome la primera calle a la derecha.
+
+    - id: city-test-04
+      type: build
+      from: es
+      prompt: Tengo que hacer transbordo en Hamburgo.
+      answer: Ich muss in Hamburg umsteigen.
+      distractors: [müssen, aussteigen]
+
+    - id: city-test-05
+      type: translate
+      from: de
+      prompt: Der Zug kommt um zwölf Uhr an.
+      answers: ['El tren [llega|va a llegar|llegará] a las doce.']
+
+    - id: city-test-06
+      type: gap
+      text: Du ___ mit dem Auto.
+      translation: Vas en coche.
+      choices: [fährst, fahre, fährt]
+      answers: [fährst]
+
+    - id: city-test-07
+      type: listen
+      mode: type
+      text: Die Apotheke ist hier in der Nähe.
+      translation: La farmacia está aquí cerca.
+
+    - id: city-test-08
+      type: translate
+      from: es
+      prompt: ¿Puedo comprar un billete aquí?
+      answers: ['Kann ich hier eine Fahrkarte kaufen?']
+
+    - id: city-test-09
+      type: choose
+      from: es
+      prompt: La estación está enfrente del parque.
+      choices:
+          [
+              Der Bahnhof ist gegenüber dem Park.,
+              Der Bahnhof ist gegenüber den Park.,
+              Der Bahnhof ist gegenüber der Park.,
+          ]
+      answer: Der Bahnhof ist gegenüber dem Park.
+
+    - id: city-test-10
+      type: gap
+      text: Der Bus fährt um neun Uhr ___.
+      translation: El autobús sale a las nueve.
+      answers: [ab]
