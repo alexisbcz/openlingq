@@ -1,0 +1,682 @@
+id: the-philosophers
+title: Les philosophes
+description: >-
+    Marcus décrit l’école de Dēmētrius, ses maîtres, ses élèves et ses livres, avec quī, quae, quod,
+    « qui » et « que », à tous les cas, et entend ce que les philosophes pensent d’une vie heureuse.
+cefr: B1
+words:
+    - { text: quī, gloss: 'qui; lequel (masculin, ou au pluriel)' }
+    - { text: quae, gloss: 'qui; laquelle (féminin, ou neutre pluriel)', lemma: quī }
+    - { text: stat, gloss: il se tient (debout); elle se tient, lemma: stāre }
+    - { text: stāre, gloss: se tenir debout; être debout }
+    - { text: cantat, gloss: il chante; elle chante, lemma: cantāre }
+    - { text: cantāre, gloss: chanter }
+    - { text: schola, gloss: école (d’un philosophe); leçon }
+    - { text: scholam, gloss: école; leçon (complément d’objet), lemma: schola }
+    - { text: docet, gloss: il enseigne; elle enseigne, lemma: docēre }
+    - { text: sapiēns, gloss: sage; un sage }
+    - { text: etiam, gloss: aussi; même; encore }
+    - { text: sōlum, gloss: seulement (nōn sōlum… sed etiam = non seulement… mais aussi) }
+    - { text: scit, gloss: il sait; elle sait, lemma: scīre }
+    - { text: quem, gloss: 'que; qui; lequel (masculin, complément d’objet)', lemma: quī }
+    - text: quam
+      gloss: >-
+          que; laquelle (féminin, complément d’objet); que (après un comparatif); comme (quam pulchra !
+          = comme elle est belle !)
+      lemma: quī
+    - { text: audīvimus, gloss: nous avons entendu; nous avons écouté, lemma: audīre }
+    - { text: vērus, gloss: vrai; véritable }
+    - { text: vēra, gloss: vraie (ou neutre pluriel), lemma: vērus }
+    - { text: vērum, gloss: vrai (avec un nom neutre); le vrai; la vérité, lemma: vērus }
+    - { text: sententia, gloss: opinion; avis; phrase }
+    - { text: sententiam, gloss: opinion; avis (complément d’objet), lemma: sententia }
+    - { text: dīcis, gloss: tu dis, lemma: dīcere }
+    - { text: scrīpsistī, gloss: tu as écrit, lemma: scrībere }
+    - { text: cuius, gloss: dont; de qui; duquel, lemma: quī }
+    - { text: cui, gloss: (à) qui; auquel; à laquelle, lemma: quī }
+    - { text: dedī, gloss: j’ai donné, lemma: dare }
+    - { text: dedit, gloss: il a donné; elle a donné, lemma: dare }
+    - { text: nōtus, gloss: connu; célèbre }
+    - { text: nōta, gloss: connue; célèbre, lemma: nōtus }
+    - { text: dedistī, gloss: tu as donné, lemma: dare }
+    - { text: Aegyptius, gloss: égyptien; un Égyptien }
+    - { text: quā, gloss: 'laquelle; qui (féminin, à l’ablatif : in quā = dans laquelle)', lemma: quī }
+    - { text: quibus, gloss: '(à, par, avec) qui; lesquels; lesquelles (au pluriel)', lemma: quī }
+    - { text: vīta, gloss: 'vie; (vītā) par la vie, dans la vie' }
+    - { text: vītam, gloss: vie (complément d’objet), lemma: vīta }
+    - { text: beātus, gloss: heureux; bienheureux }
+    - { text: beāta, gloss: heureuse, lemma: beātus }
+    - { text: beātam, gloss: heureuse (complément d’objet), lemma: beātus }
+    - { text: vīvit, gloss: il vit; elle vit, lemma: vīvere }
+    - { text: vīvunt, gloss: ils vivent; elles vivent, lemma: vīvere }
+    - { text: vīvere, gloss: vivre; être en vie }
+    - { text: dūcit, gloss: il conduit; il emmène; elle mène, lemma: dūcere }
+    - { text: vīvō, gloss: je vis, lemma: vīvere }
+    - { text: brevem, gloss: court; brève (complément d’objet), lemma: brevis }
+    - { text: cārī, gloss: chers (au masculin pluriel), lemma: cārus }
+    - { text: quiēta, gloss: 'tranquille; calme; paisible (féminin, ou neutre pluriel)', lemma: quiētus }
+    - { text: quiētus, gloss: tranquille; calme; paisible }
+    - { text: quōs, gloss: 'que; lesquels (masculin pluriel, complément d’objet)', lemma: quī }
+    - { text: quās, gloss: 'que; lesquelles (féminin pluriel, complément d’objet)', lemma: quī }
+    - { text: quōrum, gloss: dont; desquels (au pluriel), lemma: quī }
+    - { text: virtūs, gloss: vertu; valeur; courage }
+    - { text: virtūtem, gloss: vertu (complément d’objet), lemma: virtūs }
+    - { text: voluptās, gloss: plaisir }
+    - { text: voluptātem, gloss: plaisir (complément d’objet), lemma: voluptās }
+    - { text: Stōicī, gloss: les stoïciens (philosophes qui plaçaient la vertu au-dessus de tout), lemma: Stōicus }
+    - { text: Stōicus, gloss: stoïcien; un stoïcien }
+    - { text: Epicūrēī, gloss: les épicuriens (philosophes qui recherchaient un plaisir paisible), lemma: Epicūrēus }
+    - { text: Epicūrēus, gloss: épicurien; un épicurien }
+    - { text: dīcunt, gloss: ils disent; elles disent, lemma: dīcere }
+    - { text: summum, gloss: le plus haut; suprême (summum bonum = le souverain bien), lemma: summus }
+    - { text: summus, gloss: le plus haut; suprême; le sommet de }
+    - { text: quaerunt, gloss: ils cherchent; ils recherchent, lemma: quaerere }
+    - { text: quaerere, gloss: chercher; rechercher; demander }
+    - { text: alter, gloss: 'l’autre (de deux); l’un (de deux) : alter… alter = l’un… l’autre' }
+    - { text: autem, gloss: mais; en revanche; quant à (jamais en tête de phrase) }
+    - { text: pauper, gloss: pauvre; un pauvre }
+    - { text: vulgus, gloss: le commun des gens; la foule }
+    - { text: philosophiam, gloss: philosophie (complément d’objet), lemma: philosophia }
+    - { text: philosophia, gloss: philosophie }
+    - { text: magnae, gloss: grandes (au féminin pluriel), lemma: magnus }
+    - { text: cēnae, gloss: dîners; du dîner, lemma: cēna }
+    - { text: disputāvērunt, gloss: ils ont discuté; ils ont débattu, lemma: disputāre }
+    - { text: diū, gloss: longtemps }
+    - { text: tacēbam, gloss: je me taisais, lemma: tacēre }
+    - { text: audiēbam, gloss: j’écoutais; j’entendais, lemma: audīre }
+    - { text: nōndum, gloss: pas encore }
+lessons:
+    - id: who
+      title: L’homme qui se tient là
+      tip: >-
+          Quī ressemble au « qui » français et relie de même une seconde phrase à un nom : vir quī ibi stat
+          philosophus est, l’homme qui se tient là est philosophe. Mais il change selon son nom, comme « lequel,
+          laquelle » : quī pour un mot masculin, quae pour un féminin, quod pour un neutre : puella quae
+          cantat, la fille qui chante ; templum quod antīquum est. Comme en français, on ne l’omet jamais.
+      words: [quī, quae, stat, stāre, cantat, cantāre, schola, scholam, docet, sapiēns, etiam, sōlum, scit]
+      exercises:
+          - id: who-01
+            type: match
+            pairs:
+                - [quī, qui (un homme)]
+                - [quae, qui (une femme)]
+                - [stat, il se tient debout]
+                - [cantat, elle chante]
+                - [sapiēns, sage]
+          - id: who-02
+            type: choose
+            prompt: Vir quī ibi stat philosophus est.
+            choices: [
+                    L’homme qui se tient là est philosophe.,
+                    Le philosophe se tient là avec un homme.,
+                    L’homme
+                    qui est assis là est philosophe.,
+                ]
+            answer: L’homme qui se tient là est philosophe.
+          - id: who-03
+            type: gap
+            text: Puella ___ cantat soror mea est.
+            translation: La fille qui chante est ma sœur.
+            choices: [quae, quī, quod]
+            answers: [quae]
+          - id: who-04
+            type: gap
+            text: Templum ___ in arce stat antīquum est.
+            translation: Le temple qui se dresse sur la citadelle est ancien.
+            choices: [quod, quī, quae]
+            answers: [quod]
+          - id: who-05
+            type: translate
+            from: la
+            prompt: Dēmētrius, quī scholam habet, multa docet.
+            answers:
+                - >-
+                    [Demetrius|Démétrius], qui a une école, enseigne [beaucoup de choses|beaucoup|bien des choses|de
+                    nombreuses choses].
+                - >-
+                    [Demetrius|Démétrius], qui [tient|dirige] une école, enseigne [beaucoup de choses|beaucoup|bien
+                    des choses|de nombreuses choses].
+          - id: who-06
+            type: listen
+            mode: pick
+            text: Vir quī cantat poēta est.
+            translation: L’homme qui chante est poète.
+            choices: [Vir quī cantat poēta est., Vir quae cantat poēta est., Vir quī cantat poētae sunt.]
+          - id: who-07
+            type: build
+            from: fr
+            prompt: Le philosophe qui nous enseigne est sage.
+            answer: Philosophus quī nōs docet sapiēns est.
+            answers: [Philosophus quī nōs docet est sapiēns., Sapiēns est philosophus quī nōs docet.]
+            distractors: [quae, quod]
+          - id: who-08
+            type: translate
+            from: fr
+            prompt: La fille qui chante, c’est Julia.
+            answers: [
+                    Puella quae cantat Iūlia est.,
+                    Puella quae cantat est Iūlia.,
+                    Iūlia est puella quae
+                    cantat.,
+                ]
+          - id: who-09
+            type: choose
+            from: fr
+            prompt: l’école qui est près du forum
+            choices: [schola quae prope forum est, schola quī prope forum est, schola quod prope forum est]
+            answer: schola quae prope forum est
+          - id: who-10
+            type: translate
+            from: la
+            prompt: Sapiēns est quī multa scit.
+            answers:
+                - >-
+                    [Est sage celui|Sage est celui|Il est sage, celui] qui sait [beaucoup de choses|beaucoup|bien
+                    des choses].
+                - Celui qui sait [beaucoup de choses|beaucoup|bien des choses] est sage.
+                - Le sage est celui qui sait [beaucoup de choses|beaucoup|bien des choses].
+                - Est sage qui sait [beaucoup de choses|beaucoup].
+    - id: whom
+      title: Le livre que je lis
+      tip: >-
+          Quī prend son genre à son nom, mais son cas à sa propre phrase, exactement comme le français choisit
+          entre « qui » et « que ». Complément de son verbe, il devient quem (masculin), quam (féminin)
+          et quod (neutre) : liber quem legō Graecus est, le livre que je lis est grec ; fēmina quam vidēs
+          uxor Philippī est, la femme que tu vois est l’épouse de Philippus.
+      words: [quem, quam, audīvimus, vērus, vēra, vērum, sententia, sententiam, dīcis, scrīpsistī]
+      exercises:
+          - id: whom-01
+            type: match
+            pairs:
+                - [quem, que (un homme)]
+                - [quam, que (une femme)]
+                - [vērus, vrai]
+                - [sententia, opinion]
+                - [legō, je lis]
+          - id: whom-02
+            type: choose
+            prompt: Liber quem legō Graecus est.
+            choices: [Le livre que je lis est grec., Le Grec lit mon livre., Le livre qui lit est grec.]
+            answer: Le livre que je lis est grec.
+          - id: whom-03
+            type: gap
+            text: Fēmina ___ vidēs uxor Philippī est.
+            translation: La femme que tu vois est l’épouse de Philippus.
+            choices: [quam, quae, quem]
+            answers: [quam]
+          - id: whom-04
+            type: gap
+            text: Philosophus ___ audīvimus Athēniēnsis est.
+            translation: Le philosophe que nous avons entendu est athénien.
+            choices: [quem, quī, quam]
+            answers: [quem]
+          - id: whom-05
+            type: translate
+            from: la
+            prompt: Sententia quam dīcis vēra nōn est.
+            answers:
+                - >-
+                    [L’opinion|L’idée|La pensée|La sentence] que tu [exprimes|donnes|dis|avances|défends|soutiens]
+                    n’est pas [vraie|juste|exacte].
+                - >-
+                    [L’avis|Le point de vue|Le jugement] que tu [exprimes|donnes|avances|défends|soutiens] n’est
+                    pas [vrai|juste|exact].
+                - Ce que tu dis n’est pas [vrai|juste|exact].
+          - { id: whom-06, type: listen, mode: type, text: Hoc vērum est., translation: C’est vrai. }
+          - id: whom-07
+            type: build
+            from: fr
+            prompt: La lettre que tu as écrite est longue.
+            answer: Epistula quam scrīpsistī longa est.
+            answers: [Epistula quam scrīpsistī est longa., Longa est epistula quam scrīpsistī.]
+            distractors: [quem, longus]
+          - id: whom-08
+            type: translate
+            from: fr
+            prompt: Le temple que nous avons vu est ancien.
+            answers: [
+                    Templum quod vīdimus antīquum est.,
+                    Templum quod vīdimus est antīquum.,
+                    Antīquum est
+                    templum quod vīdimus.,
+                ]
+          - id: whom-09
+            type: choose
+            from: fr
+            prompt: l’ami que j’aime
+            choices: [amīcus quem amō, amīcus quī amō, amīcus quam amō]
+            answer: amīcus quem amō
+          - id: whom-10
+            type: translate
+            from: la
+            prompt: Hospes quem Athēnīs habeō vir bonus est.
+            answers:
+                - >-
+                    L’hôte que j’ai à Athènes est [un homme bon|un brave homme|un homme de bien|quelqu’un de bien|un
+                    homme honnête].
+                - Mon hôte à Athènes est [un homme bon|un brave homme|un homme de bien|quelqu’un de bien].
+    - id: to-whom
+      title: Dont la maison, à qui
+      tip: >-
+          Cuius est le « dont » du français : vir cuius domum vidēs, l’homme dont tu vois la maison. Cui
+          est « à qui », « auquel » : amīcus cui librum dedī, l’ami à qui j’ai donné le livre. Les deux
+          servent aux trois genres. Dedī, j’ai donné, est le parfait de dare.
+      words: [cuius, cui, dedī, dedit, nōtus, nōta, dedistī, Aegyptius]
+      exercises:
+          - id: to-whom-01
+            type: match
+            pairs:
+                - [cuius, dont]
+                - [cui, à qui]
+                - [dedī, j’ai donné]
+                - [dedit, elle a donné]
+                - [nōtus, célèbre]
+          - id: to-whom-02
+            type: choose
+            prompt: Vir cuius domum vidēs Philippus est.
+            choices:
+                [
+                    L’homme dont tu vois la maison est Philippus.,
+                    L’homme qui voit ta maison est Philippus.,
+                    L’homme à qui tu donnes la maison est Philippus.,
+                ]
+            answer: L’homme dont tu vois la maison est Philippus.
+          - id: to-whom-03
+            type: gap
+            text: Amīcus ___ librum dedī Sextus est.
+            translation: L’ami à qui j’ai donné le livre est Sextus.
+            choices: [cui, cuius, quem]
+            answers: [cui]
+          - id: to-whom-04
+            type: gap
+            text: Philosophus ___ nōmen nōn sciō sapiēns est.
+            translation: Le philosophe dont je ne connais pas le nom est sage.
+            choices: [cuius, cui, quī]
+            answers: [cuius]
+          - id: to-whom-05
+            type: translate
+            from: la
+            prompt: Puella cui Quīntus rosās dedit Iūlia est.
+            answers: [
+                    'La [fille|jeune fille] à qui Quintus a donné [des|les] roses [est Julia|, c’est Julia].',
+                    'La [fille|jeune fille] à laquelle Quintus a donné [des|les] roses est Julia.',
+                    'C’est à Julia
+                    que Quintus a donné [des|les] roses.',
+                ]
+          - id: to-whom-06
+            type: listen
+            mode: pick
+            text: Cuius est hic liber?
+            translation: À qui est ce livre ?
+            choices: ['Cuius est hic liber?', 'Cui est hic liber?', 'Quis est hic liber?']
+          - id: to-whom-07
+            type: build
+            from: fr
+            prompt: Philippus, dont la maison est grande, est mon hôte.
+            answer: Philippus, cuius domus magna est, hospes meus est.
+            distractors: [cui, quī]
+          - id: to-whom-08
+            type: translate
+            from: fr
+            prompt: Le poète dont je lis le livre est célèbre.
+            answers: [
+                    Poēta cuius librum legō nōtus est.,
+                    Poēta cuius librum legō est nōtus.,
+                    Nōtus est poēta
+                    cuius librum legō.,
+                ]
+          - id: to-whom-09
+            type: choose
+            from: fr
+            prompt: la femme à qui je donne la lettre
+            choices: [fēmina cui epistulam dō, fēmina quam epistulam dō, fēmina cuius epistulam dō]
+            answer: fēmina cui epistulam dō
+          - id: to-whom-10
+            type: translate
+            from: la
+            prompt: Athēnae urbs nōta est, cuius templa omnēs vidēre volunt.
+            answers:
+                - >-
+                    Athènes est une ville [célèbre|connue|réputée], dont [tout le monde veut|tous veulent|chacun
+                    veut] voir les temples.
+                - >-
+                    Athènes est une ville [célèbre|connue|réputée], et [tout le monde veut|tous veulent] voir ses
+                    temples.
+    - id: in-which
+      title: La ville où j’habite
+      tip: >-
+          Après un mot qui demande l’ablatif, quī devient quō (masculin et neutre), quā (féminin) et, au
+          pluriel, quibus, comme le français dit « avec lequel », « dans laquelle » : urbs in quā habitō,
+          la ville dans laquelle j’habite, où j’habite ; amīcus cum quō ambulō, l’ami avec qui je me promène ;
+          librī ex quibus discō, les livres dans lesquels j’apprends. Quibus veut aussi dire « à qui » au
+          pluriel.
+      words:
+          [
+              quā,
+              quibus,
+              vīta,
+              vītam,
+              beātus,
+              beāta,
+              beātam,
+              vīvit,
+              vīvunt,
+              vīvere,
+              dūcit,
+              vīvō,
+              brevem,
+              cārī,
+              quiēta,
+              quiētus,
+          ]
+      exercises:
+          - id: in-which-01
+            type: match
+            pairs:
+                - [vīta, vie]
+                - [beātus, heureux]
+                - [vīvere, vivre]
+                - [quibus, à qui (plusieurs personnes)]
+                - [discō, j’apprends]
+          - id: in-which-02
+            type: choose
+            prompt: Urbs in quā habitō pulchra est.
+            choices: [
+                    La ville où j’habite est belle.,
+                    La ville que je vois est belle.,
+                    La ville où tu habites
+                    est belle.,
+                ]
+            answer: La ville où j’habite est belle.
+          - id: in-which-03
+            type: gap
+            text: Amīcus cum ___ ambulō Sextus est.
+            translation: L’ami avec qui je me promène est Sextus.
+            choices: [quō, quā, quem]
+            answers: [quō]
+          - id: in-which-04
+            type: gap
+            text: Librī ex ___ discō Graecī sunt.
+            translation: Les livres dans lesquels j’apprends sont grecs.
+            choices: [quibus, quō, quā]
+            answers: [quibus]
+          - id: in-which-05
+            type: translate
+            from: la
+            prompt: Sapiēns beātam vītam vīvit.
+            answers: [
+                    '[Le sage|Un sage|L’homme sage|Un homme sage] [vit|mène] une vie heureuse.',
+                    '[Le sage|Un
+                    sage|L’homme sage|Un homme sage] vit heureux.',
+                ]
+          - { id: in-which-06, type: listen, mode: type, text: Vīta brevis est., translation: La vie est brève. }
+          - id: in-which-07
+            type: build
+            from: fr
+            prompt: La maison où nous habitons est petite.
+            answer: Domus in quā habitāmus parva est.
+            answers: [Domus in quā habitāmus est parva., Parva est domus in quā habitāmus.]
+            distractors: [quō, parvus]
+          - id: in-which-08
+            type: translate
+            from: fr
+            prompt: Des philosophes vivent dans cette ville.
+            answers: [
+                    Philosophī in hāc urbe vīvunt.,
+                    Philosophī vīvunt in hāc urbe.,
+                    In hāc urbe philosophī
+                    vīvunt.,
+                    In hāc urbe vīvunt philosophī.,
+                    Vīvunt philosophī in hāc urbe.,
+                    Vīvunt in hāc urbe
+                    philosophī.,
+                    Philosophī in hāc urbe habitant.,
+                    Philosophī habitant in hāc urbe.,
+                    In hāc urbe
+                    philosophī habitant.,
+                    In hāc urbe habitant philosophī.,
+                    Habitant philosophī in hāc urbe.,
+                    Habitant in hāc urbe philosophī.,
+                    Philosophī hāc in urbe habitant.,
+                    Philosophī habitant hāc
+                    in urbe.,
+                    Hāc in urbe philosophī habitant.,
+                    Hāc in urbe habitant philosophī.,
+                    Habitant philosophī
+                    hāc in urbe.,
+                    Habitant hāc in urbe philosophī.,
+                    Philosophī hāc in urbe vīvunt.,
+                    Philosophī
+                    vīvunt hāc in urbe.,
+                    Hāc in urbe philosophī vīvunt.,
+                    Hāc in urbe vīvunt philosophī.,
+                    Vīvunt
+                    philosophī hāc in urbe.,
+                    Vīvunt hāc in urbe philosophī.,
+                ]
+          - id: in-which-09
+            type: choose
+            from: fr
+            prompt: les amis avec qui je me promène
+            choices: [amīcī cum quibus ambulō, amīcī cum quō ambulō, amīcī quibus ambulō]
+            answer: amīcī cum quibus ambulō
+          - id: in-which-10
+            type: translate
+            from: la
+            prompt: Philippus, cum quō habitō, mē cotīdiē ad scholam dūcit.
+            answers:
+                - >-
+                    [Philippus|Philippe], avec qui [j’habite|je vis|je loge], m’[emmène|conduit|accompagne] [tous
+                    les jours|chaque jour] à l’école.
+                - >-
+                    [Philippus|Philippe], avec qui [j’habite|je vis|je loge], m’[emmène|conduit|accompagne] à l’école
+                    [tous les jours|chaque jour].
+                - >-
+                    [Philippus|Philippe], chez qui [j’habite|je vis|je loge], m’[emmène|conduit|accompagne] [tous
+                    les jours|chaque jour] à l’école.
+    - id: philosophers
+      title: Ce que disent les philosophes
+      tip: >-
+          Au pluriel, quī fait quī, quae, quae ; comme compléments quōs, quās, quae ; « dont » se dit quōrum,
+          ou quārum pour des femmes, et « à qui » ou « par lesquels », quibus. Les stoïciens, quī virtūtem
+          summum bonum esse dīcunt, disaient que la vertu est le souverain bien ; les épicuriens, un plaisir
+          paisible. Les deux écoles enseignaient à Athènes, et les Romains y allaient pour les écouter.
+      words:
+          [
+              quōs,
+              quās,
+              quōrum,
+              virtūs,
+              virtūtem,
+              voluptās,
+              voluptātem,
+              Stōicī,
+              Stōicus,
+              Epicūrēī,
+              Epicūrēus,
+              dīcunt,
+              summum,
+              summus,
+              quaerunt,
+              quaerere,
+              alter,
+              autem,
+              pauper,
+              vulgus,
+              philosophiam,
+              philosophia,
+              magnae,
+              cēnae,
+              disputāvērunt,
+              diū,
+              tacēbam,
+              audiēbam,
+              nōndum,
+          ]
+      exercises:
+          - id: philosophers-01
+            type: match
+            pairs:
+                - [virtūs, vertu]
+                - [voluptās, plaisir]
+                - [quōs, que (plusieurs hommes)]
+                - [quōrum, dont (plusieurs personnes)]
+                - [summus, le plus haut]
+          - id: philosophers-02
+            type: choose
+            prompt: Stōicī virtūtem amant, Epicūrēī voluptātem.
+            choices: [
+                    'Les stoïciens aiment la vertu, les épicuriens le plaisir.',
+                    'Les stoïciens aiment le
+                    plaisir, les épicuriens la vertu.',
+                    Les épicuriens aiment la vertu et le plaisir.,
+                ]
+            answer: Les stoïciens aiment la vertu, les épicuriens le plaisir.
+          - id: philosophers-03
+            type: gap
+            text: Philosophī ___ audīvimus Stōicī sunt.
+            translation: Les philosophes que nous avons entendus sont des stoïciens.
+            choices: [quōs, quī, quās]
+            answers: [quōs]
+          - id: philosophers-04
+            type: gap
+            text: Discipulī ___ librōs legō Athēniēnsēs sunt.
+            translation: Les élèves dont je lis les livres sont athéniens.
+            choices: [quōrum, quibus, quōs]
+            answers: [quōrum]
+          - id: philosophers-05
+            type: translate
+            from: la
+            prompt: Quid est summum bonum? Virtūs, Stōicī dīcunt.
+            answers:
+                - >-
+                    Quel est le [souverain bien|bien suprême|plus grand bien|bien le plus haut] ? La vertu, [disent
+                    les stoïciens|selon les stoïciens|d’après les stoïciens].
+                - >-
+                    Qu’est-ce que le [souverain bien|bien suprême|plus grand bien] ? La vertu, [disent les stoïciens|selon
+                    les stoïciens|d’après les stoïciens].
+                - Quel est le [souverain bien|bien suprême|plus grand bien] ? Les stoïciens disent que c’est la
+                  vertu.
+          - id: philosophers-06
+            type: listen
+            mode: pick
+            text: Epicūrēī voluptātem quaerunt.
+            translation: Les épicuriens recherchent le plaisir.
+            choices: [Epicūrēī voluptātem quaerunt., Epicūrēī virtūtem quaerunt., Stōicī voluptātem quaerunt.]
+          - id: philosophers-07
+            type: build
+            from: fr
+            prompt: Les filles que tu vois sont mes sœurs.
+            answer: Puellae quās vidēs sorōrēs meae sunt.
+            answers: [Puellae quās vidēs sunt sorōrēs meae., Sorōrēs meae sunt puellae quās vidēs.]
+            distractors: [quōs, quae]
+          - id: philosophers-08
+            type: translate
+            from: fr
+            prompt: Les stoïciens aiment la vertu.
+            answers: [
+                    Stōicī virtūtem amant.,
+                    Stōicī amant virtūtem.,
+                    Virtūtem stōicī amant.,
+                    Virtūtem amant
+                    stōicī.,
+                    Amant stōicī virtūtem.,
+                    Amant virtūtem stōicī.,
+                ]
+          - id: philosophers-09
+            type: choose
+            from: fr
+            prompt: les amis à qui j’écris des lettres
+            choices: [amīcī quibus epistulās scrībō, amīcī quōs epistulās scrībō, amīcī quōrum epistulās scrībō]
+            answer: amīcī quibus epistulās scrībō
+          - id: philosophers-10
+            type: translate
+            from: la
+            prompt: Philosophī quī in scholā disputant Stōicī sunt.
+            answers:
+                - >-
+                    Les philosophes qui [débattent|discutent|disputent] [à l’école|dans l’école] sont [des stoïciens|stoïciens].
+reading:
+    title: Schola Dēmētriī
+    text: |
+        Schola in quā cotīdiē discō prope forum est. Dēmētrius, quī eam habet, philosophus nōtus est. Is nōn sōlum philosophiam docet, sed etiam linguam Graecam, quam omnēs Rōmānī discere volunt.
+        Discipulī quōs in scholā videō nōn omnēs Athēniēnsēs sunt. Duo Rōmānī sunt, quōrum alter Titus est, amīcus meus, cum quō saepe ad arcem ambulō. Est etiam puer Aegyptius, cuius pater mercātor est.
+        Dēmētrius Stōicus est. Dīcit: "Virtūs est summum bonum. Sapiēns, quī virtūtem habet, semper beātus est, etiam sī pauper est, etiam sī aeger est." Titus autem Epicūrēus est. Is dīcit: "Voluptās est summum bonum, sed nōn voluptās quam vulgus amat: nōn vīnum, nōn cēnae magnae, sed vīta quiēta cum amīcīs."
+        Hodiē Dēmētrius et Titus diū disputāvērunt. Ego tacēbam et audiēbam. Tandem Dēmētrius rīsit: "Tū, Tite, quī voluptātem amās, nunc fessus es. Ī domum et dormī! Hoc tibi voluptās erit."
+        Quae sententia vēra est? Nōndum sciō. Sed hoc sciō: magister quem habeō bonus est, et amīcī cum quibus vīvō cārī sunt. Vīta mea Athēnīs beāta est.
+test:
+    - id: the-philosophers-test-01
+      type: gap
+      text: Fēmina ___ ibi stat māter mea est.
+      translation: La femme qui se tient là est ma mère.
+      choices: [quae, quam, quī]
+      answers: [quae]
+    - id: the-philosophers-test-02
+      type: translate
+      from: la
+      prompt: Liber quem mihi dedistī optimus est.
+      answers: [
+              'Le livre que tu m’as donné est [excellent|très bon|le meilleur|remarquable].',
+              'Le livre
+              que tu m’as offert est [excellent|très bon|le meilleur|remarquable].',
+          ]
+    - id: the-philosophers-test-03
+      type: gap
+      text: Puer ___ pater mercātor est Aegyptius est.
+      translation: Le garçon dont le père est marchand est égyptien.
+      choices: [cuius, cui, quem]
+      answers: [cuius]
+    - id: the-philosophers-test-04
+      type: translate
+      from: fr
+      prompt: La ville où j’habite est grande.
+      answers:
+          [
+              Urbs in quā habitō magna est.,
+              Urbs in quā habitō est magna.,
+              Magna est urbs in quā habitō.,
+              Urbs in quā vīvō magna est.,
+              Urbs in quā vīvō est magna.,
+              Magna est urbs in quā vīvō.,
+          ]
+    - id: the-philosophers-test-05
+      type: choose
+      prompt: Amīcī cum quibus ambulō Rōmānī sunt.
+      choices: [
+              Les amis avec qui je me promène sont romains.,
+              Les amis que je vois sont romains.,
+              L’ami
+              avec qui je me promène est romain.,
+          ]
+      answer: Les amis avec qui je me promène sont romains.
+    - id: the-philosophers-test-06
+      type: gap
+      text: Sapiēns, quī virtūtem habet, semper ___ est.
+      translation: (Dans le texte) Le sage, qui possède la vertu, est toujours heureux.
+      choices: [beātus, beāta, pauper]
+      answers: [beātus]
+    - id: the-philosophers-test-07
+      type: translate
+      from: la
+      prompt: Titus, quī voluptātem amat, Epicūrēus est.
+      answers: [
+              'Titus, qui aime le plaisir, est [épicurien|un épicurien].',
+              'Titus, qui [recherche|apprécie|adore]
+              le plaisir, est [épicurien|un épicurien].',
+          ]
+    - id: the-philosophers-test-08
+      type: gap
+      text: Magister ___ habeō bonus est.
+      translation: Le maître que j’ai est bon.
+      choices: [quem, quī, quod]
+      answers: [quem]
+    - id: the-philosophers-test-09
+      type: translate
+      from: fr
+      prompt: La fille à qui j’écris est Julia.
+      answers: [Puella cui scrībō Iūlia est., Puella cui scrībō est Iūlia., Iūlia est puella cui scrībō.]
+    - id: the-philosophers-test-10
+      type: choose
+      prompt: Ego tacēbam et audiēbam.
+      choices: [Je me taisais et j’écoutais., Je parlais et j’écoutais., Je me tais et j’écoute.]
+      answer: Je me taisais et j’écoutais.
