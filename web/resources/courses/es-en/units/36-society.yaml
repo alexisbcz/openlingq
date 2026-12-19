@@ -49,7 +49,6 @@ words:
 
     # Lesson even-if-i-had
     - { text: pagaran, gloss: they paid (aunque me pagaran), lemma: pagar }
-    - { text: pagasen, gloss: they paid (same as pagaran), lemma: pagar }
     - { text: pagan, gloss: they pay, lemma: pagar }
     - { text: paguen, gloss: they pay (que paguen), lemma: pagar }
     - { text: pidieras, gloss: you asked (aunque me lo pidieras), lemma: pedir }
@@ -69,6 +68,7 @@ words:
     # Lesson have-your-say
     - { text: independizarme, gloss: to leave home; to become independent, lemma: independizarse }
     - { text: afecta, gloss: it affects, lemma: afectar }
+    - { text: pagasen, gloss: they paid (same as pagaran), lemma: pagar }
     - { text: rodilla, gloss: knee }
     - { text: viviendas, gloss: homes; housing, lemma: vivienda }
     - { text: públicas, gloss: public (with feminine plural words), lemma: público }
@@ -436,7 +436,7 @@ lessons:
             text: Me trata como si ___ su hijo.
             translation: He treats me as if I were his son.
             choices: [fuera, soy, sea]
-            answers: [fuera, fuese]
+            answers: [fuera]
 
           - id: as-if-04
             type: translate
@@ -535,7 +535,6 @@ lessons:
       words:
           [
               pagaran,
-              pagasen,
               pagan,
               paguen,
               pidieras,
@@ -578,7 +577,7 @@ lessons:
             text: Aunque me ___ el doble, no aceptaría ese trabajo.
             translation: Even if they paid me double, I wouldn't accept that job.
             choices: [pagaran, pagan, paguen]
-            answers: [pagaran, pagasen]
+            answers: [pagaran]
 
           - id: even-if-i-had-04
             type: translate
@@ -675,6 +674,7 @@ lessons:
           [
               independizarme,
               afecta,
+              pagasen,
               rodilla,
               viviendas,
               públicas,
@@ -872,7 +872,7 @@ test:
       text: Se comporta como si ___ el jefe.
       translation: He behaves as if he were the boss.
       choices: [fuera, es, sea]
-      answers: [fuera, fuese]
+      answers: [fuera]
 
     - id: society-test-03
       type: translate
