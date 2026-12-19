@@ -1,0 +1,681 @@
+id: routine
+title: El día a día
+description: Hablar de tu día, desde que te levantas hasta que te acuestas, con verbos que se separan en dos.
+cefr: A1
+
+words:
+    # Lesson morning
+    - { text: aufstehen, gloss: levantarse }
+    - { text: stehen, gloss: estar de pie }
+    - { text: stehe, gloss: '(ich) estoy de pie (ich stehe … auf: me levanto)', lemma: stehen }
+    - { text: stehst, gloss: '(du) estás de pie (du stehst … auf: te levantas)', lemma: stehen }
+    - { text: steht, gloss: '(er, sie, es) está de pie (er steht … auf: se levanta)', lemma: stehen }
+    - { text: frühstücken, gloss: 'desayunar; (wir, sie, Sie) desayunan' }
+    - { text: frühstücke, gloss: (ich) desayuno, lemma: frühstücken }
+    - { text: frühstückst, gloss: (du) desayunas, lemma: frühstücken }
+    - { text: frühstückt, gloss: '(er, sie, es) desayuna', lemma: frühstücken }
+    - { text: Frühstück, gloss: 'das Frühstück: el desayuno' }
+    - { text: duschen, gloss: 'ducharse; (wir, sie, Sie) se duchan' }
+    - { text: dusche, gloss: (ich) me ducho, lemma: duschen }
+    - { text: duschst, gloss: (du) te duchas, lemma: duschen }
+    - { text: duscht, gloss: '(er, sie, es) se ducha', lemma: duschen }
+    - { text: zuerst, gloss: primero }
+    - { text: dann, gloss: luego; entonces }
+    - { text: danach, gloss: después }
+
+    # Lesson workday
+    - { text: anfangen, gloss: empezar; comenzar }
+    - { text: fangen, gloss: atrapar; coger }
+    - { text: fange, gloss: '(ich) atrapo (ich fange … an: empiezo)', lemma: fangen }
+    - { text: fängst, gloss: '(du) atrapas (du fängst … an: empiezas)', lemma: fangen }
+    - { text: fängt, gloss: '(er, sie, es) atrapa (es fängt … an: empieza)', lemma: fangen }
+    - { text: an, gloss: 'en; junto a; (como partícula de un verbo) empezar, encender' }
+    - { text: einkaufen, gloss: hacer la compra; ir de compras (ich kaufe … ein) }
+    - { text: Arbeit, gloss: 'die Arbeit: el trabajo' }
+    - { text: Schule, gloss: 'die Schule: el colegio; la escuela' }
+    - { text: Pause, gloss: 'die Pause: el descanso; la pausa' }
+    - { text: Mittag, gloss: 'der Mittag: el mediodía' }
+    - { text: nach Hause, gloss: a casa (con verbos de movimiento) }
+    - { text: zu Hause, gloss: en casa }
+    - { text: Hause, gloss: casa (en nach Hause y zu Hause) }
+
+    # Lesson evening
+    - { text: fernsehen, gloss: ver la tele (ich sehe … fern) }
+    - { text: sehen, gloss: 'ver; (wir, sie, Sie) ven' }
+    - { text: sehe, gloss: (ich) veo, lemma: sehen }
+    - { text: siehst, gloss: (du) ves, lemma: sehen }
+    - { text: sieht, gloss: '(er, sie, es) ve', lemma: sehen }
+    - { text: fern, gloss: 'lejos (ich sehe fern: veo la tele)' }
+    - { text: kochen, gloss: 'cocinar; (wir, sie, Sie) cocinan' }
+    - { text: koche, gloss: (ich) cocino, lemma: kochen }
+    - { text: kochst, gloss: (du) cocinas, lemma: kochen }
+    - { text: kocht, gloss: '(er, sie, es) cocina', lemma: kochen }
+    - { text: Abendessen, gloss: 'das Abendessen: la cena' }
+    - { text: lesen, gloss: 'leer; (wir, sie, Sie) leen' }
+    - { text: lese, gloss: (ich) leo, lemma: lesen }
+    - { text: liest, gloss: '(du) lees; (er, sie, es) lee', lemma: lesen }
+    - { text: Buch, gloss: 'das Buch: el libro' }
+    - { text: schlafen, gloss: 'dormir; (wir, sie, Sie) duermen' }
+    - { text: schlafe, gloss: (ich) duermo, lemma: schlafen }
+    - { text: schläfst, gloss: (du) duermes, lemma: schlafen }
+    - { text: schläft, gloss: '(er, sie, es) duerme', lemma: schlafen }
+    - { text: Bett, gloss: 'das Bett: la cama' }
+    - { text: müde, gloss: cansado }
+
+    # Lesson calls
+    - { text: anrufen, gloss: llamar por teléfono (ich rufe … an) }
+    - { text: rufen, gloss: llamar; gritar }
+    - { text: rufe, gloss: (ich) llamo, lemma: rufen }
+    - { text: rufst, gloss: (du) llamas, lemma: rufen }
+    - { text: ruft, gloss: '(er, sie, es) llama', lemma: rufen }
+    - { text: mitkommen, gloss: venir con alguien; acompañar (ich komme … mit) }
+    - { text: aufräumen, gloss: ordenar; recoger (ich räume … auf) }
+    - { text: räumen, gloss: quitar; recoger }
+    - { text: räume, gloss: '(ich) recojo (ich räume … auf: ordeno)', lemma: räumen }
+    - { text: räumst, gloss: '(du) recoges (du räumst … auf: ordenas)', lemma: räumen }
+    - { text: räumt, gloss: '(er, sie, es) recoge (er räumt … auf: ordena)', lemma: räumen }
+    - { text: Zimmer, gloss: 'das Zimmer: la habitación; el cuarto' }
+    - { text: zurück, gloss: de vuelta; atrás }
+
+    # Lesson usually
+    - { text: jeden, gloss: cada (palabras der en acusativo) }
+    - { text: meistens, gloss: casi siempre; la mayoría de las veces }
+    - { text: normalerweise, gloss: normalmente }
+    - { text: lange, gloss: (durante) mucho tiempo }
+    - { text: Stunde, gloss: 'die Stunde: la hora; la clase' }
+    - { text: Stunden, gloss: horas, lemma: Stunde }
+    - { text: ungefähr, gloss: más o menos; aproximadamente }
+    - { text: dauern, gloss: durar }
+    - { text: dauert, gloss: dura, lemma: dauern }
+    - { text: nichts, gloss: nada }
+
+lessons:
+    - id: morning
+      title: Levantarse
+      tip: >-
+          Algunos verbos empiezan con una partícula que se separa: aufstehen, «levantarse». En la
+          frase, el verbo va en segundo lugar y la partícula, al final del todo: Ich stehe um sieben
+          Uhr auf. Ojo: levantarse y ducharse son reflexivos en español, pero aufstehen y duschen
+          no: «me levanto» es solo Ich stehe auf. Zuerst, dann y danach ordenan tu mañana, y detrás
+          de ellos el verbo sigue en segundo lugar.
+      words:
+          [
+              aufstehen,
+              stehen,
+              stehe,
+              stehst,
+              steht,
+              frühstücken,
+              frühstücke,
+              frühstückst,
+              frühstückt,
+              Frühstück,
+              duschen,
+              dusche,
+              duschst,
+              duscht,
+              zuerst,
+              dann,
+              danach,
+          ]
+      exercises:
+          - id: morning-01
+            type: choose
+            prompt: Ich stehe um sieben Uhr auf.
+            choices: [Me levanto a las siete., Me acuesto a las siete., Desayuno a las siete.]
+            answer: Me levanto a las siete.
+
+          - id: morning-02
+            type: match
+            pairs:
+                - [aufstehen, levantarse]
+                - [frühstücken, desayunar]
+                - [duschen, ducharse]
+                - [zuerst, primero]
+                - [danach, después]
+
+          - id: morning-03
+            type: gap
+            text: Ich stehe um sechs Uhr ___.
+            translation: Me levanto a las seis.
+            choices: [auf, aus]
+            answers: [auf]
+
+          - id: morning-04
+            type: translate
+            from: de
+            prompt: Zuerst dusche ich, dann frühstücke ich.
+            answers: ['Primero me ducho[ y|] [luego|después|entonces] desayuno.']
+
+          - id: morning-05
+            type: build
+            from: es
+            prompt: Me levanto a las seis y media.
+            answer: Ich stehe um halb sieben auf.
+            distractors: [stehst, mich]
+
+          - id: morning-06
+            type: listen
+            mode: type
+            text: Wann stehst du auf?
+            translation: ¿Cuándo te levantas?
+
+          - id: morning-07
+            type: gap
+            text: Er ___ um acht Uhr auf.
+            translation: Él se levanta a las ocho.
+            answers: [steht]
+
+          - id: morning-08
+            type: translate
+            from: es
+            prompt: Desayuno a las siete.
+            answers: ['Ich frühstücke um sieben[ Uhr|].', 'Um sieben[ Uhr|] frühstücke ich.']
+
+          - id: morning-09
+            type: choose
+            from: es
+            prompt: Luego me levanto.
+            choices: [Dann stehe ich auf., Dann ich stehe auf., Dann stehe auf ich.]
+            answer: Dann stehe ich auf.
+
+          - id: morning-10
+            type: translate
+            from: es
+            prompt: Después me ducho.
+            answers: [Danach dusche ich., Dann dusche ich.]
+
+          - id: morning-11
+            type: translate
+            from: de
+            prompt: Frühstückst du morgens?
+            answers: ['¿Desayunas[ por la mañana| por las mañanas| todas las mañanas|]?']
+
+          - id: morning-12
+            type: speak
+            text: Ich stehe um sieben Uhr auf und dusche.
+            translation: Me levanto a las siete y me ducho.
+
+    - id: workday
+      title: El trabajo y las compras
+      tip: >-
+          Anfangen, «empezar», y einkaufen, «hacer la compra», se separan igual: Die Arbeit fängt um
+          neun an. Ich kaufe am Samstag ein. Como «a casa» y «en casa», nach Hause va con verbos de
+          movimiento y zu Hause dice dónde estás: Ich gehe nach Hause, Ich bin zu Hause.
+      words:
+          [
+              anfangen,
+              fangen,
+              fange,
+              fängst,
+              fängt,
+              an,
+              einkaufen,
+              Arbeit,
+              Schule,
+              Pause,
+              Mittag,
+              nach Hause,
+              zu Hause,
+              Hause,
+          ]
+      exercises:
+          - id: workday-01
+            type: choose
+            prompt: Die Arbeit fängt um neun an.
+            choices: [El trabajo empieza a las nueve., El trabajo termina a las nueve., El trabajo empieza a las diez.]
+            answer: El trabajo empieza a las nueve.
+
+          - id: workday-02
+            type: gap
+            text: Ich ___ am Samstag ein.
+            translation: El sábado hago la compra.
+            choices: [kaufe, kaufst, kauft]
+            answers: [kaufe]
+
+          - id: workday-03
+            type: match
+            pairs:
+                - [Arbeit, trabajo]
+                - [Pause, descanso]
+                - [Mittag, mediodía]
+                - [zu Hause, en casa]
+                - [Schule, colegio]
+
+          - id: workday-04
+            type: translate
+            from: de
+            prompt: Um zwölf Uhr mache ich Pause.
+            answers:
+                - '[A las doce|A mediodía] [hago|tomo|me tomo] [un descanso|una pausa].'
+                - '[Hago|Tomo|Me tomo] [un descanso|una pausa] [a las doce|a mediodía].'
+
+          - id: workday-05
+            type: build
+            from: es
+            prompt: ¿Cuándo empieza el curso?
+            answer: Wann fängt der Kurs an?
+            distractors: [fange, auf]
+
+          - id: workday-06
+            type: listen
+            mode: pick
+            text: Um fünf gehe ich nach Hause.
+            translation: A las cinco me voy a casa.
+            choices: [Um fünf gehe ich nach Hause., Um fünf bin ich zu Hause., Um vier gehe ich nach Hause.]
+
+          - id: workday-07
+            type: translate
+            from: es
+            prompt: Hoy estoy en casa.
+            answers: [Ich bin heute zu Hause., Heute bin ich zu Hause.]
+
+          - id: workday-08
+            type: gap
+            text: Wann ___ die Schule an?
+            translation: ¿Cuándo empieza el colegio?
+            answers: [fängt]
+
+          - id: workday-09
+            type: choose
+            from: es
+            prompt: El viernes hacemos la compra.
+            choices: [Wir kaufen am Freitag ein., Wir einkaufen am Freitag., Wir kaufen ein am Freitag.]
+            answer: Wir kaufen am Freitag ein.
+
+          - id: workday-10
+            type: translate
+            from: es
+            prompt: Mi madre hace la compra el sábado.
+            answers: [Meine Mutter kauft am Samstag ein., Am Samstag kauft meine Mutter ein.]
+
+          - id: workday-11
+            type: translate
+            from: de
+            prompt: Fängst du um acht an?
+            answers: ['¿[Empiezas|Tú empiezas|Empiezas tú] a las ocho?']
+
+          - id: workday-12
+            type: speak
+            text: Die Schule fängt um acht Uhr an.
+            translation: El colegio empieza a las ocho.
+
+    - id: evening
+      title: Por la noche
+      tip: >-
+          Fernsehen, «ver la tele», se separa como los demás: Ich sehe fern. Sehen, lesen y schlafen
+          cambian de vocal con du y er: du siehst, er liest, sie schläft. «Acostarse» tampoco es
+          reflexivo: se dice ins Bett gehen, «ir a la cama».
+      words:
+          [
+              fernsehen,
+              sehen,
+              sehe,
+              siehst,
+              sieht,
+              fern,
+              kochen,
+              koche,
+              kochst,
+              kocht,
+              Abendessen,
+              lesen,
+              lese,
+              liest,
+              Buch,
+              schlafen,
+              schlafe,
+              schläfst,
+              schläft,
+              Bett,
+              müde,
+          ]
+      exercises:
+          - id: evening-01
+            type: choose
+            prompt: Abends sehe ich fern.
+            choices: [Por la noche veo la tele., Por la noche leo., Por la noche cocino.]
+            answer: Por la noche veo la tele.
+
+          - id: evening-02
+            type: match
+            pairs:
+                - [fernsehen, ver la tele]
+                - [kochen, cocinar]
+                - [lesen, leer]
+                - [schlafen, dormir]
+                - [müde, cansado]
+
+          - id: evening-03
+            type: gap
+            text: Mein Vater ___ ein Buch.
+            translation: Mi padre está leyendo un libro.
+            choices: [liest, lese, lesen]
+            answers: [liest]
+
+          - id: evening-04
+            type: translate
+            from: de
+            prompt: Ich koche das Abendessen.
+            answers: ['[Hago|Preparo|Cocino|Estoy haciendo|Estoy preparando] la cena.']
+
+          - id: evening-05
+            type: build
+            from: es
+            prompt: Ella está viendo la tele.
+            answer: Sie sieht fern.
+            distractors: [sehe, an]
+
+          - id: evening-06
+            type: listen
+            mode: type
+            text: Ich bin müde. Ich gehe ins Bett.
+            translation: Estoy cansado. Me voy a la cama.
+
+          - id: evening-07
+            type: gap
+            text: Am Sonntag ___ ich bis zehn.
+            translation: El domingo duermo hasta las diez.
+            answers: [schlafe]
+
+          - id: evening-08
+            type: translate
+            from: es
+            prompt: ¿Ves la tele por la noche?
+            answers: ['Siehst du abends fern?', 'Siehst du am Abend fern?']
+
+          - id: evening-09
+            type: choose
+            from: es
+            prompt: Él lee un libro.
+            choices: [Er liest ein Buch., Er lese ein Buch., Er liest einen Buch.]
+            answer: Er liest ein Buch.
+
+          - id: evening-10
+            type: translate
+            from: es
+            prompt: Cocinamos juntos.
+            answers: [Wir kochen zusammen.]
+
+          - id: evening-11
+            type: translate
+            from: de
+            prompt: Um elf Uhr gehe ich ins Bett.
+            answers:
+                [
+                    'A las once [me voy a la cama|me acuesto|voy a la cama].',
+                    '[Me voy a la cama|Me acuesto|Voy a la cama] a las once.',
+                ]
+
+          - id: evening-12
+            type: translate
+            from: de
+            prompt: Das Kind schläft schon.
+            answers:
+                ['El niño ya [duerme|está durmiendo|está dormido].', 'La niña ya [duerme|está durmiendo|está dormida].']
+
+          - id: evening-13
+            type: speak
+            text: Ich bin müde. Gute Nacht!
+            translation: Estoy cansado. ¡Buenas noches!
+
+    - id: calls
+      title: ¿Vienes con nosotros?
+      tip: >-
+          En una pregunta, el verbo va primero, o justo después de la palabra interrogativa, y su
+          partícula sigue yendo al final: Wann stehst du auf? Kommst du mit? Rufst du mich an?
+          Anrufen lleva complemento directo, como «llamar»: Ich rufe dich an, «te llamo». Y
+          mitkommen dice en una palabra nuestro «venir con alguien».
+      words: [anrufen, rufen, rufe, rufst, ruft, mitkommen, aufräumen, räumen, räume, räumst, räumt, Zimmer, zurück]
+      exercises:
+          - id: calls-01
+            type: choose
+            prompt: Kommst du mit?
+            choices: ['¿Vienes con nosotros?', '¿Vuelves?', '¿Me llamas?']
+            answer: ¿Vienes con nosotros?
+
+          - id: calls-02
+            type: match
+            pairs:
+                - [anrufen, llamar por teléfono]
+                - [mitkommen, acompañar]
+                - [aufräumen, ordenar]
+                - [zurück, de vuelta]
+                - [Zimmer, habitación]
+
+          - id: calls-03
+            type: gap
+            text: Rufst du mich morgen ___?
+            translation: ¿Me llamas mañana?
+            choices: [an, auf, mit]
+            answers: [an]
+
+          - id: calls-04
+            type: translate
+            from: de
+            prompt: Ich rufe meine Mutter an.
+            answers: ['[Llamo|Estoy llamando|Voy a llamar|Llamaré] a mi madre.']
+
+          - id: calls-05
+            type: build
+            from: es
+            prompt: ¿Cuándo vuelves?
+            answer: Wann kommst du zurück?
+            distractors: [komme, mit]
+
+          - id: calls-06
+            type: listen
+            mode: pick
+            text: Räumst du heute dein Zimmer auf?
+            translation: ¿Ordenas hoy tu habitación?
+            choices:
+                [
+                    'Räumst du heute dein Zimmer auf?',
+                    'Räumst du morgen dein Zimmer auf?',
+                    'Räumt ihr heute das Zimmer auf?',
+                ]
+
+          - id: calls-07
+            type: translate
+            from: es
+            prompt: ¿Vienes al cine con nosotros?
+            answers: ['Kommst du mit ins Kino?', 'Kommst du ins Kino mit?']
+
+          - id: calls-08
+            type: gap
+            text: Mein Bruder ___ sein Zimmer nie auf.
+            translation: Mi hermano nunca ordena su habitación.
+            answers: [räumt]
+
+          - id: calls-09
+            type: choose
+            from: es
+            prompt: Te llamo esta noche.
+            choices: [Ich rufe dich heute Abend an., Ich rufe dich heute Abend auf., Ich rufe an dich heute Abend.]
+            answer: Ich rufe dich heute Abend an.
+
+          - id: calls-10
+            type: translate
+            from: es
+            prompt: Lo siento, no voy con vosotros.
+            answers: [Leider komme ich nicht mit., Ich komme leider nicht mit.]
+
+          - id: calls-11
+            type: translate
+            from: de
+            prompt: Wann ruft Paul an?
+            answers: ['¿Cuándo [llama|va a llamar|llamará] Paul?']
+
+          - id: calls-12
+            type: speak
+            text: Ich räume mein Zimmer auf und dann rufe ich dich an.
+            translation: Ordeno mi habitación y luego te llamo.
+
+    - id: usually
+      title: Todos los días
+      tip: >-
+          Las expresiones de tiempo sin preposición van en acusativo: jeden Tag, «cada día» o «todos
+          los días»; jeden Morgen, jeden Abend. Dauern dice cuánto dura algo: Der Film dauert zwei
+          Stunden. Lange schlafen es «dormir hasta tarde». Y como con nie, con nichts no hay doble
+          negación: Ich mache nichts, «no hago nada».
+      words: [jeden, meistens, normalerweise, lange, Stunde, Stunden, ungefähr, dauern, dauert, nichts]
+      exercises:
+          - id: usually-01
+            type: choose
+            prompt: Ich arbeite jeden Tag.
+            choices: [Trabajo todos los días., Trabajo todas las noches., Trabajo hoy.]
+            answer: Trabajo todos los días.
+
+          - id: usually-02
+            type: match
+            pairs:
+                - [meistens, casi siempre]
+                - [normalerweise, normalmente]
+                - [lange, mucho tiempo]
+                - [Stunde, hora]
+                - [ungefähr, más o menos]
+
+          - id: usually-03
+            type: gap
+            text: Der Film dauert zwei ___.
+            translation: La película dura dos horas.
+            choices: [Stunden, Stunde]
+            answers: [Stunden]
+
+          - id: usually-04
+            type: translate
+            from: de
+            prompt: Normalerweise stehe ich um sechs Uhr auf.
+            answers:
+                - '[Normalmente|Por lo general|Generalmente] me levanto a las seis.'
+                - 'Me levanto [normalmente|por lo general|generalmente] a las seis.'
+                - '[Suelo levantarme|Me suelo levantar] a las seis.'
+
+          - id: usually-05
+            type: build
+            from: es
+            prompt: Duermo unas siete horas.
+            answer: Ich schlafe ungefähr sieben Stunden.
+            distractors: [Stunde, schläft]
+
+          - id: usually-06
+            type: listen
+            mode: type
+            text: Wie lange dauert der Kurs?
+            translation: ¿Cuánto dura el curso?
+
+          - id: usually-07
+            type: gap
+            text: Ich koche ___ Abend.
+            translation: Cocino todas las noches.
+            answers: [jeden]
+
+          - id: usually-08
+            type: translate
+            from: es
+            prompt: El domingo duermo hasta tarde.
+            answers: [Am Sonntag schlafe ich lange., Ich schlafe am Sonntag lange.]
+
+          - id: usually-09
+            type: choose
+            from: es
+            prompt: cada mañana
+            choices: [jeden Morgen, jeden Abend, jeden Tag]
+            answer: jeden Morgen
+
+          - id: usually-10
+            type: translate
+            from: es
+            prompt: Por la noche casi siempre veo la tele.
+            answers: [Meistens sehe ich abends fern., Ich sehe meistens abends fern., Abends sehe ich meistens fern.]
+
+          - id: usually-11
+            type: translate
+            from: de
+            prompt: Die Arbeit dauert acht Stunden.
+            answers: ['El trabajo dura ocho horas.']
+
+          - id: usually-13
+            type: translate
+            from: es
+            prompt: El domingo no hago nada.
+            answers: [Am Sonntag mache ich nichts., Ich mache am Sonntag nichts.]
+
+          - id: usually-12
+            type: speak
+            text: Normalerweise frühstücke ich um sieben Uhr.
+            translation: Normalmente desayuno a las siete.
+
+reading:
+    title: Mein Tag
+    text: |
+        Ich heiße Jonas und ich wohne in Köln. Normalerweise stehe ich um halb sieben auf. Zuerst dusche ich, dann frühstücke ich. Das Frühstück ist kurz: ein Kaffee und ein Brötchen.
+        Die Arbeit fängt um acht Uhr an. Um zwölf mache ich Pause. Um fünf gehe ich nach Hause. Danach kaufe ich ein.
+        Abends koche ich das Abendessen, manchmal zusammen mit Lena. Dann sehe ich fern oder ich lese ein Buch. Meistens rufe ich meine Mutter an. Das dauert immer lange!
+        Um elf bin ich sehr müde und gehe ins Bett.
+        Am Wochenende schlafe ich lange. Am Samstag räume ich mein Zimmer auf. Am Sonntag bin ich zu Hause und mache nichts.
+
+test:
+    - id: routine-test-01
+      type: gap
+      text: Ich stehe jeden Tag um sechs Uhr ___.
+      translation: Me levanto a las seis todos los días.
+      choices: [auf, an, mit]
+      answers: [auf]
+
+    - id: routine-test-02
+      type: translate
+      from: es
+      prompt: La película empieza a las ocho.
+      answers: ['Der Film fängt um acht[ Uhr|] an.', 'Der Film beginnt um acht[ Uhr|].']
+
+    - id: routine-test-03
+      type: choose
+      from: es
+      prompt: Ella lee un libro.
+      choices: [Sie liest ein Buch., Sie lese ein Buch., Sie lesen ein Buch.]
+      answer: Sie liest ein Buch.
+
+    - id: routine-test-04
+      type: build
+      from: es
+      prompt: ¿Vienes con nosotros?
+      answer: Kommst du mit?
+      distractors: [komme, an]
+
+    - id: routine-test-05
+      type: translate
+      from: de
+      prompt: Am Samstag kaufe ich ein.
+      answers: ['El sábado [hago la compra|voy de compras|compro].', '[Hago la compra|Voy de compras] el sábado.']
+
+    - id: routine-test-06
+      type: gap
+      text: Er ___ abends oft fern.
+      translation: Por la noche él ve a menudo la tele.
+      choices: [sieht, sehe, siehst]
+      answers: [sieht]
+
+    - id: routine-test-07
+      type: listen
+      mode: type
+      text: Ich rufe dich morgen an.
+      translation: Te llamo mañana.
+
+    - id: routine-test-08
+      type: translate
+      from: es
+      prompt: Estoy cansada. Me voy a casa.
+      answers: [Ich bin müde. Ich gehe nach Hause.]
+
+    - id: routine-test-09
+      type: choose
+      prompt: Die Arbeit dauert ungefähr acht Stunden.
+      choices: [El trabajo dura unas ocho horas., El trabajo empieza hacia las ocho., Trabajo todos los días.]
+      answer: El trabajo dura unas ocho horas.
+
+    - id: routine-test-10
+      type: gap
+      text: Wann ___ du auf?
+      translation: ¿Cuándo te levantas?
+      answers: [stehst]
