@@ -1,0 +1,898 @@
+id: opinions
+title: 'Ville ou campagne ?'
+description: 'Comparer la vie en ville et à la campagne, donner et demander un avis, être d’accord ou non, et dire ce dont vous doutez et ce que vous ressentez.'
+cefr: B1
+
+words:
+    # Lesson city-country
+    - { text: contaminación, gloss: pollution }
+    - { text: tráfico, gloss: circulation ; trafic }
+    - { text: naturaleza, gloss: nature }
+    - { text: aire, gloss: air }
+    - { text: al aire libre, gloss: en plein air ; dehors }
+    - { text: ventaja, gloss: avantage }
+    - { text: ventajas, gloss: avantages, lemma: ventaja }
+    - { text: desventaja, gloss: inconvénient }
+    - { text: desventajas, gloss: inconvénients, lemma: desventaja }
+    - { text: transporte, gloss: transport }
+    - { text: transporte público, gloss: transports en commun }
+    - { text: público, gloss: public }
+    - { text: tranquilidad, gloss: calme ; tranquillité }
+    - { text: estrés, gloss: stress }
+    - { text: sano, gloss: sain ; en bonne santé }
+    - { text: sana, gloss: saine ; en bonne santé, lemma: sano }
+    - { text: pensar, gloss: penser }
+    - { text: pienso, gloss: je pense, lemma: pensar }
+    - { text: piensas, gloss: tu penses, lemma: pensar }
+    - { text: piensa, gloss: il pense ; elle pense ; vous pensez (usted), lemma: pensar }
+    - { text: me parece que, gloss: il me semble que ; je trouve que }
+    - { text: parece, gloss: ça semble ; il a l’air, lemma: parecer }
+    - { text: opinar, gloss: penser ; avoir un avis }
+    - { text: opinas, gloss: 'tu penses (¿qué opinas? : qu’est-ce que tu en penses ?)', lemma: opinar }
+    - { text: opinión, gloss: avis ; opinion }
+    - { text: en mi opinión, gloss: à mon avis }
+    - { text: razón, gloss: 'raison (tener razón : avoir raison)' }
+
+    # Lesson agree
+    - { text: estar de acuerdo, gloss: être d’accord }
+    - { text: de acuerdo, gloss: d’accord }
+    - { text: acuerdo, gloss: accord }
+    - { text: tener razón, gloss: avoir raison }
+    - { text: depende, gloss: ça dépend, lemma: depender }
+    - { text: depender, gloss: dépendre }
+    - { text: claro que sí, gloss: bien sûr ; évidemment }
+    - { text: claro que no, gloss: bien sûr que non }
+    - { text: para nada, gloss: pas du tout }
+    - { text: a lo mejor, gloss: peut-être }
+    - { text: lo mismo, gloss: la même chose }
+    - { text: pensamos, gloss: nous pensons, lemma: pensar }
+
+    # Lesson doubt
+    - { text: dudar, gloss: douter }
+    - { text: dudo, gloss: je doute, lemma: dudar }
+    - { text: posible, gloss: possible }
+    - { text: probable, gloss: probable }
+    - { text: puede que, gloss: il se peut que ; peut-être que }
+    - { text: sean, gloss: qu’ils soient (que sean), lemma: ser }
+    - { text: tengan, gloss: qu’ils aient (que tengan), lemma: tener }
+    - { text: puedan, gloss: qu’ils puissent (que puedan), lemma: poder }
+    - { text: vivan, gloss: qu’ils vivent (que vivan), lemma: vivir }
+    - { text: cambie, gloss: que ça change ; qu’il change (que cambie), lemma: cambiar }
+    - { text: mejore, gloss: que ça s’améliore (que mejore), lemma: mejorar }
+    - { text: funcionar, gloss: marcher ; fonctionner }
+    - { text: funciona, gloss: ça marche ; ça fonctionne, lemma: funcionar }
+    - { text: funcione, gloss: que ça marche (que funcione), lemma: funcionar }
+    - { text: es verdad, gloss: c’est vrai }
+    - { text: pueblos, gloss: villages, lemma: pueblo }
+    - { text: creen, gloss: ils croient ; ils pensent, lemma: creer }
+
+    # Lesson feelings
+    - { text: alegrarse, gloss: se réjouir ; être content }
+    - { text: alegro, gloss: je suis content (me alegro), lemma: alegrarse }
+    - { text: alegra, gloss: 'ça réjouit (me alegra que : je suis content que)', lemma: alegrarse }
+    - { text: preocupar, gloss: inquiéter }
+    - { text: preocupa, gloss: 'ça inquiète (me preocupa que : ça m’inquiète que)', lemma: preocupar }
+    - { text: sorprender, gloss: surprendre }
+    - { text: sorprende, gloss: 'ça surprend (me sorprende que : ça m’étonne que)', lemma: sorprender }
+    - { text: es una pena, gloss: c’est dommage }
+    - { text: construir, gloss: construire }
+    - { text: construyan, gloss: qu’ils construisent (que construyan), lemma: construir }
+    - { text: cierren, gloss: qu’ils ferment (que cierren), lemma: cerrar }
+    - { text: hagan, gloss: qu’ils fassent (que hagan), lemma: hacer }
+    - { text: vivas, gloss: que tu vives ; que tu habites (que vivas), lemma: vivir }
+    - { text: trabajes, gloss: que tu travailles (que trabajes), lemma: trabajar }
+    - { text: centro comercial, gloss: centre commercial }
+    - { text: comercial, gloss: commercial }
+    - { text: verte, gloss: te voir, lemma: ver }
+    - { text: nervioso, gloss: nerveux ; stressé }
+    - { text: nerviosa, gloss: nerveuse ; stressée, lemma: nervioso }
+    - { text: tanto, gloss: tant ; autant ; tellement }
+    - { text: viva, gloss: 'qu’il vive ; que les gens vivent (que viva) ; vive… !', lemma: vivir }
+    - { text: hacen, gloss: ils font, lemma: hacer }
+    - { text: pone, gloss: 'il met ; ça rend (me pone nervioso : ça me rend nerveux)', lemma: poner }
+    - { text: molesto, gloss: je dérange ; agacé, lemma: molestar }
+
+    # Lesson debate
+    - { text: por un lado, gloss: d’un côté }
+    - { text: por otro lado, gloss: d’un autre côté ; de l’autre }
+    - { text: sin embargo, gloss: cependant ; pourtant }
+    - { text: además, gloss: en plus ; de plus }
+    - { text: en cambio, gloss: en revanche ; par contre }
+    - { text: cambio, gloss: changement ; échange }
+    - { text: aunque, gloss: même si ; bien que }
+    - { text: por eso, gloss: c’est pour ça que ; c’est pourquoi }
+    - { text: en general, gloss: en général }
+    - { text: general, gloss: général }
+    - { text: sobre todo, gloss: surtout }
+    - { text: sobre, gloss: sur ; à propos de ; enveloppe }
+    - { text: lo bueno, gloss: ce qui est bien ; le bon côté }
+    - { text: lo malo, gloss: ce qui ne va pas ; le mauvais côté }
+    - { text: lo mejor, gloss: le mieux ; le meilleur }
+    - { text: lo peor, gloss: le pire }
+    - { text: aburro, gloss: je m’ennuie (me aburro), lemma: aburrirse }
+    - { text: aburrirse, gloss: s’ennuyer }
+    - { text: problema, gloss: problème (el problema) }
+    - { text: jóvenes, gloss: jeunes ; les jeunes, lemma: joven }
+    - { text: joven, gloss: jeune }
+    - { text: quieran, gloss: qu’ils veuillent (que quieran), lemma: querer }
+    - { text: vacíos, gloss: vides (au masculin pluriel), lemma: vacío }
+    - { text: vacío, gloss: vide }
+    - { text: prefieren, gloss: ils préfèrent, lemma: preferir }
+    - { text: pisos, gloss: appartements ; étages, lemma: piso }
+    - { text: afueras, gloss: banlieue ; périphérie }
+    - { text: cines, gloss: cinémas, lemma: cine }
+    - { text: precios, gloss: prix, lemma: precio }
+    - { text: precio, gloss: prix }
+    - { text: tantos, gloss: tant de ; autant de (au masculin pluriel), lemma: tanto }
+
+lessons:
+    - id: city-country
+      title: 'Ville ou campagne ?'
+      tip: >-
+          Pour donner votre avis, creo que, pienso que et me parece que se construisent comme « je crois
+          que », « je pense que » et « il me semble que », avec l’indicatif : creo que la ciudad es más
+          cómoda. Pour demander l’avis de quelqu’un : ¿Qué piensas?, ¿Tú qué opinas? ou ¿Qué te parece?,
+          « qu’est-ce que tu en penses ? ». Et ne confondez pas : « les transports en commun », c’est el
+          transporte público, au singulier.
+      words:
+          [
+              contaminación,
+              tráfico,
+              naturaleza,
+              aire,
+              al aire libre,
+              ventaja,
+              ventajas,
+              desventaja,
+              desventajas,
+              transporte,
+              transporte público,
+              público,
+              tranquilidad,
+              estrés,
+              sano,
+              sana,
+              pensar,
+              pienso,
+              piensas,
+              piensa,
+              me parece que,
+              parece,
+              opinar,
+              opinas,
+              opinión,
+              en mi opinión,
+              razón,
+          ]
+      exercises:
+          - id: city-country-01
+            type: choose
+            prompt: Creo que en la ciudad hay demasiado tráfico.
+            choices:
+                - Je crois qu’il y a trop de circulation en ville.
+                - Je ne crois pas qu’il y ait beaucoup de circulation en ville.
+                - Je crois que la ville a de bons transports.
+            answer: Je crois qu’il y a trop de circulation en ville.
+
+          - id: city-country-02
+            type: match
+            pairs:
+                - [contaminación, pollution]
+                - [naturaleza, nature]
+                - [ventaja, avantage]
+                - [aire, air]
+                - [estrés, stress]
+
+          - id: city-country-03
+            type: gap
+            text: 'En mi ___, la vida en el campo es más sana.'
+            translation: 'À mon avis, la vie à la campagne est plus saine.'
+            choices: [opinión, razón, ventaja]
+            answers: [opinión]
+
+          - id: city-country-04
+            type: translate
+            from: es
+            prompt: '¿Qué te parece la vida en el pueblo?'
+            answers:
+                - '[Qu’est-ce que tu penses de|Que penses-tu de|Tu penses quoi de] la vie au village ?'
+                - 'Comment tu trouves la vie au village ?'
+                - '[Comment trouves-tu|Comment est-ce que tu trouves] la vie au village ?'
+
+          - id: city-country-05
+            type: build
+            from: fr
+            prompt: Je pense que les transports en commun sont très bons.
+            answer: Pienso que el transporte público es muy bueno.
+            distractors: [piensas, buena]
+
+          - id: city-country-06
+            type: listen
+            mode: type
+            text: Me parece que en el campo hay más tranquilidad.
+            translation: 'Il me semble qu’à la campagne, c’est plus calme.'
+
+          - id: city-country-07
+            type: translate
+            from: fr
+            prompt: 'Qu’est-ce que tu en penses ?'
+            answers:
+                - '¿Qué piensas?'
+                - '¿Tú qué piensas?'
+                - '¿Qué opinas?'
+                - '¿Tú qué opinas?'
+                - '¿Qué te parece?'
+                - '¿Tú qué crees?'
+                - '¿Qué crees?'
+
+          - id: city-country-08
+            type: choose
+            from: fr
+            prompt: les avantages et les inconvénients
+            choices:
+                - las ventajas y las desventajas
+                - los ventajas y los desventajas
+                - la ventaja y la desventaja
+            answer: las ventajas y las desventajas
+
+          - id: city-country-09
+            type: translate
+            from: es
+            prompt: En la ciudad hay mucha contaminación y mucho estrés.
+            answers:
+                - 'En ville, il y a beaucoup de pollution et beaucoup de stress.'
+                - Il y a beaucoup de pollution et beaucoup de stress en ville.
+
+          - id: city-country-10
+            type: gap
+            text: Mi padre ___ que el campo es aburrido.
+            translation: Mon père pense que la campagne est ennuyeuse.
+            answers: [piensa, cree]
+
+          - id: city-country-11
+            type: translate
+            from: fr
+            prompt: 'À mon avis, l’air de la ville est très sale.'
+            answers:
+                - 'En mi opinión, el aire de la ciudad está muy sucio.'
+                - 'En mi opinión, el aire en la ciudad está muy sucio.'
+
+          - id: city-country-12
+            type: translate
+            from: es
+            prompt: Me encanta comer al aire libre.
+            answers:
+                - 'J’adore manger [en plein air|dehors].'
+                - 'J’aime beaucoup manger [en plein air|dehors].'
+
+          - id: city-country-13
+            type: speak
+            text: Creo que la vida en el campo es más sana y más tranquila.
+            translation: Je crois que la vie à la campagne est plus saine et plus calme.
+
+    - id: agree
+      title: Je suis d’accord avec toi
+      tip: >-
+          « Être d’accord » se dit avec estar, jamais avec ser : estoy de acuerdo contigo, « je suis d’accord
+          avec toi ». « Avoir raison », c’est tener razón, comme « avoir » se dit tener : tienes razón.
+          Attention au faux ami : a lo mejor ne veut pas dire « au mieux » mais « peut-être », et il se
+          construit avec l’indicatif : a lo mejor tienes razón. Pour répondre franchement : claro que sí,
+          « bien sûr », claro que no, para nada, « pas du tout ».
+      words:
+          [
+              estar de acuerdo,
+              de acuerdo,
+              acuerdo,
+              tener razón,
+              depende,
+              depender,
+              claro que sí,
+              claro que no,
+              para nada,
+              a lo mejor,
+              lo mismo,
+              pensamos,
+          ]
+      exercises:
+          - id: agree-01
+            type: choose
+            prompt: Estoy de acuerdo contigo.
+            choices:
+                - Je suis d’accord avec toi.
+                - Je ne suis pas d’accord avec toi.
+                - Tu es d’accord avec moi.
+            answer: Je suis d’accord avec toi.
+
+          - id: agree-02
+            type: match
+            pairs:
+                - [de acuerdo, d’accord]
+                - [tener razón, avoir raison]
+                - [depende, ça dépend]
+                - [para nada, pas du tout]
+                - [a lo mejor, peut-être]
+
+          - id: agree-03
+            type: gap
+            text: 'Tienes ___, la ciudad es muy cara.'
+            translation: 'Tu as raison, la ville est très chère.'
+            choices: [razón, acuerdo, opinión]
+            answers: [razón]
+
+          - id: agree-04
+            type: translate
+            from: es
+            prompt: No estoy de acuerdo con mi hermano.
+            answers: [Je ne suis pas d’accord avec mon frère.]
+
+          - id: agree-05
+            type: build
+            from: fr
+            prompt: Tu as peut-être raison.
+            answer: A lo mejor tienes razón.
+            distractors: [tengas, eres]
+
+          - id: agree-06
+            type: listen
+            mode: pick
+            text: '¡Claro que sí!'
+            translation: 'Bien sûr !'
+            choices: ['¡Claro que sí!', '¡Claro que no!', '¡Para nada!']
+
+          - id: agree-07
+            type: translate
+            from: fr
+            prompt: Nous sommes d’accord.
+            answers: [Estamos de acuerdo., '[Nosotros|Nosotras] estamos de acuerdo.']
+
+          - id: agree-08
+            type: choose
+            from: fr
+            prompt: 'Moi, je ne vois pas les choses comme ça.'
+            choices: [Yo no lo veo así., Yo no la veo así., Yo no lo vi así.]
+            answer: Yo no lo veo así.
+
+          - id: agree-09
+            type: translate
+            from: es
+            prompt: '¿Vivir en el campo? Depende.'
+            answers: ['Vivre à la campagne ? Ça dépend.']
+
+          - id: agree-10
+            type: gap
+            text: Mi madre y yo pensamos lo ___.
+            translation: 'Ma mère et moi, nous pensons la même chose.'
+            answers: [mismo]
+
+          - id: agree-11
+            type: translate
+            from: fr
+            prompt: Tu n’as pas du tout raison.
+            answers:
+                - No tienes razón para nada.
+                - No tienes nada de razón.
+                - Para nada tienes razón.
+
+          - id: agree-12
+            type: translate
+            from: es
+            prompt: '¿Estás de acuerdo conmigo? Claro que no.'
+            answers:
+                - 'Tu es d’accord avec moi ? Bien sûr que non.'
+                - '[Est-ce que tu es|Es-tu] d’accord avec moi ? Bien sûr que non.'
+
+          - id: agree-13
+            type: speak
+            text: 'Tienes razón, pero yo no lo veo así.'
+            translation: 'Tu as raison, mais moi, je ne vois pas les choses comme ça.'
+
+    - id: doubt
+      title: Je ne crois pas que ce soit vrai
+      tip: >-
+          Ici, l’espagnol suit le français : quand on nie ou qu’on doute, le verbe suivant se met au
+          subjonctif. No creo que sea verdad, « je ne crois pas que ce soit vrai » ; dudo que tenga tiempo,
+          « je doute qu’il ait le temps ». Es posible que et puede que, « il se peut que », le prennent aussi.
+          Une seule différence : es probable que veut le subjonctif, alors que « il est probable que » prend
+          l’indicatif. Es verdad que et creo que, qui affirment, gardent l’indicatif.
+      words:
+          [
+              dudar,
+              dudo,
+              posible,
+              probable,
+              puede que,
+              sean,
+              tengan,
+              puedan,
+              vivan,
+              cambie,
+              mejore,
+              funcionar,
+              funciona,
+              funcione,
+              es verdad,
+              pueblos,
+              creen,
+          ]
+      exercises:
+          - id: doubt-01
+            type: choose
+            prompt: No creo que sea verdad.
+            choices:
+                - Je ne crois pas que ce soit vrai.
+                - Je crois que c’est vrai.
+                - Je ne savais pas que c’était vrai.
+            answer: Je ne crois pas que ce soit vrai.
+
+          - id: doubt-02
+            type: match
+            pairs:
+                - [dudar, douter]
+                - [posible, possible]
+                - [probable, probable]
+                - [puede que, il se peut que]
+                - [funcionar, marcher]
+
+          - id: doubt-03
+            type: gap
+            text: Dudo que mis padres ___ en la ciudad.
+            translation: Je doute que mes parents vivent en ville.
+            choices: [vivan, viven, vivirán]
+            answers: [vivan]
+
+          - id: doubt-04
+            type: translate
+            from: es
+            prompt: Es posible que el tráfico mejore el año que viene.
+            answers:
+                - Il est possible que la circulation s’améliore l’année prochaine.
+                - Il se peut que la circulation s’améliore l’année prochaine.
+                - La circulation va peut-être s’améliorer l’année prochaine.
+                - La circulation s’améliorera peut-être l’année prochaine.
+
+          - id: doubt-05
+            type: build
+            from: fr
+            prompt: Je ne crois pas qu’ils aient raison.
+            answer: No creo que tengan razón.
+            distractors: [tienen, creen]
+
+          - id: doubt-06
+            type: listen
+            mode: type
+            text: Es verdad que el transporte público funciona bien.
+            translation: C’est vrai que les transports en commun marchent bien.
+
+          - id: doubt-07
+            type: translate
+            from: fr
+            prompt: Je doute que ce soit possible.
+            answers: [Dudo que sea posible.]
+
+          - id: doubt-08
+            type: choose
+            from: fr
+            prompt: Je crois que c’est vrai.
+            choices: [Creo que es verdad., Creo que sea verdad., No creo que es verdad.]
+            answer: Creo que es verdad.
+
+          - id: doubt-09
+            type: translate
+            from: es
+            prompt: Puede que llueva mañana.
+            answers:
+                - Il se peut qu’il pleuve demain.
+                - Il va peut-être pleuvoir demain.
+                - Il pleuvra peut-être demain.
+                - Peut-être qu’il pleuvra demain.
+                - Peut-être qu’il va pleuvoir demain.
+
+          - id: doubt-10
+            type: gap
+            text: Es probable que la ciudad ___ mucho en diez años.
+            translation: Il est probable que la ville changera beaucoup en dix ans.
+            answers: [cambie]
+
+          - id: doubt-11
+            type: translate
+            from: fr
+            prompt: Je ne crois pas que le nouveau métro marche.
+            answers:
+                - No creo que el metro nuevo funcione.
+                - No creo que el nuevo metro funcione.
+
+          - id: doubt-12
+            type: translate
+            from: es
+            prompt: No es verdad que los pueblos sean aburridos.
+            answers:
+                - Ce n’est pas vrai que les villages sont ennuyeux.
+                - Ce n’est pas vrai que les villages soient ennuyeux.
+                - Il n’est pas vrai que les villages soient ennuyeux.
+
+          - id: doubt-13
+            type: speak
+            text: No creo que la vida en la ciudad sea mejor.
+            translation: Je ne crois pas que la vie en ville soit meilleure.
+
+    - id: feelings
+      title: Je suis content que tu sois venu
+      tip: >-
+          Encore un point commun avec le français : les sentiments prennent le subjonctif quand une autre
+          personne est en jeu. Me alegro de que vengas, « je suis content que tu viennes » ; me molesta que
+          hagan ruido, « ça m’énerve qu’ils fassent du bruit » ; es una pena que cierren el cine, « c’est
+          dommage qu’ils ferment le cinéma ». Notez le de de me alegro de que. Avec la même personne, on garde
+          l’infinitif : me alegra verte, « je suis content de te voir ».
+      words:
+          [
+              alegrarse,
+              alegro,
+              alegra,
+              preocupar,
+              preocupa,
+              sorprender,
+              sorprende,
+              es una pena,
+              construir,
+              construyan,
+              cierren,
+              hagan,
+              vivas,
+              trabajes,
+              centro comercial,
+              comercial,
+              verte,
+              nervioso,
+              nerviosa,
+              tanto,
+              viva,
+              hacen,
+              pone,
+              molesto,
+          ]
+      exercises:
+          - id: feelings-01
+            type: choose
+            prompt: Me alegro de que estés aquí.
+            choices:
+                - Je suis content que tu sois là.
+                - Je suis content d’être là.
+                - Je suis désolé que tu sois là.
+            answer: Je suis content que tu sois là.
+
+          - id: feelings-02
+            type: match
+            pairs:
+                - [alegrarse, se réjouir]
+                - [preocupar, inquiéter]
+                - [sorprender, surprendre]
+                - [construir, construire]
+                - [nervioso, nerveux]
+
+          - id: feelings-03
+            type: gap
+            text: Me molesta que mis vecinos ___ tanto ruido.
+            translation: Ça m’énerve que mes voisins fassent autant de bruit.
+            choices: [hagan, hacen, harán]
+            answers: [hagan]
+
+          - id: feelings-04
+            type: translate
+            from: es
+            prompt: Es una pena que cierren el cine del barrio.
+            answers:
+                - C’est dommage qu’ils ferment le cinéma du quartier.
+                - C’est dommage que le cinéma du quartier ferme.
+
+          - id: feelings-05
+            type: build
+            from: fr
+            prompt: Je suis content de te voir.
+            answer: Me alegra verte.
+            distractors: [veas, que]
+
+          - id: feelings-06
+            type: listen
+            mode: pick
+            text: Me preocupa que trabajes tanto.
+            translation: Ça m’inquiète que tu travailles autant.
+            choices:
+                - Me preocupa que trabajes tanto.
+                - Me preocupa trabajar tanto.
+                - Me preocupa que trabajas poco.
+
+          - id: feelings-07
+            type: translate
+            from: fr
+            prompt: Ça m’étonne qu’ils construisent un centre commercial ici.
+            answers:
+                - Me sorprende que construyan un centro comercial aquí.
+                - Me sorprende que aquí construyan un centro comercial.
+
+          - id: feelings-08
+            type: choose
+            from: fr
+            prompt: J’adore vivre à la campagne.
+            choices:
+                - Me encanta vivir en el campo.
+                - Me encanta que viva en el campo.
+                - Me encanta que vivas en el campo.
+            answer: Me encanta vivir en el campo.
+
+          - id: feelings-09
+            type: translate
+            from: es
+            prompt: A mi madre le encanta que vivas cerca.
+            answers:
+                - 'Ma mère est ravie que tu habites [près d’ici|tout près|à côté].'
+                - 'Ma mère adore que tu habites [près d’ici|tout près|à côté].'
+                - 'Ma mère est ravie que tu vives [près d’ici|tout près|à côté].'
+
+          - id: feelings-10
+            type: gap
+            text: Me pone muy ___ hablar en público.
+            translation: Parler en public me rend très nerveux.
+            answers: [nervioso, nerviosa]
+
+          - id: feelings-11
+            type: translate
+            from: fr
+            prompt: C’est dommage que tu habites si loin.
+            answers: [Es una pena que vivas tan lejos., '¡Qué pena que vivas tan lejos!']
+
+          - id: feelings-12
+            type: translate
+            from: es
+            prompt: '¿Te preocupa la contaminación?'
+            answers:
+                - 'La pollution t’inquiète ?'
+                - '[Est-ce que la pollution t’inquiète|Tu t’inquiètes de la pollution] ?'
+
+          - id: feelings-13
+            type: speak
+            text: Me alegro mucho de que vivas en mi barrio.
+            translation: Je suis vraiment content que tu habites dans mon quartier.
+
+    - id: debate
+      title: 'D’un côté, de l’autre'
+      tip: >-
+          Por un lado… por otro (lado), c’est « d’un côté… de l’autre ». Sin embargo, « cependant », et en
+          cambio, « en revanche ». Lo suivi d’un adjectif en fait un nom : lo bueno, « ce qui est bien » ; lo
+          malo, « le mauvais côté » ; lo mejor, « le mieux ». Attention à aunque : pour un fait réel, il prend
+          l’indicatif, alors que « bien que » demande le subjonctif. Aunque vivo en el campo, trabajo en la
+          ciudad se traduit plus naturellement par « même si j’habite à la campagne ».
+      words:
+          [
+              por un lado,
+              por otro lado,
+              sin embargo,
+              además,
+              en cambio,
+              cambio,
+              aunque,
+              por eso,
+              en general,
+              general,
+              sobre todo,
+              sobre,
+              lo bueno,
+              lo malo,
+              lo mejor,
+              lo peor,
+              aburro,
+              aburrirse,
+              problema,
+              jóvenes,
+              joven,
+              quieran,
+              vacíos,
+              vacío,
+              prefieren,
+              pisos,
+              afueras,
+              cines,
+              precios,
+              precio,
+              tantos,
+          ]
+      exercises:
+          - id: debate-01
+            type: choose
+            prompt: Lo bueno de la ciudad es que hay de todo.
+            choices:
+                - 'Ce qui est bien en ville, c’est qu’on trouve de tout.'
+                - La ville est bonne pour tout le monde.
+                - La meilleure ville a de tout.
+            answer: 'Ce qui est bien en ville, c’est qu’on trouve de tout.'
+
+          - id: debate-02
+            type: match
+            pairs:
+                - [sin embargo, cependant]
+                - [además, en plus]
+                - [aunque, même si]
+                - [por eso, c’est pour ça que]
+                - [sobre todo, surtout]
+
+          - id: debate-03
+            type: gap
+            text: 'Por un lado, el campo es tranquilo. Por ___ lado, es aburrido.'
+            translation: 'D’un côté, la campagne est calme. De l’autre, elle est ennuyeuse.'
+            choices: [otro, otra, un]
+            answers: [otro]
+
+          - id: debate-04
+            type: translate
+            from: es
+            prompt: Lo peor de la ciudad es el ruido.
+            answers:
+                - 'Le pire, en ville, c’est le bruit.'
+                - 'Ce qu’il y a de pire en ville, c’est le bruit.'
+                - 'Le pire dans la ville, c’est le bruit.'
+
+          - id: debate-05
+            type: build
+            from: fr
+            prompt: 'Même si elle est chère, j’aime la ville.'
+            answer: 'Aunque es cara, me gusta la ciudad.'
+            answers: ['Me gusta la ciudad, aunque es cara.']
+            distractors: [caro, sea]
+
+          - id: debate-06
+            type: listen
+            mode: type
+            text: 'En general, los jóvenes prefieren vivir en la ciudad.'
+            translation: 'En général, les jeunes préfèrent vivre en ville.'
+
+          - id: debate-07
+            type: translate
+            from: fr
+            prompt: 'Il y a beaucoup de travail en ville. Cependant, les appartements sont très chers.'
+            answers:
+                - 'En la ciudad hay mucho trabajo. Sin embargo, los pisos son muy caros.'
+                - 'Hay mucho trabajo en la ciudad. Sin embargo, los pisos son muy caros.'
+
+          - id: debate-08
+            type: choose
+            from: fr
+            prompt: C’est pour ça que j’habite dans un village.
+            choices:
+                - Por eso vivo en un pueblo.
+                - Por eso viva en un pueblo.
+                - Para eso vivo en un pueblo.
+            answer: Por eso vivo en un pueblo.
+
+          - id: debate-09
+            type: translate
+            from: es
+            prompt: 'Mi hermano vive en el centro; yo, en cambio, vivo en las afueras.'
+            answers:
+                - 'Mon frère [habite|vit] dans le centre ; moi, en revanche, [j’habite|je vis] en banlieue.'
+                - 'Mon frère [habite|vit] dans le centre, alors que moi, [j’habite|je vis] en banlieue.'
+                - 'Mon frère [habite|vit] dans le centre ; moi, par contre, [j’habite|je vis] en banlieue.'
+
+          - id: debate-10
+            type: gap
+            text: 'Me gusta mucho el campo, ___ todo en primavera.'
+            translation: 'J’aime beaucoup la campagne, surtout au printemps.'
+            answers: [sobre]
+
+          - id: debate-11
+            type: translate
+            from: fr
+            prompt: 'Le mieux, c’est qu’il n’y a pas de circulation.'
+            answers: [Lo mejor es que no hay tráfico.]
+
+          - id: debate-12
+            type: translate
+            from: es
+            prompt: 'Además, en el campo no hay tanto estrés.'
+            answers:
+                - 'En plus, à la campagne, il n’y a pas autant de stress.'
+                - 'De plus, à la campagne, il n’y a pas autant de stress.'
+                - 'En plus, il n’y a pas autant de stress à la campagne.'
+
+          - id: debate-13
+            type: speak
+            text: 'Por un lado me gusta la ciudad, pero por otro lado echo de menos el campo.'
+            translation: 'D’un côté, j’aime la ville, mais de l’autre, la campagne me manque.'
+
+reading:
+    title: '¿Ciudad o campo?'
+    text: |
+        Carlos: Yo vivo en Madrid y, en mi opinión, la ciudad tiene muchas ventajas. Hay transporte público, cines, museos y mucho trabajo. Es verdad que hay tráfico y contaminación, pero no creo que la vida en el campo sea mejor. ¡Yo me aburro en un pueblo en dos días!
+        Valeria: No estoy de acuerdo contigo, Carlos. Vivo en Buenos Aires y me encanta, pero me preocupa que la gente viva con tanto estrés. Creo que en el campo la vida es más sana y más tranquila. Además, el aire está más limpio y puedes estar al aire libre todo el día.
+        Mateo: Por un lado, tienes razón, Valeria: en el campo hay naturaleza y tranquilidad. Por otro lado, es difícil encontrar trabajo, y el transporte es un problema. Mis padres viven en un pueblo cerca de Valencia y los domingos no hay autobús. Por eso dudo que muchos jóvenes quieran vivir allí.
+        Marta: Depende. Lo bueno de la ciudad es que hay de todo; lo malo, el ruido y los precios de los pisos. A lo mejor la respuesta es vivir en un pueblo cerca de una ciudad grande. Sin embargo, me parece una pena que tantos pueblos pequeños estén casi vacíos.
+        Carlos: Bueno, en eso estamos todos de acuerdo.
+        ¿Y tú qué opinas? ¿Dónde prefieres vivir?
+
+test:
+    - id: opinions-test-01
+      type: choose
+      prompt: No creo que tengas razón.
+      choices:
+          - Je ne crois pas que tu aies raison.
+          - Je crois que tu as raison.
+          - Tu ne crois pas que j’aie raison.
+      answer: Je ne crois pas que tu aies raison.
+
+    - id: opinions-test-02
+      type: gap
+      text: Creo que el campo ___ más tranquilo.
+      translation: Je crois que la campagne est plus calme.
+      choices: [es, sea, está]
+      answers: [es]
+
+    - id: opinions-test-03
+      type: translate
+      from: fr
+      prompt: Je suis d’accord avec toi.
+      answers: ['[Yo |]estoy de acuerdo contigo.']
+
+    - id: opinions-test-04
+      type: translate
+      from: es
+      prompt: Me alegra que te guste mi pueblo.
+      answers:
+          - 'Je suis [content|contente] que mon village te plaise.'
+          - 'Je suis [content|contente] que tu aimes mon village.'
+
+    - id: opinions-test-05
+      type: build
+      from: fr
+      prompt: Il est possible qu’il pleuve demain.
+      answer: Es posible que llueva mañana.
+      distractors: [llueve, lloverá]
+
+    - id: opinions-test-06
+      type: listen
+      mode: type
+      text: 'Por un lado es caro, pero por otro lado es muy cómodo.'
+      translation: 'D’un côté, c’est cher, mais de l’autre, c’est très pratique.'
+
+    - id: opinions-test-07
+      type: choose
+      from: fr
+      prompt: Ça m’énerve qu’il y ait autant de circulation.
+      choices:
+          - Me molesta que haya tanto tráfico.
+          - Me molesta que hay tanto tráfico.
+          - Me molesto que haya tanto tráfico.
+      answer: Me molesta que haya tanto tráfico.
+
+    - id: opinions-test-08
+      type: gap
+      text: Dudo que mis amigos ___ venir.
+      translation: Je doute que mes amis puissent venir.
+      answers: [puedan]
+
+    - id: opinions-test-09
+      type: translate
+      from: fr
+      prompt: 'Qu’est-ce que tu penses du nouveau centre commercial ?'
+      answers:
+          - '¿Qué te parece el [nuevo centro comercial|centro comercial nuevo]?'
+          - '¿Qué [piensas|opinas] del [nuevo centro comercial|centro comercial nuevo]?'
+
+    - id: opinions-test-10
+      type: translate
+      from: es
+      prompt: Lo malo es que no hay transporte público.
+      answers:
+          - 'Le problème, c’est qu’il n’y a pas de transports en commun.'
+          - 'Ce qui ne va pas, c’est qu’il n’y a pas de transports en commun.'
+          - 'Le mauvais côté, c’est qu’il n’y a pas de transports en commun.'
+
+    - id: opinions-test-11
+      type: match
+      pairs:
+          - [ventaja, avantage]
+          - [tráfico, circulation]
+          - [además, en plus]
+          - [dudo, je doute]
+
+    - id: opinions-test-12
+      type: speak
+      text: 'En mi opinión, lo mejor del campo es la tranquilidad.'
+      translation: 'À mon avis, ce qu’il y a de mieux à la campagne, c’est le calme.'
