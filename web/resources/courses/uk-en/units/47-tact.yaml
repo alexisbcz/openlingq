@@ -1,0 +1,938 @@
+id: tact
+title: 'Tact and diplomacy'
+description: "Soften a request or an opinion, disagree politely, negotiate terms and reach a compromise, give and take criticism without offence, say hard things gently with м'я+ко ка+жучи and залиша+є бажа+ти кра+щого, and watch Emma rescue a negotiation that her boss nearly wrecks."
+cefr: C1
+
+words:
+    # Lesson softening
+    - { text: 'тро́шки', gloss: 'a little; a bit' }
+    - { text: 'пересу́нути', gloss: 'to move; to postpone' }
+    - { text: 'запропону́ю', gloss: "I'll suggest", lemma: 'запропонува́ти' }
+    - { text: 'пропону́є', gloss: 'suggests (he; she)', lemma: 'пропонува́ти' }
+    - { text: 'зана́дто', gloss: 'too much; too' }
+    - { text: 'зачека́йте', gloss: 'wait (to several; formal)', lemma: 'зачека́ти' }
+    - { text: 'хвили́нку', gloss: 'a minute; a moment (as the object)', lemma: 'хвили́нка' }
+    - { text: 'хвили́нка', gloss: 'a minute; a moment' }
+    - { text: 'ла́скаве', gloss: 'kind (neuter)', lemma: 'ла́скавий' }
+    - { text: 'кі́шці', gloss: 'cat (dative)', lemma: 'кі́шка' }
+    - { text: 'при́ємне', gloss: 'pleasant (neuter)', lemma: 'при́ємний' }
+    - { text: 'кі́шка', gloss: 'cat' }
+    # Lesson disagreeing
+    - { text: 'пози́цію', gloss: 'position (as the object)', lemma: 'пози́ція' }
+    - { text: 'пози́ція', gloss: 'position' }
+    - { text: 'помиля́єтеся', gloss: "you're wrong; you're making a mistake (to several; formal)", lemma: 'помиля́тися' }
+    - { text: 'непорозумі́ння', gloss: 'misunderstanding' }
+    - { text: 'заува́жити', gloss: 'to remark; to note' }
+    - { text: 'поважа́ю', gloss: 'I respect', lemma: 'поважа́ти' }
+    - { text: 'поважа́ти', gloss: 'to respect' }
+    - { text: 'розумі́єте', gloss: 'you understand (to several; formal)', lemma: 'розумі́ти' }
+    - { text: 'думо́к', gloss: 'opinions; thoughts (genitive)', lemma: 'ду́мка' }
+    - { text: 'пози́ції', gloss: 'position (genitive)', lemma: 'пози́ція' }
+    # Lesson negotiating
+    - { text: 'перегово́ри', gloss: 'negotiations; talks' }
+    - { text: 'перегово́рів', gloss: 'negotiations (genitive)', lemma: 'перегово́ри' }
+    - { text: 'умо́ви', gloss: 'terms; conditions', lemma: 'умо́ва' }
+    - { text: 'умо́ва', gloss: 'condition; term' }
+    - { text: 'умо́в', gloss: 'terms (genitive)', lemma: 'умо́ва' }
+    - { text: 'дохо́дите', gloss: 'you reach; you come to (to several; formal)', lemma: 'дохо́дити' }
+    - { text: 'зго́ди', gloss: 'agreement (genitive)', lemma: 'зго́да' }
+    - { text: 'зго́да', gloss: 'agreement; consent' }
+    - { text: 'поступи́тися', gloss: 'to give way; to concede' }
+    - { text: 'поступи́лися', gloss: 'gave way (several people)', lemma: 'поступи́тися' }
+    - { text: 'ціно́ю', gloss: 'price (instrumental)', lemma: 'ціна́' }
+    - { text: 'вигі́дний', gloss: 'advantageous; profitable' }
+    - { text: 'вигі́дна', gloss: 'advantageous (with a feminine word)', lemma: 'вигі́дний' }
+    - { text: 'обо́х', gloss: 'both (genitive)', lemma: 'оби́два' }
+    - { text: 'сторі́н', gloss: 'sides; parties (genitive)', lemma: 'сторона́' }
+    - { text: 'трива́ли', gloss: 'lasted; went on (they)', lemma: 'трива́ти' }
+    - { text: 'трива́в', gloss: 'lasted (a masculine thing)', lemma: 'трива́ти' }
+    - { text: 'гото́ві', gloss: 'ready (plural)', lemma: 'гото́вий' }
+    - { text: 'веде́', gloss: 'leads; conducts (he; she)', lemma: 'вести́' }
+    - { text: 'підхо́дять', gloss: 'suit; fit (they)', lemma: 'підхо́дити' }
+    - { text: 'підхо́дить', gloss: 'suits; fits (he; she; it)', lemma: 'підхо́дити' }
+    - { text: 'зго́ду', gloss: 'agreement (as the object)', lemma: 'зго́да' }
+    - { text: 'сва́рку', gloss: 'quarrel (as the object)', lemma: 'сва́рка' }
+    - { text: 'сва́рка', gloss: 'quarrel' }
+    - { text: 'до́бру', gloss: 'good (feminine, as the object)', lemma: 'до́брий' }
+    # Lesson criticism
+    - { text: 'заува́ження', gloss: 'remark; comment; reprimand' }
+    - { text: 'заува́жень', gloss: 'remarks (genitive)', lemma: 'заува́ження' }
+    - { text: 'конструкти́вна', gloss: 'constructive (with a feminine word)', lemma: 'конструкти́вний' }
+    - { text: 'конструкти́вний', gloss: 'constructive' }
+    - { text: 'кри́тика', gloss: 'criticism' }
+    - { text: 'кри́тику', gloss: 'criticism (as the object)', lemma: 'кри́тика' }
+    - { text: 'обра́зився', gloss: 'took offence (a man)', lemma: 'обра́зитися' }
+    - { text: 'сприйма́йте', gloss: 'take; perceive (to several; formal)', lemma: 'сприйма́ти' }
+    - { text: 'сприйма́ти', gloss: 'to take; to perceive' }
+    - { text: 'особи́сто', gloss: 'personally' }
+    - { text: 'врахую́', gloss: "I'll take into account", lemma: 'врахува́ти' }
+    - { text: 'врахува́ти', gloss: 'to take into account' }
+    - { text: 'покра́щити', gloss: 'to improve' }
+    - { text: 'сприйня́в', gloss: 'took; received (a man)', lemma: 'сприйня́ти' }
+    - { text: 'сприйня́ти', gloss: 'to take; to receive; to perceive' }
+    - { text: 'заува́женнями', gloss: 'remarks (instrumental)', lemma: 'заува́ження' }
+    - { text: 'обража́йся', gloss: 'take offence (to a friend)', lemma: 'обража́тися' }
+    - { text: 'обража́тися', gloss: 'to take offence (again and again)' }
+    - { text: 'обра́зити', gloss: 'to offend' }
+    - { text: 'особи́стий', gloss: 'personal' }
+    # Lesson gently
+    - { text: 'мʼя́ко', gloss: 'softly; gently; mildly' }
+    - { text: 'залиша́є', gloss: 'leaves (he; she; it)', lemma: 'залиша́ти' }
+    - { text: 'варіа́нт', gloss: 'option; version' }
+    - { text: 'се́рвіс', gloss: 'service' }
+    - { text: 'здиво́вана', gloss: 'surprised (a woman)', lemma: 'здиво́ваний' }
+    - { text: 'здиво́ваний', gloss: 'surprised' }
+    - { text: 'бажа́є', gloss: 'wishes (he; she)', lemma: 'бажа́ти' }
+    - { text: 'бажа́ння', gloss: 'wish; desire' }
+    - { text: 'лиша́ти', gloss: 'to leave' }
+    - { text: 'пого́дилися', gloss: 'agreed (several people)', lemma: 'пого́дитися' }
+    - { text: 'зго́дою', gloss: 'agreement (instrumental)', lemma: 'зго́да' }
+    - { text: 'дипломати́чний', gloss: 'diplomatic' }
+    - { text: 'хист', gloss: 'gift; talent; flair' }
+    - { text: 'мере́жа', gloss: 'network; chain' }
+    - { text: 'готе́лів', gloss: 'hotels (genitive)', lemma: 'готе́ль' }
+    - { text: 'рекла́мну', gloss: 'advertising (feminine, as the object)', lemma: 'рекла́мний' }
+    - { text: 'рекла́мний', gloss: 'advertising (as an adjective)' }
+    - { text: 'кампа́нію', gloss: 'campaign (as the object)', lemma: 'кампа́нія' }
+    - { text: 'кампа́нія', gloss: 'campaign' }
+    - { text: 'Захі́дної', gloss: 'Western (genitive, with a feminine word)', lemma: 'захі́дний' }
+    - { text: 'захі́дний', gloss: 'western' }
+    - { text: 'призна́чили', gloss: 'set; appointed (several people)', lemma: 'призна́чити' }
+    - { text: 'кліє́нта', gloss: 'client (genitive)', lemma: 'клі́єнт' }
+    - { text: 'холо́дним', gloss: 'cold (instrumental)', lemma: 'холо́дний' }
+    - { text: 'по́глядом', gloss: 'look; gaze (instrumental)', lemma: 'по́гляд' }
+    - { text: 'по́гляд', gloss: 'look; gaze' }
+    - { text: 'ноутбу́ці', gloss: 'laptop (after в, у)', lemma: 'ноутбу́к' }
+    - { text: 'скриви́лася', gloss: 'winced; made a face (a woman)', lemma: 'скриви́тися' }
+    - { text: 'скриви́тися', gloss: 'to wince; to make a face' }
+    - { text: 'потягну́лася', gloss: 'reached (for) (a woman)', lemma: 'потягну́тися' }
+    - { text: 'потягну́тися', gloss: 'to reach (for); to stretch' }
+    - { text: 'су́мку', gloss: 'bag (as the object)', lemma: 'су́мка' }
+    - { text: 'закі́нчаться', gloss: 'will end (they)', lemma: 'закі́нчитися' }
+    - { text: 'ме́жі', gloss: 'limits; borders', lemma: 'ме́жа' }
+    - { text: 'зупини́лася', gloss: 'stopped (a woman)', lemma: 'зупини́тися' }
+    - { text: 'пʼятьо́х', gloss: 'five (genitive; after в, у)', lemma: 'пʼять', number: 5 }
+    - { text: 'областя́х', gloss: 'regions; oblasts (after в, у)', lemma: 'о́бласть' }
+    - { text: 'задово́льнить', gloss: 'will satisfy (he; she; it)', lemma: 'задовольни́ти' }
+    - { text: 'задовольни́ти', gloss: 'to satisfy' }
+    - { text: 'розши́римо', gloss: "we'll expand; we'll extend", lemma: 'розши́рити' }
+    - { text: 'розши́рити', gloss: 'to expand; to extend' }
+    - { text: 'ризику́єте', gloss: 'you risk (to several; formal)', lemma: 'ризикува́ти' }
+    - { text: 'ме́ншим', gloss: 'less; smaller (instrumental)', lemma: 'ме́нший' }
+    - { text: 'пока́жемо', gloss: "we'll show", lemma: 'показа́ти' }
+    - { text: 'зда́тні', gloss: 'capable (plural)', lemma: 'зда́тний' }
+    - { text: 'зда́тний', gloss: 'capable' }
+    - { text: 'запа́ла', gloss: 'fell (silence) (a feminine thing)', lemma: 'запа́сти' }
+    - { text: 'запа́сти', gloss: 'to fall (of silence); to sink in' }
+    - { text: 'ета́п', gloss: 'stage; phase' }
+    - { text: 'ти́ску', gloss: 'pressure (genitive)', lemma: 'тиск' }
+    - { text: 'додамо́', gloss: "we'll add", lemma: 'дода́ти' }
+    - { text: 'фотосе́сію', gloss: 'photo shoot (as the object)', lemma: 'фотосе́сія' }
+    - { text: 'фотосе́сія', gloss: 'photo shoot' }
+    - { text: 'вмі́єте', gloss: 'you know how to; you can (to several; formal)', lemma: 'вмі́ти' }
+    - { text: 'торгува́тися', gloss: 'to haggle; to bargain' }
+    - { text: 'веду́', gloss: 'I lead; I conduct', lemma: 'вести́' }
+    - { text: 'си́льним', gloss: 'strong (instrumental)', lemma: 'си́льний' }
+    - { text: 'гнучки́м', gloss: 'flexible (instrumental)', lemma: 'гнучки́й' }
+    - { text: 'гнучки́й', gloss: 'flexible' }
+    - { text: 'поду́маймо', gloss: "let's think", lemma: 'поду́мати' }
+    - { text: 'здивува́ла', gloss: 'surprised (a woman)', lemma: 'здивува́ти' }
+    - { text: 'здивува́ти', gloss: 'to surprise' }
+    - { text: 'диплома́том', gloss: 'diplomat (instrumental)', lemma: 'диплома́т' }
+    - { text: 'диплома́т', gloss: 'diplomat' }
+
+lessons:
+    - id: softening
+      title: 'Softening'
+      tip: >-
+          Ukrainian softens with the conditional and with questions. Не могли́ б ви…? is "Could you possibly…?"; Чи не
+          бу́ли б ви так ла́скаві…? is very polite. Я б запропонува́ла…, "I would suggest…"; Можли́во, ва́рто було́ б…,
+          "Perhaps it would be worth…". Small words soften too: тро́хи, тро́шки, де́що, "somewhat": Це де́що до́рого,
+          "That's a bit expensive".
+      words:
+          [
+              'тро́шки',
+              'пересу́нути',
+              'запропону́ю',
+              'пропону́є',
+              'зана́дто',
+              'зачека́йте',
+              'хвили́нку',
+              'хвили́нка',
+              'ла́скаве',
+              'кі́шці',
+              'при́ємне',
+              'кі́шка',
+          ]
+      exercises:
+          - id: softening-01
+            type: choose
+            prompt: 'Не могли́ б ви пересу́нути зу́стріч?'
+            choices:
+                ["You can't move the meeting.", 'Why did you move the meeting?', 'Could you possibly move the meeting?']
+            answer: 'Could you possibly move the meeting?'
+
+          - id: softening-02
+            type: gap
+            text: 'Це ___ до́рого.'
+            translation: "That's somewhat expensive."
+            choices: ['де́що', 'щось', 'ніщо́']
+            answers: ['де́що']
+
+          - id: softening-03
+            type: gap
+            text: 'Я б ___ іна́кше.'
+            translation: 'I would suggest something different. (a woman speaking)'
+            choices: ['запропону́ю', 'запропонува́ла', 'пропону́є']
+            answers: ['запропонува́ла']
+
+          - id: softening-04
+            type: gap
+            text: 'Можли́во, ___ було́ б подзвони́ти.'
+            translation: 'Perhaps it would be worth calling.'
+            answers: ['ва́рто']
+
+          - id: softening-05
+            type: match
+            pairs:
+                - ['не могли́ б ви', 'could you possibly']
+                - ['де́що', 'somewhat']
+                - ['тро́шки', 'a little']
+                - ['ва́рто', "it's worth"]
+                - ['ла́скавий', 'kind']
+
+          - id: softening-06
+            type: translate
+            from: uk
+            prompt: 'Чи не могли́ б ви поясни́ти ще раз?'
+            answers:
+                [
+                    'Could you [possibly |]explain [once more|again]?',
+                    'Could you [possibly |]explain it [once more|again]?',
+                    'Would you mind explaining [once more|again]?',
+                ]
+
+          - id: softening-07
+            type: translate
+            from: uk
+            prompt: 'Мені́ здає́ться, це тро́шки зана́дто.'
+            answers:
+                [
+                    'It seems to me [that |]this is a bit too much.',
+                    'I think [that |]this is a little too much.',
+                    "It seems to me [that |]it's a bit much.",
+                ]
+
+          - id: softening-08
+            type: translate
+            from: en
+            prompt: 'Could you send me the file? (formal)'
+            answers: ['Не могли́ б ви надісла́ти мені́ файл?', 'Чи не могли́ б ви надісла́ти мені́ файл?']
+
+          - id: softening-09
+            type: translate
+            from: en
+            prompt: 'I would suggest waiting. (a man speaking)'
+            answers: ['Я б запропонува́в почека́ти.', 'Я запропонува́в би почека́ти.']
+
+          - id: softening-10
+            type: listen
+            mode: type
+            text: 'Бу́дьте ла́скаві, зачека́йте хвили́нку.'
+            translation: 'Would you be so kind as to wait a moment.'
+
+          - id: softening-11
+            type: build
+            from: en
+            prompt: 'Perhaps it would be worth waiting.'
+            answer: 'Можли́во, ва́рто було́ б почека́ти.'
+            distractors: ['ва́ртий', 'чека́ю']
+
+          - id: softening-12
+            type: choose
+            from: en
+            prompt: 'Could you possibly…?'
+            choices: ['Не мо́жете ви…?', 'Чи могли́ ви…?', 'Не могли́ б ви…?']
+            answer: 'Не могли́ б ви…?'
+
+          - id: softening-13
+            type: speak
+            text: 'Ла́скаве сло́во і кі́шці при́ємне.'
+            translation: 'A kind word pleases even a cat.'
+
+    - id: disagreeing
+      title: 'Disagreeing politely'
+      tip: >-
+          To disagree politely, first acknowledge, then object: Я розумі́ю ва́шу пози́цію, але́…; Дозво́льте з ва́ми не
+          пого́дитися; Бою́ся, що це не зо́всім так, "I'm afraid that's not quite right"; Я б подиви́лася на це іна́кше.
+          Avoid the blunt Ви помиля́єтеся, "You're wrong", in favour of Мені́ здає́ться, тут є непорозумі́ння.
+      words:
+          [
+              'пози́цію',
+              'пози́ція',
+              'помиля́єтеся',
+              'непорозумі́ння',
+              'заува́жити',
+              'поважа́ю',
+              'поважа́ти',
+              'розумі́єте',
+              'думо́к',
+              'пози́ції',
+          ]
+      exercises:
+          - id: disagreeing-01
+            type: choose
+            prompt: 'Бою́ся, що це не зо́всім так.'
+            choices: ["I'm afraid that's not quite right.", "I'm afraid of it.", "I'm sure that's exactly right."]
+            answer: "I'm afraid that's not quite right."
+
+          - id: disagreeing-02
+            type: gap
+            text: 'Я розумі́ю ва́шу ___, але́ не пого́джуюся.'
+            translation: "I understand your position, but I don't agree."
+            choices: ['пози́ція', 'пози́цію', 'пози́ції']
+            answers: ['пози́цію']
+
+          - id: disagreeing-03
+            type: gap
+            text: 'Дозво́льте з ва́ми не ___.'
+            translation: 'Allow me to disagree with you.'
+            choices: ['пого́джуюся', 'пого́дився', 'пого́дитися']
+            answers: ['пого́дитися']
+
+          - id: disagreeing-04
+            type: gap
+            text: 'Мені́ здає́ться, тут є ___.'
+            translation: "It seems to me there's a misunderstanding here."
+            answers: ['непорозумі́ння']
+
+          - id: disagreeing-05
+            type: match
+            pairs:
+                - ['пози́ція', 'position']
+                - ['непорозумі́ння', 'misunderstanding']
+                - ['зо́всім', 'quite']
+                - ['поважа́ти', 'to respect']
+                - ['то́чка зо́ру', 'point of view']
+
+          - id: disagreeing-06
+            type: translate
+            from: uk
+            prompt: 'Я поважа́ю ва́шу то́чку зо́ру, але́ ма́ю і́ншу ду́мку.'
+            answers:
+                [
+                    'I respect your point of view, but I have a different opinion.',
+                    'I respect your point of view, but I see it differently.',
+                    'I respect your point of view, but I have another opinion.',
+                ]
+
+          - id: disagreeing-07
+            type: translate
+            from: uk
+            prompt: 'Дозво́льте заува́жити, що це не зо́всім то́чно.'
+            answers:
+                [
+                    "Allow me to [point out|note|remark] that this isn't quite [accurate|correct|right].",
+                    "Let me [point out|note|remark] that this isn't quite [accurate|correct|right].",
+                    "May I [point out|note|remark] that this isn't quite [accurate|correct|right].",
+                ]
+
+          - id: disagreeing-08
+            type: translate
+            from: en
+            prompt: "I'm afraid that's not quite right."
+            answers: ['Бою́ся, що це не зо́всім так.', 'Бою́ся, що це не зо́всім пра́вильно.']
+
+          - id: disagreeing-09
+            type: translate
+            from: en
+            prompt: 'I see it differently. (a woman speaking)'
+            answers: ['Я ба́чу це іна́кше.', 'Я б подиви́лася на це іна́кше.']
+
+          - id: disagreeing-10
+            type: listen
+            mode: pick
+            text: 'Ви не помиля́єтеся, але́ це не вся пра́вда.'
+            translation: "You're not wrong, but that's not the whole truth."
+            choices:
+                [
+                    'Ви не помиля́єтеся, але́ це не вся пра́вда.',
+                    'Ви помиля́єтеся, і це не пра́вда.',
+                    'Ви не помиля́єтеся, і це вся пра́вда.',
+                ]
+
+          - id: disagreeing-11
+            type: build
+            from: en
+            prompt: "I understand you, but I don't agree. (a man speaking, formal)"
+            answer: 'Я вас розумі́ю, але́ не пого́джуюся.'
+            answers: ['Я розумі́ю вас, але́ не пого́джуюся.']
+            distractors: ['пого́дитися', 'розумі́єте']
+
+          - id: disagreeing-12
+            type: choose
+            from: en
+            prompt: 'a point of view'
+            choices: ['то́чка зір', 'то́чка зо́ру', 'то́чку зір']
+            answer: 'то́чка зо́ру'
+
+          - id: disagreeing-13
+            type: speak
+            text: 'Скі́льки люде́й, сті́льки й думо́к.'
+            translation: 'So many people, so many opinions.'
+
+    - id: negotiating
+      title: 'Negotiating'
+      tip: >-
+          Перегово́ри, "negotiations", are always plural: вести́ перегово́ри. You discuss умо́ви, "terms", look for
+          компромі́с, and finally дохо́дите зго́ди, "reach an agreement". Поступи́тися (with the instrumental) is "to
+          give way on": поступи́тися ціно́ю, "to give way on the price". Вигі́дний is "advantageous, a good deal": Це
+          вигі́дна пропози́ція для обо́х сторі́н.
+      words:
+          [
+              'перегово́ри',
+              'перегово́рів',
+              'умо́ви',
+              'умо́ва',
+              'умо́в',
+              'дохо́дите',
+              'зго́ди',
+              'зго́да',
+              'поступи́тися',
+              'поступи́лися',
+              'ціно́ю',
+              'вигі́дний',
+              'вигі́дна',
+              'обо́х',
+              'сторі́н',
+              'трива́ли',
+              'трива́в',
+              'гото́ві',
+              'веде́',
+              'підхо́дять',
+              'підхо́дить',
+              'зго́ду',
+              'сва́рку',
+              'сва́рка',
+              'до́бру',
+          ]
+      exercises:
+          - id: negotiating-01
+            type: choose
+            prompt: 'Ми ді́йшли зго́ди.'
+            choices: ["We couldn't agree.", 'We went to the meeting.', 'We reached an agreement.']
+            answer: 'We reached an agreement.'
+
+          - id: negotiating-02
+            type: gap
+            text: 'Перегово́ри ___ до́вго.'
+            translation: 'The negotiations went on for a long time.'
+            choices: ['трива́ли', 'трива́в', 'трива́ла']
+            answers: ['трива́ли']
+
+          - id: negotiating-03
+            type: gap
+            text: 'Вони́ поступи́лися ___.'
+            translation: 'They gave way on the price.'
+            choices: ['ціна́', 'ціно́ю', 'ціну́']
+            answers: ['ціно́ю']
+
+          - id: negotiating-04
+            type: gap
+            text: 'Тре́ба знайти́ ___.'
+            translation: 'We need to find a compromise.'
+            answers: ['компромі́с']
+
+          - id: negotiating-05
+            type: match
+            pairs:
+                - ['перегово́ри', 'negotiations']
+                - ['умо́ва', 'term']
+                - ['зго́да', 'agreement']
+                - ['поступи́тися', 'to give way']
+                - ['вигі́дний', 'advantageous']
+
+          - id: negotiating-06
+            type: translate
+            from: uk
+            prompt: 'Це вигі́дна пропози́ція для обо́х сторі́н.'
+            answers:
+                [
+                    '[This|It] is [an advantageous|a good|a beneficial] offer for both sides.',
+                    '[This|It] is a good deal for both sides.',
+                    '[This|It] is [an advantageous|a good|a beneficial] offer for both parties.',
+                ]
+
+          - id: negotiating-07
+            type: translate
+            from: uk
+            prompt: 'Ми гото́ві обговори́ти умо́ви.'
+            answers: ["We're ready to discuss the terms.", "We're prepared to discuss the terms."]
+
+          - id: negotiating-08
+            type: translate
+            from: en
+            prompt: 'We need a compromise.'
+            answers: ['Нам потрі́бен компромі́с.', 'Нам потрі́бний компромі́с.', 'Нам тре́ба компромі́с.']
+
+          - id: negotiating-09
+            type: translate
+            from: en
+            prompt: 'Who is conducting the negotiations?'
+            answers: ['Хто веде́ перегово́ри?']
+
+          - id: negotiating-10
+            type: listen
+            mode: pick
+            text: 'Пі́сля трьох годи́н перегово́рів сто́рони ді́йшли зго́ди.'
+            translation: 'After three hours of negotiations, the parties reached an agreement.'
+            choices:
+                [
+                    'Пі́сля трьох годи́н перегово́рів сто́рони не ді́йшли зго́ди.',
+                    'Пі́сля трьох днів перегово́рів сто́рони ді́йшли зго́ди.',
+                    'Пі́сля трьох годи́н перегово́рів сто́рони ді́йшли зго́ди.',
+                ]
+
+          - id: negotiating-11
+            type: build
+            from: en
+            prompt: "These terms don't suit us."
+            answer: 'Ці умо́ви нам не підхо́дять.'
+            answers: ['Нам не підхо́дять ці умо́ви.']
+            distractors: ['умо́ва', 'підхо́дить']
+
+          - id: negotiating-12
+            type: choose
+            from: en
+            prompt: 'to reach an agreement'
+            choices: ['дійти́ зго́ди', 'дійти́ зго́ду', 'дійти́ зго́да']
+            answer: 'дійти́ зго́ди'
+
+          - id: negotiating-13
+            type: speak
+            text: 'Пога́ний мир кра́щий за до́бру сва́рку.'
+            translation: 'A bad peace is better than a good quarrel.'
+
+    - id: criticism
+      title: 'Giving and taking criticism'
+      tip: >-
+          Заува́ження is "a remark, a comment" and also "a reprimand". Constructive criticism, конструкти́вна кри́тика,
+          starts with what is good: Це до́бра робо́та, але́ я ма́ю кі́лька заува́жень. Обра́зитися (на with the
+          accusative) is "to take offence (at)"; Не сприйма́йте це особи́сто, "Don't take it personally". To accept
+          criticism: Дя́кую, я врахую́, "Thank you, I'll take it into account".
+      words:
+          [
+              'заува́ження',
+              'заува́жень',
+              'конструкти́вна',
+              'конструкти́вний',
+              'кри́тика',
+              'кри́тику',
+              'обра́зився',
+              'сприйма́йте',
+              'сприйма́ти',
+              'особи́сто',
+              'врахую́',
+              'врахува́ти',
+              'покра́щити',
+              'сприйня́в',
+              'сприйня́ти',
+              'заува́женнями',
+              'обража́йся',
+              'обража́тися',
+              'обра́зити',
+              'особи́стий',
+          ]
+      exercises:
+          - id: criticism-01
+            type: choose
+            prompt: 'Не сприйма́йте це особи́сто.'
+            choices: ["Don't do it yourself.", "Don't take it personally.", 'Take it with you.']
+            answer: "Don't take it personally."
+
+          - id: criticism-02
+            type: gap
+            text: 'Я ма́ю кі́лька ___.'
+            translation: 'I have a few comments.'
+            choices: ['заува́ження', 'заува́женнями', 'заува́жень']
+            answers: ['заува́жень']
+
+          - id: criticism-03
+            type: gap
+            text: 'Він ___ на мої́ слова́.'
+            translation: 'He took offence at my words.'
+            choices: ['обра́зився', 'обра́зилася', 'обра́зитися']
+            answers: ['обра́зився']
+
+          - id: criticism-04
+            type: gap
+            text: 'Дя́кую, я ___.'
+            translation: "Thank you, I'll take it into account."
+            answers: ['врахую́']
+
+          - id: criticism-05
+            type: match
+            pairs:
+                - ['заува́ження', 'remark']
+                - ['кри́тика', 'criticism']
+                - ['обра́зитися', 'to take offence']
+                - ['особи́сто', 'personally']
+                - ['врахува́ти', 'to take into account']
+
+          - id: criticism-06
+            type: translate
+            from: uk
+            prompt: 'Це до́бра робо́та, але́ де́що мо́жна покра́щити.'
+            answers:
+                [
+                    '[This|It] is good work, but some things could be improved.',
+                    '[This|It] is [a |]good [work|job], but some things can be improved.',
+                    '[This|It] is good work, but a few things could be improved.',
+                ]
+
+          - id: criticism-07
+            type: translate
+            from: uk
+            prompt: 'Він спокі́йно сприйня́в кри́тику.'
+            answers:
+                [
+                    'He took the criticism calmly.',
+                    'He accepted the criticism calmly.',
+                    'He calmly accepted the criticism.',
+                    'He calmly took the criticism.',
+                ]
+
+          - id: criticism-08
+            type: translate
+            from: en
+            prompt: 'Constructive criticism is useful.'
+            answers: ['Конструкти́вна кри́тика кори́сна.']
+
+          - id: criticism-09
+            type: translate
+            from: en
+            prompt: "Don't take offence. (to a friend)"
+            answers: ['Не обража́йся.', 'Не обража́йся на ме́не.']
+
+          - id: criticism-10
+            type: listen
+            mode: type
+            text: 'Я не хоті́ла вас обра́зити.'
+            translation: "I didn't want to offend you."
+
+          - id: criticism-11
+            type: build
+            from: en
+            prompt: 'She took offence at me.'
+            answer: 'Вона́ обра́зилася на ме́не.'
+            answers: ['На ме́не вона́ обра́зилася.']
+            distractors: ['обра́зився', 'мені́']
+
+          - id: criticism-12
+            type: choose
+            from: en
+            prompt: 'to take it personally'
+            choices: ['бра́ти особи́стий', 'сприйма́ти особи́сто', 'сприйма́ти особи́стий']
+            answer: 'сприйма́ти особи́сто'
+
+          - id: criticism-13
+            type: speak
+            text: 'Хто не працю́є, той не помиля́ється.'
+            translation: 'He who does nothing makes no mistakes.'
+
+    - id: gently
+      title: 'Putting it gently'
+      tip: >-
+          Ukrainian has set phrases for saying hard things gently. Мʼя́ко ка́жучи is "to put it mildly": Це, мʼя́ко
+          ка́жучи, не найкра́щий варіа́нт. Залиша́є бажа́ти кра́щого is "leaves much to be desired". Не зо́всім is "not
+          quite", не найкра́щий "not the best": Не найкра́ща іде́я, "Not the best idea". Ма́ло сказа́ти, що… is "it's an
+          understatement to say that…".
+      words:
+          [
+              'мʼя́ко',
+              'залиша́є',
+              'варіа́нт',
+              'се́рвіс',
+              'здиво́вана',
+              'здиво́ваний',
+              'бажа́є',
+              'бажа́ння',
+              'лиша́ти',
+              'пого́дилися',
+              'зго́дою',
+              'дипломати́чний',
+              'хист',
+              'мере́жа',
+              'готе́лів',
+              'рекла́мну',
+              'рекла́мний',
+              'кампа́нію',
+              'кампа́нія',
+              'Захі́дної',
+              'захі́дний',
+              'призна́чили',
+              'кліє́нта',
+              'холо́дним',
+              'по́глядом',
+              'по́гляд',
+              'ноутбу́ці',
+              'скриви́лася',
+              'скриви́тися',
+              'потягну́лася',
+              'потягну́тися',
+              'су́мку',
+              'закі́нчаться',
+              'ме́жі',
+              'зупини́лася',
+              'пʼятьо́х',
+              'областя́х',
+              'задово́льнить',
+              'задовольни́ти',
+              'розши́римо',
+              'розши́рити',
+              'ризику́єте',
+              'ме́ншим',
+              'пока́жемо',
+              'зда́тні',
+              'зда́тний',
+              'запа́ла',
+              'запа́сти',
+              'ета́п',
+              'ти́ску',
+              'додамо́',
+              'фотосе́сію',
+              'фотосе́сія',
+              'вмі́єте',
+              'торгува́тися',
+              'веду́',
+              'си́льним',
+              'гнучки́м',
+              'гнучки́й',
+              'поду́маймо',
+              'здивува́ла',
+              'здивува́ти',
+              'диплома́том',
+              'диплома́т',
+          ]
+      exercises:
+          - id: gently-01
+            type: choose
+            prompt: 'Се́рвіс тут залиша́є бажа́ти кра́щого.'
+            choices:
+                [
+                    'The service here is excellent.',
+                    'The service here is better than ever.',
+                    'The service here leaves much to be desired.',
+                ]
+            answer: 'The service here leaves much to be desired.'
+
+          - id: gently-02
+            type: gap
+            text: 'Це, мʼя́ко ___, не найкра́щий варіа́нт.'
+            translation: "To put it mildly, this isn't the best option."
+            choices: ['ка́жучи', 'каза́ти', 'ка́же']
+            answers: ['ка́жучи']
+
+          - id: gently-03
+            type: gap
+            text: 'Не ___ іде́я.'
+            translation: 'Not the best idea.'
+            choices: ['найкра́щий', 'найкра́ща', 'найкра́ще']
+            answers: ['найкра́ща']
+
+          - id: gently-04
+            type: gap
+            text: '___ сказа́ти, що я здиво́вана.'
+            translation: "It's an understatement to say I'm surprised."
+            answers: ['Ма́ло']
+
+          - id: gently-05
+            type: match
+            pairs:
+                - ['мʼя́ко ка́жучи', 'to put it mildly']
+                - ['залиша́є бажа́ти кра́щого', 'leaves much to be desired']
+                - ['не зо́всім', 'not quite']
+                - ['ма́ло сказа́ти', "it's an understatement"]
+                - ['варіа́нт', 'option']
+
+          - id: gently-06
+            type: translate
+            from: uk
+            prompt: 'Результа́т, мʼя́ко ка́жучи, не ду́же до́брий.'
+            answers:
+                [
+                    "The result, to put it mildly, isn't very good.",
+                    "To put it mildly, the result isn't very good.",
+                    'The result is not very good, to put it mildly.',
+                ]
+
+          - id: gently-07
+            type: translate
+            from: uk
+            prompt: 'Це не зо́всім те, чого́ ми чека́ли.'
+            answers:
+                [
+                    "This isn't quite what we expected.",
+                    "It's not quite what we expected.",
+                    "That's not quite what we were expecting.",
+                ]
+
+          - id: gently-08
+            type: translate
+            from: en
+            prompt: 'to put it mildly'
+            answers: ['мʼя́ко ка́жучи']
+
+          - id: gently-09
+            type: translate
+            from: en
+            prompt: 'His work leaves much to be desired.'
+            answers: ['Його́ робо́та залиша́є бажа́ти кра́щого.']
+
+          - id: gently-10
+            type: listen
+            mode: pick
+            text: 'Ма́ло сказа́ти, що він запізни́вся: він узагалі́ не прийшо́в.'
+            translation: "To say he was late is an understatement: he didn't come at all."
+            choices:
+                [
+                    'Він запізни́вся на хвили́ну.',
+                    'Він прийшо́в вча́сно.',
+                    'Ма́ло сказа́ти, що він запізни́вся: він узагалі́ не прийшо́в.',
+                ]
+
+          - id: gently-11
+            type: build
+            from: en
+            prompt: "That's not quite right."
+            answer: 'Це не зо́всім пра́вильно.'
+            distractors: ['цілко́м', 'пра́вильний']
+
+          - id: gently-12
+            type: choose
+            from: en
+            prompt: 'leaves much to be desired'
+            choices: ['залиша́є бажа́ти кра́щого', 'залиша́є бажа́є кра́щий', 'лиша́ти бажа́ння кра́щого']
+            answer: 'залиша́є бажа́ти кра́щого'
+
+          - id: gently-13
+            type: speak
+            text: 'Мʼя́ко ка́жучи, я не в за́хваті.'
+            translation: "To put it mildly, I'm not thrilled."
+
+reading:
+    title: 'Дипломати́чний хист'
+    text: |
+        Кліє́нт був важли́вий: мере́жа готе́лів, яка́ хоті́ла рекла́мну кампа́нію для Захі́дної Украї́ни. Перегово́ри призна́чили на понеді́лок. З бо́ку кліє́нта прийшла́ па́ні Лари́са Бо́йко, жі́нка з холо́дним по́глядом і табли́цею в ноутбу́ці. З бо́ку аге́нції — пан Миросла́в і Е́мма.
+        Пан Миросла́в, як за́вжди, поча́в пря́мо.
+        — Ваш бюдже́т, па́ні Лари́со, на тридця́ть відсо́тків ме́нший, ніж потрі́бно. За таки́ ко́шти ми не працю́ємо.
+        Па́ні Лари́са ле́две помі́тно скриви́лася.
+        — Тоді́, ма́буть, нам нема́ про що говори́ти, — спокі́йно сказа́ла вона́ і потягну́лася по су́мку.
+        Е́мма зрозумі́ла, що за хвили́ну перегово́ри закі́нчаться. Вона́ згада́ла все, чого́ навчи́лася за ці два ро́ки: у Льво́ві ніко́ли не ка́жуть «ні» одра́зу.
+        — Па́ні Лари́со, дозво́льте мені́ де́що запропонува́ти, — сказа́ла вона́ мʼя́ко. — Я розумі́ю, що бюдже́т ва́шої компа́нії ма́є свої́ ме́жі. І ми ду́же хо́чемо з ва́ми працюва́ти. Чи не могли́ б ми подиви́тися на проє́кт іна́кше?
+        Па́ні Лари́са зупини́лася.
+        — Що ви ма́єте на ува́зі?
+        — Ви хоті́ли кампа́нію в усі́х пʼятьо́х областя́х. А що, як поча́ти з Льво́ва? Якщо́ результа́т вас задово́льнить, ми навесні́ розши́римо її́ на і́нші міста́. Так ви ризику́єте ме́ншим, а ми пока́жемо, на що зда́тні.
+        Запа́ла па́уза. Пан Миросла́в диви́вся на Е́мму, ні́би впе́рше її́ ба́чив.
+        — Ціка́во, — наре́шті сказа́ла па́ні Лари́са. — Але́ тоді́ я хо́чу, щоб ви тро́хи поступи́лися ціно́ю за пе́рший ета́п.
+        — На де́сять відсо́тків, — ти́хо сказа́в пан Миросла́в. Цього́ ра́зу без ти́ску.
+        — На пʼятна́дцять, — сказа́ла па́ні Лари́са.
+        — На двана́дцять, — посміхну́лася Е́мма. — І ми додамо́ фотосе́сію безкошто́вно.
+        Па́ні Лари́са впе́рше за ве́чір засмія́лася.
+        — Ви, ба́чу, вмі́єте торгува́тися. Гара́зд. Домо́вилися.
+        Коли́ вона́ пі́шла, пан Миросла́в до́вго мовча́в. По́тім сказа́в:
+        — Зна́єш, Е́ммо, я два́дцять ро́ків веду́ перегово́ри. І за́вжди ду́мав, що голо́вне — бу́ти си́льним. А ти сього́дні показа́ла, що голо́вне — бу́ти гнучки́м.
+        — Цього́ мене́ навчи́в Львів, — відпові́ла Е́мма. — Тут ніхто́ не ка́же «ви помиля́єтеся». Тут ка́жуть «а мо́же, поду́маймо ще».
+        — Мʼя́ко ка́жучи, ти мене́ здивува́ла, — засмія́вся він. — Мо́же, тобі́ ва́рто було́ ста́ти диплома́том?
+        — Ні, дя́кую, — сказа́ла Е́мма. — Мені́ цілко́м вистача́є на́шого о́фісу.
+
+test:
+    - id: tact-test-01
+      type: choose
+      prompt: 'Не могли́ б ви пересу́нути зу́стріч?'
+      choices: ['You must cancel the meeting.', 'Could you possibly move the meeting?', 'The meeting has been moved.']
+      answer: 'Could you possibly move the meeting?'
+
+    - id: tact-test-02
+      type: gap
+      text: 'Дозво́льте з ва́ми не ___.'
+      translation: 'Allow me to disagree with you.'
+      choices: ['пого́джуюся', 'пого́дилися', 'пого́дитися']
+      answers: ['пого́дитися']
+
+    - id: tact-test-03
+      type: gap
+      text: 'Вони́ поступи́лися ___.'
+      translation: 'They gave way on the price.'
+      answers: ['ціно́ю']
+
+    - id: tact-test-04
+      type: translate
+      from: uk
+      prompt: 'Ми ді́йшли зго́ди.'
+      answers: ['We [reached|came to] an agreement.', "We've reached an agreement.", 'We agreed.']
+
+    - id: tact-test-05
+      type: translate
+      from: en
+      prompt: "Don't take it personally. (formal)"
+      answers: ['Не сприйма́йте це особи́сто.']
+
+    - id: tact-test-06
+      type: translate
+      from: uk
+      prompt: 'Се́рвіс тут залиша́є бажа́ти кра́щого.'
+      answers: ['The service here leaves [much|a lot] to be desired.']
+
+    - id: tact-test-07
+      type: listen
+      mode: type
+      text: 'Бою́ся, що це не зо́всім так.'
+      translation: "I'm afraid that's not quite right."
+
+    - id: tact-test-08
+      type: build
+      from: en
+      prompt: "These terms don't suit us."
+      answer: 'Ці умо́ви нам не підхо́дять.'
+      answers: ['Нам не підхо́дять ці умо́ви.']
+      distractors: ['умо́ва', 'підхо́дить']
+
+    - id: tact-test-09
+      type: translate
+      from: en
+      prompt: 'to put it mildly'
+      answers: ['мʼя́ко ка́жучи']
+
+    - id: tact-test-10
+      type: match
+      pairs:
+          - ['перегово́ри', 'negotiations']
+          - ['компромі́с', 'compromise']
+          - ['заува́ження', 'remark']
+          - ['обра́зитися', 'to take offence']
+          - ['де́що', 'somewhat']
+
+    - id: tact-test-11
+      type: choose
+      from: en
+      prompt: 'to reach an agreement'
+      choices: ['дійти́ зго́ди', 'дійти́ зго́да', 'ді́йти зго́дою']
+      answer: 'дійти́ зго́ди'
+
+    - id: tact-test-12
+      type: speak
+      text: 'Я розумі́ю ва́шу пози́цію, але́ ма́ю і́ншу ду́мку.'
+      translation: 'I understand your position, but I have a different opinion.'
+
+    - id: tact-test-13
+      type: choose
+      prompt: 'Що запропонува́ла Е́мма па́ні Лари́сі?'
+      choices: ['To double the budget', 'To start the campaign in Lviv first', 'To end the negotiations']
+      answer: 'To start the campaign in Lviv first'
+
+    - id: tact-test-14
+      type: choose
+      prompt: 'Що, за слова́ми па́на Миросла́ва, показа́ла Е́мма?'
+      choices: ['That being strong matters most', 'That clients are always right', 'That being flexible matters most']
+      answer: 'That being flexible matters most'
