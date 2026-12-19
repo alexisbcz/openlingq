@@ -1,0 +1,740 @@
+id: work-and-free-time
+title: Trabajo, estudios y tiempo libre
+description: Decir a qué te dedicas y qué estudias, qué idiomas hablas, qué te gusta y qué sabes hacer.
+cefr: A2
+
+words:
+    # Lesson jobs
+    - { text: ким, gloss: quién; qué (en instrumental; en ким ти працю́єш) }
+    - { text: лі́кар, gloss: médico }
+    - { text: лі́карка, gloss: médica; doctora }
+    - { text: лі́карем, gloss: médico (instrumental), lemma: лі́кар }
+    - { text: лі́каркою, gloss: médica (instrumental), lemma: лі́карка }
+    - { text: вчи́тель, gloss: profesor; maestro }
+    - { text: вчи́телька, gloss: profesora; maestra }
+    - { text: вчи́телем, gloss: profesor (instrumental), lemma: вчи́тель }
+    - { text: вчи́телькою, gloss: profesora (instrumental), lemma: вчи́телька }
+    - { text: інжене́р, gloss: ingeniero }
+    - { text: інжене́ром, gloss: ingeniero (instrumental), lemma: інжене́р }
+    - { text: програмі́ст, gloss: programador }
+    - { text: програмі́стка, gloss: programadora }
+    - { text: програмі́стом, gloss: programador (instrumental), lemma: програмі́ст }
+    - { text: студе́нт, gloss: estudiante (un hombre) }
+    - { text: студе́нтка, gloss: estudiante (una mujer) }
+    - { text: ку́хар, gloss: cocinero }
+    - { text: ку́харем, gloss: cocinero (instrumental), lemma: ку́хар }
+    - { text: лі́карні, gloss: 'hospital (después de у, в)', lemma: лі́карня }
+    - { text: лі́карня, gloss: hospital }
+    - { text: працю́єте, gloss: '(vosotros) trabajáis; (usted, ustedes) trabaja, trabajan', lemma: працюва́ти }
+
+    # Lesson languages
+    - { text: вчи́тися, gloss: estudiar (en un centro); aprender }
+    - { text: вчу́ся, gloss: (yo) estudio; aprendo, lemma: вчи́тися }
+    - { text: вчи́шся, gloss: (tú) estudias, lemma: вчи́тися }
+    - { text: вчи́ться, gloss: '(él, ella) estudia', lemma: вчи́тися }
+    - { text: університе́т, gloss: universidad }
+    - { text: університе́ті, gloss: 'universidad (después de в, у)', lemma: університе́т }
+    - { text: ви́вчати, gloss: estudiar (una materia); aprender }
+    - { text: ви́вчаю, gloss: (yo) estudio; aprendo (una materia), lemma: ви́вчати }
+    - { text: ви́вчаєш, gloss: (tú) estudias (una materia), lemma: ви́вчати }
+    - { text: ви́вчає, gloss: '(él, ella) estudia (una materia)', lemma: ви́вчати }
+    - { text: мо́ва, gloss: idioma; lengua }
+    - { text: мо́ву, gloss: idioma (como complemento), lemma: мо́ва }
+    - { text: украї́нська, gloss: ucraniana (con una palabra femenina) }
+    - { text: украї́нську, gloss: 'ucraniana (como complemento); el ucraniano', lemma: украї́нська }
+    - { text: украї́нською, gloss: en ucraniano, lemma: украї́нська }
+    - { text: англі́йська, gloss: inglesa (con una palabra femenina) }
+    - { text: англі́йську, gloss: 'inglesa (como complemento); el inglés', lemma: англі́йська }
+    - { text: англі́йською, gloss: en inglés, lemma: англі́йська }
+    - { text: розмовля́ти, gloss: hablar; conversar }
+    - { text: розмовля́ю, gloss: (yo) hablo, lemma: розмовля́ти }
+    - { text: розмовля́єш, gloss: (tú) hablas, lemma: розмовля́ти }
+    - { text: розмовля́єте, gloss: '(vosotros) habláis; (usted, ustedes) habla, hablan', lemma: розмовля́ти }
+    - { text: розмовля́є, gloss: '(él, ella) habla', lemma: розмовля́ти }
+    - { text: розумі́ти, gloss: entender; comprender }
+    - { text: розумі́ю, gloss: (yo) entiendo, lemma: розумі́ти }
+    - { text: розумі́єш, gloss: (tú) entiendes, lemma: розумі́ти }
+    - { text: вже, gloss: ya }
+
+    # Lesson liking
+    - { text: подо́бається, gloss: 'gusta (мені́ подо́бається: me gusta)', lemma: подо́батися }
+    - { text: подо́баються, gloss: 'gustan (мені́ подо́баються: me gustan)', lemma: подо́батися }
+    - { text: подо́батися, gloss: gustar }
+    - { text: му́зика, gloss: música }
+    - { text: нам, gloss: nos; a nosotros }
+    - { text: кни́жку, gloss: libro (como complemento), lemma: кни́жка }
+    - { text: ма́мі, gloss: a mamá (dativo), lemma: ма́ма }
+    - { text: та́тові, gloss: a papá (dativo), lemma: та́то }
+    - { text: бра́тові, gloss: al hermano (dativo), lemma: брат }
+    - { text: сестрі́, gloss: a la hermana (dativo), lemma: сестра́ }
+    - { text: дру́гові, gloss: al amigo (dativo), lemma: друг }
+    - { text: дружи́ні, gloss: a la mujer; a la esposa (dativo), lemma: дружи́на }
+    - { text: дару́ю, gloss: (yo) regalo, lemma: дарува́ти }
+    - { text: дарува́ти, gloss: regalar }
+    - { text: кві́ти, gloss: flores }
+    - { text: пода́рунок, gloss: regalo }
+    - { text: подарува́ти, gloss: regalar (una vez) }
+    - { text: день наро́дження, gloss: cumpleaños }
+    - { text: наро́дження, gloss: nacimiento }
+    - { text: секре́т, gloss: secreto }
+
+    # Lesson hobbies
+    - { text: гра́ти, gloss: jugar; tocar (un instrumento) }
+    - { text: гра́ю, gloss: (yo) juego; toco, lemma: гра́ти }
+    - { text: гра́єш, gloss: (tú) juegas; tocas, lemma: гра́ти }
+    - { text: гра́є, gloss: '(él, ella) juega; toca', lemma: гра́ти }
+    - { text: гра́ємо, gloss: (nosotros) jugamos; tocamos, lemma: гра́ти }
+    - { text: футбо́л, gloss: fútbol }
+    - { text: те́ніс, gloss: tenis }
+    - { text: гіта́ра, gloss: guitarra }
+    - { text: гіта́рі, gloss: guitarra (después de на), lemma: гіта́ра }
+    - { text: малюва́ти, gloss: dibujar; pintar }
+    - { text: малю́ю, gloss: (yo) dibujo; pinto, lemma: малюва́ти }
+    - { text: співа́ти, gloss: cantar }
+    - { text: співа́ю, gloss: (yo) canto, lemma: співа́ти }
+    - { text: танцюва́ти, gloss: bailar }
+    - { text: пла́вати, gloss: nadar }
+    - { text: ві́льний, gloss: libre (no ocupado) }
+    - { text: час, gloss: tiempo (que pasa) }
+    - { text: хо́бі, gloss: afición; pasatiempo; hobby }
+    - { text: ві́льного, gloss: libre (genitivo), lemma: ві́льний }
+    - { text: мо́рі, gloss: 'mar (después de у, в, на)', lemma: мо́ре }
+    - { text: співа́є, gloss: '(él, ella) canta', lemma: співа́ти }
+    - { text: ча́су, gloss: tiempo (genitivo), lemma: час }
+    - { text: яке́, gloss: qué; cuál (con una palabra neutra), lemma: яки́й }
+
+    # Lesson can
+    - { text: могти́, gloss: poder }
+    - { text: мо́жу, gloss: (yo) puedo, lemma: могти́ }
+    - { text: мо́жеш, gloss: (tú) puedes, lemma: могти́ }
+    - { text: мо́же, gloss: '(él, ella) puede', lemma: могти́ }
+    - { text: мо́жемо, gloss: (nosotros) podemos, lemma: могти́ }
+    - { text: мо́жете, gloss: '(vosotros) podéis; (usted, ustedes) puede, pueden', lemma: могти́ }
+    - { text: вмі́ти, gloss: saber (hacer algo) }
+    - { text: вмі́ю, gloss: (yo) sé (hacer algo), lemma: вмі́ти }
+    - { text: вмі́єш, gloss: (tú) sabes (hacer algo), lemma: вмі́ти }
+    - { text: вмі́є, gloss: '(él, ella) sabe (hacer algo)', lemma: вмі́ти }
+    - { text: прийти́, gloss: venir; llegar (a pie) }
+    - { text: на жаль, gloss: por desgracia; lo siento pero }
+    - { text: жаль, gloss: pena; lástima (en на жаль) }
+    - { text: звича́йно, gloss: claro; por supuesto }
+
+lessons:
+    - id: jobs
+      title: ¿A qué te dedicas?
+      tip: >-
+          La profesión se puede decir sin más, Я лі́кар, «soy médico», o con працюва́ти e instrumental, como
+          nuestro «trabajar de»: Я працю́ю лі́карем, «trabajo de médico». Muchas profesiones tienen forma
+          femenina, como en español: вчи́телька, лі́карка, програмі́стка. Ким ти працю́єш? pregunta a qué se
+          dedica alguien.
+      words:
+          [
+              ким,
+              лі́кар,
+              лі́карка,
+              лі́карем,
+              лі́каркою,
+              вчи́тель,
+              вчи́телька,
+              вчи́телем,
+              вчи́телькою,
+              інжене́р,
+              інжене́ром,
+              програмі́ст,
+              програмі́стка,
+              програмі́стом,
+              студе́нт,
+              студе́нтка,
+              ку́хар,
+              ку́харем,
+              лі́карні,
+              лі́карня,
+              працю́єте,
+          ]
+      exercises:
+          - id: jobs-01
+            type: choose
+            prompt: Ким ти працю́єш?
+            choices: ['¿A qué te dedicas?', '¿Dónde trabajas?', '¿Quién es tu profesor?']
+            answer: ¿A qué te dedicas?
+
+          - id: jobs-02
+            type: match
+            pairs:
+                - [лі́кар, médico]
+                - [вчи́тель, profesor]
+                - [інжене́р, ingeniero]
+                - [ку́хар, cocinero]
+                - [студе́нтка, estudiante (mujer)]
+
+          - id: jobs-03
+            type: gap
+            text: Я працю́ю ___.
+            translation: Trabajo de médico.
+            choices: [лі́карем, лі́кар]
+            answers: [лі́карем]
+
+          - id: jobs-04
+            type: gap
+            text: Моя́ ма́ма працю́є ___ в шко́лі.
+            translation: Mi madre es profesora en un colegio.
+            choices: [вчи́телькою, вчи́телька, вчи́телем]
+            answers: [вчи́телькою]
+
+          - id: jobs-05
+            type: translate
+            from: uk
+            prompt: Мій брат працю́є інжене́ром у Ха́ркові.
+            answers:
+                - 'Mi hermano [trabaja de|trabaja como|es] ingeniero en [Járkov|Járkiv|Kharkiv|Jarkov].'
+
+          - id: jobs-06
+            type: listen
+            mode: pick
+            text: Вона́ програмі́стка.
+            translation: Es programadora.
+            choices: [Вона́ програмі́стка., Він програмі́ст., Вона́ студе́нтка.]
+
+          - id: jobs-07
+            type: build
+            from: es
+            prompt: Él trabaja de cocinero en una cafetería.
+            answer: Він працю́є ку́харем у кафе́.
+            answers: [Він працю́є у кафе́ ку́харем.]
+            distractors: [ку́хар, працю́ю]
+
+          - id: jobs-08
+            type: translate
+            from: es
+            prompt: Soy estudiante. (dicho por un hombre)
+            answers: [Я студе́нт.]
+
+          - id: jobs-09
+            type: translate
+            from: es
+            prompt: Ella trabaja de médica en un hospital.
+            answers:
+                - 'Вона́ працю́є лі́каркою [у|в] лі́карні.'
+                - 'Вона́ лі́карка [у|в] лі́карні.'
+                - 'Вона́ працю́є [у|в] лі́карні лі́каркою.'
+                - 'Вона́ працю́є лі́карем [у|в] лі́карні.'
+
+          - id: jobs-10
+            type: choose
+            from: es
+            prompt: ¿A qué se dedica usted?
+            choices: ['Ким ви працю́єте?', 'Ким ти працю́єш?', 'Де ви живете́?']
+            answer: Ким ви працю́єте?
+
+          - id: jobs-11
+            type: speak
+            text: Я працю́ю програмі́стом у Ки́єві.
+            translation: Trabajo de programador en Kiev.
+
+    - id: languages
+      title: ¿Hablas ucraniano?
+      tip: >-
+          «Hablar ucraniano» es розмовля́ти украї́нською, literalmente «hablar en ucraniano». Una lengua que
+          estudias es el complemento: Я ви́вчаю украї́нську мо́ву. Donde el español tiene un solo «estudiar»,
+          el ucraniano tiene dos: ви́вчати es estudiar una materia, y вчи́тися, estudiar en un centro, ser
+          estudiante: Я вчу́ся в університе́ті.
+      words:
+          [
+              вчи́тися,
+              вчу́ся,
+              вчи́шся,
+              вчи́ться,
+              університе́т,
+              університе́ті,
+              ви́вчати,
+              ви́вчаю,
+              ви́вчаєш,
+              ви́вчає,
+              мо́ва,
+              мо́ву,
+              украї́нська,
+              украї́нську,
+              украї́нською,
+              англі́йська,
+              англі́йську,
+              англі́йською,
+              розмовля́ти,
+              розмовля́ю,
+              розмовля́єш,
+              розмовля́єте,
+              розмовля́є,
+              розумі́ти,
+              розумі́ю,
+              розумі́єш,
+              вже,
+          ]
+      exercises:
+          - id: languages-01
+            type: choose
+            prompt: Ви розмовля́єте англі́йською?
+            choices: ['¿Habla usted inglés?', '¿Entiende usted inglés?', '¿Es usted inglés?']
+            answer: ¿Habla usted inglés?
+
+          - id: languages-02
+            type: gap
+            text: Я ви́вчаю украї́нську ___.
+            translation: Estudio la lengua ucraniana.
+            choices: [мо́ву, мо́ва]
+            answers: [мо́ву]
+
+          - id: languages-03
+            type: gap
+            text: Мій син ___ в університе́ті.
+            translation: Mi hijo estudia en la universidad.
+            choices: [вчи́ться, вчу́ся, вчи́шся]
+            answers: [вчи́ться]
+
+          - id: languages-04
+            type: match
+            pairs:
+                - [розмовля́ти, hablar]
+                - [розумі́ти, entender]
+                - [ви́вчати, estudiar]
+                - [мо́ва, idioma]
+                - [вже, ya]
+
+          - id: languages-05
+            type: translate
+            from: uk
+            prompt: Я тро́хи розмовля́ю украї́нською.
+            answers:
+                - '[Hablo|Yo hablo] un [poco|poquito] [de ucraniano|ucraniano].'
+                - '[Hablo|Yo hablo] ucraniano un [poco|poquito].'
+
+          - id: languages-06
+            type: listen
+            mode: pick
+            text: Ти розумі́єш украї́нську?
+            translation: ¿Entiendes ucraniano?
+            choices: ['Ти розумі́єш украї́нську?', 'Ти розмовля́єш украї́нською?', 'Ти розумі́єш англі́йську?']
+
+          - id: languages-07
+            type: build
+            from: es
+            prompt: Ella estudia inglés.
+            answer: Вона́ ви́вчає англі́йську мо́ву.
+            distractors: [англі́йською, вчи́ться]
+
+          - id: languages-08
+            type: translate
+            from: es
+            prompt: No entiendo.
+            answers: ['[Я |]не розумі́ю.']
+
+          - id: languages-09
+            type: translate
+            from: es
+            prompt: ¿Hablas ucraniano?
+            answers: ['Ти розмовля́єш украї́нською?']
+
+          - id: languages-10
+            type: choose
+            from: es
+            prompt: Estudio en la universidad.
+            choices: [Я вчу́ся в університе́ті., Я ви́вчаю університе́т., Я вчу́ся університе́т.]
+            answer: Я вчу́ся в університе́ті.
+
+          - id: languages-11
+            type: listen
+            mode: type
+            text: Я вже до́бре розумі́ю украї́нську.
+            translation: Ya entiendo bien el ucraniano.
+
+          - id: languages-12
+            type: speak
+            text: Ви́бачте, я ще пога́но розмовля́ю украї́нською.
+            translation: Perdone, todavía hablo mal ucraniano.
+
+    - id: liking
+      title: Me gusta
+      tip: >-
+          Подо́батися funciona exactamente como «gustar»: Мені́ подо́бається му́зика, «me gusta la música»;
+          Мені́ подо́баються кві́ти, «me gustan las flores». La persona va en dativo: мені́, тобі́, йому́, їй,
+          нам, вам, їм, y los sustantivos llevan -і o -ові: ма́ма, ма́мі; брат, бра́тові. Regalar a alguien
+          también lleva dativo: Я дару́ю ма́мі кві́ти, «le regalo flores a mamá».
+      words:
+          [
+              подо́бається,
+              подо́баються,
+              подо́батися,
+              му́зика,
+              нам,
+              кни́жку,
+              ма́мі,
+              та́тові,
+              бра́тові,
+              сестрі́,
+              дру́гові,
+              дружи́ні,
+              дару́ю,
+              дарува́ти,
+              кві́ти,
+              пода́рунок,
+              подарува́ти,
+              день наро́дження,
+              наро́дження,
+              секре́т,
+          ]
+      exercises:
+          - id: liking-01
+            type: choose
+            prompt: Мені́ подо́бається Ки́їв.
+            choices: [Me gusta Kiev., Vivo en Kiev., Te gusta Kiev.]
+            answer: Me gusta Kiev.
+
+          - id: liking-02
+            type: gap
+            text: Тобі́ ___ ці кві́ти?
+            translation: ¿Te gustan estas flores?
+            choices: [подо́баються, подо́бається]
+            answers: [подо́баються]
+
+          - id: liking-03
+            type: gap
+            text: ___ подо́бається му́зика.
+            translation: A él le gusta la música.
+            choices: [Йому́, Він, Його́]
+            answers: [Йому́]
+
+          - id: liking-04
+            type: match
+            pairs:
+                - [мені́, a mí]
+                - [нам, a nosotros]
+                - [їм, a ellos]
+                - [ма́мі, a mamá]
+                - [бра́тові, a mi hermano]
+
+          - id: liking-05
+            type: translate
+            from: uk
+            prompt: Нам ду́же подо́бається мо́ре.
+            answers: ['[A nosotros |]nos [gusta mucho|encanta] el mar.']
+
+          - id: liking-06
+            type: listen
+            mode: pick
+            text: Я дару́ю сестрі́ кни́жку.
+            translation: Le regalo un libro a mi hermana.
+            choices: [Я дару́ю сестрі́ кни́жку., Я дару́ю бра́тові кни́жку., Я дару́ю ма́мі кві́ти.]
+
+          - id: liking-07
+            type: build
+            from: es
+            prompt: Le regalo flores a mi mujer.
+            answer: Я дару́ю дружи́ні кві́ти.
+            answers: [Я дару́ю кві́ти дружи́ні.]
+            distractors: [дружи́на, подо́бається]
+
+          - id: liking-08
+            type: translate
+            from: es
+            prompt: ¿A usted le gusta la música?
+            answers: ['Вам подо́бається му́зика?', 'Вам подо́бається ця му́зика?']
+
+          - id: liking-09
+            type: translate
+            from: uk
+            prompt: Що подарува́ти та́тові?
+            answers:
+                - '¿Qué le [regalo|regalamos|puedo regalar] a [papá|mi padre|mi papá]?'
+                - '¿Qué [puedo regalarle|regalarle] a [papá|mi padre|mi papá]?'
+
+          - id: liking-10
+            type: choose
+            from: es
+            prompt: A mi amigo le gusta este regalo.
+            choices:
+                - Дру́гові подо́бається цей пода́рунок.
+                - Друг подо́бається цей пода́рунок.
+                - Дру́гові подо́баються цей пода́рунок.
+            answer: Дру́гові подо́бається цей пода́рунок.
+
+          - id: liking-11
+            type: speak
+            text: Мені́ ду́же подо́бається украї́нська му́зика.
+            translation: Me gusta mucho la música ucraniana.
+
+    - id: hobbies
+      title: El tiempo libre
+      tip: >-
+          Donde el español dice «jugar» al fútbol pero «tocar» la guitarra, el ucraniano usa siempre гра́ти:
+          con у (в) para un juego, Я гра́ю у футбо́л, y con на para un instrumento, Я гра́ю на гіта́рі. «En mi
+          tiempo libre» es у ві́льний час.
+      words:
+          [
+              гра́ти,
+              гра́ю,
+              гра́єш,
+              гра́є,
+              гра́ємо,
+              футбо́л,
+              те́ніс,
+              гіта́ра,
+              гіта́рі,
+              малюва́ти,
+              малю́ю,
+              співа́ти,
+              співа́ю,
+              танцюва́ти,
+              пла́вати,
+              ві́льний,
+              ві́льного,
+              час,
+              ча́су,
+              хо́бі,
+              яке́,
+              мо́рі,
+              співа́є,
+          ]
+      exercises:
+          - id: hobbies-01
+            type: choose
+            prompt: У ві́льний час я гра́ю на гіта́рі.
+            choices: [En mi tiempo libre toco la guitarra., En mi tiempo libre juego al fútbol., No tengo tiempo libre.]
+            answer: En mi tiempo libre toco la guitarra.
+
+          - id: hobbies-02
+            type: match
+            pairs:
+                - [малюва́ти, dibujar]
+                - [співа́ти, cantar]
+                - [танцюва́ти, bailar]
+                - [пла́вати, nadar]
+                - [гра́ти, jugar]
+
+          - id: hobbies-03
+            type: gap
+            text: Ми ча́сто гра́ємо ___ те́ніс.
+            translation: A menudo jugamos al tenis.
+            choices: [в, на]
+            answers: [в]
+
+          - id: hobbies-04
+            type: gap
+            text: Ти гра́єш на ___?
+            translation: ¿Tocas la guitarra?
+            choices: [гіта́рі, гіта́ра]
+            answers: [гіта́рі]
+
+          - id: hobbies-05
+            type: translate
+            from: uk
+            prompt: Яке́ у те́бе хо́бі?
+            answers:
+                - '¿Cuál es tu [afición|pasatiempo|hobby]?'
+                - '¿Qué [afición|pasatiempo|hobby] tienes?'
+                - '¿Cuáles son tus [aficiones|pasatiempos|hobbies]?'
+
+          - id: hobbies-06
+            type: listen
+            mode: pick
+            text: Він гра́є у футбо́л у субо́ту.
+            translation: Él juega al fútbol el sábado.
+            choices: [Він гра́є у футбо́л у субо́ту., Він гра́є у те́ніс у субо́ту., Він гра́є у футбо́л у неді́лю.]
+
+          - id: hobbies-07
+            type: build
+            from: es
+            prompt: Canto y dibujo.
+            answer: Я співа́ю і малю́ю.
+            answers: [Я малю́ю і співа́ю.]
+            distractors: [співа́ти, гра́ю]
+
+          - id: hobbies-08
+            type: translate
+            from: es
+            prompt: No tengo tiempo libre.
+            answers: ['У ме́не нема́є ві́льного ча́су.', 'Нема́є ві́льного ча́су.']
+
+          - id: hobbies-09
+            type: translate
+            from: es
+            prompt: ¿Juegas al fútbol?
+            answers: ['Ти гра́єш у футбо́л?', 'Ти гра́єш в футбо́л?']
+
+          - id: hobbies-10
+            type: choose
+            from: es
+            prompt: A ella le encanta bailar.
+            choices: [Вона́ лю́бить танцюва́ти., Вона́ лю́бить співа́ти., Вона́ лю́бить пла́вати.]
+            answer: Вона́ лю́бить танцюва́ти.
+
+          - id: hobbies-11
+            type: listen
+            mode: type
+            text: Я люблю́ пла́вати в мо́рі.
+            translation: Me encanta nadar en el mar.
+
+          - id: hobbies-12
+            type: speak
+            text: У ві́льний час я гра́ю у те́ніс.
+            translation: En mi tiempo libre juego al tenis.
+
+    - id: can
+      title: Puedo, sé
+      tip: >-
+          Como en español, hay dos verbos. Могти́ es «poder», estar en condiciones o libre: Я не мо́жу за́втра,
+          «mañana no puedo». Вмі́ти es «saber» hacer algo: Я вмі́ю пла́вати, «sé nadar». Los dos van con
+          infinitivo: мо́жу прийти́, вмі́ю танцюва́ти.
+      words: [могти́, мо́жу, мо́жеш, мо́же, мо́жемо, мо́жете, вмі́ти, вмі́ю, вмі́єш, вмі́є, прийти́, на жаль, жаль, звича́йно]
+      exercises:
+          - id: can-01
+            type: choose
+            prompt: Ти вмі́єш пла́вати?
+            choices: ['¿Sabes nadar?', '¿Te gusta nadar?', '¿Puedes venir?']
+            answer: ¿Sabes nadar?
+
+          - id: can-02
+            type: gap
+            text: На жаль, я не ___ прийти́ за́втра.
+            translation: Por desgracia, mañana no puedo venir.
+            choices: [мо́жу, вмі́ю]
+            answers: [мо́жу]
+
+          - id: can-03
+            type: gap
+            text: Моя́ до́нька вже ___ танцюва́ти.
+            translation: Mi hija ya sabe bailar.
+            choices: [вмі́є, вмі́ю, мо́жу]
+            answers: [вмі́є]
+
+          - id: can-04
+            type: match
+            pairs:
+                - [мо́жу, puedo]
+                - [вмі́ю, sé (hacer algo)]
+                - [прийти́, venir]
+                - [на жаль, por desgracia]
+                - [звича́йно, claro]
+
+          - id: can-05
+            type: translate
+            from: uk
+            prompt: Ви мо́жете прийти́ в субо́ту?
+            answers:
+                - '¿[Puede|Podría] usted venir el sábado?'
+                - '¿Usted puede venir el sábado?'
+                - '¿[Puede|Podría|Pueden|Podrían|Podéis|Podríais] venir el sábado?'
+
+          - id: can-06
+            type: listen
+            mode: pick
+            text: Звича́йно, ми мо́жемо.
+            translation: Claro que podemos.
+            choices: ['Звича́йно, ми мо́жемо.', 'На жаль, ми не мо́жемо.', 'Звича́йно, я мо́жу.']
+
+          - id: can-07
+            type: build
+            from: es
+            prompt: Él sabe tocar la guitarra.
+            answer: Він вмі́є гра́ти на гіта́рі.
+            distractors: [вмі́ю, гіта́ра]
+
+          - id: can-08
+            type: translate
+            from: es
+            prompt: ¿Puedo ir contigo?
+            answers: ['Мо́жна з тобо́ю?', 'Я мо́жу прийти́ з тобо́ю?', 'Мо́жна мені́ з тобо́ю?', 'Мо́жу я прийти́ з тобо́ю?']
+
+          - id: can-09
+            type: translate
+            from: uk
+            prompt: На жаль, я не вмі́ю малюва́ти.
+            answers:
+                ['[Por desgracia|Desgraciadamente|Lamentablemente|Lo siento pero|Lo siento], no sé [dibujar|pintar].']
+
+          - id: can-10
+            type: choose
+            from: es
+            prompt: ¿Puedes venir?
+            choices: ['Ти мо́жеш прийти́?', 'Ти вмі́єш прийти́?', 'Ви мо́жеш прийти́?']
+            answer: Ти мо́жеш прийти́?
+
+          - id: can-11
+            type: speak
+            text: Звича́йно, я мо́жу прийти́ в неді́лю.
+            translation: Claro, puedo venir el domingo.
+
+reading:
+    title: Робо́та і ві́льний час
+    text: |
+        Мене́ звуть Тара́с. Я працю́ю програмі́стом, а моя́ дружи́на Оле́на працю́є вчи́телькою в шко́лі.
+        Мені́ подо́бається моя́ робо́та, але́ я ча́сто працю́ю вдо́ма. Оле́ні теж подо́бається її́ робо́та.
+        У ві́льний час я гра́ю на гіта́рі і співа́ю. Оле́на лю́бить малюва́ти. У субо́ту ми ча́сто гра́ємо в те́ніс.
+        Наш син вчи́ться в університе́ті у Льво́ві. Він ви́вчає англі́йську мо́ву і вже до́бре розмовля́є англі́йською. А ще він ду́же лю́бить футбо́л.
+        На́ша до́нька ще мале́нька, їй шість ро́ків. Вона́ вже вмі́є пла́вати і ду́же лю́бить танцюва́ти.
+        За́втра в Оле́ни день наро́дження. Я дару́ю дружи́ні кві́ти і пода́рунок. Що? Це секре́т!
+
+test:
+    - id: work-and-free-time-test-01
+      type: choose
+      prompt: Ким працю́є твій брат?
+      choices: ['¿A qué se dedica tu hermano?', '¿Dónde trabaja tu hermano?', '¿Quién es tu hermano?']
+      answer: ¿A qué se dedica tu hermano?
+
+    - id: work-and-free-time-test-02
+      type: gap
+      text: Мені́ ___ ця кни́жка.
+      translation: Me gusta este libro.
+      choices: [подо́бається, подо́баються]
+      answers: [подо́бається]
+
+    - id: work-and-free-time-test-03
+      type: translate
+      from: uk
+      prompt: Моя́ сестра́ працю́є лі́каркою.
+      answers: ['Mi hermana [trabaja de|trabaja como|es] [médica|médico|doctora].']
+
+    - id: work-and-free-time-test-04
+      type: build
+      from: es
+      prompt: ¿Habla usted inglés?
+      answer: Ви розмовля́єте англі́йською?
+      distractors: [розмовля́єш, англі́йську]
+
+    - id: work-and-free-time-test-05
+      type: listen
+      mode: pick
+      text: Я вмі́ю гра́ти на гіта́рі.
+      translation: Sé tocar la guitarra.
+      choices: [Я вмі́ю гра́ти на гіта́рі., Я люблю́ гра́ти у футбо́л., Я мо́жу прийти́.]
+
+    - id: work-and-free-time-test-06
+      type: gap
+      text: Я дару́ю ___ пода́рунок.
+      translation: Le hago un regalo a papá.
+      choices: [та́тові, та́то, та́ту]
+      answers: [та́тові]
+
+    - id: work-and-free-time-test-07
+      type: translate
+      from: es
+      prompt: Estudio ucraniano.
+      answers: ['[Я |]ви́вчаю украї́нську [мо́ву|].']
+
+    - id: work-and-free-time-test-08
+      type: choose
+      from: es
+      prompt: Por desgracia, no podemos.
+      choices: ['На жаль, ми не мо́жемо.', 'Звича́йно, ми мо́жемо.', 'На жаль, ми не вмі́ю.']
+      answer: 'На жаль, ми не мо́жемо.'
+
+    - id: work-and-free-time-test-09
+      type: listen
+      mode: type
+      text: Їм подо́бається Оде́са.
+      translation: A ellos les gusta Odesa.
+
+    - id: work-and-free-time-test-10
+      type: translate
+      from: uk
+      prompt: У ві́льний час вона́ співа́є.
+      answers:
+          - '[En su tiempo libre|En sus ratos libres] [canta|ella canta].'
+          - '[Ella canta|Canta] en su tiempo libre.'
