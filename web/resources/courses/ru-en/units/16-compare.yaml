@@ -1,0 +1,880 @@
+id: comparisons
+title: 'Bigger, better, the best'
+description: 'Compare cities, people and seasons, say what is the biggest or the best, and find your way around the map of Russia: comparatives and superlatives.'
+cefr: B1
+
+words:
+    # Lesson warmer
+    - { text: интере́сный, gloss: interesting }
+    - { text: интере́сно, gloss: "it's interesting; interesting" }
+    - { text: интере́сная, gloss: interesting (feminine), lemma: интере́сный }
+    - { text: интере́снее, gloss: more interesting, lemma: интере́сный }
+    - { text: краси́вее, gloss: more beautiful; prettier, lemma: краси́вый }
+    - { text: холо́дный, gloss: cold }
+    - { text: холодне́е, gloss: colder, lemma: холо́дный }
+    - { text: тёплый, gloss: warm }
+    - { text: тепле́е, gloss: warmer, lemma: тёплый }
+    - { text: бы́стрый, gloss: fast; quick }
+    - { text: бы́стро, gloss: quickly; fast }
+    - { text: быстре́е, gloss: faster; quicker, lemma: бы́стрый }
+    - { text: ме́дленнее, gloss: more slowly; slower, lemma: ме́дленно }
+    - { text: тру́дный, gloss: difficult; hard }
+    - { text: тру́дно, gloss: "it's difficult; hard" }
+    - { text: трудне́е, gloss: more difficult; harder, lemma: тру́дный }
+    - { text: лёгкий, gloss: easy; light }
+    - { text: лёгкое, gloss: easy; light (neuter), lemma: лёгкий }
+    - { text: ле́гче, gloss: easier; lighter, lemma: лёгкий }
+    - { text: ста́ло, gloss: 'became; it got (ста́ло холодне́е: it got colder)', lemma: стать }
+
+    # Lesson better
+    - { text: лу́чше, gloss: better }
+    - { text: плохо́й, gloss: bad }
+    - { text: ху́же, gloss: worse, lemma: плохо́й }
+    - { text: доро́же, gloss: more expensive, lemma: дорого́й }
+    - { text: деше́вле, gloss: cheaper, lemma: дешёвый }
+    - { text: молодо́й, gloss: young }
+    - { text: моло́же, gloss: younger, lemma: молодо́й }
+    - { text: ста́рше, gloss: older (of people), lemma: ста́рый }
+    - { text: бли́зкий, gloss: close; near }
+    - { text: бли́же, gloss: closer; nearer, lemma: бли́зкий }
+    - { text: высо́кий, gloss: tall; high }
+    - { text: вы́ше, gloss: taller; higher, lemma: высо́кий }
+    - { text: гро́мче, gloss: louder, lemma: гро́мко }
+    - { text: ча́ще, gloss: more often, lemma: ча́сто }
+    - { text: тем, gloss: '(in чем… тем: the more… the better)' }
+    - { text: чу́вствую, gloss: I feel, lemma: чу́вствовать }
+    - { text: говори́, gloss: speak; say (to a friend), lemma: говори́ть }
+
+    # Lesson than-me
+    - { text: Петербу́рга, gloss: 'St Petersburg (after из, бо́льше: than St Petersburg)', lemma: Петербу́рг }
+    - { text: всех, gloss: 'everyone (after лу́чше: лу́чше всех, best of all)', lemma: весь }
+    - { text: всего́, gloss: 'everything (after лу́чше: лу́чше всего́, best of all)', lemma: весь }
+    - { text: отца́, gloss: 'father (after у, нет; than father)', lemma: оте́ц }
+    - { text: своего́, gloss: "one's own (masculine, as the object; after у, нет)", lemma: свой }
+    - { text: мла́дше, gloss: younger (of brothers and sisters), lemma: мла́дший }
+    - { text: зимы́, gloss: 'winter (after бо́льше: than winter)', lemma: зима́ }
+
+    # Lesson the-best
+    - { text: са́мый, gloss: 'the most (са́мый большо́й: the biggest)' }
+    - { text: са́мая, gloss: the most (feminine), lemma: са́мый }
+    - { text: са́мое, gloss: the most (neuter), lemma: са́мый }
+    - { text: са́мые, gloss: the most (plural), lemma: са́мый }
+    - { text: лу́чший, gloss: the best }
+    - { text: лу́чшая, gloss: the best (feminine), lemma: лу́чший }
+    - { text: лу́чшее, gloss: the best (neuter), lemma: лу́чший }
+    - { text: ху́дший, gloss: the worst }
+    - { text: мир, gloss: world; peace }
+    - { text: ми́ре, gloss: 'world (after в: в ми́ре, in the world)', lemma: мир }
+    - { text: холо́дное, gloss: cold (neuter), lemma: холо́дный }
+    - { text: тёплое, gloss: warm (neuter), lemma: тёплый }
+    - { text: интере́сные, gloss: interesting (plural), lemma: интере́сный }
+    - { text: о́зеро, gloss: lake }
+    - { text: глубо́кий, gloss: deep }
+    - { text: глубо́кое, gloss: deep (neuter), lemma: глубо́кий }
+    - { text: краси́вое, gloss: beautiful (neuter), lemma: краси́вый }
+
+    # Lesson map
+    - { text: се́вер, gloss: north }
+    - { text: се́вере, gloss: north (after на), lemma: се́вер }
+    - { text: юг, gloss: south }
+    - { text: ю́ге, gloss: south (after на), lemma: юг }
+    - { text: восто́к, gloss: east }
+    - { text: восто́ке, gloss: east (after на), lemma: восто́к }
+    - { text: за́пад, gloss: west }
+    - { text: за́паде, gloss: west (after на), lemma: за́пад }
+    - { text: нахо́дится, gloss: is situated; is (located), lemma: находи́ться }
+    - { text: находи́ться, gloss: to be situated; to be (located) }
+    - { text: страна́, gloss: country }
+    - { text: стране́, gloss: country (after в), lemma: страна́ }
+    - { text: река́, gloss: river }
+    - { text: ре́ки, gloss: rivers, lemma: река́ }
+    - { text: рек, gloss: rivers (after мно́го), lemma: река́ }
+    - { text: озёр, gloss: lakes (after мно́го), lemma: о́зеро }
+    - { text: гора́, gloss: mountain }
+    - { text: го́ры, gloss: mountains, lemma: гора́ }
+    - { text: высо́кие, gloss: tall; high (plural), lemma: высо́кий }
+    - { text: дли́нный, gloss: long }
+    - { text: дли́нная, gloss: long (feminine), lemma: дли́нный }
+    - { text: дли́нные, gloss: long (plural), lemma: дли́нный }
+    - { text: миллио́н, gloss: million, number: 1000000 }
+    - { text: миллио́на, gloss: 'million (after два, три, четы́ре)', lemma: миллио́н, number: 1000000 }
+    - { text: миллио́нов, gloss: 'million (after пять, мно́го)', lemma: миллио́н, number: 1000000 }
+    - { text: жи́тели, gloss: inhabitants; residents }
+    - { text: жи́телей, gloss: 'inhabitants (after мно́го, миллио́нов)', lemma: жи́тели }
+    - { text: Во́лга, gloss: the Volga (a river) }
+    - { text: Во́лге, gloss: the Volga (after на), lemma: Во́лга }
+    - { text: Каза́нь, gloss: Kazan (a city on the Volga) }
+    - { text: Евро́па, gloss: Europe }
+    - { text: Евро́пе, gloss: Europe (after в), lemma: Евро́па }
+    - { text: Владивосто́к, gloss: Vladivostok (a city on the Pacific) }
+    - { text: жизнь, gloss: life }
+    - { text: мост, gloss: bridge }
+    - { text: мосто́в, gloss: bridges (after мно́го), lemma: мост }
+    - { text: ста́рых, gloss: 'old (plural, after мно́го, нет)', lemma: ста́рый }
+    - { text: бе́лые но́чи, gloss: the white nights (in summer in the north) }
+    - { text: светло́, gloss: "it's light; brightly" }
+    - { text: домо́в, gloss: houses; buildings (after мно́го), lemma: дом }
+    - { text: ду́ет, gloss: blows (of the wind), lemma: дуть }
+    - { text: дуть, gloss: to blow }
+    - { text: са́мой, gloss: 'the most (feminine, after в, на, о)', lemma: са́мый }
+    - { text: дли́нной, gloss: 'long (feminine, after в, на, о)', lemma: дли́нный }
+    - { text: реке́, gloss: 'river (after в, на)', lemma: река́ }
+    - { text: Евро́пы, gloss: Europe (after из; of Europe), lemma: Евро́па }
+    - { text: о́ба, gloss: both }
+    - { text: рабо́ты, gloss: 'work (after нет, мно́го, бо́льше; of work)', lemma: рабо́та }
+    - { text: го́рода, gloss: 'city; town (after два, о́ба; of the city)', lemma: го́род }
+    - { text: лу́чшие, gloss: the best (plural), lemma: лу́чший }
+    - { text: ним, gloss: 'him; them (after к, с: к ним, с ним)' }
+    - { text: самолёт, gloss: plane; aeroplane }
+    - { text: самолёте, gloss: 'plane (after на: на самолёте, by plane)', lemma: самолёт }
+    - { text: спра́шивают, gloss: they ask, lemma: спра́шивать }
+    - { text: спра́шивать, gloss: to ask }
+
+lessons:
+    - id: warmer
+      title: Warmer than winter
+      tip: >-
+          To compare, most adjectives swap their ending for -ее: интере́сный,
+          интере́снее; холо́дный, холодне́е; краси́вый, краси́вее. This comparative
+          never changes: Э́тот дом краси́вее, Э́та у́лица краси́вее. "Than" is чем,
+          after a comma: Ле́том тепле́е, чем зимо́й. The same word is also the adverb:
+          Говори́те ме́дленнее!, "Speak more slowly!"
+      words:
+          [
+              интере́сный,
+              интере́сно,
+              интере́сная,
+              интере́снее,
+              краси́вее,
+              холо́дный,
+              холодне́е,
+              тёплый,
+              тепле́е,
+              бы́стрый,
+              бы́стро,
+              быстре́е,
+              ме́дленнее,
+              тру́дный,
+              тру́дно,
+              трудне́е,
+              лёгкий,
+              лёгкое,
+              ле́гче,
+              ста́ло,
+          ]
+      exercises:
+          - id: warmer-01
+            type: match
+            pairs:
+                - [интере́снее, more interesting]
+                - [холодне́е, colder]
+                - [тепле́е, warmer]
+                - [быстре́е, faster]
+                - [ле́гче, easier]
+
+          - id: warmer-02
+            type: choose
+            prompt: 'Ле́том тепле́е, чем зимо́й.'
+            choices:
+                [
+                    "It's warmer in summer than in winter.",
+                    "It's colder in summer than in winter.",
+                    "In summer it's as warm as in winter.",
+                ]
+            answer: "It's warmer in summer than in winter."
+
+          - id: warmer-03
+            type: gap
+            text: 'Э́та кни́га ___, чем фильм.'
+            translation: This book is more interesting than the film.
+            choices: [интере́снее, интере́сная, интере́сно]
+            answers: [интере́снее]
+
+          - id: warmer-04
+            type: gap
+            text: 'Говори́те ___, пожа́луйста.'
+            translation: 'Speak more slowly, please.'
+            choices: [ме́дленнее, ме́дленно]
+            answers: [ме́дленнее]
+
+          - id: warmer-05
+            type: gap
+            text: 'Ру́сский язы́к ___, чем англи́йский?'
+            translation: 'Is Russian harder than English?'
+            answers: [трудне́е]
+
+          - id: warmer-06
+            type: translate
+            prompt: 'На метро́ быстре́е, чем на авто́бусе.'
+            answers:
+                [
+                    "It's [quicker|faster] by [metro|underground|subway] than by bus.",
+                    "It's [quicker|faster] on the [metro|underground|subway] than on the bus.",
+                    'The [metro|underground|subway] is [quicker|faster] than the bus.',
+                ]
+
+          - id: warmer-07
+            type: translate
+            from: en
+            prompt: This street is more beautiful than ours.
+            answers: ['Э́та у́лица краси́вее, чем на́ша.', Э́та у́лица краси́вее на́шей.]
+
+          - id: warmer-08
+            type: build
+            from: en
+            prompt: "Today it's colder than yesterday."
+            answer: 'Сего́дня холодне́е, чем вчера́.'
+            distractors: [хо́лодно, тепле́е]
+
+          - id: warmer-09
+            type: listen
+            mode: pick
+            text: Э́то упражне́ние ле́гче.
+            translation: This exercise is easier.
+            choices: [Э́то упражне́ние ле́гче., Э́то упражне́ние трудне́е., Э́то упражне́ние лёгкое.]
+
+          - id: warmer-10
+            type: listen
+            mode: type
+            text: Ве́чером ста́ло холодне́е.
+            translation: In the evening it got colder.
+
+          - id: warmer-11
+            type: translate
+            from: en
+            prompt: Russian is harder than English.
+            answers: ['Ру́сский язы́к трудне́е, чем англи́йский.', 'Ру́сский трудне́е, чем англи́йский.']
+
+          - id: warmer-12
+            type: translate
+            prompt: 'Э́тот фильм интере́снее, чем кни́га.'
+            answers:
+                [
+                    This film is more interesting than the book.,
+                    The film is more interesting than the book.,
+                    'This [film|movie] is more interesting than the book.',
+                ]
+
+          - id: warmer-13
+            type: speak
+            text: 'Говори́те ме́дленнее, пожа́луйста.'
+            translation: 'Speak more slowly, please.'
+
+    - id: better
+      title: Better and worse
+      tip: >-
+          Some comparatives are irregular, and the commonest are among them: хоро́ший,
+          лу́чше; плохо́й, ху́же; дорого́й, доро́же; дешёвый, деше́вле; молодо́й,
+          моло́же; ста́рый, ста́рше (for people); бли́зкий, бли́же; высо́кий, вы́ше;
+          гро́мкий, гро́мче; ча́сто, ча́ще. Like бо́льше and ме́ньше, they end in -е
+          and are stressed on the stem. Чем бо́льше, тем лу́чше is "the more, the
+          better".
+      words:
+          [
+              лу́чше,
+              плохо́й,
+              ху́же,
+              доро́же,
+              деше́вле,
+              молодо́й,
+              моло́же,
+              ста́рше,
+              бли́зкий,
+              бли́же,
+              высо́кий,
+              вы́ше,
+              гро́мче,
+              ча́ще,
+              тем,
+              чу́вствую,
+              говори́,
+          ]
+      exercises:
+          - id: better-01
+            type: match
+            pairs:
+                - [лу́чше, better]
+                - [ху́же, worse]
+                - [доро́же, more expensive]
+                - [деше́вле, cheaper]
+                - [бли́же, closer]
+
+          - id: better-02
+            type: choose
+            prompt: Сего́дня я чу́вствую себя́ лу́чше.
+            choices: [I feel better today., I felt worse today., Today I feel good.]
+            answer: I feel better today.
+
+          - id: better-03
+            type: gap
+            text: 'Говори́те ___, пожа́луйста.'
+            translation: 'Speak louder, please.'
+            choices: [гро́мче, гро́мко]
+            answers: [гро́мче]
+
+          - id: better-04
+            type: gap
+            text: 'Такси́ ___, чем метро́.'
+            translation: A taxi is more expensive than the metro.
+            choices: [доро́же, деше́вле]
+            answers: [доро́же]
+
+          - id: better-05
+            type: gap
+            text: 'Мой брат ста́рше, а сестра́ ___.'
+            translation: 'My brother is older, and my sister is younger.'
+            choices: [моло́же, ста́рше]
+            answers: [моло́же]
+
+          - id: better-06
+            type: translate
+            prompt: 'Метро́ бли́же, чем вокза́л.'
+            answers:
+                [
+                    'The [metro|underground|subway] is [closer|nearer] than the station.',
+                    'The [metro|underground|subway] station is [closer|nearer] than the [railway |train |]station.',
+                ]
+
+          - id: better-07
+            type: translate
+            from: en
+            prompt: This hotel is cheaper and better.
+            answers: [Э́та гости́ница деше́вле и лу́чше., Э́та гости́ница лу́чше и деше́вле.]
+
+          - id: better-08
+            type: build
+            from: en
+            prompt: My flat is bigger than yours. (to a friend)
+            answer: 'Моя́ кварти́ра бо́льше, чем твоя́.'
+            distractors: [твой, ме́ньше]
+
+          - id: better-09
+            type: listen
+            mode: pick
+            text: Ему́ ста́ло ху́же.
+            translation: He felt worse.
+            choices: [Ему́ ста́ло ху́же., Ему́ ста́ло лу́чше., Ей ста́ло ху́же.]
+
+          - id: better-10
+            type: listen
+            mode: type
+            text: 'Звони́ мне ча́ще!'
+            translation: 'Call me more often!'
+
+          - id: better-11
+            type: translate
+            from: en
+            prompt: The weather is worse today than yesterday.
+            answers:
+                [
+                    'Сего́дня пого́да ху́же, чем вчера́.',
+                    'Пого́да сего́дня ху́же, чем вчера́.',
+                    'Сего́дня пого́да ху́же, чем была́ вчера́.',
+                ]
+
+          - id: better-12
+            type: choose
+            from: en
+            prompt: He is taller and younger.
+            choices: [Он вы́ше и моло́же., Он вы́ше и ста́рше., Он высо́кий и молодо́й.]
+            answer: Он вы́ше и моло́же.
+
+          - id: better-13
+            type: speak
+            text: 'Чем бо́льше, тем лу́чше.'
+            translation: 'The more, the better.'
+
+    - id: than-me
+      title: Older than me
+      tip: >-
+          Instead of чем, the thing compared can follow in the genitive, without a
+          comma: Москва́ бо́льше Петербу́рга, Брат ста́рше меня́. With pronouns this
+          is the usual way: ста́рше меня́, моло́же тебя́. Лу́чше всех is "better than
+          anyone, best of all", лу́чше всего́ "better than anything". "By how much" is
+          на: Он на два го́да ста́рше меня́.
+      words: [Петербу́рга, всех, всего́, отца́, своего́, мла́дше, зимы́]
+      exercises:
+          - id: than-me-01
+            type: choose
+            prompt: Москва́ бо́льше Петербу́рга.
+            choices:
+                [
+                    Moscow is bigger than St Petersburg.,
+                    St Petersburg is bigger than Moscow.,
+                    Moscow is as big as St Petersburg.,
+                ]
+            answer: Moscow is bigger than St Petersburg.
+
+          - id: than-me-02
+            type: gap
+            text: Он ста́рше ___.
+            translation: He is older than me.
+            choices: [меня́, я, мне]
+            answers: [меня́]
+
+          - id: than-me-03
+            type: gap
+            text: Она́ говори́т по-ру́сски лу́чше ___.
+            translation: She speaks Russian best of all.
+            choices: [всех, всё]
+            answers: [всех]
+
+          - id: than-me-04
+            type: gap
+            text: Мой брат на три го́да ___ меня́.
+            translation: My brother is three years younger than me.
+            answers: [моло́же, мла́дше]
+
+          - id: than-me-05
+            type: translate
+            prompt: Я люблю́ ле́то бо́льше зимы́.
+            answers:
+                [
+                    'I [like|love] summer more than winter.',
+                    'I [like|love] summer better than winter.',
+                    I prefer summer to winter.,
+                ]
+
+          - id: than-me-06
+            type: translate
+            from: en
+            prompt: My sister is two years older than me.
+            answers: ['[Моя́ |]сестра́ на два го́да ста́рше [меня́|, чем я].', '[Моя́ |]сестра́ ста́рше меня́ на два го́да.']
+
+          - id: than-me-07
+            type: build
+            from: en
+            prompt: Tea is better than coffee.
+            answer: Чай лу́чше ко́фе.
+            distractors: [ху́же, хоро́ший]
+
+          - id: than-me-08
+            type: listen
+            mode: pick
+            text: Мой оте́ц вы́ше меня́.
+            translation: My father is taller than me.
+            choices: [Мой оте́ц вы́ше меня́., Мой оте́ц ста́рше меня́., Мой брат вы́ше меня́.]
+
+          - id: than-me-09
+            type: listen
+            mode: type
+            text: Я зна́ю его́ лу́чше всех.
+            translation: I know him better than anyone.
+
+          - id: than-me-10
+            type: translate
+            from: en
+            prompt: He is taller than his father.
+            answers: ['Он вы́ше [отца́|своего́ отца́|его́ отца́].', 'Он вы́ше, чем [его́ |]оте́ц.']
+
+          - id: than-me-11
+            type: match
+            pairs:
+                - [ста́рше меня́, older than me]
+                - [лу́чше всех, best of all]
+                - [бо́льше зимы́, more than winter]
+                - [вы́ше отца́, taller than his father]
+
+          - id: than-me-12
+            type: speak
+            text: Здоро́вье доро́же всего́.
+            translation: Health is worth more than anything.
+
+    - id: the-best
+      title: The best café in town
+      tip: >-
+          The superlative is са́мый with the adjective, both agreeing with the noun:
+          са́мый большо́й го́род, са́мая краси́вая у́лица, са́мое холо́дное ме́сто,
+          са́мые интере́сные кни́ги. Лу́чший is "the best" and ху́дший "the worst",
+          and they agree too: лу́чшая подру́га. "In the world" is в ми́ре.
+      words:
+          [
+              са́мый,
+              са́мая,
+              са́мое,
+              са́мые,
+              лу́чший,
+              лу́чшая,
+              лу́чшее,
+              ху́дший,
+              мир,
+              ми́ре,
+              холо́дное,
+              тёплое,
+              интере́сные,
+              о́зеро,
+              глубо́кий,
+              глубо́кое,
+              краси́вое,
+          ]
+      exercises:
+          - id: the-best-01
+            type: match
+            pairs:
+                - [са́мый большо́й, the biggest]
+                - [лу́чший, the best]
+                - [ху́дший, the worst]
+                - [мир, world]
+                - [о́зеро, lake]
+
+          - id: the-best-02
+            type: choose
+            prompt: Э́то са́мая краси́вая у́лица в го́роде.
+            choices:
+                [
+                    This is the most beautiful street in the town.,
+                    This street is more beautiful than the town.,
+                    This is a very beautiful street.,
+                ]
+            answer: This is the most beautiful street in the town.
+
+          - id: the-best-03
+            type: gap
+            text: Москва́ — ___ большо́й го́род в Росси́и.
+            translation: Moscow is the biggest city in Russia.
+            choices: [са́мый, са́мая, са́мое]
+            answers: [са́мый]
+
+          - id: the-best-04
+            type: gap
+            text: 'Э́то ___ кафе́ в го́роде!'
+            translation: 'This is the best café in town!'
+            choices: [лу́чшее, лу́чший, лу́чшая]
+            answers: [лу́чшее]
+
+          - id: the-best-05
+            type: gap
+            text: Байка́л — са́мое глубо́кое о́зеро в ___.
+            translation: Baikal is the deepest lake in the world.
+            choices: [ми́ре, мир]
+            answers: [ми́ре]
+
+          - id: the-best-06
+            type: translate
+            prompt: Ты мой лу́чший друг.
+            answers: [You are my best friend.]
+
+          - id: the-best-07
+            type: translate
+            from: en
+            prompt: This is the worst film.
+            answers: [Э́то са́мый плохо́й фильм., Э́то ху́дший фильм., Э́то са́мый ху́дший фильм.]
+
+          - id: the-best-08
+            type: build
+            from: en
+            prompt: These are the most interesting books.
+            answer: Э́то са́мые интере́сные кни́ги.
+            distractors: [са́мый, интере́снее]
+
+          - id: the-best-09
+            type: listen
+            mode: pick
+            text: Зима́ — са́мое холо́дное вре́мя го́да.
+            translation: Winter is the coldest season.
+            choices:
+                [Зима́ — са́мое холо́дное вре́мя го́да., Ле́то — са́мое тёплое вре́мя го́да., Зима́ — о́чень холо́дное вре́мя го́да.]
+
+          - id: the-best-10
+            type: listen
+            mode: type
+            text: Э́то лу́чшая кни́га в ми́ре.
+            translation: This is the best book in the world.
+
+          - id: the-best-11
+            type: translate
+            from: en
+            prompt: 'Which is the most beautiful city in Russia?'
+            answers:
+                [
+                    'Како́й го́род в Росси́и са́мый краси́вый?',
+                    'Како́й са́мый краси́вый го́род в Росси́и?',
+                    'Како́й го́род са́мый краси́вый в Росси́и?',
+                ]
+
+          - id: the-best-12
+            type: translate
+            prompt: Э́то са́мое краси́вое о́зеро.
+            answers: [This is the most beautiful lake., '[This|It] is the [most beautiful|prettiest|loveliest] lake.']
+
+          - id: the-best-13
+            type: speak
+            text: 'Мой па́па — лу́чший па́па в ми́ре!'
+            translation: 'My dad is the best dad in the world!'
+
+    - id: map
+      title: On the map of Russia
+      tip: >-
+          The points of the compass take на: на се́вере, на ю́ге, на восто́ке, на
+          за́паде, "in the north" and so on, with the genitive after them: на ю́ге
+          Росси́и. Нахо́дится is "is situated". Миллио́н counts like any noun: оди́н
+          миллио́н, два миллио́на, пять миллио́нов. The people who live somewhere are
+          its жи́тели.
+      words:
+          [
+              се́вер,
+              се́вере,
+              юг,
+              ю́ге,
+              восто́к,
+              восто́ке,
+              за́пад,
+              за́паде,
+              нахо́дится,
+              находи́ться,
+              страна́,
+              стране́,
+              река́,
+              ре́ки,
+              рек,
+              озёр,
+              гора́,
+              го́ры,
+              высо́кие,
+              дли́нный,
+              дли́нная,
+              дли́нные,
+              миллио́н,
+              миллио́на,
+              миллио́нов,
+              жи́тели,
+              жи́телей,
+              Во́лга,
+              Во́лге,
+              Каза́нь,
+              Евро́па,
+              Евро́пе,
+              Владивосто́к,
+              жизнь,
+              мост,
+              мосто́в,
+              ста́рых,
+              бе́лые но́чи,
+              светло́,
+              домо́в,
+              ду́ет,
+              дуть,
+              са́мой,
+              дли́нной,
+              реке́,
+              Евро́пы,
+              о́ба,
+              рабо́ты,
+              го́рода,
+              лу́чшие,
+              ним,
+              самолёт,
+              самолёте,
+              спра́шивают,
+              спра́шивать,
+          ]
+      exercises:
+          - id: map-01
+            type: match
+            pairs:
+                - [се́вер, north]
+                - [юг, south]
+                - [восто́к, east]
+                - [за́пад, west]
+                - [река́, river]
+
+          - id: map-02
+            type: choose
+            prompt: Владивосто́к нахо́дится на восто́ке Росси́и.
+            choices:
+                [
+                    Vladivostok is in the east of Russia.,
+                    Vladivostok is in the west of Russia.,
+                    Vladivostok is a city in the north.,
+                ]
+            answer: Vladivostok is in the east of Russia.
+
+          - id: map-03
+            type: gap
+            text: Каза́нь — го́род на ___.
+            translation: Kazan is a city on the Volga.
+            choices: [Во́лге, Во́лга]
+            answers: [Во́лге]
+
+          - id: map-04
+            type: gap
+            text: В Петербу́рге почти́ шесть ___ жи́телей.
+            translation: St Petersburg has almost six million inhabitants.
+            choices: [миллио́нов, миллио́на, миллио́н]
+            answers: [миллио́нов]
+
+          - id: map-05
+            type: gap
+            text: Ле́том мы е́здили на ___.
+            translation: In summer we went down south.
+            answers: [юг]
+
+          - id: map-06
+            type: translate
+            prompt: Росси́я — са́мая больша́я страна́ в ми́ре.
+            answers: ['Russia is the [biggest|largest] country in the world.']
+
+          - id: map-07
+            type: translate
+            from: en
+            prompt: There are a lot of rivers and lakes in Siberia.
+            answers: [В Сиби́ри мно́го рек и озёр., В Сиби́ри мно́го озёр и рек.]
+
+          - id: map-08
+            type: build
+            from: en
+            prompt: Moscow is in the west of Russia.
+            answer: Москва́ нахо́дится на за́паде Росси́и.
+            distractors: [восто́ке, се́вере]
+
+          - id: map-09
+            type: listen
+            mode: pick
+            text: На се́вере зимо́й о́чень хо́лодно.
+            translation: "In the north it's very cold in winter."
+            choices: [На се́вере зимо́й о́чень хо́лодно., На ю́ге зимо́й о́чень хо́лодно., На се́вере ле́том о́чень хо́лодно.]
+
+          - id: map-10
+            type: listen
+            mode: type
+            text: Я живу́ на ю́ге Росси́и.
+            translation: I live in the south of Russia.
+
+          - id: map-11
+            type: translate
+            prompt: В э́той стране́ высо́кие го́ры и дли́нные ре́ки.
+            answers:
+                [
+                    '[This country has|In this country there are|There are] high mountains and long rivers[ in this country|].',
+                    This country has tall mountains and long rivers.,
+                ]
+
+          - id: map-12
+            type: speak
+            text: Во́лга — са́мая дли́нная река́ в Евро́пе.
+            translation: The Volga is the longest river in Europe.
+
+          - id: map-13
+            type: choose
+            from: en
+            prompt: "By plane it's quicker than by train."
+            choices:
+                [
+                    'На самолёте быстре́е, чем на по́езде.',
+                    'На по́езде быстре́е, чем на самолёте.',
+                    'На самолёте ме́дленнее, чем на по́езде.',
+                ]
+            answer: 'На самолёте быстре́е, чем на по́езде.'
+
+          - id: map-14
+            type: translate
+            from: en
+            prompt: Life in this city is faster.
+            answers: [Жизнь в э́том го́роде быстре́е., В э́том го́роде жизнь быстре́е.]
+
+          - id: map-15
+            type: listen
+            mode: type
+            text: В Петербу́рге мно́го мосто́в.
+            translation: There are a lot of bridges in St Petersburg.
+
+          - id: map-16
+            type: gap
+            text: 'Ле́том в Петербу́рге бе́лые ___: всю ночь светло́.'
+            translation: 'In summer St Petersburg has white nights: it is light all night.'
+            choices: [но́чи, ночь]
+            answers: [но́чи]
+
+# The unit's graded reading: only words the course has taught so far.
+reading:
+    title: 'Како́й го́род лу́чше?'
+    text: |
+        Меня́ зову́т Кейт. Я америка́нка, но уже́ два го́да живу́ в Росси́и. Снача́ла я жила́ в Москве́, а сейча́с живу́ в Петербу́рге. Мои́ друзья́ ча́сто спра́шивают: «Како́й го́род лу́чше?»
+        Москва́ — са́мый большо́й го́род в Росси́и и в Евро́пе. Петербу́рг ме́ньше Москвы́: там почти́ шесть миллио́нов жи́телей. В Москве́ бо́льше рабо́ты, бо́льше магази́нов и рестора́нов, и жизнь там быстре́е.
+        Но Петербу́рг краси́вее. Там мно́го ста́рых домо́в, рек и мосто́в. Ле́том здесь бе́лые но́чи: почти́ всю ночь светло́. Э́то са́мое краси́вое вре́мя го́да!
+        Пого́да в Петербу́рге ху́же: там ча́сто идёт дождь и ду́ет си́льный ве́тер. Но жизнь здесь деше́вле и ме́дленнее, чем в Москве́. Мне э́то нра́вится.
+        Но в Москве́ живу́т мои́ лу́чшие друзья́, и я ча́сто е́зжу к ним в го́сти. На по́езде э́то четы́ре часа́, на самолёте ещё быстре́е.
+        Ещё я е́здила в Каза́нь. Э́то го́род на Во́лге, са́мой дли́нной реке́ Евро́пы. Каза́нь ме́ньше Петербу́рга, но то́же о́чень интере́сная.
+        Ле́том я хочу́ пое́хать на Байка́л. Э́то са́мое глубо́кое о́зеро в ми́ре. Мой друг Ива́н там был. Он сказа́л: «Э́то са́мое краси́вое ме́сто в Росси́и! Но вода́ там холодне́е, чем в мо́ре».
+        Так како́й го́род лу́чше? Я не зна́ю. Москва́ интере́снее, а Петербу́рг краси́вее. Я люблю́ о́ба го́рода.
+        А вам како́й го́род нра́вится бо́льше всего́?
+
+# The unit test: new sentences from the whole unit.
+test:
+    - id: comparisons-test-01
+      type: choose
+      prompt: 'Зимо́й на се́вере холодне́е, чем на ю́ге.'
+      choices:
+          [
+              "In winter it's colder in the north than in the south.",
+              "In winter it's warmer in the north than in the south.",
+              "In winter it's cold in the north and in the south.",
+          ]
+      answer: "In winter it's colder in the north than in the south."
+
+    - id: comparisons-test-02
+      type: gap
+      text: Э́то ___ дорого́й рестора́н в Москве́.
+      translation: This is the most expensive restaurant in Moscow.
+      choices: [са́мый, са́мая, бо́льше]
+      answers: [са́мый]
+
+    - id: comparisons-test-03
+      type: translate
+      from: en
+      prompt: My brother is younger than me.
+      answers:
+          [
+              '[Мой |]брат моло́же меня́.',
+              '[Мой |]брат мла́дше меня́.',
+              '[Мой |]брат моло́же, чем я.',
+              '[Мой |]брат мла́дше, чем я.',
+          ]
+
+    - id: comparisons-test-04
+      type: listen
+      mode: pick
+      text: Москва́ бо́льше Петербу́рга.
+      translation: Moscow is bigger than St Petersburg.
+      choices: [Москва́ бо́льше Петербу́рга., Москва́ ме́ньше Петербу́рга., Москва́ краси́вее Петербу́рга.]
+
+    - id: comparisons-test-05
+      type: translate
+      prompt: Э́та ку́ртка деше́вле и лу́чше.
+      answers: [This jacket is cheaper and better., 'This [jacket|coat] is cheaper and better.']
+
+    - id: comparisons-test-06
+      type: build
+      from: en
+      prompt: 'Speak louder, please! (polite)'
+      answer: 'Говори́те гро́мче, пожа́луйста!'
+      answers: ['Пожа́луйста, говори́те гро́мче!']
+      distractors: [гро́мко, говори́]
+
+    - id: comparisons-test-07
+      type: gap
+      text: Байка́л — са́мое глубо́кое ___ в ми́ре.
+      translation: Baikal is the deepest lake in the world.
+      answers: [о́зеро]
+
+    - id: comparisons-test-08
+      type: listen
+      mode: type
+      text: Ле́том на ю́ге тепле́е.
+      translation: "In summer it's warmer in the south."
+
+    - id: comparisons-test-09
+      type: translate
+      from: en
+      prompt: She is my best friend.
+      answers: [Она́ моя́ лу́чшая подру́га.]
+
+    - id: comparisons-test-10
+      type: translate
+      prompt: 'В на́шем го́роде жизнь деше́вле, чем в Москве́.'
+      answers:
+          [
+              'Life in our [town|city] is cheaper than in Moscow.',
+              'In our [town|city] life is cheaper than in Moscow.',
+              'Living in our [town|city] is cheaper than in Moscow.',
+          ]
