@@ -1,0 +1,944 @@
+id: requests
+title: 'Peticiones, consejos y recetas'
+description: 'Pedir y decir a alguien que haga algo, recibir a invitados, proponer hacer algo juntos, dar consejos y seguir una receta.'
+cefr: B1
+
+words:
+    - { text: 'чита́й', gloss: 'lee (a un amigo)', lemma: 'чита́ти' }
+    - { text: 'слу́хай', gloss: 'escucha; oye (a un amigo)', lemma: 'слу́хати' }
+    - { text: 'чека́й', gloss: 'espera (a un amigo)', lemma: 'чека́ти' }
+    - { text: 'пиши́', gloss: 'escribe (a un amigo)', lemma: 'писа́ти' }
+    - { text: 'скажи́', gloss: 'di; dime (a un amigo)', lemma: 'сказа́ти' }
+    - { text: 'іди́', gloss: 've; anda (a un amigo)', lemma: 'іти́' }
+    - { text: 'йди', gloss: 've (a un amigo; después de vocal)', lemma: 'іти́' }
+    - { text: 'візьми́', gloss: 'toma; coge; llévate (a un amigo)', lemma: 'взя́ти' }
+    - { text: 'дай', gloss: 'da; dame (a un amigo)', lemma: 'да́ти' }
+    - { text: 'зроби́', gloss: 'haz (a un amigo)', lemma: 'зроби́ти' }
+    - { text: 'купи́', gloss: 'compra (a un amigo)', lemma: 'купи́ти' }
+    - { text: 'подиви́ся', gloss: 'mira; echa un vistazo (a un amigo)', lemma: 'подиви́тися' }
+    - { text: 'зателефону́й', gloss: 'llama (por teléfono; a un amigo)', lemma: 'зателефонува́ти' }
+    - { text: 'допомогти́', gloss: 'ayudar (una vez)' }
+    - { text: 'допоможи́', gloss: 'ayuda; ayúdame (a un amigo)', lemma: 'допомогти́' }
+    - { text: 'ска́жуть', gloss: '(ellos) dirán', lemma: 'сказа́ти' }
+    - { text: 'пи́шуть', gloss: '(ellos) escriben', lemma: 'писа́ти' }
+    - { text: 'сюди́', gloss: 'aquí; acá (hacia dónde); por aquí' }
+    - { text: 'ру́чку', gloss: 'bolígrafo; pluma (como complemento)', lemma: 'ру́чка' }
+    - { text: 'ру́чка', gloss: 'bolígrafo; pluma; asa' }
+    - { text: 'почека́й', gloss: 'espera (un momento; a un amigo)', lemma: 'почека́ти' }
+    - { text: 'почека́ти', gloss: 'esperar (un rato)' }
+    - { text: 'зачека́й', gloss: 'espera; aguarda (a un amigo)', lemma: 'зачека́ти' }
+    - { text: 'зачека́ти', gloss: 'esperar (un poco)' }
+    - { text: 'напиши́', gloss: 'escribe (una vez; a un amigo)', lemma: 'написа́ти' }
+    - { text: 'приї́деш', gloss: '(tú) llegarás (en vehículo)', lemma: 'приї́хати' }
+    - { text: 'чита́йте', gloss: 'lea; lean; leed', lemma: 'чита́ти' }
+    - { text: 'пиші́ть', gloss: 'escriba; escriban; escribid', lemma: 'писа́ти' }
+    - { text: 'захо́дити', gloss: 'entrar; pasar (una y otra vez)' }
+    - { text: 'захо́дьте', gloss: 'pase; pasen; pasad', lemma: 'захо́дити' }
+    - { text: 'сіда́ти', gloss: 'sentarse; subir (a un vehículo)' }
+    - { text: 'сіда́йте', gloss: 'siéntese; siéntense; sentaos', lemma: 'сіда́ти' }
+    - { text: 'сіда́й', gloss: 'siéntate (a un amigo)', lemma: 'сіда́ти' }
+    - { text: 'сіда́ють', gloss: '(ellos) se sientan; suben', lemma: 'сіда́ти' }
+    - { text: 'захо́дь', gloss: 'pasa; entra (a un amigo)', lemma: 'захо́дити' }
+    - { text: 'хвилю́ються', gloss: '(ellos) se preocupan; están nerviosos', lemma: 'хвилюва́тися' }
+    - { text: 'пригоща́йся', gloss: 'sírvete (a un amigo)', lemma: 'пригоща́тися' }
+    - { text: 'пригоща́тися', gloss: 'servirse (comida)' }
+    - { text: 'пригоща́йтеся', gloss: 'sírvase; sírvanse; servíos', lemma: 'пригоща́тися' }
+    - { text: 'роздяга́тися', gloss: 'quitarse el abrigo; desvestirse' }
+    - { text: 'роздяга́йтеся', gloss: 'quítese el abrigo; quítense el abrigo; quitaos el abrigo', lemma: 'роздяга́тися' }
+    - { text: 'хвилюва́тися', gloss: 'preocuparse; ponerse nervioso' }
+    - { text: 'хвилю́йтеся', gloss: 'preocúpese; preocúpense (не хвилю́йтеся, no se preocupe)', lemma: 'хвилюва́тися' }
+    - { text: 'хвилю́йся', gloss: 'preocúpate (не хвилю́йся, no te preocupes)', lemma: 'хвилюва́тися' }
+    - { text: 'почека́йте', gloss: 'espere; esperen; esperad (un momento)', lemma: 'почека́ти' }
+    - { text: 'візьмі́ть', gloss: 'tome; tomen; tomad', lemma: 'взя́ти' }
+    - { text: 'допоможі́ть', gloss: 'ayude; ayuden; ayudad', lemma: 'допомогти́' }
+    - { text: 'подиві́ться', gloss: 'mire; miren; mirad', lemma: 'подиви́тися' }
+    - { text: 'прохо́дьте', gloss: 'pase; pasen; pasad (adelante)', lemma: 'прохо́дити' }
+    - { text: 'прохо́дити', gloss: 'pasar; atravesar' }
+    - { text: 'ку́хню', gloss: 'cocina (hacia dónde, después de на)', lemma: 'ку́хня' }
+    - { text: 'ході́мо', gloss: 'vamos (a pie)', lemma: 'ходи́ти' }
+    - { text: 'пої́дьмо', gloss: 'vamos; vámonos (en vehículo)', lemma: 'пої́хати' }
+    - { text: 'зробі́мо', gloss: 'hagamos', lemma: 'зроби́ти' }
+    - { text: 'подиві́мося', gloss: 'veamos; miremos', lemma: 'подиви́тися' }
+    - { text: 'купі́мо', gloss: 'compremos', lemma: 'купи́ти' }
+    - { text: 'дава́й', gloss: 'venga; vamos a (a un amigo)' }
+    - { text: 'дава́йте', gloss: 'venga; vamos a (a varios o de usted)' }
+    - { text: 'кіно́', gloss: 'cine' }
+    - { text: 'зустрі́немося', gloss: '(nosotros) nos veremos; quedaremos', lemma: 'зустрі́тися' }
+    - { text: 'іде́я', gloss: 'idea' }
+    - { text: 'чудо́ва', gloss: 'estupenda; genial (con una palabra femenina)', lemma: 'чудо́вий' }
+    - { text: 'чудо́вий', gloss: 'estupendo; genial' }
+    - { text: 'іде́ю', gloss: 'idea (como complemento)', lemma: 'іде́я' }
+    - { text: 'ку́пимо', gloss: '(nosotros) compraremos', lemma: 'купи́ти' }
+    - { text: 'дава́ти', gloss: 'dar; dejar' }
+    - { text: 'ра́дити', gloss: 'aconsejar' }
+    - { text: 'ра́джу', gloss: '(yo) aconsejo; recomiendo', lemma: 'ра́дити' }
+    - { text: 'пора́да', gloss: 'consejo' }
+    - { text: 'пора́ду', gloss: 'consejo (como complemento)', lemma: 'пора́да' }
+    - { text: 'ва́рто', gloss: 'vale la pena; conviene' }
+    - { text: 'купу́й', gloss: 'compra (a un amigo; не купу́й, no compres)', lemma: 'купува́ти' }
+    - { text: 'забу́дь', gloss: 'olvida (a un amigo; не забу́дь, no olvides)', lemma: 'забу́ти' }
+    - { text: 'забу́дьте', gloss: 'olvide (не забу́дьте, no olvide)', lemma: 'забу́ти' }
+    - { text: 'собо́ю', gloss: 'sí mismo (después de з: з собо́ю, contigo; consigo)' }
+    - { text: 'парасо́лька', gloss: 'paraguas' }
+    - { text: 'парасо́льку', gloss: 'paraguas (como complemento)', lemma: 'парасо́лька' }
+    - { text: 'те́плий', gloss: 'abrigado; cálido' }
+    - { text: 'светр', gloss: 'jersey; suéter' }
+    - { text: 'ку́ртку', gloss: 'chaqueta; campera (como complemento)', lemma: 'ку́ртка' }
+    - { text: 'па́спорту', gloss: 'pasaporte (genitivo)', lemma: 'па́спорт' }
+    - { text: 'поспіша́ти', gloss: 'tener prisa; darse prisa' }
+    - { text: 'поспіша́й', gloss: 'date prisa (a un amigo; не поспіша́й, no te apresures)', lemma: 'поспіша́ти' }
+    - { text: 'поспіша́йте', gloss: 'dese prisa (не поспіша́йте, no se apresure)', lemma: 'поспіша́ти' }
+    - { text: 'реце́пт', gloss: 'receta' }
+    - { text: 'нарі́зати', gloss: 'cortar (en trozos); picar' }
+    - { text: 'нарі́жте', gloss: 'corte; corten; cortad', lemma: 'нарі́зати' }
+    - { text: 'дода́ти', gloss: 'añadir; agregar' }
+    - { text: 'дода́йте', gloss: 'añada; añadan; añadid', lemma: 'дода́ти' }
+    - { text: 'дода́й', gloss: 'añade (a un amigo)', lemma: 'дода́ти' }
+    - { text: 'зварі́ть', gloss: 'cueza; hierva (hasta el final)', lemma: 'звари́ти' }
+    - { text: 'звари́ти', gloss: 'cocer; hervir (hasta el final)' }
+    - { text: 'вари́ти', gloss: 'cocer; hervir (en agua)' }
+    - { text: 'варі́ть', gloss: 'cueza; cuezan; coced', lemma: 'вари́ти' }
+    - { text: 'ва́рить', gloss: '(él, ella) cuece; cocina', lemma: 'вари́ти' }
+    - { text: 'посолі́ть', gloss: 'eche sal; salen', lemma: 'посоли́ти' }
+    - { text: 'посоли́ти', gloss: 'salar; echar sal' }
+    - { text: 'поми́йте', gloss: 'lave; laven; lavad', lemma: 'поми́ти' }
+    - { text: 'поми́ти', gloss: 'lavar (cosas)' }
+    - { text: 'почи́стьте', gloss: 'pele; pelen; pelad', lemma: 'почи́стити' }
+    - { text: 'почи́стити', gloss: 'pelar; limpiar' }
+    - { text: 'кастру́ля', gloss: 'olla; cazuela' }
+    - { text: 'кастру́лю', gloss: 'olla (como complemento; hacia dónde)', lemma: 'кастру́ля' }
+    - { text: 'цибу́ля', gloss: 'cebolla' }
+    - { text: 'цибу́лю', gloss: 'cebolla (como complemento)', lemma: 'цибу́ля' }
+    - { text: 'мо́рква', gloss: 'zanahoria' }
+    - { text: 'мо́ркву', gloss: 'zanahoria (como complemento)', lemma: 'мо́рква' }
+    - { text: 'буря́к', gloss: 'remolacha; betabel' }
+    - { text: 'капу́ста', gloss: 'col; repollo' }
+    - { text: 'капу́сту', gloss: 'col; repollo (como complemento)', lemma: 'капу́ста' }
+    - { text: 'часни́к', gloss: 'ajo' }
+    - { text: 'смета́на', gloss: 'smetana; crema agria' }
+    - { text: 'смета́ною', gloss: 'smetana; crema agria (después de з)', lemma: 'смета́на' }
+    - { text: 'мʼя́со', gloss: 'carne' }
+    - { text: 'покладі́ть', gloss: 'ponga; pongan; poned (acostado)', lemma: 'покла́сти' }
+    - { text: 'покла́сти', gloss: 'poner (acostado)' }
+    - { text: 'подава́ти', gloss: 'servir (comida)' }
+    - { text: 'подава́йте', gloss: 'sirva; sirvan; servid', lemma: 'подава́ти' }
+    - { text: 'хлі́бом', gloss: 'pan (después de з)', lemma: 'хліб' }
+    - { text: 'потрі́бно', gloss: 'hace falta; se necesita' }
+    - { text: 'щоб', gloss: 'para (que)' }
+    - { text: 'часнику́', gloss: 'ajo (genitivo)', lemma: 'часни́к' }
+    - { text: 'бабу́син', gloss: 'de la abuela' }
+    - { text: 'мої́єї', gloss: 'mi (genitivo, con una palabra femenina)', lemma: 'мій' }
+    - { text: 'не́ю', gloss: 'ella (después de з)', lemma: 'вона́' }
+    - { text: 'пів', gloss: 'medio' }
+    - { text: 'кілогра́ма', gloss: 'kilo (genitivo: пів кілогра́ма, medio kilo)', lemma: 'кілогра́м' }
+    - { text: 'мʼя́са', gloss: 'carne (genitivo)', lemma: 'мʼя́со' }
+    - { text: 'буряки́', gloss: 'remolachas', lemma: 'буря́к' }
+    - { text: 'мо́ркви', gloss: 'zanahoria (genitivo)', lemma: 'мо́рква' }
+    - { text: 'цибу́лина', gloss: 'una cebolla (una sola)' }
+    - { text: 'капу́сти', gloss: 'col; repollo (genitivo)', lemma: 'капу́ста' }
+    - { text: 'карто́плини', gloss: 'patatas; papas (sueltas; después de 2, 3, 4)', lemma: 'карто́плина' }
+    - { text: 'карто́плина', gloss: 'una patata; una papa (una sola)' }
+    - { text: 'о́вочі', gloss: 'verduras' }
+    - { text: 'нали́йте', gloss: 'eche; echen; echad (un líquido)', lemma: 'нали́ти' }
+    - { text: 'нали́ти', gloss: 'echar; verter (un líquido)' }
+    - { text: 'тим ча́сом', gloss: 'mientras tanto' }
+    - { text: 'тим', gloss: '(en тим ча́сом, mientras tanto)' }
+    - { text: 'ча́сом', gloss: 'tiempo (en тим ча́сом, mientras tanto)', lemma: 'час' }
+    - { text: 'посма́жте', gloss: 'fría; frían; freíd', lemma: 'посма́жити' }
+    - { text: 'посма́жити', gloss: 'freír' }
+    - { text: 'їх', gloss: 'los; las; sus' }
+    - { text: 'сковорі́дка', gloss: 'sartén' }
+    - { text: 'сковорі́дці', gloss: 'sartén (después de на)', lemma: 'сковорі́дка' }
+    - { text: 'сковорі́дки', gloss: 'sartén (genitivo)', lemma: 'сковорі́дка' }
+    - { text: 'наприкінці́', gloss: 'al final' }
+    - { text: 'прихо́дь', gloss: 'ven (a un amigo)', lemma: 'прихо́дити' }
+    - { text: 'залиши́ти', gloss: 'dejar' }
+    - { text: 'зро́зуміло', gloss: 'claro; entendido' }
+
+lessons:
+    - id: do-it
+      title: 'Lee, dime'
+      tip: 'El imperativo de ти sale del presente: se toma la forma de вони́ y se le quita la terminación. Después de vocal se añade -й: чита́ють, чита́й, «lee»; слу́хають, слу́хай, «escucha». Si no, se añade -и, casi siempre acentuada: пи́шуть, пиши́; ска́жуть, скажи́. Algunos son cortos o irregulares: дай, візьми́, іди́ (o йди). Los verbos en -ся la conservan al final, como el «-te» de «mírate»: подиви́ся, «mira». Los pronombres van sueltos, no pegados al verbo: Допоможи́ мені́, «ayúdame».'
+      words:
+          [
+              'чита́й',
+              'слу́хай',
+              'чека́й',
+              'пиши́',
+              'скажи́',
+              'іди́',
+              'йди',
+              'візьми́',
+              'дай',
+              'зроби́',
+              'купи́',
+              'подиви́ся',
+              'зателефону́й',
+              'допомогти́',
+              'допоможи́',
+              'ска́жуть',
+              'пи́шуть',
+              'сюди́',
+              'ру́чку',
+              'ру́чка',
+              'почека́й',
+              'почека́ти',
+              'зачека́й',
+              'зачека́ти',
+              'напиши́',
+              'приї́деш',
+          ]
+      exercises:
+          - id: do-it-01
+            type: choose
+            prompt: 'Скажи́, де ти живе́ш?'
+            choices: ['Dime, ¿dónde vives?', 'Dime dónde vivías.', '¿Dónde dicen que vives?']
+            answer: 'Dime, ¿dónde vives?'
+
+          - id: do-it-02
+            type: gap
+            text: '___ сюди́! Що це?'
+            translation: '¡Mira aquí! ¿Qué es esto?'
+            choices: ['Подиви́тися', 'Подиви́ся', 'Ди́виться']
+            answers: ['Подиви́ся']
+
+          - id: do-it-03
+            type: gap
+            text: '___ мені́ ру́чку, будь ла́ска.'
+            translation: 'Dame un bolígrafo, por favor.'
+            choices: ['Да́ти', 'Да́йте', 'Дай']
+            answers: ['Дай']
+
+          - id: do-it-04
+            type: match
+            pairs:
+                - ['чита́й', 'lee']
+                - ['пиши́', 'escribe']
+                - ['скажи́', 'dime']
+                - ['візьми́', 'toma']
+                - ['допоможи́', 'ayuda']
+
+          - id: do-it-05
+            type: translate
+            from: uk
+            prompt: 'Зателефону́й мені́ за́втра вве́чері.'
+            answers:
+                [
+                    'Llámame mañana por la tarde.',
+                    'Llámame mañana por la noche.',
+                    'Mañana por la tarde llámame.',
+                    'Llámame mañana en la tarde.',
+                    'Llámame mañana a la noche.',
+                ]
+
+          - id: do-it-06
+            type: translate
+            from: es
+            prompt: '¡Espera un momento!'
+            answers: ['Чека́й хвили́ну!', 'Почека́й хвили́ну!', 'Хвили́ну, чека́й!', 'Зачека́й хвили́ну!']
+
+          - id: do-it-07
+            type: listen
+            mode: pick
+            text: 'Візьми́ па́спорт і квитки́!'
+            translation: '¡Llévate el pasaporte y los billetes!'
+            choices: ['Візьми́ па́спорт і квитки́!', 'Купи́ квитки́ і па́спорт!', 'Візьми́ валі́зу і квитки́!']
+
+          - id: do-it-08
+            type: build
+            from: es
+            prompt: '¡Ayúdame, por favor!'
+            answer: 'Допоможи́ мені́, будь ла́ска!'
+            answers: ['Будь ла́ска, допоможи́ мені́!']
+            distractors: ['допомогти́', 'мене́']
+
+          - id: do-it-09
+            type: translate
+            from: es
+            prompt: 'Compra pan, por favor.'
+            answers:
+                [
+                    'Купи́ хліб, будь ла́ска.',
+                    'Купи́, будь ла́ска, хліб.',
+                    'Будь ла́ска, купи́ хліб.',
+                    'Купи́ хлі́ба, будь ла́ска.',
+                    'Купи́, будь ла́ска, хлі́ба.',
+                ]
+
+          - id: do-it-10
+            type: translate
+            from: uk
+            prompt: 'Слу́хай, ти не зна́єш, де мої́ окуля́ри?'
+            answers:
+                [
+                    'Oye, ¿no sabes dónde están mis gafas?',
+                    'Oye, ¿sabes dónde están mis [gafas|lentes|anteojos]?',
+                    'Escucha, ¿no sabes dónde están mis [gafas|lentes|anteojos]?',
+                    'Oye, ¿no sabes dónde están mis [lentes|anteojos]?',
+                    'Escucha, ¿sabes dónde están mis [gafas|lentes|anteojos]?',
+                ]
+
+          - id: do-it-11
+            type: choose
+            from: es
+            prompt: '¡Vete a casa!'
+            choices: ['Іді́ть додо́му!', 'Іди́ додо́му!', 'Іти́ додо́му!']
+            answer: 'Іди́ додо́му!'
+
+          - id: do-it-12
+            type: speak
+            text: 'Напиши́ мені́, коли́ приї́деш.'
+            translation: 'Escríbeme cuando llegues.'
+            answers: ['Пиши́ мені́, коли́ приї́деш.']
+
+    - id: come-in
+      title: 'Pasen, siéntense'
+      tip: 'Para ви, que sirve para usted, ustedes y vosotros, se añade -те a la forma de ти, o -іть en lugar de la -и final: чита́й, чита́йте; пиши́, пиші́ть; скажи́, скажі́ть. El -ся va siempre al final: сіда́йте, пригоща́йтеся. Un invitado oye Захо́дьте!, «¡pase!», Сіда́йте!, «¡siéntese!», y Пригоща́йтеся!, «¡sírvase!». En una casa ucraniana es habitual que te digan Роздяга́йтеся: quítate el abrigo, y muchas veces también los zapatos.'
+      words:
+          [
+              'чита́йте',
+              'пиші́ть',
+              'захо́дити',
+              'захо́дьте',
+              'сіда́ти',
+              'сіда́йте',
+              'сіда́й',
+              'сіда́ють',
+              'захо́дь',
+              'хвилю́ються',
+              'пригоща́йся',
+              'пригоща́тися',
+              'пригоща́йтеся',
+              'роздяга́тися',
+              'роздяга́йтеся',
+              'хвилюва́тися',
+              'хвилю́йтеся',
+              'хвилю́йся',
+              'почека́йте',
+              'візьмі́ть',
+              'допоможі́ть',
+              'подиві́ться',
+              'прохо́дьте',
+              'прохо́дити',
+              'ку́хню',
+          ]
+      exercises:
+          - id: come-in-01
+            type: choose
+            prompt: 'Захо́дьте, будь ла́ска!'
+            choices: ['¡Salga, por favor!', '¡Espere, por favor!', '¡Pase, por favor!']
+            answer: '¡Pase, por favor!'
+
+          - id: come-in-02
+            type: gap
+            text: '___, будь ла́ска, ось ваш чай.'
+            translation: 'Siéntese, por favor, aquí tiene su té.'
+            choices: ['Сіда́йте', 'Сіда́й', 'Сіда́ють']
+            answers: ['Сіда́йте']
+
+          - id: come-in-03
+            type: gap
+            text: 'Не ___, все бу́де до́бре.'
+            translation: 'No te preocupes, todo saldrá bien.'
+            choices: ['хвилю́йтеся', 'хвилю́йся', 'хвилюва́тися']
+            answers: ['хвилю́йся']
+
+          - id: come-in-04
+            type: match
+            pairs:
+                - ['захо́дьте', 'pasen']
+                - ['сіда́йте', 'siéntense']
+                - ['пригоща́йтеся', 'sírvanse']
+                - ['почека́йте', 'esperen']
+                - ['подиві́ться', 'miren']
+
+          - id: come-in-05
+            type: translate
+            from: uk
+            prompt: 'Роздяга́йтеся, прохо́дьте на ку́хню.'
+            answers:
+                [
+                    '[Quítese|Quítense] el abrigo y [pase|pasen] a la cocina.',
+                    'Quitaos el abrigo y pasad a la cocina.',
+                    '[Quítese|Quítense] los abrigos y [pase|pasen] a la cocina.',
+                    'Quitaos los abrigos y pasad a la cocina.',
+                    '[Quítese|Quítense] el abrigo, [pase|pasen] a la cocina.',
+                    'Quitaos el abrigo, pasad a la cocina.',
+                ]
+
+          - id: come-in-06
+            type: translate
+            from: es
+            prompt: '¡Sírvanse, por favor!'
+            answers: ['Пригоща́йтеся, будь ла́ска!', 'Будь ла́ска, пригоща́йтеся!']
+
+          - id: come-in-07
+            type: listen
+            mode: pick
+            text: 'Почека́йте хвили́ну, будь ла́ска.'
+            translation: 'Espere un momento, por favor.'
+            choices: ['Подиві́ться, будь ла́ска.', 'Почека́й хвили́ну, будь ла́ска.', 'Почека́йте хвили́ну, будь ла́ска.']
+
+          - id: come-in-08
+            type: build
+            from: es
+            prompt: 'Disculpe, ayúdeme, por favor.'
+            answer: 'Ви́бачте, допоможі́ть мені́, будь ла́ска.'
+            answers: ['Ви́бачте, допоможі́ть, будь ла́ска, мені́.']
+            distractors: ['допоможи́', 'мене́']
+
+          - id: come-in-09
+            type: translate
+            from: es
+            prompt: 'Tome las llaves, por favor.'
+            answers: ['Візьмі́ть ключі́, будь ла́ска.', 'Візьмі́ть, будь ла́ска, ключі́.', 'Будь ла́ска, візьмі́ть ключі́.']
+
+          - id: come-in-10
+            type: translate
+            from: uk
+            prompt: 'Пиші́ть украї́нською, будь ла́ска.'
+            answers:
+                [
+                    'Escriba en ucraniano, por favor.',
+                    'Por favor, escriba en ucraniano.',
+                    'Escriban en ucraniano, por favor.',
+                    'Por favor, escriban en ucraniano.',
+                    'Escribid en ucraniano, por favor.',
+                    'Por favor, escribid en ucraniano.',
+                ]
+
+          - id: come-in-11
+            type: choose
+            from: es
+            prompt: '¡No se preocupe!'
+            choices: ['Не хвилю́йтеся!', 'Не хвилю́йся!', 'Не хвилюва́тися!']
+            answer: 'Не хвилю́йтеся!'
+
+          - id: come-in-12
+            type: speak
+            text: 'Захо́дьте, роздяга́йтеся, сіда́йте!'
+            translation: '¡Pasen, quítense el abrigo, siéntense!'
+
+    - id: lets
+      title: '¡Vamos!'
+      tip: 'El ucraniano tiene un «hagamos» como el español: una forma del verbo en -мо. Ході́мо!, «¡vamos!» (a pie); пої́дьмо, «vámonos» (en vehículo); зробі́мо, «hagámoslo»; подиві́мося, «veamos». Hablando también se dice дава́й (дава́йте a varios o de usted) con un futuro, como el «venga, vamos a…» del español: Дава́й пі́демо в кіно́, «¿vamos al cine?». Para aceptar: Дава́й!, До́бре! o Чудо́ва іде́я!'
+      words:
+          [
+              'ході́мо',
+              'пої́дьмо',
+              'зробі́мо',
+              'подиві́мося',
+              'купі́мо',
+              'дава́й',
+              'дава́йте',
+              'кіно́',
+              'зустрі́немося',
+              'іде́я',
+              'чудо́ва',
+              'чудо́вий',
+              'іде́ю',
+              'ку́пимо',
+              'дава́ти',
+          ]
+      exercises:
+          - id: lets-01
+            type: choose
+            prompt: 'Ході́мо в парк!'
+            choices: ['¡Fuimos al parque!', '¡Vamos al parque!', '¿Vas al parque?']
+            answer: '¡Vamos al parque!'
+
+          - id: lets-02
+            type: gap
+            text: 'Ве́чір ві́льний? ___ подиві́мося фільм!'
+            translation: '¿Tienes la tarde libre? ¡Vamos a ver una película!'
+            choices: ['Дай', 'Дава́ти', 'Дава́й']
+            answers: ['Дава́й']
+
+          - id: lets-03
+            type: gap
+            text: 'Чудо́ва ___!'
+            translation: '¡Qué buena idea!'
+            choices: ['іде́я', 'іде́ю']
+            answers: ['іде́я']
+
+          - id: lets-04
+            type: match
+            pairs:
+                - ['ході́мо', 'vamos']
+                - ['дава́й', 'venga, vamos a']
+                - ['кіно́', 'cine']
+                - ['іде́я', 'idea']
+                - ['зробі́мо', 'hagámoslo']
+
+          - id: lets-05
+            type: translate
+            from: uk
+            prompt: 'Дава́йте зустрі́немося за́втра о шо́стій.'
+            answers:
+                [
+                    'Quedemos mañana a las seis.',
+                    'Vamos a quedar mañana a las seis.',
+                    'Veámonos mañana a las seis.',
+                    'Nos vemos mañana a las seis.',
+                    'Quedamos mañana a las seis.',
+                    'Vamos a vernos mañana a las seis.',
+                    'Encontrémonos mañana a las seis.',
+                ]
+
+          - id: lets-06
+            type: translate
+            from: es
+            prompt: '¡Vamos al cine!'
+            answers: ['Ході́мо в кіно́!', 'Дава́й пі́демо в кіно́!', 'Ході́мо до кіно́!', 'Пі́демо в кіно́!']
+
+          - id: lets-07
+            type: listen
+            mode: pick
+            text: 'Пої́дьмо на мо́ре влі́тку!'
+            translation: '¡Vamos a la playa en verano!'
+            choices: ['Пої́дьмо в го́ри влі́тку!', 'Пої́дьмо на мо́ре влі́тку!', 'Ми ї́здили на мо́ре влі́тку.']
+
+          - id: lets-08
+            type: build
+            from: es
+            prompt: '¡Hagámoslo juntos!'
+            answer: 'Дава́й зро́бимо це ра́зом!'
+            answers: ['Дава́й це зро́бимо ра́зом!', 'Дава́й ра́зом зро́бимо це!', 'Дава́й зро́бимо ра́зом це!']
+            distractors: ['зроби́', 'дай']
+
+          - id: lets-09
+            type: translate
+            from: es
+            prompt: 'Compremos flores para mamá.'
+            answers:
+                [
+                    'Купі́мо ма́мі кві́ти.',
+                    'Дава́й ку́пимо ма́мі кві́ти.',
+                    'Дава́йте ку́пимо ма́мі кві́ти.',
+                    'Купі́мо кві́ти ма́мі.',
+                    'Дава́й ку́пимо кві́ти для ма́ми.',
+                    'Купі́мо кві́ти для ма́ми.',
+                ]
+
+          - id: lets-10
+            type: translate
+            from: uk
+            prompt: 'Ході́мо додо́му, вже пі́зно.'
+            answers:
+                [
+                    'Vamos a casa, ya es tarde.',
+                    'Vámonos a casa, ya es tarde.',
+                    'Vamos a casa, es tarde.',
+                    'Vámonos a casa, es tarde.',
+                    'Vamos para casa, ya es tarde.',
+                    'Vámonos para casa, ya es tarde.',
+                ]
+
+          - id: lets-11
+            type: choose
+            from: es
+            prompt: '¡Veamos una película!'
+            choices: ['Подиви́ся фільм!', 'Ми подиви́лися фільм!', 'Подиві́мося фільм!']
+            answer: 'Подиві́мося фільм!'
+
+          - id: lets-12
+            type: speak
+            text: 'Дава́й! Чудо́ва іде́я!'
+            translation: '¡Venga! ¡Qué buena idea!'
+            answers: ['Дава́йте! Чудо́ва іде́я!']
+
+    - id: advice
+      title: 'Mi consejo'
+      tip: 'Un consejo va a menudo con ра́джу, «te aconsejo», o ва́рто, «vale la pena», y un infinitivo: Ра́джу тобі́ відпочи́ти, «te aconsejo descansar». Ва́рто поба́чити Львів. En español, «no» cambia el imperativo por el subjuntivo («compra», «no compres»); en ucraniano cambia el aspecto: не con un imperfectivo, Не купу́й цю ку́ртку, «no compres esta chaqueta». Un perfectivo con не es un aviso: Не забу́дь па́спорт!, «¡no olvides el pasaporte!». Взя́ти з собо́ю es «llevarse», «llevar consigo».'
+      words:
+          [
+              'ра́дити',
+              'ра́джу',
+              'пора́да',
+              'пора́ду',
+              'ва́рто',
+              'купу́й',
+              'забу́дь',
+              'забу́дьте',
+              'собо́ю',
+              'парасо́лька',
+              'парасо́льку',
+              'те́плий',
+              'светр',
+              'ку́ртку',
+              'па́спорту',
+              'поспіша́ти',
+              'поспіша́й',
+              'поспіша́йте',
+          ]
+      exercises:
+          - id: advice-01
+            type: choose
+            prompt: 'Ра́джу тобі́ поба́чити цей фільм.'
+            choices: ['Te recomiendo ver esta película.', 'Ya he visto esta película.', 'No veas esta película.']
+            answer: 'Te recomiendo ver esta película.'
+
+          - id: advice-02
+            type: gap
+            text: 'Не ___ парасо́льку, бу́де дощ!'
+            translation: '¡No olvides el paraguas, va a llover!'
+            choices: ['забу́ти', 'забу́дь', 'забу́ла']
+            answers: ['забу́дь']
+
+          - id: advice-03
+            type: gap
+            text: 'Це до́рого. Не ___ цю ку́ртку!'
+            translation: 'Es caro. ¡No compres esta chaqueta!'
+            choices: ['купи́', 'ку́пиш', 'купу́й']
+            answers: ['купу́й']
+
+          - id: advice-04
+            type: match
+            pairs:
+                - ['пора́да', 'consejo']
+                - ['ва́рто', 'vale la pena']
+                - ['парасо́лька', 'paraguas']
+                - ['светр', 'jersey']
+                - ['ра́дити', 'aconsejar']
+
+          - id: advice-05
+            type: translate
+            from: uk
+            prompt: 'У Льво́ві обовʼязко́во ва́рто поба́чити старе́ мі́сто.'
+            answers:
+                [
+                    'En [Leópolis|Lviv] vale la pena ver el casco antiguo.',
+                    'En [Leópolis|Lviv] [hay que|tienes que] ver [sin falta |]el casco antiguo.',
+                    'En [Leópolis|Lviv] vale mucho la pena ver el casco antiguo.',
+                    'En [Leópolis|Lviv] [hay que|tienes que] ver [sin falta |]la ciudad vieja.',
+                    'En [Leópolis|Lviv] vale la pena ver la ciudad vieja.',
+                    'En [Leópolis|Lviv] merece la pena ver el casco antiguo.',
+                ]
+
+          - id: advice-06
+            type: translate
+            from: es
+            prompt: 'Llévate un jersey abrigado.'
+            answers: ['Візьми́ з собо́ю те́плий светр.', 'Візьми́ те́плий светр з собо́ю.']
+
+          - id: advice-07
+            type: listen
+            mode: pick
+            text: 'Яка́ твоя́ пора́да?'
+            translation: '¿Cuál es tu consejo?'
+            choices: ['Яка́ твоя́ пора́да?', 'Яка́ ва́ша пора́да?', 'Яка́ твоя́ іде́я?']
+
+          - id: advice-08
+            type: build
+            from: es
+            prompt: '¡No olvide el pasaporte!'
+            answer: 'Не забу́дьте па́спорт!'
+            distractors: ['забу́дь', 'па́спорту']
+
+          - id: advice-09
+            type: translate
+            from: es
+            prompt: 'Vale la pena probar los varéniki.'
+            answers: ['Ва́рто спро́бувати варе́ники.', 'Варе́ники ва́рто спро́бувати.']
+
+          - id: advice-10
+            type: translate
+            from: uk
+            prompt: 'Дай мені́ пора́ду, будь ла́ска.'
+            answers:
+                [
+                    'Dame un consejo, por favor.',
+                    'Por favor, dame un consejo.',
+                    'Aconséjame, por favor.',
+                    'Por favor, aconséjame.',
+                ]
+
+          - id: advice-11
+            type: choose
+            from: es
+            prompt: 'Te aconsejo descansar.'
+            choices: ['Ра́джу вам відпочи́ти.', 'Ра́джу тобі́ відпочи́ти.', 'Ра́джу тобі́ працюва́ти.']
+            answer: 'Ра́джу тобі́ відпочи́ти.'
+
+          - id: advice-12
+            type: speak
+            text: 'Не хвилю́йся і не поспіша́й.'
+            translation: 'No te preocupes y no te apresures.'
+
+    - id: recipe
+      title: 'Una receta'
+      tip: 'Las recetas tratan de ви, como un libro de cocina que dice «corte», «añada», y casi siempre con imperativos perfectivos, un paso tras otro: Нарі́жте цибу́лю, дода́йте сіль, зварі́ть карто́плю. El imperfectivo es para lo que dura un rato: Варі́ть де́сять хвили́н, «cueza diez minutos». La mayoría de las verduras son femeninas, como en español: цибу́ля, мо́рква, капу́ста, карто́пля; pero буря́к, «la remolacha», y часни́к, «el ajo», son masculinos. Карто́пля es un singular colectivo, como «la fruta»: «las patatas» se dicen карто́пля.'
+      words:
+          [
+              'реце́пт',
+              'нарі́зати',
+              'нарі́жте',
+              'дода́ти',
+              'дода́йте',
+              'дода́й',
+              'зварі́ть',
+              'звари́ти',
+              'вари́ти',
+              'варі́ть',
+              'ва́рить',
+              'посолі́ть',
+              'посоли́ти',
+              'поми́йте',
+              'поми́ти',
+              'почи́стьте',
+              'почи́стити',
+              'кастру́ля',
+              'кастру́лю',
+              'цибу́ля',
+              'цибу́лю',
+              'мо́рква',
+              'мо́ркву',
+              'буря́к',
+              'капу́ста',
+              'капу́сту',
+              'часни́к',
+              'смета́на',
+              'смета́ною',
+              'мʼя́со',
+              'покладі́ть',
+              'покла́сти',
+              'подава́ти',
+              'подава́йте',
+              'хлі́бом',
+              'потрі́бно',
+              'щоб',
+              'часнику́',
+              'бабу́син',
+              'мої́єї',
+              'не́ю',
+              'пів',
+              'кілогра́ма',
+              'мʼя́са',
+              'буряки́',
+              'мо́ркви',
+              'цибу́лина',
+              'капу́сти',
+              'карто́плини',
+              'карто́плина',
+              'о́вочі',
+              'нали́йте',
+              'нали́ти',
+              'тим ча́сом',
+              'тим',
+              'ча́сом',
+              'посма́жте',
+              'посма́жити',
+              'їх',
+              'сковорі́дка',
+              'сковорі́дці',
+              'сковорі́дки',
+              'наприкінці́',
+              'прихо́дь',
+              'залиши́ти',
+              'зро́зуміло',
+          ]
+      exercises:
+          - id: recipe-01
+            type: choose
+            prompt: 'Нарі́жте цибу́лю і мо́ркву.'
+            choices:
+                [
+                    'Lave la cebolla y la zanahoria.',
+                    'Compre una cebolla y una zanahoria.',
+                    'Pique la cebolla y la zanahoria.',
+                ]
+            answer: 'Pique la cebolla y la zanahoria.'
+
+          - id: recipe-02
+            type: gap
+            text: 'По́тім ___ сіль і цу́кор.'
+            translation: 'Luego añada sal y azúcar.'
+            choices: ['дода́йте', 'дода́ти', 'дода́й']
+            answers: ['дода́йте']
+
+          - id: recipe-03
+            type: gap
+            text: '___ карто́плю два́дцять хвили́н.'
+            translation: 'Cueza las patatas veinte minutos.'
+            choices: ['Вари́ти', 'Варі́ть', 'Ва́рить']
+            answers: ['Варі́ть']
+
+          - id: recipe-04
+            type: match
+            pairs:
+                - ['цибу́ля', 'cebolla']
+                - ['мо́рква', 'zanahoria']
+                - ['капу́ста', 'col']
+                - ['часни́к', 'ajo']
+                - ['мʼя́со', 'carne']
+
+          - id: recipe-05
+            type: translate
+            from: uk
+            prompt: 'Спо́чатку поми́йте і почи́стьте карто́плю.'
+            answers:
+                [
+                    'Primero lave y pele las [patatas|papas].',
+                    'Primero [lave y pele|lava y pela|lavad y pelad|laven y pelen] las [patatas|papas].',
+                    '[Lave y pele|Lava y pela|Lavad y pelad|Laven y pelen] primero las [patatas|papas].',
+                    'Primero [lavar y pelar|hay que lavar y pelar] las [patatas|papas].',
+                ]
+
+          - id: recipe-06
+            type: translate
+            from: es
+            prompt: 'Ponga la carne en la olla.'
+            answers: ['Покладі́ть мʼя́со в кастру́лю.', 'Покладі́ть мʼя́со у кастру́лю.']
+
+          - id: recipe-07
+            type: listen
+            mode: pick
+            text: 'Борщ подава́йте зі смета́ною.'
+            translation: 'Sirva el borsch con smetana.'
+            choices: ['Борщ подава́йте з хлі́бом.', 'Борщ варі́ть зі смета́ною.', 'Борщ подава́йте зі смета́ною.']
+
+          - id: recipe-08
+            type: build
+            from: es
+            prompt: 'Añada la col y la remolacha.'
+            answer: 'Дода́йте капу́сту і буря́к.'
+            answers: ['Дода́йте буря́к і капу́сту.']
+            distractors: ['капу́ста', 'дода́ти']
+
+          - id: recipe-09
+            type: translate
+            from: es
+            prompt: '¿Qué hace falta para el borsch?'
+            answers:
+                [
+                    'Що потрі́бно для борщу́?',
+                    'Що тре́ба для борщу́?',
+                    'Що потрі́бно, щоб приготува́ти борщ?',
+                    'Що потрі́бно на борщ?',
+                ]
+
+          - id: recipe-10
+            type: translate
+            from: uk
+            prompt: 'Посолі́ть і варі́ть ще пʼять хвили́н.'
+            answers:
+                [
+                    '[Eche sal|Sale] y cueza cinco minutos más.',
+                    '[Eche sal|Sale] y deje cocer cinco minutos más.',
+                    '[Echa sal|Sala] y cuece cinco minutos más.',
+                    '[Echad sal|Salad] y coced cinco minutos más.',
+                    '[Echen sal|Salen] y cuezan cinco minutos más.',
+                    '[Eche sal|Sale] y hierva cinco minutos más.',
+                    'Salar y cocer cinco minutos más.',
+                ]
+
+          - id: recipe-11
+            type: choose
+            from: es
+            prompt: 'ajo y smetana'
+            choices: ['часни́к і смета́на', 'цибу́ля і смета́на', 'часни́к і капу́ста']
+            answer: 'часни́к і смета́на'
+
+          - id: recipe-12
+            type: speak
+            text: 'Дода́йте тро́хи часнику́.'
+            translation: 'Añada un poco de ajo.'
+
+reading:
+    title: 'Бабу́син борщ'
+    text: |
+        Е́ммо, ось реце́пт борщу́ мої́єї бабу́сі. Вона́ ка́же, що це найкра́щий борщ у сві́ті, і я з не́ю зго́дна!
+        Що потрі́бно: пів кілогра́ма мʼя́са, два буряки́, одна́ вели́ка мо́рква, одна́ цибу́лина, три карто́плини, тро́хи капу́сти, часни́к, сіль і смета́на.
+        Спо́чатку поми́йте і почи́стьте о́вочі. Покладі́ть мʼя́со в кастру́лю, нали́йте во́ду і варі́ть годи́ну.
+        Тим ча́сом нарі́жте буря́к, мо́ркву і цибу́лю і посма́жте їх на сковорі́дці. По́тім дода́йте в кастру́лю карто́плю і капу́сту.
+        Че́рез пʼятна́дцять хвили́н дода́йте о́вочі зі сковорі́дки, посолі́ть і варі́ть ще де́сять хвили́н. Наприкінці́ дода́йте часни́к.
+        Не поспіша́йте! Пі́сля цьо́го борщ тре́ба залиши́ти на пів годи́ни. Подава́йте зі смета́ною і пампу́шками. Смачно́го!
+        Е́ммо, не хвилю́йся: це не так ва́жко, як здає́ться. Якщо́ щось не зро́зуміло, зателефону́й мені́! А ще кра́ще — прихо́дь у субо́ту, і зробі́мо борщ ра́зом.
+        Оле́на
+
+test:
+    - id: requests-test-01
+      type: choose
+      prompt: 'Не забу́дь ключі́!'
+      choices: ['¡No pierdas las llaves!', '¡No olvides las llaves!', '¡Has olvidado las llaves!']
+      answer: '¡No olvides las llaves!'
+
+    - id: requests-test-02
+      type: gap
+      text: '___, будь ла́ска, сіда́йте.'
+      translation: 'Pase, por favor, siéntese.'
+      choices: ['Захо́дь', 'Захо́дити', 'Захо́дьте']
+      answers: ['Захо́дьте']
+
+    - id: requests-test-03
+      type: translate
+      from: uk
+      prompt: 'Ра́джу вам поба́чити Карпа́ти восени́.'
+      answers:
+          [
+              'Les recomiendo ver los Cárpatos en otoño.',
+              'Le recomiendo ver los Cárpatos en otoño.',
+              'Os recomiendo ver los Cárpatos en otoño.',
+              '[Les|Le|Os] aconsejo ver los Cárpatos en otoño.',
+              '[Les|Le|Os] recomiendo que vean los Cárpatos en otoño.',
+              'Os recomiendo que veáis los Cárpatos en otoño.',
+              'Le recomiendo que vea los Cárpatos en otoño.',
+              '[Les|Le|Os] recomiendo visitar los Cárpatos en otoño.',
+          ]
+
+    - id: requests-test-04
+      type: translate
+      from: es
+      prompt: '¡Vamos al parque!'
+      answers: ['Ході́мо в парк!', 'Ході́мо до па́рку!', 'Дава́й пі́демо в парк!', 'Пі́демо в парк!']
+
+    - id: requests-test-05
+      type: gap
+      text: 'Не ___, все гара́зд.'
+      translation: 'No se preocupe, todo está bien.'
+      choices: ['хвилю́йтеся', 'хвилю́йся', 'хвилю́ються']
+      answers: ['хвилю́йтеся']
+
+    - id: requests-test-06
+      type: listen
+      mode: pick
+      text: 'Нарі́жте мʼя́со і цибу́лю.'
+      translation: 'Corte la carne y la cebolla.'
+      choices: ['Нарі́жте мо́ркву і цибу́лю.', 'Нарі́жте мʼя́со і цибу́лю.', 'Покладі́ть мʼя́со і цибу́лю.']
+
+    - id: requests-test-07
+      type: build
+      from: es
+      prompt: 'Llámame por la tarde, por favor.'
+      answer: 'Зателефону́й мені́ вве́чері, будь ла́ска.'
+      answers: ['Будь ла́ска, зателефону́й мені́ вве́чері.', 'Зателефону́й мені́, будь ла́ска, вве́чері.']
+      distractors: ['зателефону́ю', 'мене́']
+
+    - id: requests-test-08
+      type: choose
+      from: es
+      prompt: '¡Sírvanse!'
+      choices: ['Пригоща́йся!', 'Роздяга́йтеся!', 'Пригоща́йтеся!']
+      answer: 'Пригоща́йтеся!'
+
+    - id: requests-test-09
+      type: translate
+      from: uk
+      prompt: 'Не купу́й цей телефо́н, він гі́рший і доро́жчий.'
+      answers:
+          [
+              'No compres este [teléfono|móvil|celular], es peor y más caro.',
+              'No compres este [teléfono|móvil|celular], que es peor y más caro.',
+          ]
+
+    - id: requests-test-10
+      type: listen
+      mode: type
+      text: 'Візьмі́ть парасо́льку, бу́де дощ.'
+      translation: 'Llévese un paraguas, va a llover.'
+
+    - id: requests-test-11
+      type: translate
+      from: es
+      prompt: 'Añada un poco de azúcar.'
+      answers: ['Дода́йте тро́хи цу́кру.', 'Дода́йте трі́шки цу́кру.']
