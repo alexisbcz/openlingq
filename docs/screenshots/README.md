@@ -138,6 +138,30 @@ Every screen of OpenLingQ on the web, iOS and Android, captured on the project's
 |---|---|---|
 | <img src="web/93-guided-exercise-fr.png" alt="An exercise in French"> | <img src="web/94-guided-path-mobile.png" alt="Phone: a course's path"> | <img src="web/95-guided-exercise-mobile.png" alt="Phone: an exercise"> |
 
+### Levels up to C1, and courses for French and Spanish speakers
+
+Captured with [`web-levels.mjs`](web-levels.mjs) (`OLQ_URL=… node web-levels.mjs <folder> 96`) on the same throwaway database, after marking the seeded account's lessons done up to the level shown (rows of `guided_lesson_completions` with `tested_out`): `es-en` and `de-es` to unit 24, `de-en` to unit 36, `it-fr` to unit 12.
+
+| The path by level: A1 to B1 done and folded, B2 open | A B2 lesson: its tip and new words (Spanish) | A B2 exercise |
+|---|---|---|
+| <img src="web/96-guided-levels.png" alt="The path by level: A1 to B1 done and folded, B2 open"> | <img src="web/97-guided-b2-intro.png" alt="A B2 lesson: its tip and new words (Spanish)"> | <img src="web/98-guided-b2-exercise.png" alt="A B2 exercise"> |
+
+| A C1 lesson: its tip and new words (German) | A C1 exercise | Guided courses in French: the courses taught in French first |
+|---|---|---|
+| <img src="web/99-guided-c1-intro.png" alt="A C1 lesson: its tip and new words (German)"> | <img src="web/100-guided-c1-exercise.png" alt="A C1 exercise"> | <img src="web/101-guided-courses-fr.png" alt="Guided courses in French: the courses taught in French first"> |
+
+| Italian for French speakers: the path at B1 | Italian for French speakers: a B1 lesson | Italian for French speakers: an exercise |
+|---|---|---|
+| <img src="web/102-guided-path-it-fr.png" alt="Italian for French speakers: the path at B1"> | <img src="web/103-guided-it-fr-intro.png" alt="Italian for French speakers: a B1 lesson"> | <img src="web/104-guided-it-fr-exercise.png" alt="Italian for French speakers: an exercise"> |
+
+| Guided courses in Spanish: the courses taught in Spanish first | German for Spanish speakers: the path at B2 | German for Spanish speakers: a B2 lesson |
+|---|---|---|
+| <img src="web/105-guided-courses-es.png" alt="Guided courses in Spanish: the courses taught in Spanish first"> | <img src="web/106-guided-path-de-es.png" alt="German for Spanish speakers: the path at B2"> | <img src="web/107-guided-de-es-intro.png" alt="German for Spanish speakers: a B2 lesson"> |
+
+| German for Spanish speakers: an exercise |
+|---|
+| <img src="web/108-guided-de-es-exercise.png" alt="German for Spanish speakers: an exercise"> |
+
 ## iOS
 
 | Server address | Server address with an invalid address | Sign in | Choose the language you're learning |
