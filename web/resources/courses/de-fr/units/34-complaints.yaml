@@ -1,0 +1,917 @@
+id: complaints
+title: Réclamations et lettres formelles
+description: Donner des raisons et des limites dans un allemand soutenu avec aufgrund, innerhalb et bezüglich, dire ce qui se passe sans quelque chose ou au lieu de quelque chose avec ohne dass et statt dass, poser des conditions avec sofern et es sei denn, et écrire une réclamation qui obtient gain de cause.
+cefr: B2
+words:
+    - { text: aufgrund, gloss: en raison de; à cause de (avec le génitif) }
+    - { text: infolge, gloss: à la suite de; par suite de (avec le génitif) }
+    - { text: Bauarbeiten, gloss: travaux, lemma: Bauarbeit }
+    - { text: Bauarbeit, gloss: 'die Bauarbeit : les travaux (de construction)' }
+    - { text: Glatteis, gloss: 'das Glatteis : le verglas' }
+    - { text: Glatteises, gloss: du verglas, lemma: Glatteis }
+    - { text: technischen, gloss: technique (avec une terminaison), lemma: technisch }
+    - { text: technisch, gloss: technique }
+    - { text: Grundes, gloss: de la raison, lemma: Grund }
+    - { text: außerhalb, gloss: en dehors de; hors de (avec le génitif) }
+    - { text: bezüglich, gloss: concernant; au sujet de (avec le génitif) }
+    - { text: Öffnungszeiten, gloss: horaires d’ouverture, lemma: Öffnungszeit }
+    - { text: Öffnungszeit, gloss: 'die Öffnungszeit : l’horaire d’ouverture' }
+    - { text: erhalten, gloss: reçu; recevoir }
+    - { text: Werktagen, gloss: jours ouvrables (au datif), lemma: Werktag }
+    - { text: Werktag, gloss: 'der Werktag : le jour ouvrable; le jour de semaine' }
+    - { text: Stadtgebiets, gloss: du territoire de la ville, lemma: Stadtgebiet }
+    - { text: Stadtgebiet, gloss: 'das Stadtgebiet : le territoire de la ville; la commune' }
+    - { text: ohne dass, gloss: sans que (avec un autre sujet) }
+    - { text: statt dass, gloss: au lieu que (avec un autre sujet) }
+    - { text: anstatt, gloss: au lieu de }
+    - { text: sofern, gloss: pourvu que; à condition que }
+    - { text: vorausgesetzt, gloss: 'à condition (vorausgesetzt, dass … : à condition que …)' }
+    - { text: es sei denn, gloss: à moins que }
+    - { text: Ausnahme, gloss: 'die Ausnahme : l’exception' }
+    - { text: Ware, gloss: 'die Ware : la marchandise; l’article' }
+    - { text: unbenutzt, gloss: non utilisé; neuf }
+    - { text: umtauschen, gloss: échanger (un article) }
+    - { text: Beschwerde, gloss: 'die Beschwerde : la plainte; la réclamation' }
+    - { text: Reklamation, gloss: 'die Reklamation : la réclamation (pour un article défectueux)' }
+    - { text: reklamieren, gloss: faire une réclamation pour; retourner (un article défectueux) }
+    - { text: beschädigt, gloss: endommagé; abîmé }
+    - { text: Ersatz, gloss: 'der Ersatz : le remplacement; l’article de remplacement; le dédommagement' }
+    - { text: Rückerstattung, gloss: 'die Rückerstattung : le remboursement' }
+    - { text: Kaufpreises, gloss: du prix d’achat, lemma: Kaufpreis }
+    - { text: Kaufpreis, gloss: 'der Kaufpreis : le prix d’achat' }
+    - { text: Frist, gloss: 'die Frist : le délai' }
+    - { text: Kundenservice, gloss: 'der Kundenservice : le service client' }
+    - { text: Kundennummer, gloss: 'die Kundennummer : le numéro de client' }
+    - { text: Bestellnummer, gloss: 'die Bestellnummer : le numéro de commande' }
+    - { text: Sehr geehrte Damen und Herren, gloss: 'Madame, Monsieur' }
+    - { text: Esstisch, gloss: 'der Esstisch : la table de salle à manger' }
+    - { text: Eiche, gloss: 'die Eiche : le chêne' }
+    - { text: Liefertermin, gloss: 'der Liefertermin : la date de livraison' }
+    - { text: Kalenderwoche, gloss: 'die Kalenderwoche : la semaine (numérotée) de l’année' }
+    - { text: freigenommen, gloss: pris (un jour de congé) (sich freinehmen), lemma: freinehmen }
+    - { text: freinehmen, gloss: 'sich freinehmen : prendre un jour de congé' }
+    - { text: Spedition, gloss: 'die Spedition : le transporteur; l’entreprise de livraison' }
+    - { text: verschoben, gloss: reporté; décalé (verschieben), lemma: verschieben }
+    - {
+          text: Gründen,
+          gloss: 'raisons (au datif; aus … Gründen : pour des raisons …)',
+          lemma: Grund,
+          case_sensitive: true,
+      }
+    - { text: organisatorischen, gloss: d’organisation (avec une terminaison), lemma: organisatorisch }
+    - { text: organisatorisch, gloss: d’organisation; organisationnel }
+    - { text: Fahrer, gloss: 'der Fahrer : le chauffeur; le conducteur; les chauffeurs' }
+    - { text: Kratzer, gloss: 'der Kratzer : la rayure; les rayures' }
+    - { text: Tischplatte, gloss: 'die Tischplatte : le plateau de table' }
+    - { text: abgebrochen, gloss: cassé (net) (abbrechen), lemma: abbrechen }
+    - { text: abbrechen, gloss: casser (net); interrompre }
+    - { text: Fotos, gloss: photos, lemma: Foto }
+    - { text: Verpackung, gloss: 'die Verpackung : l’emballage' }
+    - { text: unbeschädigt, gloss: intact; en bon état }
+    - { text: Transport, gloss: 'der Transport : le transport' }
+    - { text: Ärger, gloss: 'der Ärger : les ennuis; la contrariété' }
+    - { text: Urlaubstage, gloss: jours de congé, lemma: Urlaubstag }
+    - { text: Urlaubstag, gloss: 'der Urlaubstag : le jour de congé' }
+    - { text: ordnungsgemäßen, gloss: en bon état; conforme (avec une terminaison), lemma: ordnungsgemäß }
+    - { text: ordnungsgemäß, gloss: en bonne et due forme; conforme; correctement }
+    - { text: ausschließlich, gloss: exclusivement; uniquement }
+    - { text: Abholung, gloss: 'die Abholung : l’enlèvement; la récupération' }
+    - { text: angemessen, gloss: approprié; raisonnable }
+    - { text: Entschädigung, gloss: 'die Entschädigung : l’indemnisation; le dédommagement' }
+    - { text: entstandenen, gloss: occasionné (avec une terminaison; entstehen), lemma: entstehen }
+    - { text: Unannehmlichkeiten, gloss: désagréments, lemma: Unannehmlichkeit }
+    - { text: Unannehmlichkeit, gloss: 'die Unannehmlichkeit : le désagrément' }
+    - { text: bedauerlicherweise, gloss: malheureusement; à regret }
+    - { text: Verbraucherzentrale, gloss: 'die Verbraucherzentrale : l’association de défense des consommateurs' }
+    - { text: wenden, gloss: 'sich wenden an : s’adresser à' }
+    - { text: Hoffmann, gloss: Hoffmann (un nom de famille) }
+    - { text: Grund, gloss: 'der Grund : la raison (aus diesem Grund : pour cette raison)' }
+    - { text: fällt, gloss: '(er, sie, es) tombe (fällt aus : est annulé)', lemma: fallen }
+    - { text: Unfälle, gloss: accidents, lemma: Unfall }
+    - { text: Flüge, gloss: vols, lemma: Flug }
+    - { text: Lieferung, gloss: 'die Lieferung : la livraison' }
+    - { text: Bestellung, gloss: 'die Bestellung : la commande' }
+    - { text: per, gloss: 'par (per E-Mail : par e-mail)' }
+    - { text: Folgendes, gloss: ce qui suit }
+    - { text: mitteilen, gloss: communiquer; informer }
+    - { text: Innenstadt, gloss: 'die Innenstadt : le centre-ville' }
+    - { text: Zentrums, gloss: du centre, lemma: Zentrum }
+    - { text: Stadtmitte, gloss: 'die Stadtmitte : le centre-ville' }
+    - { text: Werktage, gloss: jours ouvrables, lemma: Werktag }
+    - { text: verlassen, gloss: quitter (un lieu); quitté }
+    - { text: beschwerst, gloss: (du) te plains (sich beschweren), lemma: beschweren }
+    - { text: verabschieden, gloss: 'sich verabschieden : dire au revoir; prendre congé' }
+    - { text: nahmen, gloss: '(wir, sie, Sie) prîmes, prirent, prîtes', lemma: nehmen }
+    - { text: mochtest, gloss: (du) aimais, lemma: mögen }
+    - { text: Quittung, gloss: 'die Quittung : le reçu; le ticket de caisse' }
+    - { text: Ausnahmen, gloss: exceptions, lemma: Ausnahme }
+    - {
+          text: dazwischenkommt,
+          gloss: '(er, sie, es) survient; vient contrarier (dazwischenkommen)',
+          lemma: dazwischenkommen,
+      }
+    - { text: dazwischenkommen, gloss: survenir; avoir un empêchement }
+    - { text: Kaufpreisen, gloss: prix d’achat (au datif), lemma: Kaufpreis }
+    - { text: Service, gloss: 'der Service : le service' }
+    - { text: Fernseher, gloss: 'der Fernseher : la télévision; le téléviseur' }
+    - { text: einreichen, gloss: déposer; remettre }
+    - { text: Stühlen, gloss: chaises (au datif), lemma: Stuhl }
+    - { text: zehnte, gloss: dixième, number: 10 }
+    - { text: genannt, gloss: indiqué; nommé (nennen), lemma: nennen }
+    - { text: mehreren, gloss: plusieurs (avec une terminaison), lemma: mehrere }
+    - { text: mehrere, gloss: plusieurs }
+    - { text: Punkten, gloss: points (au datif), lemma: Punkt }
+    - { text: zunächst, gloss: d’abord; tout d’abord }
+    - { text: rechtzeitig, gloss: à temps }
+    - { text: extra, gloss: exprès; spécialement }
+    - { text: erhielt, gloss: '(ich, er, sie, es) reçus, reçut', lemma: erhalten }
+    - { text: Nachmittag, gloss: 'der Nachmittag : l’après-midi' }
+    - { text: verschiebe, gloss: est reporté (au discours indirect; sich verschieben), lemma: verschieben }
+    - { text: vergeblich, gloss: en vain }
+    - { text: erfuhr, gloss: '(ich, er, sie, es) appris, apprit', lemma: erfahren }
+    - { text: auf meinen Anruf hin, gloss: suite à mon appel }
+    - { text: Auspacken, gloss: 'das Auspacken : le déballage' }
+    - { text: festgestellt, gloss: constaté (feststellen), lemma: feststellen }
+    - { text: feststellen, gloss: constater }
+    - { text: tiefe, gloss: profond (avec une terminaison), lemma: tief }
+    - { text: tief, gloss: profond }
+    - { text: Schäden, gloss: dégâts; dommages, lemma: Schaden }
+    - { text: Internetseite, gloss: 'die Internetseite : le site internet' }
+    - { text: versprechen, gloss: 'promettre; (wir, sie, Sie) promettons, promettent, promettez' }
+    - { text: bisher, gloss: jusqu’à présent }
+    - { text: daher, gloss: c’est pourquoi; donc }
+    - { text: ordnungsgemäßem, gloss: en bon état (avec une terminaison), lemma: ordnungsgemäß }
+    - { text: Zustand, gloss: 'der Zustand : l’état' }
+    - { text: beschädigten, gloss: endommagés (avec une terminaison), lemma: beschädigt }
+    - { text: mitgenommen, gloss: emporté; emmené (mitnehmen), lemma: mitnehmen }
+    - { text: in der Lage, gloss: 'en mesure (in der Lage sein : être en mesure de)' }
+    - { text: erwarte, gloss: (ich) attends; exige, lemma: erwarten }
+    - { text: vollständige, gloss: complet; intégral (avec une terminaison), lemma: vollständig }
+    - { text: sowie, gloss: ainsi que }
+    - { text: auf Ihre Kosten, gloss: à vos frais }
+    - { text: angemessene, gloss: approprié; raisonnable (avec une terminaison), lemma: angemessen }
+    - { text: gerechtfertigt, gloss: 'justifié (für gerechtfertigt halten : estimer justifié)' }
+    - { text: schriftliche, gloss: écrit (avec une terminaison), lemma: schriftlich }
+    - { text: erfahren, gloss: apprendre; découvrir; vivre }
+    - { text: mitnehmen, gloss: emporter; emmener }
+    - { text: erwarten, gloss: attendre; s’attendre à }
+    - { text: Enttäuschung, gloss: 'die Enttäuschung : la déception' }
+    - { text: gewählt, gloss: choisi; élu (wählen), lemma: wählen }
+    - { text: empfohlen, gloss: recommandé (empfehlen), lemma: empfehlen }
+    - { text: hergestellt, gloss: fabriqué (herstellen), lemma: herstellen }
+    - { text: herstellen, gloss: fabriquer; produire }
+    - { text: Warteschleife, gloss: 'die Warteschleife : l’attente (au téléphone; in der Warteschleife : en attente)' }
+    - { text: weiteren, gloss: autre; supplémentaire (avec une terminaison), lemma: weitere }
+lessons:
+    - id: due-to
+      title: En raison de travaux
+      tip: 'L’allemand soutenu donne ses raisons avec des prépositions suivies du génitif, un peu comme nos « en raison de », « à la suite de ». Aufgrund, « en raison de », est la plus courante : aufgrund des Wetters, aufgrund einer technischen Störung. Infolge, « à la suite de », introduit une conséquence : infolge des Glatteises. Dank, « grâce à », est réservé aux causes heureuses, et prend le génitif ou le datif : dank deiner Hilfe. À l’oral, wegen fait le travail des trois. Pour « pour cette raison », dites aus diesem Grund, jamais aufgrund dieses Grundes.'
+      words:
+          [
+              Flüge,
+              Unfälle,
+              fällt,
+              Grund,
+              aufgrund,
+              infolge,
+              Bauarbeiten,
+              Bauarbeit,
+              Glatteis,
+              Glatteises,
+              technischen,
+              technisch,
+              Grundes,
+          ]
+      exercises:
+          - id: due-to-01
+            type: choose
+            prompt: Aufgrund von Bauarbeiten ist die Straße gesperrt.
+            choices:
+                [
+                    La route est fermée en raison de travaux.,
+                    La route est fermée malgré les travaux.,
+                    Les travaux sont fermés à cause de la route.,
+                ]
+            answer: La route est fermée en raison de travaux.
+          - id: due-to-02
+            type: gap
+            text: Aufgrund ___ technischen Störung fällt der Zug aus.
+            translation: En raison d’une panne technique, le train est supprimé.
+            choices: [einer, eine, einem]
+            answers: [einer]
+          - id: due-to-03
+            type: gap
+            text: ___ deiner Hilfe habe ich die Prüfung bestanden.
+            translation: Grâce à ton aide, j’ai réussi l’examen.
+            choices: [Dank, Trotz, Infolge]
+            answers: [Dank]
+          - id: due-to-04
+            type: match
+            pairs:
+                - [aufgrund, en raison de]
+                - [infolge, à la suite de]
+                - [dank, grâce à]
+                - [trotz, malgré]
+                - [Glatteis, le verglas]
+          - id: due-to-05
+            type: translate
+            from: de
+            prompt: Infolge des Glatteises gab es viele Unfälle.
+            answers:
+                [
+                    'À cause du verglas, il y a eu beaucoup d’accidents.',
+                    Il y a eu beaucoup d’accidents à cause du verglas.,
+                    'En raison du verglas, il y a eu beaucoup d’accidents.',
+                    'À la suite du verglas, il y a eu de nombreux accidents.',
+                    Le verglas a provoqué beaucoup d’accidents.,
+                    Le verglas a causé de nombreux accidents.,
+                    'À cause du verglas, il y a eu de nombreux accidents.',
+                    Il y a eu de nombreux accidents à cause du verglas.,
+                    'Par suite du verglas, il y a eu beaucoup d’accidents.',
+                ]
+          - id: due-to-06
+            type: translate
+            from: fr
+            prompt: En raison du mauvais temps, le concert a été annulé.
+            answers:
+                [
+                    Aufgrund des schlechten Wetters wurde das Konzert abgesagt.,
+                    'Aufgrund des [schlechten |]Wetters ist das Konzert abgesagt worden.',
+                    Aufgrund des Wetters wurde das Konzert abgesagt.,
+                    'Wegen des [schlechten |]Wetters wurde das Konzert abgesagt.',
+                    'Wegen des [schlechten |]Wetters ist das Konzert abgesagt worden.',
+                    'Das Konzert wurde aufgrund des [schlechten |]Wetters abgesagt.',
+                    'Das Konzert ist aufgrund des [schlechten |]Wetters abgesagt worden.',
+                ]
+          - id: due-to-07
+            type: build
+            from: fr
+            prompt: En raison de la grève, beaucoup de vols sont annulés.
+            answer: Aufgrund des Streiks fallen viele Flüge aus.
+            distractors: [dem, fällt]
+          - {
+                id: due-to-08,
+                type: listen,
+                mode: type,
+                text: Aufgrund einer Störung hat der Zug zwanzig Minuten Verspätung.,
+                translation: 'En raison d’une panne, le train a vingt minutes de retard.',
+            }
+          - id: due-to-09
+            type: gap
+            text: Aufgrund des schlechten ___ bleiben wir zu Hause.
+            translation: À cause du mauvais temps, nous restons à la maison.
+            answers: [Wetters]
+          - id: due-to-10
+            type: choose
+            from: fr
+            prompt: Pour cette raison, le magasin est fermé aujourd’hui. (langue soignée)
+            choices:
+                [
+                    Aufgrund dieses Grundes ist das Geschäft heute geschlossen.,
+                    Aus diesem Grund ist das Geschäft heute geschlossen.,
+                    Wegen diesem Grund ist das Geschäft heute geschlossen.,
+                ]
+            answer: Aus diesem Grund ist das Geschäft heute geschlossen.
+          - {
+                id: due-to-11,
+                type: speak,
+                text: Dank der neuen Technik geht alles viel schneller.,
+                translation: 'Grâce à la nouvelle technique, tout va beaucoup plus vite.',
+            }
+    - id: within
+      title: Sous 14 jours
+      tip: 'Innerhalb, « dans un délai de, à l’intérieur de », et außerhalb, « en dehors de », prennent le génitif : innerhalb einer Woche, außerhalb der Öffnungszeiten. Devant un nombre sans article, on ajoute von : innerhalb von 14 Tagen, « sous quatorze jours ». Bezüglich, « concernant, au sujet de », appartient à la langue des lettres et des e-mails : bezüglich Ihrer Anfrage, « suite à votre demande ». À l’oral, on dit plutôt wegen ou zu : Ich rufe wegen Ihrer Anfrage an.'
+      words:
+          [
+              Werktage,
+              Stadtmitte,
+              Zentrums,
+              Innenstadt,
+              mitteilen,
+              Folgendes,
+              per,
+              Bestellung,
+              Lieferung,
+              außerhalb,
+              bezüglich,
+              Öffnungszeiten,
+              Öffnungszeit,
+              erhalten,
+              Werktagen,
+              Werktag,
+              Stadtgebiets,
+              Stadtgebiet,
+          ]
+      exercises:
+          - id: within-01
+            type: choose
+            prompt: Sie erhalten Ihr Geld innerhalb von 14 Tagen zurück.
+            choices:
+                [
+                    Vous serez remboursé sous 14 jours.,
+                    Vous serez remboursé au bout de 14 jours.,
+                    Vous avez 14 jours pour payer.,
+                ]
+            answer: Vous serez remboursé sous 14 jours.
+          - id: within-02
+            type: gap
+            text: Außerhalb ___ Öffnungszeiten erreichen Sie uns per E-Mail.
+            translation: En dehors des horaires d’ouverture, vous pouvez nous joindre par e-mail.
+            choices: [der, die, den]
+            answers: [der]
+          - id: within-03
+            type: gap
+            text: Bitte zahlen Sie die Rechnung innerhalb ___ zehn Tagen.
+            translation: Veuillez régler la facture sous dix jours.
+            choices: [von, des, mit]
+            answers: [von]
+          - id: within-04
+            type: translate
+            from: de
+            prompt: Bezüglich Ihrer Anfrage kann ich Ihnen Folgendes mitteilen.
+            answers:
+                [
+                    '[Concernant|Suite à|En réponse à|Au sujet de] votre demande, je peux vous communiquer ce qui suit.',
+                    '[Concernant|Suite à|En réponse à|Au sujet de] votre demande, je peux vous dire ce qui suit.',
+                    '[Concernant|Suite à|En réponse à|Au sujet de] votre demande, je suis en mesure de vous communiquer ce qui suit.',
+                    '[Concernant|Suite à|En réponse à|Au sujet de] votre demande, voici ce que je peux vous dire.',
+                    '[Concernant|Suite à|En réponse à|Au sujet de] votre demande, je peux vous indiquer ce qui suit.',
+                    'En ce qui concerne votre demande, je peux vous communiquer ce qui suit.',
+                ]
+          - id: within-05
+            type: translate
+            from: fr
+            prompt: Le magasin se trouve en dehors du centre-ville.
+            answers:
+                [
+                    'Das Geschäft liegt außerhalb [der Innenstadt|des Zentrums|der Stadtmitte].',
+                    'Das Geschäft ist außerhalb [der Innenstadt|des Zentrums|der Stadtmitte].',
+                    'Der Laden [liegt|ist] außerhalb [der Innenstadt|des Zentrums|der Stadtmitte].',
+                ]
+          - id: within-06
+            type: build
+            from: fr
+            prompt: Nous répondrons sous trois jours ouvrables.
+            answer: Wir antworten innerhalb von drei Werktagen.
+            distractors: [der, Werktage]
+          - {
+                id: within-07,
+                type: listen,
+                mode: type,
+                text: Innerhalb des Stadtgebiets ist die Lieferung kostenlos.,
+                translation: 'Sur le territoire de la ville, la livraison est gratuite.',
+            }
+          - id: within-08
+            type: gap
+            text: Ich schreibe Ihnen ___ meiner Bestellung vom 3. März.
+            translation: Je vous écris au sujet de ma commande du 3 mars.
+            answers: [bezüglich, wegen]
+          - id: within-09
+            type: choose
+            from: fr
+            prompt: sous une semaine
+            choices: [innerhalb einer Woche, innerhalb eine Woche, innerhalb von einer Wochen]
+            answer: innerhalb einer Woche
+          - id: within-10
+            type: translate
+            from: fr
+            prompt: Je n’ai pas encore reçu la facture.
+            answers:
+                [
+                    Ich habe die Rechnung noch nicht erhalten.,
+                    Ich habe die Rechnung noch nicht bekommen.,
+                    'Die Rechnung habe ich noch nicht [erhalten|bekommen].',
+                ]
+          - {
+                id: within-11,
+                type: speak,
+                text: Außerhalb der Öffnungszeiten ist niemand im Büro.,
+                translation: 'En dehors des horaires d’ouverture, il n’y a personne au bureau.',
+            }
+    - id: without-that
+      title: Sans que personne s’en aperçoive
+      tip: 'Ohne zu et statt zu exigent le même sujet dans les deux parties : Er ging, ohne zu fragen, « il est parti sans demander ». Quand les sujets diffèrent, on emploie ohne dass et statt dass, verbe à la fin : Er ging, ohne dass es jemand bemerkte, « il est parti sans que personne s’en aperçoive ». Bonne nouvelle : après ohne dass, pas de subjonctif, l’indicatif suffit. Statt dass du dich beschwerst, könntest du helfen, « au lieu de te plaindre, tu pourrais aider ». Anstatt est une forme plus longue de statt, de même sens.'
+      words: [nahmen, verabschieden, beschwerst, verlassen, ohne dass, statt dass, anstatt]
+      exercises:
+          - id: without-that-01
+            type: choose
+            prompt: Er hat das Büro verlassen, ohne dass es jemand bemerkt hat.
+            choices:
+                [
+                    Il a quitté le bureau sans que personne s’en aperçoive.,
+                    Il a quitté le bureau sans voir personne.,
+                    Personne n’a quitté le bureau sans qu’il s’en aperçoive.,
+                ]
+            answer: Il a quitté le bureau sans que personne s’en aperçoive.
+          - id: without-that-02
+            type: gap
+            text: Sie hat das Geld genommen, ohne ___ fragen.
+            translation: Elle a pris l’argent sans demander.
+            choices: [zu, dass, um]
+            answers: [zu]
+          - id: without-that-03
+            type: gap
+            text: Wir haben gewartet, ohne ___ jemand gekommen ist.
+            translation: Nous avons attendu sans que personne vienne.
+            choices: [dass, zu, ob]
+            answers: [dass]
+          - id: without-that-04
+            type: translate
+            from: de
+            prompt: Statt dass du dich beschwerst, könntest du helfen.
+            answers:
+                [
+                    'Au lieu de te plaindre, tu pourrais aider.',
+                    'Au lieu de râler, tu pourrais aider.',
+                    Tu pourrais aider au lieu de te plaindre.,
+                    Tu pourrais aider au lieu de râler.,
+                    'Plutôt que de te plaindre, tu pourrais aider.',
+                    Tu pourrais aider plutôt que de te plaindre.,
+                    'Au lieu de te plaindre, tu pourrais donner un coup de main.',
+                    'Au lieu de te plaindre, tu pourrais nous aider.',
+                    'Au lieu de te plaindre, tu pourrais m’aider.',
+                    'Plutôt que te plaindre, tu pourrais aider.',
+                ]
+          - id: without-that-05
+            type: translate
+            from: fr
+            prompt: Il est parti sans dire au revoir.
+            answers:
+                [
+                    'Er ist gegangen, ohne sich zu verabschieden.',
+                    'Er ging, ohne sich zu verabschieden.',
+                    'Er ist gegangen, ohne Tschüss zu sagen.',
+                    'Er ging, ohne Tschüss zu sagen.',
+                ]
+          - id: without-that-06
+            type: build
+            from: fr
+            prompt: Le colis a été envoyé sans qu’on me prévienne.
+            answer: Das Paket wurde geschickt, ohne dass man mir Bescheid gesagt hat.
+            distractors: [zu, mich]
+          - {
+                id: without-that-07,
+                type: listen,
+                mode: type,
+                text: 'Anstatt anzurufen, hat er eine E-Mail geschrieben.',
+                translation: 'Au lieu d’appeler, il a écrit un e-mail.',
+            }
+          - id: without-that-08
+            type: gap
+            text: Statt ___ er hilft, sitzt er auf dem Sofa.
+            translation: Au lieu d’aider, il reste assis sur le canapé.
+            answers: [dass]
+          - id: without-that-09
+            type: choose
+            from: fr
+            prompt: Elle est partie sans que nous la voyions.
+            choices:
+                [
+                    'Sie ist gegangen, ohne dass wir sie gesehen haben.',
+                    'Sie ist gegangen, ohne uns zu sehen.',
+                    'Sie ist gegangen, ohne dass wir sie gesehen.',
+                ]
+            answer: Sie ist gegangen, ohne dass wir sie gesehen haben.
+          - id: without-that-10
+            type: translate
+            from: fr
+            prompt: Au lieu d’attendre, nous avons pris un taxi.
+            answers:
+                [
+                    '[Statt|Anstatt] zu warten, haben wir ein Taxi genommen.',
+                    'Wir haben ein Taxi genommen, [statt|anstatt] zu warten.',
+                    '[Statt|Anstatt] zu warten, nahmen wir ein Taxi.',
+                ]
+          - {
+                id: without-that-11,
+                type: speak,
+                text: 'Das Paket kam, ohne dass jemand zu Hause war.',
+                translation: Le colis est arrivé sans qu’il y ait personne à la maison.,
+            }
+    - id: unless
+      title: À moins que…
+      tip: 'Falls, « si, au cas où », vous le connaissez. Sofern, « pourvu que, à condition que », est plus soutenu : Sie können die Ware umtauschen, sofern sie unbenutzt ist. Vorausgesetzt, dass … veut dire la même chose : vorausgesetzt, dass Sie die Quittung haben. Là où le français exige le subjonctif, l’allemand garde l’indicatif. Es sei denn, « à moins que », ouvre une proposition principale : le verbe y vient en deuxième position, et pas de « ne » explétif : Wir kommen, es sei denn, es regnet, « nous viendrons, à moins qu’il ne pleuve ».'
+      words:
+          [
+              dazwischenkommen,
+              dazwischenkommt,
+              Ausnahmen,
+              Quittung,
+              mochtest,
+              sofern,
+              vorausgesetzt,
+              es sei denn,
+              Ausnahme,
+              Ware,
+              unbenutzt,
+              umtauschen,
+          ]
+      exercises:
+          - id: unless-01
+            type: choose
+            prompt: Wir kommen morgen, es sei denn, es regnet.
+            choices:
+                [
+                    'Nous viendrons demain, à moins qu’il ne pleuve.',
+                    'Nous viendrons demain, parce qu’il pleut.',
+                    Nous viendrons demain seulement s’il pleut.,
+                ]
+            answer: Nous viendrons demain, à moins qu’il ne pleuve.
+          - id: unless-02
+            type: gap
+            text: Sie können die Ware umtauschen, ___ sie unbenutzt ist.
+            translation: Vous pouvez échanger l’article, à condition qu’il n’ait pas été utilisé.
+            choices: [sofern, ohne dass, es sei denn]
+            answers: [sofern]
+          - id: unless-03
+            type: gap
+            text: Ich helfe dir gern, es sei denn, du ___ lieber allein arbeiten.
+            translation: Je t’aide volontiers, à moins que tu ne préfères travailler seul.
+            choices: [möchtest, möchten, mochtest]
+            answers: [möchtest]
+          - id: unless-04
+            type: match
+            pairs:
+                - [sofern, à condition que]
+                - [es sei denn, à moins que]
+                - [falls, au cas où]
+                - [Ausnahme, l’exception]
+                - [umtauschen, échanger]
+          - id: unless-05
+            type: translate
+            from: de
+            prompt: Sie bekommen Ihr Geld zurück, vorausgesetzt, dass Sie die Quittung haben.
+            answers:
+                [
+                    'Vous serez [remboursé|remboursée|remboursés], à condition que vous ayez [le ticket de caisse|le reçu|la preuve d’achat|le ticket].',
+                    'Vous serez [remboursé|remboursée|remboursés], à condition d’avoir [le ticket de caisse|le reçu|la preuve d’achat|le ticket].',
+                    'Vous serez [remboursé|remboursée|remboursés], pourvu que vous ayez [le ticket de caisse|le reçu|la preuve d’achat|le ticket].',
+                    'Vous récupérerez votre argent, à condition [que vous ayez|d’avoir] [le ticket de caisse|le reçu|la preuve d’achat|le ticket].',
+                    'Vous serez [remboursé|remboursée|remboursés] si vous avez [le ticket de caisse|le reçu|la preuve d’achat|le ticket].',
+                    'Vous êtes [remboursé|remboursée|remboursés], à condition [que vous ayez|d’avoir] [le ticket de caisse|le reçu|la preuve d’achat|le ticket].',
+                    'On vous rembourse, à condition que vous ayez [le ticket de caisse|le reçu|le ticket].',
+                ]
+          - id: unless-06
+            type: translate
+            from: fr
+            prompt: Nous commençons à huit heures, à moins que quelqu’un ne soit en retard.
+            answers:
+                [
+                    'Wir fangen um acht an, es sei denn, jemand kommt zu spät.',
+                    'Wir beginnen um acht, es sei denn, jemand kommt zu spät.',
+                    'Wir fangen um acht [Uhr |]an, es sei denn, jemand ist zu spät.',
+                    'Wir fangen um acht Uhr an, es sei denn, jemand kommt zu spät.',
+                    'Wir beginnen um acht Uhr, es sei denn, jemand kommt zu spät.',
+                ]
+          - id: unless-07
+            type: build
+            from: fr
+            prompt: Il n’y a pas d’exceptions, à moins que la cheffe ne soit d’accord.
+            answer: Es gibt keine Ausnahmen, es sei denn, die Chefin ist einverstanden.
+            distractors: [sind, ob]
+          - {
+                id: unless-08,
+                type: listen,
+                mode: type,
+                text: 'Falls Sie Fragen haben, rufen Sie uns an.',
+                translation: 'Si vous avez des questions, appelez-nous.',
+            }
+          - id: unless-09
+            type: gap
+            text: ___ nichts dazwischenkommt, sind wir um sechs da.
+            translation: Sauf imprévu, nous serons là à six heures.
+            choices: [Sofern, Es sei denn, Ohne dass]
+            answers: [Sofern]
+          - id: unless-10
+            type: choose
+            from: fr
+            prompt: J’irai à vélo, à moins qu’il ne fasse trop froid.
+            choices:
+                [
+                    'Ich fahre mit dem Rad, es sei denn, es ist zu kalt.',
+                    'Ich fahre mit dem Rad, es sei denn, es zu kalt ist.',
+                    'Ich fahre mit dem Rad, sofern es zu kalt ist.',
+                ]
+            answer: Ich fahre mit dem Rad, es sei denn, es ist zu kalt.
+          - {
+                id: unless-11,
+                type: speak,
+                text: 'Sofern die Ware unbenutzt ist, können Sie sie umtauschen.',
+                translation: 'Tant que l’article n’a pas été utilisé, vous pouvez l’échanger.',
+            }
+    - id: complaint
+      title: Une lettre de réclamation
+      tip: 'Une lettre de réclamation commence par Sehr geehrte Damen und Herren, « Madame, Monsieur », et se termine par Mit freundlichen Grüßen, sans les longues formules françaises du type « veuillez agréer… ». Dites ce qui s’est passé, puis ce que vous voulez : einen Ersatz, un article de remplacement, ou eine Rückerstattung des Kaufpreises, un remboursement. Fixez une Frist, un délai : Ich bitte Sie, mir bis zum 15. Mai zu antworten. Eine Reklamation porte sur un article défectueux ; eine Beschwerde, une plainte, peut porter sur n’importe quoi. Pour « se plaindre de », dites sich beschweren über.'
+      words:
+          [
+              weiteren,
+              Warteschleife,
+              herstellen,
+              hergestellt,
+              empfohlen,
+              gewählt,
+              Enttäuschung,
+              erwarten,
+              mitnehmen,
+              erfahren,
+              schriftliche,
+              gerechtfertigt,
+              angemessene,
+              auf Ihre Kosten,
+              sowie,
+              vollständige,
+              erwarte,
+              in der Lage,
+              mitgenommen,
+              beschädigten,
+              Zustand,
+              ordnungsgemäßem,
+              daher,
+              bisher,
+              versprechen,
+              Internetseite,
+              Schäden,
+              tief,
+              tiefe,
+              feststellen,
+              festgestellt,
+              Auspacken,
+              auf meinen Anruf hin,
+              erfuhr,
+              vergeblich,
+              verschiebe,
+              Nachmittag,
+              erhielt,
+              extra,
+              rechtzeitig,
+              zunächst,
+              Punkten,
+              mehrere,
+              mehreren,
+              genannt,
+              zehnte,
+              Stühlen,
+              einreichen,
+              Fernseher,
+              Service,
+              Kaufpreisen,
+              Beschwerde,
+              Reklamation,
+              reklamieren,
+              beschädigt,
+              Ersatz,
+              Rückerstattung,
+              Kaufpreises,
+              Kaufpreis,
+              Frist,
+              Kundenservice,
+              Kundennummer,
+              Bestellnummer,
+              Sehr geehrte Damen und Herren,
+              Esstisch,
+              Eiche,
+              Liefertermin,
+              Kalenderwoche,
+              freigenommen,
+              freinehmen,
+              Spedition,
+              verschoben,
+              Gründen,
+              organisatorischen,
+              organisatorisch,
+              Fahrer,
+              Kratzer,
+              Tischplatte,
+              abgebrochen,
+              abbrechen,
+              Fotos,
+              Verpackung,
+              unbeschädigt,
+              Transport,
+              Ärger,
+              Urlaubstage,
+              Urlaubstag,
+              ordnungsgemäßen,
+              ordnungsgemäß,
+              ausschließlich,
+              Abholung,
+              angemessen,
+              Entschädigung,
+              entstandenen,
+              Unannehmlichkeiten,
+              Unannehmlichkeit,
+              bedauerlicherweise,
+              Verbraucherzentrale,
+              wenden,
+              Hoffmann,
+          ]
+      exercises:
+          - id: complaint-01
+            type: choose
+            prompt: Die Lieferung ist leider beschädigt angekommen.
+            choices:
+                [
+                    'Malheureusement, la livraison est arrivée endommagée.',
+                    'Malheureusement, la livraison n’est pas arrivée.',
+                    'Malheureusement, la livraison est arrivée en retard.',
+                ]
+            answer: Malheureusement, la livraison est arrivée endommagée.
+          - id: complaint-02
+            type: match
+            pairs:
+                - [Beschwerde, la réclamation]
+                - [Lieferung, la livraison]
+                - [Ersatz, le remplacement]
+                - [Rückerstattung, le remboursement]
+                - [Frist, le délai]
+          - id: complaint-03
+            type: gap
+            text: Ich bitte um Rückerstattung des ___.
+            translation: Je demande le remboursement du prix d’achat.
+            choices: [Kaufpreises, Kaufpreis, Kaufpreisen]
+            answers: [Kaufpreises]
+          - id: complaint-04
+            type: translate
+            from: de
+            prompt: Ich möchte mich über Ihren Kundenservice beschweren.
+            answers:
+                [
+                    Je voudrais me plaindre de votre service client.,
+                    J’aimerais me plaindre de votre service client.,
+                    Je souhaite me plaindre de votre service client.,
+                    Je voudrais faire une réclamation concernant votre service client.,
+                    Je souhaiterais me plaindre de votre service client.,
+                    Je veux me plaindre de votre service client.,
+                    Je voudrais porter réclamation contre votre service client.,
+                    Je voudrais déposer une réclamation au sujet de votre service client.,
+                    Je voudrais me plaindre de votre service clientèle.,
+                    J’aimerais me plaindre de votre service clientèle.,
+                ]
+          - id: complaint-05
+            type: translate
+            from: fr
+            prompt: Ma commande n’est toujours pas arrivée.
+            answers:
+                [
+                    Meine Bestellung ist immer noch nicht angekommen.,
+                    'Meine Bestellung ist noch [immer |]nicht angekommen.',
+                    'Meine Bestellung ist [immer |]noch nicht da.',
+                ]
+          - id: complaint-06
+            type: build
+            from: fr
+            prompt: Veuillez m’envoyer un article de remplacement sous une semaine.
+            answer: Bitte schicken Sie mir innerhalb einer Woche einen Ersatz.
+            answers: [Bitte schicken Sie mir einen Ersatz innerhalb einer Woche.]
+            distractors: [von, eine]
+          - {
+                id: complaint-07,
+                type: listen,
+                mode: type,
+                text: Ich bin von Ihrem Service sehr enttäuscht.,
+                translation: Je suis très déçu par votre service.,
+            }
+          - id: complaint-08
+            type: gap
+            text: Ich möchte den Fernseher ___, er funktioniert nicht.
+            translation: Je voudrais retourner la télévision, elle ne marche pas.
+            answers: [reklamieren, zurückgeben, umtauschen]
+          - id: complaint-09
+            type: choose
+            from: fr
+            prompt: Veuillez agréer mes salutations distinguées (à la fin d’une lettre formelle)
+            choices: [Mit freundlichen Grüßen, Liebe Grüße, Alles Liebe]
+            answer: Mit freundlichen Grüßen
+          - id: complaint-10
+            type: translate
+            from: fr
+            prompt: Merci de me répondre avant le 15 mai.
+            answers:
+                [
+                    Bitte antworten Sie mir bis zum 15. Mai.,
+                    Bitte antworten Sie bis zum 15. Mai.,
+                    'Ich bitte Sie, mir bis zum 15. Mai zu antworten.',
+                    'Bitte antworten Sie [mir |]bis 15. Mai.',
+                ]
+          - {
+                id: complaint-11,
+                type: speak,
+                text: 'Sehr geehrte Damen und Herren, ich schreibe Ihnen bezüglich meiner Bestellung.',
+                translation: 'Madame, Monsieur, je vous écris au sujet de ma commande.',
+            }
+reading:
+    title: Beschwerde über eine Lieferung
+    text: |
+        Mia Hoffmann
+        Leipzig, 12. März
+        Beschwerde über die Lieferung meiner Bestellung (Bestellnummer 48213)
+        Sehr geehrte Damen und Herren,
+        am 2. Februar habe ich bei Ihnen einen Esstisch aus Eiche mit vier Stühlen bestellt und den Kaufpreis von 1.240 Euro sofort bezahlt. Als Liefertermin wurde mir die zehnte Kalenderwoche genannt. Ich habe Ihre Firma gewählt, weil eine Freundin Sie mir empfohlen hatte und weil Ihre Möbel in der Region hergestellt werden. Umso größer ist nun meine Enttäuschung.
+        Leider bin ich mit der Lieferung in mehreren Punkten nicht zufrieden. Zunächst wurde der Termin zweimal verschoben, ohne dass mir jemand rechtzeitig Bescheid gegeben hat. Für den ersten Termin hatte ich mir extra einen Tag freigenommen. Statt der Lieferung erhielt ich am Nachmittag eine kurze E-Mail, dass sich der Termin aus organisatorischen Gründen verschiebe. Beim zweiten Mal habe ich vergeblich bis abends gewartet. Erst auf meinen Anruf hin erfuhr ich, dass der Fahrer aufgrund einer Panne nicht kommen konnte.
+        Am 9. März wurde der Tisch schließlich geliefert. Beim Auspacken habe ich jedoch festgestellt, dass die Tischplatte mehrere tiefe Kratzer hat und an einem der Stühle ein Bein abgebrochen ist. Fotos der Schäden finden Sie im Anhang. Die Verpackung war übrigens unbeschädigt, die Schäden dürften also schon vor dem Transport entstanden sein.
+        Am 10. März habe ich Ihren Kundenservice angerufen, um die Schäden zu melden. Nach vierzig Minuten in der Warteschleife sagte man mir, ich solle eine E-Mail schreiben. Auf diese E-Mail habe ich bis heute keine Antwort erhalten, obwohl Sie eine Antwort innerhalb von 48 Stunden versprechen.
+        Ich bin von Ihrem Service sehr enttäuscht. Auf Ihrer Internetseite versprechen Sie Ihren Kunden "Möbel ohne Ärger". Bisher hat mich diese Bestellung jedoch zwei Urlaubstage und viele Nerven gekostet.
+        Ich bitte Sie daher, mir innerhalb von vierzehn Tagen einen neuen Tisch und einen neuen Stuhl in ordnungsgemäßem Zustand zu liefern, und zwar ausschließlich an einem Termin, den wir vorher gemeinsam vereinbart haben. Die beschädigten Möbel können bei der Lieferung mitgenommen werden. Sofern Sie dazu nicht in der Lage sind, erwarte ich die vollständige Rückerstattung des Kaufpreises sowie die Abholung der Möbel auf Ihre Kosten. Außerdem halte ich eine angemessene Entschädigung für die entstandenen Unannehmlichkeiten für gerechtfertigt.
+        Bitte teilen Sie mir außerdem mit, an wen ich mich bei weiteren Fragen direkt wenden kann. Ich bitte um eine schriftliche Rückmeldung bis zum 26. März. Sollte ich bis dahin keine Antwort erhalten, werde ich mich bedauerlicherweise an die Verbraucherzentrale wenden müssen.
+        Mit freundlichen Grüßen
+        Mia Hoffmann
+test:
+    - id: complaints-test-01
+      type: gap
+      text: Aufgrund ___ Streiks fallen viele Züge aus.
+      translation: En raison de la grève, beaucoup de trains sont supprimés.
+      choices: [des, dem, den]
+      answers: [des]
+    - id: complaints-test-02
+      type: choose
+      prompt: Wir kommen, es sei denn, es regnet.
+      choices:
+          ['Nous viendrons, à moins qu’il ne pleuve.', 'Nous viendrons, parce qu’il pleut.', Nous viendrons s’il pleut.]
+      answer: Nous viendrons, à moins qu’il ne pleuve.
+    - id: complaints-test-03
+      type: translate
+      from: fr
+      prompt: sous une semaine
+      answers: [Innerhalb einer Woche, Innerhalb von einer Woche]
+    - id: complaints-test-04
+      type: gap
+      text: Er ist gegangen, ohne ___ es jemand bemerkt hat.
+      translation: Il est parti sans que personne s’en aperçoive.
+      choices: [dass, zu, ob]
+      answers: [dass]
+    - id: complaints-test-05
+      type: translate
+      from: de
+      prompt: Ich bitte um Rückerstattung des Kaufpreises.
+      answers:
+          [
+              Je demande le remboursement du prix d’achat.,
+              Je sollicite le remboursement du prix d’achat.,
+              Je vous prie de me rembourser le prix d’achat.,
+              'Je voudrais être [remboursé|remboursée] du prix d’achat.',
+              'Je demande à être [remboursé|remboursée] du prix d’achat.',
+              Je demande un remboursement du prix d’achat.,
+              Merci de me rembourser le prix d’achat.,
+              Veuillez me rembourser le prix d’achat.,
+              Je demande le remboursement de l’achat.,
+          ]
+    - id: complaints-test-06
+      type: build
+      from: fr
+      prompt: En dehors des horaires d’ouverture, merci d’écrire un e-mail.
+      answer: Außerhalb der Öffnungszeiten schreiben Sie bitte eine E-Mail.
+      distractors: [die, innerhalb]
+    - {
+          id: complaints-test-07,
+          type: listen,
+          mode: type,
+          text: Die Lieferung ist beschädigt angekommen.,
+          translation: La livraison est arrivée endommagée.,
+      }
+    - id: complaints-test-08
+      type: choose
+      from: fr
+      prompt: Vous pouvez échanger l’article, à condition qu’il n’ait pas été utilisé.
+      choices:
+          [
+              'Sie können die Ware umtauschen, sofern sie unbenutzt ist.',
+              'Sie können die Ware umtauschen, es sei denn, sie ist unbenutzt.',
+              'Sie können die Ware umtauschen, ohne dass sie unbenutzt ist.',
+          ]
+      answer: Sie können die Ware umtauschen, sofern sie unbenutzt ist.
+    - id: complaints-test-09
+      type: gap
+      text: ___ deiner Hilfe haben wir es geschafft.
+      translation: Grâce à ton aide, nous avons réussi.
+      answers: [Dank]
+    - id: complaints-test-10
+      type: translate
+      from: fr
+      prompt: Je voudrais faire une réclamation.
+      answers:
+          [
+              Ich möchte mich beschweren.,
+              Ich möchte eine Beschwerde einreichen.,
+              Ich würde mich gern beschweren.,
+              Ich möchte etwas reklamieren.,
+          ]
+    - id: complaints-test-11
+      type: translate
+      from: de
+      prompt: Bezüglich Ihrer Anfrage melde ich mich morgen.
+      answers:
+          [
+              '[Concernant|Au sujet de|Suite à|En ce qui concerne] votre demande, je vous recontacte demain.',
+              '[Concernant|Au sujet de|Suite à|En ce qui concerne] votre demande, je reviens vers vous demain.',
+              'Je vous recontacte demain [concernant|au sujet de] votre demande.',
+              'Je reviens vers vous demain [concernant|au sujet de] votre demande.',
+              '[Concernant|Au sujet de|Suite à|En ce qui concerne] votre demande, je vous [répondrai|réponds|rappellerai|rappelle] demain.',
+              '[Concernant|Au sujet de|Suite à|En ce qui concerne] votre demande, je vous donnerai des nouvelles demain.',
+              '[Concernant|Au sujet de|Suite à|En ce qui concerne] votre demande, je reprendrai contact avec vous demain.',
+              'Je vous [répondrai|réponds] demain [concernant|au sujet de] votre demande.',
+          ]
+    - id: complaints-test-12
+      type: gap
+      text: Statt ___ du dich beschwerst, könntest du helfen.
+      translation: Au lieu de te plaindre, tu pourrais aider.
+      answers: [dass]
