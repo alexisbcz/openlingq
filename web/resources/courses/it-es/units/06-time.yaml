@@ -1,0 +1,680 @@
+id: time
+title: La hora y las fechas
+description: Decir la hora, cuándo abren y cierran las cosas, nombrar los días y los meses, y dar una fecha.
+cefr: A1
+
+words:
+    # Lesson clock
+    - { text: che ore sono, gloss: '¿qué hora es?' }
+    - { text: ora, gloss: hora; ahora }
+    - { text: ore, gloss: horas, lemma: ora }
+    - { text: mezzogiorno, gloss: mediodía }
+    - { text: mezzanotte, gloss: medianoche }
+    - { text: mezza, gloss: 'media (e mezza: y media)' }
+    - { text: quarto, gloss: cuarto }
+    - { text: meno, gloss: menos }
+    - { text: minuto, gloss: minuto }
+    - { text: minuti, gloss: minutos, lemma: minuto }
+    - { text: quarantacinque, gloss: cuarenta y cinco, number: 45 }
+
+    # Lesson when
+    - { text: a che ora, gloss: '¿a qué hora?' }
+    - { text: alle, gloss: 'a las (a + le: alle tre, a las tres)' }
+    - { text: all', gloss: "a la (a + l': all'una, a la una)" }
+    - { text: dalle, gloss: 'de las; desde las (da + le: dalle nove, desde las nueve)' }
+    - { text: aprire, gloss: abrir }
+    - { text: apre, gloss: abre, lemma: aprire }
+    - { text: aprono, gloss: abren, lemma: aprire }
+    - { text: chiudere, gloss: cerrar }
+    - { text: chiude, gloss: cierra, lemma: chiudere }
+    - { text: chiudono, gloss: cierran, lemma: chiudere }
+    - { text: mattina, gloss: mañana (parte del día) }
+    - { text: pomeriggio, gloss: tarde (después de comer) }
+    - { text: sera, gloss: tarde; noche (desde que oscurece) }
+    - { text: notte, gloss: noche }
+    - { text: negozi, gloss: tiendas, lemma: negozio }
+    - { text: aperto, gloss: abierto }
+    - { text: aperta, gloss: abierta, lemma: aperto }
+
+    # Lesson days
+    - { text: lunedì, gloss: lunes; el lunes }
+    - { text: martedì, gloss: martes; el martes }
+    - { text: mercoledì, gloss: miércoles; el miércoles }
+    - { text: giovedì, gloss: jueves; el jueves }
+    - { text: venerdì, gloss: viernes; el viernes }
+    - { text: sabato, gloss: sábado; el sábado }
+    - { text: domenica, gloss: domingo; el domingo }
+    - { text: oggi, gloss: hoy }
+    - { text: domani, gloss: mañana (el día siguiente) }
+    - { text: giorno, gloss: día }
+    - { text: giorni, gloss: días, lemma: giorno }
+    - { text: settimana, gloss: semana }
+    - { text: fine settimana, gloss: fin de semana }
+    - { text: fine, gloss: fin; final }
+
+    # Lesson dates
+    - { text: gennaio, gloss: enero }
+    - { text: febbraio, gloss: febrero }
+    - { text: marzo, gloss: marzo }
+    - { text: aprile, gloss: abril }
+    - { text: maggio, gloss: mayo }
+    - { text: giugno, gloss: junio }
+    - { text: luglio, gloss: julio }
+    - { text: agosto, gloss: agosto }
+    - { text: settembre, gloss: septiembre }
+    - { text: ottobre, gloss: octubre }
+    - { text: novembre, gloss: noviembre }
+    - { text: dicembre, gloss: diciembre }
+    - { text: mese, gloss: mes }
+    - { text: quando, gloss: cuándo; cuando }
+    - { text: compleanno, gloss: cumpleaños }
+
+    # Lesson leave
+    - { text: partire, gloss: salir; irse (de viaje) }
+    - { text: parto, gloss: salgo; me voy, lemma: partire }
+    - { text: parti, gloss: sales; te vas (de tú), lemma: partire }
+    - { text: parte, gloss: sale; se va; usted sale; parte (una parte), lemma: partire }
+    - { text: partiamo, gloss: salimos; nos vamos, lemma: partire }
+    - { text: partono, gloss: salen; se van, lemma: partire }
+    - { text: dormire, gloss: dormir }
+    - { text: dormo, gloss: duermo, lemma: dormire }
+    - { text: dormi, gloss: duermes (de tú), lemma: dormire }
+    - { text: dorme, gloss: duerme; usted duerme, lemma: dormire }
+    - { text: finire, gloss: terminar; acabar }
+    - { text: finisco, gloss: termino; acabo, lemma: finire }
+    - { text: finisci, gloss: terminas; acabas (de tú), lemma: finire }
+    - { text: finisce, gloss: termina; acaba; usted termina, lemma: finire }
+    - { text: finiamo, gloss: terminamos; acabamos, lemma: finire }
+    - { text: finiscono, gloss: terminan; acaban, lemma: finire }
+    - { text: treno, gloss: tren }
+    - { text: lezione, gloss: clase; lección }
+    - { text: lezioni, gloss: clases; lecciones, lemma: lezione }
+    - { text: tardi, gloss: tarde (no temprano) }
+    - { text: treni, gloss: trenes, lemma: treno }
+    - { text: arrivare, gloss: llegar }
+    - { text: arriva, gloss: llega; usted llega, lemma: arrivare }
+    - { text: tutta, gloss: toda, lemma: tutto }
+
+lessons:
+    - id: clock
+      title: ¿Qué hora es?
+      tip: >-
+          Che ore sono? se contesta como en español, con sono le y la hora: sono
+          le tre, «son las tres». La una, el mediodía y la medianoche llevan è: è
+          l'una, è mezzogiorno, è mezzanotte. Los minutos se suman con e y se
+          restan con meno: le sei e mezza, le otto meno un quarto.
+      words: [che ore sono, ora, ore, mezzogiorno, mezzanotte, mezza, quarto, meno, minuto, minuti, quarantacinque]
+      exercises:
+          - {
+                id: clock-01,
+                type: choose,
+                prompt: Sono le tre.,
+                choices: [Son las tres., Es la una., Son las tres y media.],
+                answer: Son las tres.,
+            }
+          - {
+                id: clock-02,
+                type: match,
+                pairs: [[mezzogiorno, mediodía], [mezzanotte, medianoche], [quarto, cuarto], [minuti, minutos]],
+            }
+          - { id: clock-03, type: gap, text: ___ l'una., translation: Es la una., choices: [È, Sono], answers: [È] }
+          - id: clock-04
+            type: translate
+            from: it
+            prompt: Sono le sei e mezza.
+            answers: ['Son las seis y [media|treinta].']
+          - {
+                id: clock-05,
+                type: build,
+                from: es,
+                prompt: Son las diez y cuarto.,
+                answer: Sono le dieci e un quarto.,
+                distractors: [meno, è],
+            }
+          - id: clock-06
+            type: listen
+            mode: pick
+            text: Sono le otto meno dieci.
+            translation: Son las ocho menos diez.
+            choices: [Sono le otto meno dieci., Sono le otto e dieci., Sono le dieci meno otto.]
+          - id: clock-07
+            type: translate
+            from: es
+            prompt: 'Disculpe, ¿qué hora es?'
+            answers: ['Scusi, che ore sono?', 'Scusi, che ora è?']
+          - {
+                id: clock-08,
+                type: choose,
+                from: es,
+                prompt: Es mediodía.,
+                choices: [È mezzogiorno., Sono mezzogiorno., È mezzanotte.],
+                answer: È mezzogiorno.,
+            }
+          - {
+                id: clock-09,
+                type: gap,
+                text: "Un'ora ha sessanta ___.",
+                translation: 'Una hora tiene sesenta minutos.',
+                choices: [minuti, ore],
+                answers: [minuti],
+            }
+          - {
+                id: clock-10,
+                type: translate,
+                from: es,
+                prompt: Son las cinco menos cuarto.,
+                answers: ['Sono le cinque meno un quarto.', 'Sono le quattro e quarantacinque.'],
+            }
+          - {
+                id: clock-11,
+                type: speak,
+                text: 'Che ore sono? Sono le due e mezza.',
+                translation: '¿Qué hora es? Son las dos y media.',
+            }
+
+    - id: when
+      title: ¿A qué hora?
+      tip: >-
+          A che ora? es «¿a qué hora?». «A las» es alle, a unida a le: alle nove;
+          pero all'una y a mezzogiorno. «De… a…» es dalle… alle…: dalle nove alle
+          cinque. Y «de la mañana», «de la tarde», «de la noche» son di mattina,
+          del pomeriggio, di sera, di notte: alle otto di sera. Sera es la tarde
+          desde que oscurece, lo que en español ya solemos llamar noche.
+      words:
+          [
+              a che ora,
+              alle,
+              all',
+              dalle,
+              aprire,
+              apre,
+              aprono,
+              chiudere,
+              chiude,
+              chiudono,
+              mattina,
+              pomeriggio,
+              sera,
+              notte,
+              negozi,
+              aperto,
+              aperta,
+          ]
+      exercises:
+          - {
+                id: when-01,
+                type: choose,
+                prompt: 'A che ora apre la banca?',
+                choices: ['¿A qué hora abre el banco?', '¿A qué hora cierra el banco?', '¿Dónde está el banco?'],
+                answer: '¿A qué hora abre el banco?',
+            }
+          - {
+                id: when-02,
+                type: match,
+                pairs: [[mattina, mañana], [pomeriggio, tarde], [notte, noche], [aperto, abierto]],
+            }
+          - {
+                id: when-03,
+                type: gap,
+                text: Il negozio apre ___ nove.,
+                translation: La tienda abre a las nueve.,
+                choices: [alle, a, le],
+                answers: [alle],
+            }
+          - {
+                id: when-04,
+                type: gap,
+                text: 'La scuola chiude ___.',
+                translation: 'La escuela cierra a la una.',
+                answers: ["all'una"],
+            }
+          - id: when-05
+            type: translate
+            from: it
+            prompt: La banca è aperta dalle otto alle due.
+            answers:
+                [
+                    'El banco [está abierto|abre] de [las |]ocho a [las |]dos.',
+                    'El banco [está abierto|abre] desde las ocho hasta las dos.',
+                ]
+          - {
+                id: when-06,
+                type: build,
+                from: es,
+                prompt: Las tiendas cierran a las siete de la tarde.,
+                answer: I negozi chiudono alle sette di sera.,
+                distractors: [chiude, del],
+            }
+          - id: when-07
+            type: listen
+            mode: type
+            text: Il negozio apre alle quattro del pomeriggio.
+            translation: La tienda abre a las cuatro de la tarde.
+          - id: when-08
+            type: translate
+            from: es
+            prompt: ¿A qué hora abre la escuela?
+            answers: ['A che ora apre la scuola?', 'La scuola a che ora apre?']
+          - id: when-09
+            type: choose
+            from: es
+            prompt: a mediodía
+            choices: [a mezzogiorno, alle mezzogiorno, all'mezzogiorno]
+            answer: a mezzogiorno
+          - {
+                id: when-10,
+                type: translate,
+                from: it,
+                prompt: Lavoro dalle nove alle cinque.,
+                answers:
+                    ['[Yo |]trabajo de [las |]nueve a [las |]cinco.', '[Yo |]trabajo desde las nueve hasta las cinco.'],
+            }
+          - {
+                id: when-11,
+                type: speak,
+                text: Il negozio apre alle dieci di mattina.,
+                translation: La tienda abre a las diez de la mañana.,
+            }
+
+    - id: days
+      title: Los días de la semana
+      tip: >-
+          Los días se escriben con minúscula, como en español, y son masculinos
+          salvo domenica. Pero donde el español dice «el lunes», el italiano no
+          pone artículo: lunedì, este lunes. Il lunedì es «los lunes», cada
+          semana: il sabato non lavoro, «los sábados no trabajo». Los días en -dì
+          llevan el acento al final y no cambian en plural.
+      words:
+          [
+              lunedì,
+              martedì,
+              mercoledì,
+              giovedì,
+              venerdì,
+              sabato,
+              domenica,
+              oggi,
+              domani,
+              giorno,
+              giorni,
+              settimana,
+              fine settimana,
+              fine,
+          ]
+      exercises:
+          - {
+                id: days-01,
+                type: choose,
+                prompt: Oggi è lunedì.,
+                choices: [Hoy es lunes., Mañana es lunes., Hoy es domingo.],
+                answer: Hoy es lunes.,
+            }
+          - {
+                id: days-02,
+                type: match,
+                pairs: [[martedì, martes], [giovedì, jueves], [sabato, sábado], [domenica, domingo]],
+            }
+          - {
+                id: days-03,
+                type: gap,
+                text: 'Oggi è venerdì, e domani è ___.',
+                translation: 'Hoy es viernes, y mañana es sábado.',
+                choices: [sabato, giovedì, domenica],
+                answers: [sabato],
+            }
+          - id: days-04
+            type: translate
+            from: it
+            prompt: Il sabato non lavoro.
+            answers: ['Los sábados no trabajo.', '[Yo |]no trabajo los sábados.']
+          - {
+                id: days-05,
+                type: build,
+                from: es,
+                prompt: Mañana es miércoles.,
+                answer: Domani è mercoledì.,
+                distractors: [oggi, martedì],
+            }
+          - id: days-06
+            type: listen
+            mode: pick
+            text: Il fine settimana non lavoro.
+            translation: El fin de semana no trabajo.
+            choices: [Il fine settimana non lavoro., Il fine settimana lavoro molto., La settimana non lavoro.]
+          - id: days-07
+            type: translate
+            from: es
+            prompt: ¿Qué día es hoy?
+            answers: ['Che giorno è oggi?', 'Oggi che giorno è?']
+          - {
+                id: days-08,
+                type: choose,
+                from: es,
+                prompt: los domingos,
+                choices: [la domenica, il domenica, le domenica],
+                answer: la domenica,
+            }
+          - {
+                id: days-09,
+                type: gap,
+                text: Una settimana ha sette ___.,
+                translation: Una semana tiene siete días.,
+                answers: [giorni],
+            }
+          - {
+                id: days-10,
+                type: translate,
+                from: es,
+                prompt: La escuela abre el lunes.,
+                answers: ['La scuola apre lunedì.'],
+            }
+          - {
+                id: days-11,
+                type: speak,
+                text: 'Lunedì, martedì, mercoledì, giovedì, venerdì.',
+                translation: 'Lunes, martes, miércoles, jueves, viernes.',
+            }
+
+    - id: dates
+      title: Los meses y las fechas
+      tip: >-
+          Las fechas llevan il y el número, sin «de»: il tre maggio, «el tres de
+          mayo»; il venti luglio. El primero del mes es il primo: il primo
+          gennaio. Los meses se escriben con minúscula, y «en mayo» es a maggio
+          o in maggio. Quando? es «¿cuándo?».
+      words:
+          [
+              gennaio,
+              febbraio,
+              marzo,
+              aprile,
+              maggio,
+              giugno,
+              luglio,
+              agosto,
+              settembre,
+              ottobre,
+              novembre,
+              dicembre,
+              mese,
+              quando,
+              compleanno,
+          ]
+      exercises:
+          - {
+                id: dates-01,
+                type: choose,
+                prompt: 'Il mio compleanno è il tre maggio.',
+                choices:
+                    [Mi cumpleaños es el tres de mayo., Mi cumpleaños es el tres de marzo., Mi cumpleaños es en mayo.],
+                answer: Mi cumpleaños es el tres de mayo.,
+            }
+          - {
+                id: dates-02,
+                type: match,
+                pairs: [[gennaio, enero], [aprile, abril], [luglio, julio], [ottobre, octubre]],
+            }
+          - {
+                id: dates-03,
+                type: gap,
+                text: Oggi è il ___ settembre.,
+                translation: Hoy es el primero de septiembre.,
+                choices: [primo, uno],
+                answers: [primo],
+            }
+          - id: dates-04
+            type: translate
+            from: es
+            prompt: ¿Cuándo es tu cumpleaños?
+            answers: ['Quando è il tuo compleanno?', 'Il tuo compleanno quando è?']
+          - {
+                id: dates-05,
+                type: build,
+                from: es,
+                prompt: Mi cumpleaños es en junio.,
+                answer: Il mio compleanno è a giugno.,
+                answers: [A giugno è il mio compleanno.],
+                distractors: [luglio, mia],
+            }
+          - id: dates-06
+            type: listen
+            mode: type
+            text: Oggi è il venti novembre.
+            translation: Hoy es veinte de noviembre.
+          - id: dates-07
+            type: translate
+            from: it
+            prompt: Agosto è un mese molto caldo.
+            answers: ['Agosto es un mes [muy caluroso|muy cálido|de mucho calor].']
+          - {
+                id: dates-08,
+                type: choose,
+                from: es,
+                prompt: el cinco de diciembre,
+                choices: [il cinque dicembre, la cinque dicembre, i cinque dicembre],
+                answer: il cinque dicembre,
+            }
+          - {
+                id: dates-09,
+                type: gap,
+                text: 'Gennaio, ___, marzo, aprile.',
+                translation: 'Enero, febrero, marzo, abril.',
+                answers: [febbraio],
+            }
+          - {
+                id: dates-10,
+                type: translate,
+                from: es,
+                prompt: Hoy es dos de junio.,
+                answers: ['Oggi è il due giugno.'],
+            }
+          - {
+                id: dates-11,
+                type: speak,
+                text: 'Il mio compleanno è il primo agosto.',
+                translation: Mi cumpleaños es el primero de agosto.,
+            }
+
+    - id: leave
+      title: El tren sale a las ocho
+      tip: >-
+          Los verbos en -ire terminan en -o, -i, -e, -iamo, -ite, -ono: parto,
+          parti, parte, partiamo, partite, partono. Muchos, como finire, añaden
+          -isc- en todas las formas salvo noi y voi: finisco, finisci, finisce,
+          finiamo, finite, finiscono. Partire es «salir» o «irse» de viaje: parto
+          per Roma, «salgo para Roma». Ojo al falso amigo: salire no es salir,
+          sino «subir».
+      words:
+          [
+              partire,
+              parto,
+              parti,
+              parte,
+              partiamo,
+              partono,
+              dormire,
+              dormo,
+              dormi,
+              dorme,
+              finire,
+              finisco,
+              finisci,
+              finisce,
+              finiamo,
+              finiscono,
+              treno,
+              treni,
+              lezione,
+              lezioni,
+              tardi,
+              arrivare,
+              arriva,
+              tutta,
+          ]
+      exercises:
+          - {
+                id: leave-01,
+                type: choose,
+                prompt: Il treno parte alle otto.,
+                choices: [El tren sale a las ocho., El tren llega a las ocho., El tren sale a las once.],
+                answer: El tren sale a las ocho.,
+            }
+          - {
+                id: leave-02,
+                type: match,
+                pairs: [[partire, salir], [dormire, dormir], [finire, terminar], [tardi, tarde]],
+            }
+          - {
+                id: leave-03,
+                type: gap,
+                text: La lezione ___ alle cinque.,
+                translation: La clase termina a las cinco.,
+                choices: [finisce, finisco, finiscono],
+                answers: [finisce],
+            }
+          - id: leave-04
+            type: translate
+            from: it
+            prompt: Domani parto per Roma.
+            answers:
+                [
+                    'Mañana [salgo|parto] [para|hacia] Roma.',
+                    'Mañana me voy a Roma.',
+                    '[Salgo|Parto] [para|hacia] Roma mañana.',
+                    'Me voy a Roma mañana.',
+                ]
+          - {
+                id: leave-05,
+                type: build,
+                from: es,
+                prompt: '¿Cuántas horas duermes?',
+                answer: 'Quante ore dormi?',
+                distractors: [quanti, dorme],
+            }
+          - id: leave-06
+            type: listen
+            mode: pick
+            text: Le lezioni finiscono tardi.
+            translation: Las clases terminan tarde.
+            choices: [Le lezioni finiscono tardi., La lezione finisce tardi., Le lezioni finiscono presto.]
+          - id: leave-07
+            type: translate
+            from: es
+            prompt: Termino de trabajar a las seis.
+            answers: [Finisco di lavorare alle sei., Finisco il lavoro alle sei., Io finisco di lavorare alle sei.]
+          - {
+                id: leave-08,
+                type: gap,
+                text: Noi ___ lunedì mattina.,
+                translation: Salimos el lunes por la mañana.,
+                answers: [partiamo],
+            }
+          - id: leave-09
+            type: choose
+            from: es
+            prompt: Mi abuelo duerme mucho.
+            choices: [Mio nonno dorme molto., Mio nonno dormo molto., Mio nonno dormi molto.]
+            answer: Mio nonno dorme molto.
+          - id: leave-10
+            type: translate
+            from: es
+            prompt: ¿A qué hora salen los trenes?
+            answers: ['A che ora partono i treni?', 'I treni a che ora partono?']
+          - {
+                id: leave-11,
+                type: speak,
+                text: Il treno per Milano parte alle nove e un quarto.,
+                translation: El tren para Milán sale a las nueve y cuarto.,
+            }
+
+reading:
+    title: La settimana di Elena
+    text: |
+        Elena è insegnante a Torino. Lavora da lunedì a venerdì.
+        La scuola apre alle sette e mezza e chiude alle quattro del pomeriggio. Le lezioni di Elena sono dalle otto all'una.
+        Il lunedì e il giovedì Elena finisce tardi: ha una lezione di inglese alle sei di sera.
+        Il sabato non lavora e dorme molto.
+        Oggi è venerdì, il ventidue marzo. Domani Elena parte per Milano. Il treno parte alle nove e un quarto.
+        A Milano abita sua sorella Anna. Sabato è il compleanno di Anna!
+        Domenica sera Elena parte da Milano alle otto. Il treno arriva a Torino tardi, a mezzanotte.
+        E lunedì? Lunedì mattina Elena è a scuola alle otto, come tutta la settimana.
+
+test:
+    - {
+          id: time-test-01,
+          type: choose,
+          prompt: È mezzanotte.,
+          choices: [Es medianoche., Es mediodía., Es tarde.],
+          answer: Es medianoche.,
+      }
+    - {
+          id: time-test-02,
+          type: gap,
+          text: Sono le cinque e ___.,
+          translation: Son las cinco y media.,
+          choices: [mezza, meno],
+          answers: [mezza],
+      }
+    - {
+          id: time-test-03,
+          type: translate,
+          from: es,
+          prompt: '¿A qué hora sale el tren?',
+          answers: ['A che ora parte il treno?', 'Il treno a che ora parte?'],
+      }
+    - {
+          id: time-test-04,
+          type: build,
+          from: es,
+          prompt: El banco cierra a la una.,
+          answer: "La banca chiude all'una.",
+          distractors: [alle, apre],
+      }
+    - {
+          id: time-test-05,
+          type: translate,
+          from: it,
+          prompt: Il venerdì finisco presto.,
+          answers:
+              [
+                  'Los viernes [termino|acabo|salgo] [temprano|pronto].',
+                  '[Termino|Acabo|Salgo] [temprano|pronto] los viernes.',
+              ],
+      }
+    - {
+          id: time-test-06,
+          type: listen,
+          mode: pick,
+          text: Il primo maggio.,
+          translation: El primero de mayo.,
+          choices: [Il primo maggio., Il primo marzo., Il due maggio.],
+      }
+    - {
+          id: time-test-07,
+          type: gap,
+          text: Oggi è domenica e domani è ___.,
+          translation: 'Hoy es domingo y mañana es lunes.',
+          answers: [lunedì],
+      }
+    - {
+          id: time-test-08,
+          type: choose,
+          from: es,
+          prompt: Termino a las cuatro.,
+          choices: [Finisco alle quattro., Finisce alle quattro., Finisco a quattro.],
+          answer: Finisco alle quattro.,
+      }
+    - {
+          id: time-test-09,
+          type: translate,
+          from: es,
+          prompt: Mi cumpleaños es el primero de enero.,
+          answers: [Il mio compleanno è il primo gennaio.],
+      }
+    - {
+          id: time-test-10,
+          type: listen,
+          mode: type,
+          text: 'Domani parto alle sette di mattina.',
+          translation: 'Mañana salgo a las siete de la mañana.',
+      }
