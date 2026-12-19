@@ -1,0 +1,874 @@
+id: repairs
+title: Can it be fixed?
+description: Say what has been done with the passive in the Perfekt, tell an action from a state, say what can or must be done with sich lassen, -bar and sein … zu, and take a broken kettle to a repair café.
+cefr: B2
+
+words:
+    # Lesson has-been
+    - { text: worden, gloss: 'been (participle of werden in the passive: ist gebaut worden)', lemma: werden }
+    - { text: gestohlen, gloss: stolen (stehlen), lemma: stehlen }
+    - { text: stehlen, gloss: to steal }
+    - { text: geliefert, gloss: delivered (liefern), lemma: liefern }
+    - { text: Paket, gloss: 'das Paket: parcel; package' }
+    - { text: eingeladen, gloss: invited (einladen), lemma: einladen }
+    - { text: operiert, gloss: operated on (operieren), lemma: operieren }
+    - { text: operieren, gloss: to operate (on) }
+    - { text: aufgeräumt, gloss: tidied (up) (aufräumen), lemma: aufräumen }
+    - { text: keiner, gloss: no one; nobody; none }
+
+    # Lesson is-closed
+    - { text: Achtung, gloss: 'die Achtung: attention; watch out!' }
+    - { text: besetzt, gloss: taken; occupied; engaged }
+    - { text: reserviert, gloss: reserved; booked (reservieren), lemma: reservieren }
+    - { text: ausverkauft, gloss: sold out }
+    - { text: gesperrt, gloss: closed (to traffic); blocked (sperren), lemma: sperren }
+    - { text: sperren, gloss: to close (a road); to block }
+    - { text: eingeschaltet, gloss: switched on; on (einschalten), lemma: einschalten }
+    - { text: einschalten, gloss: to switch on; to turn on }
+    - { text: Computer, gloss: 'der Computer: computer' }
+    - { text: geputzt, gloss: cleaned (putzen), lemma: putzen }
+    - { text: Geschäft, gloss: 'das Geschäft: shop; business' }
+    - { text: samstags, gloss: on Saturdays }
+    - { text: bereits, gloss: already }
+    - { text: Schnees, gloss: of the snow (der Schnee in the genitive), lemma: Schnee }
+    - { text: vorbereitet, gloss: prepared; ready (vorbereiten), lemma: vorbereiten }
+    - { text: vorbereiten, gloss: to prepare }
+
+    # Lesson can-be
+    - { text: reparierbar, gloss: repairable; can be repaired }
+    - { text: machbar, gloss: doable; feasible }
+    - { text: essbar, gloss: edible }
+    - { text: trinkbar, gloss: drinkable }
+    - { text: erreichbar, gloss: reachable; available (by phone) }
+    - { text: waschbar, gloss: washable }
+    - { text: lesbar, gloss: readable; legible }
+    - { text: unlesbar, gloss: illegible; unreadable }
+    - { text: unbezahlbar, gloss: unaffordable; priceless }
+    - { text: unbezahlt, gloss: unpaid }
+    - { text: lösen, gloss: to solve }
+    - { text: Pilze, gloss: mushrooms, lemma: Pilz }
+    - { text: Pilz, gloss: 'der Pilz: mushroom' }
+    - { text: telefonisch, gloss: by phone }
+    - { text: Schrift, gloss: 'die Schrift: handwriting; writing' }
+    - { text: Preise, gloss: prices, lemma: Preis }
+    - { text: Geduld, gloss: 'die Geduld: patience' }
+
+    # Lesson is-to-be
+    - { text: kaum, gloss: hardly; barely; scarcely }
+    - { text: abzugeben, gloss: to hand in (abgeben with zu), lemma: abgeben }
+    - { text: abgeben, gloss: to hand in; to give in }
+    - { text: Ausweis, gloss: 'der Ausweis: identity card; ID' }
+    - { text: Eingang, gloss: 'der Eingang: entrance' }
+    - { text: vorzuzeigen, gloss: to show (vorzeigen with zu), lemma: vorzeigen }
+    - { text: vorzeigen, gloss: to show (a ticket or a document) }
+    - { text: auszufüllen, gloss: to fill in (ausfüllen with zu), lemma: ausfüllen }
+    - { text: Antrag, gloss: 'der Antrag: application (einen Antrag stellen: to apply)' }
+    - { text: beachten, gloss: to follow (rules); to observe; to pay attention to }
+    - { text: schriftlich, gloss: in writing; written }
+    - { text: vollständig, gloss: complete; completely }
+    - { text: gezahlt, gloss: paid (zahlen), lemma: zahlen }
+
+    # Lesson repair-cafe
+    - { text: funktionieren, gloss: to work (of machines) }
+    - { text: funktioniert, gloss: '(er, sie, es) works; worked', lemma: funktionieren }
+    - { text: funktionierte, gloss: '(er, sie, es) worked', lemma: funktionieren }
+    - { text: funktioniere, gloss: works (in reported speech), lemma: funktionieren }
+    - { text: defekt, gloss: faulty; broken; not working }
+    - { text: Gerät, gloss: 'das Gerät: device; appliance; machine' }
+    - { text: Geräte, gloss: devices; appliances, lemma: Gerät }
+    - { text: Akku, gloss: 'der Akku: battery (that can be charged)' }
+    - { text: Kabel, gloss: 'das Kabel: cable; wire' }
+    - { text: austauschen, gloss: to replace (a part); to exchange }
+    - { text: ausgetauscht, gloss: replaced; exchanged (austauschen), lemma: austauschen }
+    - { text: ersetzen, gloss: to replace }
+    - { text: ersetzt, gloss: replaced (ersetzen), lemma: ersetzen }
+    - { text: Garantie, gloss: 'die Garantie: guarantee; warranty' }
+    - { text: Toaster, gloss: 'der Toaster: toaster' }
+    - { text: Wasserkocher, gloss: 'der Wasserkocher: kettle' }
+    - { text: Nähmaschine, gloss: 'die Nähmaschine: sewing machine' }
+    - { text: Staubsauger, gloss: 'der Staubsauger: vacuum cleaner' }
+    - { text: weggeworfen, gloss: thrown away (wegwerfen), lemma: wegwerfen }
+
+    # Reading
+    - { text: Reparaturcafé, gloss: 'das Reparaturcafé: repair café' }
+    - { text: Gartenvereins, gloss: of the gardening club (der Gartenverein in the genitive), lemma: Gartenverein }
+    - { text: Gartenverein, gloss: 'der Gartenverein: gardening club' }
+    - { text: Niederlanden, gloss: 'die Niederlande: the Netherlands (aus den Niederlanden)' }
+    - { text: kaputtes, gloss: broken (with an ending), lemma: kaputt }
+    - { text: Freiwillige, gloss: volunteers; a volunteer, lemma: Freiwilliger }
+    - { text: Freiwilliger, gloss: 'der Freiwillige, ein Freiwilliger: volunteer' }
+    - { text: Spende, gloss: 'die Spende: donation' }
+    - { text: daneben, gloss: next to it; beside it }
+    - { text: gekostet, gloss: cost (kosten), lemma: kosten }
+    - { text: halbe, gloss: 'half (with an ending; eine halbe Stunde: half an hour)', lemma: halb }
+    - { text: unterhalten, gloss: 'sich unterhalten: to talk; to chat; (also) talked' }
+    - { text: Reihe, gloss: "die Reihe: row; turn (an der Reihe sein: to be someone's turn)" }
+    - { text: pensionierter, gloss: retired (with an ending), lemma: pensioniert }
+    - { text: pensioniert, gloss: retired }
+    - { text: Elektriker, gloss: 'der Elektriker: electrician' }
+    - { text: aufgeschraubt, gloss: unscrewed; opened up (aufschrauben), lemma: aufschrauben }
+    - { text: aufschrauben, gloss: to unscrew; to open up (with a screwdriver) }
+    - { text: durchgebrannt, gloss: burnt out (durchbrennen), lemma: durchbrennen }
+    - { text: durchbrennen, gloss: to burn out; to blow (of a fuse) }
+    - { text: normalen, gloss: normal; ordinary (with an ending), lemma: normal }
+    - { text: normal, gloss: normal; ordinary }
+    - { text: Schrauben, gloss: screws, lemma: Schraube }
+    - { text: Schraube, gloss: 'die Schraube: screw' }
+    - { text: zusammengebaut, gloss: put together; assembled (zusammenbauen), lemma: zusammenbauen }
+    - { text: zusammenbauen, gloss: to put together; to assemble }
+    - { text: Angaben, gloss: 'die Angaben: figures; information (nach Angaben: according to)', lemma: Angabe }
+    - { text: Angabe, gloss: 'die Angabe: figure; piece of information; statement' }
+    - { text: etwa, gloss: about; around; roughly }
+    - { text: Drittel, gloss: 'das Drittel: third (zwei Drittel: two thirds)' }
+    - { text: Dinge, gloss: things, lemma: Ding }
+    - { text: Ding, gloss: 'das Ding: thing' }
+    - { text: Eröffnung, gloss: 'die Eröffnung: opening' }
+    - { text: gerettet, gloss: saved; rescued (retten), lemma: retten }
+    - { text: retten, gloss: to save; to rescue }
+    - { text: angenommen, gloss: accepted; taken (annehmen), lemma: annehmen }
+    - { text: annehmen, gloss: to accept; to take; to assume }
+    - { text: Kleidung, gloss: 'die Kleidung: clothes; clothing' }
+    - { text: Hosen, gloss: trousers; pants, lemma: Hose }
+    - { text: Jacken, gloss: jackets, lemma: Jacke }
+
+    - { text: einladen, gloss: to invite }
+    - { text: sonntags, gloss: on Sundays }
+    - { text: Türen, gloss: doors, lemma: Tür }
+    - { text: gesetzt, gloss: 'put; set; sat down (setzen; sich setzen: to sit down)', lemma: setzen }
+    - { text: Konzert, gloss: 'das Konzert: concert' }
+    - { text: geändert, gloss: changed (ändern), lemma: ändern }
+    - { text: vorgezeigt, gloss: shown (vorzeigen), lemma: vorzeigen }
+    - {
+          text: austauscht,
+          gloss: '(er, sie, es) replaces (austauschen, in a clause that sends the verb to the end)',
+          lemma: austauschen,
+      }
+    - { text: bringt, gloss: '(er, sie, es) brings; takes', lemma: bringen }
+    - { text: Tische, gloss: tables, lemma: Tisch }
+    - { text: Gästen, gloss: guests (in the dative), lemma: Gast }
+    - { text: großes, gloss: big; great (with an ending), lemma: groß }
+    - { text: Vereins, gloss: of the club (der Verein in the genitive), lemma: Verein }
+    - { text: tausend, gloss: thousand; a thousand, number: 1000 }
+    - { text: sitze, gloss: (ich) sit; am sitting, lemma: sitzen }
+lessons:
+    - id: has-been
+      title: It has been repaired
+      tip: >-
+          The passive in the Perfekt takes sein, the participle and worden: Das Auto ist repariert
+          worden, the car has been repaired. Worden is the participle of werden in the passive only;
+          elsewhere it is geworden: Er ist Arzt geworden. In speech the Perfekt is usual, in writing
+          the Präteritum: Das Auto wurde repariert. With war, it goes one step further back: Als ich
+          kam, war schon alles aufgeräumt worden.
+      words:
+          [einladen, worden, gestohlen, stehlen, geliefert, Paket, eingeladen, operiert, operieren, aufgeräumt, keiner]
+      exercises:
+          - id: has-been-01
+            type: choose
+            prompt: Mein Fahrrad ist gestohlen worden.
+            choices: ['My bike has been stolen.', 'My bike is being repaired.', 'I have found my bike again.']
+            answer: My bike has been stolen.
+
+          - id: has-been-02
+            type: gap
+            text: Das Paket ist gestern geliefert ___.
+            translation: The parcel was delivered yesterday.
+            choices: [worden, geworden, wurde]
+            answers: [worden]
+
+          - id: has-been-03
+            type: gap
+            text: Die Straße ___ letztes Jahr gebaut worden.
+            translation: The road was built last year.
+            choices: [ist, hat, wird]
+            answers: [ist]
+
+          - id: has-been-04
+            type: match
+            pairs:
+                - [gestohlen, stolen]
+                - [geliefert, delivered]
+                - [eingeladen, invited]
+                - [operiert, operated on]
+                - [aufgeräumt, tidied up]
+
+          - id: has-been-05
+            type: translate
+            from: de
+            prompt: Wir sind zur Hochzeit eingeladen worden.
+            answers: ['We [have been|were|got] invited to the wedding.']
+
+          - id: has-been-06
+            type: translate
+            from: en
+            prompt: The car has been repaired.
+            answers: ['Das Auto ist repariert worden.', 'Das Auto wurde repariert.']
+
+          - id: has-been-07
+            type: build
+            from: en
+            prompt: My bag has been found.
+            answer: Meine Tasche ist gefunden worden.
+            distractors: [geworden, hat]
+
+          - id: has-been-08
+            type: listen
+            mode: type
+            text: Ist die Rechnung schon bezahlt worden?
+            translation: Has the bill been paid yet?
+
+          - id: has-been-09
+            type: gap
+            text: Als wir ankamen, war das Essen schon gekocht ___.
+            translation: When we arrived, the food had already been cooked.
+            answers: [worden]
+
+          - id: has-been-10
+            type: choose
+            from: en
+            prompt: He became a doctor.
+            choices: [Er ist Arzt geworden., Er ist Arzt worden., Er hat Arzt geworden.]
+            answer: Er ist Arzt geworden.
+
+          - id: has-been-11
+            type: translate
+            from: en
+            prompt: Nobody was hurt.
+            answers: ['[Niemand|Keiner] ist verletzt worden.', '[Niemand|Keiner] wurde verletzt.']
+
+          - id: has-been-12
+            type: translate
+            from: de
+            prompt: Mein Opa ist letzte Woche operiert worden.
+            answers:
+                [
+                    'My [grandpa|grandad|grandfather] [was|has been] operated on last week.',
+                    'My [grandpa|grandad|grandfather] had [an operation|surgery] last week.',
+                ]
+
+          - id: has-been-13
+            type: speak
+            text: Das Haus ist vor zwei Jahren renoviert worden.
+            translation: The house was renovated two years ago.
+
+    - id: is-closed
+      title: Closed on Sundays
+      tip: >-
+          Sein with a participle describes a state, the result of an action: Die Tür ist
+          geschlossen, the door is closed. Werden describes the action itself: Die Tür wird
+          geschlossen, the door is being closed. Signs use the state all the time: Geöffnet,
+          Geschlossen, Besetzt, Ausverkauft. Compare Der Tisch wird reserviert, someone is booking
+          it, and Der Tisch ist reserviert, it's taken.
+      words:
+          [
+              Konzert,
+              gesetzt,
+              Türen,
+              sonntags,
+              Achtung,
+              besetzt,
+              reserviert,
+              ausverkauft,
+              gesperrt,
+              sperren,
+              eingeschaltet,
+              einschalten,
+              Computer,
+              geputzt,
+              Geschäft,
+              samstags,
+              bereits,
+              Schnees,
+              vorbereitet,
+              vorbereiten,
+          ]
+      exercises:
+          - id: is-closed-01
+            type: choose
+            prompt: Die Bäckerei ist sonntags geschlossen.
+            choices:
+                [
+                    'The bakery is closed on Sundays.',
+                    'The bakery is open on Sundays.',
+                    'The bakery is closing down on Sunday.',
+                ]
+            answer: The bakery is closed on Sundays.
+
+          - id: is-closed-02
+            type: gap
+            text: Achtung, die Türen ___ gleich geschlossen!
+            translation: Attention, the doors are about to close!
+            choices: [werden, sind, haben]
+            answers: [werden]
+
+          - id: is-closed-03
+            type: gap
+            text: Ist dieser Platz noch frei? Nein, leider ist er ___.
+            translation: Is this seat free? No, I'm afraid it's taken.
+            choices: [besetzt, gesetzt, sitzt]
+            answers: [besetzt]
+
+          - id: is-closed-04
+            type: match
+            pairs:
+                - [geöffnet, open]
+                - [geschlossen, closed]
+                - [besetzt, taken]
+                - [ausverkauft, sold out]
+                - [gesperrt, closed to traffic]
+
+          - id: is-closed-05
+            type: translate
+            from: de
+            prompt: Das Konzert ist leider ausverkauft.
+            answers:
+                [
+                    'Unfortunately the concert is sold out.',
+                    'The concert is [unfortunately |]sold out[, unfortunately|].',
+                    "I'm afraid the concert is sold out.",
+                ]
+
+          - id: is-closed-06
+            type: translate
+            from: en
+            prompt: The table is already reserved.
+            answers: ['Der Tisch ist [schon|bereits] reserviert.']
+
+          - id: is-closed-07
+            type: build
+            from: en
+            prompt: The road is closed because of the snow.
+            answer: Die Straße ist wegen des Schnees gesperrt.
+            answers: [Wegen des Schnees ist die Straße gesperrt.]
+            distractors: [wird, der]
+
+          - id: is-closed-08
+            type: listen
+            mode: type
+            text: Der Computer ist noch eingeschaltet.
+            translation: The computer is still on.
+
+          - id: is-closed-09
+            type: gap
+            text: Hier ist Rauchen ___.
+            translation: Smoking is not allowed here.
+            answers: [verboten]
+
+          - id: is-closed-10
+            type: choose
+            from: en
+            prompt: The windows are being cleaned.
+            choices: [Die Fenster werden geputzt., Die Fenster sind geputzt., Die Fenster haben geputzt.]
+            answer: Die Fenster werden geputzt.
+
+          - id: is-closed-11
+            type: translate
+            from: en
+            prompt: Is the shop open on Saturdays?
+            answers:
+                [
+                    'Ist [der Laden|das Geschäft] [am Samstag|samstags] [geöffnet|offen]?',
+                    'Hat [der Laden|das Geschäft] [am Samstag|samstags] [geöffnet|offen|auf]?',
+                ]
+
+          - id: is-closed-12
+            type: speak
+            text: 'Alles ist vorbereitet: Die Gäste können kommen.'
+            translation: 'Everything is ready: the guests can come.'
+
+    - id: can-be
+      title: That can be fixed
+      tip: >-
+          Two ways to say that something can be done, without the passive. Sich lassen with an
+          infinitive: Das lässt sich reparieren, that can be repaired; Das lässt sich nicht ändern,
+          that can't be changed. And adjectives in -bar, made from verbs: reparierbar, repairable;
+          machbar, doable; essbar, edible; erreichbar, reachable. Un- makes the opposite: unlesbar,
+          illegible; unbezahlbar, unaffordable or priceless.
+      words:
+          [
+              geändert,
+              reparierbar,
+              machbar,
+              essbar,
+              trinkbar,
+              erreichbar,
+              waschbar,
+              lesbar,
+              unlesbar,
+              unbezahlbar,
+              unbezahlt,
+              lösen,
+              Pilze,
+              Pilz,
+              telefonisch,
+              Schrift,
+              Preise,
+              Geduld,
+          ]
+      exercises:
+          - id: can-be-01
+            type: choose
+            prompt: Das lässt sich leicht reparieren.
+            choices: ['That can easily be repaired.', 'That breaks easily.', "Leave it, I'll repair it."]
+            answer: That can easily be repaired.
+
+          - id: can-be-02
+            type: gap
+            text: Das Problem ___ sich nicht lösen.
+            translation: The problem can't be solved.
+            choices: [lässt, lassen, ist]
+            answers: [lässt]
+
+          - id: can-be-03
+            type: gap
+            text: Sind diese Pilze ___?
+            translation: Are these mushrooms edible?
+            choices: [essbar, trinkbar, lesbar]
+            answers: [essbar]
+
+          - id: can-be-04
+            type: match
+            pairs:
+                - [machbar, doable]
+                - [essbar, edible]
+                - [erreichbar, reachable]
+                - [waschbar, washable]
+                - [unlesbar, illegible]
+
+          - id: can-be-05
+            type: translate
+            from: de
+            prompt: Ich bin morgen den ganzen Tag telefonisch erreichbar.
+            answers:
+                [
+                    '[Tomorrow |]I can be reached by phone [all|the whole] day[ tomorrow|].',
+                    '[Tomorrow |]you can reach me by phone [all|the whole] day[ tomorrow|].',
+                    "[Tomorrow |]I'm reachable by phone [all|the whole] day[ tomorrow|].",
+                ]
+
+          - id: can-be-06
+            type: translate
+            from: en
+            prompt: That can't be changed.
+            answers:
+                [
+                    'Das lässt sich nicht ändern.',
+                    'Das kann man nicht ändern.',
+                    'Das kann nicht geändert werden.',
+                    'Das ist nicht zu ändern.',
+                ]
+
+          - id: can-be-07
+            type: build
+            from: en
+            prompt: The window won't open.
+            answer: Das Fenster lässt sich nicht öffnen.
+            distractors: [lasst, kann]
+
+          - id: can-be-08
+            type: listen
+            mode: type
+            text: Ist das bis Freitag machbar?
+            translation: Is that doable by Friday?
+
+          - id: can-be-09
+            type: gap
+            text: Seine Schrift ist leider ___.
+            translation: Unfortunately his handwriting is illegible.
+            answers: [unlesbar]
+
+          - id: can-be-10
+            type: choose
+            from: en
+            prompt: The prices are unaffordable.
+            choices: [Die Preise sind unbezahlbar., Die Preise sind unlesbar., Die Preise sind unbezahlt.]
+            answer: Die Preise sind unbezahlbar.
+
+          - id: can-be-11
+            type: translate
+            from: en
+            prompt: Can the jacket be washed?
+            answers:
+                [
+                    'Lässt sich die Jacke waschen?',
+                    'Ist die Jacke waschbar?',
+                    'Kann man die Jacke waschen?',
+                    'Kann die Jacke gewaschen werden?',
+                ]
+
+          - id: can-be-12
+            type: speak
+            text: Mit ein bisschen Geduld lässt sich fast alles lernen.
+            translation: With a little patience you can learn almost anything.
+
+    - id: is-to-be
+      title: To be filled in by hand
+      tip: >-
+          Sein with zu and an infinitive is a short passive with a modal: something must, or can,
+          be done. Das Formular ist bis Montag abzugeben, the form must be handed in by Monday. With
+          nicht or kaum it usually means can't: Das ist nicht zu ändern, that can't be changed; Er
+          war kaum zu verstehen, he could hardly be understood. In separable verbs zu goes in the
+          middle: auszufüllen, vorzuzeigen. It belongs to notices, forms and careful speech.
+      words:
+          [
+              vorgezeigt,
+              kaum,
+              abzugeben,
+              abgeben,
+              Ausweis,
+              Eingang,
+              vorzuzeigen,
+              vorzeigen,
+              auszufüllen,
+              Antrag,
+              beachten,
+              schriftlich,
+              vollständig,
+              gezahlt,
+          ]
+      exercises:
+          - id: is-to-be-01
+            type: choose
+            prompt: Das Formular ist bis Montag abzugeben.
+            choices:
+                [
+                    'The form must be handed in by Monday.',
+                    'The form can be picked up from Monday.',
+                    'The form was handed in on Monday.',
+                ]
+            answer: The form must be handed in by Monday.
+
+          - id: is-to-be-02
+            type: gap
+            text: Die Musik war kaum zu ___.
+            translation: The music could hardly be heard.
+            choices: [hören, gehört, hört]
+            answers: [hören]
+
+          - id: is-to-be-03
+            type: gap
+            text: Der Ausweis ist am Eingang ___.
+            translation: ID must be shown at the entrance.
+            choices: [vorzuzeigen, vorzeigen, vorgezeigt]
+            answers: [vorzuzeigen]
+
+          - id: is-to-be-04
+            type: match
+            pairs:
+                - [Formular, form]
+                - [ausfüllen, to fill in]
+                - [unterschreiben, to sign]
+                - [Antrag, application]
+                - [kaum, hardly]
+
+          - id: is-to-be-05
+            type: translate
+            from: de
+            prompt: Das ist leider nicht zu ändern.
+            answers:
+                [
+                    'Unfortunately that cannot be changed.',
+                    'That cannot be changed[, unfortunately|].',
+                    "I'm afraid that cannot be changed.",
+                    "Unfortunately there's nothing [we|I|you|one] can do about [that|it].",
+                ]
+
+          - id: is-to-be-06
+            type: translate
+            from: en
+            prompt: The form must be filled in.
+            answers: ['Das Formular muss ausgefüllt werden.', 'Das Formular ist auszufüllen.']
+
+          - id: is-to-be-07
+            type: build
+            from: en
+            prompt: The rules must be followed.
+            answer: Die Regeln sind zu beachten.
+            distractors: [werden, müssen]
+
+          - id: is-to-be-08
+            type: listen
+            mode: type
+            text: Der Antrag ist schriftlich zu stellen.
+            translation: The application must be made in writing.
+
+          - id: is-to-be-09
+            type: gap
+            text: Er war am Telefon kaum zu ___.
+            translation: He could hardly be understood on the phone.
+            answers: [verstehen]
+
+          - id: is-to-be-10
+            type: choose
+            from: en
+            prompt: Nothing can be done.
+            choices: [Da ist nichts zu machen., Da ist nichts machen., Da hat nichts zu machen.]
+            answer: Da ist nichts zu machen.
+
+          - id: is-to-be-11
+            type: translate
+            from: en
+            prompt: The bill must be paid by Friday.
+            answers:
+                [
+                    'Die Rechnung ist bis Freitag zu [bezahlen|zahlen].',
+                    'Die Rechnung muss bis Freitag [bezahlt|gezahlt] werden.',
+                ]
+
+          - id: is-to-be-12
+            type: speak
+            text: Das Formular ist vollständig auszufüllen und zu unterschreiben.
+            translation: The form must be filled in completely and signed.
+
+    - id: repair-cafe
+      title: At the repair café
+      tip: >-
+          Funktionieren is to work, for machines: Der Toaster funktioniert nicht mehr. Kaputt is
+          broken in everyday speech, defekt in writing. Austauschen is to replace a part, ersetzen
+          to replace anything: Der Akku muss ausgetauscht werden. Ein Gerät is any device or
+          appliance. A repair café, ein Reparaturcafé, is where volunteers help you repair things
+          instead of throwing them away.
+      words:
+          [
+              sitze,
+              tausend,
+              Vereins,
+              großes,
+              Gästen,
+              Tische,
+              bringt,
+              austauscht,
+              funktionieren,
+              funktioniert,
+              funktionierte,
+              funktioniere,
+              defekt,
+              Gerät,
+              Geräte,
+              Akku,
+              Kabel,
+              austauschen,
+              ausgetauscht,
+              ersetzen,
+              ersetzt,
+              Garantie,
+              Toaster,
+              Wasserkocher,
+              Nähmaschine,
+              Staubsauger,
+              weggeworfen,
+              Reparaturcafé,
+              Gartenvereins,
+              Gartenverein,
+              Niederlanden,
+              kaputtes,
+              Freiwillige,
+              Freiwilliger,
+              Spende,
+              daneben,
+              gekostet,
+              halbe,
+              unterhalten,
+              Reihe,
+              pensionierter,
+              pensioniert,
+              Elektriker,
+              aufgeschraubt,
+              aufschrauben,
+              durchgebrannt,
+              durchbrennen,
+              normalen,
+              normal,
+              Schrauben,
+              Schraube,
+              zusammengebaut,
+              zusammenbauen,
+              Angaben,
+              Angabe,
+              etwa,
+              Drittel,
+              Dinge,
+              Ding,
+              Eröffnung,
+              gerettet,
+              retten,
+              angenommen,
+              annehmen,
+              Kleidung,
+              Hosen,
+              Jacken,
+          ]
+      exercises:
+          - id: repair-cafe-01
+            type: choose
+            prompt: Der Toaster funktioniert nicht mehr.
+            choices:
+                ["The toaster doesn't work any more.", 'The toaster is brand new.', 'The toaster is too expensive.']
+            answer: The toaster doesn't work any more.
+
+          - id: repair-cafe-02
+            type: match
+            pairs:
+                - [Wasserkocher, kettle]
+                - [Staubsauger, vacuum cleaner]
+                - [Akku, battery]
+                - [Kabel, cable]
+                - [Garantie, warranty]
+
+          - id: repair-cafe-03
+            type: gap
+            text: Der Akku muss ___ werden.
+            translation: The battery needs to be replaced.
+            choices: [ausgetauscht, austauschen, austauscht]
+            answers: [ausgetauscht]
+
+          - id: repair-cafe-04
+            type: translate
+            from: de
+            prompt: Das Gerät ist defekt.
+            answers:
+                [
+                    'The [device|appliance|machine] is [faulty|broken|defective].',
+                    "The [device|appliance|machine] doesn't work.",
+                ]
+
+          - id: repair-cafe-05
+            type: translate
+            from: en
+            prompt: My phone is still under warranty.
+            answers: ['Mein Handy hat noch Garantie.', 'Auf meinem Handy ist noch Garantie.']
+
+          - id: repair-cafe-06
+            type: build
+            from: en
+            prompt: Why throw it away if it can be repaired?
+            answer: Warum wegwerfen, wenn es sich reparieren lässt?
+            distractors: [lasst, wird]
+
+          - id: repair-cafe-07
+            type: listen
+            mode: type
+            text: Der Wasserkocher funktioniert seit Wochen nicht mehr.
+            translation: The kettle hasn't worked for weeks.
+
+          - id: repair-cafe-08
+            type: gap
+            text: Ich habe den alten Staubsauger ___.
+            translation: I've thrown away the old vacuum cleaner.
+            answers: [weggeworfen]
+
+          - id: repair-cafe-09
+            type: choose
+            from: en
+            prompt: The cable has to be replaced.
+            choices: [Das Kabel muss ersetzt werden., Das Kabel muss ersetzen werden., Das Kabel hat ersetzt werden.]
+            answer: Das Kabel muss ersetzt werden.
+
+          - id: repair-cafe-10
+            type: translate
+            from: en
+            prompt: The vacuum cleaner is broken.
+            answers: ['Der Staubsauger ist [kaputt|defekt].', 'Der Staubsauger funktioniert nicht.']
+
+          - id: repair-cafe-11
+            type: speak
+            text: Können Sie mir helfen? Mein Toaster funktioniert nicht.
+            translation: Can you help me? My toaster isn't working.
+
+reading:
+    title: Reparieren statt wegwerfen
+    text: |
+        Jeden ersten Samstag im Monat wird der Raum des Gartenvereins in unserer Straße zur Werkstatt. Dann ist dort das Reparaturcafé geöffnet. Die Idee kommt aus den Niederlanden: Wer ein kaputtes Gerät hat, bringt es mit, und Freiwillige versuchen zusammen mit ihm, es zu reparieren. Bezahlt werden muss nichts, aber über eine Spende freut sich der Verein.
+        Als ich letzten Samstag kam, waren schon alle Tische besetzt. Auf einem lag ein Toaster, auf dem nächsten eine alte Nähmaschine, daneben ein Staubsauger. Ich hatte meinen Wasserkocher dabei, der seit Wochen nicht mehr funktionierte. Ein neuer hätte nur zwanzig Euro gekostet, aber ich wollte wissen, ob er sich noch reparieren lässt.
+        Ich musste eine halbe Stunde warten. In der Zeit habe ich Kuchen gegessen und mich mit den anderen Gästen unterhalten. Eine junge Frau erzählte, ihr Handy sei vor einem Jahr hier repariert worden und funktioniere seitdem ohne Probleme. "Im Geschäft hat man mir gesagt, das sei nicht zu reparieren", sagte sie. "Hier wurde der Akku in zehn Minuten ausgetauscht."
+        Dann war ich an der Reihe. Herr Becker, ein pensionierter Elektriker, hat den Wasserkocher aufgeschraubt und mir alles erklärt. "Sehen Sie, dieses Kabel ist durchgebrannt", sagte er. "Das ist kein großes Problem. Viele Geräte sind heute so gebaut, dass sie sich kaum öffnen lassen. Ihrer ist zum Glück noch mit normalen Schrauben zusammengebaut worden." Nach zwanzig Minuten war das Kabel ersetzt, und der Wasserkocher funktionierte wieder. Ich war richtig stolz, weil ich selbst mitgeholfen hatte.
+        Nicht alles ist reparierbar. Manchmal fehlt ein Ersatzteil, manchmal ist ein Gerät einfach zu alt. Aber nach Angaben des Vereins werden etwa zwei Drittel der Dinge, die gebracht werden, wieder repariert. Seit der Eröffnung vor drei Jahren sind so mehr als tausend Geräte vor dem Müll gerettet worden.
+        Für Herrn Becker geht es nicht nur um die Umwelt. "Die Leute lernen, dass man Dinge nicht sofort wegwerfen muss", sagt er. "Und ich sitze nicht allein zu Hause. Für mich ist das hier wie ein Verein, nur ohne Fußball."
+        Das nächste Reparaturcafé ist am ersten Samstag im Dezember. Fahrräder werden leider nicht angenommen, weil der Raum zu klein ist. Kleidung kann aber gebracht werden: Für Hosen und Jacken steht eine Nähmaschine zur Verfügung.
+        Mia
+
+test:
+    - id: repairs-test-01
+      type: gap
+      text: Mein Auto ist gestern repariert ___.
+      translation: My car was repaired yesterday.
+      choices: [worden, geworden, werden]
+      answers: [worden]
+
+    - id: repairs-test-02
+      type: choose
+      prompt: Der Laden ist heute geschlossen.
+      choices: ['The shop is closed today.', 'The shop is being closed down today.', 'The shop opens today.']
+      answer: The shop is closed today.
+
+    - id: repairs-test-03
+      type: translate
+      from: en
+      prompt: My bike has been stolen.
+      answers:
+          [
+              'Mein Fahrrad ist gestohlen worden.',
+              'Mein [Fahrrad|Rad] wurde gestohlen.',
+              'Mein Rad ist gestohlen worden.',
+          ]
+
+    - id: repairs-test-04
+      type: gap
+      text: Das lässt sich leider nicht ___.
+      translation: Unfortunately that can't be changed.
+      answers: [ändern]
+
+    - id: repairs-test-05
+      type: translate
+      from: de
+      prompt: Der Antrag ist bis Freitag abzugeben.
+      answers:
+          [
+              'The application must be handed in by Friday.',
+              'The application [has to|needs to|is to] be [handed|sent] in by Friday.',
+          ]
+
+    - id: repairs-test-06
+      type: build
+      from: en
+      prompt: The concert is sold out.
+      answer: Das Konzert ist ausverkauft.
+      distractors: [wird, verkauft]
+
+    - id: repairs-test-07
+      type: listen
+      mode: type
+      text: Der Akku ist schon ausgetauscht worden.
+      translation: The battery has already been replaced.
+
+    - id: repairs-test-08
+      type: choose
+      from: en
+      prompt: Is that doable?
+      choices: ['Ist das machbar?', 'Ist das essbar?', 'Ist das lesbar?']
+      answer: Ist das machbar?
+
+    - id: repairs-test-09
+      type: gap
+      text: Der Ausweis ist am Eingang ___.
+      translation: ID must be shown at the entrance.
+      choices: [vorzuzeigen, vorgezeigt, zeigen]
+      answers: [vorzuzeigen]
+
+    - id: repairs-test-10
+      type: translate
+      from: en
+      prompt: The kettle isn't working.
+      answers: ['Der Wasserkocher funktioniert nicht.', 'Der Wasserkocher ist [kaputt|defekt].']
+
+    - id: repairs-test-11
+      type: translate
+      from: de
+      prompt: Niemand ist verletzt worden.
+      answers: ['[Nobody|No one] was [hurt|injured].', '[Nobody|No one] has been [hurt|injured].']
+
+    - id: repairs-test-12
+      type: gap
+      text: Die Straße ist wegen des Schnees ___.
+      translation: The road is closed because of the snow.
+      choices: [gesperrt, besetzt, ausverkauft]
+      answers: [gesperrt]
