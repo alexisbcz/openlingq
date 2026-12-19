@@ -1,0 +1,603 @@
+id: food
+title: Manger et boire
+description: Nommer les aliments et les boissons, dire ce qu’on aime et commander au café.
+cefr: A1
+
+words:
+    # Lesson food-words
+    - { text: comida, gloss: nourriture ; repas ; déjeuner }
+    - { text: pan, gloss: pain }
+    - { text: queso, gloss: fromage }
+    - { text: carne, gloss: viande }
+    - { text: pollo, gloss: poulet }
+    - { text: pescado, gloss: poisson (à manger) }
+    - { text: fruta, gloss: fruit ; fruits }
+    - { text: manzana, gloss: pomme }
+    - { text: manzanas, gloss: pommes, lemma: manzana }
+    - { text: ensalada, gloss: salade (le plat) }
+    - { text: arroz, gloss: riz }
+    - { text: huevo, gloss: œuf }
+    - { text: huevos, gloss: œufs, lemma: huevo }
+
+    # Lesson want
+    - { text: querer, gloss: vouloir ; aimer (une personne) }
+    - { text: quiero, gloss: je veux ; je voudrais, lemma: querer }
+    - { text: quieres, gloss: tu veux, lemma: querer }
+    - { text: quiere, gloss: il veut ; elle veut ; vous voulez (usted), lemma: querer }
+    - { text: quieren, gloss: ils veulent ; elles veulent ; vous voulez (ustedes), lemma: querer }
+    - { text: por favor, gloss: s’il vous plaît ; s’il te plaît }
+    - { text: por, gloss: pour ; par }
+    - { text: favor, gloss: faveur ; service }
+    - { text: agua, gloss: 'eau (féminin, mais el agua)' }
+    - { text: café, gloss: café }
+    - { text: leche, gloss: 'lait (féminin, la leche)' }
+    - { text: té, gloss: thé }
+    - { text: jugo, gloss: jus (en Amérique latine) }
+    - { text: zumo, gloss: jus (en Espagne) }
+    - { text: naranja, gloss: orange }
+    - { text: con, gloss: avec }
+    - { text: sin, gloss: sans }
+    - { text: azúcar, gloss: sucre }
+
+    # Lesson like
+    - { text: gustar, gloss: 'plaire (me gusta, j’aime)' }
+    - { text: gusta, gloss: 'plaît (me gusta, j’aime)', lemma: gustar }
+    - { text: gustan, gloss: 'plaisent (me gustan, je les aime)', lemma: gustar }
+    - { text: me gusta, gloss: j’aime (une chose) }
+    - { text: te gusta, gloss: tu aimes }
+    - { text: le gusta, gloss: il aime ; elle aime ; vous aimez (usted) }
+    - { text: le, gloss: lui ; vous (usted) }
+    - { text: a, gloss: à }
+    - { text: mí, gloss: 'moi (après a, para, de)' }
+    - { text: nada, gloss: rien ; pas du tout }
+    - { text: chocolate, gloss: chocolat }
+
+    # Lesson eat
+    - { text: comer, gloss: manger ; déjeuner }
+    - { text: como, gloss: je mange ; comme, lemma: comer }
+    - { text: comes, gloss: tu manges, lemma: comer }
+    - { text: come, gloss: il mange ; elle mange ; vous mangez (usted), lemma: comer }
+    - { text: beber, gloss: boire }
+    - { text: bebo, gloss: je bois, lemma: beber }
+    - { text: bebes, gloss: tu bois, lemma: beber }
+    - { text: bebe, gloss: il boit ; elle boit ; vous buvez (usted), lemma: beber }
+    - { text: mucha, gloss: beaucoup de (avec un nom féminin), lemma: mucho }
+    - { text: poco, gloss: peu ; pas beaucoup }
+
+    # Lesson cafe
+    - { text: cuenta, gloss: addition (au restaurant) ; compte }
+    - { text: para, gloss: pour }
+    - { text: algo, gloss: quelque chose }
+    - { text: algo más, gloss: 'autre chose ? ; quelque chose d’autre' }
+    - { text: nada más, gloss: rien d’autre ; c’est tout }
+    - { text: aquí, gloss: ici }
+    - { text: aquí tiene, gloss: voilà ; tenez (usted) }
+    - { text: tienen, gloss: ils ont ; elles ont ; vous avez (ustedes), lemma: tener }
+    - { text: claro, gloss: bien sûr }
+    - { text: vaso, gloss: verre (pour boire) }
+    - { text: taza, gloss: tasse }
+
+lessons:
+    - id: food-words
+      title: Du pain, du fromage et des fruits
+      tip: >-
+          L’espagnol n’a pas d’article partitif : là où le français dit « du pain » ou « de l’eau », il ne
+          met rien. Tengo pan y queso, « j’ai du pain et du fromage ». Les noms en -o sont en général
+          masculins et ceux en -a féminins, mais le genre ne suit pas toujours le français : apprenez chaque
+          nom avec son article, el pan, la carne, el arroz. Le pluriel ajoute -s après une voyelle : las
+          manzanas, los huevos.
+      words: [comida, pan, queso, carne, pollo, pescado, fruta, manzana, manzanas, ensalada, arroz, huevo, huevos]
+      exercises:
+          - id: food-words-01
+            type: choose
+            prompt: el pan
+            choices: [le pain, le fromage, la viande]
+            answer: le pain
+
+          - id: food-words-02
+            type: match
+            pairs:
+                - [pan, pain]
+                - [queso, fromage]
+                - [carne, viande]
+                - [pescado, poisson]
+                - [fruta, fruit]
+
+          - id: food-words-03
+            type: gap
+            text: Es ___ manzana.
+            translation: C’est une pomme.
+            choices: [una, un]
+            answers: [una]
+
+          - id: food-words-04
+            type: choose
+            from: fr
+            prompt: le riz
+            choices: [el arroz, la arroz, los arroz]
+            answer: el arroz
+
+          - id: food-words-05
+            type: listen
+            mode: pick
+            text: El pollo y el arroz.
+            translation: Le poulet et le riz.
+            choices: [El pollo y el arroz., El pescado y el arroz., El pollo y la ensalada.]
+
+          - id: food-words-06
+            type: translate
+            from: es
+            prompt: Tengo pan y queso.
+            answers: ['J’ai du pain et du fromage.']
+
+          - id: food-words-07
+            type: build
+            from: fr
+            prompt: Ma mère a des pommes.
+            answer: Mi madre tiene manzanas.
+            distractors: [manzana, tengo]
+
+          - id: food-words-08
+            type: match
+            pairs:
+                - [manzana, pomme]
+                - [huevo, œuf]
+                - [arroz, riz]
+                - [pollo, poulet]
+                - [ensalada, salade]
+
+          - id: food-words-09
+            type: translate
+            from: fr
+            prompt: J’ai deux œufs.
+            answers: ['[Yo |]tengo dos huevos.']
+
+          - id: food-words-10
+            type: gap
+            text: Tengo tres ___.
+            translation: J’ai trois pommes.
+            answers: [manzanas]
+
+          - id: food-words-11
+            type: speak
+            text: Pan, queso y fruta.
+            translation: Du pain, du fromage et des fruits.
+
+    - id: want
+      title: Un café, s’il vous plaît
+      tip: >-
+          Quiero, « je veux », sert à commander, et por favor le rend poli : Quiero un café, por favor. Il
+          sonne moins sec que « je veux » en français, plutôt comme « je voudrais ». Agua est féminin mais
+          prend el : el agua. Attention aussi à la leche, féminin là où le français dit « le lait ». Ce
+          cours dit jugo pour le jus, comme en Amérique latine ; en Espagne on dit zumo, et les deux sont
+          acceptés.
+      words:
+          [
+              querer,
+              quiero,
+              quieres,
+              quiere,
+              quieren,
+              por favor,
+              por,
+              favor,
+              agua,
+              café,
+              leche,
+              té,
+              jugo,
+              zumo,
+              naranja,
+              con,
+              sin,
+              azúcar,
+          ]
+      exercises:
+          - id: want-01
+            type: choose
+            prompt: Quiero un café, por favor.
+            choices: ['Je voudrais un café, s’il vous plaît.', 'J’ai un café, s’il vous plaît.', 'Tu veux un café ?']
+            answer: Je voudrais un café, s’il vous plaît.
+
+          - id: want-02
+            type: match
+            pairs:
+                - [quiero, je veux]
+                - [quieres, tu veux]
+                - [agua, eau]
+                - [leche, lait]
+                - [té, thé]
+
+          - id: want-03
+            type: gap
+            text: ¿___ un té?
+            translation: Tu veux un thé ?
+            choices: [Quieres, Quiero, Quiere]
+            answers: [Quieres]
+
+          - id: want-04
+            type: translate
+            from: es
+            prompt: Un café con leche, por favor.
+            answers: ['Un [café au lait|café crème|crème|café avec du lait], [s’il vous plaît|s’il te plaît].']
+
+          - id: want-05
+            type: build
+            from: fr
+            prompt: Je voudrais de l’eau, s’il vous plaît.
+            answer: Quiero agua, por favor.
+            answers: ['Por favor, quiero agua.']
+            distractors: [quieres, leche]
+
+          - id: want-06
+            type: listen
+            mode: type
+            text: Un té sin azúcar.
+            translation: Un thé sans sucre.
+
+          - id: want-07
+            type: translate
+            from: fr
+            prompt: Tu veux du jus ?
+            answers: ['¿[Tú |]quieres [jugo|zumo|un jugo|un zumo]?']
+
+          - id: want-08
+            type: choose
+            from: fr
+            prompt: du jus d’orange
+            choices: [jugo de naranja, naranja de jugo, leche de naranja]
+            answer: jugo de naranja
+
+          - id: want-09
+            type: gap
+            text: Quiero un café ___ azúcar.
+            translation: Je voudrais un café sans sucre.
+            answers: [sin]
+
+          - id: want-10
+            type: translate
+            from: es
+            prompt: Ana quiere agua.
+            answers: ['Ana [veut|voudrait] de l’eau.']
+
+          - id: want-11
+            type: speak
+            text: Un jugo de naranja, por favor.
+            translation: Un jus d’orange, s’il vous plaît.
+
+    - id: like
+      title: J’aime le chocolat
+      tip: >-
+          Gustar se construit comme « plaire » : me gusta el café, c’est « le café me plaît ». Le verbe
+          s’accorde donc avec la chose aimée : gusta pour une seule, gustan pour plusieurs (me gustan las
+          manzanas, « les pommes me plaisent »). Et l’article reste, comme en français : me gusta el queso,
+          « j’aime le fromage ».
+      words: [gustar, gusta, gustan, me gusta, te gusta, le gusta, le, a, mí, nada, chocolate]
+      exercises:
+          - id: like-01
+            type: choose
+            prompt: Me gusta el chocolate.
+            choices: [J’aime le chocolat., Je veux du chocolat., Tu aimes le chocolat.]
+            answer: J’aime le chocolat.
+
+          - id: like-02
+            type: gap
+            text: Me ___ las manzanas.
+            translation: J’aime les pommes.
+            choices: [gustan, gusta]
+            answers: [gustan]
+
+          - id: like-03
+            type: translate
+            from: es
+            prompt: ¿Te gusta el pescado?
+            answers: ['[Tu aimes|Aimes-tu|Est-ce que tu aimes] le poisson ?']
+
+          - id: like-04
+            type: match
+            pairs:
+                - [me gusta, j’aime]
+                - [te gusta, tu aimes]
+                - [le gusta, il aime]
+                - [nada, rien]
+
+          - id: like-05
+            type: build
+            from: fr
+            prompt: Je n’aime pas le lait.
+            answer: No me gusta la leche.
+            distractors: [gustan, el]
+
+          - id: like-06
+            type: listen
+            mode: pick
+            text: A mi padre le gusta el café.
+            translation: Mon père aime le café.
+            choices: [A mi padre le gusta el café., A mi madre le gusta el café., A mi padre le gusta el té.]
+
+          - id: like-07
+            type: translate
+            from: fr
+            prompt: J’aime le fromage.
+            answers: ['[A mí |]me gusta el queso.']
+
+          - id: like-08
+            type: choose
+            from: fr
+            prompt: Elle aime le poisson.
+            choices: [Le gusta el pescado., Te gusta el pescado., Le gustan el pescado.]
+            answer: Le gusta el pescado.
+
+          - id: like-09
+            type: gap
+            text: No me gusta ___.
+            translation: Je n’aime pas du tout.
+            answers: [nada]
+
+          - id: like-10
+            type: translate
+            from: es
+            prompt: Me gustan mucho los huevos.
+            answers: ['[J’aime beaucoup|J’adore] les œufs.']
+
+          - id: like-11
+            type: translate
+            from: fr
+            prompt: Tu aimes le chocolat ?
+            answers: ['¿Te gusta el chocolate?']
+
+          - id: like-12
+            type: speak
+            text: Me gusta mucho la fruta.
+            translation: J’aime beaucoup les fruits.
+
+    - id: eat
+      title: Je mange, tu bois
+      tip: >-
+          Comer, « manger », et beber, « boire », sont des verbes réguliers en -er : on enlève -er et on
+          ajoute -o pour yo, -es pour tú et -e pour él, ella et usted. Como, comes, come ; bebo, bebes,
+          bebe. Como sans accent veut aussi dire « comme » ; avec un accent, cómo, c’est « comment ». Et
+          toujours sans partitif : como fruta, « je mange des fruits ».
+      words: [comer, como, comes, come, beber, bebo, bebes, bebe, mucha, poco]
+      exercises:
+          - id: eat-01
+            type: choose
+            prompt: Bebo agua.
+            choices: [Je bois de l’eau., Tu bois de l’eau., Je veux de l’eau.]
+            answer: Je bois de l’eau.
+
+          - id: eat-02
+            type: match
+            pairs:
+                - [como, je mange]
+                - [comes, tu manges]
+                - [bebo, je bois]
+                - [bebe, il boit]
+                - [poco, peu]
+
+          - id: eat-03
+            type: gap
+            text: Mi hermano no ___ carne.
+            translation: Mon frère ne mange pas de viande.
+            choices: [come, como, comes]
+            answers: [come]
+
+          - id: eat-04
+            type: translate
+            from: es
+            prompt: ¿Qué comes?
+            answers: ['[Qu’est-ce que tu manges|Tu manges quoi|Que manges-tu] ?']
+
+          - id: eat-05
+            type: build
+            from: fr
+            prompt: Je mange beaucoup de fruits.
+            answer: Como mucha fruta.
+            distractors: [mucho, comes]
+
+          - id: eat-06
+            type: listen
+            mode: type
+            text: Bebes mucho café.
+            translation: Tu bois beaucoup de café.
+
+          - id: eat-07
+            type: translate
+            from: fr
+            prompt: Elle ne boit pas de lait.
+            answers: ['[Ella |]no bebe leche.']
+
+          - id: eat-08
+            type: choose
+            from: fr
+            prompt: Vous mangez du poisson ? (vouvoiement)
+            choices: ['¿Come usted pescado?', '¿Como usted pescado?', '¿Comes usted pescado?']
+            answer: ¿Come usted pescado?
+
+          - id: eat-09
+            type: gap
+            text: Yo ___ poco.
+            translation: Je mange peu.
+            answers: [como]
+
+          - id: eat-10
+            type: translate
+            from: fr
+            prompt: Je bois du café sans sucre.
+            answers: ['[Yo |]bebo café sin azúcar.']
+
+          - id: eat-11
+            type: speak
+            text: No como carne, como pescado.
+            translation: Je ne mange pas de viande, je mange du poisson.
+
+    - id: cafe
+      title: Au café
+      tip: >-
+          Pour commander, on dit ce qu’on veut et pour qui : Para mí, un té, « pour moi, un thé ». Le
+          serveur demande ¿Algo más?, « et avec ceci ? », et vous tend la commande avec Aquí tiene,
+          « voilà », puisqu’il vous vouvoie. L’addition, c’est la cuenta : La cuenta, por favor. Para est
+          le « pour » de para mí ; por, celui de por favor, est un autre « pour » qu’on verra plus tard.
+      words: [cuenta, para, algo, algo más, nada más, aquí, aquí tiene, tienen, claro, vaso, taza]
+      exercises:
+          - id: cafe-01
+            type: choose
+            prompt: La cuenta, por favor.
+            choices: ['L’addition, s’il vous plaît.', 'Une tasse, s’il vous plaît.', 'Un verre, s’il vous plaît.']
+            answer: L’addition, s’il vous plaît.
+
+          - id: cafe-02
+            type: match
+            pairs:
+                - [vaso, verre]
+                - [taza, tasse]
+                - [cuenta, addition]
+                - [algo, quelque chose]
+                - [aquí, ici]
+
+          - id: cafe-03
+            type: gap
+            text: Un ___ de agua, por favor.
+            translation: Un verre d’eau, s’il vous plaît.
+            choices: [vaso, taza]
+            answers: [vaso]
+
+          - id: cafe-04
+            type: translate
+            from: es
+            prompt: ¿Algo más?
+            answers: ['[Autre chose|Et avec ceci|Et avec ça|Quelque chose d’autre|Vous désirez autre chose] ?']
+
+          - id: cafe-05
+            type: build
+            from: fr
+            prompt: Pour moi, un thé au lait.
+            answer: Para mí, un té con leche.
+            distractors: [por, una]
+
+          - id: cafe-06
+            type: listen
+            mode: pick
+            text: Aquí tiene. ¿Algo más?
+            translation: Voilà. Et avec ceci ?
+            choices: ['Aquí tiene. ¿Algo más?', 'Aquí tienes. ¿Algo más?', Aquí tiene. Nada más.]
+
+          - id: cafe-07
+            type: translate
+            from: fr
+            prompt: Non, rien d’autre, merci.
+            answers: ['No, nada más, gracias.']
+
+          - id: cafe-08
+            type: choose
+            from: fr
+            prompt: une tasse de café
+            choices: [una taza de café, un vaso de leche, una taza de té]
+            answer: una taza de café
+
+          - id: cafe-09
+            type: translate
+            from: fr
+            prompt: L’addition, s’il vous plaît.
+            answers: ['La cuenta, por favor.']
+
+          - id: cafe-10
+            type: gap
+            text: ¿Y ___ usted?
+            translation: Et pour vous ?
+            answers: [para]
+
+          - id: cafe-11
+            type: translate
+            from: es
+            prompt: Claro, aquí tiene.
+            answers: ['[Bien sûr|Certainement|Mais bien sûr], [voilà|voici|tenez].']
+
+          - id: cafe-12
+            type: speak
+            text: Para mí, una ensalada y un vaso de agua.
+            translation: Pour moi, une salade et un verre d’eau.
+
+reading:
+    title: Un café, por favor
+    text: |
+        Marta: Hola, Carlos. Buenas tardes.
+        Carlos: Buenas tardes, Marta. ¿Qué quieres?
+        Marta: Quiero un café con leche. ¿Y tú?
+        Carlos: Para mí, un té sin azúcar. ¿Te gusta el té?
+        Marta: No, no me gusta nada. Me gusta mucho el café.
+        Señora: Buenas tardes. ¿Qué quieren?
+        Carlos: Un café con leche y un té sin azúcar, por favor.
+        Señora: Claro. ¿Algo más?
+        Marta: Sí, un vaso de agua, por favor. Y una ensalada para mí.
+        Carlos: Nada más, gracias. Yo como poco.
+        Señora: Aquí tienen.
+        Marta: Gracias. Carlos, ¿tú comes carne?
+        Carlos: No, no como carne. Como pescado, huevos y mucha fruta.
+        Marta: A mí me gusta mucho el pollo con arroz.
+        Carlos: ¡La cuenta, por favor!
+
+test:
+    - id: food-test-01
+      type: choose
+      prompt: No me gustan los huevos.
+      choices: [Je n’aime pas les œufs., Je ne mange pas d’œufs., J’aime les œufs.]
+      answer: Je n’aime pas les œufs.
+
+    - id: food-test-02
+      type: gap
+      text: ¿Usted ___ un café?
+      translation: Vous voulez un café ?
+      choices: [quiere, quieres, quiero]
+      answers: [quiere]
+
+    - id: food-test-03
+      type: translate
+      from: fr
+      prompt: Je voudrais un jus d’orange, s’il vous plaît.
+      answers: ['[Yo |]quiero un [jugo|zumo] de naranja, por favor.', 'Un [jugo|zumo] de naranja, por favor.']
+
+    - id: food-test-04
+      type: translate
+      from: es
+      prompt: Mi hermana no come pescado.
+      answers: ['Ma sœur ne mange pas de poisson.']
+
+    - id: food-test-05
+      type: build
+      from: fr
+      prompt: Tu aimes le riz ?
+      answer: ¿Te gusta el arroz?
+      distractors: [gustan, la]
+
+    - id: food-test-06
+      type: listen
+      mode: type
+      text: Una taza de té, por favor.
+      translation: Une tasse de thé, s’il vous plaît.
+
+    - id: food-test-07
+      type: choose
+      from: fr
+      prompt: J’aime les pommes.
+      choices: [Me gustan las manzanas., Me gusta las manzanas., Me gustan los manzanas.]
+      answer: Me gustan las manzanas.
+
+    - id: food-test-08
+      type: gap
+      text: Yo ___ mucha agua.
+      translation: Je bois beaucoup d’eau.
+      choices: [bebo, bebe, bebes]
+      answers: [bebo]
+
+    - id: food-test-09
+      type: translate
+      from: fr
+      prompt: L’addition, s’il vous plaît. Rien d’autre.
+      answers: ['La cuenta, por favor. Nada más.']
+
+    - id: food-test-10
+      type: translate
+      from: es
+      prompt: ¿Quieres pan con queso?
+      answers: ['[Tu veux|Veux-tu|Est-ce que tu veux|Tu voudrais] du pain [avec du|et du] fromage ?']
