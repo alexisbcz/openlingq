@@ -1,0 +1,654 @@
+id: work-and-study
+title: Le travail et les études
+description: Dire quelles langues on parle, où l’on vit et travaille, ce qu’on fait, et parler de « nous », de « ils » et de « vous ».
+cefr: A1
+
+words:
+    # Lesson speak
+    - { text: hablar, gloss: parler }
+    - { text: hablo, gloss: je parle, lemma: hablar }
+    - { text: hablas, gloss: tu parles, lemma: hablar }
+    - { text: habla, gloss: il parle ; elle parle ; vous parlez (usted), lemma: hablar }
+    - { text: idioma, gloss: langue (qu’on parle) }
+    - { text: idiomas, gloss: langues, lemma: idioma }
+    - { text: francés, gloss: français ; un Français }
+    - { text: alemán, gloss: allemand ; un Allemand }
+    - { text: italiano, gloss: italien ; un Italien }
+    - { text: un poco, gloss: un peu }
+
+    # Lesson live
+    - { text: vivir, gloss: vivre ; habiter }
+    - { text: vivo, gloss: je vis ; j’habite, lemma: vivir }
+    - { text: vives, gloss: tu vis ; tu habites, lemma: vivir }
+    - { text: vive, gloss: il vit ; elle habite ; vous habitez (usted), lemma: vivir }
+    - { text: trabajar, gloss: travailler }
+    - { text: trabajo, gloss: je travaille ; travail ; emploi, lemma: trabajar }
+    - { text: trabajas, gloss: tu travailles, lemma: trabajar }
+    - { text: trabaja, gloss: il travaille ; elle travaille ; vous travaillez (usted), lemma: trabajar }
+    - { text: en, gloss: à ; en ; dans ; sur }
+    - { text: ciudad, gloss: ville }
+    - { text: oficina, gloss: bureau (le lieu) }
+    - { text: hospital, gloss: hôpital }
+    - { text: escuela, gloss: école }
+    - { text: tienda, gloss: magasin ; boutique ; tente }
+    - { text: restaurante, gloss: restaurant }
+
+    # Lesson jobs
+    - { text: médico, gloss: médecin (un homme) }
+    - { text: médica, gloss: médecin (une femme), lemma: médico }
+    - { text: enfermero, gloss: infirmier }
+    - { text: enfermera, gloss: infirmière, lemma: enfermero }
+    - { text: estudiante, gloss: étudiant ; étudiante }
+    - { text: estudiantes, gloss: étudiants ; étudiantes, lemma: estudiante }
+    - { text: ingeniero, gloss: ingénieur }
+    - { text: ingeniera, gloss: ingénieure, lemma: ingeniero }
+    - { text: abogado, gloss: avocat }
+    - { text: abogada, gloss: avocate, lemma: abogado }
+    - { text: cocinero, gloss: cuisinier }
+    - { text: cocinera, gloss: cuisinière, lemma: cocinero }
+
+    # Lesson we
+    - { text: nosotros, gloss: nous (des hommes ou un groupe mixte) }
+    - { text: nosotras, gloss: nous (entre femmes) }
+    - { text: ellos, gloss: ils ; eux }
+    - { text: ellas, gloss: elles }
+    - { text: somos, gloss: nous sommes, lemma: ser }
+    - { text: hablamos, gloss: nous parlons, lemma: hablar }
+    - { text: hablan, gloss: ils parlent ; vous parlez (ustedes), lemma: hablar }
+    - { text: vivimos, gloss: nous vivons ; nous habitons, lemma: vivir }
+    - { text: viven, gloss: ils vivent ; ils habitent ; vous habitez (ustedes), lemma: vivir }
+    - { text: trabajamos, gloss: nous travaillons, lemma: trabajar }
+    - { text: trabajan, gloss: ils travaillent ; vous travaillez (ustedes), lemma: trabajar }
+    - { text: comemos, gloss: nous mangeons, lemma: comer }
+    - { text: comen, gloss: ils mangent ; vous mangez (ustedes), lemma: comer }
+    - { text: e, gloss: et (devant un mot qui commence par le son i) }
+
+    # Lesson study
+    - { text: estudiar, gloss: étudier ; faire des études }
+    - { text: estudio, gloss: j’étudie, lemma: estudiar }
+    - { text: estudias, gloss: tu étudies, lemma: estudiar }
+    - { text: estudia, gloss: il étudie ; elle étudie ; vous étudiez (usted), lemma: estudiar }
+    - { text: estudiamos, gloss: nous étudions, lemma: estudiar }
+    - { text: estudian, gloss: ils étudient ; vous étudiez (ustedes), lemma: estudiar }
+    - { text: aprender, gloss: apprendre }
+    - { text: aprendo, gloss: j’apprends, lemma: aprender }
+    - { text: aprendes, gloss: tu apprends, lemma: aprender }
+    - { text: aprendemos, gloss: nous apprenons, lemma: aprender }
+    - { text: universidad, gloss: université ; fac }
+    - { text: ahora, gloss: maintenant }
+    - { text: pero, gloss: mais }
+    - { text: ustedes, gloss: vous (à plusieurs personnes) }
+    - { text: vosotros, gloss: 'vous (à plusieurs amis, en Espagne)' }
+    - { text: vosotras, gloss: 'vous (à plusieurs amies, en Espagne)' }
+    - { text: habláis, gloss: vous parlez (vosotros), lemma: hablar }
+    - { text: sois, gloss: vous êtes (vosotros), lemma: ser }
+
+lessons:
+    - id: speak
+      title: Tu parles espagnol ?
+      tip: >-
+          Les verbes réguliers en -ar comme hablar, « parler », perdent -ar et prennent -o pour yo, -as pour
+          tú et -a pour él, ella et usted : hablo, hablas, habla. Comme en français, les langues s’écrivent
+          sans majuscule : hablo inglés. Et un poco de español se construit comme « un peu d’espagnol ».
+      words: [hablar, hablo, hablas, habla, idioma, idiomas, francés, alemán, italiano, un poco]
+      exercises:
+          - id: speak-01
+            type: choose
+            prompt: Hablo español.
+            choices: [Je parle espagnol., Tu parles espagnol., Je suis espagnol.]
+            answer: Je parle espagnol.
+
+          - id: speak-02
+            type: match
+            pairs:
+                - [hablo, je parle]
+                - [hablas, tu parles]
+                - [habla, elle parle]
+                - [francés, français]
+                - [alemán, allemand]
+
+          - id: speak-03
+            type: gap
+            text: ¿___ inglés?
+            translation: Tu parles anglais ?
+            choices: [Hablas, Hablo, Habla]
+            answers: [Hablas]
+
+          - id: speak-04
+            type: translate
+            from: es
+            prompt: Mi madre habla francés.
+            answers: ['Ma mère parle [le |]français.']
+
+          - id: speak-05
+            type: build
+            from: fr
+            prompt: Je parle un peu d’espagnol.
+            answer: Hablo un poco de español.
+            distractors: [hablas, mucho]
+
+          - id: speak-06
+            type: listen
+            mode: pick
+            text: ¿Qué idiomas hablas?
+            translation: Quelles langues parles-tu ?
+            choices: ['¿Qué idiomas hablas?', '¿Qué idioma hablas?', '¿Qué idiomas habla?']
+
+          - id: speak-07
+            type: translate
+            from: fr
+            prompt: Vous parlez italien ? (vouvoiement)
+            answers: ['¿Habla [usted |]italiano?', '¿Usted habla italiano?']
+
+          - id: speak-08
+            type: choose
+            from: fr
+            prompt: Il parle allemand.
+            choices: [Habla alemán., Hablo alemán., Habla francés.]
+            answer: Habla alemán.
+
+          - id: speak-09
+            type: gap
+            text: Pablo habla inglés muy ___.
+            translation: Pablo parle très bien anglais.
+            answers: [bien]
+
+          - id: speak-10
+            type: translate
+            from: fr
+            prompt: Je parle anglais et français.
+            answers: ['[Yo |]hablo inglés y francés.']
+
+          - id: speak-11
+            type: speak
+            text: Hablo inglés y un poco de español.
+            translation: Je parle anglais et un peu espagnol.
+
+    - id: live
+      title: Où habites-tu ?
+      tip: >-
+          Vivir, « vivre » ou « habiter », est un verbe régulier en -ir : vivo, vives, vive. En sert là où
+          le français choisit entre « à », « en » et « dans » : vivo en Madrid, « j’habite à Madrid » ;
+          trabajo en una oficina, « je travaille dans un bureau ». Et una tienda, c’est un magasin (ou une
+          tente), une oficina un bureau, le lieu où l’on travaille.
+      words:
+          [
+              vivir,
+              vivo,
+              vives,
+              vive,
+              trabajar,
+              trabajo,
+              trabajas,
+              trabaja,
+              en,
+              ciudad,
+              oficina,
+              hospital,
+              escuela,
+              tienda,
+              restaurante,
+          ]
+      exercises:
+          - id: live-01
+            type: choose
+            prompt: Vivo en Madrid.
+            choices: [J’habite à Madrid., Je travaille à Madrid., Je suis de Madrid.]
+            answer: J’habite à Madrid.
+
+          - id: live-02
+            type: match
+            pairs:
+                - [vivo, j’habite]
+                - [trabajo, je travaille]
+                - [ciudad, ville]
+                - [escuela, école]
+                - [oficina, bureau]
+
+          - id: live-03
+            type: gap
+            text: ¿Dónde ___?
+            translation: Où habites-tu ?
+            choices: [vives, vivo, vive]
+            answers: [vives]
+
+          - id: live-04
+            type: translate
+            from: es
+            prompt: Mi padre trabaja en un hospital.
+            answers: ['Mon père travaille dans un hôpital.']
+
+          - id: live-05
+            type: build
+            from: fr
+            prompt: Elle travaille dans un bureau.
+            answer: Ella trabaja en una oficina.
+            distractors: [trabajo, un]
+
+          - id: live-06
+            type: listen
+            mode: type
+            text: Mi hermana vive en Monterrey.
+            translation: Ma sœur habite à Monterrey.
+
+          - id: live-07
+            type: translate
+            from: fr
+            prompt: Je travaille dans un restaurant.
+            answers: ['[Yo |]trabajo en un restaurante.']
+
+          - id: live-08
+            type: choose
+            from: fr
+            prompt: Où est-ce qu’il travaille ?
+            choices: ['¿Dónde trabaja?', '¿Dónde trabajas?', '¿Dónde vive?']
+            answer: ¿Dónde trabaja?
+
+          - id: live-09
+            type: translate
+            from: es
+            prompt: ¿Vives en una ciudad pequeña?
+            answers:
+                [
+                    '[Tu habites|Tu vis|Est-ce que tu habites|Est-ce que tu vis|Habites-tu|Vis-tu] dans une petite ville ?',
+                ]
+
+          - id: live-10
+            type: gap
+            text: Trabajo ___ una tienda.
+            translation: Je travaille dans un magasin.
+            choices: [en, de]
+            answers: [en]
+
+          - id: live-11
+            type: speak
+            text: Vivo en Sevilla y trabajo en una escuela.
+            translation: J’habite à Séville et je travaille dans une école.
+
+    - id: jobs
+      title: Qu’est-ce que tu fais dans la vie ?
+      tip: >-
+          Comme en français, le métier se dit sans article après ser : soy médica, « je suis médecin », et
+          non soy una médica. La plupart des métiers ont un masculin et un féminin, même là où le français
+          n’en a qu’un : médico, médica. Estudiante est le même pour les deux.
+      words:
+          [
+              médico,
+              médica,
+              enfermero,
+              enfermera,
+              estudiante,
+              estudiantes,
+              ingeniero,
+              ingeniera,
+              abogado,
+              abogada,
+              cocinero,
+              cocinera,
+          ]
+      exercises:
+          - id: jobs-01
+            type: choose
+            prompt: Soy enfermera.
+            choices: [Je suis infirmière., Je suis médecin., Elle est infirmière.]
+            answer: Je suis infirmière.
+
+          - id: jobs-02
+            type: match
+            pairs:
+                - [médico, médecin]
+                - [enfermero, infirmier]
+                - [estudiante, étudiant]
+                - [ingeniero, ingénieur]
+                - [abogado, avocat]
+
+          - id: jobs-03
+            type: gap
+            text: Mi madre es ___.
+            translation: Ma mère est médecin.
+            choices: [médica, médico]
+            answers: [médica]
+
+          - id: jobs-04
+            type: translate
+            from: es
+            prompt: ¿En qué trabajas?
+            answers:
+                - '[Qu’est-ce que tu fais dans la vie|Tu fais quoi dans la vie|Que fais-tu dans la vie|Quel est ton métier|Tu travailles dans quoi] ?'
+
+          - id: jobs-05
+            type: build
+            from: fr
+            prompt: Je suis étudiant et je travaille dans un restaurant.
+            answer: Soy estudiante y trabajo en un restaurante.
+            distractors: [una, trabaja]
+
+          - id: jobs-06
+            type: listen
+            mode: pick
+            text: Él es cocinero.
+            translation: Il est cuisinier.
+            choices: [Él es cocinero., Él es ingeniero., Ella es cocinera.]
+
+          - id: jobs-07
+            type: translate
+            from: fr
+            prompt: Elle est avocate.
+            answers: ['[Ella |]es abogada.']
+
+          - id: jobs-08
+            type: choose
+            from: fr
+            prompt: Je suis ingénieure.
+            choices: [Soy ingeniera., Soy ingeniero., Es ingeniera.]
+            answer: Soy ingeniera.
+
+          - id: jobs-09
+            type: translate
+            from: fr
+            prompt: Mon frère est infirmier.
+            answers: [Mi hermano es enfermero.]
+
+          - id: jobs-10
+            type: gap
+            text: Ana es ___ y trabaja en una escuela.
+            translation: Ana est professeure et travaille dans une école.
+            answers: [profesora]
+
+          - id: jobs-11
+            type: translate
+            from: es
+            prompt: Mis hermanos son estudiantes.
+            answers: ['Mes frères[ et sœurs|] sont étudiants.']
+
+          - id: jobs-12
+            type: speak
+            text: Soy médico y trabajo en un hospital.
+            translation: Je suis médecin et je travaille dans un hôpital.
+
+    - id: we
+      title: Nous et eux
+      tip: >-
+          Pour « nous », les verbes en -ar finissent en -amos, ceux en -er en -emos et ceux en -ir en
+          -imos : hablamos, comemos, vivimos. Pour « ils », -an pour les verbes en -ar, -en pour les autres :
+          hablan, comen, viven. Nosotras et ellas, c’est « nous » et « elles » entre femmes. Et devant un mot
+          qui commence par le son i, y devient e : español e inglés.
+      words:
+          [
+              nosotros,
+              nosotras,
+              ellos,
+              ellas,
+              somos,
+              hablamos,
+              hablan,
+              vivimos,
+              viven,
+              trabajamos,
+              trabajan,
+              comemos,
+              comen,
+              e,
+          ]
+      exercises:
+          - id: we-01
+            type: choose
+            prompt: Vivimos en México.
+            choices: [Nous habitons au Mexique., Ils habitent au Mexique., J’habite au Mexique.]
+            answer: Nous habitons au Mexique.
+
+          - id: we-02
+            type: match
+            pairs:
+                - [nosotros, nous]
+                - [ellos, ils]
+                - [somos, nous sommes]
+                - [hablamos, nous parlons]
+                - [viven, ils habitent]
+
+          - id: we-03
+            type: gap
+            text: Mis padres ___ en Sevilla.
+            translation: Mes parents habitent à Séville.
+            choices: [viven, vivimos, vive]
+            answers: [viven]
+
+          - id: we-04
+            type: translate
+            from: es
+            prompt: Somos estudiantes.
+            answers: ['[Nous sommes|On est] étudiant[s|es].']
+
+          - id: we-05
+            type: build
+            from: fr
+            prompt: Nous parlons espagnol et anglais.
+            answer: Hablamos español e inglés.
+            distractors: [hablan, 'y']
+
+          - id: we-06
+            type: listen
+            mode: type
+            text: Ellos trabajan en una oficina.
+            translation: Ils travaillent dans un bureau.
+
+          - id: we-07
+            type: translate
+            from: fr
+            prompt: Nous mangeons beaucoup de poisson.
+            answers: ['[Nosotros |Nosotras |]comemos mucho pescado.']
+
+          - id: we-08
+            type: choose
+            from: fr
+            prompt: Elles travaillent dans un hôpital.
+            choices: [Ellas trabajan en un hospital., Ellos trabajan en un hospital., Ellas trabajamos en un hospital.]
+            answer: Ellas trabajan en un hospital.
+
+          - id: we-09
+            type: gap
+            text: Nosotros ___ en Madrid.
+            translation: Nous travaillons à Madrid.
+            answers: [trabajamos]
+
+          - id: we-10
+            type: translate
+            from: fr
+            prompt: Ils ne mangent pas de viande.
+            answers: ['[Ellos |]no comen carne.']
+
+          - id: we-11
+            type: speak
+            text: Somos de México y vivimos en Monterrey.
+            translation: Nous sommes du Mexique et nous habitons à Monterrey.
+
+    - id: study
+      title: Les études, et « vous » à plusieurs
+      tip: >-
+          Le « vous » français se dit de trois façons. Usted vouvoie une seule personne. À plusieurs
+          personnes, ce cours dit ustedes, qu’on comprend partout, avec le verbe de ellos : ¿Ustedes hablan
+          inglés? En Espagne, entre amis, on dit vosotros, avec ses propres terminaisons (vosotros habláis,
+          sois) ; les réponses avec vosotros sont acceptées aussi. Notez enfin estudio español, sans article,
+          là où le français dit « j’étudie l’espagnol ».
+      words:
+          [
+              estudiar,
+              estudio,
+              estudias,
+              estudia,
+              estudiamos,
+              estudian,
+              aprender,
+              aprendo,
+              aprendes,
+              aprendemos,
+              universidad,
+              ahora,
+              pero,
+              ustedes,
+              vosotros,
+              vosotras,
+              habláis,
+              sois,
+          ]
+      exercises:
+          - id: study-01
+            type: choose
+            prompt: Estudio español.
+            choices: [J’étudie l’espagnol., Je parle espagnol., Tu étudies l’espagnol.]
+            answer: J’étudie l’espagnol.
+
+          - id: study-02
+            type: match
+            pairs:
+                - [estudio, j’étudie]
+                - [ustedes, vous (à plusieurs)]
+                - [aprender, apprendre]
+                - [universidad, université]
+                - [ahora, maintenant]
+
+          - id: study-03
+            type: gap
+            text: ¿Ustedes ___ en Madrid?
+            translation: Vous habitez à Madrid ? (à plusieurs personnes)
+            choices: [viven, vivimos, vive]
+            answers: [viven]
+
+          - id: study-04
+            type: translate
+            from: es
+            prompt: Estudio en la universidad.
+            answers:
+                [
+                    '[J’étudie|Je fais mes études] à l’université.',
+                    'Je suis à [l’université|la fac].',
+                    'J’étudie à la fac.',
+                ]
+
+          - id: study-05
+            type: build
+            from: fr
+            prompt: Vous êtes étudiants ? (à plusieurs personnes)
+            answer: ¿Ustedes son estudiantes?
+            answers: ['¿Son ustedes estudiantes?']
+            distractors: [somos, sois]
+
+          - id: study-06
+            type: listen
+            mode: pick
+            text: ¿Vosotros sois de Madrid?
+            translation: Vous êtes de Madrid ? (à des amis, en Espagne)
+            choices: ['¿Vosotros sois de Madrid?', '¿Nosotros somos de Madrid?', '¿Vosotros sois de Sevilla?']
+
+          - id: study-07
+            type: translate
+            from: fr
+            prompt: Vous parlez français ? (à plusieurs personnes)
+            answers:
+                - ¿[Ustedes |]hablan francés?
+                - ¿Hablan ustedes francés?
+                - ¿[Vosotros |Vosotras |]habláis francés?
+
+          - id: study-08
+            type: translate
+            from: fr
+            prompt: Maintenant, j’apprends l’espagnol.
+            answers: ['Ahora [yo |]aprendo español.', '[Yo |]aprendo español ahora.']
+
+          - id: study-09
+            type: gap
+            text: Mi hermana ___ en la universidad.
+            translation: Ma sœur étudie à l’université.
+            answers: [estudia]
+
+          - id: study-10
+            type: choose
+            from: fr
+            prompt: Où habitez-vous ? (à plusieurs personnes)
+            choices: ['¿Dónde viven ustedes?', '¿Dónde vivimos nosotros?', '¿Dónde vive usted?']
+            answer: ¿Dónde viven ustedes?
+
+          - id: study-11
+            type: translate
+            from: es
+            prompt: ¿Qué estudias?
+            answers: ['[Qu’est-ce que tu étudies|Tu étudies quoi|Qu’étudies-tu] ?']
+
+          - id: study-12
+            type: speak
+            text: Estudiamos español, pero aprendemos poco.
+            translation: Nous étudions l’espagnol, mais nous apprenons peu.
+
+reading:
+    title: Daniel y Laura
+    text: |
+        Me llamo Daniel y soy de Bogotá, Colombia. Ahora vivo en Madrid. Soy enfermero y trabajo en un hospital. Hablo español, inglés y un poco de francés.
+        Mi amiga Laura es ingeniera y trabaja en una oficina. Laura es de Lima, Perú, pero vive en Madrid también.
+        Laura y yo estudiamos alemán en la universidad. No hablamos muy bien, pero aprendemos mucho.
+        Mis padres viven en Bogotá. Mi padre es abogado y mi madre es profesora. Ellos no hablan inglés, pero hablan un poco de italiano.
+        ¿Y ustedes? ¿Dónde viven? ¿Trabajan o estudian? ¿Qué idiomas hablan?
+
+test:
+    - id: work-test-01
+      type: choose
+      prompt: ¿Dónde trabajas?
+      choices: ['Où travailles-tu ?', 'Où habites-tu ?', 'Qu’est-ce que tu fais dans la vie ?']
+      answer: Où travailles-tu ?
+
+    - id: work-test-02
+      type: gap
+      text: Nosotros ___ inglés.
+      translation: Nous parlons anglais.
+      choices: [hablamos, hablan, habla]
+      answers: [hablamos]
+
+    - id: work-test-03
+      type: translate
+      from: fr
+      prompt: J’habite dans une petite ville.
+      answers: ['[Yo |]vivo en una ciudad pequeña.']
+
+    - id: work-test-04
+      type: translate
+      from: es
+      prompt: Mi amiga es abogada y trabaja en Madrid.
+      answers: ['Mon amie est avocate et [elle |]travaille à Madrid.']
+
+    - id: work-test-05
+      type: build
+      from: fr
+      prompt: Ils habitent au Mexique.
+      answer: Ellos viven en México.
+      distractors: [vivimos, de]
+
+    - id: work-test-06
+      type: listen
+      mode: type
+      text: Estudiamos en la universidad.
+      translation: Nous étudions à l’université.
+
+    - id: work-test-07
+      type: choose
+      from: fr
+      prompt: Elle est médecin.
+      choices: [Es médica., Es una médico., Soy médica.]
+      answer: Es médica.
+
+    - id: work-test-08
+      type: gap
+      text: ¿Ustedes ___ de Colombia?
+      translation: Vous êtes de Colombie ? (à plusieurs personnes)
+      choices: [son, somos, es]
+      answers: [son]
+
+    - id: work-test-09
+      type: translate
+      from: fr
+      prompt: Tu travailles ou tu étudies ?
+      answers: ['¿[Tú |]trabajas o estudias?']
+
+    - id: work-test-10
+      type: translate
+      from: es
+      prompt: Hablamos español e italiano.
+      answers: ['[Nous parlons|On parle] espagnol et italien.']
