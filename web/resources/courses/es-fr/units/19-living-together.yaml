@@ -1,0 +1,955 @@
+id: living-together
+title: Vivre ensemble
+description: 'Partager un appartement et vous mettre d’accord sur ses règles, et dire ce que vous voulez, ce que vous espérez et ce que vous demandez aux autres, avec le subjonctif présent.'
+cefr: B1
+
+words:
+    # Lesson flatmates
+    - { text: compañero de piso, gloss: colocataire }
+    - { text: compañera de piso, gloss: colocataire (une femme) }
+    - { text: compañero, gloss: camarade ; collègue ; compagnon }
+    - { text: compañera, gloss: camarade ; collègue ; compagne, lemma: compañero }
+    - { text: compartir, gloss: partager }
+    - { text: compartimos, gloss: nous partageons ; nous avons partagé, lemma: compartir }
+    - { text: limpiar, gloss: nettoyer ; faire le ménage }
+    - { text: ordenar, gloss: ranger }
+    - { text: basura, gloss: poubelle ; ordures }
+    - { text: fregar, gloss: faire la vaisselle ; laver par terre (en Espagne) }
+    - { text: ruido, gloss: bruit }
+    - { text: regla, gloss: règle }
+    - { text: reglas, gloss: règles, lemma: regla }
+    - { text: limpies, gloss: que tu nettoies (quiero que limpies), lemma: limpiar }
+    - { text: limpie, gloss: qu’il nettoie ; qu’elle nettoie (que limpie), lemma: limpiar }
+    - { text: limpiemos, gloss: 'que nous nettoyions (que limpiemos) ; nettoyons !', lemma: limpiar }
+    - { text: ordenes, gloss: que tu ranges (que ordenes), lemma: ordenar }
+    - { text: compartas, gloss: que tu partages (que compartas), lemma: compartir }
+    - { text: saques, gloss: que tu sortes (que saques), lemma: sacar }
+    - { text: ayudes, gloss: que tu aides (que me ayudes), lemma: ayudar }
+    - { text: llames, gloss: que tu appelles (que me llames), lemma: llamar }
+    - { text: llame, gloss: 'qu’il appelle ; qu’elle appelle (que me llame) ; appelez ! (usted)', lemma: llamar }
+    - { text: friegue, gloss: que je fasse la vaisselle ; qu’il fasse la vaisselle (que friegue), lemma: fregar }
+    - { text: hable, gloss: 'qu’il parle ; qu’elle parle (que hable) ; parlez ! (usted)', lemma: hablar }
+    - { text: saco, gloss: je sors (quelque chose), lemma: sacar }
+    - { text: simples, gloss: simples, lemma: simple }
+    - { text: simple, gloss: simple }
+    - { text: sencillas, gloss: simples (au féminin pluriel), lemma: sencillo }
+    - { text: sencillo, gloss: simple }
+    - { text: saque, gloss: que je sorte ; qu’il sorte (que saque), lemma: sacar }
+    - { text: ayudas, gloss: tu aides, lemma: ayudar }
+    - { text: ordene, gloss: que je range ; qu’il range (que ordene), lemma: ordenar }
+    - { text: limpiamos, gloss: nous nettoyons ; nous avons nettoyé, lemma: limpiar }
+    - { text: queremos, gloss: nous voulons, lemma: querer }
+    - { text: sacas, gloss: tu sors (quelque chose), lemma: sacar }
+
+    # Lesson hope
+    - { text: ojalá, gloss: pourvu que ; j’espère que ; si seulement }
+    - { text: sea, gloss: qu’il soit ; qu’elle soit ; que ce soit (que sea), lemma: ser }
+    - { text: seas, gloss: que tu sois (que seas), lemma: ser }
+    - { text: esté, gloss: 'qu’il soit ; qu’elle soit (que esté, d’estar)', lemma: estar }
+    - { text: estés, gloss: 'que tu sois (que estés, d’estar)', lemma: estar }
+    - { text: estén, gloss: 'qu’ils soient (que estén, d’estar)', lemma: estar }
+    - { text: pueda, gloss: que je puisse ; qu’il puisse (que pueda), lemma: poder }
+    - { text: puedas, gloss: que tu puisses (que puedas), lemma: poder }
+    - { text: sepa, gloss: que je sache ; qu’il sache (que sepa), lemma: saber }
+    - { text: haya, gloss: qu’il y ait (que haya) ; qu’il ait (que haya hecho), lemma: haber }
+    - { text: vengas, gloss: que tu viennes (que vengas), lemma: venir }
+    - { text: pases, gloss: 'que tu passes (que lo pases bien : amuse-toi bien)', lemma: pasar }
+    - { text: guste, gloss: 'que ça plaise (que te guste : que ça te plaise)', lemma: gustar }
+    - { text: que tengas un buen día, gloss: 'bonne journée !' }
+    - { text: que lo pases bien, gloss: 'amuse-toi bien !' }
+    - { text: buen viaje, gloss: 'bon voyage !' }
+    - { text: salga, gloss: que je sorte ; que ça se passe (que salga bien), lemma: salir }
+    - { text: cansados, gloss: fatigués, lemma: cansado }
+    - { text: hayan, gloss: qu’ils aient (que hayan hecho), lemma: haber }
+    - { text: pasas, gloss: tu passes, lemma: pasar }
+    - { text: pronto, gloss: bientôt ; tôt }
+    - { text: vernos, gloss: nous voir ; se voir, lemma: ver }
+
+    # Lesson requests
+    - { text: pedir, gloss: demander ; commander (au restaurant) }
+    - { text: pido, gloss: je demande ; je commande, lemma: pedir }
+    - { text: pide, gloss: 'il demande ; elle commande ; demande !', lemma: pedir }
+    - { text: pidió, gloss: il a demandé ; elle a commandé, lemma: pedir }
+    - { text: dile, gloss: dis-lui, lemma: decir }
+    - { text: molestar, gloss: déranger ; gêner }
+    - { text: molesta, gloss: 'ça dérange ; il dérange (me molesta que : ça me dérange que)', lemma: molestar }
+    - { text: apagar, gloss: éteindre }
+    - { text: apagues, gloss: que tu éteignes (que apagues), lemma: apagar }
+    - { text: cierres, gloss: que tu fermes (que cierres), lemma: cerrar }
+    - { text: traigas, gloss: que tu apportes (que traigas), lemma: traer }
+    - { text: vuelvas, gloss: que tu reviennes ; que tu rentres (que vuelvas), lemma: volver }
+    - { text: usar, gloss: utiliser ; se servir de }
+    - { text: uses, gloss: que tu utilises (que uses), lemma: usar }
+    - { text: fumes, gloss: que tu fumes (que no fumes), lemma: fumar }
+    - { text: luz, gloss: lumière ; électricité }
+    - { text: luces, gloss: lumières, lemma: luz }
+    - { text: traiga, gloss: 'que j’apporte ; qu’il apporte (que traiga) ; apportez ! (usted)', lemma: traer }
+    - { text: vuelva, gloss: que je revienne ; qu’il revienne (que vuelva), lemma: volver }
+    - { text: champú, gloss: shampoing }
+    - { text: llamará, gloss: il appellera ; elle appellera, lemma: llamar }
+    - { text: apagas, gloss: tu éteins, lemma: apagar }
+    - { text: pides, gloss: tu demandes ; tu commandes, lemma: pedir }
+    - { text: dice, gloss: il dit ; elle dit ; vous dites (usted), lemma: decir }
+    - { text: ordenador, gloss: ordinateur (en Espagne) }
+    - { text: use, gloss: que j’utilise ; qu’il utilise (que use), lemma: usar }
+
+    # Lesson recommend
+    - { text: importante, gloss: important }
+    - { text: necesario, gloss: nécessaire }
+    - { text: recomendar, gloss: recommander ; conseiller }
+    - { text: recomiendo, gloss: je recommande ; je conseille, lemma: recomendar }
+    - { text: aconsejar, gloss: conseiller }
+    - { text: aconsejo, gloss: je conseille, lemma: aconsejar }
+    - { text: descanses, gloss: que tu te reposes (que descanses), lemma: descansar }
+    - { text: duermas, gloss: que tu dormes (que duermas), lemma: dormir }
+    - { text: tomes, gloss: que tu prennes ; que tu boives (que tomes), lemma: tomar }
+    - { text: estudies, gloss: que tu étudies (que estudies), lemma: estudiar }
+    - { text: buscar, gloss: chercher }
+    - { text: busques, gloss: que tu cherches (que busques), lemma: buscar }
+    - { text: hagamos, gloss: 'que nous fassions (que hagamos) ; faisons !', lemma: hacer }
+    - { text: coman, gloss: 'qu’ils mangent (que coman) ; mangez ! (ustedes)', lemma: comer }
+    - { text: descansas, gloss: tu te reposes, lemma: descansar }
+    - { text: descanse, gloss: que je me repose ; qu’il se repose (que descanse), lemma: descansar }
+    - { text: recomienda, gloss: il recommande ; elle conseille, lemma: recomendar }
+    - { text: recomiendas, gloss: tu recommandes ; tu conseilles, lemma: recomendar }
+    - { text: estudie, gloss: que j’étudie ; qu’il étudie (que estudie), lemma: estudiar }
+
+    # Lesson when
+    - { text: en cuanto, gloss: dès que }
+    - { text: hasta que, gloss: jusqu’à ce que }
+    - { text: llegue, gloss: 'que j’arrive ; qu’il arrive (cuando llegue : quand j’arriverai)', lemma: llegar }
+    - { text: termines, gloss: 'que tu finisses (cuando termines : quand tu auras fini)', lemma: terminar }
+    - { text: termine, gloss: que je finisse ; qu’il finisse (cuando termine), lemma: terminar }
+    - { text: veas, gloss: 'que tu voies (cuando lo veas : quand tu le verras)', lemma: ver }
+    - { text: salgamos, gloss: 'que nous sortions (cuando salgamos) ; sortons !', lemma: salir }
+    - { text: encuentre, gloss: que je trouve ; qu’il trouve (cuando encuentre), lemma: encontrar }
+    - { text: pare, gloss: 'que ça s’arrête (hasta que pare) ; arrêtez ! (usted)', lemma: parar }
+    - { text: parar, gloss: arrêter ; s’arrêter }
+    - { text: bienvenido, gloss: bienvenue }
+    - { text: nota, gloss: mot (un petit message) ; note }
+    - { text: algunas, gloss: quelques (au féminin), lemma: alguna }
+    - { text: dejemos, gloss: 'que nous laissions (que dejemos) ; laissons !', lemma: dejar }
+    - { text: limpios, gloss: propres (au masculin pluriel), lemma: limpio }
+    - { text: cada uno, gloss: chacun }
+    - { text: lave, gloss: 'qu’il lave ; qu’elle lave (que lave) ; lavez ! (usted)', lemma: lavar }
+    - { text: vale, gloss: d’accord ; OK (en Espagne) ; ça coûte }
+    - { text: bebé, gloss: bébé }
+    - { text: escuchar, gloss: écouter }
+    - { text: usa, gloss: 'il utilise ; utilise !', lemma: usar }
+    - { text: auriculares, gloss: écouteurs ; casque }
+    - { text: compres, gloss: que tu achètes (que compres), lemma: comprar }
+    - { text: terminas, gloss: tu finis, lemma: terminar }
+    - { text: planta, gloss: plante ; étage }
+    - { text: cuidar, gloss: s’occuper de ; prendre soin de }
+    - { text: cuido, gloss: je m’occupe de ; je prends soin de, lemma: cuidar }
+    - { text: quedaré, gloss: je resterai (me quedaré), lemma: quedarse }
+    - { text: visitaré, gloss: je rendrai visite ; je visiterai, lemma: visitar }
+    - { text: esperaremos, gloss: nous attendrons, lemma: esperar }
+    - { text: llegaré, gloss: j’arriverai, lemma: llegar }
+    - { text: apaga, gloss: 'il éteint ; éteins !', lemma: apagar }
+    - { text: ah, gloss: ah }
+    - { text: podemos, gloss: nous pouvons, lemma: poder }
+    - { text: primer, gloss: premier (devant un nom masculin), lemma: primero }
+    - { text: segundo, gloss: deuxième ; second }
+    - { text: llueva, gloss: qu’il pleuve (que llueva), lemma: llover }
+    - { text: compartamos, gloss: que nous partagions (que compartamos), lemma: compartir }
+    - { text: quieras, gloss: 'que tu veuilles (cuando quieras : quand tu veux)', lemma: querer }
+
+lessons:
+    - id: flatmates
+      title: Mon nouveau colocataire
+      tip: >-
+          Le subjonctif espagnol s’emploie en grande partie comme le nôtre, et quiero que, « je veux que », le
+          demande aussi : quiero que limpies la cocina, « je veux que tu nettoies la cuisine ». Il se forme en
+          échangeant les voyelles : les verbes en -ar prennent e (limpie, limpies), les verbes en -er et en
+          -ir prennent a (comas, compartas). Et comme en français, si le sujet ne change pas, on garde
+          l’infinitif : quiero limpiar, « je veux nettoyer ».
+      words:
+          [
+              compañero de piso,
+              compañera de piso,
+              compañero,
+              compañera,
+              compartir,
+              compartimos,
+              limpiar,
+              ordenar,
+              basura,
+              fregar,
+              ruido,
+              regla,
+              reglas,
+              limpies,
+              limpie,
+              limpiemos,
+              ordenes,
+              compartas,
+              saques,
+              ayudes,
+              llames,
+              llame,
+              friegue,
+              hable,
+              saco,
+              simples,
+              simple,
+              sencillas,
+              sencillo,
+              saque,
+              ayudas,
+              ordene,
+              limpiamos,
+              queremos,
+              sacas,
+          ]
+      exercises:
+          - id: flatmates-01
+            type: choose
+            prompt: Quiero que limpies la cocina.
+            choices:
+                - Je veux que tu nettoies la cuisine.
+                - Je veux nettoyer la cuisine.
+                - Tu veux que je nettoie la cuisine.
+            answer: Je veux que tu nettoies la cuisine.
+
+          - id: flatmates-02
+            type: match
+            pairs:
+                - [compañero de piso, colocataire]
+                - [compartir, partager]
+                - [limpiar, nettoyer]
+                - [basura, poubelle]
+                - [ruido, bruit]
+
+          - id: flatmates-03
+            type: gap
+            text: Mi compañera quiere que yo ___ la basura.
+            translation: Ma colocataire veut que je sorte la poubelle.
+            choices: [saque, saco, sacar]
+            answers: [saque]
+
+          - id: flatmates-04
+            type: translate
+            from: es
+            prompt: 'Compartimos el piso, pero no compartimos la comida.'
+            answers:
+                - '[Nous partageons|On partage] l’appartement, mais [nous ne partageons pas|on ne partage pas] la nourriture.'
+                - '[Nous partageons|On partage] l’appartement, mais pas la nourriture.'
+
+          - id: flatmates-05
+            type: build
+            from: fr
+            prompt: Je veux que tu m’aides.
+            answer: Quiero que me ayudes.
+            distractors: [ayudas, ayudar]
+
+          - id: flatmates-06
+            type: listen
+            mode: type
+            text: Mis padres quieren que ordene mi habitación.
+            translation: Mes parents veulent que je range ma chambre.
+
+          - id: flatmates-07
+            type: translate
+            from: fr
+            prompt: Je veux que tu m’appelles ce soir.
+            answers: [Quiero que me llames esta noche., Esta noche quiero que me llames.]
+
+          - id: flatmates-08
+            type: choose
+            from: fr
+            prompt: Nous voulons nettoyer la maison.
+            choices:
+                - Queremos limpiar la casa.
+                - Queremos que limpiemos la casa.
+                - Queremos limpiamos la casa.
+            answer: Queremos limpiar la casa.
+
+          - id: flatmates-09
+            type: translate
+            from: es
+            prompt: '¿Quieres que friegue los platos?'
+            answers:
+                - 'Tu veux que je fasse la vaisselle ?'
+                - '[Est-ce que tu veux|Veux-tu] que je fasse la vaisselle ?'
+
+          - id: flatmates-10
+            type: gap
+            text: No quiero que ___ tu habitación conmigo.
+            translation: Je ne veux pas que tu partages ta chambre avec moi.
+            answers: [compartas]
+
+          - id: flatmates-11
+            type: translate
+            from: fr
+            prompt: Les règles de l’appartement sont simples.
+            answers: ['Las reglas del piso son [simples|sencillas].']
+
+          - id: flatmates-12
+            type: translate
+            from: es
+            prompt: Ana quiere que su compañero de piso hable menos por teléfono.
+            answers:
+                - Ana veut que son colocataire parle moins au téléphone.
+                - Ana veut que son colocataire passe moins de temps au téléphone.
+
+          - id: flatmates-13
+            type: speak
+            text: Quiero que limpiemos la casa el sábado.
+            translation: Je veux que nous fassions le ménage samedi.
+
+    - id: hope
+      title: J’espère que tu vas bien
+      tip: >-
+          Voici un vrai piège : en français, « j’espère que » est suivi de l’indicatif, en espagnol espero que
+          prend le subjonctif. « J’espère que tu vas bien » se dit espero que estés bien, jamais espero que
+          estás bien. Ojalá, « pourvu que », fait de même : ojalá haga sol. Ser, estar, ir, saber et haber
+          sont irréguliers : sea, esté, vaya, sepa, haya. Que et le subjonctif servent aussi à souhaiter, là
+          où le français dit « bonne journée » : ¡Que tengas un buen día!
+      words:
+          [
+              ojalá,
+              sea,
+              seas,
+              esté,
+              estés,
+              estén,
+              pueda,
+              puedas,
+              sepa,
+              haya,
+              vengas,
+              pases,
+              guste,
+              que tengas un buen día,
+              que lo pases bien,
+              buen viaje,
+              salga,
+              cansados,
+              hayan,
+              pasas,
+              pronto,
+              vernos,
+          ]
+      exercises:
+          - id: hope-01
+            type: choose
+            prompt: Espero que estés bien.
+            choices:
+                - J’espère que tu vas bien.
+                - J’espère que je vais bien.
+                - Je sais que tu vas bien.
+            answer: J’espère que tu vas bien.
+
+          - id: hope-02
+            type: match
+            pairs:
+                - [ojalá, pourvu que]
+                - [buen viaje, bon voyage]
+                - [que lo pases bien, amuse-toi bien]
+                - [sea, qu’il soit (ser)]
+                - [esté, qu’il soit (estar)]
+
+          - id: hope-03
+            type: gap
+            text: Ojalá mañana ___ buen tiempo.
+            translation: Pourvu qu’il fasse beau demain.
+            choices: [haga, hace, hará]
+            answers: [haga]
+
+          - id: hope-04
+            type: translate
+            from: es
+            prompt: Espero que puedas venir a la fiesta.
+            answers:
+                - J’espère que tu pourras venir à la fête.
+                - J’espère que tu peux venir à la fête.
+
+          - id: hope-05
+            type: build
+            from: fr
+            prompt: J’espère qu’il y aura beaucoup de monde.
+            answer: Espero que haya mucha gente.
+            distractors: [hay, hayan]
+
+          - id: hope-06
+            type: listen
+            mode: pick
+            text: '¡Que tengas un buen día!'
+            translation: 'Bonne journée !'
+            choices:
+                - '¡Que tengas un buen día!'
+                - '¡Que tengas un buen viaje!'
+                - '¡Que tienes un buen día!'
+
+          - id: hope-07
+            type: translate
+            from: fr
+            prompt: J’espère que ton nouvel appartement est grand.
+            answers:
+                - Espero que tu piso nuevo sea grande.
+                - Espero que tu nuevo piso sea grande.
+                - 'Ojalá tu [piso nuevo|nuevo piso] sea grande.'
+
+          - id: hope-08
+            type: choose
+            from: fr
+            prompt: 'Amuse-toi bien !'
+            choices: ['¡Que lo pases bien!', '¡Que lo pasas bien!', '¡Lo pasaste bien!']
+            answer: '¡Que lo pases bien!'
+
+          - id: hope-09
+            type: translate
+            from: es
+            prompt: Ojalá vengas pronto a vernos.
+            answers:
+                - J’espère que tu viendras bientôt nous voir.
+                - Pourvu que tu viennes bientôt nous voir.
+                - J’espère que tu vas venir nous voir bientôt.
+
+          - id: hope-10
+            type: gap
+            text: Espero que te ___ la habitación.
+            translation: J’espère que la chambre te plaira.
+            answers: [guste]
+
+          - id: hope-11
+            type: translate
+            from: fr
+            prompt: J’espère que tout se passera bien.
+            answers:
+                - 'Espero que todo [salga|vaya] bien.'
+                - 'Ojalá todo [salga|vaya] bien.'
+
+          - id: hope-12
+            type: translate
+            from: es
+            prompt: Espero que mis padres no estén muy cansados.
+            answers:
+                - J’espère que mes parents ne sont pas trop fatigués.
+                - J’espère que mes parents ne sont pas très fatigués.
+
+          - id: hope-13
+            type: speak
+            text: '¡Buen viaje! Espero que lo pases muy bien.'
+            translation: 'Bon voyage ! J’espère que tu vas bien t’amuser.'
+
+    - id: requests
+      title: 'Ne fais pas de bruit, s’il te plaît'
+      tip: >-
+          Pour demander à quelqu’un de faire quelque chose, le français dit « demander de » et « dire de »
+          avec l’infinitif ; l’espagnol dit pedir que et decir que avec le subjonctif. Te pido que no hagas
+          ruido, « je te demande de ne pas faire de bruit » ; dile que me llame, « dis-lui de m’appeler ».
+          Avec l’indicatif, decir que rapporte seulement ce que dit quelqu’un : dice que está cansado, « il
+          dit qu’il est fatigué ». Pedir, c’est aussi « commander » au restaurant.
+      words:
+          [
+              pedir,
+              pido,
+              pide,
+              pidió,
+              dile,
+              molestar,
+              molesta,
+              apagar,
+              apagues,
+              cierres,
+              traigas,
+              vuelvas,
+              usar,
+              uses,
+              fumes,
+              luz,
+              luces,
+              traiga,
+              vuelva,
+              champú,
+              llamará,
+              apagas,
+              pides,
+              dice,
+              ordenador,
+              use,
+          ]
+      exercises:
+          - id: requests-01
+            type: choose
+            prompt: Te pido que no hagas ruido.
+            choices:
+                - Je te demande de ne pas faire de bruit.
+                - Je te demande de faire du bruit.
+                - Tu m’as demandé de ne pas faire de bruit.
+            answer: Je te demande de ne pas faire de bruit.
+
+          - id: requests-02
+            type: match
+            pairs:
+                - [pedir, demander]
+                - [apagar, éteindre]
+                - [usar, utiliser]
+                - [luz, lumière]
+                - [molestar, déranger]
+
+          - id: requests-03
+            type: gap
+            text: Dile a Pablo que me ___ mañana.
+            translation: Dis à Pablo de m’appeler demain.
+            choices: [llame, llama, llamará]
+            answers: [llame]
+
+          - id: requests-04
+            type: translate
+            from: es
+            prompt: Mi vecino me pide que no ponga la música tan alta.
+            answers:
+                - Mon voisin me demande de ne pas mettre la musique aussi fort.
+                - Mon voisin me demande de ne pas mettre la musique si fort.
+
+          - id: requests-05
+            type: build
+            from: fr
+            prompt: Je te demande d’éteindre les lumières.
+            answer: Te pido que apagues las luces.
+            distractors: [apagas, pides]
+
+          - id: requests-06
+            type: listen
+            mode: type
+            text: Mi madre me dice que vuelva pronto.
+            translation: Ma mère me dit de rentrer tôt.
+
+          - id: requests-07
+            type: translate
+            from: fr
+            prompt: Je te demande de ne pas fumer dans la cuisine.
+            answers:
+                - Te pido que no fumes en la cocina.
+                - 'Por favor, no fumes en la cocina.'
+                - 'No fumes en la cocina, por favor.'
+
+          - id: requests-08
+            type: choose
+            from: fr
+            prompt: Elle dit qu’elle est fatiguée.
+            choices:
+                - Dice que está cansada.
+                - Dice que esté cansada.
+                - Le dice que esté cansada.
+            answer: Dice que está cansada.
+
+          - id: requests-09
+            type: translate
+            from: es
+            prompt: '¿Te molesta que use tu ordenador?'
+            answers:
+                - 'Ça te dérange si j’utilise ton ordinateur ?'
+                - 'Ça te dérange que j’utilise ton ordinateur ?'
+                - '[Est-ce que ça te dérange|Ça te gêne] si j’utilise ton ordinateur ?'
+
+          - id: requests-10
+            type: gap
+            text: Te pido que ___ la puerta cuando salgas.
+            translation: Je te demande de fermer la porte quand tu sortiras.
+            answers: [cierres]
+
+          - id: requests-11
+            type: translate
+            from: fr
+            prompt: Mon père me demande toujours d’apporter du pain.
+            answers: [Mi padre siempre me pide que traiga pan.]
+
+          - id: requests-12
+            type: translate
+            from: es
+            prompt: Dile que no vuelva tarde.
+            answers: [Dis-lui de ne pas rentrer tard., Dis-lui de ne pas revenir tard.]
+
+          - id: requests-13
+            type: speak
+            text: Te pido que no uses mi champú.
+            translation: Je te demande de ne pas utiliser mon shampoing.
+
+    - id: recommend
+      title: Il faut que tu te reposes
+      tip: >-
+          Ici, tout est comme en français : il est important que, il vaut mieux que, il faut que prennent le
+          subjonctif quand ils visent quelqu’un. Es importante que duermas bien, « il est important que tu
+          dormes bien » ; es necesario que, « il faut que ». Sans personne visée, on garde l’infinitif : es
+          importante dormir bien. Seule différence : te recomiendo que descanses, « je te conseille de te
+          reposer », prend que et le subjonctif là où le français met de et l’infinitif.
+      words:
+          [
+              importante,
+              necesario,
+              recomendar,
+              recomiendo,
+              aconsejar,
+              aconsejo,
+              descanses,
+              duermas,
+              tomes,
+              estudies,
+              buscar,
+              busques,
+              hagamos,
+              coman,
+              descansas,
+              descanse,
+              recomienda,
+              recomiendas,
+              estudie,
+          ]
+      exercises:
+          - id: recommend-01
+            type: choose
+            prompt: Es importante que duermas ocho horas.
+            choices:
+                - Il est important que tu dormes huit heures.
+                - Il est important de dormir huit heures.
+                - Tu as dormi huit heures.
+            answer: Il est important que tu dormes huit heures.
+
+          - id: recommend-02
+            type: match
+            pairs:
+                - [importante, important]
+                - [necesario, nécessaire]
+                - [recomendar, recommander]
+                - [aconsejar, conseiller]
+                - [buscar, chercher]
+
+          - id: recommend-03
+            type: gap
+            text: Es mejor que ___ antes del examen.
+            translation: Il vaut mieux que tu te reposes avant l’examen.
+            choices: [descanses, descansas, descansar]
+            answers: [descanses]
+
+          - id: recommend-04
+            type: translate
+            from: es
+            prompt: El médico me recomienda que haga más ejercicio.
+            answers:
+                - 'Le médecin me [conseille|recommande] de faire plus [d’exercice|de sport].'
+                - 'Le médecin me dit de faire plus [d’exercice|de sport].'
+
+          - id: recommend-05
+            type: build
+            from: fr
+            prompt: Il faut étudier tous les jours.
+            answer: Es necesario estudiar todos los días.
+            distractors: [estudies, que]
+
+          - id: recommend-06
+            type: listen
+            mode: type
+            text: Te aconsejo que busques un piso más grande.
+            translation: Je te conseille de chercher un appartement plus grand.
+
+          - id: recommend-07
+            type: translate
+            from: fr
+            prompt: Il est important que tu boives beaucoup d’eau.
+            answers:
+                - 'Es importante que [tú |]bebas mucha agua.'
+                - Es importante que tomes mucha agua.
+
+          - id: recommend-08
+            type: choose
+            from: fr
+            prompt: Je te conseille de réviser davantage.
+            choices:
+                - Te recomiendo que estudies más.
+                - Te recomiendo que estudias más.
+                - Me recomiendas que estudie más.
+            answer: Te recomiendo que estudies más.
+
+          - id: recommend-09
+            type: translate
+            from: es
+            prompt: Es mejor que hagamos la compra el sábado.
+            answers:
+                - 'Il vaut mieux que [nous fassions|l’on fasse|on fasse] les courses samedi.'
+                - 'Il est préférable que [nous fassions|l’on fasse|on fasse] les courses samedi.'
+
+          - id: recommend-10
+            type: gap
+            text: Es necesario que los niños ___ fruta.
+            translation: Il faut que les enfants mangent des fruits.
+            answers: [coman]
+
+          - id: recommend-11
+            type: translate
+            from: fr
+            prompt: Je te conseille de dormir plus.
+            answers: [Te aconsejo que duermas más., Te recomiendo que duermas más.]
+
+          - id: recommend-12
+            type: translate
+            from: es
+            prompt: No es necesario que tomes un taxi. La estación está cerca.
+            answers:
+                - 'Tu n’as pas besoin de prendre un taxi. La gare est [tout près|à côté|près d’ici].'
+                - 'Ce n’est pas la peine de prendre un taxi. La gare est [tout près|à côté|près d’ici].'
+                - 'Pas besoin de prendre un taxi. La gare est [tout près|à côté|près d’ici].'
+
+          - id: recommend-13
+            type: speak
+            text: Es importante que descanses y que duermas bien.
+            translation: Il est important que tu te reposes et que tu dormes bien.
+
+    - id: when
+      title: 'Quand tu arriveras, appelle-moi'
+      tip: >-
+          Encore un piège pour un francophone : quand cuando regarde vers l’avenir, le français met le futur
+          (« quand tu arriveras »), l’espagnol le subjonctif présent. Cuando llegues, llámame, « quand tu
+          arriveras, appelle-moi ». Ne dites jamais cuando llegarás. Pour ce qui arrive d’habitude, ou ce qui
+          est arrivé, cuando garde l’indicatif : cuando llego a casa, ceno. En cuanto, « dès que », suit la
+          même règle, et hasta que, « jusqu’à ce que », prend le subjonctif comme en français.
+      words:
+          [
+              en cuanto,
+              hasta que,
+              llegue,
+              termines,
+              termine,
+              veas,
+              salgamos,
+              encuentre,
+              pare,
+              parar,
+              bienvenido,
+              nota,
+              algunas,
+              dejemos,
+              limpios,
+              cada uno,
+              lave,
+              vale,
+              bebé,
+              escuchar,
+              usa,
+              auriculares,
+              compres,
+              terminas,
+              planta,
+              cuidar,
+              cuido,
+              quedaré,
+              visitaré,
+              esperaremos,
+              llegaré,
+              apaga,
+              ah,
+              podemos,
+              primer,
+              segundo,
+              llueva,
+              compartamos,
+              quieras,
+          ]
+      exercises:
+          - id: when-01
+            type: choose
+            prompt: 'Cuando llegues, llámame.'
+            choices:
+                - 'Quand tu arriveras, appelle-moi.'
+                - 'Quand tu es arrivé, tu m’as appelé.'
+                - 'Quand tu arriveras, je t’appellerai.'
+            answer: 'Quand tu arriveras, appelle-moi.'
+
+          - id: when-02
+            type: match
+            pairs:
+                - [en cuanto, dès que]
+                - [hasta que, jusqu’à ce que]
+                - [cuando, quand]
+                - [bienvenido, bienvenue]
+                - [parar, arrêter]
+
+          - id: when-03
+            type: gap
+            text: 'Cuando ___ tiempo, te visitaré.'
+            translation: 'Quand j’aurai le temps, je te rendrai visite.'
+            choices: [tenga, tengo, tendré]
+            answers: [tenga]
+
+          - id: when-04
+            type: translate
+            from: es
+            prompt: 'En cuanto termine el trabajo, te llamo.'
+            answers:
+                - 'Dès que [j’aurai fini|j’aurai terminé|j’ai fini|j’ai terminé|je finis|je termine] [le|mon] travail, [je t’appelle|je t’appellerai].'
+
+          - id: when-05
+            type: build
+            from: fr
+            prompt: Nous attendrons jusqu’à ce qu’il arrête de pleuvoir.
+            answer: Esperaremos hasta que pare de llover.
+            distractors: [para, cuando]
+
+          - id: when-06
+            type: listen
+            mode: pick
+            text: 'Cuando veas a Marta, dale un abrazo.'
+            translation: 'Quand tu verras Marta, fais-lui un câlin.'
+            choices:
+                - 'Cuando veas a Marta, dale un abrazo.'
+                - 'Cuando ves a Marta, dale un abrazo.'
+                - 'Cuando veas a Marta, dile adiós.'
+
+          - id: when-07
+            type: translate
+            from: fr
+            prompt: 'Quand je trouverai du travail, j’achèterai une voiture.'
+            answers:
+                - 'Cuando encuentre [un |]trabajo, [compraré|me compraré|voy a comprar|me voy a comprar] un [coche|carro|auto].'
+
+          - id: when-08
+            type: choose
+            from: fr
+            prompt: 'Quand je rentre à la maison, je dîne toujours.'
+            choices:
+                - Cuando llego a casa siempre ceno.
+                - Cuando llegue a casa siempre ceno.
+                - Cuando llegaré a casa siempre ceno.
+            answer: Cuando llego a casa siempre ceno.
+
+          - id: when-09
+            type: translate
+            from: es
+            prompt: 'Cuando termines, cierra la puerta, por favor.'
+            answers:
+                - 'Quand tu auras [fini|terminé], ferme la porte, s’il te plaît.'
+                - 'Quand tu as [fini|terminé], ferme la porte, s’il te plaît.'
+
+          - id: when-10
+            type: gap
+            text: 'Cuando ___, apaga las luces.'
+            translation: 'Quand nous sortirons, éteins les lumières.'
+            answers: [salgamos]
+
+          - id: when-11
+            type: translate
+            from: fr
+            prompt: Je resterai à la maison jusqu’à ce que ma mère arrive.
+            answers:
+                - Me quedaré en casa hasta que llegue mi madre.
+                - Me quedo en casa hasta que llegue mi madre.
+                - Me quedaré en casa hasta que mi madre llegue.
+
+          - id: when-12
+            type: translate
+            from: es
+            prompt: '¡Bienvenido a casa! ¿Vale?'
+            answers:
+                - 'Bienvenue à la maison ! D’accord ?'
+                - 'Bienvenue chez toi ! D’accord ?'
+                - 'Bienvenue à la maison ! Ça te va ?'
+                - 'Bienvenue chez toi ! Ça te va ?'
+
+          - id: when-13
+            type: speak
+            text: 'En cuanto llegue a casa, te escribo un mensaje.'
+            translation: 'Dès que je serai rentré à la maison, je t’écrirai un message.'
+
+reading:
+    title: Bienvenido a casa
+    text: |
+        Hola, Andrés:
+        ¡Bienvenido a casa! Espero que estés bien después del viaje y que te guste tu habitación. Hoy trabajo hasta tarde, así que te escribo esta nota con algunas cosas de la casa.
+        Las llaves están encima de la mesa de la cocina. Cuando salgas, cierra bien la puerta, por favor: es vieja y a veces no se cierra.
+        Compartimos la cocina y el baño, así que es importante que los dejemos limpios. Prefiero que cada uno lave sus platos después de comer. Los lunes saco yo la basura y los jueves la sacas tú, ¿vale?
+        Mi vecina del segundo es muy simpática, pero tiene un bebé, así que te pido que no hagas mucho ruido por la noche. Si quieres escuchar música, usa los auriculares.
+        No hace falta que compres aceite, sal ni café: hay de todo en el armario. Pero si terminas algo, dímelo y lo compramos.
+        Ah, y no te preocupes por la planta del salón. Yo la cuido.
+        Por último, no te preocupes si necesitas algo: llámame cuando quieras.
+        Esta noche, cuando llegue a casa, podemos cenar juntos si quieres. Ojalá tengas hambre: voy a hacer una tortilla de patatas.
+        ¡Que tengas un buen primer día en Barcelona!
+        Isabel
+
+test:
+    - id: living-together-test-01
+      type: choose
+      prompt: Mis padres quieren que estudie medicina.
+      choices:
+          - Mes parents veulent que j’étudie la médecine.
+          - Mes parents veulent étudier la médecine.
+          - Mes parents étudient la médecine.
+      answer: Mes parents veulent que j’étudie la médecine.
+
+    - id: living-together-test-02
+      type: gap
+      text: Espero que ___ bien en el examen.
+      translation: J’espère que ton examen se passera bien.
+      choices: [te vaya, te va, te irá]
+      answers: [te vaya]
+
+    - id: living-together-test-03
+      type: translate
+      from: fr
+      prompt: Je veux que tu viennes avec moi.
+      answers: ['Quiero que [tú |]vengas conmigo.']
+
+    - id: living-together-test-04
+      type: translate
+      from: es
+      prompt: Ojalá no llueva el fin de semana.
+      answers:
+          - '[Pourvu qu’il ne pleuve pas|J’espère qu’il ne pleuvra pas|J’espère qu’il ne va pas pleuvoir] ce week-end.'
+
+    - id: living-together-test-05
+      type: build
+      from: fr
+      prompt: Dis-lui de m’appeler.
+      answer: Dile que me llame.
+      distractors: [llama, le]
+
+    - id: living-together-test-06
+      type: listen
+      mode: type
+      text: 'Cuando tengas tiempo, ayúdame con la cocina.'
+      translation: 'Quand tu auras le temps, aide-moi avec la cuisine.'
+
+    - id: living-together-test-07
+      type: choose
+      from: fr
+      prompt: Il est important de se reposer.
+      choices:
+          - Es importante descansar.
+          - Es importante que descanse.
+          - Es importante descanses.
+      answer: Es importante descansar.
+
+    - id: living-together-test-08
+      type: gap
+      text: Te pido que no ___ en casa.
+      translation: Je te demande de ne pas fumer dans la maison.
+      answers: [fumes]
+
+    - id: living-together-test-09
+      type: translate
+      from: fr
+      prompt: 'Quand tu verras Pablo, dis-lui de m’appeler.'
+      answers: ['Cuando veas a Pablo, dile que me llame.']
+
+    - id: living-together-test-10
+      type: translate
+      from: es
+      prompt: Mi compañero de piso quiere que compartamos la comida.
+      answers:
+          - 'Mon colocataire veut que [nous partagions|l’on partage|on partage] la nourriture.'
+          - Mon colocataire veut partager la nourriture.
+
+    - id: living-together-test-11
+      type: match
+      pairs:
+          - [sea, qu’il soit]
+          - [vaya, qu’il aille]
+          - [sepa, qu’il sache]
+          - [haya, qu’il y ait]
+
+    - id: living-together-test-12
+      type: speak
+      text: Espero que te guste tu habitación nueva.
+      translation: J’espère que ta nouvelle chambre te plaira.
