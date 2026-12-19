@@ -558,7 +558,10 @@ paths:
     /guided:
         get:
             summary: The guided courses, with the streak and the daily goals to choose from
-            description: The study language's courses come first.
+            description: |
+                The courses taught from the Accept-Language language come first (show
+                the others apart, as the web does), then the study language's, then by
+                title.
             responses:
                 '200':
                     description: The catalogue
@@ -1093,7 +1096,10 @@ components:
                 id: { type: integer }
                 slug: { type: string, examples: [es-en] }
                 language: { type: string, description: The language taught. }
-                source_language: { type: string, description: The language it is taught from. }
+                source_language:
+                    type: string
+                    enum: [en, fr, es]
+                    description: The language it is taught from, in which the learner reads instructions and answers.
                 title: { type: string, description: 'In the Accept-Language language, such as Espagnol for fr.' }
                 description: { type: string, description: In the Accept-Language language where translated. }
                 cefr: { type: string, examples: [A1–A2] }
@@ -1142,6 +1148,8 @@ components:
                     title,
                     description,
                     cefr,
+                    level,
+                    level_title,
                     state,
                     words_count,
                     lessons,
@@ -1154,7 +1162,20 @@ components:
                 position: { type: integer }
                 title: { type: string, description: In the Accept-Language language where translated. }
                 description: { type: string, description: In the Accept-Language language where translated. }
-                cefr: { type: string }
+                cefr: { type: string, examples: [A1, B2, A1–A2] }
+                level:
+                    type: string
+                    enum: [A1, A2, B1, B2, C1, '']
+                    description: |
+                        The section of the path the unit is in: its cefr, or the first level of
+                        a range (A1 for A1–A2). Group consecutive units with the same level
+                        under one header; empty for a unit without a level.
+                level_title:
+                    type: string
+                    description: |
+                        The section's name in the Accept-Language language: the level's usual
+                        name (Beginner for A1) or the course's own (Latin names its bands of
+                        reading). Empty when level is.
                 state: { type: string, enum: [locked, available, completed] }
                 words_count: { type: integer }
                 lessons:
