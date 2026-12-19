@@ -1,0 +1,776 @@
+id: life-story
+title: Ma vie jusqu’ici
+description: 'Raconter sa vie : où l’on est né, où l’on a grandi, l’école, les déménagements, et dire ce qu’on a déjà fait ou n’a jamais fait.'
+cefr: B1
+words:
+    - { text: geboren, gloss: 'né (ich bin … geboren : je suis né)' }
+    - { text: aufwachsen, gloss: grandir }
+    - { text: aufgewachsen, gloss: grandi (aufwachsen), lemma: aufwachsen }
+    - { text: Kindheit, gloss: 'die Kindheit : l’enfance' }
+    - { text: Oma, gloss: 'die Oma : la mamie; la grand-mère' }
+    - { text: Opa, gloss: 'der Opa : le papi; le grand-père' }
+    - { text: Großeltern, gloss: 'die Großeltern (pluriel) : les grands-parents' }
+    - { text: leben, gloss: 'vivre; être en vie; (wir, sie, Sie) vivons, vivent, vivez', case_sensitive: true }
+    - { text: Leben, gloss: 'das Leben : la vie', case_sensitive: true }
+    - { text: lebe, gloss: (ich) vis, lemma: leben }
+    - { text: lebt, gloss: '(er, sie, es) vit; (ihr) vivez', lemma: leben }
+    - { text: gelebt, gloss: vécu (leben), lemma: leben }
+    - { text: dort, gloss: là-bas; là }
+    - { text: damals, gloss: à l’époque; autrefois }
+    - { text: Bauer, gloss: 'der Bauer : l’agriculteur; le paysan' }
+    - { text: Feld, gloss: 'das Feld : le champ' }
+    - { text: See, gloss: 'der See : le lac' }
+    - { text: nur, gloss: seulement; ne … que }
+    - { text: umziehen, gloss: déménager }
+    - { text: umgezogen, gloss: déménagé (umziehen), lemma: umziehen }
+    - { text: ziehen, gloss: tirer; aller s’installer (quelque part) }
+    - { text: gezogen, gloss: tiré; allé s’installer (ziehen), lemma: ziehen }
+    - { text: Umzug, gloss: 'der Umzug : le déménagement' }
+    - { text: Jahren, gloss: 'ans; années (au datif : vor zwei Jahren, seit drei Jahren)', lemma: Jahr }
+    - { text: Monaten, gloss: mois (au datif), lemma: Monat }
+    - { text: Wochen, gloss: semaines, lemma: Woche }
+    - { text: seitdem, gloss: depuis; depuis que (envoie le verbe à la fin) }
+    - { text: allein, gloss: seul; tout seul }
+    - { text: vermissen, gloss: 'regretter l’absence de; manquer (ich vermisse dich : tu me manques)' }
+    - { text: vermisse, gloss: '(ich) regrette l’absence de (ich vermisse … : … me manque)', lemma: vermissen }
+    - { text: vermisst, gloss: '(du, er, sie, es) regrettes, regrette l’absence de; regretté', lemma: vermissen }
+    - { text: kennenlernen, gloss: faire la connaissance de; rencontrer (pour la première fois) }
+    - { text: kennengelernt, gloss: fait la connaissance de; rencontré (kennenlernen), lemma: kennenlernen }
+    - { text: heiraten, gloss: épouser; se marier }
+    - { text: geheiratet, gloss: marié (heiraten), lemma: heiraten }
+    - { text: Grundschule, gloss: 'die Grundschule : l’école primaire' }
+    - { text: Gymnasium, gloss: 'das Gymnasium : le lycée (qui mène à l’Abitur; faux ami : pas un gymnase)' }
+    - { text: aufs, gloss: sur le; au (auf das) }
+    - { text: Abitur, gloss: 'das Abitur : l’examen de fin d’études secondaires (≈ le bac)' }
+    - { text: Ausbildung, gloss: 'die Ausbildung : la formation professionnelle; l’apprentissage' }
+    - { text: Studium, gloss: 'das Studium : les études (supérieures)' }
+    - { text: Fach, gloss: 'das Fach : la matière' }
+    - { text: Lieblingsfach, gloss: 'das Lieblingsfach : la matière préférée' }
+    - { text: Mathe, gloss: 'die Mathe : les maths' }
+    - { text: Geschichte, gloss: 'die Geschichte : l’histoire (la matière; un récit)' }
+    - { text: Geschichten, gloss: histoires, lemma: Geschichte }
+    - { text: angefangen, gloss: commencé (anfangen), lemma: anfangen }
+    - { text: bestehen, gloss: réussir (un examen); exister }
+    - { text: bestanden, gloss: réussi (un examen) (bestehen), lemma: bestehen }
+    - { text: abschließen, gloss: terminer; achever; fermer à clé }
+    - { text: abgeschlossen, gloss: terminé; achevé; fermé à clé (abschließen), lemma: abschließen }
+    - { text: geworden, gloss: devenu (werden), lemma: werden }
+    - { text: einmal, gloss: une fois }
+    - { text: schon einmal, gloss: 'déjà (dans une question : as-tu déjà… ?)' }
+    - { text: zweimal, gloss: deux fois }
+    - { text: noch nie, gloss: jamais encore; ne … jamais }
+    - { text: gewesen, gloss: été (sein), lemma: sein }
+    - { text: erleben, gloss: vivre (une expérience); connaître }
+    - { text: erlebt, gloss: vécu (erleben), lemma: erleben }
+    - { text: probieren, gloss: essayer; goûter }
+    - { text: probiert, gloss: essayé; goûté (probieren), lemma: probieren }
+    - { text: Ausland, gloss: 'das Ausland : l’étranger (im Ausland : à l’étranger)' }
+    - { text: gewinnen, gloss: gagner }
+    - { text: gewonnen, gloss: gagné (gewinnen), lemma: gewinnen }
+    - { text: verlieren, gloss: perdre }
+    - { text: verloren, gloss: perdu (verlieren), lemma: verlieren }
+    - { text: Preis, gloss: 'der Preis : le prix (à payer ou à gagner)' }
+    - { text: laufen, gloss: courir; marcher }
+    - { text: gelaufen, gloss: couru; marché (laufen), lemma: laufen }
+    - { text: Marathon, gloss: 'der Marathon : le marathon' }
+    - { text: früher, gloss: autrefois; avant; plus tôt }
+    - { text: jung, gloss: jeune }
+    - { text: Hund, gloss: 'der Hund : le chien' }
+    - { text: Katze, gloss: 'die Katze : le chat' }
+    - { text: Baum, gloss: 'der Baum : l’arbre' }
+    - { text: Bäume, gloss: arbres, lemma: Baum }
+    - { text: klettern, gloss: grimper }
+    - { text: geklettert, gloss: grimpé (klettern), lemma: klettern }
+    - { text: helfen, gloss: 'aider (quelqu’un, au datif)' }
+    - { text: geholfen, gloss: aidé (helfen), lemma: helfen }
+    - { text: erzählen, gloss: raconter }
+    - { text: erzählt, gloss: raconte; raconté (erzählen), lemma: erzählen }
+    - { text: fragen, gloss: demander; poser une question }
+    - { text: gefragt, gloss: demandé (fragen), lemma: fragen }
+    - { text: gefallen, gloss: 'plaire (es gefällt mir : ça me plaît); plu' }
+    - { text: ihrer, gloss: 'sa, son; leur; Ihrer : votre (au datif, avec un mot en die)', lemma: ihr }
+    - { text: unser, gloss: notre }
+    - { text: unsere, gloss: 'notre; nos (avec un mot en die, et au pluriel)', lemma: unser }
+lessons:
+    - id: born
+      title: Né et élevé
+      tip: 'Comme en français, on dit où l’on est né avec sein et le participe geboren : Ich bin in Wien geboren, « je suis né à Vienne ». Attention à aufwachsen, « grandir » : là où le français dit « j’ai grandi », l’allemand prend sein : Ich bin auf dem Land aufgewachsen. Leben veut dire « vivre, être en vie » ; pour son adresse, on dit plutôt wohnen.'
+      words:
+          [
+              geboren,
+              aufwachsen,
+              aufgewachsen,
+              Kindheit,
+              Oma,
+              Opa,
+              Großeltern,
+              leben,
+              Leben,
+              lebe,
+              lebt,
+              gelebt,
+              dort,
+              damals,
+              Bauer,
+              Feld,
+              See,
+              nur,
+          ]
+      exercises:
+          - id: born-01
+            type: choose
+            prompt: Ich bin in Salzburg geboren.
+            choices: [Je suis né à Salzbourg., J’habite à Salzbourg., J’ai grandi à Salzbourg.]
+            answer: Je suis né à Salzbourg.
+          - id: born-02
+            type: match
+            pairs:
+                - [geboren, né]
+                - [aufgewachsen, grandi]
+                - [Kindheit, l’enfance]
+                - [Großeltern, les grands-parents]
+                - [damals, à l’époque]
+          - id: born-03
+            type: gap
+            text: Wo bist du ___?
+            translation: Où es-tu né ?
+            choices: [geboren, gelebt, gewohnt]
+            answers: [geboren]
+          - id: born-04
+            type: translate
+            from: de
+            prompt: Ich bin in Köln geboren, aber in Hamburg aufgewachsen.
+            answers: ['Je suis né[e|] à [Cologne|Köln], mais [j’ai grandi|j’ai été élevé|j’ai été élevée] à Hambourg.']
+          - id: born-05
+            type: build
+            from: fr
+            prompt: Mes grands-parents vivaient dans un village.
+            answer: Meine Großeltern haben in einem Dorf gelebt.
+            distractors: [hat, leben]
+          - id: born-06
+            type: listen
+            mode: pick
+            text: Damals hat Opa auf dem Land gelebt.
+            translation: À l’époque, papi vivait à la campagne.
+            choices:
+                [Damals hat Opa auf dem Land gelebt., Damals hat Oma auf dem Land gelebt., Heute lebt Opa auf dem Land.]
+          - id: born-07
+            type: translate
+            from: fr
+            prompt: Où as-tu grandi ?
+            answers: ['Wo bist du aufgewachsen?']
+          - id: born-08
+            type: gap
+            text: Mein Opa war ___ und hat auf dem Feld gearbeitet.
+            translation: Mon grand-père était agriculteur et travaillait aux champs.
+            answers: [Bauer]
+          - id: born-09
+            type: choose
+            from: fr
+            prompt: Elle est née à Vienne.
+            choices: [Sie ist in Wien geboren., Sie hat in Wien geboren., Sie wohnt in Wien.]
+            answer: Sie ist in Wien geboren.
+          - id: born-10
+            type: translate
+            from: de
+            prompt: Das Leben auf dem Land war damals schwer.
+            answers:
+                [
+                    'À l’époque, la vie à la campagne était [dure|difficile].',
+                    'La vie à la campagne était [dure|difficile] à l’époque.',
+                    '[Autrefois|À cette époque], la vie à la campagne était [dure|difficile].',
+                    'La vie à la campagne était [dure|difficile] [autrefois|à cette époque].',
+                ]
+          - id: born-11
+            type: translate
+            from: fr
+            prompt: Ma grand-mère habite au bord d’un lac.
+            answers: ['Meine Oma [wohnt|lebt] an einem See.']
+          - id: born-12
+            type: gap
+            text: Wir hatten damals ___ ein Zimmer.
+            translation: À l’époque, nous n’avions qu’une seule pièce.
+            choices: [nur, noch, nie]
+            answers: [nur]
+          - {
+                id: born-13,
+                type: speak,
+                text: Ich bin auf dem Land aufgewachsen.,
+                translation: J’ai grandi à la campagne.,
+            }
+    - id: moved
+      title: Nouveaux lieux, nouvelles rencontres
+      tip: 'Ici, le français aide : vor devant une durée, c’est « il y a » : vor zwei Jahren, « il y a deux ans ». Et seit avec le présent, c’est exactement « depuis » avec le présent : Ich wohne seit drei Jahren hier, « j’habite ici depuis trois ans ». Les deux prennent le datif : Jahr devient Jahren et Monat Monaten. Vermissen se construit à l’envers de « manquer » : Ich vermisse dich, « tu me manques ».'
+      words:
+          [
+              umziehen,
+              umgezogen,
+              ziehen,
+              gezogen,
+              Umzug,
+              Jahren,
+              Monaten,
+              Wochen,
+              seitdem,
+              allein,
+              vermissen,
+              vermisse,
+              vermisst,
+              kennenlernen,
+              kennengelernt,
+              heiraten,
+              geheiratet,
+          ]
+      exercises:
+          - id: moved-01
+            type: choose
+            prompt: Wir sind vor zwei Jahren nach Berlin umgezogen.
+            choices:
+                [
+                    Nous avons déménagé à Berlin il y a deux ans.,
+                    Nous habitons à Berlin depuis deux ans.,
+                    Nous déménageons à Berlin dans deux ans.,
+                ]
+            answer: Nous avons déménagé à Berlin il y a deux ans.
+          - id: moved-02
+            type: gap
+            text: Ich wohne ___ drei Jahren in Leipzig.
+            translation: J’habite à Leipzig depuis trois ans.
+            choices: [seit, vor]
+            answers: [seit]
+          - id: moved-03
+            type: gap
+            text: ___ einem Monat bin ich nach Hamburg gezogen.
+            translation: Il y a un mois, je me suis installé à Hambourg.
+            choices: [Vor, Seit]
+            answers: [Vor]
+          - id: moved-04
+            type: match
+            pairs:
+                - [umziehen, déménager]
+                - [allein, seul]
+                - [seitdem, depuis]
+                - [vermissen, regretter l’absence de]
+                - [heiraten, se marier]
+          - id: moved-05
+            type: translate
+            from: fr
+            prompt: J’habite à Vienne depuis deux ans.
+            answers:
+                ['Ich [wohne|lebe] [schon |]seit zwei Jahren in Wien.', 'Seit zwei Jahren [wohne|lebe] ich in Wien.']
+          - id: moved-06
+            type: build
+            from: fr
+            prompt: Tu as déménagé quand ?
+            answer: Wann bist du umgezogen?
+            distractors: [hast, umziehen]
+          - id: moved-07
+            type: translate
+            from: de
+            prompt: Seitdem wohne ich allein.
+            answers:
+                [
+                    'Depuis, j’habite [seul|seule|tout seul|toute seule].',
+                    'Depuis, je vis [seul|seule|tout seul|toute seule].',
+                    'J’habite [seul|seule|tout seul|toute seule] depuis.',
+                    'Je vis [seul|seule|tout seul|toute seule] depuis.',
+                ]
+          - {
+                id: moved-08,
+                type: listen,
+                mode: type,
+                text: Ich vermisse meine Familie.,
+                translation: Ma famille me manque.,
+            }
+          - id: moved-09
+            type: gap
+            text: Sie ist letztes Jahr nach Zürich ___.
+            translation: Elle s’est installée à Zurich l’année dernière.
+            answers: [gezogen, umgezogen]
+          - id: moved-10
+            type: choose
+            from: fr
+            prompt: Nous habitons ici depuis un mois.
+            choices:
+                [
+                    Wir wohnen seit einem Monat hier.,
+                    Wir wohnen vor einem Monat hier.,
+                    Wir sind seit einem Monat umgezogen.,
+                ]
+            answer: Wir wohnen seit einem Monat hier.
+          - id: moved-11
+            type: translate
+            from: de
+            prompt: Meine Eltern haben sich in Köln kennengelernt.
+            answers:
+                [
+                    Mes parents se sont rencontrés à Cologne.,
+                    Mes parents ont fait connaissance à Cologne.,
+                    C’est à Cologne que mes parents se sont rencontrés.,
+                ]
+          - id: moved-12
+            type: gap
+            text: Wir haben vor zehn Jahren ___.
+            translation: Nous nous sommes mariés il y a dix ans.
+            answers: [geheiratet]
+          - id: moved-13
+            type: translate
+            from: fr
+            prompt: Tes parents te manquent ?
+            answers: ['Vermisst du deine Eltern?']
+          - {
+                id: moved-14,
+                type: speak,
+                text: Vor drei Wochen sind wir umgezogen.,
+                translation: Nous avons déménagé il y a trois semaines.,
+            }
+    - id: school
+      title: L’école et la formation
+      tip: 'Faux ami : le Gymnasium n’est pas un gymnase, c’est le lycée qui mène à l’Abitur, l’équivalent du bac. On y entre après quatre ans de Grundschule. Beaucoup de jeunes font ensuite une Ausbildung, une formation en alternance entre l’entreprise et l’école, plutôt qu’un Studium à l’université. Werden prend sein, comme « devenir » : Ich bin Ärztin geworden ; anfangen prend haben : Ich habe eine Ausbildung angefangen.'
+      words:
+          [
+              Grundschule,
+              Gymnasium,
+              aufs,
+              Abitur,
+              Ausbildung,
+              Studium,
+              Fach,
+              Lieblingsfach,
+              Mathe,
+              Geschichte,
+              Geschichten,
+              angefangen,
+              bestehen,
+              bestanden,
+              abschließen,
+              abgeschlossen,
+              geworden,
+          ]
+      exercises:
+          - id: school-01
+            type: choose
+            prompt: Ich habe eine Ausbildung als Koch gemacht.
+            choices:
+                [
+                    J’ai fait une formation de cuisinier.,
+                    J’ai étudié la cuisine à l’université.,
+                    J’ai travaillé un an comme cuisinier.,
+                ]
+            answer: J’ai fait une formation de cuisinier.
+          - id: school-02
+            type: match
+            pairs:
+                - [Grundschule, l’école primaire]
+                - [Fach, la matière]
+                - [Geschichte, l’histoire]
+                - [Ausbildung, la formation professionnelle]
+                - [Studium, les études]
+          - id: school-03
+            type: gap
+            text: Ich habe die Prüfung ___.
+            translation: J’ai réussi l’examen.
+            choices: [bestanden, bestehen]
+            answers: [bestanden]
+          - id: school-04
+            type: translate
+            from: de
+            prompt: Mein Lieblingsfach war Geschichte.
+            answers: [Ma matière préférée était l’histoire., 'Ma matière préférée, c’était l’histoire.']
+          - id: school-05
+            type: translate
+            from: fr
+            prompt: Après l’école, j’ai commencé un apprentissage.
+            answers:
+                [
+                    Nach der Schule habe ich eine Ausbildung angefangen.,
+                    Ich habe nach der Schule eine Ausbildung angefangen.,
+                ]
+          - id: school-06
+            type: build
+            from: fr
+            prompt: Elle est devenue médecin.
+            answer: Sie ist Ärztin geworden.
+            distractors: [hat, wird]
+          - {
+                id: school-07,
+                type: listen,
+                mode: type,
+                text: 'Wann hast du dein Studium abgeschlossen?',
+                translation: 'Quand as-tu terminé tes études ?',
+            }
+          - id: school-08
+            type: gap
+            text: Er ___ nach dem Abitur Lehrer geworden.
+            translation: Il est devenu professeur après l’Abitur.
+            choices: [ist, hat]
+            answers: [ist]
+          - id: school-09
+            type: translate
+            from: fr
+            prompt: Je suis allé au lycée à Munich.
+            answers:
+                [
+                    'Ich bin in München [aufs|auf das|auf ein] Gymnasium gegangen.',
+                    'In München bin ich [aufs|auf das|auf ein] Gymnasium gegangen.',
+                ]
+          - id: school-10
+            type: choose
+            from: fr
+            prompt: Les maths, c’était difficile pour moi.
+            choices: [Mathe war für mich schwer., Mathe ist für mich schwer., Mathe war für mich leicht.]
+            answer: Mathe war für mich schwer.
+          - id: school-11
+            type: translate
+            from: de
+            prompt: Hast du das Abitur bestanden?
+            answers:
+                [
+                    'Tu as eu ton [Abitur|bac] ?',
+                    '[Est-ce que tu as eu|As-tu eu] ton [Abitur|bac] ?',
+                    'Tu as réussi [l’Abitur|ton Abitur|le bac|ton bac] ?',
+                    '[Est-ce que tu as réussi|As-tu réussi] [l’Abitur|ton Abitur|le bac|ton bac] ?',
+                ]
+          - id: school-12
+            type: gap
+            text: Wann hast du mit dem Studium ___?
+            translation: Quand as-tu commencé tes études ?
+            answers: [angefangen]
+          - {
+                id: school-13,
+                type: speak,
+                text: Nach dem Studium bin ich Ingenieurin geworden.,
+                translation: 'Après mes études, je suis devenue ingénieure.',
+            }
+    - id: ever
+      title: As-tu déjà… ?
+      tip: 'Schon einmal, souvent prononcé schon mal, c’est le « déjà » des questions sur l’expérience : Warst du schon einmal in Wien?, « es-tu déjà allé à Vienne ? ». On répond ja, schon zweimal ou nein, noch nie, « jamais ». Avec sein et haben, le prétérit (ich war, ich hatte) est plus courant que le Perfekt, mais ich bin … gewesen est correct aussi. Laufen, « courir », prend sein : Ich bin einen Marathon gelaufen.'
+      words:
+          [
+              einmal,
+              schon einmal,
+              zweimal,
+              noch nie,
+              gewesen,
+              erleben,
+              erlebt,
+              probieren,
+              probiert,
+              Ausland,
+              gewinnen,
+              gewonnen,
+              verlieren,
+              verloren,
+              Preis,
+              laufen,
+              gelaufen,
+              Marathon,
+          ]
+      exercises:
+          - id: ever-01
+            type: choose
+            prompt: Warst du schon einmal in Wien?
+            choices: ['Es-tu déjà allé à Vienne ?', 'Es-tu à Vienne en ce moment ?', 'Quand étais-tu à Vienne ?']
+            answer: Es-tu déjà allé à Vienne ?
+          - id: ever-02
+            type: gap
+            text: Ich bin noch nie in Amerika ___.
+            translation: Je ne suis jamais allé en Amérique.
+            choices: [gewesen, gegessen, gewohnt]
+            answers: [gewesen]
+          - id: ever-03
+            type: match
+            pairs:
+                - [einmal, une fois]
+                - [zweimal, deux fois]
+                - [noch nie, jamais]
+                - [Ausland, l’étranger]
+                - [Preis, le prix]
+          - id: ever-04
+            type: translate
+            from: fr
+            prompt: Tu es déjà allé à l’étranger ?
+            answers: ['Warst du schon [einmal|mal] im Ausland?', 'Bist du schon [einmal|mal] im Ausland gewesen?']
+          - id: ever-05
+            type: translate
+            from: de
+            prompt: Ich habe noch nie einen Preis gewonnen.
+            answers: [Je n’ai jamais gagné de prix., Je n’ai encore jamais gagné de prix.]
+          - id: ever-06
+            type: build
+            from: fr
+            prompt: J’ai couru un marathon une fois.
+            answer: Ich bin einmal einen Marathon gelaufen.
+            distractors: [habe, laufen]
+          - id: ever-07
+            type: listen
+            mode: pick
+            text: Hast du das schon einmal probiert?
+            translation: As-tu déjà essayé ça ?
+            choices:
+                [
+                    'Hast du das schon einmal probiert?',
+                    'Hast du das noch nie probiert?',
+                    'Hast du das schon einmal gesehen?',
+                ]
+          - id: ever-08
+            type: gap
+            text: Wir haben im Urlaub viel ___.
+            translation: Nous avons vécu beaucoup de choses en vacances.
+            answers: [erlebt]
+          - id: ever-09
+            type: choose
+            from: fr
+            prompt: J’ai perdu ma clé.
+            choices:
+                [
+                    Ich habe meinen Schlüssel verloren.,
+                    Ich bin meinen Schlüssel verloren.,
+                    Ich habe meinen Schlüssel gefunden.,
+                ]
+            answer: Ich habe meinen Schlüssel verloren.
+          - id: ever-10
+            type: translate
+            from: fr
+            prompt: Je n’ai jamais essayé ça.
+            answers: [Ich habe das noch nie probiert., Das habe ich noch nie probiert.]
+          - id: ever-11
+            type: translate
+            from: de
+            prompt: Bist du schon einmal Ski gefahren?
+            answers:
+                [
+                    'Tu as déjà fait du ski ?',
+                    '[Est-ce que tu as déjà fait|As-tu déjà fait] du ski ?',
+                    'Tu as déjà skié ?',
+                    '[Tu es déjà allé|Es-tu déjà allé|Tu es déjà allée|Es-tu déjà allée] skier ?',
+                ]
+          - id: ever-12
+            type: gap
+            text: Mein Bruder ist schon zweimal einen Marathon ___.
+            translation: Mon frère a déjà couru deux fois un marathon.
+            answers: [gelaufen]
+          - {
+                id: ever-13,
+                type: speak,
+                text: Ich war noch nie im Ausland.,
+                translation: Je ne suis jamais allé à l’étranger.,
+            }
+    - id: as-a-child
+      title: Quand j’étais enfant
+      tip: 'Le français dit « quand » partout, l’allemand a trois mots. Als, pour une seule fois ou une période du passé, envoie le verbe à la fin : Als ich ein Kind war, hatte ich einen Hund. Wenn sert pour ce qui se répète ou pour le présent, et wann seulement pour les questions : Wann kommst du? Là où le français met l’imparfait d’habitude, l’allemand dit souvent früher avec le Perfekt : Früher habe ich viel gelesen, « avant, je lisais beaucoup ». À l’inverse du français, helfen prend le datif : Ich helfe meinem Vater, « j’aide mon père ».'
+      words:
+          [
+              früher,
+              jung,
+              Hund,
+              Katze,
+              Baum,
+              Bäume,
+              klettern,
+              geklettert,
+              helfen,
+              geholfen,
+              erzählen,
+              erzählt,
+              fragen,
+              gefragt,
+              gefallen,
+              ihrer,
+              unser,
+              unsere,
+          ]
+      exercises:
+          - id: as-a-child-01
+            type: choose
+            prompt: Als ich ein Kind war, hatte ich einen Hund.
+            choices:
+                [
+                    'Quand j’étais enfant, j’avais un chien.',
+                    'Quand j’aurai un enfant, je prendrai un chien.',
+                    'Quand j’étais enfant, j’avais un chat.',
+                ]
+            answer: Quand j’étais enfant, j’avais un chien.
+          - id: as-a-child-02
+            type: gap
+            text: ___ ich jung war, habe ich in Wien gewohnt.
+            translation: Quand j’étais jeune, j’habitais à Vienne.
+            choices: [Als, Wenn, Wann]
+            answers: [Als]
+          - id: as-a-child-03
+            type: gap
+            text: Früher ___ ich oft auf Bäume geklettert.
+            translation: Avant, je grimpais souvent aux arbres.
+            choices: [bin, habe]
+            answers: [bin]
+          - id: as-a-child-04
+            type: match
+            pairs:
+                - [Hund, le chien]
+                - [Katze, le chat]
+                - [Baum, l’arbre]
+                - [jung, jeune]
+                - [früher, autrefois]
+          - id: as-a-child-05
+            type: translate
+            from: de
+            prompt: Früher habe ich viel Fußball gespielt.
+            answers:
+                [
+                    'Avant, je jouais beaucoup au foot.',
+                    'Autrefois, je jouais beaucoup au foot.',
+                    'Avant, je jouais beaucoup au football.',
+                    'Autrefois, je jouais beaucoup au football.',
+                    'Je jouais beaucoup au [foot|football] avant.',
+                    'J’ai beaucoup joué au [foot|football] autrefois.',
+                ]
+          - id: as-a-child-06
+            type: build
+            from: fr
+            prompt: Quand j’étais enfant, j’habitais dans un village.
+            answer: Als ich ein Kind war, habe ich in einem Dorf gewohnt.
+            distractors: [wenn, bin]
+          - {
+                id: as-a-child-07,
+                type: listen,
+                mode: type,
+                text: Meine Oma hat mir oft Geschichten erzählt.,
+                translation: Ma grand-mère me racontait souvent des histoires.,
+            }
+          - id: as-a-child-08
+            type: translate
+            from: fr
+            prompt: Quand elle était jeune, elle habitait en Italie.
+            answers: ['Als sie jung war, hat sie in Italien [gewohnt|gelebt].']
+          - id: as-a-child-09
+            type: choose
+            from: fr
+            prompt: J’ai aidé mon père.
+            choices: [Ich habe meinem Vater geholfen., Ich habe meinen Vater geholfen., Ich bin meinem Vater geholfen.]
+            answer: Ich habe meinem Vater geholfen.
+          - id: as-a-child-10
+            type: gap
+            text: Hast du deine Lehrerin ___?
+            translation: Tu as demandé à ta professeure ?
+            answers: [gefragt]
+          - id: as-a-child-11
+            type: translate
+            from: de
+            prompt: Wie hat dir die Schule gefallen?
+            answers:
+                [
+                    'Comment as-tu trouvé l’école ?',
+                    'Tu as trouvé l’école comment ?',
+                    'L’école t’a plu ?',
+                    'Est-ce que l’école t’a plu ?',
+                    'Comment est-ce que tu as trouvé l’école ?',
+                ]
+          - id: as-a-child-12
+            type: translate
+            from: fr
+            prompt: Quand j’étais petit, nous avions un chat.
+            answers: ['Als ich klein war, hatten wir eine Katze.']
+          - {
+                id: as-a-child-13,
+                type: speak,
+                text: 'Als ich klein war, hatten wir eine Katze.',
+                translation: 'Quand j’étais petit, nous avions un chat.',
+            }
+reading:
+    title: Oma erzählt
+    text: |
+        Lena: Oma, wo bist du geboren?
+        Oma: Ich bin in einem Dorf bei Salzburg geboren und dort aufgewachsen. Wir waren fünf Kinder und hatten nicht viel Geld. Mein Vater war Bauer, und wir Kinder haben ihm oft auf dem Feld geholfen. Das Leben auf dem Land war damals schwer, aber wir haben auch viel gespielt. Im Sommer sind wir im See geschwommen und auf Bäume geklettert. Im Winter sind wir jeden Tag Ski gefahren.
+        Lena: Und die Schule?
+        Oma: Unsere Schule war klein, sie hatte nur zwei Zimmer. Als ich vierzehn war, bin ich nach Salzburg gezogen. Dort habe ich eine Ausbildung als Krankenpflegerin gemacht. Die Arbeit im Krankenhaus hat mir sehr gefallen.
+        Lena: Wann hast du Opa kennengelernt?
+        Oma: Vor fünfzig Jahren. Er war Lehrer an einem Gymnasium. Wir haben bald geheiratet und sind nach Wien umgezogen. Dort haben wir dreißig Jahre gelebt, und deine Mutter ist in Wien geboren.
+        Lena: Warst du schon einmal im Ausland?
+        Oma: Ja, zweimal. Mit siebzig bin ich nach Kanada geflogen. Mein Bruder wohnt seit vierzig Jahren dort. Das war toll! Aber das Meer habe ich noch nie gesehen.
+        Lena: Vermisst du Wien?
+        Oma: Manchmal. Aber seit zehn Jahren lebe ich wieder in meinem Dorf. Hier bin ich zu Hause.
+test:
+    - id: life-story-test-01
+      type: gap
+      text: Ich bin in einem Dorf ___.
+      translation: Je suis né dans un village.
+      choices: [geboren, gelebt, gewohnt]
+      answers: [geboren]
+    - id: life-story-test-02
+      type: translate
+      from: fr
+      prompt: Il y a deux ans, nous avons déménagé à Hambourg.
+      answers:
+          [
+              'Vor zwei Jahren sind wir nach Hamburg [umgezogen|gezogen].',
+              'Wir sind vor zwei Jahren nach Hamburg [umgezogen|gezogen].',
+          ]
+    - id: life-story-test-03
+      type: choose
+      prompt: Ich lerne seit einem Jahr Deutsch.
+      choices:
+          [
+              J’apprends l’allemand depuis un an.,
+              J’ai appris l’allemand il y a un an.,
+              J’apprendrai l’allemand pendant un an.,
+          ]
+      answer: J’apprends l’allemand depuis un an.
+    - id: life-story-test-04
+      type: gap
+      text: ___ ich klein war, hatte ich einen Hund.
+      translation: Quand j’étais petit, j’avais un chien.
+      choices: [Als, Wenn, Wann]
+      answers: [Als]
+    - id: life-story-test-05
+      type: translate
+      from: de
+      prompt: Warst du schon einmal im Ausland?
+      answers:
+          [
+              'Tu es déjà allé à l’étranger ?',
+              'Tu es déjà allée à l’étranger ?',
+              '[Est-ce que tu es déjà allé|Es-tu déjà allé] à l’étranger ?',
+              '[Est-ce que tu es déjà allée|Es-tu déjà allée] à l’étranger ?',
+          ]
+    - id: life-story-test-06
+      type: build
+      from: fr
+      prompt: Il est devenu professeur.
+      answer: Er ist Lehrer geworden.
+      distractors: [hat, wird]
+    - {
+          id: life-story-test-07,
+          type: listen,
+          mode: type,
+          text: Ich bin noch nie einen Marathon gelaufen.,
+          translation: Je n’ai jamais couru de marathon.,
+      }
+    - id: life-story-test-08
+      type: translate
+      from: fr
+      prompt: Où avez-vous grandi ? (poli)
+      answers: ['Wo sind Sie aufgewachsen?']
+    - id: life-story-test-09
+      type: choose
+      from: fr
+      prompt: J’ai aidé ma grand-mère.
+      choices: [Ich habe meiner Oma geholfen., Ich habe meine Oma geholfen., Ich bin meiner Oma geholfen.]
+      answer: Ich habe meiner Oma geholfen.
+    - id: life-story-test-10
+      type: translate
+      from: de
+      prompt: Früher habe ich auf dem Land gelebt.
+      answers:
+          [
+              'Avant, j’habitais à la campagne.',
+              'Autrefois, j’habitais à la campagne.',
+              'Avant, je vivais à la campagne.',
+              'Autrefois, je vivais à la campagne.',
+              J’habitais à la campagne avant.,
+              Je vivais à la campagne autrefois.,
+          ]
+    - id: life-story-test-11
+      type: gap
+      text: Ich habe meine Frau vor zehn Jahren ___.
+      translation: J’ai rencontré ma femme il y a dix ans.
+      answers: [kennengelernt]
