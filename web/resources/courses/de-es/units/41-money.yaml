@@ -1,0 +1,908 @@
+id: money
+title: El dinero y el riesgo
+description: Poner condiciones sin wenn o con vorausgesetzt y angenommen, decir lo que no cambia nada con selbst wenn, so … auch y was auch immer, decir aunque en alemán formal, y leer los consejos de una experta sobre qué hacer con los ahorros.
+cefr: C1
+
+words:
+    # Lesson should-it-happen
+    - { text: benötigen, gloss: necesitar; requerir }
+    - { text: gib, gloss: 'da (a alguien a quien tratas de tú; geben: gib mir Bescheid, avísame)', lemma: geben }
+    - { text: Brandes, gloss: de un incendio, lemma: Brand }
+    - { text: Brand, gloss: 'der Brand: el incendio' }
+    - { text: vorbei, gloss: 'pasado; terminado (vorbeikommen: pasarse por casa de alguien)' }
+
+    # Lesson provided-that
+    - { text: gesetzt den Fall, gloss: en el supuesto de que; pongamos que }
+    - { text: gewinnst, gloss: (du) ganas, lemma: gewinnen }
+    - { text: Kredit, gloss: 'der Kredit: el préstamo; el crédito' }
+    - { text: festes, gloss: fijo; firme (con terminación), lemma: fest }
+    - { text: Einkommen, gloss: 'das Einkommen: los ingresos' }
+    - { text: Bedeutung, gloss: 'die Bedeutung: el significado; la importancia' }
+    - { text: Zinsen, gloss: intereses (del dinero), lemma: Zins }
+    - { text: Zins, gloss: 'der Zins: el interés (casi siempre die Zinsen)' }
+    - { text: Annahme, gloss: 'die Annahme: la suposición; la aceptación' }
+    - { text: leihe, gloss: (ich) presto; pido prestado, lemma: leihen }
+    - { text: leihen, gloss: prestar; pedir prestado (sich etwas leihen) }
+    - { text: zurückgibst, gloss: (du) devuelves, lemma: zurückgeben }
+
+    # Lesson even-if
+    - { text: selbst wenn, gloss: aunque; incluso si }
+    - { text: beeilt, gloss: '(er, sie, es) se da prisa (sich beeilen)', lemma: beeilen }
+
+    # Lesson however-much
+    - { text: wer auch immer, gloss: quienquiera que; sea quien sea }
+    - { text: wo auch immer, gloss: dondequiera que; donde sea }
+    - { text: beeile, gloss: (ich) me doy prisa (sich beeilen), lemma: beeilen }
+    - { text: hinkommt, gloss: '(er, sie, es) llega (allí); va', lemma: hinkommen }
+    - { text: hinkommen, gloss: llegar (allí); ir (a un sitio) }
+    - { text: seltsam, gloss: raro; extraño }
+    - { text: komisch, gloss: raro; gracioso; extraño }
+    - { text: unterstütze, gloss: (ich) apoyo, lemma: unterstützen }
+    - { text: unterstützen, gloss: apoyar }
+
+    # Lesson savings
+    - { text: ungeachtet, gloss: a pesar de; sin tener en cuenta (con genitivo) }
+    - { text: Risiken, gloss: riesgos, lemma: Risiko }
+    - { text: ganzes, gloss: entero; todo (con terminación), lemma: ganz }
+    - { text: Aktien, gloss: acciones, lemma: Aktie }
+    - { text: Aktie, gloss: 'die Aktie: la acción (de bolsa)' }
+    - { text: wenngleich, gloss: aunque; si bien (formal) }
+    - { text: anlegen, gloss: invertir (dinero); ponerse; colocar }
+    - { text: Konto, gloss: 'das Konto: la cuenta' }
+    - { text: obgleich, gloss: aunque; si bien (formal) }
+    - { text: verdiente, gloss: '(ich, er, sie, es) ganaba; ganó', lemma: verdienen }
+    - { text: Sparkonto, gloss: 'das Sparkonto: la cuenta de ahorro' }
+    - { text: aufnehmen, gloss: recibir; pedir (un préstamo); grabar }
+    - { text: riskant, gloss: arriesgado }
+    - { text: Sicht, gloss: 'die Sicht: la vista; la visibilidad (auf lange Sicht: a largo plazo)' }
+    - { text: wichtiger, gloss: importante (con terminación); más importante, lemma: wichtig }
+    - { text: schlau, gloss: listo; astuto }
+    - { text: Ersparten, gloss: 'das Ersparte: los ahorros', lemma: Ersparte }
+    - { text: Ersparte, gloss: 'das Ersparte: los ahorros; el dinero ahorrado' }
+    - { text: Girokonto, gloss: 'das Girokonto: la cuenta corriente' }
+    - { text: Sparbuch, gloss: 'das Sparbuch: la libreta de ahorro' }
+    - { text: schwört, gloss: '(er, sie, es) jura (schwören auf: tener fe ciega en)', lemma: schwören }
+    - { text: schwören, gloss: 'jurar (schwören auf: tener fe ciega en)' }
+    - { text: raten, gloss: aconsejar; adivinar }
+    - {
+          text: herzlichen,
+          gloss: 'cordial; sincero (con terminación; herzlichen Glückwunsch: enhorabuena, felicidades)',
+          lemma: herzlich,
+      }
+    - { text: Glückwunsch, gloss: 'der Glückwunsch: la felicitación; la enhorabuena' }
+    - { text: erreicht, gloss: '(er, sie, es) alcanza; alcanzado', lemma: erreichen }
+    - { text: ähnlicher, gloss: parecido; similar (con terminación), lemma: ähnlich }
+    - { text: Form, gloss: 'die Form: la forma' }
+    - { text: abhält, gloss: '(er, sie, es) impide; retiene (abhalten von)', lemma: abhalten }
+    - { text: abhalten, gloss: impedir (que alguien haga algo); celebrar (una reunión) }
+    - { text: Inflation, gloss: 'die Inflation: la inflación' }
+    - { text: anzulegen, gloss: 'invertir (anlegen, con zu)', lemma: anlegen }
+    - { text: Notgroschen, gloss: 'der Notgroschen: el colchón; los ahorros para emergencias' }
+    - { text: beiseitelegen, gloss: apartar; reservar; guardar }
+    - { text: Waschmaschine, gloss: 'die Waschmaschine: la lavadora' }
+    - { text: kaputtgehen, gloss: romperse; estropearse }
+    - { text: Reparatur, gloss: 'die Reparatur: la reparación' }
+    - { text: Faustregel, gloss: 'die Faustregel: la regla general; la regla práctica' }
+    - { text: Monatsgehälter, gloss: sueldos mensuales; mensualidades, lemma: Monatsgehalt }
+    - { text: Monatsgehalt, gloss: 'das Monatsgehalt: el sueldo mensual' }
+    - { text: Tagesgeldkonto, gloss: 'das Tagesgeldkonto: la cuenta de ahorro con disponibilidad inmediata' }
+    - { text: jederzeit, gloss: en cualquier momento }
+    - { text: verfügbar, gloss: disponible }
+    - { text: immerhin, gloss: al menos; después de todo }
+    - { text: übrig, gloss: 'sobrante (übrig bleiben: sobrar)' }
+    - { text: gilt, gloss: '(er, sie, es) vale; rige; cuenta', lemma: gelten }
+    - { text: mögliche, gloss: posible (con terminación), lemma: möglich }
+    - { text: Rendite, gloss: 'die Rendite: la rentabilidad; el rendimiento' }
+    - { text: einzelne, gloss: suelto; individual (con terminación), lemma: einzeln }
+    - { text: einzeln, gloss: individual; suelto; uno por uno }
+    - { text: informiert, gloss: informado (informieren), lemma: informieren }
+    - { text: informieren, gloss: informar }
+    - { text: Verluste, gloss: pérdidas, lemma: Verlust }
+    - { text: breit, gloss: ancho; amplio }
+    - { text: gestreuter, gloss: 'repartido (con terminación; breit gestreut: diversificado)', lemma: streuen }
+    - { text: streuen, gloss: esparcir; repartir; diversificar }
+    - { text: Fonds, gloss: 'der Fonds: el fondo; los fondos' }
+    - { text: Indexfonds, gloss: 'der Indexfonds: el fondo indexado' }
+    - { text: Hunderten, gloss: cientos (en dativo), lemma: Hunderte }
+    - { text: Tausenden, gloss: miles (en dativo), lemma: Tausende }
+    - { text: enthält, gloss: '(er, sie, es) contiene', lemma: enthalten }
+    - { text: enthalten, gloss: contener; incluir }
+    - { text: Gewicht, gloss: 'das Gewicht: el peso (ins Gewicht fallen: tener peso, importar)' }
+    - { text: Vergangenheit, gloss: 'die Vergangenheit: el pasado' }
+    - { text: garantieren, gloss: garantizar }
+    - { text: Versuchung, gloss: 'die Versuchung: la tentación' }
+    - { text: Panik, gloss: 'die Panik: el pánico' }
+    - { text: endgültig, gloss: definitivo; para siempre }
+    - { text: abwartet, gloss: '(er, sie, es) espera (a ver qué pasa)', lemma: abwarten }
+    - { text: abwarten, gloss: esperar (a ver qué pasa); aguardar }
+    - { text: Kurse, gloss: cotizaciones; cursos; tipos (de cambio), lemma: Kurs }
+    - { text: Kursen, gloss: 'cotizaciones (de las acciones, en dativo)', lemma: Kurs }
+    - { text: erholen, gloss: 'sich erholen: recuperarse; descansar' }
+    - { text: weltweiten, gloss: mundial (con terminación), lemma: weltweit }
+    - { text: weltweit, gloss: mundial; en todo el mundo }
+    - { text: aller, gloss: de todos (con terminación), lemma: alle }
+    - { text: Krisen, gloss: crisis, lemma: Krise }
+    - { text: Doppelte, gloss: 'das Doppelte: el doble' }
+    - { text: dieselbe, gloss: la misma (con die) }
+    - { text: festen, gloss: fijo (con terminación), lemma: fest }
+    - { text: Betrag, gloss: 'der Betrag: el importe; la suma' }
+    - { text: ständig, gloss: constantemente; todo el rato }
+    - { text: Zeitpunkt, gloss: 'der Zeitpunkt: el momento' }
+    - { text: achten, gloss: fijarse (achten auf); respetar }
+    - { text: Gebühren, gloss: comisiones; tasas, lemma: Gebühr }
+    - { text: verlangt, gloss: '(er, sie, es) cobra; exige', lemma: verlangen }
+    - { text: verlangen, gloss: exigir; pedir; cobrar }
+    - { text: frisst, gloss: '(er, sie, es) come (los animales); se come (auffressen)', lemma: fressen }
+    - { text: fressen, gloss: comer (los animales); devorar }
+    - { text: Gewinns, gloss: del beneficio, lemma: Gewinn }
+    - { text: teures, gloss: caro (con terminación), lemma: teuer }
+    - { text: Analysten, gloss: analistas, lemma: Analyst }
+    - { text: Analyst, gloss: 'der Analyst: el analista' }
+    - { text: Branchen, gloss: sectores, lemma: Branche }
+    - { text: Branche, gloss: 'die Branche: el sector' }
+    - { text: ausschließen, gloss: excluir; descartar }
+    - { text: Waffen, gloss: armas, lemma: Waffe }
+    - { text: Waffe, gloss: 'die Waffe: el arma' }
+    - { text: unterschiedlich, gloss: distinto; variable }
+    - { text: Produkten, gloss: productos (en dativo), lemma: Produkt }
+    - { text: Produkt, gloss: 'das Produkt: el producto' }
+    - { text: komplizierten, gloss: complicado (con terminación), lemma: kompliziert }
+    - { text: kompliziert, gloss: complicado }
+    - { text: vorsichtig, gloss: prudente; con cuidado }
+    - { text: Sätzen, gloss: frases (en dativo), lemma: Satz }
+    - { text: Finger, gloss: 'der Finger: el dedo; los dedos (die Finger lassen von: no tocar algo ni con un palo)' }
+    - { text: Mittagessen, gloss: 'das Mittagessen: la comida; el almuerzo' }
+    - { text: nachmachen, gloss: imitar; copiar }
+
+lessons:
+    - id: should-it-happen
+      title: Si hubiera problemas
+      tip: >-
+          Una condición puede prescindir de wenn y empezar por el verbo: Regnet es, bleiben wir zu
+          Hause, si llueve, nos quedamos en casa. Sollte al principio hace la condición menos
+          probable, como si llegara a o en caso de que: Sollte es Probleme geben, rufen Sie mich an,
+          si hubiera algún problema, llámeme. La oración principal sigue con su verbo en primer
+          lugar. Falls significa por si o si acaso, e im Fall con genitivo, en caso de: im Fall
+          eines Brandes. Fíjate en que el alemán no necesita aquí ningún subjuntivo: sollte ya
+          basta.
+      words: [benötigen, gib, Brandes, Brand, vorbei]
+      exercises:
+          - id: should-it-happen-01
+            type: choose
+            prompt: Sollten Sie Fragen haben, rufen Sie uns an.
+            choices:
+                [
+                    'Si tiene alguna pregunta, llámenos.',
+                    Debería hacer sus preguntas antes de llamarnos.,
+                    Debería llamarnos mañana con sus preguntas.,
+                ]
+            answer: Si tiene alguna pregunta, llámenos.
+
+          - id: should-it-happen-02
+            type: gap
+            text: ___ es morgen regnen, fällt das Fest aus.
+            translation: Si mañana llueve, se suspende la fiesta.
+            choices: [Sollte, Soll, Wenn]
+            answers: [Sollte]
+
+          - id: should-it-happen-03
+            type: gap
+            text: Kommt er zu spät, ___ wir ohne ihn.
+            translation: Si llega tarde, nos vamos sin él.
+            choices: [fahren, fährt, gefahren]
+            answers: [fahren]
+
+          - id: should-it-happen-04
+            type: translate
+            from: de
+            prompt: Sollte der Zug Verspätung haben, nehmen wir ein Taxi.
+            answers:
+                - Si el tren [llega|viene] con retraso, cogemos un taxi.
+                - Si el tren [llega|viene] con retraso, [cogeremos|tomaremos|tomamos] un taxi.
+                - Si el tren se retrasa, [cogemos|cogeremos|tomamos|tomaremos] un taxi.
+                - Si el tren tiene retraso, [cogemos|cogeremos|tomamos|tomaremos] un taxi.
+                - En caso de que el tren [llegue con retraso|se retrase|tenga retraso], [cogemos|cogeremos|tomamos|tomaremos] un taxi.
+                - Si el tren [llegara|llegase] con retraso, [cogeríamos|tomaríamos|cogemos|tomamos] un taxi.
+                - Si el tren [se retrasara|se retrasase|tuviera retraso], [cogeríamos|tomaríamos|cogemos|tomamos] un taxi.
+
+          - id: should-it-happen-05
+            type: translate
+            from: es
+            prompt: Si necesitara ayuda, avíseme.
+            answers:
+                - '[Sollten Sie|Falls Sie|Wenn Sie] Hilfe [brauchen|benötigen], [sagen|geben] Sie mir Bescheid.'
+                - '[Solltest du Hilfe brauchen|Falls du Hilfe brauchst|Wenn du Hilfe brauchst], [sag|gib] mir Bescheid.'
+
+          - id: should-it-happen-06
+            type: choose
+            from: es
+            prompt: Si suben los precios, compraremos menos.
+            choices:
+                [
+                    'Steigen die Preise, kaufen wir weniger.',
+                    'Steigen die Preise, wir kaufen weniger.',
+                    'Die Preise steigen, kaufen wir weniger.',
+                ]
+            answer: Steigen die Preise, kaufen wir weniger.
+
+          - id: should-it-happen-07
+            type: build
+            from: es
+            prompt: Si llegara a hacerse tarde, me quedo contigo.
+            answer: Sollte es spät werden, bleibe ich bei dir.
+            distractors: [soll, wird]
+
+          - id: should-it-happen-08
+            type: listen
+            mode: type
+            text: Im Fall eines Brandes benutzen Sie bitte die Treppe.
+            translation: En caso de incendio, utilicen la escalera.
+
+          - id: should-it-happen-09
+            type: gap
+            text: ___ du Zeit hast, komm doch vorbei.
+            translation: Si tienes tiempo, pásate.
+            answers: [Falls, Wenn]
+
+          - id: should-it-happen-10
+            type: translate
+            from: es
+            prompt: Si tuviera más dinero, me compraría una casa.
+            answers:
+                - Wenn ich mehr Geld hätte, [würde ich ein Haus kaufen|kaufte ich ein Haus].
+                - Hätte ich mehr Geld, [würde ich ein Haus kaufen|kaufte ich ein Haus].
+
+          - id: should-it-happen-11
+            type: speak
+            text: Sollte es Probleme geben, melden Sie sich bitte bei mir.
+            translation: Si hubiera algún problema, póngase en contacto conmigo.
+
+    - id: provided-that
+      title: Siempre que
+      tip: >-
+          Varias expresiones ponen una condición con más precisión que wenn. Vorausgesetzt, (dass)
+          …, siempre que; angenommen, (dass) …, supongamos que; gesetzt den Fall, (dass) …, en el
+          supuesto de que; unter der Bedingung, dass …, con la condición de que; es sei denn, a no
+          ser que. Donde el español pide subjuntivo (siempre que haga buen tiempo), el alemán sigue
+          en indicativo: vorausgesetzt, das Wetter ist gut. Después de las tres primeras se puede
+          omitir dass, y la oración mantiene entonces el verbo en segundo lugar: Angenommen, du
+          gewinnst im Lotto: Was machst du?
+      words:
+          [
+              gesetzt den Fall,
+              gewinnst,
+              Kredit,
+              festes,
+              Einkommen,
+              Bedeutung,
+              Zinsen,
+              Zins,
+              Annahme,
+              leihe,
+              leihen,
+              zurückgibst,
+          ]
+      exercises:
+          - id: provided-that-01
+            type: choose
+            prompt: Wir kommen gern, vorausgesetzt, das Wetter ist gut.
+            choices:
+                [
+                    'Iremos con mucho gusto, siempre que haga buen tiempo.',
+                    'Vamos, aunque hace buen tiempo.',
+                    Vamos porque hace buen tiempo.,
+                ]
+            answer: Iremos con mucho gusto, siempre que haga buen tiempo.
+
+          - id: provided-that-02
+            type: gap
+            text: ___, du gewinnst im Lotto. Was würdest du mit dem Geld machen?
+            translation: Supongamos que te toca la lotería. ¿Qué harías con el dinero?
+            choices: [Angenommen, Vorausgesetzt, Gesetzt]
+            answers: [Angenommen]
+
+          - id: provided-that-03
+            type: gap
+            text: Er bekommt den Kredit nur unter der ___, dass er ein festes Einkommen hat.
+            translation: Solo le darán el préstamo con la condición de que tenga ingresos fijos.
+            choices: [Bedingung, Bedeutung, Behauptung]
+            answers: [Bedingung]
+
+          - id: provided-that-04
+            type: translate
+            from: de
+            prompt: Angenommen, die Zinsen steigen. Was bedeutet das für uns?
+            answers:
+                - Supongamos que [suben|subieran|suban] los [intereses|tipos de interés]. ¿Qué significa eso para nosotros?
+                - Supongamos que los [intereses|tipos de interés] [suben|suban]. ¿Qué significa eso para nosotros?
+                - Pongamos que [suben|suban] los [intereses|tipos de interés]. ¿Qué significa eso para nosotros?
+                - Pongamos que los [intereses|tipos de interés] [suben|suban]. ¿Qué significa eso para nosotros?
+                - Suponiendo que [suban|subieran] los [intereses|tipos de interés], ¿qué significa eso para nosotros?
+                - Supongamos que [suben|suban] los [intereses|tipos de interés]. ¿Qué [supone|implica] eso para nosotros?
+                - Si suben los [intereses|tipos de interés], ¿qué significa eso para nosotros?
+
+          - id: provided-that-05
+            type: translate
+            from: es
+            prompt: Compraremos el piso, siempre que el precio sea razonable.
+            answers:
+                - Wir kaufen die Wohnung, vorausgesetzt, [der Preis stimmt|dass der Preis stimmt].
+                - Wir werden die Wohnung kaufen, vorausgesetzt, [der Preis stimmt|dass der Preis stimmt].
+                - Wir kaufen die Wohnung, [wenn|falls] der Preis stimmt.
+
+          - id: provided-that-06
+            type: choose
+            from: es
+            prompt: Saldremos a pasear, a no ser que llueva.
+            choices:
+                [
+                    'Wir gehen spazieren, es sei denn, es regnet.',
+                    'Wir gehen spazieren, es ist denn, es regnet.',
+                    'Wir gehen spazieren, es sei denn, regnet es.',
+                ]
+            answer: Wir gehen spazieren, es sei denn, es regnet.
+
+          - id: provided-that-07
+            type: build
+            from: es
+            prompt: Supongamos que dice que no.
+            answer: Angenommen, er sagt nein.
+            distractors: [Annahme, sagte]
+
+          - id: provided-that-08
+            type: listen
+            mode: type
+            text: Gesetzt den Fall, das Geld reicht nicht. Was machen wir dann?
+            translation: Pongamos que el dinero no alcanza. ¿Qué hacemos entonces?
+
+          - id: provided-that-09
+            type: gap
+            text: Ich leihe dir das Geld, vorausgesetzt, ___ du es mir bis Mai zurückgibst.
+            translation: Te presto el dinero, siempre que me lo devuelvas antes de mayo.
+            answers: [dass]
+
+          - id: provided-that-10
+            type: translate
+            from: es
+            prompt: Supongamos que tuvieras un millón de euros.
+            answers:
+                - Angenommen, [du hättest|Sie hätten|ihr hättet|du hast|Sie haben] eine Million Euro.
+                - Gesetzt den Fall, [du hättest|Sie hätten|du hast|Sie haben] eine Million Euro.
+
+          - id: provided-that-11
+            type: speak
+            text: Wir machen das, unter der Bedingung, dass alle mithelfen.
+            translation: Lo hacemos con la condición de que todos echen una mano.
+
+    - id: even-if
+      title: Aunque sea caro
+      tip: >-
+          El español aunque hace dos trabajos que el alemán separa. Aunque es caro, con indicativo,
+          es un hecho: obwohl es teuer ist. Aunque sea caro, con subjuntivo, es una condición que no
+          cambia nada: auch wenn o selbst wenn es teuer ist. Así que si en español pondrías
+          subjuntivo, piensa en auch wenn, y luego escribe el verbo en indicativo: Auch wenn es
+          teuer ist, kaufe ich es, aunque sea caro, lo compro. Wenn … auch separa las dos palabras,
+          lo que suena más escrito, y und wenn añade desafío: Und wenn es regnet, wir gehen
+          trotzdem. Después de estas oraciones, la principal puede mantener su orden normal, con el
+          sujeto delante.
+      words: [selbst wenn, beeilt]
+      exercises:
+          - id: even-if-01
+            type: choose
+            prompt: Selbst wenn ich Zeit hätte, würde ich nicht mitkommen.
+            choices: ['Aunque tuviera tiempo, no iría.', 'Como tengo tiempo, voy.', Ojalá tuviera tiempo para ir.]
+            answer: Aunque tuviera tiempo, no iría.
+
+          - id: even-if-02
+            type: gap
+            text: ___ wenn er sich beeilt, schafft er den Zug nicht mehr.
+            translation: Aunque se dé prisa, ya no llega al tren.
+            choices: [Selbst, Obwohl, Trotz]
+            answers: [Selbst]
+
+          - id: even-if-03
+            type: gap
+            text: Auch wenn es teuer ist, ___ ich es.
+            translation: Aunque sea caro, lo compro.
+            choices: [kaufe, kaufen, gekauft]
+            answers: [kaufe]
+
+          - id: even-if-04
+            type: translate
+            from: de
+            prompt: Auch wenn du recht hast, solltest du dich entschuldigen.
+            answers:
+                - Aunque tengas razón, deberías [disculparte|pedir perdón|pedir disculpas].
+                - Aun teniendo razón, deberías [disculparte|pedir perdón|pedir disculpas].
+                - Incluso si tienes razón, deberías [disculparte|pedir perdón|pedir disculpas].
+                - Aunque tengas razón, [tendrías que|debes] [disculparte|pedir perdón|pedir disculpas].
+                - Aunque tienes razón, deberías [disculparte|pedir perdón|pedir disculpas].
+
+          - id: even-if-05
+            type: translate
+            from: es
+            prompt: Aunque sea caro, merece la pena.
+            answers:
+                - '[Auch|Selbst] wenn es teuer ist, [lohnt es sich|es lohnt sich].'
+                - Es lohnt sich, [auch|selbst] wenn es teuer ist.
+
+          - id: even-if-06
+            type: choose
+            from: es
+            prompt: Aunque me lo pida, le diré que no.
+            choices:
+                [
+                    'Selbst wenn er mich fragt, sage ich nein.',
+                    'Selbst wenn fragt er mich, sage ich nein.',
+                    'Selbst er mich fragt, sage ich nein.',
+                ]
+            answer: Selbst wenn er mich fragt, sage ich nein.
+
+          - id: even-if-07
+            type: build
+            from: es
+            prompt: Aunque nadie nos ayude, lo haremos.
+            answer: Auch wenn uns niemand hilft, machen wir es.
+            distractors: [helfen, obwohl]
+
+          - id: even-if-08
+            type: listen
+            mode: type
+            text: Und wenn die ganze Welt dagegen ist, ich mache es trotzdem.
+            translation: Aunque el mundo entero esté en contra, lo voy a hacer igual.
+
+          - id: even-if-09
+            type: gap
+            text: Ich gehe heute joggen, ___ wenn es kalt ist.
+            translation: Hoy salgo a correr, aunque haga frío.
+            answers: [auch, selbst, sogar]
+
+          - id: even-if-10
+            type: translate
+            from: es
+            prompt: Aunque hubiera ganado, no habría sido feliz.
+            answers:
+                - '[Selbst|Auch|Sogar] wenn ich gewonnen hätte, wäre ich nicht glücklich gewesen.'
+
+          - id: even-if-11
+            type: speak
+            text: Wenn es auch teuer war, es hat sich gelohnt.
+            translation: Aunque fue caro, mereció la pena.
+
+    - id: however-much
+      title: Por mucho que ahorre
+      tip: >-
+          So … auch y wie … auch (immer) equivalen a por mucho que o por muy … que: So viel er auch
+          spart, es reicht nie, por mucho que ahorre, nunca le llega. Was auch immer, wer auch immer
+          y wo auch immer son lo que sea que, quienquiera que y dondequiera que, o más sencillo,
+          pase lo que pase y vaya donde vaya. Otra vez, sin subjuntivo: el verbo va al final y en
+          indicativo, y la principal que sigue suele mantener su orden, con el sujeto delante: Was
+          auch immer passiert, ich bin für dich da, pase lo que pase, estoy contigo.
+      words: [wer auch immer, wo auch immer, beeile, hinkommt, hinkommen, seltsam, komisch, unterstütze, unterstützen]
+      exercises:
+          - id: however-much-01
+            type: choose
+            prompt: So sehr ich mich auch beeile, ich komme immer zu spät.
+            choices:
+                [
+                    'Por mucha prisa que me dé, siempre llego tarde.',
+                    Tengo tanta prisa que llego tarde.,
+                    'Como siempre llego tarde, me doy prisa.',
+                ]
+            answer: Por mucha prisa que me dé, siempre llego tarde.
+
+          - id: however-much-02
+            type: gap
+            text: Was auch ___ passiert, ich bin für dich da.
+            translation: Pase lo que pase, estoy contigo.
+            choices: [immer, nie, wenn]
+            answers: [immer]
+
+          - id: however-much-03
+            type: gap
+            text: Wie teuer es auch ___, wir kaufen es.
+            translation: Por muy caro que sea, lo compramos.
+            choices: [ist, sein, gewesen]
+            answers: [ist]
+
+          - id: however-much-04
+            type: translate
+            from: de
+            prompt: Wer auch immer das gesagt hat, er hat nicht recht.
+            answers:
+                - Quienquiera que haya dicho eso, no tiene razón.
+                - Quienquiera que lo haya dicho, no tiene razón.
+                - Lo haya dicho quien lo haya dicho, no tiene razón.
+                - Lo dijera quien lo dijera, no tiene razón.
+                - Sea quien sea [quien|el que] [lo|eso] haya dicho, no tiene razón.
+                - Quien haya dicho eso no tiene razón.
+                - Quien [lo|eso] haya dicho se equivoca.
+                - Quienquiera que [lo|eso] haya dicho se equivoca.
+
+          - id: however-much-05
+            type: translate
+            from: es
+            prompt: Por mucho que trabaje, gana demasiado poco.
+            answers:
+                - '[So|Wie] [hart|viel] er auch arbeitet, [er verdient|verdient er] zu wenig.'
+
+          - id: however-much-06
+            type: choose
+            from: es
+            prompt: Vayas donde vayas, voy contigo.
+            choices:
+                [
+                    'Wohin du auch gehst, ich gehe mit dir.',
+                    'Wohin du auch gehst, ich mit dir gehe.',
+                    'Wohin gehst du auch, ich gehe mit dir.',
+                ]
+            answer: Wohin du auch gehst, ich gehe mit dir.
+
+          - id: however-much-07
+            type: build
+            from: es
+            prompt: Por mucho que ahorre, nunca le llega.
+            answer: So viel er auch spart, es reicht nie.
+            distractors: [sparst, reichen]
+
+          - id: however-much-08
+            type: listen
+            mode: type
+            text: Wo auch immer sie hinkommt, findet sie schnell Freunde.
+            translation: Vaya donde vaya, enseguida hace amigos.
+
+          - id: however-much-09
+            type: gap
+            text: Wie ___ es auch klingt, es ist wahr.
+            translation: Por raro que suene, es verdad.
+            answers: [seltsam, komisch]
+
+          - id: however-much-10
+            type: translate
+            from: es
+            prompt: Decidas lo que decidas, te apoyaré.
+            answers:
+                - '[Was auch immer du entscheidest|Was du auch entscheidest|Wie auch immer du dich entscheidest|Wie du dich auch entscheidest], ich [unterstütze dich|werde dich unterstützen].'
+                - '[Was auch immer Sie entscheiden|Was Sie auch entscheiden|Wie auch immer Sie sich entscheiden|Wie Sie sich auch entscheiden], ich [unterstütze Sie|werde Sie unterstützen].'
+
+          - id: however-much-11
+            type: speak
+            text: Was auch immer passiert, ich bin für dich da.
+            translation: Pase lo que pase, estoy contigo.
+
+    - id: savings
+      title: Ahorrar e invertir
+      tip: >-
+          El alemán formal tiene sus propias palabras para aunque o si bien: obgleich y wenngleich
+          funcionan como obwohl, y wenngleich también puede ir delante de una sola palabra: ein
+          kleiner, wenngleich wichtiger Schritt, un paso pequeño, si bien importante. Ungeachtet, a
+          pesar de, rige genitivo: ungeachtet der Risiken. Y el alemán del dinero: Geld anlegen,
+          invertir; die Zinsen, los intereses, casi siempre en plural; die Aktie, la acción; das
+          Konto, la cuenta; die Rente, la pensión. Ojo: der Kredit es sobre todo el préstamo del
+          banco, no el crédito de un curso.
+      words:
+          [
+              ungeachtet,
+              Risiken,
+              ganzes,
+              Aktien,
+              Aktie,
+              wenngleich,
+              anlegen,
+              Konto,
+              obgleich,
+              verdiente,
+              Sparkonto,
+              aufnehmen,
+              riskant,
+              Sicht,
+              wichtiger,
+              schlau,
+              Ersparten,
+              Ersparte,
+              Girokonto,
+              Sparbuch,
+              schwört,
+              schwören,
+              raten,
+              herzlichen,
+              Glückwunsch,
+              erreicht,
+              ähnlicher,
+              Form,
+              abhält,
+              abhalten,
+              Inflation,
+              anzulegen,
+              Notgroschen,
+              beiseitelegen,
+              Waschmaschine,
+              kaputtgehen,
+              Reparatur,
+              Faustregel,
+              Monatsgehälter,
+              Monatsgehalt,
+              Tagesgeldkonto,
+              jederzeit,
+              verfügbar,
+              immerhin,
+              übrig,
+              gilt,
+              mögliche,
+              Rendite,
+              einzelne,
+              einzeln,
+              informiert,
+              informieren,
+              Verluste,
+              breit,
+              gestreuter,
+              streuen,
+              Fonds,
+              Indexfonds,
+              Hunderten,
+              Tausenden,
+              enthält,
+              enthalten,
+              Gewicht,
+              Vergangenheit,
+              garantieren,
+              Versuchung,
+              Panik,
+              endgültig,
+              abwartet,
+              abwarten,
+              Kurse,
+              Kursen,
+              erholen,
+              weltweiten,
+              weltweit,
+              aller,
+              Krisen,
+              Doppelte,
+              dieselbe,
+              festen,
+              Betrag,
+              ständig,
+              Zeitpunkt,
+              achten,
+              Gebühren,
+              verlangt,
+              verlangen,
+              frisst,
+              fressen,
+              Gewinns,
+              teures,
+              Analysten,
+              Analyst,
+              Branchen,
+              Branche,
+              ausschließen,
+              Waffen,
+              Waffe,
+              unterschiedlich,
+              Produkten,
+              Produkt,
+              komplizierten,
+              kompliziert,
+              vorsichtig,
+              Sätzen,
+              Finger,
+              Mittagessen,
+              nachmachen,
+          ]
+      exercises:
+          - id: savings-01
+            type: choose
+            prompt: Ungeachtet der Risiken legte er sein ganzes Geld in Aktien an.
+            choices:
+                [
+                    'Sin tener en cuenta los riesgos, invirtió todo su dinero en acciones.',
+                    'Por los riesgos, sacó todo su dinero de las acciones.',
+                    No prestaba atención a sus acciones.,
+                ]
+            answer: Sin tener en cuenta los riesgos, invirtió todo su dinero en acciones.
+
+          - id: savings-02
+            type: gap
+            text: Die Zinsen sind niedrig, ___ sie wieder etwas gestiegen sind.
+            translation: Los intereses están bajos, si bien han vuelto a subir un poco.
+            choices: [wenngleich, ungeachtet, sodass]
+            answers: [wenngleich]
+
+          - id: savings-03
+            type: gap
+            text: Ich möchte mein Geld sicher ___.
+            translation: Me gustaría invertir mi dinero de forma segura.
+            choices: [anlegen, anziehen, anrufen]
+            answers: [anlegen]
+
+          - id: savings-04
+            type: match
+            pairs:
+                - [Zinsen, los intereses]
+                - [Aktie, la acción]
+                - [Konto, la cuenta]
+                - [Rente, la pensión]
+                - [Kredit, el préstamo]
+
+          - id: savings-05
+            type: translate
+            from: de
+            prompt: Obgleich er viel verdiente, hatte er nie Geld.
+            answers:
+                - Aunque ganaba mucho, nunca tenía dinero.
+                - Aunque ganaba [bien|mucho dinero], nunca tenía dinero.
+                - Aunque ganaba mucho, nunca le llegaba el dinero.
+                - A pesar de que ganaba [mucho|bien|mucho dinero], nunca tenía dinero.
+                - Si bien ganaba [mucho|bien|mucho dinero], nunca tenía dinero.
+                - Pese a que ganaba [mucho|bien|mucho dinero], nunca tenía dinero.
+                - Aunque ganó mucho, nunca tuvo dinero.
+                - Aunque ganaba mucho, no tenía nunca dinero.
+
+          - id: savings-06
+            type: translate
+            from: es
+            prompt: ¿Merece la pena abrir una cuenta de ahorro?
+            answers: ['Lohnt es sich, ein Sparkonto zu eröffnen?', 'Lohnt sich ein Sparkonto?']
+
+          - id: savings-07
+            type: build
+            from: es
+            prompt: Ahorra cien euros todos los meses.
+            answer: Sie spart jeden Monat hundert Euro.
+            answers: [Jeden Monat spart sie hundert Euro.]
+            distractors: [sparen, Monate]
+
+          - id: savings-08
+            type: listen
+            mode: type
+            text: Für die Rente sollte man früh anfangen zu sparen.
+            translation: Hay que empezar pronto a ahorrar para la jubilación.
+
+          - id: savings-09
+            type: gap
+            text: Für die Wohnung mussten wir einen ___ bei der Bank aufnehmen.
+            translation: Para el piso tuvimos que pedir un préstamo al banco.
+            answers: [Kredit]
+
+          - id: savings-10
+            type: translate
+            from: es
+            prompt: Las acciones son arriesgadas, pero a largo plazo merecen la pena.
+            answers:
+                - Aktien sind riskant, aber [langfristig|auf lange Sicht] lohnen sie sich.
+                - Aktien sind riskant, [langfristig|auf lange Sicht] lohnen sie sich aber.
+
+          - id: savings-11
+            type: speak
+            text: Es war ein kleiner, wenngleich wichtiger Schritt.
+            translation: Fue un paso pequeño, si bien importante.
+
+reading:
+    title: Wohin mit dem Ersparten?
+    text: |
+        Liebe Frau Hartmann,
+        ich bin 29, arbeite seit drei Jahren als Ingenieur in Köln und habe inzwischen etwa 15.000 Euro gespart. Das Geld liegt auf meinem Girokonto und bringt keinen Cent Zinsen. Meine Eltern sagen, ich solle es auf ein Sparbuch legen, wie sie es immer gemacht haben. Mein Kollege hingegen schwört auf Aktien und erzählt jeden Tag, wie viel er wieder verdient hat. Ehrlich gesagt verstehe ich von Geld nicht viel, und ich habe Angst, alles zu verlieren. Außerdem möchte ich in ein paar Jahren vielleicht eine Wohnung kaufen. Was würden Sie mir raten?
+        Lukas aus Köln
+        Lieber Lukas,
+        zunächst einmal: herzlichen Glückwunsch! Wer mit Ende zwanzig 15.000 Euro gespart hat, hat schon vieles richtig gemacht. Ihre Frage erreicht mich übrigens in ähnlicher Form fast jede Woche. Und Ihre Angst ist vernünftig, selbst wenn sie Sie im Moment davon abhält, eine Entscheidung zu treffen. Geld, das auf dem Girokonto liegt, ist zwar sicher, verliert aber jedes Jahr an Wert. Liegt die Inflation bei drei Prozent, sind Ihre 15.000 Euro in zehn Jahren nur noch so viel wert wie heute etwa 11.000. Nichts zu tun ist also auch eine Entscheidung, und zwar keine gute.
+        Bevor Sie anfangen, Geld anzulegen, sollten Sie allerdings einen Notgroschen beiseitelegen. Sollte Ihre Waschmaschine kaputtgehen oder Ihr Auto eine teure Reparatur brauchen, müssen Sie an Geld kommen, ohne etwas verkaufen zu müssen. Als Faustregel gelten drei bis sechs Monatsgehälter. Dieses Geld gehört auf ein Tagesgeldkonto, wo es jederzeit verfügbar ist und immerhin ein wenig Zinsen bringt.
+        Was übrig bleibt, können Sie langfristig anlegen. Hier gilt eine alte Regel: Je höher die mögliche Rendite, desto höher das Risiko. Ein Sparbuch, wie es Ihre Eltern empfehlen, ist sehr sicher, bringt aber kaum etwas. Einzelne Aktien können viel Geld bringen, aber genauso schnell an Wert verlieren. So gut Ihr Kollege auch informiert sein mag: Niemand weiß, wie sich eine einzelne Firma in den nächsten Jahren entwickeln wird. Erzählt er Ihnen nur von seinen Gewinnen, dürfte er die Verluste vergessen haben.
+        Für viele Menschen in Ihrer Lage ist ein breit gestreuter Fonds eine gute Lösung, etwa ein Indexfonds, der die Aktien von Hunderten oder Tausenden Unternehmen auf der ganzen Welt enthält. Geht es einer Firma schlecht, fällt das kaum ins Gewicht. Vorausgesetzt, Sie lassen das Geld mindestens zehn bis fünfzehn Jahre liegen, waren solche Fonds in der Vergangenheit fast immer ein gutes Geschäft, wenngleich niemand garantieren kann, dass das auch in Zukunft so bleibt.
+        Wichtig ist dabei vor allem eines: Ruhe. Es wird Jahre geben, in denen der Wert Ihres Fonds um zwanzig oder dreißig Prozent fällt. Wie groß die Versuchung dann auch sein mag, verkaufen Sie nicht in Panik. Wer in einer Krise verkauft, macht seine Verluste endgültig. Wer abwartet, hat gute Chancen, dass sich die Kurse wieder erholen. Angenommen, Sie hätten vor zwanzig Jahren in einen weltweiten Indexfonds investiert und das Geld trotz aller Krisen liegen lassen: Sie hätten heute deutlich mehr als das Doppelte.
+        Viele meiner Leser fragen, ob es nicht klüger sei, auf den richtigen Moment zu warten. Meine Antwort ist immer dieselbe: Den richtigen Moment kennt niemand. Statt alles auf einmal anzulegen, können Sie aber auch jeden Monat einen festen Betrag investieren, zum Beispiel 200 Euro. So kaufen Sie bei hohen Kursen weniger und bei niedrigen mehr, und Sie müssen sich nicht ständig fragen, ob jetzt der richtige Zeitpunkt ist.
+        Achten Sie außerdem auf die Kosten. Ein Fonds, der jedes Jahr zwei Prozent Gebühren verlangt, frisst über die Jahre einen großen Teil Ihres Gewinns auf. Indexfonds sind in der Regel deutlich günstiger, da kein teures Team von Analysten entscheiden muss, welche Aktien gekauft werden. Ist Ihnen wichtig, wo Ihr Geld arbeitet, gibt es inzwischen auch Fonds, die Unternehmen aus bestimmten Branchen ausschließen, etwa Waffen oder Kohle. Wie streng solche Regeln wirklich sind, ist allerdings sehr unterschiedlich, und ein Blick in die Unterlagen lohnt sich immer.
+        Eine letzte Bitte: Unterschreiben Sie nichts, was Sie nicht verstehen. Ungeachtet aller Versprechen sollten Sie bei Produkten mit hohen Gebühren oder komplizierten Bedingungen vorsichtig sein. Können Sie nicht in zwei Sätzen erklären, wie ein Produkt funktioniert, lassen Sie lieber die Finger davon. Und wenn Ihr Kollege beim nächsten Mittagessen wieder von seinen Aktien erzählt, hören Sie ruhig zu. Sie müssen ja nicht alles nachmachen.
+        Mit herzlichen Grüßen
+        Ihre Julia Hartmann
+
+test:
+    - id: money-test-01
+      type: gap
+      text: ___ Sie Fragen haben, rufen Sie uns an.
+      translation: Si tiene alguna pregunta, llámenos.
+      choices: [Sollten, Sollen, Wollen]
+      answers: [Sollten]
+
+    - id: money-test-02
+      type: choose
+      prompt: Angenommen, du hättest eine Million Euro. Was würdest du tun?
+      choices:
+          [
+              'Supongamos que tuvieras un millón de euros. ¿Qué harías?',
+              'Aceptaste un millón de euros. ¿Qué hiciste?',
+              'Si coges un millón de euros, ¿qué harás?',
+          ]
+      answer: Supongamos que tuvieras un millón de euros. ¿Qué harías?
+
+    - id: money-test-03
+      type: translate
+      from: es
+      prompt: Aunque llueva, iremos.
+      answers:
+          [
+              '[Auch|Selbst|Sogar] wenn es regnet, [gehen|fahren] wir.',
+              'Wir [gehen|fahren], [auch|selbst|sogar] wenn es regnet.',
+          ]
+
+    - id: money-test-04
+      type: gap
+      text: Was auch ___ passiert, ich bleibe hier.
+      translation: Pase lo que pase, me quedo aquí.
+      choices: [immer, nie, schon]
+      answers: [immer]
+
+    - id: money-test-05
+      type: translate
+      from: de
+      prompt: Vorausgesetzt, das Wetter ist gut, fahren wir ans Meer.
+      answers:
+          [
+              'Siempre que haga buen tiempo, [vamos|iremos] a la playa.',
+              'Si hace buen tiempo, [vamos|iremos] a la playa.',
+              '[Vamos|Iremos] a la playa, siempre que haga buen tiempo.',
+              '[Vamos|Iremos] a la playa si hace buen tiempo.',
+              'Suponiendo que haga buen tiempo, [vamos|iremos] a la playa.',
+              'Siempre que haga buen tiempo, [vamos|iremos] al mar.',
+              'Con tal de que haga buen tiempo, [vamos|iremos] a la playa.',
+          ]
+
+    - id: money-test-06
+      type: build
+      from: es
+      prompt: Fuera quien fuera, era listo.
+      answer: Wer auch immer es war, er war schlau.
+      distractors: [wo, ist]
+
+    - id: money-test-07
+      type: listen
+      mode: type
+      text: Sollte der Zug ausfallen, nehmen wir den Bus.
+      translation: Si se cancela el tren, cogemos el autobús.
+
+    - id: money-test-08
+      type: choose
+      from: es
+      prompt: Sin tener en cuenta los costes, lo haremos.
+      choices:
+          [
+              Ungeachtet der Kosten machen wir es.,
+              Ungeachtet die Kosten machen wir es.,
+              Ungeachtet der Kosten wir machen es.,
+          ]
+      answer: Ungeachtet der Kosten machen wir es.
+
+    - id: money-test-09
+      type: gap
+      text: Ich möchte mein Geld langfristig ___.
+      translation: Me gustaría invertir mi dinero a largo plazo.
+      answers: [anlegen, investieren]
+
+    - id: money-test-10
+      type: translate
+      from: es
+      prompt: Siempre que todos echen una mano, habremos terminado para las seis.
+      answers:
+          - Vorausgesetzt, [alle helfen|dass alle helfen|alle helfen mit|dass alle mithelfen], sind wir bis sechs[| Uhr] fertig.
+          - Wir sind bis sechs[| Uhr] fertig, vorausgesetzt, [alle helfen|dass alle helfen|alle helfen mit|dass alle mithelfen].
+          - Wenn alle [helfen|mithelfen], sind wir bis sechs[| Uhr] fertig.
+
+    - id: money-test-11
+      type: translate
+      from: de
+      prompt: Obgleich die Zinsen niedrig sind, sparen viele Menschen.
+      answers:
+          - Aunque los intereses [están|son] bajos, mucha gente ahorra.
+          - Aunque los [intereses|tipos de interés] [están|son] bajos, mucha gente ahorra.
+          - Aunque los intereses [están|son] bajos, muchas personas ahorran.
+          - '[A pesar de que|Pese a que|Si bien] los intereses [están|son] bajos, mucha gente ahorra.'
+          - Aunque los intereses [están|son] bajos, hay mucha gente que ahorra.
+          - Mucha gente ahorra, aunque los intereses [están|son] bajos.
+
+    - id: money-test-12
+      type: gap
+      text: Er kommt bestimmt, es sei ___, er ist krank.
+      translation: Seguro que viene, a no ser que esté enfermo.
+      choices: [denn, dann, wenn]
+      answers: [denn]
