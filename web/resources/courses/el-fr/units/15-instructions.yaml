@@ -1,0 +1,906 @@
+id: instructions
+title: 'Fais ceci, ne fais pas cela'
+description: 'Donner des consignes et des conseils, suivre une recette et rassurer quelqu’un : l’impératif, avec tu et avec vous, et μην.'
+cefr: B1
+
+words:
+    # Lesson imperative
+    - { text: πάρε, gloss: 'prends ! (à un ami)', lemma: παίρνω }
+    - { text: δώσε, gloss: 'donne ! (à un ami)', lemma: δίνω }
+    - { text: βάλε, gloss: 'mets ! (à un ami)', lemma: βάζω }
+    - { text: φέρε, gloss: 'apporte ! (à un ami)', lemma: φέρνω }
+    - { text: γράψε, gloss: 'écris ! (à un ami)', lemma: γράφω }
+    - { text: ανοίγω, gloss: 'j’ouvre ; ouvrir' }
+    - { text: άνοιξε, gloss: 'ouvre ! (à un ami) ; il a ouvert ; elle a ouvert', lemma: ανοίγω }
+    - { text: κλείνω, gloss: 'je ferme ; fermer' }
+    - { text: κλείσε, gloss: 'ferme ! (à un ami)', lemma: κλείνω }
+    - { text: πες, gloss: 'dis ! (à un ami)', lemma: λέω }
+    - { text: φάε, gloss: 'mange ! (à un ami)', lemma: τρώω }
+    - { text: πιες, gloss: 'bois ! (à un ami)', lemma: πίνω }
+    - { text: δες, gloss: 'vois ! ; regarde ! (à un ami)', lemma: βλέπω }
+    - { text: άκου, gloss: 'écoute ! (à un ami)', lemma: ακούω }
+    - { text: ακούω, gloss: 'j’entends ; j’écoute' }
+    - { text: κοίτα, gloss: 'regarde ! (à un ami)', lemma: κοιτάζω }
+    - { text: κοιτάζω, gloss: 'je regarde' }
+    - { text: περιμένω, gloss: 'j’attends ; attendre' }
+    - { text: περίμενε, gloss: 'attends ! (à un ami)', lemma: περιμένω }
+    - { text: διάβαζε, gloss: 'lis ! (à un ami, régulièrement) ; il lisait', lemma: διαβάζω }
+    - { text: κάτσε, gloss: 'assieds-toi ! ; reste ! (à un ami)', lemma: κάθομαι }
+    - { text: σε παρακαλώ, gloss: 's’il te plaît' }
+
+    # Lesson polite-imperative
+    - { text: ελάτε, gloss: 'venez !', lemma: έρχομαι }
+    - { text: περάστε, gloss: 'entrez ! ; passez !', lemma: περνάω }
+    - { text: περνάω, gloss: 'je passe ; j’entre ; je passe un bon moment' }
+    - { text: καθίστε, gloss: 'asseyez-vous !', lemma: κάθομαι }
+    - { text: πείτε, gloss: 'dites ! ; vous dites (une fois, après να ou θα)', lemma: λέω }
+    - { text: πάρτε, gloss: 'prenez !', lemma: παίρνω }
+    - { text: δώστε, gloss: 'donnez !', lemma: δίνω }
+    - { text: βάλτε, gloss: 'mettez !', lemma: βάζω }
+    - { text: φέρτε, gloss: 'apportez !', lemma: φέρνω }
+    - { text: γράψτε, gloss: 'écrivez !', lemma: γράφω }
+    - { text: ανοίξτε, gloss: 'ouvrez !', lemma: ανοίγω }
+    - { text: κλείστε, gloss: 'fermez !', lemma: κλείνω }
+    - { text: κοιτάξτε, gloss: 'regardez !', lemma: κοιτάζω }
+    - { text: ακούστε, gloss: 'écoutez !', lemma: ακούω }
+    - { text: φάτε, gloss: 'mangez !', lemma: τρώω }
+    - { text: περιμένετε, gloss: 'attendez ! ; vous attendez', lemma: περιμένω }
+    - { text: τσάντες, gloss: 'sacs', lemma: τσάντα }
+
+    # Lesson dont
+    - { text: μην, gloss: 'ne… pas (devant un verbe à la forme de να)' }
+    - { text: μη, gloss: 'ne… pas (μην, écrit sans son ν devant la plupart des consonnes)', lemma: μην }
+    - { text: ανησυχώ, gloss: 'je m’inquiète ; je suis inquiet' }
+    - { text: ανησυχείς, gloss: 'tu t’inquiètes', lemma: ανησυχώ }
+    - { text: ανησυχείτε, gloss: 'vous vous inquiétez', lemma: ανησυχώ }
+    - { text: φοβάμαι, gloss: 'j’ai peur ; craindre' }
+    - { text: φοβάσαι, gloss: 'tu as peur', lemma: φοβάμαι }
+    - { text: αργώ, gloss: 'je suis en retard ; je tarde' }
+    - { text: αργήσεις, gloss: 'tu es en retard (une fois, après να ou θα)', lemma: αργώ }
+    - { text: ξεχνάω, gloss: 'j’oublie ; oublier' }
+    - { text: ξέχασα, gloss: 'j’ai oublié', lemma: ξεχνάω }
+    - { text: ξεχάσεις, gloss: 'tu oublies (une fois, après να ou θα)', lemma: ξεχνάω }
+    - { text: ξεχάσετε, gloss: 'vous oubliez (une fois, après να ou θα)', lemma: ξεχνάω }
+    - { text: ρωτάει, gloss: 'il demande ; elle demande', lemma: ρωτάω }
+    - { text: πεις, gloss: 'tu dis (une fois, après να ou θα)', lemma: λέω }
+    - {
+          text: κανέναν,
+          gloss: 'personne ; quelqu’un (après un verbe ou une préposition, avec δεν ou μην)',
+          lemma: κανένας,
+      }
+    - { text: αγγίζετε, gloss: 'vous touchez', lemma: αγγίζω }
+    - { text: αγγίζω, gloss: 'je touche' }
+    - { text: πάρεις, gloss: 'tu prends (une fois, après να ou θα)', lemma: παίρνω }
+    - { text: βιάζεσαι, gloss: 'tu es pressé', lemma: βιάζομαι }
+    - { text: βιάζομαι, gloss: 'je suis pressé ; je me dépêche' }
+    - { text: όλα, gloss: 'tout (avec les mots neutres au pluriel)', lemma: όλος }
+
+    # Lesson tell-me
+    - { text: πες μου, gloss: 'dis-moi' }
+    - { text: πείτε μου, gloss: 'dites-moi ; je vous écoute' }
+    - { text: δείξε, gloss: 'montre ! (à un ami)', lemma: δείχνω }
+    - { text: δείξτε, gloss: 'montrez !', lemma: δείχνω }
+    - { text: στέλνει, gloss: 'il envoie ; elle envoie', lemma: στέλνω }
+    - { text: στείλε, gloss: 'envoie ! (à un ami)', lemma: στέλνω }
+    - { text: περίμενέ, gloss: 'attends (περίμενε, avec un second accent devant με, μας…)', lemma: περιμένω }
+    - { text: βοήθησέ, gloss: 'aide (βοήθησε, avec un second accent devant με, μας…)', lemma: βοηθάω }
+    - { text: τηλεφωνώ, gloss: 'je téléphone ; j’appelle' }
+    - {
+          text: τηλεφώνησέ,
+          gloss: 'téléphone ; appelle (τηλεφώνησε, avec un second accent devant μου, μας…)',
+          lemma: τηλεφωνώ,
+      }
+    - { text: πάρε με τηλέφωνο, gloss: 'appelle-moi ; passe-moi un coup de fil' }
+    - { text: ρώτα, gloss: 'demande ! (à un ami)', lemma: ρωτάω }
+    - { text: αλήθεια, gloss: 'vérité ; vraiment ?' }
+    - { text: ποτήρι, gloss: 'verre' }
+
+    # Lesson recipe
+    - { text: συνταγή, gloss: 'recette ; ordonnance' }
+    - { text: κόβω, gloss: 'je coupe ; couper' }
+    - { text: κόψε, gloss: 'coupe ! (à un ami)', lemma: κόβω }
+    - { text: κόψτε, gloss: 'coupez !', lemma: κόβω }
+    - { text: βράζω, gloss: 'je fais bouillir ; bouillir' }
+    - { text: βράστε, gloss: 'faites bouillir !', lemma: βράζω }
+    - { text: βράσει, gloss: 'il bout (une fois, après να ou θα)', lemma: βράζω }
+    - { text: ρίχνω, gloss: 'je jette ; je verse, j’ajoute (en cuisine)' }
+    - { text: ρίξτε, gloss: 'jetez ! ; versez ! ; ajoutez !', lemma: ρίχνω }
+    - { text: ανακατεύω, gloss: 'je remue ; je mélange' }
+    - { text: ανακατέψτε, gloss: 'remuez ! ; mélangez !', lemma: ανακατεύω }
+    - { text: αφήνω, gloss: 'je laisse' }
+    - { text: αφήστε, gloss: 'laissez !', lemma: αφήνω }
+    - { text: πλύντε, gloss: 'lavez !', lemma: πλένω }
+    - { text: σερβίρω, gloss: 'je sers' }
+    - { text: σερβίρετε, gloss: 'servez ! ; vous servez', lemma: σερβίρω }
+    - { text: αλάτι, gloss: 'sel' }
+    - { text: πιπέρι, gloss: 'poivre' }
+    - { text: κρεμμύδι, gloss: 'oignon' }
+    - { text: σκόρδο, gloss: 'ail' }
+    - { text: καρότο, gloss: 'carotte' }
+    - { text: καρότα, gloss: 'carottes', lemma: καρότο }
+    - { text: πατάτες, gloss: 'pommes de terre', lemma: πατάτα }
+    - { text: πατάτα, gloss: 'pomme de terre' }
+    - { text: φασόλια, gloss: 'haricots', lemma: φασόλι }
+    - { text: φασόλι, gloss: 'haricot' }
+    - { text: ντομάτες, gloss: 'tomates', lemma: ντομάτα }
+    - { text: κατσαρόλα, gloss: 'casserole ; marmite' }
+    - { text: φωτιά, gloss: 'feu' }
+    - { text: κουτάλι, gloss: 'cuillère' }
+    - { text: φλιτζάνι, gloss: 'tasse' }
+    - { text: κομμάτια, gloss: 'morceaux', lemma: κομμάτι }
+    - { text: κομμάτι, gloss: 'morceau' }
+    - { text: σούπα, gloss: 'soupe' }
+    - { text: ζεστή, gloss: 'chaude (avec les mots féminins)', lemma: ζεστός }
+    - { text: φασολάδα, gloss: 'fassolada (soupe de haricots grecque)' }
+    - { text: υλικά, gloss: 'ingrédients ; matériaux' }
+    - { text: κιλό, gloss: 'kilo' }
+    - { text: μισό, gloss: 'demi ; moitié (avec les mots neutres)', lemma: μισός }
+    - { text: μισός, gloss: 'demi' }
+    - { text: ελιές, gloss: 'olives', lemma: ελιά }
+    - { text: ελιά, gloss: 'olive ; olivier' }
+    - { text: φέτα, gloss: 'feta ; tranche' }
+    - { text: τέλος, gloss: 'fin ; dans στο τέλος : à la fin' }
+    - { text: χρόνο, gloss: 'temps ; an (après un verbe ou une préposition)', lemma: χρόνος }
+    - { text: άτομα, gloss: 'personnes (pour compter)', lemma: άτομο }
+    - { text: άτομο, gloss: 'personne ; individu' }
+
+lessons:
+    - id: imperative
+      title: 'Viens ! Prends-le !'
+      tip: >-
+          L’impératif grec distingue tu et vous, comme le français. Pour une action unique, il
+          vient de la forme courte employée après να : να γράψω, γράψε, « écris ! ». La
+          plupart se terminent en -ε : πάρε, « prends », δώσε, « donne », βάλε, « mets »,
+          φέρε, « apporte », άνοιξε, « ouvre », κλείσε, « ferme ». Certains sont courts : έλα,
+          « viens », πες, « dis », φάε, « mange », πιες, « bois », δες, « vois », άκου,
+          « écoute », κοίτα, « regarde ». Pour une chose à faire régulièrement, on prend le
+          radical du présent : διάβαζε κάθε μέρα, « lis tous les jours ».
+      words:
+          [
+              πάρε,
+              δώσε,
+              βάλε,
+              φέρε,
+              γράψε,
+              ανοίγω,
+              άνοιξε,
+              κλείνω,
+              κλείσε,
+              πες,
+              φάε,
+              πιες,
+              δες,
+              άκου,
+              ακούω,
+              κοίτα,
+              κοιτάζω,
+              περιμένω,
+              περίμενε,
+              διάβαζε,
+              κάτσε,
+              σε παρακαλώ,
+          ]
+      exercises:
+          - id: imperative-01
+            type: match
+            pairs:
+                - [πάρε, 'prends']
+                - [δώσε, 'donne']
+                - [φέρε, 'apporte']
+                - [κοίτα, 'regarde']
+                - [άκου, 'écoute']
+
+          - id: imperative-02
+            type: choose
+            prompt: 'Έλα εδώ!'
+            choices: ['Viens ici !', 'Va là-bas !', 'Regarde ici !']
+            answer: 'Viens ici !'
+
+          - id: imperative-03
+            type: gap
+            text: '___ το κλειδί!'
+            translation: 'Prends la clé !'
+            choices: [Πάρε, Παίρνω, Παίρνεις]
+            answers: [Πάρε]
+
+          - id: imperative-04
+            type: gap
+            text: 'Κάνει κρύο. ___ την πόρτα!'
+            translation: 'Il fait froid. Ferme la porte !'
+            choices: [Κλείσε, Άνοιξε]
+            answers: [Κλείσε]
+
+          - id: imperative-05
+            type: translate
+            prompt: 'Φάε το ψωμί σου!'
+            answers: ['Mange ton pain !']
+
+          - id: imperative-06
+            type: translate
+            from: fr
+            prompt: 'Écoute !'
+            answers: ['Άκου!']
+
+          - id: imperative-07
+            type: listen
+            mode: pick
+            text: Γράψε το όνομά σου εδώ.
+            translation: 'Écris ton nom ici.'
+            choices: [Γράψε το όνομά σου εδώ., Γράψε το όνομά μου εδώ., Δώσε το όνομά σου εδώ.]
+
+          - id: imperative-08
+            type: build
+            from: fr
+            prompt: 'Mets le lait au frigo.'
+            answer: Βάλε το γάλα στο ψυγείο.
+            distractors: [βάζω, βάλω]
+
+          - id: imperative-09
+            type: listen
+            mode: type
+            text: 'Άνοιξε το παράθυρο, σε παρακαλώ.'
+            translation: 'Ouvre la fenêtre, s’il te plaît.'
+
+          - id: imperative-10
+            type: translate
+            from: fr
+            prompt: 'Lis tous les jours !'
+            answers: ['Διάβαζε κάθε μέρα!', 'Κάθε μέρα διάβαζε!']
+
+          - id: imperative-11
+            type: choose
+            from: fr
+            prompt: 'Bois ton eau !'
+            choices: ['Πιες το νερό σου!', 'Ήπια το νερό μου!', 'Πίνει το νερό του!']
+            answer: 'Πιες το νερό σου!'
+
+          - id: imperative-12
+            type: translate
+            prompt: 'Περίμενε λίγο!'
+            answers:
+                [
+                    'Attends un peu !',
+                    'Attends une minute !',
+                    'Attends un instant !',
+                    'Attends une seconde !',
+                    'Attends un moment !',
+                ]
+
+          - id: imperative-13
+            type: translate
+            from: fr
+            prompt: 'Regarde ! Il neige !'
+            answers: ['Κοίτα! Χιονίζει!', 'Δες! Χιονίζει!']
+
+          - id: imperative-14
+            type: speak
+            text: 'Έλα, κάτσε εδώ δίπλα μου.'
+            translation: 'Viens, assieds-toi ici, à côté de moi.'
+
+    - id: polite-imperative
+      title: 'Entrez, asseyez-vous'
+      tip: >-
+          À quelqu’un qu’on vouvoie, ou à plusieurs personnes, l’impératif se termine en -τε,
+          comme notre -ez : πάρτε, δώστε, βάλτε, φέρτε, γράψτε, κλείστε, κοιτάξτε, ακούστε.
+          Les formes courtes changent davantage : ελάτε, « venez », πείτε, « dites », φάτε,
+          « mangez », πιείτε, « buvez ». Dans les magasins, les bureaux et chez les gens, on
+          entend περάστε, « entrez », et καθίστε, « asseyez-vous ». Πείτε μου, « dites-moi »,
+          c’est le « je vous écoute » du vendeur.
+      words:
+          [
+              ελάτε,
+              περάστε,
+              περνάω,
+              καθίστε,
+              πείτε,
+              πάρτε,
+              δώστε,
+              βάλτε,
+              φέρτε,
+              γράψτε,
+              ανοίξτε,
+              κλείστε,
+              κοιτάξτε,
+              ακούστε,
+              φάτε,
+              περιμένετε,
+              τσάντες,
+          ]
+      exercises:
+          - id: polite-imperative-01
+            type: match
+            pairs:
+                - [ελάτε, 'venez']
+                - [περάστε, 'entrez']
+                - [καθίστε, 'asseyez-vous']
+                - [πείτε, 'dites']
+                - [ακούστε, 'écoutez']
+
+          - id: polite-imperative-02
+            type: choose
+            prompt: 'Περάστε, παρακαλώ!'
+            choices: ['Entrez, je vous en prie !', 'Asseyez-vous, je vous en prie !', 'Attendez, s’il vous plaît !']
+            answer: 'Entrez, je vous en prie !'
+
+          - id: polite-imperative-03
+            type: gap
+            text: 'Κυρία Παπαδοπούλου, ___, παρακαλώ.'
+            translation: 'Madame Papadopoulou, asseyez-vous, je vous en prie.'
+            choices: [καθίστε, κάτσε]
+            answers: [καθίστε]
+
+          - id: polite-imperative-04
+            type: gap
+            text: 'Παιδιά, ___ να φάμε!'
+            translation: 'Les enfants, venez manger !'
+            choices: [ελάτε, έλα]
+            answers: [ελάτε]
+
+          - id: polite-imperative-05
+            type: translate
+            prompt: Πάρτε ένα εισιτήριο από το ταμείο.
+            answers:
+                [
+                    'Prenez un [billet|ticket] à la caisse.',
+                    'Prenez un [billet|ticket] au guichet.',
+                    'Allez prendre un [billet|ticket] à la caisse.',
+                ]
+
+          - id: polite-imperative-06
+            type: translate
+            from: fr
+            prompt: 'Fermez la porte, s’il vous plaît.'
+            answers: ['Κλείστε την πόρτα, παρακαλώ.']
+
+          - id: polite-imperative-07
+            type: listen
+            mode: pick
+            text: 'Κοιτάξτε αριστερά!'
+            translation: 'Regardez à gauche !'
+            choices: ['Κοιτάξτε αριστερά!', 'Κοιτάξτε δεξιά!', 'Κοίτα αριστερά!']
+
+          - id: polite-imperative-08
+            type: build
+            from: fr
+            prompt: 'Attendez ici, s’il vous plaît.'
+            answer: 'Περιμένετε εδώ, παρακαλώ.'
+            distractors: [περίμενε, εκεί]
+
+          - id: polite-imperative-09
+            type: listen
+            mode: type
+            text: Ελάτε αύριο στις δέκα.
+            translation: 'Venez demain à dix heures.'
+
+          - id: polite-imperative-10
+            type: translate
+            from: fr
+            prompt: 'Écrivez votre nom ici.'
+            answers: [Γράψτε το όνομά σας εδώ., Γράψτε εδώ το όνομά σας.]
+
+          - id: polite-imperative-11
+            type: choose
+            from: fr
+            prompt: 'Écoutez ! (à plusieurs personnes)'
+            choices: ['Ακούστε!', 'Άκου!', 'Ακούω!']
+            answer: 'Ακούστε!'
+
+          - id: polite-imperative-12
+            type: translate
+            prompt: 'Φάτε, παιδιά! Είναι νόστιμο.'
+            answers:
+                [
+                    'Mangez, les enfants ! C’est bon.',
+                    'Mangez, les enfants ! C’est [délicieux|très bon].',
+                    'Mangez, les enfants ! C’est vraiment bon.',
+                ]
+
+          - id: polite-imperative-13
+            type: translate
+            from: fr
+            prompt: 'Posez les sacs ici.'
+            answers: [Βάλτε τις τσάντες εδώ., Βάλτε εδώ τις τσάντες.]
+
+          - id: polite-imperative-14
+            type: speak
+            text: 'Καλησπέρα σας! Περάστε, καθίστε.'
+            translation: 'Bonsoir ! Entrez, asseyez-vous.'
+
+    - id: dont
+      title: 'Ne t’inquiète pas'
+      tip: >-
+          Pour défendre quelque chose, le grec n’emploie jamais l’impératif : il met μην
+          devant la forme de να. Μην ανησυχείς, « ne t’inquiète pas » (en général) ; μην
+          αργήσεις, « ne sois pas en retard » (cette fois-ci). Μην perd son ν devant la
+          plupart des consonnes, comme την : μη φοβάσαι, « n’aie pas peur ». En vouvoyant :
+          μην ανησυχείτε. Sur les panneaux, en capitales : ΜΗΝ ΑΓΓΙΖΕΤΕ, « ne pas toucher ».
+      words:
+          [
+              μην,
+              μη,
+              ανησυχώ,
+              ανησυχείς,
+              ανησυχείτε,
+              φοβάμαι,
+              φοβάσαι,
+              αργώ,
+              αργήσεις,
+              ξεχνάω,
+              ξέχασα,
+              ξεχάσεις,
+              ξεχάσετε,
+              ρωτάει,
+              πεις,
+              κανέναν,
+              αγγίζετε,
+              αγγίζω,
+              πάρεις,
+              βιάζεσαι,
+              βιάζομαι,
+              όλα,
+          ]
+      exercises:
+          - id: dont-01
+            type: match
+            pairs:
+                - [μην ανησυχείς, 'ne t’inquiète pas']
+                - [μη φοβάσαι, 'n’aie pas peur']
+                - [μην αργήσεις, 'ne sois pas en retard']
+                - [μην ξεχάσεις, 'n’oublie pas']
+                - [μη βιάζεσαι, 'ne te presse pas']
+
+          - id: dont-02
+            type: choose
+            prompt: 'Μην ανησυχείς, θα έρθω.'
+            choices:
+                [
+                    'Ne t’inquiète pas, je viendrai.',
+                    'Ne t’inquiète pas, je suis venu.',
+                    'Je ne m’inquiète pas, je viendrai.',
+                ]
+            answer: 'Ne t’inquiète pas, je viendrai.'
+
+          - id: dont-03
+            type: gap
+            text: '___ φοβάσαι, ο σκύλος είναι καλός.'
+            translation: 'N’aie pas peur, le chien est gentil.'
+            choices: [Μη, Δεν]
+            answers: [Μη]
+
+          - id: dont-04
+            type: gap
+            text: 'Μην ___ το κλειδί!'
+            translation: 'N’oublie pas la clé !'
+            choices: [ξεχάσεις, ξέχασα, ξεχνάω]
+            answers: [ξεχάσεις]
+
+          - id: dont-05
+            type: translate
+            prompt: 'Μην το πεις σε κανέναν!'
+            answers: ['Ne le dis à personne !', 'Ne dis rien à personne !', 'Ne le répète à personne !']
+
+          - id: dont-06
+            type: translate
+            from: fr
+            prompt: 'Ne sois pas en retard !'
+            answers: ['Μην αργήσεις!']
+
+          - id: dont-07
+            type: listen
+            mode: pick
+            text: 'Μην ανησυχείτε, κυρία Παπαδοπούλου.'
+            translation: 'Ne vous inquiétez pas, Madame Papadopoulou.'
+            choices:
+                [
+                    'Μην ανησυχείτε, κυρία Παπαδοπούλου.',
+                    'Μην ανησυχείς, κυρία Παπαδοπούλου.',
+                    'Δεν ανησυχώ, κυρία Παπαδοπούλου.',
+                ]
+
+          - id: dont-08
+            type: build
+            from: fr
+            prompt: 'Ne bois pas cette eau !'
+            answer: 'Μην πίνεις αυτό το νερό!'
+            distractors: [δεν, πιες]
+
+          - id: dont-09
+            type: choose
+            prompt: ΜΗΝ ΑΓΓΙΖΕΤΕ
+            choices: ['Ne pas toucher', 'Défense d’entrer', 'Ne pas attendre']
+            answer: 'Ne pas toucher'
+
+          - id: dont-10
+            type: listen
+            mode: type
+            text: Μην ξεχάσεις να πάρεις ψωμί.
+            translation: 'N’oublie pas d’acheter du pain.'
+
+          - id: dont-11
+            type: translate
+            from: fr
+            prompt: 'Ne vous inquiétez pas !'
+            answers: ['Μην ανησυχείτε!']
+
+          - id: dont-12
+            type: choose
+            from: fr
+            prompt: 'N’aie pas peur !'
+            choices: ['Μη φοβάσαι!', 'Δεν φοβάμαι!', 'Μη φοβάμαι!']
+            answer: 'Μη φοβάσαι!'
+
+          - id: dont-13
+            type: translate
+            prompt: Ξέχασα το κινητό μου στο σπίτι.
+            answers:
+                [
+                    'J’ai oublié mon [portable|téléphone|mobile|smartphone] à la maison.',
+                    'J’ai laissé mon [portable|téléphone|mobile|smartphone] à la maison.',
+                    'J’ai oublié mon [portable|téléphone|mobile|smartphone] chez moi.',
+                    'J’ai laissé mon [portable|téléphone|mobile|smartphone] chez moi.',
+                ]
+
+          - id: dont-14
+            type: speak
+            text: 'Μην ανησυχείς, όλα θα πάνε καλά.'
+            translation: 'Ne t’inquiète pas, tout ira bien.'
+
+    - id: tell-me
+      title: 'Dis-moi, attends-moi'
+      tip: >-
+          Comme en français, les pronoms suivent l’impératif : πες μου, « dis-moi » ; φέρτε
+          μας τον λογαριασμό, « apportez-nous l’addition » ; κόψτε το, « coupez-le ». Le grec
+          n’a pas de trait d’union, mais un verbe accentué sur l’antépénultième prend alors un
+          second accent, comme όνομά μου : περίμενέ με, « attends-moi », βοήθησέ με,
+          « aide-moi », τηλεφώνησέ μου, « appelle-moi ». Πάρε με τηλέφωνο, mot à mot
+          « prends-moi par téléphone », est le « appelle-moi » de tous les jours.
+      words:
+          [
+              πες μου,
+              πείτε μου,
+              δείξε,
+              δείξτε,
+              στέλνει,
+              στείλε,
+              περίμενέ,
+              βοήθησέ,
+              τηλεφωνώ,
+              τηλεφώνησέ,
+              πάρε με τηλέφωνο,
+              ρώτα,
+              αλήθεια,
+              ποτήρι,
+          ]
+      exercises:
+          - id: tell-me-01
+            type: match
+            pairs:
+                - [πες μου, 'dis-moi']
+                - [δείξε μου, 'montre-moi']
+                - [περίμενέ με, 'attends-moi']
+                - [πάρε με τηλέφωνο, 'appelle-moi']
+                - [φέρτε μας, 'apportez-nous']
+
+          - id: tell-me-02
+            type: choose
+            prompt: Πες μου την αλήθεια.
+            choices: ['Dis-moi la vérité.', 'Je te dirai la vérité.', 'Dis-lui la vérité.']
+            answer: 'Dis-moi la vérité.'
+
+          - id: tell-me-03
+            type: gap
+            text: 'Περίμενέ ___! Έρχομαι!'
+            translation: 'Attends-moi ! J’arrive !'
+            choices: [με, μου]
+            answers: [με]
+
+          - id: tell-me-04
+            type: gap
+            text: '___ μας τον λογαριασμό, παρακαλώ.'
+            translation: 'Apportez-nous l’addition, s’il vous plaît.'
+            choices: [Φέρτε, Φέρνω]
+            answers: [Φέρτε]
+
+          - id: tell-me-05
+            type: translate
+            prompt: 'Δείξε μου τις φωτογραφίες!'
+            answers: ['Montre-moi les photos !', 'Montre-moi tes photos !', 'Montre-moi les [photographies|images] !']
+
+          - id: tell-me-06
+            type: translate
+            from: fr
+            prompt: 'Appelle-moi demain.'
+            answers: [Πάρε με τηλέφωνο αύριο., Αύριο πάρε με τηλέφωνο., Τηλεφώνησέ μου αύριο.]
+
+          - id: tell-me-07
+            type: listen
+            mode: pick
+            text: 'Βοήθησέ με, σε παρακαλώ.'
+            translation: 'Aide-moi, s’il te plaît.'
+            choices: ['Βοήθησέ με, σε παρακαλώ.', 'Βοήθησέ τον, σε παρακαλώ.', 'Περίμενέ με, σε παρακαλώ.']
+
+          - id: tell-me-08
+            type: build
+            from: fr
+            prompt: 'Envoie-moi un message.'
+            answer: Στείλε μου ένα μήνυμα.
+            distractors: [στέλνω, σου]
+
+          - id: tell-me-09
+            type: listen
+            mode: type
+            text: 'Πείτε μου, πού είναι η στάση;'
+            translation: 'Dites-moi, où est l’arrêt ?'
+
+          - id: tell-me-10
+            type: translate
+            from: fr
+            prompt: 'Demande-lui ! (à elle)'
+            answers: ['Ρώτα τη!', 'Ρώτα την!']
+
+          - id: tell-me-11
+            type: choose
+            from: fr
+            prompt: 'Donne-moi la clé.'
+            choices: [Δώσε μου το κλειδί., Δώσε με το κλειδί., Μου δώσε το κλειδί.]
+            answer: Δώσε μου το κλειδί.
+
+          - id: tell-me-12
+            type: translate
+            prompt: Φέρε μου ένα ποτήρι νερό.
+            answers: ['Apporte-moi un verre d’eau.', 'Donne-moi un verre d’eau.', 'Sers-moi un verre d’eau.']
+
+          - id: tell-me-13
+            type: translate
+            from: fr
+            prompt: 'Montrez-moi le chemin, s’il vous plaît.'
+            answers: ['Δείξτε μου τον δρόμο, παρακαλώ.']
+
+          - id: tell-me-14
+            type: speak
+            text: 'Δώστε μου δύο εισιτήρια για τη Νάξο, παρακαλώ.'
+            translation: 'Donnez-moi deux billets pour Naxos, s’il vous plaît.'
+
+    - id: recipe
+      title: 'La recette de grand-mère'
+      tip: >-
+          Les recettes françaises emploient souvent l’infinitif (« couper l’oignon ») ; les
+          recettes grecques, jamais : elles vouvoient le lecteur, à l’impératif : κόψτε το
+          κρεμμύδι, « coupez l’oignon » ; ρίξτε λίγο αλάτι, « ajoutez un peu de sel » ; βράστε
+          τα φασόλια μία ώρα, « faites bouillir les haricots une heure ». Ρίχνω veut dire « je
+          jette », et en cuisine « je verse, j’ajoute ». La φασολάδα, une soupe de haricots à
+          la tomate et à l’huile d’olive, passe souvent pour le plat national grec.
+      words:
+          [
+              συνταγή,
+              κόβω,
+              κόψε,
+              κόψτε,
+              βράζω,
+              βράστε,
+              βράσει,
+              ρίχνω,
+              ρίξτε,
+              ανακατεύω,
+              ανακατέψτε,
+              αφήνω,
+              αφήστε,
+              πλύντε,
+              σερβίρω,
+              σερβίρετε,
+              αλάτι,
+              πιπέρι,
+              κρεμμύδι,
+              σκόρδο,
+              καρότο,
+              καρότα,
+              πατάτες,
+              πατάτα,
+              φασόλια,
+              φασόλι,
+              ντομάτες,
+              κατσαρόλα,
+              φωτιά,
+              κουτάλι,
+              φλιτζάνι,
+              κομμάτια,
+              κομμάτι,
+              σούπα,
+              ζεστή,
+              φασολάδα,
+              υλικά,
+              κιλό,
+              μισό,
+              μισός,
+              ελιές,
+              ελιά,
+              φέτα,
+              τέλος,
+              χρόνο,
+              άτομα,
+              άτομο,
+          ]
+      exercises:
+          - id: recipe-01
+            type: match
+            pairs:
+                - [αλάτι, 'sel']
+                - [πιπέρι, 'poivre']
+                - [κρεμμύδι, 'oignon']
+                - [σκόρδο, 'ail']
+                - [κατσαρόλα, 'casserole']
+
+          - id: recipe-02
+            type: choose
+            prompt: Κόψτε το κρεμμύδι.
+            choices: ['Coupez l’oignon.', 'Coupez l’ail.', 'Lavez l’oignon.']
+            answer: 'Coupez l’oignon.'
+
+          - id: recipe-03
+            type: gap
+            text: ___ τα φασόλια μία ώρα.
+            translation: 'Faites bouillir les haricots une heure.'
+            choices: [Βράστε, Βράζω]
+            answers: [Βράστε]
+
+          - id: recipe-04
+            type: gap
+            text: Ρίξτε λίγο ___ και πιπέρι.
+            translation: 'Ajoutez un peu de sel et de poivre.'
+            choices: [αλάτι, ζάχαρη]
+            answers: [αλάτι]
+
+          - id: recipe-05
+            type: translate
+            prompt: Ανακατέψτε με ένα κουτάλι.
+            answers:
+                [
+                    '[Remuez|Mélangez] avec une cuillère.',
+                    '[Remuez|Mélangez] à la cuillère.',
+                    '[Remuer|Mélanger] avec une cuillère.',
+                ]
+
+          - id: recipe-06
+            type: translate
+            from: fr
+            prompt: 'Coupez les pommes de terre en morceaux.'
+            answers: [Κόψτε τις πατάτες σε κομμάτια., Κόψτε τις πατάτες κομμάτια.]
+
+          - id: recipe-07
+            type: listen
+            mode: pick
+            text: Βάλτε την κατσαρόλα στη φωτιά.
+            translation: 'Mettez la casserole sur le feu.'
+            choices: [Βάλτε την κατσαρόλα στη φωτιά., Βάλτε την κατσαρόλα στον φούρνο., Βάλτε τις πατάτες στη φωτιά.]
+
+          - id: recipe-08
+            type: build
+            from: fr
+            prompt: 'Servez la soupe chaude.'
+            answer: Σερβίρετε τη σούπα ζεστή.
+            distractors: [ζεστός, σερβίρω]
+
+          - id: recipe-09
+            type: listen
+            mode: type
+            text: Η φασολάδα είναι μια σούπα με φασόλια.
+            translation: 'La fassolada est une soupe de haricots.'
+
+          - id: recipe-10
+            type: translate
+            from: fr
+            prompt: 'Donne-moi la recette !'
+            answers: ['Δώσε μου [τη|την] συνταγή!']
+
+          - id: recipe-11
+            type: choose
+            from: fr
+            prompt: 'ail'
+            choices: [σκόρδο, κρεμμύδι, καρότο]
+            answer: σκόρδο
+
+          - id: recipe-12
+            type: translate
+            prompt: Αφήστε τη σούπα να βράσει δέκα λεπτά.
+            answers:
+                [
+                    'Laissez bouillir la soupe dix minutes.',
+                    'Laissez la soupe bouillir dix minutes.',
+                    'Laissez bouillir la soupe pendant dix minutes.',
+                    'Laissez la soupe bouillir pendant dix minutes.',
+                    'Laissez [mijoter|cuire] la soupe dix minutes.',
+                ]
+
+          - id: recipe-13
+            type: speak
+            text: Πλύντε τα καρότα και κόψτε τα.
+            translation: 'Lavez les carottes et coupez-les.'
+
+# The unit's graded reading: only words the course has taught so far.
+reading:
+    title: Η φασολάδα της γιαγιάς
+    text: |
+        Όταν ήμουν παιδί, η γιαγιά μου μαγείρευε φασολάδα κάθε Παρασκευή τον χειμώνα. Είναι μια σούπα με φασόλια, και μου αρέσει πολύ. Τώρα τη μαγειρεύω εγώ για τα παιδιά μου, και τους αρέσει πολύ. Τα φασόλια τα αγοράζω πάντα από τη λαϊκή, και το λάδι μου το στέλνει ο αδερφός μου από την Κρήτη. Ορίστε η συνταγή της γιαγιάς.
+        Υλικά για τέσσερα άτομα:
+        μισό κιλό φασόλια, δύο καρότα, ένα κρεμμύδι, δύο ντομάτες, ένα φλιτζάνι λάδι, αλάτι και πιπέρι.
+        Το βράδυ βάλτε τα φασόλια σε νερό. Το πρωί πλύντε τα και βάλτε τα σε μια μεγάλη κατσαρόλα με νερό. Βράστε τα δέκα λεπτά, και μετά βάλτε καινούργιο νερό.
+        Κόψτε το κρεμμύδι και τα καρότα σε κομμάτια και ρίξτε τα στην κατσαρόλα. Μετά ρίξτε τις ντομάτες και το λάδι. Αφήστε τη σούπα να βράσει μία ώρα.
+        Στο τέλος ρίξτε αλάτι και πιπέρι και ανακατέψτε με ένα κουτάλι.
+        Σερβίρετε τη φασολάδα ζεστή, με ψωμί, ελιές και φέτα. Και την άλλη μέρα είναι πάλι πολύ νόστιμη!
+        Η γιαγιά μου έλεγε πάντα: «Μη βιάζεσαι! Η καλή φασολάδα θέλει χρόνο.» Και μην ξεχάσετε το λάδι: φασολάδα με λίγο λάδι δεν είναι φασολάδα!
+        Η κόρη μου ρωτάει κάθε εβδομάδα: «Μαμά, πότε θα φάμε φασολάδα;» Και εγώ της λέω: «Την Παρασκευή! Περίμενε λίγο.»
+        Καλή όρεξη!
+        Κατερίνα
+
+# The unit test: new sentences from the whole unit.
+test:
+    - id: instructions-test-01
+      type: choose
+      prompt: 'Περιμένετε εδώ, παρακαλώ.'
+      choices: ['Attendez ici, s’il vous plaît.', 'Venez ici, s’il vous plaît.', 'Asseyez-vous ici, s’il vous plaît.']
+      answer: 'Attendez ici, s’il vous plaît.'
+
+    - id: instructions-test-02
+      type: choose
+      from: fr
+      prompt: 'N’oublie pas !'
+      choices: ['Μην ξεχάσεις!', 'Δεν ξέχασα!', 'Μην ξεχνάω!']
+      answer: 'Μην ξεχάσεις!'
+
+    - id: instructions-test-03
+      type: gap
+      text: '___ μου, πού είναι το μουσείο;'
+      translation: 'Dites-moi, où est le musée ?'
+      choices: [Πείτε, Πες, Λέω]
+      answers: [Πείτε]
+
+    - id: instructions-test-04
+      type: gap
+      text: 'Μη ___! Το νερό δεν είναι κρύο.'
+      translation: 'N’aie pas peur ! L’eau n’est pas froide.'
+      choices: [φοβάσαι, φοβάμαι]
+      answers: [φοβάσαι]
+
+    - id: instructions-test-05
+      type: listen
+      mode: pick
+      text: 'Κλείστε την πόρτα, παρακαλώ.'
+      translation: 'Fermez la porte, s’il vous plaît.'
+      choices: ['Κλείστε την πόρτα, παρακαλώ.', 'Ανοίξτε την πόρτα, παρακαλώ.', 'Κλείσε την πόρτα, σε παρακαλώ.']
+
+    - id: instructions-test-06
+      type: listen
+      mode: type
+      text: Ρίξτε λίγο αλάτι στη σούπα.
+      translation: 'Ajoutez un peu de sel dans la soupe.'
+      answers: ['Ρίξτε λίγο αλάτι [στη|στην] σούπα.']
+
+    - id: instructions-test-07
+      type: translate
+      prompt: 'Φέρτε μας δύο καφέδες, παρακαλώ.'
+      answers:
+          [
+              'Apportez-nous deux cafés, s’il vous plaît.',
+              'Deux cafés, s’il vous plaît.',
+              'Vous pouvez nous apporter deux cafés, s’il vous plaît ?',
+          ]
+
+    - id: instructions-test-08
+      type: translate
+      from: fr
+      prompt: 'Aide-moi, s’il te plaît !'
+      answers: ['Βοήθησέ με, σε παρακαλώ!', 'Σε παρακαλώ, βοήθησέ με!']
+
+    - id: instructions-test-09
+      type: build
+      from: fr
+      prompt: 'Ne t’inquiète pas, tout va bien.'
+      answer: 'Μην ανησυχείς, όλα είναι εντάξει.'
+      answers: ['Μην ανησυχείς, είναι όλα εντάξει.']
+      distractors: [δεν, ανησυχώ]
+
+    - id: instructions-test-10
+      type: translate
+      from: fr
+      prompt: 'Coupe le pain, s’il te plaît.'
+      answers: ['Κόψε το ψωμί, σε παρακαλώ.', 'Σε παρακαλώ, κόψε το ψωμί.']
