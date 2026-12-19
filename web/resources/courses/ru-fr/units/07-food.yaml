@@ -1,0 +1,522 @@
+id: food
+title: Manger et le café
+description: 'Nommer les aliments et les boissons, dire ce qu’on veut, manger et boire, commander au café et parler des gens qu’on connaît : l’accusatif.'
+cefr: A1
+words:
+    - { text: хлеб, gloss: pain }
+    - { text: молоко́, gloss: lait }
+    - { text: вода́, gloss: eau }
+    - { text: мя́со, gloss: viande }
+    - { text: ко́фе, gloss: café (la boisson) }
+    - { text: я́блоко, gloss: pomme }
+    - { text: карто́шка, gloss: pommes de terre ; patates ; une pomme de terre }
+    - { text: сала́т, gloss: salade }
+    - { text: ка́ша, gloss: kacha ; porridge ; bouillie de céréales }
+    - { text: вку́сный, gloss: bon ; délicieux }
+    - { text: вку́сная, gloss: bonne ; délicieuse (avec un mot féminin), lemma: вку́сный }
+    - { text: вку́сное, gloss: bon ; délicieux (avec un mot neutre), lemma: вку́сный }
+    - { text: вку́сно, gloss: c’est bon ; c’est délicieux }
+    - { text: ммм, gloss: mmm (de plaisir) }
+    - { text: хоте́ть, gloss: vouloir }
+    - { text: хочу́, gloss: je veux, lemma: хоте́ть }
+    - { text: хо́чешь, gloss: tu veux, lemma: хоте́ть }
+    - { text: хо́чет, gloss: il veut ; elle veut, lemma: хоте́ть }
+    - { text: хоти́м, gloss: nous voulons, lemma: хоте́ть }
+    - { text: хоти́те, gloss: vous voulez, lemma: хоте́ть }
+    - { text: хотя́т, gloss: ils veulent ; elles veulent, lemma: хоте́ть }
+    - { text: во́ду, gloss: 'eau (en complément : хочу́ во́ду)', lemma: вода́ }
+    - { text: ка́шу, gloss: kacha ; porridge (en complément), lemma: ка́ша }
+    - { text: карто́шку, gloss: pommes de terre (en complément), lemma: карто́шка }
+    - { text: ры́бу, gloss: poisson (en complément), lemma: ры́ба }
+    - { text: ем, gloss: je mange, lemma: есть }
+    - { text: ешь, gloss: tu manges, lemma: есть }
+    - { text: ест, gloss: il mange ; elle mange, lemma: есть }
+    - { text: еди́м, gloss: nous mangeons, lemma: есть }
+    - { text: еди́те, gloss: vous mangez, lemma: есть }
+    - { text: едя́т, gloss: ils mangent ; elles mangent, lemma: есть }
+    - { text: пить, gloss: boire }
+    - { text: пью, gloss: je bois, lemma: пить }
+    - { text: пьёшь, gloss: tu bois, lemma: пить }
+    - { text: пьёт, gloss: il boit ; elle boit, lemma: пить }
+    - { text: пьём, gloss: nous buvons, lemma: пить }
+    - { text: пьёте, gloss: vous buvez, lemma: пить }
+    - { text: пьют, gloss: ils boivent ; elles boivent, lemma: пить }
+    - { text: ча́сто, gloss: souvent }
+    - { text: да́йте, gloss: donnez (poli), lemma: дать }
+    - { text: дать, gloss: donner }
+    - { text: счёт, gloss: l’addition ; la note }
+    - { text: официа́нт, gloss: serveur }
+    - { text: официа́нтка, gloss: serveuse }
+    - { text: официа́нтку, gloss: serveuse (en complément), lemma: официа́нтка }
+    - { text: блины́, gloss: crêpes ; blinis }
+    - { text: ча́шка, gloss: tasse }
+    - { text: ча́шку, gloss: tasse (en complément), lemma: ча́шка }
+    - { text: стака́н, gloss: verre (pour boire) }
+    - { text: прия́тного аппети́та, gloss: bon appétit }
+    - { text: коне́чно, gloss: bien sûr }
+    - { text: знать, gloss: savoir ; connaître }
+    - { text: зна́ю, gloss: je sais ; je connais, lemma: знать }
+    - { text: зна́ешь, gloss: tu sais ; tu connais, lemma: знать }
+    - { text: зна́ет, gloss: il sait ; elle connaît, lemma: знать }
+    - { text: ви́деть, gloss: voir }
+    - { text: ви́жу, gloss: je vois, lemma: ви́деть }
+    - { text: ви́дишь, gloss: tu vois, lemma: ви́деть }
+    - { text: ви́дит, gloss: il voit ; elle voit, lemma: ви́деть }
+    - { text: их, gloss: les (complément) ; leur ; leurs }
+    - { text: друг, gloss: 'ami (un homme, ou n’importe qui)' }
+    - { text: дру́га, gloss: ami (en complément), lemma: друг }
+    - { text: подру́га, gloss: amie }
+    - { text: подру́гу, gloss: amie (en complément), lemma: подру́га }
+    - { text: ма́му, gloss: maman (en complément), lemma: ма́ма }
+    - { text: сестру́, gloss: sœur (en complément), lemma: сестра́ }
+    - { text: му́жа, gloss: mari (en complément), lemma: муж }
+    - { text: па́пу, gloss: papa (en complément), lemma: па́па }
+    - { text: ба́бушку, gloss: grand-mère (en complément), lemma: ба́бушка }
+    - { text: зна́ете, gloss: vous savez ; vous connaissez, lemma: знать }
+    - { text: зна́ют, gloss: ils savent ; ils connaissent, lemma: знать }
+lessons:
+    - id: food-words
+      title: Le pain, le lait et l’eau
+      tip: 'Ко́фе est masculin, comme « le café », bien qu’il se termine en -е, et il ne change jamais : вку́сный ко́фе. Вку́сный, « bon », « délicieux », se dit de ce qui a bon goût et s’accorde comme tout adjectif : вку́сный хлеб, вку́сная ка́ша, вку́сное молоко́. Вку́сно tout seul veut dire « c’est bon ! ». Ка́ша est une bouillie de céréales, sarrasin ou flocons d’avoine, très courante au petit déjeuner.'
+      words: [хлеб, молоко́, вода́, мя́со, ко́фе, я́блоко, карто́шка, сала́т, ка́ша, вку́сный, вку́сная, вку́сное, вку́сно, ммм]
+      exercises:
+          - id: food-words-01
+            type: match
+            pairs:
+                - [хлеб, pain]
+                - [молоко́, lait]
+                - [вода́, eau]
+                - [мя́со, viande]
+                - [я́блоко, pomme]
+          - id: food-words-02
+            type: choose
+            prompt: Карто́шка
+            choices: [pommes de terre, porridge, salade]
+            answer: pommes de terre
+          - id: food-words-03
+            type: choose
+            from: fr
+            prompt: Café
+            choices: [ко́фе, ка́ша, сок]
+            answer: ко́фе
+          - id: food-words-04
+            type: gap
+            text: Како́й ___ хлеб!
+            translation: Que ce pain est bon !
+            choices: [вку́сный, вку́сная, вку́сное]
+            answers: [вку́сный]
+          - id: food-words-05
+            type: gap
+            text: Ка́ша о́чень ___.
+            translation: Le porridge est très bon.
+            choices: [вку́сная, вку́сный, вку́сно]
+            answers: [вку́сная]
+          - id: food-words-06
+            type: translate
+            prompt: Мя́со вку́сное, а сала́т нет.
+            answers: ['La viande est [bonne|délicieuse], [mais|et] la salade [non|pas|ne l’est pas|n’est pas bonne].']
+          - id: food-words-07
+            type: translate
+            from: fr
+            prompt: Voici l’eau.
+            answers: [Вот вода́.]
+          - id: food-words-08
+            type: build
+            from: fr
+            prompt: La pomme est très bonne.
+            answer: Я́блоко о́чень вку́сное.
+            distractors: [вку́сный, вку́сная]
+          - id: food-words-09
+            type: listen
+            mode: pick
+            text: Молоко́ на столе́.
+            translation: Le lait est sur la table.
+            choices: [Молоко́ на столе́., Мя́со на столе́., Молоко́ в шкафу́.]
+          - { id: food-words-10, type: listen, mode: type, text: 'Ммм, вку́сно!', translation: 'Mmm, c’est bon !' }
+          - id: food-words-11
+            type: choose
+            from: fr
+            prompt: Le café est bon.
+            choices: [Ко́фе вку́сный., Ко́фе вку́сное., Ко́фе вку́сная.]
+            answer: Ко́фе вку́сный.
+          - { id: food-words-12, type: speak, text: Како́й вку́сный сала́т!, translation: Quelle bonne salade ! }
+    - id: want
+      title: Je veux de l’eau
+      tip: 'Ce qu’on veut, mange, voit ou aime est le complément d’objet du verbe, et se met à l’accusatif. Les noms féminins changent -а en -у et -я en -ю : вода́, я хочу́ во́ду. Les choses masculines et les noms neutres ne changent pas : я хочу́ чай, я хочу́ молоко́. Et pas d’article partitif : « de l’eau », « du thé » se disent simplement во́ду, чай. Хоте́ть, « vouloir », est irrégulier : хочу́, хо́чешь, хо́чет, хоти́м, хоти́те, хотя́т.'
+      words: [хоте́ть, хочу́, хо́чешь, хо́чет, хоти́м, хоти́те, хотя́т, во́ду, ка́шу, карто́шку, ры́бу]
+      exercises:
+          - id: want-01
+            type: match
+            pairs:
+                - [хочу́, je veux]
+                - [хо́чешь, tu veux]
+                - [хоти́м, nous voulons]
+                - [хотя́т, ils veulent]
+          - id: want-02
+            type: choose
+            prompt: Я хочу́ во́ду.
+            choices: [Je veux de l’eau., J’ai de l’eau., Voici l’eau.]
+            answer: Je veux de l’eau.
+          - id: want-03
+            type: gap
+            text: Ты хо́чешь ___?
+            translation: Tu veux du poisson ?
+            choices: [ры́бу, ры́ба]
+            answers: [ры́бу]
+          - id: want-04
+            type: gap
+            text: Де́ти хотя́т ___.
+            translation: Les enfants veulent du porridge.
+            choices: [ка́шу, ка́ша]
+            answers: [ка́шу]
+          - id: want-05
+            type: gap
+            text: Вы ___ ко́фе?
+            translation: Vous voulez du café ?
+            choices: [хоти́те, хо́чешь, хотя́т]
+            answers: [хоти́те]
+          - id: want-06
+            type: translate
+            prompt: Па́па хо́чет мя́со и карто́шку.
+            answers:
+                [
+                    '[Papa|Mon père] veut de la viande et des pommes de terre.',
+                    '[Papa|Mon père] veut de la viande et des patates.',
+                ]
+          - id: want-07
+            type: translate
+            from: fr
+            prompt: Je veux de l’eau et du pain.
+            answers: [Я хочу́ во́ду и хлеб., Я хочу́ хлеб и во́ду.]
+          - id: want-08
+            type: build
+            from: fr
+            prompt: Nous voulons du poisson.
+            answer: Мы хоти́м ры́бу.
+            distractors: [ры́ба, хотя́т]
+          - id: want-09
+            type: listen
+            mode: pick
+            text: Она́ хо́чет чай.
+            translation: Elle veut du thé.
+            choices: [Она́ хо́чет чай., Она́ хо́чет сок., Он хо́чет чай.]
+          - { id: want-10, type: listen, mode: type, text: 'Что ты хо́чешь?', translation: 'Qu’est-ce que tu veux ?' }
+          - id: want-11
+            type: choose
+            from: fr
+            prompt: Vous voulez des pommes de terre ?
+            choices: ['Вы хоти́те карто́шку?', 'Вы хоти́те карто́шка?', 'Ты хо́чешь карто́шку?']
+            answer: Вы хоти́те карто́шку?
+          - { id: want-12, type: speak, text: Я хочу́ ко́фе., translation: Je veux un café. }
+    - id: eat-drink
+      title: Manger et boire
+      tip: 'Есть, « manger », est irrégulier : я ем, ты ешь, он ест, мы еди́м, вы еди́те, они́ едя́т. Пить, « boire », donne я пью, ты пьёшь, он пьёт, мы пьём, вы пьёте, они́ пьют. Есть veut aussi dire « il y a » : le contexte vous dit lequel.'
+      words: [ем, ешь, ест, еди́м, еди́те, едя́т, пить, пью, пьёшь, пьёт, пьём, пьёте, пьют, ча́сто]
+      exercises:
+          - id: eat-drink-01
+            type: match
+            pairs:
+                - [ем, je mange]
+                - [пью, je bois]
+                - [ест, elle mange]
+                - [пьют, ils boivent]
+                - [ча́сто, souvent]
+          - id: eat-drink-02
+            type: choose
+            prompt: Что ты пьёшь?
+            choices: ['Qu’est-ce que tu bois ?', 'Qu’est-ce que tu manges ?', 'Qu’est-ce que tu veux ?']
+            answer: Qu’est-ce que tu bois ?
+          - id: eat-drink-03
+            type: gap
+            text: Я не ___ мя́со.
+            translation: Je ne mange pas de viande.
+            choices: [ем, ест, ешь]
+            answers: [ем]
+          - id: eat-drink-04
+            type: gap
+            text: Мы ___ чай.
+            translation: Nous buvons du thé.
+            choices: [пьём, пьёт, пьют]
+            answers: [пьём]
+          - id: eat-drink-05
+            type: gap
+            text: Кот ___ ры́бу.
+            translation: Le chat mange du poisson.
+            choices: [ест, ем, едя́т]
+            answers: [ест]
+          - id: eat-drink-06
+            type: translate
+            prompt: Что вы еди́те?
+            answers: ['Qu’est-ce que vous mangez ?', 'Que mangez-vous ?', 'Vous mangez quoi ?']
+          - id: eat-drink-07
+            type: translate
+            from: fr
+            prompt: Mon grand-père boit souvent du café.
+            answers: [Мой де́душка ча́сто пьёт ко́фе., Де́душка ча́сто пьёт ко́фе.]
+          - id: eat-drink-08
+            type: build
+            from: fr
+            prompt: Tu manges du poisson ?
+            answer: Ты ешь ры́бу?
+            distractors: [ест, ры́ба]
+          - id: eat-drink-09
+            type: listen
+            mode: pick
+            text: Они́ пьют сок.
+            translation: Ils boivent du jus.
+            choices: [Они́ пьют сок., Они́ пьют чай., Они́ едя́т суп.]
+          - {
+                id: eat-drink-10,
+                type: listen,
+                mode: type,
+                text: Мы ча́сто еди́м ка́шу.,
+                translation: Nous mangeons souvent du porridge.,
+            }
+          - id: eat-drink-11
+            type: translate
+            prompt: Де́ти едя́т суп, а роди́тели пьют ко́фе.
+            answers: ['Les enfants mangent de la soupe, [et|tandis que|alors que] les parents boivent du café.']
+          - {
+                id: eat-drink-12,
+                type: speak,
+                text: Я ем хлеб и пью молоко́.,
+                translation: Je mange du pain et je bois du lait.,
+            }
+    - id: cafe
+      title: Au café
+      tip: 'Pour commander, nommez ce que vous voulez après мне, « pour moi » : Мне ко́фе, пожа́луйста, « un café pour moi, s’il vous plaît ». Да́йте, « donnez », est poli avec пожа́луйста : Да́йте, пожа́луйста, меню́. Avant un repas, les Russes se souhaitent Прия́тного аппети́та!, notre « bon appétit ». Блины́ sont de grandes crêpes fines, plus proches de nos crêpes que des petits blinis épais des apéritifs.'
+      words:
+          [
+              да́йте,
+              дать,
+              счёт,
+              официа́нт,
+              официа́нтка,
+              официа́нтку,
+              блины́,
+              ча́шка,
+              ча́шку,
+              стака́н,
+              прия́тного аппети́та,
+              коне́чно,
+          ]
+      exercises:
+          - id: cafe-01
+            type: match
+            pairs:
+                - [счёт, l’addition]
+                - [официа́нт, serveur]
+                - [ча́шка, tasse]
+                - [стака́н, verre]
+                - [блины́, crêpes]
+          - id: cafe-02
+            type: choose
+            prompt: Прия́тного аппети́та!
+            choices: [Bon appétit !, Merci beaucoup !, Bonsoir !]
+            answer: Bon appétit !
+          - id: cafe-03
+            type: choose
+            from: fr
+            prompt: L’addition, s’il vous plaît.
+            choices: ['Счёт, пожа́луйста.', 'Меню́, пожа́луйста.', 'Да́йте, пожа́луйста.']
+            answer: Счёт, пожа́луйста.
+          - id: cafe-04
+            type: gap
+            text: Мне ___ ко́фе, пожа́луйста.
+            translation: Une tasse de café pour moi, s’il vous plaît.
+            choices: [ча́шку, ча́шка]
+            answers: [ча́шку]
+          - id: cafe-05
+            type: translate
+            prompt: Мне блины́ и чай, пожа́луйста.
+            answers:
+                [
+                    '[Pour moi|Je voudrais|Je vais prendre|Je prendrai], des [crêpes|blinis] et un thé, s’il vous plaît.',
+                    'Des [crêpes|blinis] et un thé pour moi, s’il vous plaît.',
+                    '[Pour moi|Je voudrais] des [crêpes|blinis] et du thé, s’il vous plaît.',
+                ]
+          - id: cafe-06
+            type: translate
+            from: fr
+            prompt: Donnez-moi la carte, s’il vous plaît.
+            answers: ['Да́йте, пожа́луйста, меню́.', 'Да́йте меню́, пожа́луйста.', 'Меню́, пожа́луйста.']
+          - id: cafe-07
+            type: build
+            from: fr
+            prompt: Bien sûr, voici la carte.
+            answer: Коне́чно, вот меню́.
+            distractors: [счёт, да́йте]
+          - id: cafe-08
+            type: listen
+            mode: pick
+            text: Мне ко́фе и блины́, пожа́луйста.
+            translation: Un café et des crêpes pour moi, s’il vous plaît.
+            choices: ['Мне ко́фе и блины́, пожа́луйста.', 'Мне чай и блины́, пожа́луйста.', 'Мне ко́фе и сала́т, пожа́луйста.']
+          - {
+                id: cafe-09,
+                type: listen,
+                mode: type,
+                text: 'Официа́нтка, счёт, пожа́луйста!',
+                translation: 'Madame, l’addition, s’il vous plaît !',
+            }
+          - id: cafe-10
+            type: translate
+            from: fr
+            prompt: Une salade pour moi, s’il vous plaît.
+            answers: ['Мне сала́т, пожа́луйста.']
+          - { id: cafe-11, type: speak, text: 'Да́йте, пожа́луйста, счёт.', translation: 'L’addition, s’il vous plaît.' }
+    - id: people-object
+      title: Je t’aime
+      tip: 'Les personnes et les animaux sont « animés » : au masculin, ils prennent -а ou -я à l’accusatif, я ви́жу бра́та, « je vois mon frère ». Au féminin, ils changent comme les choses : я люблю́ ма́му. Les pronoms : меня́, тебя́, его́, её, нас, вас, их. Comme en français, le pronom se place volontiers avant le verbe : Я тебя́ люблю́, « je t’aime ». Знать, c’est à la fois « savoir » et « connaître ».'
+      words:
+          [
+              знать,
+              зна́ю,
+              зна́ешь,
+              зна́ет,
+              ви́деть,
+              ви́жу,
+              ви́дишь,
+              ви́дит,
+              их,
+              друг,
+              дру́га,
+              подру́га,
+              подру́гу,
+              ма́му,
+              сестру́,
+              му́жа,
+              па́пу,
+              ба́бушку,
+              зна́ете,
+              зна́ют,
+          ]
+      exercises:
+          - id: people-object-01
+            type: match
+            pairs:
+                - [зна́ю, je sais]
+                - [ви́жу, je vois]
+                - [друг, ami]
+                - [подру́га, amie]
+          - id: people-object-02
+            type: choose
+            prompt: Я тебя́ люблю́.
+            choices: [Je t’aime., Tu m’aimes., Je te connais.]
+            answer: Je t’aime.
+          - id: people-object-03
+            type: gap
+            text: Ты зна́ешь ___?
+            translation: Tu connais Ivan ?
+            choices: [Ива́на, Ива́н]
+            answers: [Ива́на]
+          - id: people-object-04
+            type: gap
+            text: Я ви́жу ___.
+            translation: Je vois ma sœur.
+            choices: [сестру́, сестра́]
+            answers: [сестру́]
+          - id: people-object-05
+            type: gap
+            text: Ма́ма лю́бит ___.
+            translation: Maman l’aime.
+            choices: [его́, он]
+            answers: [его́]
+          - id: people-object-06
+            type: gap
+            text: Она́ лю́бит ___.
+            translation: Elle aime son mari.
+            choices: [му́жа, муж]
+            answers: [му́жа]
+          - id: people-object-07
+            type: translate
+            prompt: Я зна́ю его́, но не зна́ю её.
+            answers: ['Je le connais, mais je ne la connais pas.', 'Je le connais, mais pas elle.']
+          - id: people-object-08
+            type: translate
+            from: fr
+            prompt: Vous connaissez Anna ?
+            answers: ['Вы зна́ете А́нну?']
+            reject: [А́нна, А́нны]
+          - id: people-object-09
+            type: build
+            from: fr
+            prompt: Nous aimons notre grand-mère.
+            answer: Мы лю́бим ба́бушку.
+            distractors: [ба́бушка, лю́бят]
+          - id: people-object-10
+            type: listen
+            mode: pick
+            text: Я ви́жу дру́га.
+            translation: Je vois mon ami.
+            choices: [Я ви́жу дру́га., Я ви́жу подру́гу., Я зна́ю дру́га.]
+          - { id: people-object-11, type: listen, mode: type, text: Они́ зна́ют нас., translation: Ils nous connaissent. }
+          - id: people-object-12
+            type: translate
+            prompt: Ты ви́дишь А́нну?
+            answers: ['Tu vois Anna ?']
+          - { id: people-object-13, type: speak, text: Я люблю́ ма́му и па́пу., translation: J’aime maman et papa. }
+reading:
+    title: В кафе́
+    text: |
+        Сейча́с ве́чер. А́нна и её друг Ива́н в кафе́.
+        Официа́нтка: До́брый ве́чер! Вот меню́.
+        Ива́н: Спаси́бо. А́нна, что ты хо́чешь?
+        А́нна: Я не ем мя́со. Я хочу́ ры́бу и сала́т.
+        Ива́н: А я хочу́ мя́со и карто́шку. Ты пьёшь ко́фе?
+        А́нна: Нет, сейча́с я не хочу́ ко́фе. Мне чай, пожа́луйста.
+        Ива́н: Мне то́же чай. И блины́!
+        Официа́нтка: Коне́чно. Прия́тного аппети́та!
+        А́нна: Ммм, ры́ба о́чень вку́сная!
+        Ива́н: Мя́со то́же вку́сное. А́нна, ты зна́ешь О́льгу? Она́ здесь, в кафе́. Я её ви́жу!
+        А́нна: Да, я её зна́ю. О́льга — моя́ подру́га. Приве́т, О́льга!
+        Ива́н: Официа́нтка, счёт, пожа́луйста!
+test:
+    - id: food-test-01
+      type: choose
+      prompt: Мы пьём ко́фе.
+      choices: [Nous buvons du café., Nous voulons du café., Nous mangeons du porridge.]
+      answer: Nous buvons du café.
+    - id: food-test-02
+      type: choose
+      from: fr
+      prompt: Tu la connais ?
+      choices: ['Ты зна́ешь её?', 'Ты зна́ешь она́?', 'Вы зна́ете её?']
+      answer: Ты зна́ешь её?
+    - id: food-test-03
+      type: gap
+      text: Я хочу́ ___.
+      translation: Je veux de l’eau.
+      choices: [во́ду, вода́]
+      answers: [во́ду]
+    - id: food-test-04
+      type: listen
+      mode: pick
+      text: Да́йте, пожа́луйста, меню́.
+      translation: La carte, s’il vous plaît.
+      choices: ['Да́йте, пожа́луйста, меню́.', 'Да́йте, пожа́луйста, счёт.', 'Да́йте, пожа́луйста, во́ду.']
+    - id: food-test-05
+      type: translate
+      prompt: Мой муж не ест мя́со.
+      answers: [Mon mari ne mange pas de viande.]
+    - id: food-test-06
+      type: build
+      from: fr
+      prompt: Mon ami boit du lait.
+      answer: Мой друг пьёт молоко́.
+      distractors: [пьют, дру́га]
+    - id: food-test-07
+      type: translate
+      from: fr
+      prompt: Je vois une serveuse.
+      answers: [Я ви́жу официа́нтку.]
+      reject: [официа́нтки]
+    - { id: food-test-08, type: listen, mode: type, text: 'Ты хо́чешь блины́?', translation: 'Tu veux des crêpes ?' }
+    - id: food-test-09
+      type: translate
+      prompt: Официа́нт, мне ча́шку ко́фе, пожа́луйста.
+      answers:
+          [
+              '[Garçon|Monsieur|S’il vous plaît], une tasse de café [pour moi|], s’il vous plaît.',
+              '[Monsieur|S’il vous plaît], je voudrais une tasse de café[, s’il vous plaît|].',
+          ]
