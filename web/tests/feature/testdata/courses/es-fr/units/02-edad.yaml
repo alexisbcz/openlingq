@@ -13,7 +13,7 @@ words:
 lessons:
     - id: anos
       title: Quel âge as-tu ?
-      tip: "En espagnol, on « a » des années comme en français : tengo veintidós años."
+      tip: 'En espagnol, on « a » des années comme en français : tengo veintidós años.'
       words: [tienes, años, cuántos, tres, veintidós, y, tú]
       exercises:
           - { id: anos-01, type: translate, from: es, prompt: Tengo veintidós años., answers: [J’ai vingt-deux ans.] }
@@ -21,12 +21,19 @@ lessons:
             type: translate
             from: es
             prompt: ¿Cuántos años tienes?
-            answers: ["Quel âge as-tu ?", "Tu as quel âge ?", "Quel âge est-ce que tu as ?"]
+            answers: ['Quel âge as-tu ?', 'Tu as quel âge ?', 'Quel âge est-ce que tu as ?']
           - { id: anos-03, type: translate, from: fr, prompt: J’ai trois ans., answers: [Tengo tres años.] }
           - { id: anos-04, type: choose, prompt: tres, choices: [trois, vingt-deux, ans], answer: trois }
           - { id: anos-05, type: gap, text: Tengo ___ años., translation: J’ai vingt-deux ans., answers: [veintidós] }
-          - { id: anos-06, type: build, from: fr, prompt: Tu as trois ans., answer: Tienes tres años., distractors: [tengo] }
-          - { id: anos-07, type: listen, mode: type, text: "¿Cuántos años tienes?", translation: "Quel âge as-tu ?" }
+          - {
+                id: anos-06,
+                type: build,
+                from: fr,
+                prompt: Tu as trois ans.,
+                answer: Tienes tres años.,
+                distractors: [tengo],
+            }
+          - { id: anos-07, type: listen, mode: type, text: '¿Cuántos años tienes?', translation: 'Quel âge as-tu ?' }
           - { id: anos-08, type: match, pairs: [[tres, trois], [veintidós, vingt-deux], [años, ans]] }
 reading:
     title: ¿Cuántos años tienes?

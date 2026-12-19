@@ -16,16 +16,23 @@ words:
 lessons:
     - id: saluti
       title: ¿Cómo estás?
-      tip: "En italiano, una pregunta no se abre con ¿: Come stai? Y la h de ho no se pronuncia, como en español."
+      tip: 'En italiano, una pregunta no se abre con ¿: Come stai? Y la h de ho no se pronuncia, como en español.'
       words: [ciao, grazie, bene, come, stai, stare, ho, avere, anni, ventidue]
       exercises:
           - { id: saluti-01, type: choose, prompt: Ciao, choices: [Hola, Gracias], answer: Hola }
-          - { id: saluti-02, type: translate, from: it, prompt: "Come stai?", answers: ["¿Cómo estás?", "¿Qué tal?"] }
+          - { id: saluti-02, type: translate, from: it, prompt: 'Come stai?', answers: ['¿Cómo estás?', '¿Qué tal?'] }
           - { id: saluti-03, type: translate, from: it, prompt: Ho ventidue anni., answers: [Tengo veintidós años.] }
-          - { id: saluti-04, type: translate, from: es, prompt: "¡Gracias!", answers: ["Grazie!"] }
+          - { id: saluti-04, type: translate, from: es, prompt: '¡Gracias!', answers: ['Grazie!'] }
           - { id: saluti-05, type: match, pairs: [[ciao, hola], [grazie, gracias], [bene, bien]] }
           - { id: saluti-06, type: gap, text: Ho ___ anni., translation: Tengo veintidós años., answers: [ventidue] }
-          - { id: saluti-07, type: build, from: es, prompt: "¿Cómo estás?", answer: "Come stai?", distractors: [grazie] }
+          - {
+                id: saluti-07,
+                type: build,
+                from: es,
+                prompt: '¿Cómo estás?',
+                answer: 'Come stai?',
+                distractors: [grazie],
+            }
           - { id: saluti-08, type: speak, text: Grazie., translation: Gracias. }
           - { id: saluti-09, type: listen, mode: pick, text: Ciao., translation: Hola., choices: [Ciao., Grazie.] }
 reading:

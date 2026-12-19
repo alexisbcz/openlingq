@@ -3,7 +3,7 @@ title: Premiers mots
 description: Saluer, remercier et demander de l’eau.
 cefr: A1
 words:
-    - { text: hola, gloss: "bonjour, salut" }
+    - { text: hola, gloss: 'bonjour, salut' }
     - { text: buenos días, gloss: bonjour (le matin) }
     - { text: gracias, gloss: merci }
     - { text: adiós, gloss: au revoir }
@@ -13,16 +13,30 @@ words:
 lessons:
     - id: saludos
       title: Bonjour et merci
-      tip: "Hola se dit à toute heure, buenos días le matin. Une question s’ouvre par ¿ et une exclamation par ¡ : ¡Hola !"
+      tip: 'Hola se dit à toute heure, buenos días le matin. Une question s’ouvre par ¿ et une exclamation par ¡ : ¡Hola !'
       words: [hola, buenos días, gracias, adiós, tengo, tener, agua]
       exercises:
           - { id: saludos-01, type: choose, prompt: Hola, choices: [Bonjour, Merci, Au revoir], answer: Bonjour }
-          - { id: saludos-02, type: translate, from: es, prompt: "¡Hola, Ana!", answers: ["[Bonjour|Salut], Ana !"] }
+          - { id: saludos-02, type: translate, from: es, prompt: '¡Hola, Ana!', answers: ['[Bonjour|Salut], Ana !'] }
           - { id: saludos-03, type: translate, from: es, prompt: Tengo agua., answers: [J’ai de l’eau.] }
-          - { id: saludos-04, type: build, from: fr, prompt: "Bonjour, Luis.", answer: "Hola, Luis.", distractors: [adiós] }
+          - {
+                id: saludos-04,
+                type: build,
+                from: fr,
+                prompt: 'Bonjour, Luis.',
+                answer: 'Hola, Luis.',
+                distractors: [adiós],
+            }
           - { id: saludos-05, type: match, pairs: [[hola, bonjour], [gracias, merci], [adiós, au revoir]] }
-          - { id: saludos-06, type: gap, text: "___, Ana.", translation: "Merci, Ana.", answers: [Gracias] }
-          - { id: saludos-07, type: listen, mode: pick, text: Buenos días., translation: Bonjour., choices: [Buenos días., Adiós.] }
+          - { id: saludos-06, type: gap, text: '___, Ana.', translation: 'Merci, Ana.', answers: [Gracias] }
+          - {
+                id: saludos-07,
+                type: listen,
+                mode: pick,
+                text: Buenos días.,
+                translation: Bonjour.,
+                choices: [Buenos días., Adiós.],
+            }
           - { id: saludos-08, type: speak, text: Gracias., translation: Merci. }
           - { id: saludos-09, type: translate, from: fr, prompt: J’ai de l’eau., answers: [Tengo agua.] }
 reading:
