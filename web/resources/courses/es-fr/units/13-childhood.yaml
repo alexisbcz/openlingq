@@ -1,0 +1,898 @@
+id: childhood
+title: Quand j’étais petit
+description: 'Parler de votre enfance, dire ce que vous faisiez autrefois et décrire les gens et les lieux tels qu’ils étaient, avec l’imparfait.'
+cefr: B1
+
+words:
+    # Lesson child
+    - { text: niño, gloss: enfant ; garçon }
+    - { text: niña, gloss: enfant ; fille ; petite fille, lemma: niño }
+    - { text: niños, gloss: enfants ; garçons, lemma: niño }
+    - { text: infancia, gloss: enfance }
+    - { text: pueblo, gloss: village ; petite ville ; peuple }
+    - { text: colegio, gloss: école (primaire) ; collège }
+    - { text: cuando, gloss: quand ; lorsque (hors question) }
+    - {
+          text: era,
+          gloss: j’étais ; il était ; elle était ; c’était (comment était quelqu’un ou quelque chose),
+          lemma: ser,
+      }
+    - { text: eras, gloss: tu étais, lemma: ser }
+    - { text: éramos, gloss: nous étions, lemma: ser }
+    - { text: eran, gloss: ils étaient ; elles étaient ; vous étiez (ustedes), lemma: ser }
+    - { text: de pequeño, gloss: petit ; quand j’étais petit }
+    - { text: de pequeña, gloss: petite ; quand j’étais petite }
+    - { text: de niño, gloss: enfant ; quand j’étais enfant (d’un garçon) }
+    - { text: de niña, gloss: enfant ; quand j’étais enfant (d’une fille) }
+    - { text: feliz, gloss: heureux ; heureuse }
+    - { text: felices, gloss: heureux ; heureuses (au pluriel), lemma: feliz }
+    - { text: nacer, gloss: naître }
+    - { text: nací, gloss: je suis né ; je suis née, lemma: nacer }
+    - { text: naciste, gloss: tu es né ; tu es née, lemma: nacer }
+    - { text: nació, gloss: il est né ; elle est née ; vous êtes né (usted), lemma: nacer }
+    - { text: recordar, gloss: se souvenir de ; se rappeler }
+    - { text: recuerdo, gloss: je me souviens ; souvenir, lemma: recordar }
+    - { text: recuerdas, gloss: tu te souviens, lemma: recordar }
+
+    # Lesson used-to-ar
+    - { text: jugaba, gloss: je jouais ; il jouait ; elle jouait, lemma: jugar }
+    - { text: jugabas, gloss: tu jouais, lemma: jugar }
+    - { text: jugábamos, gloss: nous jouions, lemma: jugar }
+    - { text: jugaban, gloss: ils jouaient ; elles jouaient, lemma: jugar }
+    - { text: estaba, gloss: 'j’étais ; il était ; elle était (où ou comment, à ce moment-là)', lemma: estar }
+    - { text: estabas, gloss: tu étais, lemma: estar }
+    - { text: estábamos, gloss: nous étions, lemma: estar }
+    - { text: estaban, gloss: ils étaient ; elles étaient ; vous étiez (ustedes), lemma: estar }
+    - { text: hablaba, gloss: je parlais ; il parlait ; elle parlait, lemma: hablar }
+    - { text: hablábamos, gloss: nous parlions, lemma: hablar }
+    - { text: trabajaban, gloss: ils travaillaient ; elles travaillaient, lemma: trabajar }
+    - { text: trabajaba, gloss: je travaillais ; il travaillait ; elle travaillait, lemma: trabajar }
+    - { text: pasaba, gloss: je passais (du temps) ; ça se passait, lemma: pasar }
+    - { text: pasabas, gloss: tu passais (du temps), lemma: pasar }
+    - { text: pasábamos, gloss: nous passions (du temps), lemma: pasar }
+    - { text: pasaban, gloss: ils passaient ; elles passaient (du temps), lemma: pasar }
+    - { text: cantaba, gloss: je chantais ; il chantait ; elle chantait, lemma: cantar }
+    - { text: cantábamos, gloss: nous chantions, lemma: cantar }
+    - { text: tocaba, gloss: je jouais ; il jouait (d’un instrument), lemma: tocar }
+    - { text: cocinar, gloss: cuisiner ; faire la cuisine }
+    - { text: cocinaba, gloss: je cuisinais ; il cuisinait ; elle faisait la cuisine, lemma: cocinar }
+    - { text: cenábamos, gloss: nous dînions, lemma: cenar }
+    - { text: primo, gloss: cousin }
+    - { text: prima, gloss: cousine, lemma: primo }
+    - { text: primos, gloss: cousins ; cousins et cousines, lemma: primo }
+    - { text: primas, gloss: cousines, lemma: primo }
+    - { text: veranos, gloss: étés, lemma: verano }
+    - { text: juntos, gloss: ensemble }
+    - { text: juntas, gloss: ensemble (entre femmes ou filles), lemma: juntos }
+    - { text: todas, gloss: toutes ; tous les (devant un nom féminin pluriel), lemma: todos }
+
+    # Lesson used-to-er-ir
+    - { text: vivía, gloss: je vivais ; il vivait ; elle habitait, lemma: vivir }
+    - { text: vivíamos, gloss: nous vivions ; nous habitions, lemma: vivir }
+    - { text: vivían, gloss: ils vivaient ; elles habitaient, lemma: vivir }
+    - { text: tenía, gloss: j’avais ; il avait ; elle avait, lemma: tener }
+    - { text: tenías, gloss: tu avais, lemma: tener }
+    - { text: teníamos, gloss: nous avions, lemma: tener }
+    - { text: tenían, gloss: ils avaient ; elles avaient, lemma: tener }
+    - { text: comíamos, gloss: nous mangions ; nous déjeunions, lemma: comer }
+    - { text: hacía, gloss: je faisais ; il faisait (le temps), lemma: hacer }
+    - { text: había, gloss: 'il y avait (le passé de hay) ; j’avais, il avait (devant un participe : había llegado)' }
+    - { text: quería, gloss: je voulais ; il voulait ; elle voulait, lemma: querer }
+    - { text: querías, gloss: tu voulais, lemma: querer }
+    - { text: podía, gloss: je pouvais ; il pouvait ; elle pouvait, lemma: poder }
+    - { text: podíamos, gloss: nous pouvions ; nous avions le droit de, lemma: poder }
+    - { text: salíamos, gloss: nous sortions, lemma: salir }
+    - { text: muchos, gloss: beaucoup de ; nombreux (devant un nom masculin), lemma: mucho }
+    - { text: árbol, gloss: arbre }
+    - { text: árboles, gloss: arbres, lemma: árbol }
+
+    # Lesson went-saw
+    - { text: iba, gloss: j’allais ; il allait ; elle allait, lemma: ir }
+    - { text: ibas, gloss: tu allais, lemma: ir }
+    - { text: íbamos, gloss: nous allions, lemma: ir }
+    - { text: iban, gloss: ils allaient ; elles allaient, lemma: ir }
+    - { text: veía, gloss: je voyais ; je regardais, lemma: ver }
+    - { text: veíamos, gloss: nous voyions ; nous regardions, lemma: ver }
+    - { text: soler, gloss: avoir l’habitude de }
+    - { text: solía, gloss: j’avais l’habitude de, lemma: soler }
+    - { text: solías, gloss: tu avais l’habitude de, lemma: soler }
+    - { text: solíamos, gloss: nous avions l’habitude de, lemma: soler }
+    - { text: ya no, gloss: ne… plus }
+    - { text: ya, gloss: déjà ; maintenant ; plus (dans ya no) }
+    - { text: todavía, gloss: 'encore ; toujours (pas encore : todavía no)' }
+    - { text: dibujos animados, gloss: dessins animés }
+    - { text: dibujos, gloss: dessins }
+    - { text: animados, gloss: animés ; joyeux }
+    - { text: divertidos, gloss: amusants ; drôles (au masculin pluriel), lemma: divertido }
+    - { text: aburridos, gloss: ennuyeux ; qui s’ennuient (au masculin pluriel), lemma: aburrido }
+    - { text: así que, gloss: donc ; alors }
+    - { text: así, gloss: ainsi ; comme ça }
+    - { text: aquellos, gloss: 'ces (loin dans l’espace ou le temps : ces étés-là)' }
+    - { text: aquel, gloss: 'ce ; cet (loin dans l’espace ou le temps : ce jour-là)' }
+
+    # Lesson describe-past
+    - { text: alto, gloss: grand ; haut ; fort (d’un son) }
+    - { text: alta, gloss: grande ; haute ; forte, lemma: alto }
+    - { text: bajo, gloss: petit (de taille) ; bas }
+    - { text: baja, gloss: petite (de taille) ; basse, lemma: bajo }
+    - { text: rubio, gloss: blond }
+    - { text: rubia, gloss: blonde, lemma: rubio }
+    - { text: moreno, gloss: brun ; mat de peau ; bronzé }
+    - { text: morena, gloss: brune ; mate de peau ; bronzée, lemma: moreno }
+    - { text: delgado, gloss: mince }
+    - { text: delgada, gloss: mince (d’une femme), lemma: delgado }
+    - { text: simpático, gloss: sympathique ; gentil }
+    - { text: simpática, gloss: sympathique ; gentille, lemma: simpático }
+    - { text: simpáticas, gloss: sympathiques ; gentilles (au féminin pluriel), lemma: simpático }
+    - { text: tímido, gloss: timide }
+    - { text: tímida, gloss: timide (d’une femme), lemma: tímido }
+    - { text: serio, gloss: sérieux }
+    - { text: seria, gloss: sérieuse, lemma: serio }
+    - { text: guapo, gloss: beau }
+    - { text: guapa, gloss: belle ; jolie, lemma: guapo }
+    - { text: gafas, gloss: lunettes (en Espagne) }
+    - { text: lentes, gloss: lunettes (en Amérique latine) }
+    - { text: mujer, gloss: femme ; épouse }
+    - { text: hombre, gloss: homme }
+    - { text: parecer, gloss: sembler ; avoir l’air }
+    - { text: parecía, gloss: je semblais ; il avait l’air ; elle semblait, lemma: parecer }
+    - { text: llevaba, gloss: je portais ; il portait ; elle portait, lemma: llevar }
+    - { text: tortilla, gloss: 'omelette (en Espagne : aux pommes de terre) ; tortilla (au Mexique)' }
+    - { text: mundo, gloss: monde }
+    - { text: ni, gloss: ni }
+    - { text: restaurantes, gloss: restaurants, lemma: restaurante }
+    - { text: tiendas, gloss: magasins ; boutiques, lemma: tienda }
+    - { text: en realidad, gloss: en réalité ; en fait }
+    - { text: realidad, gloss: réalité }
+
+lessons:
+    - id: child
+      title: Quand j’étais enfant
+      tip: >-
+          Bonne nouvelle : l’imparfait espagnol s’emploie presque exactement comme le vôtre, pour dire comment
+          étaient les choses et ce qu’on faisait d’habitude. Ser y est irrégulier : era, eras, era, éramos,
+          eran. « Quand j’étais petit » se dit cuando era pequeño, ou plus court de pequeño, sans verbe. Mais
+          « je suis né » est un fait ponctuel : là où le français met le passé composé, l’espagnol met le
+          passé simple, nací en Sevilla.
+      words:
+          [
+              niño,
+              niña,
+              niños,
+              infancia,
+              pueblo,
+              colegio,
+              cuando,
+              era,
+              eras,
+              éramos,
+              eran,
+              de pequeño,
+              de pequeña,
+              de niño,
+              de niña,
+              feliz,
+              felices,
+              nacer,
+              nací,
+              naciste,
+              nació,
+              recordar,
+              recuerdo,
+              recuerdas,
+          ]
+      exercises:
+          - id: child-01
+            type: choose
+            prompt: De pequeña yo era muy feliz.
+            choices:
+                - J’étais très heureuse quand j’étais petite.
+                - Je suis très heureuse avec mon enfant.
+                - J’étais très heureuse l’année dernière.
+            answer: J’étais très heureuse quand j’étais petite.
+
+          - id: child-02
+            type: match
+            pairs:
+                - [niño, enfant]
+                - [pueblo, village]
+                - [colegio, école]
+                - [infancia, enfance]
+                - [nací, je suis né]
+
+          - id: child-03
+            type: gap
+            text: Mis abuelos ___ de un pueblo pequeño.
+            translation: Mes grands-parents venaient d’un petit village.
+            choices: [eran, éramos, era]
+            answers: [eran]
+
+          - id: child-04
+            type: translate
+            from: es
+            prompt: Mi madre nació en un pueblo.
+            answers:
+                - 'Ma mère est née dans [un village|un petit village|une petite ville].'
+
+          - id: child-05
+            type: build
+            from: fr
+            prompt: Nous étions très heureux.
+            answer: Éramos muy felices.
+            distractors: [eran, feliz]
+
+          - id: child-06
+            type: listen
+            mode: type
+            text: Mi colegio era muy grande.
+            translation: Mon école était très grande.
+
+          - id: child-07
+            type: translate
+            from: fr
+            prompt: 'Quand j’étais enfant, j’étais très heureux.'
+            answers:
+                - 'Cuando [yo |]era [niño|niña|pequeño|pequeña], [yo |]era muy feliz.'
+                - 'De [niño|niña|pequeño|pequeña] [yo |]era muy feliz.'
+                - '[Yo |]era muy feliz de [niño|niña|pequeño|pequeña].'
+                - '[Yo |]era muy feliz cuando era [niño|niña|pequeño|pequeña].'
+
+          - id: child-08
+            type: choose
+            from: fr
+            prompt: 'Où est-ce que tu es né ?'
+            choices: ['¿Dónde naciste?', '¿Dónde nació?', '¿Dónde nací?']
+            answer: '¿Dónde naciste?'
+
+          - id: child-09
+            type: translate
+            from: es
+            prompt: '¿Recuerdas tu infancia?'
+            answers:
+                - '[Tu te souviens de|Tu te rappelles|Est-ce que tu te souviens de|Est-ce que tu te rappelles|Te souviens-tu de|Te rappelles-tu] ton enfance ?'
+
+          - id: child-10
+            type: gap
+            text: Mi padre ___ en México.
+            translation: Mon père est né au Mexique.
+            answers: [nació]
+
+          - id: child-11
+            type: translate
+            from: fr
+            prompt: Ma grand-mère était professeure.
+            answers: ['Mi abuela [era|fue] profesora.']
+
+          - id: child-12
+            type: speak
+            text: Recuerdo mi pueblo. Era pequeño y muy bonito.
+            translation: Je me souviens de mon village. Il était petit et très joli.
+
+    - id: used-to-ar
+      title: Nous jouions dans la rue
+      tip: >-
+          L’imparfait des verbes en -ar se termine en -aba, -abas, -aba, -ábamos, -aban : jugaba, jugábamos.
+          Gardez le b (jamais de v) et l’accent écrit de -ábamos. Comme « je jouais » et « il jouait » se
+          prononcent pareil en français, jugaba sert à la fois pour yo et pour él ou ella : ajoutez le pronom
+          quand ce n’est pas clair. Et pour un instrument, « jouer de » se dit tocar : mi abuelo tocaba la
+          guitarra.
+      words:
+          [
+              jugaba,
+              jugabas,
+              jugábamos,
+              jugaban,
+              estaba,
+              estabas,
+              estábamos,
+              estaban,
+              hablaba,
+              hablábamos,
+              trabajaban,
+              trabajaba,
+              pasaba,
+              pasabas,
+              pasábamos,
+              pasaban,
+              cantaba,
+              cantábamos,
+              tocaba,
+              cocinar,
+              cocinaba,
+              cenábamos,
+              primo,
+              prima,
+              primos,
+              primas,
+              veranos,
+              juntos,
+              juntas,
+              todas,
+          ]
+      exercises:
+          - id: used-to-ar-01
+            type: choose
+            prompt: Jugábamos en la calle todas las tardes.
+            choices:
+                - Nous jouions dans la rue tous les après-midi.
+                - Nous avons joué dans la rue hier après-midi.
+                - Nous allons jouer dans la rue cet après-midi.
+            answer: Nous jouions dans la rue tous les après-midi.
+
+          - id: used-to-ar-02
+            type: match
+            pairs:
+                - [jugaba, je jouais]
+                - [estaba, j’étais]
+                - [primo, cousin]
+                - [juntos, ensemble]
+                - [veranos, étés]
+
+          - id: used-to-ar-03
+            type: gap
+            text: 'De niño, ___ al fútbol con mis primos.'
+            translation: 'Quand j’étais petit, je jouais au foot avec mes cousins.'
+            choices: [jugaba, jugábamos, jugaban]
+            answers: [jugaba]
+
+          - id: used-to-ar-04
+            type: translate
+            from: es
+            prompt: Mis padres trabajaban mucho.
+            answers: ['Mes parents travaillaient [beaucoup|dur].']
+
+          - id: used-to-ar-05
+            type: build
+            from: fr
+            prompt: Nous passions les étés au village.
+            answer: Pasábamos los veranos en el pueblo.
+            distractors: [pasaban, la]
+
+          - id: used-to-ar-06
+            type: listen
+            mode: pick
+            text: Mi prima hablaba muy bien inglés.
+            translation: Ma cousine parlait très bien anglais.
+            choices:
+                - Mi prima hablaba muy bien inglés.
+                - Mi prima habla muy bien inglés.
+                - Mi primo hablaba muy bien inglés.
+
+          - id: used-to-ar-07
+            type: translate
+            from: fr
+            prompt: 'Mes cousins et moi, nous étions toujours ensemble.'
+            answers:
+                - Mis primos y yo siempre estábamos juntos.
+                - Mis primos y yo estábamos siempre juntos.
+                - 'Mis primas y yo siempre estábamos [juntas|juntos].'
+                - 'Mis primas y yo estábamos siempre [juntas|juntos].'
+
+          - id: used-to-ar-08
+            type: choose
+            from: fr
+            prompt: 'Où est-ce que tu étais ?'
+            choices: ['¿Dónde estabas?', '¿Dónde estaba?', '¿Dónde estaban?']
+            answer: '¿Dónde estabas?'
+
+          - id: used-to-ar-09
+            type: translate
+            from: es
+            prompt: Mi abuelo cantaba en la cocina.
+            answers:
+                - 'Mon grand-père [chantait|avait l’habitude de chanter] dans la cuisine.'
+
+          - id: used-to-ar-10
+            type: gap
+            text: En verano mi madre no ___.
+            translation: 'En été, ma mère ne travaillait pas.'
+            answers: [trabajaba]
+
+          - id: used-to-ar-11
+            type: translate
+            from: fr
+            prompt: Nous parlions beaucoup.
+            answers: ['[Nosotros |Nosotras |]hablábamos mucho.']
+
+          - id: used-to-ar-12
+            type: translate
+            from: es
+            prompt: '¿Quién cocinaba en tu casa?'
+            answers:
+                - 'Qui [faisait la cuisine|cuisinait] [chez toi|chez vous|à la maison] ?'
+
+          - id: used-to-ar-13
+            type: speak
+            text: Todos los veranos jugaba con mis primos en la calle.
+            translation: 'Tous les étés, je jouais avec mes cousins dans la rue.'
+
+    - id: used-to-er-ir
+      title: Nous vivions dans un petit village
+      tip: >-
+          À l’imparfait, les verbes en -er et en -ir ont les mêmes terminaisons, toutes avec un í accentué :
+          -ía, -ías, -ía, -íamos, -ían. Vivía, tenía, comíamos. Había, « il y avait », est le passé de hay et
+          reste invariable, comme en français : había muchos árboles, « il y avait beaucoup d’arbres ». Ne
+          dites jamais habían árboles.
+      words:
+          [
+              vivía,
+              vivíamos,
+              vivían,
+              tenía,
+              tenías,
+              teníamos,
+              tenían,
+              comíamos,
+              hacía,
+              había,
+              quería,
+              querías,
+              podía,
+              podíamos,
+              salíamos,
+              muchos,
+              árbol,
+              árboles,
+          ]
+      exercises:
+          - id: used-to-er-ir-01
+            type: choose
+            prompt: Teníamos un perro y dos gatos.
+            choices:
+                - Nous avions un chien et deux chats.
+                - Nous avons un chien et deux chats.
+                - Ils avaient un chien et deux chats.
+            answer: Nous avions un chien et deux chats.
+
+          - id: used-to-er-ir-02
+            type: match
+            pairs:
+                - [vivía, je vivais]
+                - [tenía, j’avais]
+                - [había, il y avait]
+                - [podía, je pouvais]
+                - [quería, je voulais]
+
+          - id: used-to-er-ir-03
+            type: gap
+            text: En mi pueblo no ___ cine.
+            translation: 'Dans mon village, il n’y avait pas de cinéma.'
+            choices: [había, hay, era]
+            answers: [había]
+
+          - id: used-to-er-ir-04
+            type: translate
+            from: es
+            prompt: Mi abuela vivía en una casa con jardín.
+            answers: ['Ma grand-mère [vivait|habitait] dans une maison avec [un |]jardin.']
+
+          - id: used-to-er-ir-05
+            type: build
+            from: fr
+            prompt: 'Quand j’étais petit, je voulais être médecin.'
+            answer: 'Cuando era pequeño, quería ser médico.'
+            answers: [Quería ser médico cuando era pequeño.]
+            distractors: [quiero, médica]
+
+          - id: used-to-er-ir-06
+            type: listen
+            mode: type
+            text: En verano hacía mucho calor.
+            translation: 'En été, il faisait très chaud.'
+
+          - id: used-to-er-ir-07
+            type: translate
+            from: fr
+            prompt: 'Le dimanche, nous mangions chez mes grands-parents.'
+            answers:
+                - '[Los domingos|Todos los domingos] comíamos en casa de mis abuelos.'
+                - 'Comíamos en casa de mis abuelos [los domingos|todos los domingos].'
+
+          - id: used-to-er-ir-08
+            type: choose
+            from: fr
+            prompt: 'Tu avais un vélo ?'
+            choices:
+                - '¿Tenías una bicicleta?'
+                - '¿Tenía una bicicleta?'
+                - '¿Tienes una bicicleta?'
+            answer: '¿Tenías una bicicleta?'
+
+          - id: used-to-er-ir-09
+            type: translate
+            from: es
+            prompt: No podíamos salir por la noche.
+            answers:
+                - '[Nous ne pouvions pas|On ne pouvait pas|Nous n’avions pas le droit de|On n’avait pas le droit de] sortir [le soir|la nuit].'
+
+          - id: used-to-er-ir-10
+            type: gap
+            text: Mis primos ___ en Valencia.
+            translation: Mes cousins habitaient à Valencia.
+            answers: [vivían]
+
+          - id: used-to-er-ir-11
+            type: translate
+            from: fr
+            prompt: Il y avait beaucoup d’arbres dans le jardin.
+            answers:
+                - Había muchos árboles en el jardín.
+                - En el jardín había muchos árboles.
+
+          - id: used-to-er-ir-12
+            type: translate
+            from: es
+            prompt: '¿Qué querías ser de pequeño?'
+            answers:
+                - '[Qu’est-ce que tu voulais|Que voulais-tu|Tu voulais] être quand tu étais [petit|enfant] ?'
+                - 'Tu voulais être quoi quand tu étais [petit|enfant] ?'
+
+          - id: used-to-er-ir-13
+            type: speak
+            text: Vivíamos en un pueblo pequeño. Había un parque y muchos árboles.
+            translation: Nous vivions dans un petit village. Il y avait un parc et beaucoup d’arbres.
+
+    - id: went-saw
+      title: Nous allions à la plage
+      tip: >-
+          Trois verbes seulement sont irréguliers à l’imparfait : ser (era), ir (iba, ibas, iba, íbamos, iban)
+          et ver (veía). Soler suivi d’un infinitif correspond à « avoir l’habitude de » : solíamos ir a la
+          playa, « nous avions l’habitude d’aller à la plage ». Ya no, c’est « ne… plus » : ya no vivo allí.
+          Et le « toujours » qui veut dire « encore » se traduit par todavía, pas par siempre : todavía vivo
+          allí, « j’habite toujours là-bas ».
+      words:
+          [
+              iba,
+              ibas,
+              íbamos,
+              iban,
+              veía,
+              veíamos,
+              soler,
+              solía,
+              solías,
+              solíamos,
+              ya no,
+              ya,
+              todavía,
+              dibujos animados,
+              dibujos,
+              animados,
+              divertidos,
+              aburridos,
+              así que,
+              así,
+              aquellos,
+              aquel,
+          ]
+      exercises:
+          - id: went-saw-01
+            type: choose
+            prompt: Ya no vivo en el pueblo.
+            choices:
+                - Je n’habite plus au village.
+                - J’habite toujours au village.
+                - Je n’ai jamais habité au village.
+            answer: Je n’habite plus au village.
+
+          - id: went-saw-02
+            type: match
+            pairs:
+                - [iba, j’allais]
+                - [veía, je regardais]
+                - [ya no, ne… plus]
+                - [todavía, encore]
+                - [así que, donc]
+
+          - id: went-saw-03
+            type: gap
+            text: Los sábados ___ al cine con mi padre.
+            translation: 'Le samedi, j’allais au cinéma avec mon père.'
+            choices: [iba, fui, voy]
+            answers: [iba]
+
+          - id: went-saw-04
+            type: translate
+            from: es
+            prompt: Íbamos a la playa en bicicleta.
+            answers: ['[Nous allions|On allait] à la plage [à vélo|en vélo|à bicyclette].']
+
+          - id: went-saw-05
+            type: build
+            from: fr
+            prompt: Je regardais des dessins animés à la télé.
+            answer: Veía dibujos animados en la tele.
+            distractors: [veo, ves]
+
+          - id: went-saw-06
+            type: listen
+            mode: pick
+            text: '¿Todavía vives en Madrid?'
+            translation: 'Tu habites toujours à Madrid ?'
+            choices:
+                - '¿Todavía vives en Madrid?'
+                - '¿Ya no vives en Madrid?'
+                - '¿Todavía vive en Madrid?'
+
+          - id: went-saw-07
+            type: translate
+            from: fr
+            prompt: Nous allions à l’école à pied.
+            answers: ['[Íbamos|Solíamos ir] [al colegio|a la escuela] a pie.']
+
+          - id: went-saw-08
+            type: choose
+            from: fr
+            prompt: Mes parents travaillent toujours.
+            choices:
+                - Mis padres todavía trabajan.
+                - Mis padres ya no trabajan.
+                - Mis padres todavía trabajaban.
+            answer: Mis padres todavía trabajan.
+
+          - id: went-saw-09
+            type: translate
+            from: es
+            prompt: Mi hermano ya no juega al fútbol.
+            answers: ['Mon frère ne joue plus au [foot|football].']
+
+          - id: went-saw-10
+            type: gap
+            text: 'De niña, ___ ir a casa de mi abuela los domingos.'
+            translation: 'Quand j’étais petite, j’allais d’habitude chez ma grand-mère le dimanche.'
+            answers: [solía]
+
+          - id: went-saw-11
+            type: translate
+            from: fr
+            prompt: 'Où est-ce que tu allais en vacances ?'
+            answers: ['¿[Adónde|A dónde] [ibas|solías ir] de vacaciones?']
+
+          - id: went-saw-12
+            type: translate
+            from: es
+            prompt: Aquellos veranos eran muy divertidos.
+            answers:
+                - 'Ces étés-là étaient très [amusants|drôles|sympas].'
+                - 'Ces étés étaient très [amusants|drôles|sympas].'
+
+          - id: went-saw-13
+            type: speak
+            text: 'Antes íbamos mucho al cine, pero ya no.'
+            translation: 'Avant, nous allions souvent au cinéma, mais plus maintenant.'
+
+    - id: describe-past
+      title: 'Comment était-elle ?'
+      tip: >-
+          L’imparfait sert aussi à décrire, comme en français : era alta, llevaba gafas, « elle portait des
+          lunettes ». Attention : les cheveux sont un singulier en espagnol, el pelo. Tenía el pelo largo,
+          « il avait les cheveux longs ». Pour demander « Comment était-il ? » ou « Il était comment ? »,
+          dites ¿Cómo era?. Et moreno veut dire « brun », ou « bronzé », pas « noir ».
+      words:
+          [
+              alto,
+              alta,
+              bajo,
+              baja,
+              rubio,
+              rubia,
+              moreno,
+              morena,
+              delgado,
+              delgada,
+              simpático,
+              simpática,
+              simpáticas,
+              tímido,
+              tímida,
+              serio,
+              seria,
+              guapo,
+              guapa,
+              gafas,
+              lentes,
+              mujer,
+              hombre,
+              parecer,
+              parecía,
+              llevaba,
+              tortilla,
+              mundo,
+              ni,
+              restaurantes,
+              tiendas,
+              en realidad,
+              realidad,
+          ]
+      exercises:
+          - id: describe-past-01
+            type: choose
+            prompt: Mi abuelo era alto y delgado.
+            choices:
+                - Mon grand-père était grand et mince.
+                - Mon grand-père est grand et mince.
+                - Mon grand-père était petit et mince.
+            answer: Mon grand-père était grand et mince.
+
+          - id: describe-past-02
+            type: match
+            pairs:
+                - [alto, grand]
+                - [bajo, petit]
+                - [rubio, blond]
+                - [simpático, sympathique]
+                - [tímido, timide]
+
+          - id: describe-past-03
+            type: gap
+            text: Mi profesora de inglés era muy ___.
+            translation: Ma prof d’anglais était très sympathique.
+            choices: [simpática, simpático, simpáticas]
+            answers: [simpática]
+
+          - id: describe-past-04
+            type: translate
+            from: es
+            prompt: Tenía el pelo largo y llevaba gafas.
+            answers:
+                - '[Il|Elle] avait les cheveux longs et [il |elle |]portait des lunettes.'
+                - 'J’avais les cheveux longs et [je |]portais des lunettes.'
+
+          - id: describe-past-05
+            type: build
+            from: fr
+            prompt: Elle était blonde et très timide.
+            answer: Era rubia y muy tímida.
+            distractors: [rubio, estaba]
+
+          - id: describe-past-06
+            type: listen
+            mode: type
+            text: Mi vecino era un hombre muy serio.
+            translation: Mon voisin était un homme très sérieux.
+
+          - id: describe-past-07
+            type: translate
+            from: fr
+            prompt: 'Comment était ta grand-mère ?'
+            answers: ['¿Cómo era tu abuela?']
+
+          - id: describe-past-08
+            type: choose
+            from: fr
+            prompt: Il était grand et brun.
+            choices: [Era alto y moreno., Era alta y morena., Es alto y moreno.]
+            answer: Era alto y moreno.
+
+          - id: describe-past-09
+            type: translate
+            from: es
+            prompt: 'De pequeña, Lucía era muy tímida.'
+            answers:
+                - '[Petite|Quand elle était petite|Enfant|Quand elle était enfant], Lucía était très timide.'
+                - 'Lucía était très timide quand elle était [petite|enfant].'
+
+          - id: describe-past-10
+            type: gap
+            text: Mi madre era una ___ muy guapa.
+            translation: Ma mère était une très belle femme.
+            answers: [mujer]
+
+          - id: describe-past-11
+            type: translate
+            from: fr
+            prompt: 'Mon frère était petit, mais maintenant il est très grand.'
+            answers: ['Mi hermano era bajo, pero ahora es muy alto.']
+
+          - id: describe-past-12
+            type: translate
+            from: es
+            prompt: 'Parecía serio, pero en realidad era muy simpático.'
+            answers:
+                - 'Il [avait l’air|semblait|paraissait] sérieux, mais en [réalité|fait] il était très [sympathique|gentil|sympa].'
+                - '[J’avais l’air|Je semblais|Je paraissais] sérieux, mais en [réalité|fait] j’étais très [sympathique|gentil|sympa].'
+
+          - id: describe-past-13
+            type: speak
+            text: 'Mi abuela era baja y morena, y siempre llevaba un vestido negro.'
+            translation: 'Ma grand-mère était petite et brune, et elle portait toujours une robe noire.'
+
+reading:
+    title: Los veranos en el pueblo
+    text: |
+        Cuando era pequeña, pasaba todos los veranos en el pueblo de mis abuelos. El pueblo estaba en la montaña, cerca de Madrid. Era muy pequeño: había una plaza, dos tiendas, un parque y un colegio viejo.
+        Mis abuelos vivían en una casa grande con jardín. En el jardín había muchos árboles, y mi abuelo tenía un perro negro muy simpático.
+        Mi abuela era baja y morena, y siempre llevaba un vestido azul. Cocinaba muy bien: su tortilla era la mejor del mundo. Mi abuelo era alto y parecía muy serio, pero en realidad era muy divertido.
+        Mis primos también iban al pueblo en verano. Éramos seis niños y siempre estábamos juntos. Por la mañana jugábamos en la calle o íbamos al parque en bicicleta. Por la tarde hacía mucho calor y no podíamos salir, así que veíamos dibujos animados en casa de los abuelos.
+        Por la noche cenábamos todos juntos en el jardín. Mi abuelo tocaba la guitarra y nosotros cantábamos. No había cine ni restaurantes, pero nunca estábamos aburridos.
+        Ahora tengo diecinueve años y vivo en Sevilla. Mis abuelos ya no viven en el pueblo: viven en un piso pequeño en Madrid. Pero todavía recuerdo aquellos veranos. ¡Éramos muy felices!
+        ¿Y tú? ¿Dónde pasabas los veranos cuando eras pequeño?
+
+test:
+    - id: childhood-test-01
+      type: choose
+      prompt: 'Cuando era niño, vivía en un pueblo.'
+      choices:
+          - 'Quand j’étais enfant, je vivais dans un village.'
+          - 'Quand j’étais enfant, j’ai visité un village.'
+          - Je vis dans un village avec mon enfant.
+      answer: 'Quand j’étais enfant, je vivais dans un village.'
+
+    - id: childhood-test-02
+      type: gap
+      text: 'De pequeños, mis primos y yo ___ en la calle.'
+      translation: 'Petits, mes cousins et moi, nous jouions dans la rue.'
+      choices: [jugábamos, jugaban, jugaba]
+      answers: [jugábamos]
+
+    - id: childhood-test-03
+      type: translate
+      from: fr
+      prompt: Mes grands-parents avaient une grande maison.
+      answers: [Mis abuelos tenían una casa grande.]
+
+    - id: childhood-test-04
+      type: translate
+      from: es
+      prompt: 'Antes había un cine en mi barrio, pero ya no.'
+      answers:
+          - 'Avant, il y avait un cinéma dans mon quartier, mais plus maintenant.'
+          - 'Avant, il y avait un cinéma dans mon quartier, mais il n’y en a plus.'
+          - 'Il y avait un cinéma dans mon quartier avant, mais plus maintenant.'
+          - 'Il y avait un cinéma dans mon quartier avant, mais il n’y en a plus.'
+
+    - id: childhood-test-05
+      type: build
+      from: fr
+      prompt: Nous allions à la plage tous les étés.
+      answer: Íbamos a la playa todos los veranos.
+      answers: [Todos los veranos íbamos a la playa.]
+      distractors: [fuimos, iban]
+
+    - id: childhood-test-06
+      type: listen
+      mode: type
+      text: Mi profesor era alto y llevaba gafas.
+      translation: Mon professeur était grand et portait des lunettes.
+      answers: [Mi profesor era alto y llevaba lentes.]
+
+    - id: childhood-test-07
+      type: choose
+      from: fr
+      prompt: 'En hiver, il faisait très froid.'
+      choices:
+          - En invierno hacía mucho frío.
+          - En invierno hizo mucho frío ayer.
+          - En invierno hace mucho frío.
+      answer: En invierno hacía mucho frío.
+
+    - id: childhood-test-08
+      type: gap
+      text: '¿Qué ___ ser cuando eras pequeño?'
+      translation: 'Qu’est-ce que tu voulais être quand tu étais petit ?'
+      answers: [querías]
+
+    - id: childhood-test-09
+      type: translate
+      from: fr
+      prompt: Je ne joue plus de la guitare.
+      answers: ['[Yo |]ya no toco la guitarra.']
+
+    - id: childhood-test-10
+      type: translate
+      from: es
+      prompt: Mi hermana era rubia y muy simpática.
+      answers: ['Ma sœur était blonde et très [sympathique|gentille|sympa].']
+
+    - id: childhood-test-11
+      type: match
+      pairs:
+          - [éramos, nous étions]
+          - [íbamos, nous allions]
+          - [teníamos, nous avions]
+          - [veíamos, nous regardions]
+
+    - id: childhood-test-12
+      type: speak
+      text: 'Cuando era pequeña, vivía con mis abuelos.'
+      translation: 'Quand j’étais petite, je vivais avec mes grands-parents.'
