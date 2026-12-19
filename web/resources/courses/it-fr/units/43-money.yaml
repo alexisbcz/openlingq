@@ -1,0 +1,805 @@
+id: money
+title: Questions d’argent
+description: 'Comparer avec ce qu’on attendait grâce à più di quanto et au congiuntivo, dire « plus… plus » et « de plus en plus », parler d’épargne, de banque et d’économie, et lire les réflexions d’un banquier sur un peuple d’épargnants.'
+cefr: C1
+
+words:
+    # Lesson more-than-thought
+    - { text: di quanto, gloss: 'que (di quanto pensassi, que je ne pensais)' }
+    - { text: temessi, gloss: je craignais (congiuntivo), lemma: temere }
+    - { text: temerò, gloss: je craindrai, lemma: temere }
+    - { text: sembri, gloss: semble (congiuntivo), lemma: sembrare }
+    - { text: speso, gloss: dépensé, lemma: spendere }
+    - { text: avessimo previsto, gloss: nous avions prévu (congiuntivo), lemma: prevedere }
+    - { text: immaginassi, gloss: j’imaginais (congiuntivo), lemma: immaginare }
+    - { text: aspettassi, gloss: 'je m’attendais (mi aspettassi, congiuntivo)', lemma: aspettarsi }
+    - { text: credessi, gloss: je croyais (congiuntivo), lemma: credere }
+    - { text: di quello che, gloss: 'que (di quello che pensavo, que je ne pensais)' }
+    - { text: immaginavo, gloss: j’imaginais, lemma: immaginare }
+    - { text: credano, gloss: croient (congiuntivo), lemma: credere }
+    - { text: pensino, gloss: pensent (congiuntivo), lemma: pensare }
+    - { text: costoso, gloss: coûteux ; cher }
+    - { text: guadagna, gloss: gagne, lemma: guadagnare }
+    - { text: aspettarsi, gloss: s’attendre à }
+
+    # Lesson the-more
+    - { text: quanto più, gloss: 'plus (quanto più… tanto più, plus… plus)' }
+    - { text: tanto più, gloss: d’autant plus ; plus }
+    - { text: rendimento, gloss: rendement }
+    - { text: risparmi, gloss: tu économises ; économies, lemma: risparmiare }
+    - { text: meglio è, gloss: 'mieux c’est (prima è, meglio è)' }
+    - { text: impari, gloss: tu apprends, lemma: imparare }
+    - { text: guadagni, gloss: tu gagnes ; gains, lemma: guadagnare }
+
+    # Lesson increasingly
+    - { text: sempre più, gloss: de plus en plus }
+    - { text: sempre meno, gloss: de moins en moins }
+    - { text: man mano che, gloss: à mesure que ; au fur et à mesure que }
+    - { text: via via che, gloss: à mesure que }
+    - { text: man mano, gloss: peu à peu ; au fur et à mesure }
+    - { text: inflazione, gloss: inflation }
+    - { text: "potere d'acquisto", gloss: pouvoir d’achat }
+    - { text: risparmiano, gloss: économisent ; épargnent, lemma: risparmiare }
+    - { text: risparmia, gloss: 'économise (si risparmia, on économise)', lemma: risparmiare }
+    - { text: debito, gloss: dette }
+    - { text: cresceva, gloss: augmentait ; grandissait, lemma: crescere }
+    - { text: aumentava, gloss: augmentait, lemma: aumentare }
+    - { text: passavano, gloss: passaient, lemma: passare }
+    - { text: capivo, gloss: je comprenais, lemma: capire }
+
+    # Lesson savings
+    - { text: risparmiatore, gloss: épargnant }
+    - { text: risparmiatori, gloss: épargnants, lemma: risparmiatore }
+    - { text: conto corrente, gloss: compte courant }
+    - { text: azioni, gloss: actions, lemma: azione }
+    - { text: azione, gloss: action }
+    - { text: obbligazioni, gloss: obligations (titres), lemma: obbligazione }
+    - { text: obbligazione, gloss: obligation }
+    - { text: titoli di Stato, gloss: titres d’État ; obligations d’État }
+    - { text: tasto, gloss: touche ; bouton }
+    - { text: salvadanaio, gloss: tirelire }
+    - { text: mettere da parte, gloss: mettre de côté }
+    - { text: messo da parte, gloss: mis de côté, lemma: mettere da parte }
+    - { text: monete, gloss: pièces de monnaie, lemma: moneta }
+    - { text: moneta, gloss: pièce ; monnaie }
+    - { text: investita, gloss: investie, lemma: investire }
+    - { text: perdono, gloss: perdent, lemma: perdere }
+    - { text: estinguere, gloss: rembourser (un prêt) ; éteindre }
+    - { text: rendiconto, gloss: relevé ; compte rendu }
+    - { text: chi risparmia guadagna, gloss: il n’y a pas de petites économies (proverbe) }
+    - { text: acquistano, gloss: gagnent ; achètent, lemma: acquistare }
+    - { text: salito, gloss: monté, lemma: salire }
+    - { text: tengono, gloss: gardent, lemma: tenere }
+
+    # Lesson economy-news
+    - { text: PIL, gloss: PIB (prodotto interno lordo) }
+    - { text: recessione, gloss: récession }
+    - { text: recessioni, gloss: récessions, lemma: recessione }
+    - { text: ripresa, gloss: reprise }
+    - { text: debito pubblico, gloss: dette publique }
+    - { text: pubblico, gloss: public }
+    - { text: esportazioni, gloss: exportations, lemma: esportazione }
+    - { text: esportazione, gloss: exportation }
+    - { text: costo della vita, gloss: coût de la vie }
+    - { text: in calo, gloss: en baisse }
+    - { text: virgola, gloss: virgule }
+    - { text: aumentate, gloss: augmentées, lemma: aumentare }
+    - { text: salari, gloss: salaires, lemma: salario }
+    - { text: salario, gloss: salaire }
+    - { text: consumi, gloss: consommation ; dépenses, lemma: consumo }
+    - { text: consumo, gloss: consommation }
+    - { text: crisi, gloss: crise }
+    - { text: supera, gloss: dépasse, lemma: superare }
+    - { text: cala, gloss: baisse ; diminue, lemma: calare }
+    - { text: scende, gloss: descend ; baisse, lemma: scendere }
+    - { text: diminuendo, gloss: en train de diminuer (sta diminuendo), lemma: diminuire }
+    - { text: calando, gloss: en train de baisser (sta calando), lemma: calare }
+    - { text: scendendo, gloss: en train de baisser (sta scendendo), lemma: scendere }
+    - { text: prevedesse, gloss: 'prévoyait (congiuntivo ; si prevedesse, on prévoyait)', lemma: prevedere }
+    - { text: pensasse, gloss: 'pensait (congiuntivo ; si pensasse, on pensait)', lemma: pensare }
+    - { text: temessimo, gloss: nous craignions (congiuntivo), lemma: temere }
+    - { text: temevamo, gloss: nous craignions, lemma: temere }
+    - { text: paniere, gloss: panier }
+    - { text: teneva, gloss: gardait, lemma: tenere }
+    - { text: terracotta, gloss: terre cuite }
+    - { text: credenza, gloss: buffet ; croyance }
+    - { text: maialino, gloss: petit cochon ; porcelet }
+    - { text: romperlo, gloss: le casser, lemma: rompere }
+    - { text: tentazione, gloss: tentation }
+    - { text: metteva, gloss: mettait, lemma: mettere }
+    - { text: versarle, gloss: les verser ; les déposer, lemma: versare }
+    - { text: libretto, gloss: livret }
+    - { text: libretto di risparmio, gloss: livret d’épargne }
+    - { text: motorino, gloss: scooter ; mobylette }
+    - { text: ripenso, gloss: je repense, lemma: ripensare }
+    - { text: ripensare, gloss: repenser }
+    - { text: rappresentante, gloss: représentant }
+    - { text: popolo, gloss: peuple }
+    - { text: affondano, gloss: plongent (leurs racines), lemma: affondare }
+    - { text: affondare, gloss: couler ; plonger }
+    - { text: radici, gloss: racines, lemma: radice }
+    - { text: radice, gloss: racine }
+    - { text: "l'emigrazione", gloss: l’émigration, lemma: emigrazione }
+    - { text: emigrazione, gloss: émigration }
+    - { text: futuro, gloss: avenir ; futur }
+    - { text: incerto, gloss: incertain }
+    - { text: proprietà, gloss: 'propriété (di proprietà, en propriété)' }
+    - { text: alte, gloss: hautes ; élevées, lemma: alto }
+    - { text: morale, gloss: moral ; morale }
+    - { text: raro, gloss: rare }
+    - { text: aiutino, gloss: 'aident (congiuntivo, au pluriel)', lemma: aiutare }
+    - { text: gran, gloss: 'grand (devant un nom : in gran parte, en grande partie)', lemma: grande }
+    - { text: sicuri, gloss: sûrs ; en sécurité, lemma: sicuro }
+    - { text: disponibili, gloss: disponibles, lemma: disponibile }
+    - { text: rendono, gloss: rapportent, lemma: rendere }
+    - { text: rendere, gloss: rapporter ; rendre }
+    - { text: crescevano, gloss: augmentaient, lemma: crescere }
+    - { text: accorgersene, gloss: s’en apercevoir, lemma: accorgersi }
+    - { text: decenni, gloss: décennies, lemma: decennio }
+    - { text: decennio, gloss: décennie }
+    - { text: inesistente, gloss: inexistant }
+    - { text: stessi, gloss: mêmes, lemma: stesso }
+    - { text: cambiando, gloss: en train de changer (stanno cambiando), lemma: cambiare }
+    - { text: denaro, gloss: argent }
+    - { text: contratti, gloss: contrats, lemma: contratto }
+    - { text: tende, gloss: tend, lemma: tendere }
+    - { text: tendere, gloss: tendre }
+    - { text: convenisse, gloss: valait la peine (congiuntivo), lemma: convenire }
+    - { text: "un'applicazione", gloss: une application ; une appli, lemma: applicazione }
+    - { text: applicazione, gloss: application ; appli }
+    - { text: domandato, gloss: demandé, lemma: domandare }
+    - { text: conoscesse, gloss: connaissait (congiuntivo), lemma: conoscere }
+    - { text: ripeto, gloss: je répète, lemma: ripetere }
+    - { text: renda, gloss: rapporte (congiuntivo), lemma: rendere }
+    - { text: prometta, gloss: promette (congiuntivo), lemma: promettere }
+    - { text: facili, gloss: faciles, lemma: facile }
+    - { text: tassi, gloss: taux, lemma: tasso }
+    - { text: ultime, gloss: dernières, lemma: ultimo }
+    - { text: miglior, gloss: meilleur (devant un nom), lemma: migliore }
+    - { text: consulente, gloss: conseiller ; consultant }
+    - { text: finanziario, gloss: financier }
+
+lessons:
+    - id: more-than-thought
+      title: Plus que je ne pensais
+      tip: >-
+          Pour comparer avec ce qu’on pensait, attendait ou disait, on emploie più ou meno di
+          quanto + congiuntivo : costa più di quanto pensassi, « ça coûte plus que je ne
+          pensais » ; è meno difficile di quanto sembri. On peut ajouter un non sans valeur
+          négative, comme le « ne » explétif français : è più caro di quanto non credessi. À
+          l’oral, di quello che + indicatif est fréquent aussi : è più caro di quello che
+          pensavo.
+      words:
+          [
+              di quanto,
+              temessi,
+              temerò,
+              sembri,
+              speso,
+              avessimo previsto,
+              immaginassi,
+              aspettassi,
+              credessi,
+              di quello che,
+              immaginavo,
+              credano,
+              pensino,
+              costoso,
+              guadagna,
+              aspettarsi,
+          ]
+      exercises:
+          - id: more-than-thought-01
+            type: choose
+            prompt: La casa è costata molto più di quanto pensassimo.
+            choices:
+                - La maison a coûté bien plus que nous ne le pensions.
+                - La maison a coûté moins que nous ne le pensions.
+                - Nous avons beaucoup réfléchi au prix de la maison.
+            answer: La maison a coûté bien plus que nous ne le pensions.
+          - id: more-than-thought-02
+            type: match
+            pairs:
+                - [prezzo, prix]
+                - [spesa, dépense]
+                - [spendere, dépenser]
+                - [risparmiare, économiser ; épargner]
+          - id: more-than-thought-03
+            type: gap
+            text: Il viaggio è stato meno caro di quanto ___.
+            translation: Le voyage a été moins cher que je ne le craignais.
+            choices: [temessi, temerò, temere]
+            answers: [temessi]
+          - id: more-than-thought-04
+            type: translate
+            from: it
+            prompt: È più facile di quanto sembri.
+            answers:
+                - 'C’est plus facile [qu’il n’y paraît|que ça en a l’air|que cela en a l’air|qu’il ne semble|qu’on ne le croit|qu’on ne le pense].'
+          - id: more-than-thought-05
+            type: build
+            from: fr
+            prompt: Ça coûte moins cher que tu ne le penses.
+            answer: Costa meno di quanto pensi.
+            distractors: [più, quanti]
+          - id: more-than-thought-06
+            type: listen
+            mode: type
+            text: Abbiamo speso più di quanto non avessimo previsto.
+            translation: Nous avons dépensé plus que nous ne l’avions prévu.
+          - id: more-than-thought-07
+            type: translate
+            from: fr
+            prompt: L’examen a été plus difficile que je ne le pensais.
+            answers:
+                - "L'esame [è stato|era] più difficile di quanto [non |][pensassi|immaginassi|mi aspettassi|credessi]."
+                - "L'esame [è stato|era] più difficile di quello che [pensavo|immaginavo|mi aspettavo|credevo]."
+                - "L'esame [è stato|era] più difficile del previsto."
+          - id: more-than-thought-08
+            type: gap
+            text: Guadagna meno di quanto tutti ___.
+            translation: Il gagne moins que tout le monde ne le croit.
+            answers: [credano, pensino]
+          - id: more-than-thought-09
+            type: choose
+            from: fr
+            prompt: plus que je ne le pensais
+            choices: [più di quanto pensassi, più che pensassi, più di quanti pensassi]
+            answer: più di quanto pensassi
+          - id: more-than-thought-10
+            type: translate
+            from: fr
+            prompt: C’est moins cher qu’il n’y paraît.
+            answers:
+                - 'È meno [caro|costoso] di quanto [non |]sembri.'
+                - 'Costa meno di quanto [non |]sembri.'
+          - id: more-than-thought-11
+            type: speak
+            text: La vita in città costa molto più di quanto non si creda.
+            translation: La vie en ville coûte bien plus cher qu’on ne le croit.
+
+    - id: the-more
+      title: Plus on gagne
+      tip: >-
+          Più… più et meno… meno relient deux choses qui augmentent ou diminuent ensemble, comme
+          « plus… plus » : più guadagni, più spendi, « plus tu gagnes, plus tu dépenses ».
+          L’italien soutenu dit quanto più… tanto più : quanto più il rischio è alto, tanto più
+          deve essere alto il rendimento. Les deux moitiés peuvent différer : più aspetti, meno
+          scegli. « Le plus tôt sera le mieux », c’est prima è, meglio è.
+      words: [quanto più, tanto più, rendimento, risparmi, meglio è, impari, guadagni]
+      exercises:
+          - id: the-more-01
+            type: choose
+            prompt: 'Più guadagni, più spendi.'
+            choices:
+                - 'Plus tu gagnes, plus tu dépenses.'
+                - Tu gagnes plus que tu ne dépenses.
+                - 'Moins tu gagnes, plus tu dépenses.'
+            answer: 'Plus tu gagnes, plus tu dépenses.'
+          - id: the-more-02
+            type: match
+            pairs:
+                - [guadagnare, gagner]
+                - [spendere, dépenser]
+                - [rischio, risque]
+                - [rendimento, rendement]
+          - id: the-more-03
+            type: gap
+            text: 'Più lavoro, ___ tempo ho per me.'
+            translation: 'Plus je travaille, moins j’ai de temps pour moi.'
+            choices: [meno, minimo, più]
+            answers: [meno]
+          - id: the-more-04
+            type: translate
+            from: it
+            prompt: 'Quanto più il rischio è alto, tanto più deve essere alto il rendimento.'
+            answers:
+                - 'Plus le risque est [élevé|grand|important], plus le rendement doit être [élevé|important|fort].'
+                - 'Plus le risque est [élevé|grand|important], plus le rendement doit l’être.'
+          - id: the-more-05
+            type: build
+            from: fr
+            prompt: 'Plus tôt on commence, mieux c’est.'
+            answer: 'Prima cominciamo, meglio è.'
+            distractors: [migliore, dopo]
+          - id: the-more-06
+            type: listen
+            mode: pick
+            text: 'Meno spendi, più risparmi.'
+            translation: 'Moins tu dépenses, plus tu économises.'
+            choices:
+                - 'Meno spendi, più risparmi.'
+                - 'Più spendi, meno risparmi.'
+                - 'Meno spendi, meno risparmi.'
+          - id: the-more-07
+            type: translate
+            from: fr
+            prompt: 'Plus j’y pense, moins je comprends.'
+            answers: ['Più ci penso, meno [ci |]capisco.']
+          - id: the-more-08
+            type: gap
+            text: 'Più si aspetta, ___ costa.'
+            translation: 'Plus on attend, plus ça coûte cher.'
+            answers: [più]
+          - id: the-more-09
+            type: choose
+            from: fr
+            prompt: le plus tôt sera le mieux
+            choices: [prima è meglio è, più presto più bene, dopo è meglio è]
+            answer: prima è meglio è
+          - id: the-more-10
+            type: translate
+            from: fr
+            prompt: 'Plus tu étudies, plus tu apprends.'
+            answers: ['Più studi, più impari.', 'Più si studia, più si impara.']
+          - id: the-more-11
+            type: speak
+            text: 'Quanto più si aspetta, tanto più diventa difficile.'
+            translation: 'Plus on attend, plus ça devient difficile.'
+
+    - id: increasingly
+      title: De plus en plus cher
+      tip: >-
+          Sempre più et sempre meno veulent dire « de plus en plus, de moins en moins » : i
+          prezzi sono sempre più alti, « les prix sont de plus en plus élevés » ; si risparmia
+          sempre meno. Man mano che, a mano a mano che et via via che, « à mesure que », suivent
+          deux choses qui changent ensemble : man mano che i prezzi salgono, le famiglie
+          risparmiano di meno.
+      words:
+          [
+              sempre più,
+              sempre meno,
+              man mano che,
+              via via che,
+              man mano,
+              inflazione,
+              "potere d'acquisto",
+              risparmiano,
+              risparmia,
+              debito,
+              cresceva,
+              aumentava,
+              passavano,
+              capivo,
+          ]
+      exercises:
+          - id: increasingly-01
+            type: choose
+            prompt: Gli affitti sono sempre più cari.
+            choices:
+                - Les loyers sont de plus en plus chers.
+                - Les loyers ont toujours été chers.
+                - Les loyers sont un peu moins chers qu’avant.
+            answer: Les loyers sont de plus en plus chers.
+          - id: increasingly-02
+            type: match
+            pairs:
+                - [sempre più, de plus en plus]
+                - [sempre meno, de moins en moins]
+                - [man mano che, à mesure que]
+                - [inflazione, inflation]
+          - id: increasingly-03
+            type: gap
+            text: '___ che passano gli anni, i prezzi aumentano.'
+            translation: 'À mesure que les années passent, les prix augmentent.'
+            choices: [Man mano, Sempre più, Tanto più]
+            answers: [Man mano]
+          - id: increasingly-04
+            type: translate
+            from: it
+            prompt: "Via via che l'inflazione sale, il potere d'acquisto diminuisce."
+            answers:
+                - '[À mesure que|Au fur et à mesure que] l’inflation [monte|augmente|grimpe], le pouvoir d’achat [diminue|baisse|recule].'
+          - id: increasingly-05
+            type: build
+            from: fr
+            prompt: Les jeunes économisent de moins en moins.
+            answer: I giovani risparmiano sempre meno.
+            distractors: [più, risparmia]
+          - id: increasingly-06
+            type: listen
+            mode: type
+            text: 'Man mano che leggevo, capivo sempre di più.'
+            translation: 'À mesure que je lisais, je comprenais de plus en plus.'
+          - id: increasingly-07
+            type: translate
+            from: fr
+            prompt: La vie est de plus en plus chère.
+            answers: [La vita è sempre più cara., La vita costa sempre di più.]
+          - id: increasingly-08
+            type: gap
+            text: I prezzi sono sempre ___ alti.
+            translation: Les prix sont de plus en plus élevés.
+            answers: [più]
+          - id: increasingly-09
+            type: choose
+            from: fr
+            prompt: de moins en moins
+            choices: [sempre meno, meno meno, sempre più]
+            answer: sempre meno
+          - id: increasingly-10
+            type: translate
+            from: fr
+            prompt: 'À mesure que les mois passaient, la dette augmentait.'
+            answers:
+                - '[Man mano|A mano a mano|Via via] che passavano i mesi, il debito [cresceva|aumentava].'
+          - id: increasingly-11
+            type: speak
+            text: "Il potere d'acquisto delle famiglie è sempre più basso."
+            translation: Le pouvoir d’achat des familles est de plus en plus bas.
+
+    - id: savings
+      title: Un peuple d’épargnants
+      tip: >-
+          Il risparmio, c’est l’épargne, i risparmi vos économies, et un risparmiatore un
+          épargnant. L’argent dort sur un conto corrente (un compte courant) ou va en azioni
+          (actions), obbligazioni (obligations) ou titoli di Stato (titres d’État), qui
+          rapportent un tasso di interesse. Il rendimento est le rendement, et un mutuo un prêt
+          immobilier. Mettere da parte, c’est « mettre de côté », et un salvadanaio une
+          tirelire.
+      words:
+          [
+              risparmiatore,
+              risparmiatori,
+              conto corrente,
+              azioni,
+              azione,
+              obbligazioni,
+              obbligazione,
+              titoli di Stato,
+              tasto,
+              salvadanaio,
+              mettere da parte,
+              messo da parte,
+              monete,
+              moneta,
+              investita,
+              perdono,
+              estinguere,
+              rendiconto,
+              chi risparmia guadagna,
+              acquistano,
+              salito,
+              tengono,
+          ]
+      exercises:
+          - id: savings-01
+            type: choose
+            prompt: Ha messo da parte i suoi risparmi in titoli di Stato.
+            choices:
+                - Il a placé ses économies en titres d’État.
+                - Il a dépensé toutes ses économies en actions.
+                - Il garde ses économies dans une tirelire.
+            answer: Il a placé ses économies en titres d’État.
+          - id: savings-02
+            type: match
+            pairs:
+                - [conto corrente, compte courant]
+                - [azioni, actions]
+                - [obbligazioni, obligations]
+                - [salvadanaio, tirelire]
+                - [risparmiatore, épargnant]
+          - id: savings-03
+            type: gap
+            text: Il ___ di interesse è salito al quattro per cento.
+            translation: Le taux d’intérêt est monté à quatre pour cent.
+            choices: [tasso, tasto, tassa]
+            answers: [tasso]
+          - id: savings-04
+            type: translate
+            from: it
+            prompt: Molti italiani tengono i risparmi sul conto corrente.
+            answers:
+                - '[Beaucoup d’Italiens|De nombreux Italiens] [gardent|laissent] leurs économies sur [leur compte courant|un compte courant|leurs comptes courants].'
+          - id: savings-05
+            type: build
+            from: fr
+            prompt: Elle a investi en actions.
+            answer: Ha investito in azioni.
+            distractors: [investita, azione]
+          - id: savings-06
+            type: listen
+            mode: pick
+            text: "Con l'inflazione, i soldi sul conto perdono valore."
+            translation: 'Avec l’inflation, l’argent sur le compte perd de sa valeur.'
+            choices:
+                - "Con l'inflazione, i soldi sul conto perdono valore."
+                - "Con l'inflazione, i soldi sul conto acquistano valore."
+                - "Senza l'inflazione, i soldi sul conto perdono valore."
+          - id: savings-07
+            type: translate
+            from: fr
+            prompt: Nous devons rembourser le prêt immobilier en vingt ans.
+            answers:
+                - "Dobbiamo [pagare|estinguere|restituire] il mutuo in vent'anni."
+                - 'Dobbiamo [pagare|estinguere|restituire] il mutuo in venti anni.'
+          - id: savings-08
+            type: gap
+            text: Da bambino mettevo le monete nel ___.
+            translation: 'Enfant, je mettais les pièces dans ma tirelire.'
+            answers: [salvadanaio]
+          - id: savings-09
+            type: choose
+            from: fr
+            prompt: le rendement d’un investissement
+            choices:
+                - il rendimento di un investimento
+                - il rendiconto di un investimento
+                - il ritorno di un investito
+            answer: il rendimento di un investimento
+          - id: savings-10
+            type: translate
+            from: fr
+            prompt: 'Économiser ne suffit pas : il faut investir.'
+            answers:
+                - 'Risparmiare non basta: bisogna investire.'
+                - 'Non basta risparmiare: bisogna investire.'
+                - 'Risparmiare non basta: si deve investire.'
+          - id: savings-11
+            type: speak
+            text: 'Mia nonna diceva sempre: chi risparmia guadagna.'
+            translation: 'Ma grand-mère disait toujours : il n’y a pas de petites économies.'
+
+    - id: economy-news
+      title: Croissance et récession
+      tip: >-
+          L’actualité économique parle du PIL (le PIB, prodotto interno lordo), de la crescita
+          (croissance), de la recessione et de la ripresa (reprise), du debito pubblico (dette
+          publique) et des esportazioni. Il costo della vita est le coût de la vie, et il potere
+          d’acquisto le pouvoir d’achat. Les tendances sont in aumento (en hausse) ou in calo
+          (en baisse) : esportazioni in aumento del tre per cento.
+      words:
+          [
+              PIL,
+              recessione,
+              recessioni,
+              ripresa,
+              debito pubblico,
+              pubblico,
+              esportazioni,
+              esportazione,
+              costo della vita,
+              in calo,
+              virgola,
+              aumentate,
+              salari,
+              salario,
+              consumi,
+              consumo,
+              crisi,
+              supera,
+              cala,
+              scende,
+              diminuendo,
+              calando,
+              scendendo,
+              prevedesse,
+              pensasse,
+              temessimo,
+              temevamo,
+              paniere,
+              teneva,
+              terracotta,
+              credenza,
+              maialino,
+              romperlo,
+              tentazione,
+              metteva,
+              versarle,
+              libretto,
+              libretto di risparmio,
+              motorino,
+              ripenso,
+              ripensare,
+              rappresentante,
+              popolo,
+              affondano,
+              affondare,
+              radici,
+              radice,
+              "l'emigrazione",
+              emigrazione,
+              futuro,
+              incerto,
+              proprietà,
+              alte,
+              morale,
+              raro,
+              aiutino,
+              gran,
+              sicuri,
+              disponibili,
+              rendono,
+              rendere,
+              crescevano,
+              accorgersene,
+              decenni,
+              decennio,
+              inesistente,
+              stessi,
+              cambiando,
+              denaro,
+              contratti,
+              tende,
+              tendere,
+              convenisse,
+              "un'applicazione",
+              applicazione,
+              domandato,
+              conoscesse,
+              ripeto,
+              renda,
+              prometta,
+              facili,
+              tassi,
+              ultime,
+              miglior,
+              consulente,
+              finanziario,
+          ]
+      exercises:
+          - id: economy-news-01
+            type: choose
+            prompt: Il PIL è cresciuto dello zero virgola otto per cento.
+            choices:
+                - 'Le PIB a augmenté de 0,8 pour cent.'
+                - Le PIB a baissé de 8 pour cent.
+                - Le PIB n’a pas augmenté du tout.
+            answer: 'Le PIB a augmenté de 0,8 pour cent.'
+          - id: economy-news-02
+            type: match
+            pairs:
+                - [crescita, croissance]
+                - [recessione, récession]
+                - [ripresa, reprise]
+                - [debito pubblico, dette publique]
+          - id: economy-news-03
+            type: gap
+            text: Le esportazioni sono in ___ del tre per cento.
+            translation: Les exportations sont en hausse de trois pour cent.
+            choices: [aumento, aumentate, aumenta]
+            answers: [aumento]
+          - id: economy-news-04
+            type: translate
+            from: it
+            prompt: Il costo della vita aumenta più dei salari.
+            answers:
+                - 'Le coût de la vie [augmente|progresse|monte] [plus que|plus vite que] les salaires.'
+          - id: economy-news-05
+            type: build
+            from: fr
+            prompt: L’économie est en récession.
+            answer: "L'economia è in recessione."
+            distractors: [recessioni, ripresa]
+          - id: economy-news-06
+            type: listen
+            mode: type
+            text: Il debito pubblico supera il valore del PIL.
+            translation: La dette publique dépasse le PIB.
+          - id: economy-news-07
+            type: translate
+            from: fr
+            prompt: Le chômage est en baisse.
+            answers:
+                - La disoccupazione è in calo.
+                - 'La disoccupazione [diminuisce|cala|scende|sta diminuendo|sta calando|sta scendendo].'
+          - id: economy-news-08
+            type: gap
+            text: 'Dopo la crisi, finalmente è arrivata la ___.'
+            translation: 'Après la crise, la reprise est enfin arrivée.'
+            answers: [ripresa]
+          - id: economy-news-09
+            type: choose
+            from: fr
+            prompt: le pouvoir d’achat
+            choices:
+                - "il potere d'acquisto"
+                - "il prezzo d'acquisto"
+                - il potere della spesa
+            answer: "il potere d'acquisto"
+          - id: economy-news-10
+            type: translate
+            from: fr
+            prompt: La croissance est plus lente que prévu.
+            answers:
+                - La crescita è più lenta del previsto.
+                - 'La crescita è più lenta di quanto [previsto|si prevedesse|si pensasse].'
+          - id: economy-news-11
+            type: speak
+            text: 'Le famiglie spendono meno, e i consumi sono in calo.'
+            translation: 'Les familles dépensent moins, et la consommation est en baisse.'
+
+reading:
+    title: Il paese dei risparmiatori
+    text: |
+        di Paolo Bianchi
+        Quando ero bambino, mia nonna Maria teneva un salvadanaio di terracotta sopra la credenza della cucina. Era a forma di maialino e non aveva nessuna apertura sotto: per prendere i soldi bisognava romperlo. «Così non hai la tentazione», diceva. Ogni domenica ci metteva dentro qualche moneta, e quando il maialino era pieno andava in banca a versarle sul libretto di risparmio. Con quel libretto, nel corso degli anni, ha pagato i miei libri di scuola, il motorino di mio fratello e una parte del matrimonio di mia madre.
+        Oggi lavoro in banca da più di vent'anni, e ripenso spesso a quel maialino. Perché la nonna Maria, senza saperlo, era una perfetta rappresentante di un popolo di risparmiatori. Gli italiani, infatti, hanno sempre risparmiato più di quanto non facessero molti loro vicini europei. Le ragioni sono tante, e alcune affondano le radici nella storia: un paese che ha conosciuto la guerra, la povertà e l'emigrazione impara presto che il futuro è incerto, e che è meglio avere qualcosa da parte.
+        Dove finiscono questi risparmi? Prima di tutto nel mattone. Circa sette famiglie su dieci vivono in una casa di proprietà, una percentuale tra le più alte d'Europa. Per molti italiani comprare casa non è soltanto un investimento: è un traguardo, quasi un dovere morale verso i figli. Non è raro che i genitori, e perfino i nonni, aiutino i giovani a pagare l'anticipo del mutuo.
+        Il resto, in gran parte, rimane fermo sul conto corrente. È una scelta che, a chi lavora nel mio settore, fa sempre un po' sorridere: i soldi sul conto sono sicuri e sempre disponibili, ma non rendono quasi niente. Anzi, quando l'inflazione sale, perdono valore. Negli anni in cui i prezzi crescevano del cinque o del sei per cento, chi teneva tutto in banca diventava ogni giorno un po' più povero, senza accorgersene.
+        Per decenni, l'alternativa preferita sono stati i titoli di Stato. Prestare i soldi allo Stato sembrava la cosa più naturale del mondo: il rendimento era buono e il rischio sembrava inesistente. È anche per questo che una parte importante del debito pubblico italiano, che supera di molto il valore di tutto quello che il paese produce in un anno, è nelle mani degli stessi italiani. Un debito enorme, ma, come si dice, «in famiglia».
+        Le cose, però, stanno cambiando. Man mano che i nonni lasciano il posto ai nipoti, cambia anche il rapporto con il denaro. I giovani di oggi risparmiano sempre meno, e non sempre per scelta: con stipendi bassi, contratti precari e affitti sempre più cari, mettere da parte qualcosa alla fine del mese è diventato difficile. Chi ci riesce, poi, tende a fare scelte diverse da quelle dei genitori. Mio figlio, che ha venticinque anni, mi ha chiesto qualche settimana fa se convenisse investire in azioni con un'applicazione sul telefono. Quando gli ho domandato quanto conoscesse le aziende in cui voleva investire, mi ha guardato come se gli avessi chiesto di scrivere a macchina.
+        Non gli ho detto di no. Gli ho detto, però, quello che ripeto a tutti i clienti: più alto è il rendimento promesso, più alto è il rischio, e non esiste un investimento che renda molto senza poter perdere molto. Gli ho consigliato di non mettere mai tutte le uova nello stesso paniere, di non investire i soldi di cui potrebbe avere bisogno a breve, e di diffidare di chiunque prometta guadagni facili. Mi ha ascoltato con pazienza, e poi ha fatto un po' di testa sua, come è giusto che sia.
+        Chi ha ragione, la nonna con il suo maialino o il nipote con la sua applicazione? Probabilmente nessuno dei due, o tutti e due. Il risparmio, in fondo, non è una questione di strumenti, ma di abitudini. La nonna Maria non sapeva niente di inflazione né di tassi di interesse, ma aveva capito la cosa più importante: che i soldi messi da parte sono un modo per proteggere le persone che ami.
+        Il suo salvadanaio, intanto, è sulla mia scrivania, in ufficio. Non l'ho mai rotto. Dentro, credo, ci sono ancora le ultime monete che ci aveva messo. Ogni tanto un cliente mi chiede perché lo tengo lì. Gli rispondo che è il miglior consulente finanziario che abbia mai conosciuto.
+
+test:
+    - id: money-test-01
+      type: choose
+      prompt: Il mutuo ci è costato più di quanto pensassimo.
+      choices:
+          - Le prêt nous a coûté plus que nous ne le pensions.
+          - Nous pensions que le prêt coûterait moins.
+          - Le prêt nous coûte moins que nous ne le pensions.
+      answer: Le prêt nous a coûté plus que nous ne le pensions.
+    - id: money-test-02
+      type: gap
+      text: 'Più risparmi, ___ puoi investire.'
+      translation: 'Plus tu économises, plus tu peux investir.'
+      choices: [più, meno, tanto]
+      answers: [più]
+    - id: money-test-03
+      type: translate
+      from: fr
+      prompt: Les prix sont de plus en plus élevés.
+      answers: [I prezzi sono sempre più alti.]
+    - id: money-test-04
+      type: translate
+      from: it
+      prompt: "Man mano che l'inflazione sale, i risparmi perdono valore."
+      answers:
+          - '[À mesure que|Au fur et à mesure que] l’inflation [monte|augmente|grimpe], les économies perdent [de leur valeur|leur valeur|de la valeur].'
+          - '[À mesure que|Au fur et à mesure que] l’inflation [monte|augmente|grimpe], l’épargne perd [de sa valeur|de la valeur].'
+    - id: money-test-05
+      type: build
+      from: fr
+      prompt: Ça a été moins cher que nous ne le craignions.
+      answer: È stato meno caro di quanto temessimo.
+      distractors: [più, temevamo]
+    - id: money-test-06
+      type: match
+      pairs:
+          - [mutuo, prêt immobilier]
+          - [azioni, actions]
+          - [crescita, croissance]
+          - [debito, dette]
+    - id: money-test-07
+      type: gap
+      text: "Il ___ d'acquisto delle famiglie è in calo."
+      translation: Le pouvoir d’achat des familles est en baisse.
+      answers: [potere]
+    - id: money-test-08
+      type: translate
+      from: fr
+      prompt: Je garde mes économies sur mon compte courant.
+      answers:
+          - 'Tengo i [miei |]risparmi sul conto corrente.'
+          - 'Tengo i [miei |]risparmi sul mio conto corrente.'
+    - id: money-test-09
+      type: listen
+      mode: pick
+      text: 'Quanto più è alto il rendimento, tanto più è alto il rischio.'
+      translation: 'Plus le rendement est élevé, plus le risque est élevé.'
+      choices:
+          - 'Quanto più è alto il rendimento, tanto più è alto il rischio.'
+          - 'Quanto più è alto il rendimento, tanto meno è alto il rischio.'
+          - 'Quanto più è basso il rendimento, tanto più è alto il rischio.'
+    - id: money-test-10
+      type: translate
+      from: it
+      prompt: 'La disoccupazione è in calo, ma i salari restano bassi.'
+      answers:
+          - 'Le chômage [est en baisse|baisse|diminue|recule], mais les salaires [restent|sont toujours|demeurent] bas.'
+    - id: money-test-11
+      type: choose
+      from: fr
+      prompt: mettre de l’argent de côté
+      choices:
+          - mettere da parte i soldi
+          - mettere a parte i soldi
+          - mettere dalla parte i soldi
+      answer: mettere da parte i soldi
+    - id: money-test-12
+      type: speak
+      text: Non mettere tutte le uova nello stesso paniere.
+      translation: Il ne faut pas mettre tous ses œufs dans le même panier.
