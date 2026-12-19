@@ -1,0 +1,886 @@
+id: money
+title: Money and risk
+description: Set conditions without wenn and with vorausgesetzt or angenommen, say what changes nothing with selbst wenn, so … auch and was auch immer, write although in formal German, and read an expert's advice on what to do with your savings.
+cefr: C1
+
+words:
+    # Lesson should-it-happen
+    - { text: benötigen, gloss: to need; to require }
+    - { text: gib, gloss: 'give! (to a friend; geben: gib mir Bescheid, let me know)', lemma: geben }
+    - { text: Brandes, gloss: of a fire, lemma: Brand }
+    - { text: Brand, gloss: 'der Brand: fire (a building on fire)' }
+    - { text: vorbei, gloss: 'past; over (vorbeikommen: to drop by)' }
+
+    # Lesson provided-that
+    - { text: gesetzt den Fall, gloss: suppose; assuming (that) }
+    - { text: gewinnst, gloss: (du) win, lemma: gewinnen }
+    - { text: Kredit, gloss: 'der Kredit: loan; credit' }
+    - { text: festes, gloss: fixed; regular; firm (with an ending), lemma: fest }
+    - { text: Einkommen, gloss: 'das Einkommen: income' }
+    - { text: Bedeutung, gloss: 'die Bedeutung: meaning; importance' }
+    - { text: Zinsen, gloss: interest (on money), lemma: Zins }
+    - { text: Zins, gloss: 'der Zins: interest (usually die Zinsen)' }
+    - { text: Annahme, gloss: 'die Annahme: assumption; acceptance' }
+    - { text: leihe, gloss: (ich) lend; borrow, lemma: leihen }
+    - { text: leihen, gloss: to lend; to borrow (sich etwas leihen) }
+    - { text: zurückgibst, gloss: (du) give back; pay back, lemma: zurückgeben }
+
+    # Lesson even-if
+    - { text: selbst wenn, gloss: even if }
+    - { text: beeilt, gloss: '(er, sie, es) hurries (sich beeilen)', lemma: beeilen }
+
+    # Lesson however-much
+    - { text: wer auch immer, gloss: whoever }
+    - { text: wo auch immer, gloss: wherever }
+    - { text: beeile, gloss: (ich) hurry (sich beeilen), lemma: beeilen }
+    - { text: hinkommt, gloss: '(er, sie, es) gets there; goes', lemma: hinkommen }
+    - { text: hinkommen, gloss: to get there; to go (somewhere) }
+    - { text: seltsam, gloss: strange; odd }
+    - { text: komisch, gloss: strange; funny; odd }
+    - { text: unterstütze, gloss: (ich) support, lemma: unterstützen }
+    - { text: unterstützen, gloss: to support }
+
+    # Lesson savings
+    - { text: ungeachtet, gloss: regardless of; despite (with the genitive) }
+    - { text: Risiken, gloss: risks, lemma: Risiko }
+    - { text: ganzes, gloss: whole; all (with an ending), lemma: ganz }
+    - { text: Aktien, gloss: shares; stocks, lemma: Aktie }
+    - { text: Aktie, gloss: 'die Aktie: share; stock' }
+    - { text: wenngleich, gloss: although; though (formal) }
+    - { text: anlegen, gloss: to invest (money); to put on; to lay out }
+    - { text: Konto, gloss: 'das Konto: account' }
+    - { text: obgleich, gloss: although (formal) }
+    - { text: verdiente, gloss: '(ich, er, sie, es) earned', lemma: verdienen }
+    - { text: Sparkonto, gloss: 'das Sparkonto: savings account' }
+    - { text: aufnehmen, gloss: to take up; to take out (a loan); to record }
+    - { text: riskant, gloss: risky }
+    - { text: Sicht, gloss: 'die Sicht: view; visibility (auf lange Sicht: in the long term)' }
+    - { text: wichtiger, gloss: important (with an ending); more important, lemma: wichtig }
+
+    # Reading
+    - { text: schlau, gloss: clever; smart }
+    - { text: Ersparten, gloss: 'das Ersparte: savings', lemma: Ersparte }
+    - { text: Ersparte, gloss: 'das Ersparte: savings; money you have saved' }
+    - { text: Girokonto, gloss: 'das Girokonto: current account; checking account' }
+    - { text: Sparbuch, gloss: 'das Sparbuch: savings book; savings account' }
+    - { text: schwört, gloss: '(er, sie, es) swears (schwören auf: to swear by)', lemma: schwören }
+    - { text: schwören, gloss: 'to swear (schwören auf: to swear by)' }
+    - { text: raten, gloss: to advise; to guess }
+    - {
+          text: herzlichen,
+          gloss: 'warm; heartfelt (with an ending; herzlichen Glückwunsch: congratulations)',
+          lemma: herzlich,
+      }
+    - { text: Glückwunsch, gloss: 'der Glückwunsch: congratulations; good wishes' }
+    - { text: erreicht, gloss: '(er, sie, es) reaches; reached', lemma: erreichen }
+    - { text: ähnlicher, gloss: similar (with an ending), lemma: ähnlich }
+    - { text: Form, gloss: 'die Form: form; shape' }
+    - { text: abhält, gloss: '(er, sie, es) keeps from; holds back (abhalten von)', lemma: abhalten }
+    - { text: abhalten, gloss: to keep (someone) from; to hold (a meeting) }
+    - { text: Inflation, gloss: 'die Inflation: inflation' }
+    - { text: anzulegen, gloss: 'to invest (anlegen, with zu)', lemma: anlegen }
+    - { text: Notgroschen, gloss: 'der Notgroschen: nest egg; emergency savings' }
+    - { text: beiseitelegen, gloss: to put aside; to set aside }
+    - { text: Waschmaschine, gloss: 'die Waschmaschine: washing machine' }
+    - { text: kaputtgehen, gloss: to break; to break down }
+    - { text: Reparatur, gloss: 'die Reparatur: repair' }
+    - { text: Faustregel, gloss: 'die Faustregel: rule of thumb' }
+    - { text: Monatsgehälter, gloss: "months' salaries; monthly salaries", lemma: Monatsgehalt }
+    - { text: Monatsgehalt, gloss: 'das Monatsgehalt: monthly salary' }
+    - { text: Tagesgeldkonto, gloss: 'das Tagesgeldkonto: instant-access savings account' }
+    - { text: jederzeit, gloss: at any time }
+    - { text: verfügbar, gloss: available }
+    - { text: immerhin, gloss: at least; after all }
+    - { text: übrig, gloss: 'left over (übrig bleiben: to be left)' }
+    - { text: gilt, gloss: '(er, sie, es) applies; is valid; counts', lemma: gelten }
+    - { text: mögliche, gloss: possible (with an ending), lemma: möglich }
+    - { text: Rendite, gloss: 'die Rendite: return; yield (on an investment)' }
+    - { text: einzelne, gloss: single; individual (with an ending), lemma: einzeln }
+    - { text: einzeln, gloss: single; individual; one by one }
+    - { text: informiert, gloss: informed (informieren), lemma: informieren }
+    - { text: informieren, gloss: to inform }
+    - { text: Verluste, gloss: losses, lemma: Verlust }
+    - { text: breit, gloss: wide; broad }
+    - { text: gestreuter, gloss: 'spread (with an ending; breit gestreut: widely spread, diversified)', lemma: streuen }
+    - { text: streuen, gloss: to spread; to scatter }
+    - { text: Fonds, gloss: 'der Fonds: fund; funds' }
+    - { text: Indexfonds, gloss: 'der Indexfonds: index fund' }
+    - { text: Hunderten, gloss: hundreds (in the dative), lemma: Hunderte }
+    - { text: Tausenden, gloss: thousands (in the dative), lemma: Tausende }
+    - { text: enthält, gloss: '(er, sie, es) contains', lemma: enthalten }
+    - { text: enthalten, gloss: to contain; to include }
+    - { text: Gewicht, gloss: 'das Gewicht: weight (ins Gewicht fallen: to matter)' }
+    - { text: Vergangenheit, gloss: 'die Vergangenheit: past' }
+    - { text: garantieren, gloss: to guarantee }
+    - { text: Versuchung, gloss: 'die Versuchung: temptation' }
+    - { text: Panik, gloss: 'die Panik: panic' }
+    - { text: endgültig, gloss: final; for good }
+    - { text: abwartet, gloss: '(er, sie, es) waits (and sees)', lemma: abwarten }
+    - { text: abwarten, gloss: to wait and see; to wait for }
+    - { text: Kurse, gloss: prices (of shares); courses; rates, lemma: Kurs }
+    - { text: Kursen, gloss: 'prices (of shares, in the dative)', lemma: Kurs }
+    - { text: erholen, gloss: 'sich erholen: to recover; to rest' }
+    - { text: weltweiten, gloss: worldwide; global (with an ending), lemma: weltweit }
+    - { text: weltweit, gloss: worldwide; global }
+    - { text: aller, gloss: of all (with an ending), lemma: alle }
+    - { text: Krisen, gloss: crises, lemma: Krise }
+    - { text: Doppelte, gloss: 'das Doppelte: twice as much; double' }
+    - { text: dieselbe, gloss: the same (with die) }
+    - { text: festen, gloss: fixed; regular (with an ending), lemma: fest }
+    - { text: Betrag, gloss: 'der Betrag: amount; sum' }
+    - { text: ständig, gloss: constantly; all the time }
+    - { text: Zeitpunkt, gloss: 'der Zeitpunkt: moment; point in time' }
+    - { text: achten, gloss: to pay attention (achten auf); to respect }
+    - { text: Gebühren, gloss: fees; charges, lemma: Gebühr }
+    - { text: verlangt, gloss: '(er, sie, es) charges; demands', lemma: verlangen }
+    - { text: verlangen, gloss: to demand; to ask for; to charge }
+    - { text: frisst, gloss: '(er, sie, es) eats (of animals); eats up (auffressen)', lemma: fressen }
+    - { text: fressen, gloss: to eat (of animals); to eat up }
+    - { text: Gewinns, gloss: of the profit, lemma: Gewinn }
+    - { text: teures, gloss: expensive (with an ending), lemma: teuer }
+    - { text: Analysten, gloss: analysts, lemma: Analyst }
+    - { text: Analyst, gloss: 'der Analyst: analyst' }
+    - { text: Branchen, gloss: sectors; industries, lemma: Branche }
+    - { text: Branche, gloss: 'die Branche: sector; industry' }
+    - { text: ausschließen, gloss: to exclude; to rule out }
+    - { text: Waffen, gloss: weapons; arms, lemma: Waffe }
+    - { text: Waffe, gloss: 'die Waffe: weapon' }
+    - { text: unterschiedlich, gloss: different; varying }
+    - { text: Produkten, gloss: products (in the dative), lemma: Produkt }
+    - { text: Produkt, gloss: 'das Produkt: product' }
+    - { text: komplizierten, gloss: complicated (with an ending), lemma: kompliziert }
+    - { text: kompliziert, gloss: complicated }
+    - { text: vorsichtig, gloss: careful; cautious }
+    - { text: Sätzen, gloss: sentences (in the dative), lemma: Satz }
+    - { text: Finger, gloss: 'der Finger: finger; fingers (die Finger lassen von: to keep away from)' }
+    - { text: Mittagessen, gloss: 'das Mittagessen: lunch' }
+    - { text: nachmachen, gloss: to copy; to imitate }
+lessons:
+    - id: should-it-happen
+      title: Should there be problems
+      tip: >-
+          A condition can drop wenn and open with its verb: Regnet es, bleiben wir zu Hause, if it
+          rains, we'll stay at home. Sollte at the start makes the condition less likely, like
+          English should: Sollte es Probleme geben, rufen Sie mich an. The main clause then follows
+          with its own verb first. Falls means in case, and im Fall with the genitive in the event
+          of: im Fall eines Brandes.
+      words: [benötigen, gib, Brandes, Brand, vorbei]
+      exercises:
+          - id: should-it-happen-01
+            type: choose
+            prompt: Sollten Sie Fragen haben, rufen Sie uns an.
+            choices:
+                [
+                    'Should you have any questions, give us a call.',
+                    'You should ask your questions before you call us.',
+                    'You should call us with your questions tomorrow.',
+                ]
+            answer: Should you have any questions, give us a call.
+
+          - id: should-it-happen-02
+            type: gap
+            text: ___ es morgen regnen, fällt das Fest aus.
+            translation: Should it rain tomorrow, the party will be cancelled.
+            choices: [Sollte, Soll, Wenn]
+            answers: [Sollte]
+
+          - id: should-it-happen-03
+            type: gap
+            text: Kommt er zu spät, ___ wir ohne ihn.
+            translation: If he's late, we'll go without him.
+            choices: [fahren, fährt, gefahren]
+            answers: [fahren]
+
+          - id: should-it-happen-04
+            type: translate
+            from: de
+            prompt: Sollte der Zug Verspätung haben, nehmen wir ein Taxi.
+            answers:
+                [
+                    '[Should the train be late|If the train is late|If the train should be late|In case the train is late], we[| will] take a taxi.',
+                ]
+
+          - id: should-it-happen-05
+            type: translate
+            from: en
+            prompt: Should you need help, let me know.
+            answers:
+                [
+                    '[Sollten Sie|Falls Sie|Wenn Sie] Hilfe [brauchen|benötigen], [sagen|geben] Sie mir Bescheid.',
+                    '[Solltest du Hilfe brauchen|Falls du Hilfe brauchst|Wenn du Hilfe brauchst], [sag|gib] mir Bescheid.',
+                ]
+
+          - id: should-it-happen-06
+            type: choose
+            from: en
+            prompt: If prices rise, we'll buy less.
+            choices:
+                [
+                    'Steigen die Preise, kaufen wir weniger.',
+                    'Steigen die Preise, wir kaufen weniger.',
+                    'Die Preise steigen, kaufen wir weniger.',
+                ]
+            answer: Steigen die Preise, kaufen wir weniger.
+
+          - id: should-it-happen-07
+            type: build
+            from: en
+            prompt: Should it get late, I'll stay with you.
+            answer: Sollte es spät werden, bleibe ich bei dir.
+            distractors: [soll, wird]
+
+          - id: should-it-happen-08
+            type: listen
+            mode: type
+            text: Im Fall eines Brandes benutzen Sie bitte die Treppe.
+            translation: In the event of a fire, please use the stairs.
+
+          - id: should-it-happen-09
+            type: gap
+            text: ___ du Zeit hast, komm doch vorbei.
+            translation: If you have time, do drop by.
+            answers: [Falls, Wenn]
+
+          - id: should-it-happen-10
+            type: translate
+            from: en
+            prompt: If I had more money, I would buy a house.
+            answers:
+                [
+                    'Wenn ich mehr Geld hätte, [würde ich ein Haus kaufen|kaufte ich ein Haus].',
+                    'Hätte ich mehr Geld, [würde ich ein Haus kaufen|kaufte ich ein Haus].',
+                ]
+
+          - id: should-it-happen-11
+            type: speak
+            text: Sollte es Probleme geben, melden Sie sich bitte bei mir.
+            translation: Should there be any problems, please get in touch with me.
+
+    - id: provided-that
+      title: Provided that
+      tip: >-
+          Several phrases set a condition more precisely than wenn. Vorausgesetzt, (dass) …, provided
+          that; angenommen, (dass) …, suppose that; gesetzt den Fall, (dass) …, assuming that; unter
+          der Bedingung, dass …, on condition that. After the first three, dass can be left out, and
+          the clause then keeps its verb second: Angenommen, du gewinnst im Lotto: Was machst du?
+      words:
+          [
+              gesetzt den Fall,
+              gewinnst,
+              Kredit,
+              festes,
+              Einkommen,
+              Bedeutung,
+              Zinsen,
+              Zins,
+              Annahme,
+              leihe,
+              leihen,
+              zurückgibst,
+          ]
+      exercises:
+          - id: provided-that-01
+            type: choose
+            prompt: Wir kommen gern, vorausgesetzt, das Wetter ist gut.
+            choices:
+                [
+                    "We'd love to come, provided the weather is good.",
+                    "We're coming, although the weather is good.",
+                    "We'll come because the weather is good.",
+                ]
+            answer: We'd love to come, provided the weather is good.
+
+          - id: provided-that-02
+            type: gap
+            text: ___, du gewinnst im Lotto. Was würdest du mit dem Geld machen?
+            translation: Suppose you win the lottery. What would you do with the money?
+            choices: [Angenommen, Vorausgesetzt, Gesetzt]
+            answers: [Angenommen]
+
+          - id: provided-that-03
+            type: gap
+            text: Er bekommt den Kredit nur unter der ___, dass er ein festes Einkommen hat.
+            translation: He will only get the loan on condition that he has a regular income.
+            choices: [Bedingung, Bedeutung, Behauptung]
+            answers: [Bedingung]
+
+          - id: provided-that-04
+            type: translate
+            from: de
+            prompt: Angenommen, die Zinsen steigen. Was bedeutet das für uns?
+            answers:
+                [
+                    '[Suppose|Supposing|Assuming|Let us say|Say] [the interest rates|interest rates] [rise|go up]. What does that mean for us?',
+                ]
+
+          - id: provided-that-05
+            type: translate
+            from: en
+            prompt: We'll buy the flat, provided the price is right.
+            answers:
+                [
+                    'Wir kaufen die Wohnung, vorausgesetzt, [der Preis stimmt|dass der Preis stimmt].',
+                    'Wir werden die Wohnung kaufen, vorausgesetzt, [der Preis stimmt|dass der Preis stimmt].',
+                    'Wir kaufen die Wohnung, [wenn|falls] der Preis stimmt.',
+                ]
+
+          - id: provided-that-06
+            type: choose
+            from: en
+            prompt: We'll go for a walk unless it rains.
+            choices:
+                [
+                    'Wir gehen spazieren, es sei denn, es regnet.',
+                    'Wir gehen spazieren, es ist denn, es regnet.',
+                    'Wir gehen spazieren, es sei denn, regnet es.',
+                ]
+            answer: Wir gehen spazieren, es sei denn, es regnet.
+
+          - id: provided-that-07
+            type: build
+            from: en
+            prompt: Suppose he says no.
+            answer: Angenommen, er sagt nein.
+            distractors: [Annahme, sagte]
+
+          - id: provided-that-08
+            type: listen
+            mode: type
+            text: Gesetzt den Fall, das Geld reicht nicht. Was machen wir dann?
+            translation: Suppose the money isn't enough. What do we do then?
+
+          - id: provided-that-09
+            type: gap
+            text: Ich leihe dir das Geld, vorausgesetzt, ___ du es mir bis Mai zurückgibst.
+            translation: I'll lend you the money, provided you pay it back by May.
+            answers: [dass]
+
+          - id: provided-that-10
+            type: translate
+            from: en
+            prompt: Suppose you had a million euros.
+            answers:
+                [
+                    'Angenommen, [du hättest|Sie hätten|ihr hättet|du hast|Sie haben] eine Million Euro.',
+                    'Gesetzt den Fall, [du hättest|Sie hätten|du hast|Sie haben] eine Million Euro.',
+                ]
+
+          - id: provided-that-11
+            type: speak
+            text: Wir machen das, unter der Bedingung, dass alle mithelfen.
+            translation: We'll do it on condition that everyone helps.
+
+    - id: even-if
+      title: Even if it's expensive
+      tip: >-
+          Selbst wenn and auch wenn give a condition that changes nothing: Auch wenn es teuer ist,
+          kaufe ich es, even if it's expensive, I'll buy it. Wenn … auch splits the pair, which
+          sounds more written: Wenn es auch teuer war, es hat sich gelohnt. Und wenn adds defiance:
+          Und wenn es regnet, wir gehen trotzdem. After these clauses the main clause may keep its
+          own order, subject first.
+      words: [selbst wenn, beeilt]
+      exercises:
+          - id: even-if-01
+            type: choose
+            prompt: Selbst wenn ich Zeit hätte, würde ich nicht mitkommen.
+            choices:
+                [
+                    "Even if I had time, I wouldn't come along.",
+                    "Since I've got time, I'll come along.",
+                    'If only I had time to come along.',
+                ]
+            answer: Even if I had time, I wouldn't come along.
+
+          - id: even-if-02
+            type: gap
+            text: ___ wenn er sich beeilt, schafft er den Zug nicht mehr.
+            translation: Even if he hurries, he won't make the train.
+            choices: [Selbst, Obwohl, Trotz]
+            answers: [Selbst]
+
+          - id: even-if-03
+            type: gap
+            text: Auch wenn es teuer ist, ___ ich es.
+            translation: Even if it's expensive, I'll buy it.
+            choices: [kaufe, kaufen, gekauft]
+            answers: [kaufe]
+
+          - id: even-if-04
+            type: translate
+            from: de
+            prompt: Auch wenn du recht hast, solltest du dich entschuldigen.
+            answers: ['Even [if|though] you are right, you should [apologise|apologize|say sorry].']
+
+          - id: even-if-05
+            type: translate
+            from: en
+            prompt: Even if it is expensive, it's worth it.
+            answers:
+                [
+                    '[Auch|Selbst] wenn es teuer ist, [lohnt es sich|es lohnt sich].',
+                    'Es lohnt sich, [auch|selbst] wenn es teuer ist.',
+                ]
+
+          - id: even-if-06
+            type: choose
+            from: en
+            prompt: Even if he asks me, I'll say no.
+            choices:
+                [
+                    'Selbst wenn er mich fragt, sage ich nein.',
+                    'Selbst wenn fragt er mich, sage ich nein.',
+                    'Selbst er mich fragt, sage ich nein.',
+                ]
+            answer: Selbst wenn er mich fragt, sage ich nein.
+
+          - id: even-if-07
+            type: build
+            from: en
+            prompt: Even if nobody helps us, we'll do it.
+            answer: Auch wenn uns niemand hilft, machen wir es.
+            distractors: [helfen, obwohl]
+
+          - id: even-if-08
+            type: listen
+            mode: type
+            text: Und wenn die ganze Welt dagegen ist, ich mache es trotzdem.
+            translation: Even if the whole world is against it, I'll do it anyway.
+
+          - id: even-if-09
+            type: gap
+            text: Ich gehe heute joggen, ___ wenn es kalt ist.
+            translation: I'm going jogging today, even if it's cold.
+            answers: [auch, selbst, sogar]
+
+          - id: even-if-10
+            type: translate
+            from: en
+            prompt: Even if I had won, I wouldn't have been happy.
+            answers: ['[Selbst|Auch|Sogar] wenn ich gewonnen hätte, wäre ich nicht glücklich gewesen.']
+
+          - id: even-if-11
+            type: speak
+            text: Wenn es auch teuer war, es hat sich gelohnt.
+            translation: Expensive as it was, it was worth it.
+
+    - id: however-much
+      title: However much he saves
+      tip: >-
+          So … auch and wie … auch (immer) mean however: So viel er auch spart, es reicht nie,
+          however much he saves, it's never enough. Was auch immer, wer auch immer and wo auch immer
+          mean whatever, whoever and wherever. These clauses send their verb to the end, and the
+          main clause after them usually keeps its own order, subject first: Was auch immer
+          passiert, ich bin für dich da.
+      words: [wer auch immer, wo auch immer, beeile, hinkommt, hinkommen, seltsam, komisch, unterstütze, unterstützen]
+      exercises:
+          - id: however-much-01
+            type: choose
+            prompt: So sehr ich mich auch beeile, ich komme immer zu spät.
+            choices:
+                [
+                    "However much I hurry, I'm always late.",
+                    "I'm in such a hurry that I'm late.",
+                    "Since I'm always late, I hurry.",
+                ]
+            answer: However much I hurry, I'm always late.
+
+          - id: however-much-02
+            type: gap
+            text: Was auch ___ passiert, ich bin für dich da.
+            translation: Whatever happens, I'm there for you.
+            choices: [immer, nie, wenn]
+            answers: [immer]
+
+          - id: however-much-03
+            type: gap
+            text: Wie teuer es auch ___, wir kaufen es.
+            translation: However expensive it is, we're buying it.
+            choices: [ist, sein, gewesen]
+            answers: [ist]
+
+          - id: however-much-04
+            type: translate
+            from: de
+            prompt: Wer auch immer das gesagt hat, er hat nicht recht.
+            answers:
+                [
+                    'Whoever said that, [he|they] [is not|are not] right.',
+                    'Whoever said that [is|was] wrong.',
+                    'Whoever said that, [he is|they are] wrong.',
+                ]
+
+          - id: however-much-05
+            type: translate
+            from: en
+            prompt: However hard he works, he earns too little.
+            answers: ['[So|Wie] [hart|viel] er auch arbeitet, [er verdient|verdient er] zu wenig.']
+
+          - id: however-much-06
+            type: choose
+            from: en
+            prompt: Wherever you go, I'll go with you.
+            choices:
+                [
+                    'Wohin du auch gehst, ich gehe mit dir.',
+                    'Wohin du auch gehst, ich mit dir gehe.',
+                    'Wohin gehst du auch, ich gehe mit dir.',
+                ]
+            answer: Wohin du auch gehst, ich gehe mit dir.
+
+          - id: however-much-07
+            type: build
+            from: en
+            prompt: However much he saves, it's never enough.
+            answer: So viel er auch spart, es reicht nie.
+            distractors: [sparst, reichen]
+
+          - id: however-much-08
+            type: listen
+            mode: type
+            text: Wo auch immer sie hinkommt, findet sie schnell Freunde.
+            translation: Wherever she goes, she quickly makes friends.
+
+          - id: however-much-09
+            type: gap
+            text: Wie ___ es auch klingt, es ist wahr.
+            translation: However strange it sounds, it's true.
+            answers: [seltsam, komisch]
+
+          - id: however-much-10
+            type: translate
+            from: en
+            prompt: Whatever you decide, I'll support you.
+            answers:
+                [
+                    '[Was auch immer du entscheidest|Was du auch entscheidest|Wie auch immer du dich entscheidest|Wie du dich auch entscheidest], ich [unterstütze dich|werde dich unterstützen].',
+                    '[Was auch immer Sie entscheiden|Was Sie auch entscheiden|Wie auch immer Sie sich entscheiden|Wie Sie sich auch entscheiden], ich [unterstütze Sie|werde Sie unterstützen].',
+                ]
+
+          - id: however-much-11
+            type: speak
+            text: Was auch immer passiert, ich bin für dich da.
+            translation: Whatever happens, I'm there for you.
+
+    - id: savings
+      title: Saving and investing
+      tip: >-
+          Formal writing has its own words for although: obgleich and wenngleich work like obwohl,
+          and wenngleich can also stand before a single word: ein kleiner, wenngleich wichtiger
+          Schritt. Ungeachtet, regardless of, takes the genitive: ungeachtet der Risiken. And the
+          German of money: Geld anlegen, to invest; die Zinsen, interest; die Aktie, share; das
+          Konto, account; die Rente, pension.
+      words:
+          [
+              ungeachtet,
+              Risiken,
+              ganzes,
+              Aktien,
+              Aktie,
+              wenngleich,
+              anlegen,
+              Konto,
+              obgleich,
+              verdiente,
+              Sparkonto,
+              aufnehmen,
+              riskant,
+              Sicht,
+              wichtiger,
+              schlau,
+              Ersparten,
+              Ersparte,
+              Girokonto,
+              Sparbuch,
+              schwört,
+              schwören,
+              raten,
+              herzlichen,
+              Glückwunsch,
+              erreicht,
+              ähnlicher,
+              Form,
+              abhält,
+              abhalten,
+              Inflation,
+              anzulegen,
+              Notgroschen,
+              beiseitelegen,
+              Waschmaschine,
+              kaputtgehen,
+              Reparatur,
+              Faustregel,
+              Monatsgehälter,
+              Monatsgehalt,
+              Tagesgeldkonto,
+              jederzeit,
+              verfügbar,
+              immerhin,
+              übrig,
+              gilt,
+              mögliche,
+              Rendite,
+              einzelne,
+              einzeln,
+              informiert,
+              informieren,
+              Verluste,
+              breit,
+              gestreuter,
+              streuen,
+              Fonds,
+              Indexfonds,
+              Hunderten,
+              Tausenden,
+              enthält,
+              enthalten,
+              Gewicht,
+              Vergangenheit,
+              garantieren,
+              Versuchung,
+              Panik,
+              endgültig,
+              abwartet,
+              abwarten,
+              Kurse,
+              Kursen,
+              erholen,
+              weltweiten,
+              weltweit,
+              aller,
+              Krisen,
+              Doppelte,
+              dieselbe,
+              festen,
+              Betrag,
+              ständig,
+              Zeitpunkt,
+              achten,
+              Gebühren,
+              verlangt,
+              verlangen,
+              frisst,
+              fressen,
+              Gewinns,
+              teures,
+              Analysten,
+              Analyst,
+              Branchen,
+              Branche,
+              ausschließen,
+              Waffen,
+              Waffe,
+              unterschiedlich,
+              Produkten,
+              Produkt,
+              komplizierten,
+              kompliziert,
+              vorsichtig,
+              Sätzen,
+              Finger,
+              Mittagessen,
+              nachmachen,
+          ]
+      exercises:
+          - id: savings-01
+            type: choose
+            prompt: Ungeachtet der Risiken legte er sein ganzes Geld in Aktien an.
+            choices:
+                [
+                    'Regardless of the risks, he invested all his money in shares.',
+                    'Because of the risks, he took all his money out of shares.',
+                    'He paid no attention to his shares.',
+                ]
+            answer: Regardless of the risks, he invested all his money in shares.
+
+          - id: savings-02
+            type: gap
+            text: Die Zinsen sind niedrig, ___ sie wieder etwas gestiegen sind.
+            translation: Interest rates are low, although they've risen a little again.
+            choices: [wenngleich, ungeachtet, sodass]
+            answers: [wenngleich]
+
+          - id: savings-03
+            type: gap
+            text: Ich möchte mein Geld sicher ___.
+            translation: I'd like to invest my money safely.
+            choices: [anlegen, anziehen, anrufen]
+            answers: [anlegen]
+
+          - id: savings-04
+            type: match
+            pairs:
+                - [Zinsen, interest]
+                - [Aktie, share]
+                - [Konto, account]
+                - [Rente, pension]
+                - [Kredit, loan]
+
+          - id: savings-05
+            type: translate
+            from: de
+            prompt: Obgleich er viel verdiente, hatte er nie Geld.
+            answers:
+                ['[Although|Even though|Though] he earned [a lot|well|good money], he never had [any money|money].']
+
+          - id: savings-06
+            type: translate
+            from: en
+            prompt: Is it worth opening a savings account?
+            answers: ['Lohnt es sich, ein Sparkonto zu eröffnen?', 'Lohnt sich ein Sparkonto?']
+
+          - id: savings-07
+            type: build
+            from: en
+            prompt: She saves a hundred euros every month.
+            answer: Sie spart jeden Monat hundert Euro.
+            answers: [Jeden Monat spart sie hundert Euro.]
+            distractors: [sparen, Monate]
+
+          - id: savings-08
+            type: listen
+            mode: type
+            text: Für die Rente sollte man früh anfangen zu sparen.
+            translation: You should start saving early for your pension.
+
+          - id: savings-09
+            type: gap
+            text: Für die Wohnung mussten wir einen ___ bei der Bank aufnehmen.
+            translation: We had to take out a loan from the bank for the flat.
+            answers: [Kredit]
+
+          - id: savings-10
+            type: translate
+            from: en
+            prompt: Shares are risky, but in the long term they're worth it.
+            answers:
+                [
+                    'Aktien sind riskant, aber [langfristig|auf lange Sicht] lohnen sie sich.',
+                    'Aktien sind riskant, [langfristig|auf lange Sicht] lohnen sie sich aber.',
+                ]
+
+          - id: savings-11
+            type: speak
+            text: Es war ein kleiner, wenngleich wichtiger Schritt.
+            translation: It was a small, though important, step.
+
+reading:
+    title: Wohin mit dem Ersparten?
+    text: |
+        Liebe Frau Hartmann,
+        ich bin 29, arbeite seit drei Jahren als Ingenieur in Köln und habe inzwischen etwa 15.000 Euro gespart. Das Geld liegt auf meinem Girokonto und bringt keinen Cent Zinsen. Meine Eltern sagen, ich solle es auf ein Sparbuch legen, wie sie es immer gemacht haben. Mein Kollege hingegen schwört auf Aktien und erzählt jeden Tag, wie viel er wieder verdient hat. Ehrlich gesagt verstehe ich von Geld nicht viel, und ich habe Angst, alles zu verlieren. Außerdem möchte ich in ein paar Jahren vielleicht eine Wohnung kaufen. Was würden Sie mir raten?
+        Lukas aus Köln
+        Lieber Lukas,
+        zunächst einmal: herzlichen Glückwunsch! Wer mit Ende zwanzig 15.000 Euro gespart hat, hat schon vieles richtig gemacht. Ihre Frage erreicht mich übrigens in ähnlicher Form fast jede Woche. Und Ihre Angst ist vernünftig, selbst wenn sie Sie im Moment davon abhält, eine Entscheidung zu treffen. Geld, das auf dem Girokonto liegt, ist zwar sicher, verliert aber jedes Jahr an Wert. Liegt die Inflation bei drei Prozent, sind Ihre 15.000 Euro in zehn Jahren nur noch so viel wert wie heute etwa 11.000. Nichts zu tun ist also auch eine Entscheidung, und zwar keine gute.
+        Bevor Sie anfangen, Geld anzulegen, sollten Sie allerdings einen Notgroschen beiseitelegen. Sollte Ihre Waschmaschine kaputtgehen oder Ihr Auto eine teure Reparatur brauchen, müssen Sie an Geld kommen, ohne etwas verkaufen zu müssen. Als Faustregel gelten drei bis sechs Monatsgehälter. Dieses Geld gehört auf ein Tagesgeldkonto, wo es jederzeit verfügbar ist und immerhin ein wenig Zinsen bringt.
+        Was übrig bleibt, können Sie langfristig anlegen. Hier gilt eine alte Regel: Je höher die mögliche Rendite, desto höher das Risiko. Ein Sparbuch, wie es Ihre Eltern empfehlen, ist sehr sicher, bringt aber kaum etwas. Einzelne Aktien können viel Geld bringen, aber genauso schnell an Wert verlieren. So gut Ihr Kollege auch informiert sein mag: Niemand weiß, wie sich eine einzelne Firma in den nächsten Jahren entwickeln wird. Erzählt er Ihnen nur von seinen Gewinnen, dürfte er die Verluste vergessen haben.
+        Für viele Menschen in Ihrer Lage ist ein breit gestreuter Fonds eine gute Lösung, etwa ein Indexfonds, der die Aktien von Hunderten oder Tausenden Unternehmen auf der ganzen Welt enthält. Geht es einer Firma schlecht, fällt das kaum ins Gewicht. Vorausgesetzt, Sie lassen das Geld mindestens zehn bis fünfzehn Jahre liegen, waren solche Fonds in der Vergangenheit fast immer ein gutes Geschäft, wenngleich niemand garantieren kann, dass das auch in Zukunft so bleibt.
+        Wichtig ist dabei vor allem eines: Ruhe. Es wird Jahre geben, in denen der Wert Ihres Fonds um zwanzig oder dreißig Prozent fällt. Wie groß die Versuchung dann auch sein mag, verkaufen Sie nicht in Panik. Wer in einer Krise verkauft, macht seine Verluste endgültig. Wer abwartet, hat gute Chancen, dass sich die Kurse wieder erholen. Angenommen, Sie hätten vor zwanzig Jahren in einen weltweiten Indexfonds investiert und das Geld trotz aller Krisen liegen lassen: Sie hätten heute deutlich mehr als das Doppelte.
+        Viele meiner Leser fragen, ob es nicht klüger sei, auf den richtigen Moment zu warten. Meine Antwort ist immer dieselbe: Den richtigen Moment kennt niemand. Statt alles auf einmal anzulegen, können Sie aber auch jeden Monat einen festen Betrag investieren, zum Beispiel 200 Euro. So kaufen Sie bei hohen Kursen weniger und bei niedrigen mehr, und Sie müssen sich nicht ständig fragen, ob jetzt der richtige Zeitpunkt ist.
+        Achten Sie außerdem auf die Kosten. Ein Fonds, der jedes Jahr zwei Prozent Gebühren verlangt, frisst über die Jahre einen großen Teil Ihres Gewinns auf. Indexfonds sind in der Regel deutlich günstiger, da kein teures Team von Analysten entscheiden muss, welche Aktien gekauft werden. Ist Ihnen wichtig, wo Ihr Geld arbeitet, gibt es inzwischen auch Fonds, die Unternehmen aus bestimmten Branchen ausschließen, etwa Waffen oder Kohle. Wie streng solche Regeln wirklich sind, ist allerdings sehr unterschiedlich, und ein Blick in die Unterlagen lohnt sich immer.
+        Eine letzte Bitte: Unterschreiben Sie nichts, was Sie nicht verstehen. Ungeachtet aller Versprechen sollten Sie bei Produkten mit hohen Gebühren oder komplizierten Bedingungen vorsichtig sein. Können Sie nicht in zwei Sätzen erklären, wie ein Produkt funktioniert, lassen Sie lieber die Finger davon. Und wenn Ihr Kollege beim nächsten Mittagessen wieder von seinen Aktien erzählt, hören Sie ruhig zu. Sie müssen ja nicht alles nachmachen.
+        Mit herzlichen Grüßen
+        Ihre Julia Hartmann
+
+test:
+    - id: money-test-01
+      type: gap
+      text: ___ Sie Fragen haben, rufen Sie uns an.
+      translation: Should you have any questions, give us a call.
+      choices: [Sollten, Sollen, Wollen]
+      answers: [Sollten]
+
+    - id: money-test-02
+      type: choose
+      prompt: Angenommen, du hättest eine Million Euro. Was würdest du tun?
+      choices:
+          [
+              'Suppose you had a million euros. What would you do?',
+              'You accepted a million euros. What did you do?',
+              'If you take a million euros, what will you do?',
+          ]
+      answer: Suppose you had a million euros. What would you do?
+
+    - id: money-test-03
+      type: translate
+      from: en
+      prompt: Even if it rains, we'll go.
+      answers:
+          [
+              '[Auch|Selbst|Sogar] wenn es regnet, [gehen|fahren] wir.',
+              'Wir [gehen|fahren], [auch|selbst|sogar] wenn es regnet.',
+          ]
+
+    - id: money-test-04
+      type: gap
+      text: Was auch ___ passiert, ich bleibe hier.
+      translation: Whatever happens, I'm staying here.
+      choices: [immer, nie, schon]
+      answers: [immer]
+
+    - id: money-test-05
+      type: translate
+      from: de
+      prompt: Vorausgesetzt, das Wetter ist gut, fahren wir ans Meer.
+      answers:
+          [
+              '[Provided|Providing|Assuming|As long as] [the weather is good|that the weather is good], we[| will] go to the [sea|seaside|coast].',
+              'We[| will] go to the [sea|seaside|coast], [provided|providing|as long as] [the weather is good|that the weather is good].',
+          ]
+
+    - id: money-test-06
+      type: build
+      from: en
+      prompt: Whoever it was, he was clever.
+      answer: Wer auch immer es war, er war schlau.
+      distractors: [wo, ist]
+
+    - id: money-test-07
+      type: listen
+      mode: type
+      text: Sollte der Zug ausfallen, nehmen wir den Bus.
+      translation: Should the train be cancelled, we'll take the bus.
+
+    - id: money-test-08
+      type: choose
+      from: en
+      prompt: Regardless of the cost, we'll do it.
+      choices:
+          [
+              Ungeachtet der Kosten machen wir es.,
+              Ungeachtet die Kosten machen wir es.,
+              Ungeachtet der Kosten wir machen es.,
+          ]
+      answer: Ungeachtet der Kosten machen wir es.
+
+    - id: money-test-09
+      type: gap
+      text: Ich möchte mein Geld langfristig ___.
+      translation: I'd like to invest my money for the long term.
+      answers: [anlegen, investieren]
+
+    - id: money-test-10
+      type: translate
+      from: en
+      prompt: Provided everyone helps, we'll be finished by six.
+      answers:
+          [
+              'Vorausgesetzt, [alle helfen|dass alle helfen|alle helfen mit|dass alle mithelfen], sind wir bis sechs[| Uhr] fertig.',
+              'Wir sind bis sechs[| Uhr] fertig, vorausgesetzt, [alle helfen|dass alle helfen|alle helfen mit|dass alle mithelfen].',
+              'Wenn alle [helfen|mithelfen], sind wir bis sechs[| Uhr] fertig.',
+          ]
+
+    - id: money-test-11
+      type: translate
+      from: de
+      prompt: Obgleich die Zinsen niedrig sind, sparen viele Menschen.
+      answers:
+          [
+              '[Although|Even though|Though] [interest rates|the interest rates|interest] [are|is] low, many people [save|are saving|still save].',
+          ]
+
+    - id: money-test-12
+      type: gap
+      text: Er kommt bestimmt, es sei ___, er ist krank.
+      translation: He'll definitely come, unless he's ill.
+      choices: [denn, dann, wenn]
+      answers: [denn]
