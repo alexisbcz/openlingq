@@ -1,0 +1,728 @@
+id: travel-trouble
+title: A trip that went wrong
+description: Link ideas with obwohl, trotzdem and deshalb, put events in order with nachdem, bevor and während, tell als from wenn and wann, and tell the story of a trip that went wrong.
+cefr: B1
+
+words:
+    # Lesson although
+    - { text: obwohl, gloss: although; even though (sends the verb to the end) }
+    - { text: trotzdem, gloss: all the same; still; anyway }
+    - { text: nass, gloss: wet }
+    - { text: gewartet, gloss: waited (warten), lemma: warten }
+    - { text: mitgekommen, gloss: come along (mitkommen), lemma: mitkommen }
+    - { text: wenig, gloss: 'little; not much (wenig Zeit: not much time)' }
+
+    # Lesson thats-why
+    - { text: deshalb, gloss: "that's why; so; therefore" }
+    - { text: deswegen, gloss: "that's why; so; for that reason" }
+    - { text: darum, gloss: "that's why; so; about it" }
+    - { text: Flughafen, gloss: 'der Flughafen: airport' }
+    - { text: Flug, gloss: 'der Flug: flight' }
+    - { text: Stau, gloss: 'der Stau: traffic jam; tailback' }
+    - { text: gestanden, gloss: 'stood (stehen; im Stau gestanden: stuck in a traffic jam)', lemma: stehen }
+    - { text: gestreikt, gloss: went on strike; been on strike (streiken) }
+    - { text: Streik, gloss: 'der Streik: strike' }
+
+    # Lesson after
+    - { text: nachdem, gloss: after (sends the verb to the end) }
+    - { text: bevor, gloss: before (sends the verb to the end) }
+    - { text: gelandet, gloss: landed (landen), lemma: landen }
+    - { text: landen, gloss: to land }
+    - { text: Koffer, gloss: 'der Koffer: suitcase; suitcases' }
+    - { text: Gepäck, gloss: 'das Gepäck: luggage; baggage' }
+    - { text: gepackt, gloss: packed (packen), lemma: packen }
+    - { text: packen, gloss: to pack }
+    - { text: verpasst, gloss: missed (verpassen), lemma: verpassen }
+    - { text: losgefahren, gloss: set off; left (losfahren), lemma: losfahren }
+    - { text: losfahren, gloss: to set off; to leave (by car or train) }
+    - { text: geholt, gloss: fetched; got (holen), lemma: holen }
+    - { text: ankamen, gloss: '(wir, sie, Sie) arrived (in a clause: als wir ankamen)', lemma: ankommen }
+    - { text: gerufen, gloss: 'called (rufen; ein Taxi rufen: to call a taxi)', lemma: rufen }
+    - { text: los, gloss: "off; away (losfahren; was ist los?: what's the matter?)" }
+
+    # Lesson while
+    - { text: während, gloss: while; during }
+    - { text: sobald, gloss: as soon as (sends the verb to the end) }
+    - { text: Panne, gloss: 'die Panne: breakdown (with a car); mishap' }
+    - { text: kaputt, gloss: broken; worn out }
+    - { text: Werkstatt, gloss: 'die Werkstatt: garage (for repairs); workshop' }
+    - { text: Reifen, gloss: 'der Reifen: tyre; tire' }
+    - { text: Ferienwohnung, gloss: 'die Ferienwohnung: holiday flat; holiday apartment' }
+    - { text: Hilfe, gloss: 'die Hilfe: help' }
+    - { text: decken, gloss: 'to cover (den Tisch decken: to lay the table)' }
+    - { text: deckst, gloss: '(du) cover; lay (den Tisch)', lemma: decken }
+    - { text: aufhört, gloss: '(er, sie, es) stops (aufhören at the end of a clause)', lemma: aufhören }
+    - { text: ruf, gloss: 'call! (to a friend; ruf mich an: call me)', lemma: rufen }
+    - { text: unterwegs, gloss: on the way; out and about }
+    - { text: schliefen, gloss: '(wir, sie, Sie) slept; were asleep', lemma: schlafen }
+
+    # Lesson when
+    - { text: jedes Mal, gloss: every time }
+    - { text: Ostsee, gloss: 'die Ostsee: the Baltic Sea' }
+    - { text: Tante, gloss: 'die Tante: aunt' }
+    - { text: besuchte, gloss: '(ich, er, sie, es) visited', lemma: besuchen }
+    - { text: Handys, gloss: mobile phones; cell phones, lemma: Handy }
+
+    # Reading
+    - { text: Erholung, gloss: 'die Erholung: rest; relaxation' }
+    - { text: Abfahrt, gloss: 'die Abfahrt: departure' }
+    - { text: Autobahn, gloss: 'die Autobahn: motorway; highway' }
+    - { text: Abschleppwagen, gloss: 'der Abschleppwagen: tow truck; breakdown truck' }
+    - { text: Ersatzteil, gloss: 'das Ersatzteil: spare part' }
+    - { text: regnete, gloss: (es) rained, lemma: regnen }
+    - { text: lachten, gloss: '(wir, sie, Sie) laughed', lemma: lachen }
+    - { text: Pannen, gloss: breakdowns; mishaps, lemma: Panne }
+    - { text: verbringen, gloss: to spend (time) }
+    - { text: verbracht, gloss: spent (verbringen), lemma: verbringen }
+    - {
+          text: freuten,
+          gloss: '(wir, sie, Sie) were glad (wir freuten uns auf: we were looking forward to)',
+          lemma: freuen,
+      }
+    - { text: weiterfahren, gloss: to drive on; to continue (a journey) }
+    - { text: weitergefahren, gloss: driven on; continued (weiterfahren), lemma: weiterfahren }
+    - { text: fing, gloss: '(ich, er, sie, es) started (fing … an: anfangen)', lemma: anfangen }
+    - { text: gelacht, gloss: laughed (lachen), lemma: lachen }
+    - { text: schien, gloss: '(er, sie, es) shone; seemed', lemma: scheinen }
+
+lessons:
+    - id: although
+      title: Although it's raining
+      tip: >-
+          Obwohl, although, starts a clause and sends the verb to the end: Wir gehen spazieren,
+          obwohl es regnet. Trotzdem, all the same, says the same thing from the other side. It is
+          not a conjunction but a word in the clause, so the verb comes straight after it: Es
+          regnet. Trotzdem gehen wir spazieren.
+      words: [obwohl, trotzdem, nass, gewartet, mitgekommen, wenig]
+      exercises:
+          - id: although-01
+            type: choose
+            prompt: Wir gehen spazieren, obwohl es regnet.
+            choices:
+                [
+                    "We're going for a walk although it's raining.",
+                    "We're going for a walk because it's raining.",
+                    "We're not going for a walk because it's raining.",
+                ]
+            answer: We're going for a walk although it's raining.
+
+          - id: although-02
+            type: gap
+            text: Es regnet. ___ gehen wir spazieren.
+            translation: It's raining. We're going for a walk all the same.
+            choices: [Trotzdem, Obwohl, Weil]
+            answers: [Trotzdem]
+
+          - id: although-03
+            type: gap
+            text: Er geht zur Arbeit, obwohl er Fieber ___.
+            translation: He's going to work although he has a temperature.
+            choices: [hat, hatte er, haben]
+            answers: [hat]
+
+          - id: although-04
+            type: match
+            pairs:
+                - [obwohl, although]
+                - [trotzdem, all the same]
+                - [nass, wet]
+                - [Fieber, fever]
+                - [teuer, expensive]
+
+          - id: although-05
+            type: translate
+            from: en
+            prompt: I bought the jacket although it was expensive.
+            answers:
+                [
+                    'Ich habe die Jacke gekauft, obwohl sie teuer war.',
+                    'Obwohl die Jacke teuer war, habe ich sie gekauft.',
+                ]
+
+          - id: although-06
+            type: translate
+            from: de
+            prompt: Ich war müde. Trotzdem bin ich mitgekommen.
+            answers:
+                [
+                    'I was tired. [I came along all the same|I still came along|I came along anyway].',
+                    'I was tired, but I came along all the same.',
+                    'I was tired, but I still came along.',
+                    'I was tired, but I came along anyway.',
+                ]
+
+          - id: although-07
+            type: build
+            from: en
+            prompt: Although it was cold, we swam in the lake.
+            answer: Obwohl es kalt war, sind wir im See geschwommen.
+            distractors: [trotzdem, haben]
+
+          - id: although-08
+            type: listen
+            mode: type
+            text: Obwohl wir lange gewartet haben, ist der Bus nicht gekommen.
+            translation: Although we waited for a long time, the bus didn't come.
+
+          - id: although-09
+            type: gap
+            text: Ich habe wenig Zeit. ___ helfe ich dir.
+            translation: I don't have much time. I'll help you all the same.
+            answers: [Trotzdem]
+
+          - id: although-10
+            type: choose
+            from: en
+            prompt: although he's ill
+            choices: [obwohl er krank ist, obwohl ist er krank, trotzdem er krank ist]
+            answer: obwohl er krank ist
+
+          - id: although-11
+            type: translate
+            from: en
+            prompt: We were wet, but we were happy all the same.
+            answers:
+                [
+                    'Wir waren nass, aber trotzdem [waren wir|] glücklich.',
+                    'Wir waren nass, aber wir waren trotzdem glücklich.',
+                    'Wir waren nass. Trotzdem waren wir glücklich.',
+                ]
+
+          - id: although-12
+            type: speak
+            text: Obwohl ich müde bin, gehe ich heute Abend aus.
+            translation: Although I'm tired, I'm going out tonight.
+
+    - id: thats-why
+      title: That's why we were late
+      tip: >-
+          Deshalb, deswegen and darum all mean that's why or so, and work like trotzdem: the verb
+          comes straight after them. Der Flug war gestrichen. Deshalb sind wir mit dem Zug
+          gefahren. Weil gives the reason, deshalb gives the result: Wir sind zu spät gekommen,
+          weil wir im Stau gestanden haben.
+      words:
+          [
+              deshalb,
+              deswegen,
+              darum,
+              Flughafen,
+              Flug,
+              Stau,
+              gestanden,
+              gestreikt,
+              Streik,
+              verpasst,
+              losgefahren,
+              losfahren,
+          ]
+      exercises:
+          - id: thats-why-01
+            type: choose
+            prompt: Ich hatte Hunger. Deshalb habe ich ein Brötchen gekauft.
+            choices:
+                [
+                    "I was hungry. That's why I bought a roll.",
+                    "I wasn't hungry, but I bought a roll.",
+                    'I bought a roll, but I was still hungry.',
+                ]
+            answer: I was hungry. That's why I bought a roll.
+
+          - id: thats-why-02
+            type: gap
+            text: Wir haben im Stau gestanden. Deshalb ___ wir zu spät gekommen.
+            translation: We were stuck in a traffic jam. That's why we were late.
+            choices: [sind, haben]
+            answers: [sind]
+
+          - id: thats-why-03
+            type: gap
+            text: Es hat geregnet. ___ sind wir zu Hause geblieben.
+            translation: It rained. So we stayed at home.
+            choices: [Deswegen, Obwohl, Weil]
+            answers: [Deswegen]
+
+          - id: thats-why-04
+            type: match
+            pairs:
+                - [Flughafen, airport]
+                - [Flug, flight]
+                - [Stau, traffic jam]
+                - [Streik, strike]
+                - [deshalb, that's why]
+
+          - id: thats-why-05
+            type: translate
+            from: de
+            prompt: Die Bahn hat gestreikt. Deshalb sind wir mit dem Auto gefahren.
+            answers:
+                [
+                    "The [railway|trains|train drivers|railways] went on strike. [That's why|So] we went by car.",
+                    'The [railway|trains|train drivers|railways] were on strike, so we went by car.',
+                    "There was a train strike[, so|. That's why] we went by car.",
+                ]
+
+          - id: thats-why-06
+            type: translate
+            from: en
+            prompt: I'm ill. That's why I'm staying at home.
+            answers: ['Ich bin krank. [Deshalb|Deswegen|Darum] bleibe ich zu Hause.']
+
+          - id: thats-why-07
+            type: build
+            from: en
+            prompt: We were late because we were stuck in a traffic jam.
+            answer: Wir sind zu spät gekommen, weil wir im Stau gestanden haben.
+            distractors: [deshalb, hatten]
+
+          - id: thats-why-08
+            type: listen
+            mode: type
+            text: Der Flug hatte Verspätung. Deswegen haben wir den Zug verpasst.
+            translation: The flight was delayed. That's why we missed the train.
+
+          - id: thats-why-09
+            type: gap
+            text: Ich spreche kein Spanisch. Darum ___ ich einen Sprachkurs.
+            translation: I don't speak Spanish. That's why I'm doing a language course.
+            answers: [mache]
+
+          - id: thats-why-10
+            type: choose
+            from: en
+            prompt: "That's why I'm tired."
+            choices: [Deshalb bin ich müde., Deshalb ich bin müde., Weil bin ich müde.]
+            answer: Deshalb bin ich müde.
+
+          - id: thats-why-11
+            type: translate
+            from: en
+            prompt: The flight was too expensive, so we took the train.
+            answers:
+                - 'Der Flug war zu teuer, [deshalb|deswegen|darum] sind wir mit dem Zug gefahren.'
+                - 'Der Flug war zu teuer, [deshalb|deswegen|darum] haben wir den Zug genommen.'
+
+          - id: thats-why-12
+            type: speak
+            text: Wir sind früh losgefahren, weil wir den Flug nicht verpassen wollten.
+            translation: We set off early because we didn't want to miss the flight.
+
+    - id: after
+      title: After we had landed
+      tip: >-
+          To say that one thing had happened before another, German uses the past perfect: hatte
+          or war plus the participle. Nachdem, after, goes with it, and the verb goes to the end:
+          Nachdem wir gelandet waren, haben wir das Gepäck geholt. Bevor, before, needs no special
+          tense: Bevor wir losfahren, packen wir die Koffer.
+      words: [nachdem, bevor, gelandet, landen, Koffer, Gepäck, gepackt, packen, geholt, ankamen, gerufen, los]
+      exercises:
+          - id: after-01
+            type: choose
+            prompt: Nachdem wir gegessen hatten, sind wir spazieren gegangen.
+            choices:
+                [
+                    'After we had eaten, we went for a walk.',
+                    'Before we ate, we went for a walk.',
+                    'While we were eating, we went for a walk.',
+                ]
+            answer: After we had eaten, we went for a walk.
+
+          - id: after-02
+            type: gap
+            text: Nachdem das Flugzeug gelandet ___, haben wir unser Gepäck geholt.
+            translation: After the plane had landed, we got our luggage.
+            choices: [war, hatte, ist]
+            answers: [war]
+
+          - id: after-03
+            type: gap
+            text: Ich ___ den Zug schon verpasst.
+            translation: I had already missed the train.
+            choices: [hatte, war]
+            answers: [hatte]
+
+          - id: after-04
+            type: match
+            pairs:
+                - [nachdem, after]
+                - [bevor, before]
+                - [Koffer, suitcase]
+                - [Gepäck, luggage]
+                - [landen, to land]
+
+          - id: after-05
+            type: translate
+            from: en
+            prompt: Before we set off, we pack the suitcases.
+            answers: ['Bevor wir losfahren, packen wir die Koffer.', 'Wir packen die Koffer, bevor wir losfahren.']
+
+          - id: after-06
+            type: translate
+            from: de
+            prompt: Als wir am Bahnhof ankamen, war der Zug schon weg.
+            answers: ['When we [arrived at|got to] the station, the train had already [gone|left].']
+
+          - id: after-07
+            type: build
+            from: en
+            prompt: After she had packed the suitcase, she called a taxi.
+            answer: Nachdem sie den Koffer gepackt hatte, hat sie ein Taxi gerufen.
+            distractors: [war, bevor]
+
+          - id: after-08
+            type: listen
+            mode: type
+            text: Bevor ich ins Bett gehe, lese ich ein bisschen.
+            translation: Before I go to bed, I read a little.
+
+          - id: after-09
+            type: gap
+            text: Nachdem er nach Hause gekommen ___, hat er gekocht.
+            translation: After he had got home, he cooked.
+            answers: [war]
+
+          - id: after-10
+            type: choose
+            from: en
+            prompt: We had already eaten.
+            choices: [Wir hatten schon gegessen., Wir waren schon gegessen., Wir hatten schon essen.]
+            answer: Wir hatten schon gegessen.
+
+          - id: after-11
+            type: translate
+            from: en
+            prompt: When does the train leave?
+            answers: ['Wann fährt der Zug [ab|los]?']
+
+          - id: after-12
+            type: speak
+            text: Wir fahren los, nachdem wir gefrühstückt haben.
+            translation: We'll set off after we've had breakfast.
+
+    - id: while
+      title: While we were waiting
+      tip: >-
+          Während, while, sends the verb to the end: Während ich auf den Bus gewartet habe, habe
+          ich gelesen. Bis, until, and sobald, as soon as, work the same way: Wir warten, bis der
+          Regen aufhört. Ruf mich an, sobald du da bist.
+      words:
+          [
+              während,
+              sobald,
+              Panne,
+              kaputt,
+              Werkstatt,
+              Reifen,
+              Ferienwohnung,
+              Hilfe,
+              deckst,
+              decken,
+              aufhört,
+              ruf,
+              unterwegs,
+              schliefen,
+          ]
+      exercises:
+          - id: while-01
+            type: choose
+            prompt: Während ich koche, deckst du den Tisch.
+            choices:
+                [
+                    'While I cook, you lay the table.',
+                    'After I cook, you lay the table.',
+                    'While you cook, I lay the table.',
+                ]
+            answer: While I cook, you lay the table.
+
+          - id: while-02
+            type: gap
+            text: Wir warten hier, ___ der Regen aufhört.
+            translation: We'll wait here until the rain stops.
+            choices: [bis, während, nachdem]
+            answers: [bis]
+
+          - id: while-03
+            type: gap
+            text: Ruf mich an, ___ du da bist.
+            translation: Call me as soon as you're there.
+            choices: [sobald, bis, obwohl]
+            answers: [sobald]
+
+          - id: while-04
+            type: match
+            pairs:
+                - [während, while]
+                - [sobald, as soon as]
+                - [Panne, breakdown]
+                - [kaputt, broken]
+                - [Reifen, tyre]
+
+          - id: while-05
+            type: translate
+            from: de
+            prompt: Unterwegs hatten wir eine Panne.
+            answers:
+                [
+                    'On the way we [had|got] a breakdown.',
+                    'We [had|got] a breakdown on the way.',
+                    'Our car broke down on the way.',
+                ]
+
+          - id: while-06
+            type: translate
+            from: en
+            prompt: The car is in the garage.
+            answers: ['Das Auto ist in der Werkstatt.']
+
+          - id: while-07
+            type: build
+            from: en
+            prompt: While the car was being repaired, we waited in a café.
+            answer: Während das Auto repariert wurde, haben wir in einem Café gewartet.
+            distractors: [bis, wird]
+
+          - id: while-08
+            type: listen
+            mode: type
+            text: Der Reifen war kaputt, und wir mussten auf Hilfe warten.
+            translation: The tyre was broken, and we had to wait for help.
+
+          - id: while-09
+            type: gap
+            text: Während die Kinder schliefen, ___ wir die Koffer gepackt.
+            translation: While the children were asleep, we packed the suitcases.
+            answers: [haben]
+
+          - id: while-10
+            type: choose
+            from: en
+            prompt: as soon as I know
+            choices: [sobald ich es weiß, sobald weiß ich es, bis ich es weiß]
+            answer: sobald ich es weiß
+
+          - id: while-11
+            type: translate
+            from: en
+            prompt: We stayed in a holiday flat.
+            answers: ['Wir haben in einer Ferienwohnung gewohnt.', 'Wir wohnten in einer Ferienwohnung.']
+
+          - id: while-12
+            type: speak
+            text: Ich schreibe dir, sobald ich zu Hause bin.
+            translation: I'll write to you as soon as I'm home.
+
+    - id: als-wenn
+      title: When I was a child
+      tip: >-
+          English when is three words in German. Als is for one event or period in the past: Als
+          ich ein Kind war, … Wenn is for the present, the future and things that happened again
+          and again: Jedes Mal, wenn ich nach Berlin fahre, … Wann asks a question, direct or
+          indirect: Wann kommst du? Ich weiß nicht, wann er kommt.
+      words:
+          [
+              jedes Mal,
+              Ostsee,
+              Tante,
+              besuchte,
+              Handys,
+              Erholung,
+              Abfahrt,
+              Autobahn,
+              Abschleppwagen,
+              Ersatzteil,
+              regnete,
+              lachten,
+              Pannen,
+              verbringen,
+              verbracht,
+              freuten,
+              weitergefahren,
+              weiterfahren,
+              fing,
+              gelacht,
+              schien,
+          ]
+      exercises:
+          - id: als-wenn-01
+            type: choose
+            prompt: Als ich ein Kind war, waren wir jeden Sommer an der Ostsee.
+            choices:
+                [
+                    'When I was a child, we went to the Baltic every summer.',
+                    'If I were a child, I would go to the Baltic every summer.',
+                    'When I have children, we will go to the Baltic every summer.',
+                ]
+            answer: When I was a child, we went to the Baltic every summer.
+
+          - id: als-wenn-02
+            type: gap
+            text: ___ ich gestern nach Hause kam, war niemand da.
+            translation: When I came home yesterday, nobody was there.
+            choices: [Als, Wenn, Wann]
+            answers: [Als]
+
+          - id: als-wenn-03
+            type: gap
+            text: Jedes Mal, ___ ich ihn sehe, lacht er.
+            translation: Every time I see him, he laughs.
+            choices: [wenn, als, wann]
+            answers: [wenn]
+
+          - id: als-wenn-04
+            type: gap
+            text: Weißt du, ___ der Film beginnt?
+            translation: Do you know when the film starts?
+            choices: [wann, wenn, als]
+            answers: [wann]
+
+          - id: als-wenn-05
+            type: translate
+            from: en
+            prompt: When I was in Berlin, I visited my aunt.
+            answers:
+                [
+                    'Als ich in Berlin war, habe ich meine Tante besucht.',
+                    'Als ich in Berlin war, besuchte ich meine Tante.',
+                ]
+
+          - id: als-wenn-06
+            type: translate
+            from: de
+            prompt: Damals gab es noch keine Handys.
+            answers:
+                [
+                    '[Back then|At that time|In those days] there were no mobile phones yet.',
+                    '[Back then|At that time|In those days] there were no mobile phones.',
+                    '[Back then|At that time|In those days] there were no cell phones.',
+                    'There were no mobile phones [back then|at that time|in those days].',
+                ]
+
+          - id: als-wenn-07
+            type: build
+            from: en
+            prompt: When it rains, I stay at home.
+            answer: Wenn es regnet, bleibe ich zu Hause.
+            distractors: [als, wann]
+
+          - id: als-wenn-08
+            type: listen
+            mode: type
+            text: Als wir in Wien ankamen, hat es geregnet.
+            translation: When we arrived in Vienna, it was raining.
+
+          - id: als-wenn-09
+            type: gap
+            text: Immer ___ ich Urlaub habe, fahre ich ans Meer.
+            translation: Whenever I'm on holiday, I go to the seaside.
+            answers: [wenn]
+
+          - id: als-wenn-10
+            type: choose
+            from: en
+            prompt: When I was young, I lived in Hamburg.
+            choices:
+                [
+                    'Als ich jung war, habe ich in Hamburg gewohnt.',
+                    'Wenn ich jung war, habe ich in Hamburg gewohnt.',
+                    'Wann ich jung war, habe ich in Hamburg gewohnt.',
+                ]
+            answer: Als ich jung war, habe ich in Hamburg gewohnt.
+
+          - id: als-wenn-11
+            type: translate
+            from: en
+            prompt: I don't know when he's coming.
+            answers: ['Ich weiß nicht, wann er kommt.']
+
+          - id: als-wenn-12
+            type: speak
+            text: Das erste Mal war ich mit zehn Jahren in Italien.
+            translation: The first time I was in Italy, I was ten.
+
+reading:
+    title: Urlaub mit Pannen
+    text: |
+        Letzten Sommer wollten wir zwei Wochen an der Ostsee verbringen. Wir hatten eine Ferienwohnung direkt am Meer gebucht, und wir freuten uns sehr auf die Erholung.
+        Am Tag der Abfahrt sind wir früh losgefahren, weil wir nicht im Stau stehen wollten. Trotzdem haben wir auf der Autobahn drei Stunden im Stau gestanden. Nachdem wir endlich weitergefahren waren, hatten wir eine Panne: Ein Reifen war kaputt. Während wir auf den Abschleppwagen warteten, fing es an zu regnen.
+        Das Auto musste in die Werkstatt, und das Ersatzteil sollte erst am nächsten Tag kommen. Deshalb haben wir die Nacht in einem kleinen Hotel verbracht. Obwohl wir alle müde waren, haben wir am Abend viel gelacht.
+        Als wir am nächsten Tag endlich ankamen, war die Ferienwohnung sehr schön, aber es regnete immer noch. Es regnete die ganze erste Woche. Wir haben trotzdem viel gemacht: Wir waren im Museum, haben Karten gespielt und sehr gut gegessen.
+        In der zweiten Woche schien endlich die Sonne. Jedes Mal, wenn wir heute an diesen Urlaub denken, müssen wir lachen. Es war nicht der schönste Urlaub, aber wir haben am meisten erlebt.
+
+test:
+    - id: travel-trouble-test-01
+      type: gap
+      text: Er arbeitet, ___ er krank ist.
+      translation: He's working although he's ill.
+      choices: [obwohl, deshalb, trotzdem]
+      answers: [obwohl]
+
+    - id: travel-trouble-test-02
+      type: choose
+      prompt: Es war kalt. Trotzdem sind wir schwimmen gegangen.
+      choices:
+          [
+              'It was cold. We went swimming all the same.',
+              "It was cold. That's why we didn't go swimming.",
+              'It was cold because we went swimming.',
+          ]
+      answer: It was cold. We went swimming all the same.
+
+    - id: travel-trouble-test-03
+      type: translate
+      from: en
+      prompt: The train was late. That's why I missed the flight.
+      answers:
+          [
+              'Der Zug hatte Verspätung. [Deshalb|Deswegen|Darum] habe ich den Flug verpasst.',
+              'Der Zug war zu spät. [Deshalb|Deswegen|Darum] habe ich den Flug verpasst.',
+          ]
+
+    - id: travel-trouble-test-04
+      type: gap
+      text: Nachdem wir gegessen ___, sind wir ins Kino gegangen.
+      translation: After we had eaten, we went to the cinema.
+      choices: [hatten, waren, haben]
+      answers: [hatten]
+
+    - id: travel-trouble-test-05
+      type: gap
+      text: ___ ich jung war, habe ich viel Sport gemacht.
+      translation: When I was young, I did a lot of sport.
+      choices: [Als, Wenn, Wann]
+      answers: [Als]
+
+    - id: travel-trouble-test-06
+      type: build
+      from: en
+      prompt: Before we set off, we have breakfast.
+      answer: Bevor wir losfahren, frühstücken wir.
+      distractors: [nachdem, fahren]
+
+    - id: travel-trouble-test-07
+      type: listen
+      mode: type
+      text: Während wir gewartet haben, hat es angefangen zu regnen.
+      translation: While we were waiting, it started to rain.
+
+    - id: travel-trouble-test-08
+      type: choose
+      from: en
+      prompt: Call me as soon as you know. (to a friend)
+      choices: ['Ruf mich an, sobald du es weißt.', 'Ruf mich an, bis du es weißt.', 'Ruf mich an, sobald weißt du es.']
+      answer: Ruf mich an, sobald du es weißt.
+
+    - id: travel-trouble-test-09
+      type: translate
+      from: en
+      prompt: We had a breakdown on the motorway.
+      answers:
+          [
+              'Wir hatten eine Panne auf der Autobahn.',
+              'Auf der Autobahn hatten wir eine Panne.',
+              'Wir hatten auf der Autobahn eine Panne.',
+          ]
+
+    - id: travel-trouble-test-10
+      type: gap
+      text: Jedes Mal, ___ es regnet, bleibe ich zu Hause.
+      translation: Every time it rains, I stay at home.
+      answers: [wenn]
