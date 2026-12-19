@@ -1,0 +1,706 @@
+id: books-and-films
+title: Books and films
+description: Join sentences with che, cui, quello che and chi, talk about the films you see and the books you read, and write a short review.
+cefr: B1
+
+words:
+    # Lesson who-which
+    - { text: regista, gloss: director (of a film) }
+    - { text: attore, gloss: actor }
+    - { text: attori, gloss: actors, lemma: attore }
+    - { text: attrice, gloss: actress }
+    - { text: romanzo, gloss: novel }
+    - { text: scrittore, gloss: writer }
+    - { text: scrittrice, gloss: writer (a woman), lemma: scrittore }
+    - { text: interessante, gloss: interesting }
+    - { text: consigliato, gloss: recommended (past of consigliare), lemma: consigliare }
+    - { text: parla di, gloss: it is about (a book or a film) }
+    - { text: prestato, gloss: lent (past of prestare), lemma: prestare }
+
+    # Lesson with-whom
+    - { text: cui, gloss: whom; which (after a preposition) }
+    - { text: di cui, gloss: about which; of whom; whose }
+    - { text: per cui, gloss: why; for which; so }
+    - { text: motivo, gloss: reason }
+    - { text: il quale, gloss: who; which (formal) }
+    - { text: la quale, gloss: 'who; which (formal, feminine)' }
+    - { text: ambientato, gloss: 'set (a story, in a place or time)' }
+    - { text: ambientata, gloss: set (feminine), lemma: ambientato }
+    - { text: personaggio, gloss: character (in a story) }
+    - { text: personaggi, gloss: characters, lemma: personaggio }
+    - { text: protagonista, gloss: main character; protagonist }
+    - { text: trama, gloss: plot }
+    - { text: finale, gloss: ending; final }
+    - { text: vivo, gloss: I live; alive, lemma: vivere }
+    - { text: crede, gloss: he believes; she believes, lemma: credere }
+
+    # Lesson what-who
+    - { text: ciò, gloss: this; that; it (ciò che is what) }
+    - { text: ciò che, gloss: what; the thing that }
+    - { text: quello che, gloss: what; the thing that }
+    - { text: tutto quello che, gloss: everything that; all that }
+    - { text: trova, gloss: he finds; she finds, lemma: trovare }
+    - { text: succede, gloss: it happens, lemma: succedere }
+    - { text: serve, gloss: is needed (mi serve is I need); he serves, lemma: servire }
+    - { text: volevo dire, gloss: I meant }
+    - { text: scrive, gloss: he writes; she writes, lemma: scrivere }
+
+    # Lesson at-the-cinema
+    - { text: lingua originale, gloss: original language (of a film) }
+    - { text: sottotitoli, gloss: subtitles }
+    - { text: doppiato, gloss: dubbed }
+    - { text: recensione, gloss: review }
+    - { text: commedia, gloss: comedy; play }
+    - { text: gialli, gloss: crime novels; thrillers; yellow (plural), lemma: giallo }
+    - { text: esce, gloss: comes out; goes out, lemma: uscire }
+    - { text: commovente, gloss: moving; touching }
+    - { text: emozionante, gloss: exciting; thrilling }
+    - { text: fa piangere, gloss: makes (people) cry }
+    - { text: spettacolo, gloss: show; performance }
+    - { text: sala, gloss: room; hall; screen (in a cinema) }
+    - { text: piene, gloss: full (feminine plural), lemma: pieno }
+    - { text: vuota, gloss: empty (feminine), lemma: vuoto }
+    - { text: vuoto, gloss: empty }
+    - { text: ultimo, gloss: last; latest }
+    - { text: secondo la recensione, gloss: according to the review }
+    - { text: recita, gloss: he acts; she acts; she plays (a part), lemma: recitare }
+    - { text: recitare, gloss: to act; to play (a part) }
+    - { text: sottotitolato, gloss: subtitled }
+
+    # Lesson reading
+    - { text: autore, gloss: author }
+    - { text: autrice, gloss: author (a woman), lemma: autore }
+    - { text: pagina, gloss: page }
+    - { text: pagine, gloss: pages, lemma: pagina }
+    - { text: capitolo, gloss: chapter }
+    - { text: poesia, gloss: poem; poetry }
+    - { text: copertina, gloss: cover (of a book) }
+    - { text: titolo, gloss: title }
+    - { text: tradurre, gloss: to translate }
+    - { text: tradotto, gloss: translated (past of tradurre), lemma: tradurre }
+    - { text: lettura, gloss: reading }
+    - { text: parlarvi, gloss: to talk to you (to two or more people), lemma: parlare }
+    - { text: raccontarvi, gloss: to tell you (to two or more people), lemma: raccontare }
+    - { text: vive, gloss: he lives; she lives, lemma: vivere }
+    - { text: anni Sessanta, gloss: the sixties }
+    - { text: insegnare, gloss: to teach }
+    - { text: elementare, gloss: elementary; primary (scuola elementare is primary school) }
+    - { text: idee, gloss: ideas, lemma: idea }
+    - { text: diverse, gloss: different (feminine plural), lemma: diverso }
+    - { text: a poco a poco, gloss: little by little; gradually }
+    - { text: cominciano, gloss: they start, lemma: cominciare }
+    - { text: voler bene, gloss: 'to love; to be fond of (family, friends)' }
+    - { text: volerle bene, gloss: to love her; to grow fond of her, lemma: voler bene }
+    - { text: segreto, gloss: secret }
+    - { text: riguarda, gloss: it concerns; it's about, lemma: riguardare }
+    - { text: riguardare, gloss: to concern; to be about }
+    - { text: unica, gloss: only (feminine); unique, lemma: unico }
+    - { text: unico, gloss: only; unique }
+    - { text: scoprire, gloss: to discover; to find out }
+    - { text: veri, gloss: real; true (masculine plural), lemma: vero }
+    - { text: difetti, gloss: faults; flaws, lemma: difetto }
+    - { text: difetto, gloss: fault; flaw }
+    - { text: conoscerli, gloss: to know them, lemma: conoscere }
+    - { text: descritto, gloss: described (past of descrivere), lemma: descrivere }
+    - { text: descrivere, gloss: to describe }
+    - { text: sembrava, gloss: it seemed (mi sembrava is I felt as if), lemma: sembrare }
+    - { text: lente, gloss: slow (feminine plural), lemma: lento }
+    - { text: lento, gloss: slow }
+    - { text: emozioni, gloss: emotions; feelings, lemma: emozione }
+    - { text: emozione, gloss: emotion; feeling }
+    - { text: chiunque, gloss: anyone; whoever }
+    - { text: ama, gloss: he loves; she loves, lemma: amare }
+    - { text: consiglierei, gloss: I would recommend, lemma: consigliare }
+    - { text: famiglie, gloss: families, lemma: famiglia }
+    - { text: fida, gloss: trusts (si fida di), lemma: fidarsi }
+    - { text: lenta, gloss: slow (feminine), lemma: lento }
+    - { text: negli, gloss: in the (in + gli), lemma: in }
+    - { text: scoperto, gloss: discovered; found out (past of scoprire), lemma: scoprire }
+    - { text: storie, gloss: stories, lemma: storia }
+    - { text: trecento, gloss: three hundred, number: 300 }
+
+lessons:
+    - id: who-which
+      title: The book you lent me
+      tip: >-
+          Che joins two sentences as "who", "which" or "that", for people and
+          for things, as subject or as object: la ragazza che abita qui, "the
+          girl who lives here"; il libro che leggo, "the book I'm reading".
+          English often leaves it out, Italian never does: il film che ho visto,
+          "the film I saw".
+      words:
+          [
+              regista,
+              cui,
+              attore,
+              attori,
+              attrice,
+              romanzo,
+              scrittore,
+              scrittrice,
+              interessante,
+              consigliato,
+              parla di,
+              prestato,
+          ]
+      exercises:
+          - id: who-which-01
+            type: choose
+            prompt: Il film che abbiamo visto ieri era bellissimo.
+            choices:
+                - The film we saw yesterday was wonderful.
+                - "The film we'll see tomorrow is wonderful."
+                - We saw the film yesterday and it was boring.
+            answer: The film we saw yesterday was wonderful.
+          - id: who-which-02
+            type: match
+            pairs:
+                - [regista, director]
+                - [attore, actor]
+                - [attrice, actress]
+                - [romanzo, novel]
+          - id: who-which-03
+            type: gap
+            text: Conosci la ragazza ___ parla con Marco?
+            translation: "Do you know the girl who's talking to Marco?"
+            choices: [che, cui, chi]
+            answers: [che]
+          - id: who-which-04
+            type: translate
+            from: it
+            prompt: Il libro che mi hai prestato è molto interessante.
+            answers:
+                - The book [that |which |]you lent me is very interesting.
+          - id: who-which-05
+            type: build
+            from: en
+            prompt: This is the actor I like.
+            answer: "Questo è l'attore che mi piace."
+            distractors: [cui, chi]
+          - id: who-which-06
+            type: listen
+            mode: type
+            text: È un romanzo che parla di una famiglia di Napoli.
+            translation: "It's a novel about a family from Naples."
+          - id: who-which-07
+            type: translate
+            from: en
+            prompt: The man who works with me is an actor.
+            answers:
+                - "L'uomo che lavora con me è un attore."
+          - id: who-which-08
+            type: gap
+            text: Il ristorante ___ ci hai consigliato è chiuso.
+            translation: The restaurant you recommended to us is closed.
+            answers: [che]
+          - id: who-which-09
+            type: choose
+            from: en
+            prompt: the people I know
+            choices: [le persone che conosco, le persone conosco, le persone cui conosco]
+            answer: le persone che conosco
+          - id: who-which-10
+            type: translate
+            from: en
+            prompt: Did you like the film you saw? (to a friend)
+            answers:
+                - 'Ti è piaciuto il film che hai visto?'
+                - 'Il film che hai visto ti è piaciuto?'
+          - id: who-which-11
+            type: speak
+            text: Ho letto tutti i libri che mi hai regalato.
+            translation: "I've read all the books you gave me."
+
+    - id: with-whom
+      title: The friend I talk to
+      tip: >-
+          After a preposition, use cui instead of che: la persona con cui
+          parlo, "the person I talk to"; la città in cui sono nato, "the town I
+          was born in"; il motivo per cui ti scrivo, "the reason I'm writing to
+          you". The preposition always comes first, never at the end as in
+          English. In formal writing il quale and la quale may replace che or
+          cui: il libro del quale ti ho parlato.
+      words:
+          [
+              di cui,
+              per cui,
+              motivo,
+              il quale,
+              la quale,
+              ambientato,
+              ambientata,
+              personaggio,
+              personaggi,
+              protagonista,
+              trama,
+              finale,
+              vivo,
+              crede,
+          ]
+      exercises:
+          - id: with-whom-01
+            type: choose
+            prompt: Questa è la casa in cui sono nata.
+            choices:
+                [
+                    This is the house where I was born.,
+                    This is the house where I live.,
+                    This is the town where I was born.,
+                ]
+            answer: This is the house where I was born.
+          - id: with-whom-02
+            type: match
+            pairs:
+                - [motivo, reason]
+                - [personaggio, character]
+                - [trama, plot]
+                - [finale, ending]
+          - id: with-whom-03
+            type: gap
+            text: È un amico ___ cui posso parlare di tutto.
+            translation: "He's a friend I can talk to about anything."
+            choices: [con, che, di]
+            answers: [con]
+          - id: with-whom-04
+            type: translate
+            from: it
+            prompt: Non capisco il motivo per cui è partito.
+            answers:
+                - "I don't understand [why|the reason why|the reason that|the reason] he left."
+          - id: with-whom-05
+            type: build
+            from: en
+            prompt: The film I told you about is set in Rome.
+            answer: Il film di cui ti ho parlato è ambientato a Roma.
+            distractors: [che, ambientata]
+          - id: with-whom-06
+            type: listen
+            mode: pick
+            text: La ragazza a cui ho scritto non mi ha risposto.
+            translation: "The girl I wrote to didn't reply."
+            choices:
+                - La ragazza a cui ho scritto non mi ha risposto.
+                - La ragazza a cui ho scritto mi ha risposto.
+                - La ragazza che mi ha scritto non mi ha risposto.
+          - id: with-whom-07
+            type: translate
+            from: en
+            prompt: The town where I live is small.
+            answers:
+                - La città [in cui|dove] [abito|vivo] è piccola.
+                - Il paese [in cui|dove] [abito|vivo] è piccolo.
+          - id: with-whom-08
+            type: gap
+            text: Il protagonista è un uomo ___ cui nessuno crede.
+            translation: The main character is a man nobody believes.
+            answers: [a]
+          - id: with-whom-09
+            type: choose
+            from: en
+            prompt: the friends I went on holiday with
+            choices:
+                - gli amici con cui sono andato in vacanza
+                - gli amici che sono andato in vacanza
+                - gli amici con che sono andato in vacanza
+            answer: gli amici con cui sono andato in vacanza
+          - id: with-whom-10
+            type: translate
+            from: en
+            prompt: "This is the reason I'm writing to you. (to a friend)"
+            answers:
+                - '[Questo è|Ecco] il motivo per cui ti scrivo.'
+          - id: with-whom-11
+            type: speak
+            text: Il finale è la parte che mi è piaciuta di più.
+            translation: The ending is the part I liked most.
+
+    - id: what-who
+      title: Everything you told me
+      tip: >-
+          Quello che and ciò che mean "what" in the sense of "the thing that":
+          non capisco quello che dici. Tutto quello che is "everything (that)":
+          fai tutto quello che vuoi. Chi on its own means "the person who" or
+          "anyone who", and takes a singular verb: chi cerca trova, "those who
+          seek, find".
+      words: [ciò, ciò che, quello che, tutto quello che, trova, succede, serve, volevo dire, scrive]
+      exercises:
+          - id: what-who-01
+            type: choose
+            prompt: Non capisco quello che dici.
+            choices:
+                - "I don't understand what you're saying."
+                - "I don't understand who you're talking about."
+                - "You don't understand what I'm saying."
+            answer: "I don't understand what you're saying."
+          - id: what-who-02
+            type: match
+            pairs:
+                - [quello che, what (the thing that)]
+                - [tutto quello che, everything that]
+                - [chi, anyone who]
+                - [serve, is needed]
+          - id: what-who-03
+            type: gap
+            text: Fai ___ quello che vuoi.
+            translation: Do whatever you want.
+            choices: [tutto, tutti, tutta]
+            answers: [tutto]
+          - id: what-who-04
+            type: translate
+            from: it
+            prompt: Chi legge molto scrive meglio.
+            answers:
+                - '[People who|Those who] read a lot write better.'
+                - '[Whoever|Anyone who] reads a lot writes better.'
+          - id: what-who-05
+            type: build
+            from: en
+            prompt: Tell me what happened! (to a friend)
+            answer: Dimmi quello che è successo!
+            distractors: [chi, cui]
+          - id: what-who-06
+            type: listen
+            mode: type
+            text: Chi cerca trova.
+            translation: Those who seek shall find. (a proverb)
+          - id: what-who-07
+            type: translate
+            from: en
+            prompt: "That's all I know."
+            answers:
+                - '[È|Questo è] tutto [quello che|ciò che] so.'
+          - id: what-who-08
+            type: gap
+            text: Non è ___ che volevo dire.
+            translation: "That's not what I meant."
+            answers: [quello, ciò]
+          - id: what-who-09
+            type: choose
+            from: en
+            prompt: what I need
+            choices: [quello che mi serve, chi mi serve, cui mi serve]
+            answer: quello che mi serve
+          - id: what-who-10
+            type: translate
+            from: en
+            prompt: "I'll buy what you want. (to a friend)"
+            answers:
+                - '[Ti |][compro|comprerò] quello che vuoi.'
+          - id: what-who-11
+            type: speak
+            text: Ricordo tutto quello che mi hai detto.
+            translation: I remember everything you told me.
+
+    - id: at-the-cinema
+      title: At the cinema
+      tip: >-
+          Italy dubs most foreign films, so look for in lingua originale or con
+          i sottotitoli to see the original version. Un giallo is a crime novel
+          or a thriller, from the yellow covers of a famous old series. A film
+          esce, "comes out": è appena uscito. Secondo, "according to", gives a
+          source: secondo la recensione.
+      words:
+          [
+              lingua originale,
+              sottotitoli,
+              doppiato,
+              recensione,
+              commedia,
+              gialli,
+              esce,
+              commovente,
+              emozionante,
+              fa piangere,
+              spettacolo,
+              sala,
+              piene,
+              vuota,
+              vuoto,
+              ultimo,
+              secondo la recensione,
+              recita,
+              recitare,
+              sottotitolato,
+          ]
+      exercises:
+          - id: at-the-cinema-01
+            type: choose
+            prompt: Preferisco vedere i film in lingua originale.
+            choices:
+                - I prefer to watch films in the original language.
+                - I prefer to watch dubbed films.
+                - I prefer to watch films with my family.
+            answer: I prefer to watch films in the original language.
+          - id: at-the-cinema-02
+            type: match
+            pairs:
+                - [sottotitoli, subtitles]
+                - [doppiato, dubbed]
+                - [recensione, review]
+                - [commedia, comedy]
+          - id: at-the-cinema-03
+            type: gap
+            text: Il nuovo film di quel regista ___ venerdì.
+            translation: "That director's new film comes out on Friday."
+            choices: [esce, va, parte]
+            answers: [esce]
+          - id: at-the-cinema-04
+            type: translate
+            from: it
+            prompt: È un film commovente che fa piangere tutti.
+            answers:
+                - "It's a moving [film|movie] that makes [everyone|everybody] cry."
+          - id: at-the-cinema-05
+            type: build
+            from: en
+            prompt: "Two tickets for the nine o'clock show, please."
+            answer: Due biglietti per lo spettacolo delle nove, per favore.
+            distractors: [il, alle]
+          - id: at-the-cinema-06
+            type: listen
+            mode: pick
+            text: La sala era piena.
+            translation: The cinema was full.
+            choices: [La sala era piena., La sala era vuota., La sala non era piena.]
+          - id: at-the-cinema-07
+            type: translate
+            from: en
+            prompt: "Have you seen Moretti's new film? (to a friend)"
+            answers:
+                - 'Hai visto il [nuovo|ultimo] film di Moretti?'
+          - id: at-the-cinema-08
+            type: gap
+            text: 'Mi piacciono i ___: ne leggo uno alla settimana.'
+            translation: 'I love crime novels: I read one a week.'
+            answers: [gialli]
+          - id: at-the-cinema-09
+            type: choose
+            from: en
+            prompt: with subtitles
+            choices: [con i sottotitoli, con le sottotitoli, con gli sottotitoli]
+            answer: con i sottotitoli
+          - id: at-the-cinema-10
+            type: translate
+            from: en
+            prompt: The film was so exciting!
+            answers:
+                - Il film [era|è stato] così emozionante!
+          - id: at-the-cinema-11
+            type: speak
+            text: "Secondo la recensione, il finale è un po' noioso."
+            translation: According to the review, the ending is a bit boring.
+
+    - id: reading
+      title: A book I recommend
+      tip: >-
+          Voler bene a qualcuno is to love a friend or a relative, and ti amo is
+          kept for a partner. A book is scritto, "written", by its autore or
+          autrice, and tradotto, "translated", into other languages. Chiunque,
+          "anyone", takes the congiuntivo: chiunque abbia voglia di leggere.
+      words:
+          [
+              autore,
+              autrice,
+              pagina,
+              pagine,
+              capitolo,
+              poesia,
+              copertina,
+              titolo,
+              tradurre,
+              tradotto,
+              lettura,
+              parlarvi,
+              raccontarvi,
+              vive,
+              anni Sessanta,
+              insegnare,
+              elementare,
+              idee,
+              diverse,
+              a poco a poco,
+              cominciano,
+              voler bene,
+              volerle bene,
+              segreto,
+              riguarda,
+              riguardare,
+              unica,
+              unico,
+              scoprire,
+              veri,
+              difetti,
+              difetto,
+              conoscerli,
+              descritto,
+              descrivere,
+              sembrava,
+              lente,
+              lento,
+              emozioni,
+              emozione,
+              chiunque,
+              ama,
+              consiglierei,
+              famiglie,
+              fida,
+              lenta,
+              negli,
+              scoperto,
+              storie,
+              trecento,
+          ]
+      exercises:
+          - id: reading-01
+            type: choose
+            prompt: Il romanzo è stato tradotto in dieci lingue.
+            choices:
+                - The novel has been translated into ten languages.
+                - The novel was written in ten languages.
+                - The novel has been read in ten countries.
+            answer: The novel has been translated into ten languages.
+          - id: reading-02
+            type: match
+            pairs:
+                - [autore, author]
+                - [pagina, page]
+                - [capitolo, chapter]
+                - [copertina, cover]
+          - id: reading-03
+            type: gap
+            text: Ho letto solo il primo ___ e mi piace già.
+            translation: "I've only read the first chapter and I already like it."
+            choices: [capitolo, titolo, copertina]
+            answers: [capitolo]
+          - id: reading-04
+            type: translate
+            from: it
+            prompt: Voglio molto bene ai miei nonni.
+            answers:
+                - I love my grandparents very much.
+                - I am very fond of my grandparents.
+          - id: reading-05
+            type: build
+            from: en
+            prompt: She is the only writer I know.
+            answer: È l'unica scrittrice che conosco.
+            distractors: [unico, cui]
+          - id: reading-06
+            type: listen
+            mode: type
+            text: A poco a poco ho scoperto la verità.
+            translation: Little by little I found out the truth.
+          - id: reading-07
+            type: translate
+            from: en
+            prompt: What's the title of the book?
+            answers:
+                - 'Qual è il titolo del libro?'
+                - 'Come si chiama il libro?'
+          - id: reading-08
+            type: gap
+            text: Questo libro ha più di trecento ___.
+            translation: This book has more than three hundred pages.
+            answers: [pagine]
+          - id: reading-09
+            type: choose
+            from: en
+            prompt: a slow story
+            choices: [una storia lenta, una storia lento, una lenta storie]
+            answer: una storia lenta
+          - id: reading-10
+            type: translate
+            from: en
+            prompt: "I'd recommend this novel to anyone."
+            answers:
+                - Consiglierei questo romanzo a [chiunque|tutti].
+          - id: reading-11
+            type: speak
+            text: 'Mentre leggevo, mi sembrava di essere lì.'
+            translation: As I was reading, I felt as if I were there.
+
+reading:
+    title: Un libro che consiglio
+    text: |
+        Il romanzo di cui voglio parlarvi oggi si chiama «La casa sul lago». L'ha scritto Giulia Esposito, una giovane scrittrice di Napoli che vive a Torino da molti anni. È il suo primo romanzo, ed è già stato tradotto in dieci lingue.
+        La storia è ambientata in un piccolo paese di montagna, negli anni Sessanta. La protagonista, Elena, è una maestra che arriva in paese per insegnare nella scuola elementare. All'inizio nessuno si fida di lei, perché è giovane, viene dalla città e ha idee molto diverse. Poi, a poco a poco, i bambini e le loro famiglie cominciano a volerle bene.
+        Non voglio raccontarvi la trama: dico solo che c'è un segreto che riguarda la vecchia casa sul lago, e che Elena è l'unica persona che vuole scoprire la verità.
+        Quello che mi è piaciuto di più sono i personaggi: sono veri, pieni di difetti, e alla fine ti sembra di conoscerli da sempre. Anche il paese è descritto benissimo: mentre leggevo, mi sembrava di sentire il freddo dell'inverno e il rumore del lago.
+        L'unico problema? Il libro ha più di quattrocento pagine. Ma è così bello che l'ho finito in una settimana.
+        Lo consiglio a chi ama le storie lente e piene di emozioni, e a chiunque abbia voglia di un buon libro per le vacanze.
+
+test:
+    - id: books-and-films-test-01
+      type: choose
+      prompt: Ecco la persona di cui ti ho parlato.
+      choices:
+          - "Here's the person I told you about."
+          - "Here's the person who told me about you."
+          - "Here's the person I talked to."
+      answer: "Here's the person I told you about."
+    - id: books-and-films-test-02
+      type: gap
+      text: Il libro ___ sto leggendo è un giallo.
+      translation: "The book I'm reading is a crime novel."
+      choices: [che, cui, chi]
+      answers: [che]
+    - id: books-and-films-test-03
+      type: translate
+      from: en
+      prompt: The friend I went to the cinema with is called Luca.
+      answers:
+          - "L'amico con cui sono andato al cinema si chiama Luca."
+          - "L'amico con cui sono andata al cinema si chiama Luca."
+    - id: books-and-films-test-04
+      type: translate
+      from: it
+      prompt: Non ricordo il nome dell'attrice che recita in questo film.
+      answers:
+          - "I don't remember the name of the actress [who|that] [acts|plays|is] in this [film|movie]."
+          - "I can't remember the name of the actress [who|that] [acts|plays|is] in this [film|movie]."
+    - id: books-and-films-test-05
+      type: build
+      from: en
+      prompt: "That's exactly what I wanted."
+      answer: È proprio quello che volevo.
+      distractors: [chi, cui]
+    - id: books-and-films-test-06
+      type: listen
+      mode: pick
+      text: Chi arriva tardi non entra.
+      translation: "Anyone who arrives late doesn't get in."
+      choices: [Chi arriva tardi non entra., Che arriva tardi non entra., Chi arriva tardi non esce.]
+    - id: books-and-films-test-07
+      type: gap
+      text: È la città in ___ abitano i miei cugini.
+      translation: "It's the town where my cousins live."
+      answers: [cui]
+    - id: books-and-films-test-08
+      type: translate
+      from: en
+      prompt: Is the film dubbed or with subtitles?
+      answers:
+          - 'Il film è doppiato o con i sottotitoli?'
+          - 'Il film è doppiato o sottotitolato?'
+    - id: books-and-films-test-09
+      type: choose
+      from: en
+      prompt: the reason why
+      choices: [il motivo per cui, il motivo per che, il motivo chi]
+      answer: il motivo per cui
+    - id: books-and-films-test-10
+      type: translate
+      from: it
+      prompt: Mi è piaciuto tutto quello che ha scritto.
+      answers:
+          - I liked everything [he|she] [wrote|has written].
+          - I [have |]liked everything [that |][he|she] [wrote|has written].
+    - id: books-and-films-test-11
+      type: listen
+      mode: type
+      text: La storia è ambientata a Venezia negli anni Sessanta.
+      translation: The story is set in Venice in the sixties.
+    - id: books-and-films-test-12
+      type: speak
+      text: Ti consiglio un romanzo che ho letto quest'estate.
+      translation: I recommend a novel I read this summer.
