@@ -504,8 +504,22 @@ const en = {
         },
         guided: {
             title: 'Guided courses',
-            intro: 'Short lessons that teach a language from scratch, up to A2. Every word you meet joins your vocabulary and reviews, and each unit ends with a reading to open in the reader.',
-            taughtFrom: 'Taught from English',
+            intro: 'Short lessons that teach a language from scratch, level by level. Every word you meet joins your vocabulary and reviews, and each unit ends with a reading to open in the reader.',
+            taughtFrom: {
+                en: 'Taught from English',
+                fr: 'Taught from French',
+                es: 'Taught from Spanish',
+            },
+            yourCourses: 'Taught in English',
+            otherCourses: {
+                one: '{count} course taught from another language',
+                other: '{count} courses taught from other languages',
+            },
+            otherCoursesHint: 'Their instructions, hints and answers are in the language they are taught from.',
+            noneInYourLanguage:
+                'No course on this server is taught in English yet. These are taught from other languages.',
+            levelDone: 'Level complete',
+            levelUnits: { one: '{count} unit', other: '{count} units' },
             units: { one: '{count} unit', other: '{count} units' },
             lessons: { one: '{count} lesson', other: '{count} lessons' },
             progress: '{done} of {total} lessons done',

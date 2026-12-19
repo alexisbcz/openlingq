@@ -37,11 +37,22 @@ export interface PathUnit {
     title: string;
     description: string;
     cefr: string;
+    /** The section of the path the unit is in: its level, the first of a range (A1 for A1–A2). */
+    level: string;
+    /** The section's name in the interface language (Beginner, or the course's own). */
+    level_title: string;
     state: PathState;
     words_count: number;
     lessons: PathLesson[];
     reading_title: string;
     reading_lesson_id: number | null;
+}
+
+/** Consecutive units of a path at the same level, shown under one header. */
+export interface PathSection {
+    level: string;
+    title: string;
+    units: PathUnit[];
 }
 
 export interface Path {

@@ -548,7 +548,7 @@ function ExerciseBody(props: BodyProps) {
 }
 
 function Prompt({ view, glossLanguage }: { view: ExerciseView; glossLanguage: string }) {
-    const target = view.prompt_language !== 'en';
+    const target = view.prompt_language !== glossLanguage;
 
     return (
         <div className="flex flex-col gap-2">

@@ -508,8 +508,23 @@ const fr: Dictionary = {
         },
         guided: {
             title: 'Cours guidés',
-            intro: 'De courtes leçons pour apprendre une langue depuis zéro, jusqu’au niveau A2. Chaque mot rencontré rejoint votre vocabulaire et vos révisions, et chaque unité se termine par une lecture à ouvrir dans le lecteur.',
-            taughtFrom: 'Enseigné depuis l’anglais',
+            intro: 'De courtes leçons pour apprendre une langue depuis zéro, niveau après niveau. Chaque mot rencontré rejoint votre vocabulaire et vos révisions, et chaque unité se termine par une lecture à ouvrir dans le lecteur.',
+            taughtFrom: {
+                en: 'Enseigné depuis l’anglais',
+                fr: 'Enseigné en français',
+                es: 'Enseigné depuis l’espagnol',
+            },
+            yourCourses: 'Enseignés en français',
+            otherCourses: {
+                one: '{count} cours enseigné depuis une autre langue',
+                other: '{count} cours enseignés depuis d’autres langues',
+            },
+            otherCoursesHint:
+                'Leurs consignes, astuces et réponses sont dans la langue depuis laquelle ils sont enseignés.',
+            noneInYourLanguage:
+                'Aucun cours de ce serveur n’est encore enseigné en français. Ceux-ci le sont depuis d’autres langues.',
+            levelDone: 'Niveau terminé',
+            levelUnits: { one: '{count} unité', other: '{count} unités' },
             units: { one: '{count} unité', other: '{count} unités' },
             lessons: { one: '{count} leçon', other: '{count} leçons' },
             progress: '{done} leçons sur {total} terminées',
