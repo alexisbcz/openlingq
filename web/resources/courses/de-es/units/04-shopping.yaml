@@ -1,0 +1,700 @@
+id: shopping
+title: Compras y dinero
+description: Contar hasta cien, preguntar precios, comprar comida y ropa, y pagar.
+cefr: A1
+
+words:
+    # Lesson prices
+    - { text: einundzwanzig, gloss: veintiuno, number: 21 }
+    - { text: zweiundzwanzig, gloss: veintidós, number: 22 }
+    - { text: fünfundzwanzig, gloss: veinticinco, number: 25 }
+    - { text: dreißig, gloss: treinta, number: 30 }
+    - { text: vierzig, gloss: cuarenta, number: 40 }
+    - { text: fünfundvierzig, gloss: cuarenta y cinco, number: 45 }
+    - { text: fünfzig, gloss: cincuenta, number: 50 }
+    - { text: sechzig, gloss: sesenta, number: 60 }
+    - { text: siebzig, gloss: setenta, number: 70 }
+    - { text: achtzig, gloss: ochenta, number: 80 }
+    - { text: neunzig, gloss: noventa, number: 90 }
+    - { text: neunundneunzig, gloss: noventa y nueve, number: 99 }
+    - { text: hundert, gloss: cien; ciento, number: 100 }
+    - { text: Euro, gloss: 'der Euro: el euro; euros (sin plural detrás de un número)' }
+    - { text: Cent, gloss: 'der Cent: el céntimo' }
+    - { text: kosten, gloss: costar; (sie) cuestan }
+    - { text: kostet, gloss: cuesta, lemma: kosten }
+    - { text: wie viel, gloss: cuánto }
+    - { text: viel, gloss: mucho }
+    - { text: teuer, gloss: caro }
+    - { text: billig, gloss: barato }
+
+    # Lesson supermarket
+    - { text: kaufen, gloss: 'comprar; (wir, sie, Sie) compran' }
+    - { text: kaufe, gloss: (ich) compro, lemma: kaufen }
+    - { text: kaufst, gloss: (du) compras, lemma: kaufen }
+    - { text: kauft, gloss: '(er, sie, es) compra; (ihr) compráis', lemma: kaufen }
+    - { text: brauchen, gloss: 'necesitar; (wir, sie, Sie) necesitan' }
+    - { text: brauche, gloss: (ich) necesito, lemma: brauchen }
+    - { text: brauchst, gloss: (du) necesitas, lemma: brauchen }
+    - { text: braucht, gloss: '(er, sie, es) necesita; (ihr) necesitáis', lemma: brauchen }
+    - { text: Supermarkt, gloss: 'der Supermarkt: el supermercado' }
+    - { text: Kilo, gloss: 'das Kilo: el kilo' }
+    - { text: Flasche, gloss: 'die Flasche: la botella' }
+    - { text: Brötchen, gloss: 'das Brötchen: el panecillo; los panecillos' }
+    - { text: Tomate, gloss: 'die Tomate: el tomate' }
+    - { text: Tomaten, gloss: tomates, lemma: Tomate }
+    - { text: Kartoffel, gloss: 'die Kartoffel: la patata; la papa' }
+    - { text: Kartoffeln, gloss: patatas; papas, lemma: Kartoffel }
+    - { text: Ei, gloss: 'das Ei: el huevo' }
+    - { text: Eier, gloss: huevos, lemma: Ei }
+    - { text: sonst noch etwas, gloss: '¿algo más?' }
+    - { text: sonst, gloss: más; si no }
+    - { text: alles, gloss: todo }
+
+    # Lesson clothes
+    - { text: Hose, gloss: 'die Hose: el pantalón; los pantalones' }
+    - { text: Jacke, gloss: 'die Jacke: la chaqueta' }
+    - { text: Hemd, gloss: 'das Hemd: la camisa' }
+    - { text: T-Shirt, gloss: 'das T-Shirt: la camiseta' }
+    - { text: Kleid, gloss: 'das Kleid: el vestido' }
+    - { text: Pullover, gloss: 'der Pullover: el jersey; el suéter' }
+    - { text: Schuh, gloss: 'der Schuh: el zapato' }
+    - { text: Schuhe, gloss: zapatos, lemma: Schuh }
+    - { text: Farbe, gloss: 'die Farbe: el color' }
+    - { text: welche, gloss: qué; cuál (con palabras die) }
+    - { text: rot, gloss: rojo }
+    - { text: blau, gloss: azul }
+    - { text: grün, gloss: verde }
+    - { text: schwarz, gloss: negro }
+    - { text: weiß, gloss: blanco }
+    - { text: grau, gloss: gris }
+    - { text: braun, gloss: marrón }
+
+    # Lesson like-it
+    - { text: finden, gloss: 'encontrar; parecer (ich finde: me parece); (wir, sie, Sie) encuentran' }
+    - { text: finde, gloss: (ich) encuentro; me parece, lemma: finden }
+    - { text: findest, gloss: (du) encuentras; te parece, lemma: finden }
+    - { text: findet, gloss: '(er, sie, es) encuentra; le parece', lemma: finden }
+    - { text: ihn, gloss: lo; le (para palabras der) }
+    - { text: dich, gloss: te; a ti (a un amigo; como complemento) }
+    - { text: meinen, gloss: mi (palabras der en acusativo), lemma: mein }
+    - { text: deinen, gloss: tu (a un amigo; palabras der en acusativo), lemma: dein }
+    - { text: für, gloss: para; por }
+    - { text: schön, gloss: bonito; precioso; hermoso, strict_accents: true }
+    - { text: zu, gloss: demasiado (delante de un adjetivo); a }
+    - { text: lang, gloss: largo }
+    - { text: kurz, gloss: corto }
+    - { text: passen, gloss: quedar bien (la ropa); (sie) quedan bien }
+    - { text: passt, gloss: queda bien, lemma: passen }
+
+    # Lesson pay
+    - { text: Kasse, gloss: 'die Kasse: la caja' }
+    - { text: Verkäufer, gloss: 'der Verkäufer: el dependiente; el vendedor' }
+    - { text: Verkäuferin, gloss: 'die Verkäuferin: la dependienta; la vendedora' }
+    - { text: machen, gloss: 'hacer; (wir, sie, Sie) hacen' }
+    - { text: mache, gloss: (ich) hago, lemma: machen }
+    - { text: machst, gloss: (du) haces, lemma: machen }
+    - { text: macht, gloss: '(er, sie, es) hace; (en un precio) son', lemma: machen }
+    - { text: zahle, gloss: (ich) pago, lemma: zahlen }
+    - { text: Karte, gloss: 'die Karte: la tarjeta; la entrada; el mapa' }
+    - { text: bar, gloss: en efectivo }
+    - { text: Geld, gloss: 'das Geld: el dinero' }
+    - { text: Tüte, gloss: 'die Tüte: la bolsa (de la tienda)' }
+
+lessons:
+    - id: prices
+      title: ¿Cuánto cuesta?
+      tip: >-
+          A partir de veinte, el alemán dice primero la unidad y la une a la decena con und, todo en
+          una palabra, al revés que nuestro «veintiuno»: einundzwanzig es «uno y veinte»,
+          fünfundvierzig, «cinco y cuarenta». Treinta es dreißig, con ß. En los precios, Euro va en
+          medio y no lleva plural: 2,50 € es zwei Euro fünfzig.
+      words:
+          [
+              einundzwanzig,
+              zweiundzwanzig,
+              fünfundzwanzig,
+              dreißig,
+              vierzig,
+              fünfundvierzig,
+              fünfzig,
+              sechzig,
+              siebzig,
+              achtzig,
+              neunzig,
+              neunundneunzig,
+              hundert,
+              Euro,
+              Cent,
+              kosten,
+              kostet,
+              wie viel,
+              viel,
+              teuer,
+              billig,
+          ]
+      exercises:
+          - id: prices-01
+            type: match
+            pairs:
+                - [dreißig, treinta]
+                - [vierzig, cuarenta]
+                - [fünfzig, cincuenta]
+                - [neunzig, noventa]
+                - [hundert, cien]
+
+          - id: prices-02
+            type: choose
+            prompt: Wie viel kostet das?
+            choices: ['¿Cuánto cuesta?', '¿Cuántos años tiene?', '¿Qué es eso?']
+            answer: ¿Cuánto cuesta?
+
+          - id: prices-03
+            type: translate
+            from: de
+            prompt: Das kostet zwanzig Euro.
+            answers: ['[Cuesta|Eso cuesta|Esto cuesta|Son] veinte euros.']
+
+          - id: prices-04
+            type: gap
+            text: Der Wein kostet ___ Euro.
+            translation: El vino cuesta 21 euros.
+            answers: [einundzwanzig, '21']
+
+          - id: prices-05
+            type: listen
+            mode: pick
+            text: Das kostet achtzig Euro.
+            translation: Eso cuesta ochenta euros.
+            choices: [Das kostet achtzig Euro., Das kostet achtzehn Euro., Das kostet acht Euro.]
+
+          - id: prices-06
+            type: build
+            from: es
+            prompt: ¿Cuánto cuesta el queso?
+            answer: Wie viel kostet der Käse?
+            distractors: [kosten, den]
+
+          - id: prices-07
+            type: choose
+            from: es
+            prompt: cuarenta y cinco
+            choices: [fünfundvierzig, fünfundzwanzig, vierzig]
+            answer: fünfundvierzig
+
+          - id: prices-08
+            type: translate
+            from: es
+            prompt: ¡Eso es muy caro!
+            answers: ['Das ist sehr teuer!']
+
+          - id: prices-09
+            type: gap
+            text: Das ist nicht teuer, das ist ___.
+            translation: No es caro, es barato.
+            choices: [billig, teuer, viel]
+            answers: [billig]
+
+          - id: prices-10
+            type: translate
+            from: de
+            prompt: Ein Kaffee kostet zwei Euro fünfzig.
+            answers:
+                - 'Un café cuesta [dos euros cincuenta|dos euros con cincuenta|dos cincuenta|dos con cincuenta|2,50 euros|2,50].'
+
+          - id: prices-11
+            type: translate
+            from: es
+            prompt: El vino cuesta veinticinco euros.
+            answers: ['Der Wein kostet [fünfundzwanzig|25] Euro.']
+
+          - id: prices-12
+            type: speak
+            text: Wie viel kostet das? Neunundneunzig Euro.
+            translation: ¿Cuánto cuesta? Noventa y nueve euros.
+
+    - id: supermarket
+      title: En el supermercado
+      tip: >-
+          La cantidad va justo delante del alimento, sin «de»: ein Kilo Tomaten, «un kilo de
+          tomates»; eine Flasche Wasser; zwei Brötchen. Kaufen y brauchen son regulares, y lo que
+          compras o necesitas va en acusativo: Ich brauche einen Salat. Ojo: die Tomate es femenino,
+          aunque digamos «el tomate».
+      words:
+          [
+              kaufen,
+              kaufe,
+              kaufst,
+              kauft,
+              brauchen,
+              brauche,
+              brauchst,
+              braucht,
+              Supermarkt,
+              Kilo,
+              Flasche,
+              Brötchen,
+              Tomate,
+              Tomaten,
+              Kartoffel,
+              Kartoffeln,
+              Ei,
+              Eier,
+              sonst noch etwas,
+              sonst,
+              alles,
+          ]
+      exercises:
+          - id: supermarket-01
+            type: choose
+            prompt: Ich brauche Milch.
+            choices: [Necesito leche., Compro leche., Tengo leche.]
+            answer: Necesito leche.
+
+          - id: supermarket-02
+            type: match
+            pairs:
+                - [kaufen, comprar]
+                - [brauchen, necesitar]
+                - [Flasche, botella]
+                - [Brötchen, panecillo]
+                - [alles, todo]
+
+          - id: supermarket-03
+            type: gap
+            text: Wir ___ ein Kilo Tomaten.
+            translation: Necesitamos un kilo de tomates.
+            choices: [brauchen, braucht, brauche]
+            answers: [brauchen]
+
+          - id: supermarket-04
+            type: translate
+            from: es
+            prompt: Una botella de agua, por favor.
+            answers: ['Eine Flasche Wasser, bitte.']
+
+          - id: supermarket-05
+            type: build
+            from: es
+            prompt: Compro seis panecillos.
+            answer: Ich kaufe sechs Brötchen.
+            distractors: [kaufst, Brot]
+
+          - id: supermarket-06
+            type: listen
+            mode: type
+            text: Sonst noch etwas?
+            translation: ¿Algo más?
+
+          - id: supermarket-07
+            type: translate
+            from: de
+            prompt: Nein, danke, das ist alles.
+            answers: ['No, gracias, [eso es todo|es todo|nada más].']
+
+          - id: supermarket-08
+            type: gap
+            text: Was ___ du?
+            translation: ¿Qué necesitas?
+            answers: [brauchst]
+
+          - id: supermarket-09
+            type: choose
+            from: es
+            prompt: Ella compra huevos y patatas.
+            choices: [Sie kauft Eier und Kartoffeln., Sie kauft Eier und Tomaten., Sie kauft Brot und Kartoffeln.]
+            answer: Sie kauft Eier und Kartoffeln.
+
+          - id: supermarket-10
+            type: translate
+            from: es
+            prompt: Necesito un kilo de manzanas.
+            answers: [Ich brauche ein Kilo Äpfel.]
+
+          - id: supermarket-11
+            type: translate
+            from: de
+            prompt: Paul kauft zwei Kilo Kartoffeln.
+            answers: ['Paul [compra|está comprando] dos [kilos|kilo|kilogramos] de [patatas|papas].']
+
+          - id: supermarket-12
+            type: speak
+            text: Ich kaufe eine Flasche Milch und zehn Eier.
+            translation: Compro una botella de leche y diez huevos.
+
+    - id: clothes
+      title: Ropa y colores
+      tip: >-
+          La ropa también tiene género, y no siempre el nuestro: der Pullover, die Jacke, das Hemd
+          («la camisa»), y en plural die Schuhe. Die Hose es un pantalón, en singular, como nuestro
+          «el pantalón». Detrás de sein, el color no concuerda: Die Jacke ist rot, Die Schuhe sind
+          rot, donde decimos «roja» y «rojos». Welche Farbe hat…? es «¿de qué color es…?», palabra
+          por palabra «¿qué color tiene…?».
+      words:
+          [
+              Hose,
+              Jacke,
+              Hemd,
+              T-Shirt,
+              Kleid,
+              Pullover,
+              Schuh,
+              Schuhe,
+              Farbe,
+              welche,
+              rot,
+              blau,
+              grün,
+              schwarz,
+              weiß,
+              grau,
+              braun,
+          ]
+      exercises:
+          - id: clothes-01
+            type: match
+            pairs:
+                - [Hose, pantalón]
+                - [Jacke, chaqueta]
+                - [Hemd, camisa]
+                - [Kleid, vestido]
+                - [Schuhe, zapatos]
+
+          - id: clothes-02
+            type: match
+            pairs:
+                - [rot, rojo]
+                - [blau, azul]
+                - [schwarz, negro]
+                - [weiß, blanco]
+                - [grün, verde]
+
+          - id: clothes-03
+            type: choose
+            prompt: Die Hose ist schwarz.
+            choices: [El pantalón es negro., El pantalón es azul., La chaqueta es negra.]
+            answer: El pantalón es negro.
+
+          - id: clothes-04
+            type: gap
+            text: ___ Kleid ist rot.
+            translation: El vestido es rojo.
+            choices: [Das, Die, Der]
+            answers: [Das]
+
+          - id: clothes-05
+            type: translate
+            from: de
+            prompt: Der Pullover ist grau.
+            answers: ['El [jersey|suéter|pulóver] es gris.']
+
+          - id: clothes-06
+            type: build
+            from: es
+            prompt: Los zapatos son marrones.
+            answer: Die Schuhe sind braun.
+            distractors: [ist, Schuh]
+
+          - id: clothes-07
+            type: listen
+            mode: pick
+            text: Welche Farbe hat die Jacke?
+            translation: ¿De qué color es la chaqueta?
+            choices: ['Welche Farbe hat die Jacke?', 'Welche Farbe hat das Hemd?', 'Wie viel kostet die Jacke?']
+
+          - id: clothes-08
+            type: translate
+            from: es
+            prompt: La camiseta es blanca.
+            answers: [Das T-Shirt ist weiß.]
+
+          - id: clothes-09
+            type: gap
+            text: Die Jacke ist nicht rot, sie ist ___.
+            translation: La chaqueta no es roja, es azul.
+            answers: [blau]
+
+          - id: clothes-10
+            type: choose
+            from: es
+            prompt: La camisa es blanca.
+            choices: [Das Hemd ist weiß., Der Hemd ist weiß., Die Hemd ist weiß.]
+            answer: Das Hemd ist weiß.
+
+          - id: clothes-11
+            type: translate
+            from: es
+            prompt: ¿De qué color son los zapatos?
+            answers: ['Welche Farbe haben die Schuhe?']
+
+          - id: clothes-12
+            type: speak
+            text: Die Hose ist blau und das Hemd ist weiß.
+            translation: El pantalón es azul y la camisa es blanca.
+
+    - id: like-it
+      title: ¿Qué te parece?
+      tip: >-
+          Los pronombres también cambian en acusativo: der Pullover pasa a ihn, como nuestro «lo»
+          (Ich finde ihn schön, «me parece bonito»), mientras que die Jacke sigue siendo sie y das
+          Hemd, es. Wie findest du…? es «¿qué te parece…?». Für, «para», siempre lleva acusativo:
+          für meinen Vater, für dich. Zu delante de un adjetivo es «demasiado»: zu lang.
+      words: [finden, finde, findest, findet, ihn, dich, meinen, deinen, für, schön, zu, lang, kurz, passen, passt]
+      exercises:
+          - id: like-it-01
+            type: choose
+            prompt: Wie findest du die Jacke?
+            choices: ['¿Qué te parece la chaqueta?', '¿Dónde está la chaqueta?', '¿Cuánto cuesta la chaqueta?']
+            answer: ¿Qué te parece la chaqueta?
+
+          - id: like-it-02
+            type: gap
+            text: Wie findest du den Pullover? Ich finde ___ sehr schön.
+            translation: ¿Qué te parece el jersey? Me parece muy bonito.
+            choices: [ihn, er, es]
+            answers: [ihn]
+
+          - id: like-it-03
+            type: translate
+            from: de
+            prompt: Die Hose ist zu lang.
+            answers:
+                - 'El pantalón [es|me queda|te queda|le queda] demasiado largo.'
+                - 'Los pantalones [son|me quedan|te quedan|le quedan] demasiado largos.'
+
+          - id: like-it-04
+            type: match
+            pairs:
+                - [schön, bonito]
+                - [lang, largo]
+                - [kurz, corto]
+                - [für, para]
+                - [passen, quedar bien]
+
+          - id: like-it-05
+            type: build
+            from: es
+            prompt: La chaqueta es para mi hermano.
+            answer: Die Jacke ist für meinen Bruder.
+            distractors: [mein, meine]
+
+          - id: like-it-06
+            type: listen
+            mode: type
+            text: Das Kleid passt sehr gut.
+            translation: El vestido queda muy bien.
+
+          - id: like-it-07
+            type: gap
+            text: Ich kaufe den Pullover für ___ Vater.
+            translation: Compro el jersey para mi padre.
+            choices: [meinen, mein, meine]
+            answers: [meinen]
+
+          - id: like-it-08
+            type: translate
+            from: es
+            prompt: Los zapatos me parecen demasiado caros.
+            answers: [Ich finde die Schuhe zu teuer., 'Ich finde, die Schuhe sind zu teuer.']
+
+          - id: like-it-09
+            type: choose
+            from: es
+            prompt: La camisa no me queda bien.
+            choices: [Das Hemd passt nicht., Das Hemd passt gut., Das Hemd ist nicht schön.]
+            answer: Das Hemd passt nicht.
+
+          - id: like-it-10
+            type: gap
+            text: Das Kleid ist schön. Ich nehme ___.
+            translation: El vestido es precioso. Me lo llevo.
+            answers: [es]
+
+          - id: like-it-11
+            type: translate
+            from: de
+            prompt: Findest du den Pullover schön?
+            answers:
+                - '¿Te parece bonito el [jersey|suéter|pulóver]?'
+                - '¿Te parece el [jersey|suéter|pulóver] bonito?'
+                - '¿Te gusta el [jersey|suéter|pulóver]?'
+
+          - id: like-it-12
+            type: translate
+            from: es
+            prompt: Es para ti.
+            answers: [Das ist für dich., Es ist für dich.]
+
+          - id: like-it-13
+            type: speak
+            text: Die Jacke ist schön, aber sie ist zu kurz.
+            translation: La chaqueta es bonita, pero es demasiado corta.
+
+    - id: pay
+      title: En la caja
+      tip: >-
+          En la caja oirás Das macht… Euro, «son… euros», y Bar oder mit Karte?, «¿en efectivo o con
+          tarjeta?». Con tarjeta es mit Karte, pero en efectivo es solo bar, sin preposición. En
+          Alemania todavía se paga mucho en efectivo, y algunos sitios no aceptan tarjeta. Machen,
+          «hacer», es regular: ich mache, du machst, er macht.
+      words: [Kasse, Verkäufer, Verkäuferin, machen, mache, machst, macht, zahle, Karte, bar, Geld, Tüte]
+      exercises:
+          - id: pay-01
+            type: choose
+            prompt: Bar oder mit Karte?
+            choices: ['¿En efectivo o con tarjeta?', '¿Juntos o por separado?', '¿Algo más?']
+            answer: ¿En efectivo o con tarjeta?
+
+          - id: pay-02
+            type: match
+            pairs:
+                - [Karte, tarjeta]
+                - [Geld, dinero]
+                - [Tüte, bolsa]
+                - [Kasse, caja]
+                - [bar, en efectivo]
+
+          - id: pay-03
+            type: gap
+            text: Das ___ zwölf Euro.
+            translation: Son doce euros.
+            choices: [macht, mache, machst]
+            answers: [macht]
+
+          - id: pay-04
+            type: translate
+            from: de
+            prompt: Ich zahle mit Karte.
+            answers: ['[Pago|Yo pago|Voy a pagar|Pagaré] con tarjeta.']
+
+          - id: pay-05
+            type: build
+            from: es
+            prompt: Pago en efectivo.
+            answer: Ich zahle bar.
+            distractors: [zahlen, Karte]
+
+          - id: pay-06
+            type: listen
+            mode: pick
+            text: Brauchen Sie eine Tüte?
+            translation: ¿Necesita una bolsa?
+            choices: ['Brauchen Sie eine Tüte?', 'Brauchen Sie eine Karte?', 'Haben Sie eine Tüte?']
+
+          - id: pay-07
+            type: translate
+            from: es
+            prompt: Son treinta euros.
+            answers: ['Das macht [dreißig|30] Euro.']
+
+          - id: pay-08
+            type: gap
+            text: Ich habe kein ___.
+            translation: No tengo dinero.
+            answers: [Geld]
+
+          - id: pay-09
+            type: translate
+            from: es
+            prompt: ¿Dónde está la caja?
+            answers: ['Wo ist die Kasse?']
+
+          - id: pay-10
+            type: choose
+            from: es
+            prompt: ¿Qué haces?
+            choices: ['Was machst du?', 'Was macht du?', 'Was mache du?']
+            answer: Was machst du?
+
+          - id: pay-11
+            type: translate
+            from: de
+            prompt: Nein, danke, ich brauche keine Tüte.
+            answers: ['No, gracias, no necesito [una |]bolsa.']
+
+          - id: pay-12
+            type: speak
+            text: Das macht neunzehn Euro. Bar oder mit Karte?
+            translation: Son diecinueve euros. ¿En efectivo o con tarjeta?
+
+reading:
+    title: Ein Pullover für Max
+    text: |
+        Mia und Lena sind in Leipzig. Mia kauft einen Pullover für Max. Max ist ihr Bruder.
+        Lena: Wie findest du den Pullover hier? Er ist blau.
+        Mia: Ich finde ihn schön, aber er ist zu groß. Max ist klein.
+        Lena: Und der hier? Er ist grün und nicht so groß.
+        Mia: Ja, der ist schön! Wie viel kostet er?
+        Lena: Fünfundvierzig Euro.
+        Mia: Das ist nicht billig, aber auch nicht zu teuer. Ich nehme ihn.
+        Verkäuferin: Das macht fünfundvierzig Euro. Brauchen Sie eine Tüte?
+        Mia: Nein, danke. Ich zahle mit Karte.
+        Verkäuferin: Danke schön!
+        Lena: Und jetzt? Ich habe Hunger!
+        Mia: Ich auch. Ich möchte einen Kaffee und einen Kuchen. Und du?
+        Lena: Ich nehme eine Suppe und ein Wasser.
+
+test:
+    - id: shopping-test-01
+      type: choose
+      from: es
+      prompt: noventa y nueve
+      choices: [neunundneunzig, neunzig, neunzehn]
+      answer: neunundneunzig
+
+    - id: shopping-test-02
+      type: translate
+      from: es
+      prompt: ¿Cuánto cuesta el vestido?
+      answers: ['Wie viel kostet das Kleid?', 'Was kostet das Kleid?']
+
+    - id: shopping-test-03
+      type: gap
+      text: Ich finde den Pullover schön. Ich nehme ___.
+      translation: Me gusta el jersey. Me lo llevo.
+      choices: [ihn, er, sie]
+      answers: [ihn]
+
+    - id: shopping-test-04
+      type: build
+      from: es
+      prompt: Necesitamos una botella de leche.
+      answer: Wir brauchen eine Flasche Milch.
+      distractors: [braucht, einen]
+
+    - id: shopping-test-05
+      type: translate
+      from: de
+      prompt: Die Schuhe sind zu teuer.
+      answers: ['Los zapatos son demasiado caros.']
+
+    - id: shopping-test-06
+      type: gap
+      text: Das T-Shirt ist für ___ Bruder.
+      translation: La camiseta es para tu hermano.
+      choices: [deinen, dein, deine]
+      answers: [deinen]
+
+    - id: shopping-test-07
+      type: listen
+      mode: type
+      text: Das macht sechzig Euro.
+      translation: Son sesenta euros.
+      answers: [Das macht 60 Euro.]
+
+    - id: shopping-test-08
+      type: choose
+      prompt: Welche Farbe hat das Hemd?
+      choices: ['¿De qué color es la camisa?', '¿Cuánto cuesta la camisa?', '¿Te queda bien la camisa?']
+      answer: ¿De qué color es la camisa?
+
+    - id: shopping-test-09
+      type: translate
+      from: es
+      prompt: Pago con tarjeta.
+      answers: [Ich zahle mit Karte.]
+
+    - id: shopping-test-10
+      type: gap
+      text: Die Jacke ___ nicht.
+      translation: La chaqueta no me queda bien.
+      answers: [passt]
